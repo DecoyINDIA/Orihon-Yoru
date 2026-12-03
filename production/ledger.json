@@ -112,12 +112,28 @@
     {
       "id": "T010",
       "title": "Reconcile authoritative owner catalogue and retain five omitted source labels",
-      "status": "verified_locally",
-      "commit": "self",
+      "status": "verified",
+      "commit": "5957c6e526d364ba0c470c7c0a252c32ea0628d6",
       "evidence": [
         "docs/evidence/catalogue-owner-comparison.json"
       ],
-      "tests_passed": 10
+      "tests_passed": 10,
+      "remote_verification": "Fetched matching main and verified owner comparison evidence"
+    },
+    {
+      "id": "T011",
+      "title": "Fold-book brand, native launcher layers, reproducible vector exports and Play graphics",
+      "status": "verified_locally",
+      "commit": "self",
+      "evidence": [
+        "docs/BRAND.md",
+        "branding/review.json",
+        "branding/asset-manifest.json"
+      ],
+      "limitations": [
+        "Actual launcher and Play rendering pending",
+        "Trademark clearance not performed"
+      ]
     }
   ],
   "blockers": [
