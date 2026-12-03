@@ -1,0 +1,148 @@
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+com.orihon.yoru.YoruDeviceSmokeTest:
+INSTRUMENTATION_STATUS: test=realScreensAndApplyPreviewRemainDarkUnderLightSystem
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=realScreensAndApplyPreviewRemainDarkUnderLightSystem
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=largeTextAndShortLandscapeKeepControlsReachable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Apply HOME is clipped and has no scrollable ancestor
+	at com.orihon.yoru.YoruDeviceSmokeTest.scrollIntoView(YoruDeviceSmokeTest.kt:668)
+	at com.orihon.yoru.YoruDeviceSmokeTest.requireReachable(YoruDeviceSmokeTest.kt:646)
+	at com.orihon.yoru.YoruDeviceSmokeTest.largeTextAndShortLandscapeKeepControlsReachable(YoruDeviceSmokeTest.kt:479)
+
+INSTRUMENTATION_STATUS: stream=
+Error in largeTextAndShortLandscapeKeepControlsReachable(com.orihon.yoru.YoruDeviceSmokeTest):
+java.lang.AssertionError: Apply HOME is clipped and has no scrollable ancestor
+	at com.orihon.yoru.YoruDeviceSmokeTest.scrollIntoView(YoruDeviceSmokeTest.kt:668)
+	at com.orihon.yoru.YoruDeviceSmokeTest.requireReachable(YoruDeviceSmokeTest.kt:646)
+	at com.orihon.yoru.YoruDeviceSmokeTest.largeTextAndShortLandscapeKeepControlsReachable(YoruDeviceSmokeTest.kt:479)
+
+INSTRUMENTATION_STATUS: test=largeTextAndShortLandscapeKeepControlsReachable
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=acceptedWallpaperApplyCommitsTheActualPlatformId
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stack=java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:117)
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes$default(TestOwner.kt:109)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:249)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:245)
+	at com.orihon.yoru.YoruDeviceSmokeTest.hasTag(YoruDeviceSmokeTest.kt:805)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId$lambda$0(YoruDeviceSmokeTest.kt:215)
+	at com.orihon.yoru.YoruDeviceSmokeTest$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:1009)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:506)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:213)
+
+INSTRUMENTATION_STATUS: stream=
+Error in acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest):
+java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:117)
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes$default(TestOwner.kt:109)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:249)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:245)
+	at com.orihon.yoru.YoruDeviceSmokeTest.hasTag(YoruDeviceSmokeTest.kt:805)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId$lambda$0(YoruDeviceSmokeTest.kt:215)
+	at com.orihon.yoru.YoruDeviceSmokeTest$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:1009)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:506)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:213)
+
+INSTRUMENTATION_STATUS: test=acceptedWallpaperApplyCommitsTheActualPlatformId
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=lockAndBothApplicationsCommitTheActualSurfaceIds
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=lockAndBothApplicationsCommitTheActualSurfaceIds
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=savedArtworkAndDestinationSurviveActivityRecreation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.orihon.yoru.YoruDeviceSmokeTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=savedArtworkAndDestinationSurviveActivityRecreation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 47.996
+There were 2 failures:
+1) largeTextAndShortLandscapeKeepControlsReachable(com.orihon.yoru.YoruDeviceSmokeTest)
+java.lang.AssertionError: Apply HOME is clipped and has no scrollable ancestor
+	at com.orihon.yoru.YoruDeviceSmokeTest.scrollIntoView(YoruDeviceSmokeTest.kt:668)
+	at com.orihon.yoru.YoruDeviceSmokeTest.requireReachable(YoruDeviceSmokeTest.kt:646)
+	at com.orihon.yoru.YoruDeviceSmokeTest.largeTextAndShortLandscapeKeepControlsReachable(YoruDeviceSmokeTest.kt:479)
+2) acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest)
+java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:117)
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes$default(TestOwner.kt:109)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:249)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:245)
+	at com.orihon.yoru.YoruDeviceSmokeTest.hasTag(YoruDeviceSmokeTest.kt:805)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId$lambda$0(YoruDeviceSmokeTest.kt:215)
+	at com.orihon.yoru.YoruDeviceSmokeTest$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:1009)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:506)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:213)
+
+FAILURES!!!
+Tests run: 6,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

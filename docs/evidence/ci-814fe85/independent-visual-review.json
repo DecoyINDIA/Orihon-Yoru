@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:17:24.265095+00:00",
+  "reviewer": "catalogue_art independent actual-pixel review",
+  "commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+  "scope": "Three actual API 36 emulator screenshots at font scale 2.0 in 731×411 dp landscape. Read-only review; no source edits.",
+  "verdict": "Confirmed functional accessibility defect: the Apply dialog clips its entire destination-choice row and provides no scroll path to reach it. Tonight and full-detail captures show their tested actions visible at the captured scrolled states.",
+  "actual_images_inspected": [
+    {
+      "path": "research/ci/814fe85/device/screenshots/10-tonight-large-type-landscape.png",
+      "bytes": 200348,
+      "sha256": "8d4a60eafddfb5402bca6543bc73ccbd4d41a1668c61eb37452a9a4d7b5a996a",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/814fe85/device/screenshots/10-tonight-large-type-landscape.json",
+        "bytes": 864,
+        "sha256": "3531bb79ec44d71cea63eff4823dc1b2e784426d904c4691bee09183b6ea34c4"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/814fe85/device/screenshots/11-detail-large-type-landscape.png",
+      "bytes": 346040,
+      "sha256": "0dec3d2403d6f3a6555922ead99e8ccc94d027c6164997d76d539cf9004a3565",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/814fe85/device/screenshots/11-detail-large-type-landscape.json",
+        "bytes": 863,
+        "sha256": "5661d7c560a34a962919433d9f9f2cf43551f6491b68f99bb0aefd924a2b67f4"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/814fe85/device/screenshots/12-apply-large-type-landscape.png",
+      "bytes": 84411,
+      "sha256": "34a25afae2303d3b66014ba17771b12ef314fd9181de428d249eddd564616869",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/814fe85/device/screenshots/12-apply-large-type-landscape.json",
+        "bytes": 862,
+        "sha256": "58e20a653fbcd69362f8ae28d2c9ebeb7ecd3204adb10c64f682acf08ff57b37"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "APPLY-DESTINATION-CLIPPED",
+      "status": "confirmed",
+      "screen": "12-apply-large-type-landscape.png",
+      "impact": "A user at the captured large-font/short-landscape configuration cannot reach the destination controls to select Home, Lock or Both before applying. This must be fixed and retested before accessibility release readiness.",
+      "pixel_evidence": "The dialog visibly shows its title, the complete manual-choice explanation, Set wallpaper and Cancel, but no Home/Lock/Both choice. This is not a partly cropped screenshot: the complete dialog/window is captured.",
+      "runtime_evidence": "The actual test subsequently fails with “Apply HOME is clipped and has no scrollable ancestor”. It aborts at HOME; the other destination choices were not separately validated in this configuration.",
+      "source_evidence": "At the exact tested commit, ApplyDialog places explanation, spacer, TargetChoices and optional error text inside an ordinary Column in AlertDialog.text, without a vertical scroll modifier. Confirm/Cancel are separate action slots.",
+      "smallest_fix": "Make the existing text/body Column vertically scrollable within AlertDialog’s constrained text slot, retaining the explanation, TargetChoices and optional error message together. Keep title and Confirm/Cancel in their existing slots. The existing InformationDialog scroll pattern can be reused; do not shrink user-selected text or redesign the dialog.",
+      "preserve": [
+        "48dp minimum controls and existing RadioButton/selectable-group semantics",
+        "Current target state, busy/error handling and test tags",
+        "Dark surfaces and existing action order"
+      ],
+      "verification_required": "Re-run the actual 200% font/short-landscape case. Scroll each Home/Lock/Both choice into full view, confirm selection and reachable Confirm/Cancel, then continue Collection/Settings checks. Preserve this failed baseline. Include ordinary portrait verification to check that fitting content remains unchanged."
+    },
+    {
+      "id": "TONIGHT-LARGE-TYPE",
+      "status": "observed_no_additional_defect",
+      "screen": "10-tonight-large-type-landscape.png",
+      "observation": "At the captured scrolled position, title/category, Set wallpaper, bookmark and three navigation labels are visible and legible. The hero is partly scrolled above the viewport, which is consistent with the recorded scroll-to-action event; this image does not prove all Tonight content fits simultaneously or that the initial viewport is identical."
+    },
+    {
+      "id": "DETAIL-LARGE-TYPE",
+      "status": "observed_no_additional_defect",
+      "screen": "11-detail-large-type-landscape.png",
+      "observation": "The complete portrait artwork is visible between the header and sticky Set wallpaper action. Back, fold label, bookmark and the apply button fit the captured window. The narrow portrait is proportionally contained, not visibly stretched."
+    },
+    {
+      "id": "DARK-SURFACES",
+      "status": "observed",
+      "observation": "All three captured application surfaces and the dialog remain dark while sidecars report ui_mode 17. System status/navigation symbols are bright. Stills do not prove the absence of a transient startup/light flash."
+    }
+  ],
+  "source_binding": {
+    "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+    "sha256_at_tested_commit": "565f0d1bfff7d1d93912cb95bf152f339dfa5bafdf9df2b80e6381b21db426c2",
+    "apply_dialog_snippet_sha256": "35007865a62e500120203699e4ebf138672ef1d582f62c5e06340f46e2c3d4a6",
+    "apply_dialog_snippet_matches_current_pending_privacy_worktree": true,
+    "note": "The current whole file contains a separate pending offline-policy addition. Only the unchanged ApplyDialog section was compared; no pending source was modified."
+  },
+  "run_records_read": [
+    {
+      "path": "research/ci/814fe85/device/verified-inputs.json",
+      "bytes": 1657,
+      "sha256": "a5ba2b7bd534e1f92f72b6a06c5671a2ff8bf5815369a12188861f4b84dd5148"
+    },
+    {
+      "path": "research/ci/814fe85/device/instrumentation-result.json",
+      "bytes": 5434,
+      "sha256": "5e0bda85385c90acafd28851a73a9f5bdbb8e696aa628ce49aa7640f6310e584"
+    },
+    {
+      "path": "research/ci/814fe85/device/instrumentation-process-status.json",
+      "bytes": 41,
+      "sha256": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd"
+    },
+    {
+      "path": "research/ci/814fe85/device/screenshots/large-type-progress.json",
+      "bytes": 11202,
+      "sha256": "c8ef8ad3b3686de409be582f9a7337162c8fde2c2a779f14f5c2c79439915fd1"
+    },
+    {
+      "path": "research/ci/814fe85/device/screenshots/configuration-restoration.json",
+      "bytes": 1224,
+      "sha256": "2a855ccde236b2972d587e980227aa2035169e44d94db3f514d52ed69c5f83cb"
+    },
+    {
+      "path": "research/ci/814fe85/device/screenshots/wallpaper-destinations.json",
+      "bytes": 1227,
+      "sha256": "f7f40e174b207166ec8c921626542c64f2d1f95413d4274aeda086ad2f3b4aeb"
+    }
+  ],
+  "run_result_scope": {
+    "completed": 6,
+    "passed": 4,
+    "failed": 2,
+    "large_type_case": "Failed at Apply HOME reachability after screenshots 10–12.",
+    "other_failure": "The separate HOME application case reported no Compose hierarchies in the post-apply wait after clicking apply_confirm (tested source lines 212–216), during the wallpaper-triggered Activity recreation traced by release_review/engineering. It did not fail at startup. This review does not independently diagnose that test failure as an application bug.",
+    "lock_both": "The separate ordinary-font LOCK/BOTH application test passed and its platform-ID record is present. That does not establish large-text dialog reachability.",
+    "configuration_restoration": "The actual record reports successful restoration to font scale 1.0, portrait and original requested orientation; layout_assertions_completed remains false."
+  },
+  "not_verified": [
+    "No large-text Collection or Settings screenshot exists from this run; frames 13/14 were not reached.",
+    "No TalkBack focus/announcement, switch-access, hardware-keyboard or real-device accessibility execution was performed by this review.",
+    "No error-state large-text screenshot or successful post-fix runtime test exists yet.",
+    "No artistic approval of the provisional scene 001 shown in these development captures is implied."
+  ],
+  "production_mutations": false,
+  "tests_executed_by_reviewer": false,
+  "amendments": [
+    {
+      "at_utc": "2026-12-03T15:23:22.434774+00:00",
+      "reason": "Correct the HOME failure phase from startup to the post-apply wait, after checking the exact tested source. Pixel findings, hashes and layout verdict are unchanged."
+    }
+  ]
+}

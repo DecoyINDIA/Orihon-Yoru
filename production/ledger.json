@@ -545,7 +545,7 @@
     {
       "id": "T031",
       "title": "Preserve exact-build partial device results and investigate landscape timeout",
-      "status": "verified_evidence_pending_remote_commit",
+      "status": "verified_failure_evidence_preserved",
       "tested_commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
       "evidence": [
         "docs/evidence/ci-13dd4cf.json"
@@ -560,24 +560,54 @@
       "lint_errors": 0,
       "lint_warnings": 23,
       "scope": "Failure record and bounded diagnosis; no successful six-case or enlarged-type layout verdict",
-      "next_action": "Separate test-only bounded readiness/scroll correction and diagnostic phases, preserving all six intended assertions"
+      "next_action": "Separate test-only bounded readiness/scroll correction and diagnostic phases, preserving all six intended assertions",
+      "commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+      "remote_verification": "Fetched main; all63 checkpoint files matched exact selected bytes; concurrent owner directive preserved"
     },
     {
       "id": "T032",
       "title": "Bound native configuration and test scroll progress; retain exact failure diagnostics",
-      "status": "compiled_and_reviewed_pending_exact_six_case_device_retry",
+      "status": "device_retry_completed_six_cases_revealed_two_failures",
       "evidence": [
         "docs/evidence/layout-test-synchronization.json"
       ],
       "new_application_behavior": false,
       "host_fixture_tests_passed": 30,
       "expected_device_cases": 6,
-      "corrected_device_cases_completed": 0,
+      "corrected_device_cases_completed": 6,
       "source_reviewers": [
         "engineering_audit",
         "root"
       ],
-      "limitation": "Individual framework calls may still stall;90-second thread snapshots and unchanged8-minute CI deadline expose failures. Local combined build contains other pending work and is not the six-case CI artifact."
+      "limitation": "Individual framework calls may still stall;90-second thread snapshots and unchanged8-minute CI deadline expose failures. Local combined build contains other pending work and is not the six-case CI artifact.",
+      "commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+      "remote_verification": "Fetched main; all63 checkpoint files matched exact selected bytes; concurrent owner directive preserved",
+      "actual_device_passes": 4,
+      "actual_device_failures": 2,
+      "actual_device_timeouts": 0,
+      "outcome_evidence": "docs/evidence/ci-814fe85.json",
+      "actual_configuration_restored": true,
+      "finding": "The bounded layout check exposed a genuinely clipped non-scrollable Apply dialog. Separately, the HOME completion wait required a Compose root during Activity recreation. Both remain failed in this historical run."
+    },
+    {
+      "id": "T033",
+      "title": "Repair enlarged Apply dialog and post-apply recreation verification",
+      "status": "compiled_and_independently_reviewed_pending_exact_six_case_retry",
+      "baseline_tested_commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+      "evidence": [
+        "docs/evidence/ci-814fe85.json",
+        "docs/evidence/apply-dialog-reachability.json",
+        "docs/evidence/post-apply-root-polling.json"
+      ],
+      "baseline_device_cases_completed": 6,
+      "baseline_device_passes": 4,
+      "baseline_device_failures": 2,
+      "expected_corrected_device_cases": 6,
+      "corrected_device_cases_completed": 0,
+      "product_change": "Make only the constrained Apply dialog body scrollable; preserve title, actions, target semantics and text scaling.",
+      "test_change": "Existence queries tolerate absent roots; apply completion requires a positive navigation anchor and absent dialog in the same snapshot. Capture destination controls after their reachability and selection checks.",
+      "scope": "Original six case identities and OS ID/history/journal assertions preserved. Exact publication source excludes incomplete privacy changes.",
+      "limitation": "Local combined build is compilation/lint evidence and contains other pending cache/live/privacy code; actual fixed-device verdict requires the next exact CI run."
     }
   ],
   "blockers": [
@@ -593,7 +623,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Publish and verify the related six-test correction/failure-evidence checkpoint; protect its exact hosted result while continuing061 art. Runtime lifecycle plus seventh device scope and offline policy remain subsequent verified chunks.",
+  "next_action": "Publish the verified six-case dialog/recreation correction with exact814 failure evidence, then inspect its actual device result; independently review061 material revision. Runtime cache/live seventh-case and offline-policy chunks remain queued.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -729,7 +759,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Exact13dd failure evidence and bounded six-case instrumentation correction,62 task files plus ledger",
+    "current_chunk": "Exact814 six-case failure evidence plus responsive Apply dialog and recreation-safe completion-probe corrections",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
   }
 }

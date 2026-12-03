@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Tolerate temporary Compose root absence during real wallpaper-apply recreation",
+  "status": "Independently source-reviewed and locally compiled; the exact corrected six-case device execution is pending.",
+  "baseline_commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+  "baseline_evidence": "docs/evidence/ci-814fe85.json",
+  "demonstrated_failure": {
+    "case": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+    "type": "java.lang.IllegalStateException",
+    "message": "No compose hierarchies found in the app",
+    "throwing_probe": "hasTag inside the post-apply completion wait",
+    "source_before_sha256": "273233aa56415e3bd2069a25a1fe4cad65555599e28a2b8de22165d548cb0d82"
+  },
+  "observed_sequence_utc": [
+    {
+      "time": "15:12:26.522",
+      "event": "Android WallpaperManagerService assigned HOME wallpaper ID 2."
+    },
+    {
+      "time": "15:12:27.551",
+      "event": "The app received wallpaper set completion."
+    },
+    {
+      "time": "15:12:27.940",
+      "event": "ActivityThread updated the app resources with system wallpaper-color overlays."
+    },
+    {
+      "time": "15:12:28.027",
+      "event": "The previous MainActivity reached DESTROYED."
+    },
+    {
+      "time": "15:12:28.060",
+      "event": "Its replacement reached RESUMED."
+    },
+    {
+      "time": "15:12:28.795",
+      "event": "JUnit reported the required-root semantics query exception after test cleanup."
+    }
+  ],
+  "diagnosis": {
+    "source_proven": "fetchSemanticsNodes defaults to atLeastOneRootRequired=true. The existence helper invoked that default, so a temporary empty root set aborts the wait instead of returning false.",
+    "scope": "The actual exception and Activity recreation are observed. Android completed a wallpaper set, but the HOME case did not finish its persistence/journal verification; no successful HOME result is substituted.",
+    "app_process_fatal_or_anr_observed": false
+  },
+  "changes": [
+    "Existence polling explicitly allows no current Compose root and reports false while no tagged node exists.",
+    "Both apply completion predicates read nav_tonight and apply_confirm from one optional-root semantics snapshot. They require the positive main-screen anchor and the absent modal; an empty hierarchy cannot satisfy completion.",
+    "Retain manual-scene state, changed positive OS wallpaper ID, exact persisted ownership/history, journal clearance and actual screenshot checks. No broad exception catch or failure suppression.",
+    "Capture the actual enlarged-type destination row after all Home/Lock/Both reachability and selection assertions, before confirmation/cancellation. All original six test methods and their assertions remain."
+  ],
+  "source_after_sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+  "unchanged_plan_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+  "unchanged_test_count": 6,
+  "primary_source": {
+    "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-test-android/1.13.0/ui-test-android-1.13.0-sources.jar",
+    "archive_sha256": "46af05bfdc009ad1e1e28d280efcca76e6476e6f7a9b9e0286320a5a8f5af28b",
+    "files": [
+      "commonMain/androidx/compose/ui/test/SemanticsNodeInteraction.kt",
+      "commonMain/androidx/compose/ui/test/TestOwner.kt"
+    ]
+  },
+  "independent_review": {
+    "reviewer": "engineering_audit",
+    "record": "post-apply-root-polling/independent-review.json",
+    "finding": "No unresolved source-level blocking finding; exact corrected device execution is still required."
+  },
+  "verification": {
+    "local_compile": {
+      "exit_code": 0,
+      "elapsed_seconds": 83.403,
+      "commands": [
+        ":app:lintDebug",
+        ":app:assembleDebug",
+        ":app:assembleDebugAndroidTest",
+        "--console=plain"
+      ],
+      "input_files": 149,
+      "all_recorded_inputs_unchanged": true,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "test_apk_sha256": "68356a681fb02dc72e6d00664484d955b82ed974b955c9f27410b80c74d505c1",
+      "scope": "Local combined worktree debug artifacts, including separately frozen pending privacy/cache/live sources. No exact published-commit APK, production-signing, device execution or new JVM-test result claimed. The test APK also contains the pending seventh memory-test class; it is not the exact six-case CI pair."
+    },
+    "corrected_device_cases_executed": 0
+  },
+  "limitations": [
+    "A positive root/tag snapshot is not a real-device result; only the next exact six-case CI run can establish completion after recreation.",
+    "The related ApplyDialog product fix is separately owned and reviewed; this test correction does not alter product UI or wallpaper behavior.",
+    "The working tree includes pending cache/live/privacy code and a seventh memory test. Any combined local APK is compile evidence only, not the published six-case CI pair."
+  ],
+  "evidence_sha256": {
+    "independent-review.json": "9e46b6ba3288173fb1c786e0157ab2304a6d225a4a4799e225dbbf503959c5a9",
+    "test-only.patch": "70df734ff3de8501577139224a1e5f504f88aa96fb5697dcf4e0685e2ba63f56"
+  },
+  "related_compile_evidence": {
+    "docs/evidence/apply-dialog-reachability/build-result.json": "6250cd24f671a7c5bd5a8a06827bb352af63c211f4c57ff3a5bcd9d236beb0ec",
+    "docs/evidence/apply-dialog-reachability/build-inputs.json": "b7986ca2b97c943c234513e56517eb344999b1b0c9fefa0f912becbd7c4794d5",
+    "docs/evidence/apply-dialog-reachability/build.txt": "f8eaefb75f7169700e4bd2444eebd677e1260a7935c5c0612d70a4740ebc885a",
+    "docs/evidence/apply-dialog-reachability/artifacts.json": "b9606f409d7d9a6957481b5f3c0be244f180fc5d89ffe8e1ec47b17cb13773bd",
+    "docs/evidence/apply-dialog-reachability/lint-debug.xml": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249"
+  }
+}

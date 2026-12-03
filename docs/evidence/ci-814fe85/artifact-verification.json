@@ -1,0 +1,24 @@
+{
+  "commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+  "manifest_sha256": "a5ba2b7bd534e1f92f72b6a06c5671a2ff8bf5815369a12188861f4b84dd5148",
+  "test_plan_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+  "named_test_count": 6,
+  "file_sizes_and_sha256_match": true,
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 14938167,
+      "sha256": "53a0b7660f59125fae350e6660611aa965ccaa642bef5bbab880d083c13f1882"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1169528,
+      "sha256": "59fc6c564b1e5d0f72b557c85447067cc62a54156b6c32714758c8c5e2a04923"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 13164928,
+      "sha256": "a5e9569a34d4cae58100962d9000a82ce47fe87a2bb2277892cb0d3513440ec4"
+    }
+  ]
+}

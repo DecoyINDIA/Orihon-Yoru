@@ -1,0 +1,16 @@
+{
+  "started_at_utc": "2026-12-03T15:21:31.658911+00:00",
+  "finished_at_utc": "2026-12-03T15:22:55.191043+00:00",
+  "elapsed_seconds": 83.403,
+  "exit_code": 0,
+  "command": [
+    "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+    ":app:lintDebug",
+    ":app:assembleDebug",
+    ":app:assembleDebugAndroidTest",
+    "--console=plain"
+  ],
+  "changed_inputs": [],
+  "input_snapshot_sha256": "b7986ca2b97c943c234513e56517eb344999b1b0c9fefa0f912becbd7c4794d5",
+  "log_sha256": "f8eaefb75f7169700e4bd2444eebd677e1260a7935c5c0612d70a4740ebc885a"
+}

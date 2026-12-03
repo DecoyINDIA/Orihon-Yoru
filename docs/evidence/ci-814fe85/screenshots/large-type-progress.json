@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "test": "largeTextAndShortLandscapeKeepControlsReachable",
+  "last_phase": "probe_closed",
+  "events": [
+    {
+      "phase": "font_change:start",
+      "elapsed_realtime_ms": 72095,
+      "details": {}
+    },
+    {
+      "phase": "font_change:waiting",
+      "elapsed_realtime_ms": 72115,
+      "details": {
+        "font_scale": 2,
+        "orientation": 1
+      }
+    },
+    {
+      "phase": "font_change:ready",
+      "elapsed_realtime_ms": 72444,
+      "details": {
+        "font_scale": 2,
+        "orientation": 1,
+        "requested_orientation": -1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731,
+        "window_width_px": 1080,
+        "window_height_px": 1920
+      }
+    },
+    {
+      "phase": "orientation_request",
+      "elapsed_realtime_ms": 72450,
+      "details": {
+        "requested_orientation": 0
+      }
+    },
+    {
+      "phase": "landscape:waiting",
+      "elapsed_realtime_ms": 72452,
+      "details": {
+        "font_scale": 2,
+        "orientation": 2
+      }
+    },
+    {
+      "phase": "landscape:ready",
+      "elapsed_realtime_ms": 72929,
+      "details": {
+        "font_scale": 2,
+        "orientation": 2,
+        "requested_orientation": 0,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411,
+        "window_width_px": 1920,
+        "window_height_px": 1080
+      }
+    },
+    {
+      "phase": "configuration_ready",
+      "elapsed_realtime_ms": 72930,
+      "details": {}
+    },
+    {
+      "phase": "compose_ready:start",
+      "elapsed_realtime_ms": 72931,
+      "details": {}
+    },
+    {
+      "phase": "compose_ready:complete",
+      "elapsed_realtime_ms": 73019,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight Apply:start",
+      "elapsed_realtime_ms": 73019,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight Apply:action",
+      "elapsed_realtime_ms": 73041,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 345
+      }
+    },
+    {
+      "phase": "scroll:Tonight Apply:complete",
+      "elapsed_realtime_ms": 73105,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:10-tonight-large-type-landscape:start",
+      "elapsed_realtime_ms": 73138,
+      "details": {}
+    },
+    {
+      "phase": "capture:10-tonight-large-type-landscape:complete",
+      "elapsed_realtime_ms": 73305,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight artwork:start",
+      "elapsed_realtime_ms": 73305,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight artwork:action",
+      "elapsed_realtime_ms": 73322,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": -64
+      }
+    },
+    {
+      "phase": "scroll:Tonight artwork:complete",
+      "elapsed_realtime_ms": 73373,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:11-detail-large-type-landscape:start",
+      "elapsed_realtime_ms": 73805,
+      "details": {}
+    },
+    {
+      "phase": "capture:11-detail-large-type-landscape:complete",
+      "elapsed_realtime_ms": 74063,
+      "details": {}
+    },
+    {
+      "phase": "capture:12-apply-large-type-landscape:start",
+      "elapsed_realtime_ms": 74472,
+      "details": {}
+    },
+    {
+      "phase": "capture:12-apply-large-type-landscape:complete",
+      "elapsed_realtime_ms": 74872,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Apply HOME:start",
+      "elapsed_realtime_ms": 74889,
+      "details": {}
+    },
+    {
+      "phase": "assertion_or_operation_failed",
+      "elapsed_realtime_ms": 74906,
+      "details": {
+        "type": "java.lang.AssertionError",
+        "message": "Apply HOME is clipped and has no scrollable ancestor",
+        "stack": "java.lang.AssertionError: Apply HOME is clipped and has no scrollable ancestor\n\tat com.orihon.yoru.YoruDeviceSmokeTest.scrollIntoView(YoruDeviceSmokeTest.kt:668)\n\tat com.orihon.yoru.YoruDeviceSmokeTest.requireReachable(YoruDeviceSmokeTest.kt:646)\n\tat com.orihon.yoru.YoruDeviceSmokeTest.largeTextAndShortLandscapeKeepControlsReachable(YoruDeviceSmokeTest.kt:479)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:430)\n\tat org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:454)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(Unknown Source:8)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(Unknown Source:4)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:774)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(Unknown Source:8)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(Unknown Source:2)\n\tat androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:69)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invokeSuspend(ComposeUiTest.android.kt:770)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(Unknown Source:8)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(Unknown Source:4)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)\n\tat kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:99)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)\n\tat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:94)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:70)\n\tat kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)\n\tat kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:48)\n\tat kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)\n\tat kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(Unknown Source:1)\n\tat kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)\n\tat kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(Unknown Source:1)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:751)\n\tat androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:453)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)\n\tat org.junit.runners.Suite.runChild(Suite.java:128)\n\tat org.junit.runners.Suite.runChild(Suite.java:27)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.junit.runner.JUnitCore.run(JUnitCore.java:137)\n\tat org.junit.runner.JUnitCore.run(JUnitCore.java:115)\n\tat androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)\n\tat androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)\n\tat androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:467)\n\tat android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2597)\n"
+      }
+    },
+    {
+      "phase": "restore_font:start",
+      "elapsed_realtime_ms": 74906,
+      "details": {}
+    },
+    {
+      "phase": "restore_font:waiting",
+      "elapsed_realtime_ms": 74922,
+      "details": {
+        "font_scale": 1,
+        "orientation": null
+      }
+    },
+    {
+      "phase": "restore_font:ready",
+      "elapsed_realtime_ms": 75539,
+      "details": {
+        "font_scale": 1,
+        "orientation": 2,
+        "requested_orientation": 0,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411,
+        "window_width_px": 1920,
+        "window_height_px": 1080
+      }
+    },
+    {
+      "phase": "orientation_request",
+      "elapsed_realtime_ms": 75540,
+      "details": {
+        "requested_orientation": -1
+      }
+    },
+    {
+      "phase": "restore_orientation:waiting",
+      "elapsed_realtime_ms": 75680,
+      "details": {
+        "font_scale": 1,
+        "orientation": 1
+      }
+    },
+    {
+      "phase": "restore_orientation:ready",
+      "elapsed_realtime_ms": 76247,
+      "details": {
+        "font_scale": 1,
+        "orientation": 1,
+        "requested_orientation": -1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731,
+        "window_width_px": 1080,
+        "window_height_px": 1920
+      }
+    },
+    {
+      "phase": "restoration_completed",
+      "elapsed_realtime_ms": 76311,
+      "details": {}
+    },
+    {
+      "phase": "probe_closed",
+      "elapsed_realtime_ms": 76314,
+      "details": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="AndroidJUnitRunner" tests="6" failures="2" skipped="0" errors="0">
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="acceptedWallpaperApplyCommitsTheActualPlatformId">
+    <failure message="AndroidJUnitRunner reported failure">java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:117)
+	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes$default(TestOwner.kt:109)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:249)
+	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:245)
+	at com.orihon.yoru.YoruDeviceSmokeTest.hasTag(YoruDeviceSmokeTest.kt:805)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId$lambda$0(YoruDeviceSmokeTest.kt:215)
+	at com.orihon.yoru.YoruDeviceSmokeTest$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:1009)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:506)
+	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:213)
+</failure>
+  </testcase>
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="largeTextAndShortLandscapeKeepControlsReachable">
+    <failure message="AndroidJUnitRunner reported failure">java.lang.AssertionError: Apply HOME is clipped and has no scrollable ancestor
+	at com.orihon.yoru.YoruDeviceSmokeTest.scrollIntoView(YoruDeviceSmokeTest.kt:668)
+	at com.orihon.yoru.YoruDeviceSmokeTest.requireReachable(YoruDeviceSmokeTest.kt:646)
+	at com.orihon.yoru.YoruDeviceSmokeTest.largeTextAndShortLandscapeKeepControlsReachable(YoruDeviceSmokeTest.kt:479)
+</failure>
+  </testcase>
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="lockAndBothApplicationsCommitTheActualSurfaceIds" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="realScreensAndApplyPreviewRemainDarkUnderLightSystem" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="savedArtworkAndDestinationSurviveActivityRecreation" />
+</testsuite>

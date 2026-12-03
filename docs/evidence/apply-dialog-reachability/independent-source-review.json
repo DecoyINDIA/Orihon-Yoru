@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:21:46.667103+00:00",
+  "reviewer": "release_review independent peer",
+  "scope": "Actual failed API36 screenshot and corrected ApplyDialog source review; no corrected device execution.",
+  "inspected_png_sha256": "34a25afae2303d3b66014ba17771b12ef314fd9181de428d249eddd564616869",
+  "patch_sha256": "e9da9dc57edcac184a0014020b7343ab69982ee123eb4d0ce0908f931c1e0f9c",
+  "publication_source_sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e",
+  "findings": [
+    "Body scrolling is correctly scoped: explanation, targets and error remain together inside AlertDialog's constrained text slot.",
+    "Title, confirmation and cancel remain outside the scrolling body.",
+    "Selection, enabled state and polite error live-region semantics are unchanged."
+  ],
+  "verdict": "No source-level blocker found; exact corrected six-case runtime verification remains required.",
+  "provenance": "Peer review delivered through collaboration at this checkpoint; recorded without turning source review into runtime evidence."
+}

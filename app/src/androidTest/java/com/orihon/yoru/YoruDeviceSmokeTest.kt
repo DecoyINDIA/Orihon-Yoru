@@ -212,7 +212,7 @@ class YoruDeviceSmokeTest {
             compose.onNodeWithTag("apply_confirm").performClick()
             compose.waitUntil(APPLY_TIMEOUT) {
                 val state = repository.state.value
-                state.currentIsManual && state.currentScene?.id == scene.id && !hasTag("apply_confirm") &&
+                state.currentIsManual && state.currentScene?.id == scene.id && isApplyDialogDismissed() &&
                     manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM).let { it > 0 && it != beforeId }
             }
             val elapsed = SystemClock.elapsedRealtime() - started
@@ -374,7 +374,7 @@ class YoruDeviceSmokeTest {
                         }
                     }
                     state.currentIsManual && state.currentScene?.id == scene.id &&
-                        !hasTag("apply_confirm") && changed
+                        isApplyDialogDismissed() && changed
                 }
                 val homeAfter = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
                 val lockAfter = manager.getWallpaperId(WallpaperManager.FLAG_LOCK)
@@ -479,6 +479,7 @@ class YoruDeviceSmokeTest {
                 requireReachable(choice, "Apply ${target.name}")
                 choice.assertIsEnabled().performClick().assertIsSelected()
             }
+            captureLayout("12b-apply-destinations-large-type-landscape")
             requireReachable(compose.onNodeWithTag("apply_confirm"), "Apply confirmation")
             compose.onNodeWithTag("apply_confirm").assertIsEnabled()
             val cancel = compose.onNodeWithText(text(R.string.cancel))
@@ -802,7 +803,19 @@ class YoruDeviceSmokeTest {
     private fun sha256(file: File): String = MessageDigest.getInstance("SHA-256").digest(file.readBytes())
         .joinToString("") { "%02x".format(it) }
 
-    private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
+    private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag)
+        .fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()
+
+    private fun isApplyDialogDismissed(): Boolean {
+        // Android's wallpaper-color overlay can recreate the Activity after an apply.
+        // An empty hierarchy means "not ready", never successful modal dismissal.
+        // Read the positive anchor and absent dialog from the same semantics snapshot.
+        val tags = compose.onAllNodes(hasTestTag("nav_tonight") or hasTestTag("apply_confirm"))
+            .fetchSemanticsNodes(atLeastOneRootRequired = false)
+            .mapNotNull { it.config.getOrNull(SemanticsProperties.TestTag) }
+        return "nav_tonight" in tags && "apply_confirm" !in tags
+    }
+
     private fun awaitTag(tag: String) = compose.waitUntil(TIMEOUT) { hasTag(tag) }
     private fun text(id: Int): String = context.getString(id)
     private fun detailFavorite(scene: YoruScene, saved: Boolean) = compose.onNode(

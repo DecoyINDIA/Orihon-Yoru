@@ -1,0 +1,116 @@
+12-03 15:12:26.522   628  2208 V WallpaperManagerService: updateWallpaperBitmapLocked() : id=2 name= file=wallpaper_orig
+12-03 15:12:27.536   971   971 D ThemeOverlayController: got new colors: [WallpaperColors: ffda8936 ff494e6e ff595c45 ff8e8453 ffb38e51 ff343a2f ff865952 ff483b35 ff4e4a56 ff15181a ff5c565d ff786f75 ff181c1a ff6d6263 ff212323 h: 6] where: 1
+12-03 15:12:27.551  2089  2352 D WallpaperManager: Wallpaper set completion.
+12-03 15:12:27.940  2089  2089 I ActivityThread: ApplicationInfo updating for com.orihon.yoru.debug, new timestamp: 80633
+12-03 15:12:27.940  2089  2089 I ActivityThread: assets removed: []
+12-03 15:12:27.940  2089  2089 I ActivityThread: assets added: [/data/resource-cache/com.android.systemui-neutral-4ET7.frro, /data/resource-cache/com.android.systemui-accent-mUR6.frro, /data/resource-cache/com.android.systemui-dynamic-Atly.frro]
+12-03 15:12:27.952  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1e503f8 in: PAUSED
+12-03 15:12:27.952  2089  2089 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@1e503f8
+12-03 15:12:27.977  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1e503f8 in: STOPPED
+12-03 15:12:27.977  2089  2089 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@1e503f8
+12-03 15:12:28.027  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1e503f8 in: DESTROYED
+12-03 15:12:28.027  2089  2089 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 15:12:28.048  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: PRE_ON_CREATE
+12-03 15:12:28.048  2089  2089 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-03 15:12:28.051  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: CREATED
+12-03 15:12:28.051  2089  2089 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@e34fc2a
+12-03 15:12:28.052  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: STARTED
+12-03 15:12:28.052  2089  2089 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@e34fc2a
+12-03 15:12:28.060  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: RESUMED
+12-03 15:12:28.060  2089  2089 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@e34fc2a
+12-03 15:12:28.276  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: PAUSED
+12-03 15:12:28.276  2089  2089 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@e34fc2a
+12-03 15:12:28.724  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: STOPPED
+12-03 15:12:28.724  2089  2089 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@e34fc2a
+12-03 15:12:28.769  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@e34fc2a in: DESTROYED
+12-03 15:12:28.769  2089  2089 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 15:12:28.794  2089  2363 E TestRunner: failed: acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest)
+12-03 15:12:28.795  2089  2363 E TestRunner: ----- begin exception -----
+12-03 15:12:28.795  2089  2363 E TestRunner: java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:117)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes$default(TestOwner.kt:109)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes(SemanticsNodeInteraction.kt:249)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.SemanticsNodeInteractionCollection.fetchSemanticsNodes$default(SemanticsNodeInteraction.kt:245)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at com.orihon.yoru.YoruDeviceSmokeTest.hasTag(YoruDeviceSmokeTest.kt:805)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId$lambda$0(YoruDeviceSmokeTest.kt:215)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at com.orihon.yoru.YoruDeviceSmokeTest$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:1009)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:506)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:213)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$testWithDisposal$1.evaluate(AndroidComposeTestRule.android.kt:430)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invokeSuspend(AndroidComposeTestRule.android.kt:454)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(Unknown Source:8)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(Unknown Source:4)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invokeSuspend(ComposeUiTest.android.kt:774)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(Unknown Source:8)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(Unknown Source:2)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:69)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invokeSuspend(ComposeUiTest.android.kt:770)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(Unknown Source:8)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(Unknown Source:4)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$1.invokeSuspend(TestBuilders.kt:317)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestDispatcher.processEvent$kotlinx_coroutines_test(TestDispatcher.kt:24)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestCoroutineScheduler.tryRunNextTaskUnless$kotlinx_coroutines_test(TestCoroutineScheduler.kt:99)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt$runTest$2$1$workRunner$1.invokeSuspend(TestBuilders.kt:326)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:94)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:70)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:48)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersJvmKt.createTestResult(TestBuildersJvm.kt:10)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:309)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(Unknown Source:1)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt.runTest-8Mi8wO0(TestBuilders.kt:167)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at kotlinx.coroutines.test.TestBuildersKt.runTest-8Mi8wO0(Unknown Source:1)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:751)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:453)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:467)
+12-03 15:12:28.795  2089  2363 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2597)
+12-03 15:12:28.795  2089  2363 E TestRunner: ----- end exception -----
+12-03 15:12:28.795  2089  2363 I TestRunner: finished: acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest)
+12-03 15:12:28.800  2089  2363 I TestRunner: started: lockAndBothApplicationsCommitTheActualSurfaceIds(com.orihon.yoru.YoruDeviceSmokeTest)
+12-03 15:12:28.928  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@cbd682d in: PRE_ON_CREATE
+12-03 15:12:28.928  2089  2089 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-03 15:12:28.961  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@cbd682d in: CREATED
+12-03 15:12:28.962  2089  2089 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@cbd682d
+12-03 15:12:28.962  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@cbd682d in: STARTED
+12-03 15:12:28.962  2089  2089 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@cbd682d
+12-03 15:12:29.002  2089  2089 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@cbd682d in: RESUMED
+12-03 15:12:29.002  2089  2089 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@cbd682d

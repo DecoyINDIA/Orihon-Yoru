@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:23:22.434774+00:00",
+  "reviewer": "catalogue_art independent bounded source review",
+  "scope": "Challenge the narrow ApplyDialog scroll patch against actual 814fe85e large-text evidence; source only, not post-fix runtime approval.",
+  "verdict": "No additional source change required by this review. The patch directly addresses the missing scroll path without altering dialog actions or target semantics. Actual reachability must still pass on device.",
+  "inputs": [
+    {
+      "path": "research/responsive-apply-dialog.patch",
+      "bytes": 704,
+      "sha256": "e9da9dc57edcac184a0014020b7343ab69982ee123eb4d0ce0908f931c1e0f9c"
+    },
+    {
+      "path": "research/YoruApp.responsive-dialog-only.kt",
+      "bytes": 44219,
+      "sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e"
+    },
+    {
+      "path": "orihon-yoru/app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "bytes": 44919,
+      "sha256": "f9048c477ac81f16a5f2037b096cfb86b501a97287547cc4f297e5d2faf939eb"
+    }
+  ],
+  "tested_base_commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+  "isolated_publication_source_diff_is_only_comment_and_scroll_modifier": true,
+  "observations": [
+    "The existing AlertDialog text body gains verticalScroll(rememberScrollState()); the explanatory text, TargetChoices and optional live-region error remain inside that same body.",
+    "Title, Confirm and Cancel remain outside the scroll body. Their actions, 48dp minima, labels, busy behavior and apply_confirm tag are unchanged.",
+    "TargetChoices and its selectable-group/radio semantics are unchanged. No fixed smaller text, orientation-specific branch or new dependency is introduced.",
+    "Existing scroll imports are already used by InformationDialog. The patch relies on AlertDialog’s constrained text slot rather than adding a second surrounding scroll container."
+  ],
+  "remaining_verification": [
+    "Run the actual 200% text/short-landscape test through Home, Lock, Both, Confirm/Cancel and subsequent Collection/Settings steps.",
+    "Check ordinary portrait fitting content and the optional error body remain reachable.",
+    "TalkBack and other assistive-technology execution are not proved by this source review."
+  ],
+  "corrected_failure_record": {
+    "path": "research/ui-device-visual-review-814fe85.json",
+    "bytes": 9767,
+    "sha256": "59aff653c21eabc78f21c5935c062f246cfa595cda733a7f95748ceba12015b2"
+  },
+  "production_mutations": false,
+  "tests_executed_by_reviewer": false
+}

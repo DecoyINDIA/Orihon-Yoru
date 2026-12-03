@@ -597,7 +597,8 @@ private fun ApplyDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.apply_title), style = MaterialTheme.typography.headlineSmall) },
         text = {
-            Column {
+            // The dialog constrains this body; destinations and errors must remain reachable.
+            Column(Modifier.verticalScroll(rememberScrollState())) {
                 Text(stringResource(if (daily) R.string.apply_daily_body else R.string.apply_manual_body))
                 Spacer(Modifier.height(20.dp))
                 TargetChoices(target, !busy) { target = it }

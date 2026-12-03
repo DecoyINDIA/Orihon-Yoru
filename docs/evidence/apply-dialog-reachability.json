@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T15:23:50.416537+00:00",
+  "status": "source_and_build_verified_corrected_device_result_pending",
+  "problem": {
+    "evidence_commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+    "device_case": "largeTextAndShortLandscapeKeepControlsReachable",
+    "configuration": {
+      "api": 36,
+      "font_scale": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411,
+      "orientation": "landscape"
+    },
+    "observed": "The actual captured Apply dialog shows its title, manual explanation and actions while all destination choices are clipped below a non-scrollable body. The device assertion reports Apply HOME is clipped and has no scrollable ancestor.",
+    "capture": "docs/evidence/ci-814fe85/screenshots/12-apply-large-type-landscape.png",
+    "capture_sha256": "34a25afae2303d3b66014ba17771b12ef314fd9181de428d249eddd564616869",
+    "baseline_result": "Six cases completed: four passed, two failed. The separate HOME case failed in test synchronization during wallpaper-triggered Activity recreation.",
+    "baseline_summary": "docs/evidence/ci-814fe85.json",
+    "restoration": "The failed layout case restored font_scale1.0, portrait and requestedOrientation-1; this does not make its layout assertions pass."
+  },
+  "change": {
+    "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+    "function": "ApplyDialog",
+    "behavior": "The existing AlertDialog text/body Column now uses verticalScroll(rememberScrollState()). The constrained body contains explanation, destination choices and optional failure feedback. Title and Confirm/Cancel remain outside it.",
+    "preserved": [
+      "WallpaperTarget state and Home/Lock/Both radio-group semantics",
+      "Busy/disabled behavior,48dp minimum controls,polite error announcement and test tags",
+      "Permanently dark surfaces,existing title/action labels and order"
+    ],
+    "isolated_patch": "docs/evidence/apply-dialog-reachability/dialog-only.patch",
+    "published_baseline_source_sha256": "565f0d1bfff7d1d93912cb95bf152f339dfa5bafdf9df2b80e6381b21db426c2",
+    "isolated_corrected_source_sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e",
+    "compiled_combined_source_sha256": "f9048c477ac81f16a5f2037b096cfb86b501a97287547cc4f297e5d2faf939eb",
+    "isolation_verification": "Patch applied cleanly to exact814fe85 YoruApp in a temporary directory and produced the isolated corrected SHA. Pending PrivacyPolicy regions were excluded from that isolated source."
+  },
+  "verification": {
+    "independent_review": "docs/evidence/apply-dialog-reachability/independent-source-review.json",
+    "actual_baseline_pixel_review": "docs/evidence/ci-814fe85/independent-visual-review.json",
+    "local_build": {
+      "exit_code": 0,
+      "elapsed_seconds": 83.403,
+      "started_at_utc": "2026-12-03T15:21:31.658911+00:00",
+      "finished_at_utc": "2026-12-03T15:22:55.191043+00:00",
+      "tasks": [
+        ":app:lintDebug",
+        ":app:assembleDebug",
+        ":app:assembleDebugAndroidTest"
+      ],
+      "source_input_count": 149,
+      "changed_inputs": []
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "issue_counts": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 1,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 15,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      }
+    },
+    "test_source_sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+    "six_case_plan_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+    "regression": "Existing real device case still requires each Home/Lock/Both control to become fully visible via a real scroll ancestor,enabled and selectable;Confirm/Cancel must remain reachable. New12b capture occurs after successful destination-selection assertions. No assertion was weakened.",
+    "jvm_tests": "Not rerun for this bounded UI/test change.",
+    "corrected_device_execution": "Pending exact published checkpoint CI. Compilation is not a device pass.",
+    "second_independent_review": "docs/evidence/apply-dialog-reachability/independent-ui-review.json"
+  },
+  "build_scope": [
+    "The local compile snapshot includes separately frozen pending cache,live-renderer and offline-policy work. Both local debug APKs are recorded for byte integrity,not represented as exact isolated publication artifacts.",
+    "The current runner plan still contains six cases. The locally compiled APK also contains the pending separate cache class; that seventh case has not been executed or added to this plan.",
+    "Debug assets are actual001provisional,013approved original and037approved recomposition; this build does not approve artwork."
+  ],
+  "remaining": [
+    "Run the exact published six-case device checkpoint and inspect the post-scroll12b dialog plus portrait captures.",
+    "Large-font Collection/Settings verification was not reached in the baseline and must complete after this fix.",
+    "TalkBack,selection/focus behavior,physical-device coverage and failed-apply large-font feedback have not been verified here.",
+    "Existing22 lint advisories remain;no dependency churn or unrelated cosmetic cleanup was performed."
+  ],
+  "evidence_files": {
+    "docs/evidence/apply-dialog-reachability/artifacts.json": {
+      "sha256": "b9606f409d7d9a6957481b5f3c0be244f180fc5d89ffe8e1ec47b17cb13773bd",
+      "bytes": 1531
+    },
+    "docs/evidence/apply-dialog-reachability/build-inputs.json": {
+      "sha256": "b7986ca2b97c943c234513e56517eb344999b1b0c9fefa0f912becbd7c4794d5",
+      "bytes": 18060
+    },
+    "docs/evidence/apply-dialog-reachability/build-result.json": {
+      "sha256": "6250cd24f671a7c5bd5a8a06827bb352af63c211f4c57ff3a5bcd9d236beb0ec",
+      "bytes": 565
+    },
+    "docs/evidence/apply-dialog-reachability/build.txt": {
+      "sha256": "f8eaefb75f7169700e4bd2444eebd677e1260a7935c5c0612d70a4740ebc885a",
+      "bytes": 6187
+    },
+    "docs/evidence/apply-dialog-reachability/dialog-only.patch": {
+      "sha256": "e9da9dc57edcac184a0014020b7343ab69982ee123eb4d0ce0908f931c1e0f9c",
+      "bytes": 704
+    },
+    "docs/evidence/apply-dialog-reachability/independent-source-review.json": {
+      "sha256": "83874ec3b0a3f21b9d44669307c80e950ea267c6d357aab5785747011d3f55ff",
+      "bytes": 1097
+    },
+    "docs/evidence/apply-dialog-reachability/independent-ui-review.json": {
+      "sha256": "08d4a2a9d9679207fffd60ab44416a044273678c7bbe798ae4426caec9aa22dc",
+      "bytes": 2565
+    },
+    "docs/evidence/apply-dialog-reachability/lint-debug.xml": {
+      "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249",
+      "bytes": 23664
+    }
+  }
+}

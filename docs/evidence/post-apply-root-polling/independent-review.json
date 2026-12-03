@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:21:09.330900+00:00",
+  "reviewer": "engineering_audit independent source and actual trace review",
+  "scope": "Narrow optional-root post-apply instrumentation synchronization correction after the real 814fe85 HOME failure; no production data or renderer changes.",
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+    "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "baseline": {
+    "commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+    "test": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+    "observed_failure": "No compose hierarchies found from hasTag in the post-apply predicate; not a startup failure.",
+    "trace": [
+      "15:12:27.551 WallpaperManager reports set completion",
+      "15:12:28.027 old MainActivity DESTROYED",
+      "15:12:28.060 replacement MainActivity RESUMED",
+      "Exception stack identifies fetchSemanticsNodes default root requirement via hasTag:805 and post-apply wait:213-215."
+    ],
+    "evidence_sha256": {
+      "research/ci/814fe85/device/instrumentation-result.json": "5e0bda85385c90acafd28851a73a9f5bdbb8e696aa628ce49aa7640f6310e584",
+      "research/ci/814fe85/device/logcat.txt": "0675f7bcc1b3121e40ebf8328d246e558cb5cbcf824bdc691d4a593ab5029a43"
+    }
+  },
+  "findings": [
+    {
+      "boundary": "Empty roots",
+      "assessment": "Optional existence polling returns false instead of throwing when roots are temporarily absent. It does not catch unrelated exceptions."
+    },
+    {
+      "boundary": "No false successful dismissal",
+      "assessment": "The positive nav_tonight anchor and absent apply_confirm are obtained from one semantics snapshot. An empty list cannot satisfy dismissal."
+    },
+    {
+      "boundary": "Wallpaper completion",
+      "assessment": "Both HOME and LOCK/BOTH waits retain manual scene state and actual changed OS-ID requirements. Later durable ownership/history/journal assertions are unchanged."
+    },
+    {
+      "boundary": "Timeout/failure behavior",
+      "assessment": "Stable root absence or a still-open apply dialog remains a bounded wait failure. The helper does not suppress a real persistence or UI completion defect."
+    },
+    {
+      "boundary": "Layout regression evidence",
+      "assessment": "The additional 12b screenshot follows all three destination reachability and selection assertions. Earlier failure capture and all viewport assertions remain."
+    },
+    {
+      "boundary": "Test scope",
+      "assessment": "Six method identities and runner-plan SHA are unchanged; separate pending cache instrumentation remains outside this device plan."
+    }
+  ],
+  "verdict": "No blocking source finding in this scoped review; compile and real corrected device run are still required.",
+  "tests_executed_by_this_review": false,
+  "limitations": [
+    "Source review does not prove that Android recreation has finished before every subsequent Compose interaction.",
+    "The actual corrected six-case device result is pending.",
+    "No additional application, accessibility or performance pass is inferred."
+  ]
+}
