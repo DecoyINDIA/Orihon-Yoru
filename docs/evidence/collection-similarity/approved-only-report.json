@@ -1,0 +1,72 @@
+{
+  "scene_count": 1,
+  "compared_pair_count": 0,
+  "neighbors_per_scene_per_view": 3,
+  "scenes": [
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "status": "approved",
+      "wallpaper": "artwork/013/wallpaper.webp",
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "decoded_rgba_sha256": "ab9f49d9cd2480b0dee32d8ebb843f460fe78e43d6ce47fd7fe8a9ce08d422e2",
+      "bytes": 253722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e4db3a4e65b0b24",
+      "lower_phash63": "4f537a4e5b1b2424",
+      "nearest_neighbors": {
+        "whole_frame": [],
+        "lower_three_quarters": []
+      }
+    }
+  ],
+  "exact_encoded_groups": [],
+  "exact_decoded_pixel_groups": [],
+  "candidate_pairs": [],
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-03T12:37:47.467086+00:00",
+  "purpose": "Read-only collection similarity review; no artistic decision is made",
+  "approval_or_rejection": "none",
+  "include_provisional": false,
+  "approved_count": 1,
+  "provisional_count": 0,
+  "excluded_provisional_scene_ids": [
+    "001",
+    "037"
+  ],
+  "input_sha256": {
+    "catalogue/catalogue.json": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "artwork/001/metadata.json": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "artwork/013/metadata.json": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+    "artwork/013/review.json": "dc169a486def425b20cd67d59e766178a07e59c14eda27fd02a1e77a8d3c901b",
+    "artwork/013/wallpaper.webp": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "artwork/037/metadata.json": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1"
+  },
+  "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+  "pillow_version": "13.0.0",
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "limitations": [
+    "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+    "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+    "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+    "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+    "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+    "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review."
+  ],
+  "contact_sheets": []
+}

@@ -422,6 +422,23 @@
       "remote_verification": "Fetched main; all50 evidence and ledger blobs matched exact local bytes, including eight original PNGs"
     },
     {
+      "id": "T025",
+      "title": "Add read-only collection similarity review with verified source bytes",
+      "status": "verified_pending_remote_commit",
+      "commit": null,
+      "evidence": [
+        "docs/evidence/collection-similarity.json"
+      ],
+      "production_tests_passed": 43,
+      "new_similarity_fixtures": 12,
+      "artwork_decisions_made": 0,
+      "scope": "Exact encoded/decoded duplicates and whole/lower-region neighbor rankings guide independent visual inspection; no artistic threshold",
+      "limitations": [
+        "Current collection sample is three images; ranking precision across366 is unmeasured",
+        "366-descriptor measurement excludes image loading and is not Android performance"
+      ]
+    },
+    {
       "id": "T026",
       "title": "Restore the exact owner-preferred origami lighthouse and correct feedback attribution",
       "status": "verified",

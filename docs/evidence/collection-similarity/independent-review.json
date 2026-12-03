@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T12:45:42.617523+00:00",
+  "reviewer": "catalogue_art independent sub-agent",
+  "scope": "Refreshed technical similarity output after exact original lighthouse013 restoration. This is not artwork approval, a quality rating or an originality certification.",
+  "inspected_files": [
+    {
+      "path": "build/reports/calibration-similarity/neighbors-001.png",
+      "sha256": "50244394fee51bf4d8f42c4ec05d6807aa1a9b56d259b708977dd8d2b177e2ed",
+      "inspection": "Actual full contact-sheet pixels inspected"
+    },
+    {
+      "path": "build/reports/calibration-similarity/similarity.json",
+      "sha256": "eefc813cfa631a7d25afd5ace7670aa92397efc3d2b6cf95bc2d662b76c1cd18",
+      "inspection": "Full report read"
+    },
+    {
+      "path": "tools/production/SIMILARITY_REVIEW.md",
+      "sha256": "cfd768aed1eb14b59a5c2dda7dd27c7082f9dfa3e591b5a6edc327b183fd9003",
+      "inspection": "Full method and limitations read"
+    }
+  ],
+  "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "report_input_hashes_rechecked_against_current_files": true,
+  "current_sample": {
+    "scenes": [
+      "001",
+      "013",
+      "037"
+    ],
+    "approved_count": 1,
+    "provisional_count": 2,
+    "pairs": 3,
+    "restored_013_wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "exact_encoded_groups": [],
+    "exact_decoded_pixel_groups": []
+  },
+  "observations": [
+    "The panel contains the restored red/ivory tower with warm leftward beam and foreground mangrove roots, not the later channel-based alternate. Its approved label and the provisional labels for001/037 match this report’s selected metadata.",
+    "All three pairs show complete portrait frames at one consistent scale without painted overlays, stretching, or subject cropping. Labels and the human-decision warning are legible.",
+    "The paired full frames are useful for comparing silhouette, quiet sky proportion, light placement and major compositional gestures. They show visually different subjects and arrangements; this review found no composition duplication in the displayed sample.",
+    "Restored013 is001’s nearest candidate in both views (28/63 whole and28/63 lower).037 ranks001 first in the whole view but013 first in the lower view. Showing both distances/rankings makes this ambiguity inspectable rather than turning it into an automatic decision.",
+    "The dark upper fields and related light/paper palettes can still produce neighbors between independent scenes. Removing a fixed upper quarter reduces one influence but does not locate the subject or eliminate dark-background false positives.",
+    "The180-pixel-wide complete frames support composition triage, not detailed fold/material reuse analysis. The displayed distances and color differences do not establish plagiarism, originality or artistic excellence."
+  ],
+  "limitations": [
+    "Only three actual images and all three possible pairs are represented. This does not validate ranking precision across a completed366-image collection.",
+    "The earlier synthetic descriptor timing check and automated fixtures are separate engineering evidence, not a review of366 actual artworks.",
+    "No new artwork acceptance, rejection, owner endorsement or numerical art score follows from this tool-output review."
+  ],
+  "finding": "No required change to this refreshed technical output. It remains a useful human-review shortlist with clearly stated limitations.",
+  "historical_review": {
+    "path": "research/similarity-independent-review.json",
+    "sha256": "f9804278a2114906ce649f8da34606337db147b4716b9bfd44793deb894b4b2a",
+    "preserved_unchanged": true,
+    "scope": "Earlier sample used the independently accepted recalibrated013 alternate; retained as historical output review."
+  },
+  "mutations": "Only this new research review record was written. No production assets, approval status, tool implementation or tests changed."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "reviewer": "catalogue_art",
+  "reviewed_at": "2026-12-03",
+  "scope": "Independent review of actual three-image calibration contact sheet, report and method documentation; not an implementation audit or synthetic-scale benchmark.",
+  "inputs": {
+    "tools/production/review_similarity.py": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+    "tools/production/SIMILARITY_REVIEW.md": "cfd768aed1eb14b59a5c2dda7dd27c7082f9dfa3e591b5a6edc327b183fd9003",
+    "build/reports/calibration-similarity/similarity.json": "9f300c84f3b72d3f67c9fbc328708cf323e1832288cf949a22e37147b29f98d8",
+    "build/reports/calibration-similarity/neighbors-001.png": "258cb4284d15f899b22ae0bcaa063ff716416b90dd1f662b9720c6ebc638115d"
+  },
+  "actual_panel_pixels_inspected": true,
+  "sample": {
+    "approved_scene_ids": [
+      "013"
+    ],
+    "explicit_provisional_scene_ids": [
+      "001",
+      "037"
+    ],
+    "compared_pairs": 3
+  },
+  "verdict": "useful_for_human_review_no_required_change",
+  "observations": [
+    "Every comparison retains complete portrait frames at uniform scale. No subject cropping, stretch or measurement overlay changes the artwork.",
+    "Scene ID, title and approved/provisional status are legible; the heading and subtitle explicitly require human judgment and say that neighbors are not proof of duplication.",
+    "Whole/lower Hamming distances and RGB-grid context are separate. No quality score, approval threshold or automatically rejected pair is displayed.",
+    "001–013 and013–037 have the same whole-frame distance24 despite distinct subjects. Lower-region distances26 and30 add useful context; those relationships concern coarse light/dark arrangement rather than establishing duplicate content.",
+    "The complete frames make the train loop, selectively revealed beacon and displayed flotilla visibly different. No duplication is established by these three panels."
+  ],
+  "limitations": [
+    "Removing the upper25% does not remove every quiet dark area; scenes013 and037 extend quiet space farther into the frame.",
+    "The actual sheet renders each artwork at180 pixels wide. This is sufficient for composition triage, not judgments about fine folds, material reuse, or subtle generated defects.",
+    "A three-image sample cannot establish ranking precision or useful-neighbor recall in a366-image collection.",
+    "The synthetic366-descriptor timing result was not inspected or independently measured in this review and must remain separate from actual artwork evidence.",
+    "Exact-match and nearest-neighbor findings do not replace inspection of the full processed wallpapers or production integrity validation."
+  ],
+  "changes_requested": [],
+  "artistic_approval_issued": false,
+  "files_modified_by_review": []
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T12:46:15.005915+00:00",
+  "task": "Read-only collection similarity review tool",
+  "source_sha256": {
+    "tools/production/review_similarity.py": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+    "tools/production/test_similarity.py": "559734ff905d8fb5b6dc846d64203285dc19932f5acb9138ff038629396ad1d0",
+    "tools/production/SIMILARITY_REVIEW.md": "cfd768aed1eb14b59a5c2dda7dd27c7082f9dfa3e591b5a6edc327b183fd9003"
+  },
+  "base_repository_head_at_recording": "4db6455850c5e170207b4232cd4b41a51139784d",
+  "approval_or_rejection_made_by_tool": "none",
+  "implemented": [
+    "Actual encoded SHA256 and dimension-bound decoded RGBA SHA256 groups.",
+    "Separate 63-bit whole-frame/lower-region DCT neighbor rankings with RGB-grid context; no quality score or decision threshold.",
+    "Approved-only default; explicitly labelled provisional inclusion for calibration.",
+    "Actual selected WebP byte/hash/review/dimension checks and source-snapshot recheck before report publication.",
+    "Complete-frame contact sheets with uniform downscaling, no enlargement and labels outside artwork.",
+    "Output restricted to build/reports subdirectories; source and output symlink protections."
+  ],
+  "tests": {
+    "command": "python3 -m unittest discover -s tools/production -p 'test_*.py' -v",
+    "total": 43,
+    "passed": 43,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 5.014,
+    "new_similarity_fixtures": 12,
+    "existing_production_gate_tests": 31,
+    "fixture_scope": "Synthetic images only, covering identical files/pixels, reencoding/resizing, different arrangements with shared dark fields, selection policy, integrity and read-only boundaries."
+  },
+  "actual_collection_runs": {
+    "approved_only": {
+      "scene_ids": [
+        "013"
+      ],
+      "pairs": 0,
+      "provisional_count": 0
+    },
+    "explicit_calibration": {
+      "scene_ids": [
+        "001",
+        "013",
+        "037"
+      ],
+      "approved_count": 1,
+      "provisional_count": 2,
+      "pairs": 3,
+      "exact_encoded_groups": [],
+      "exact_decoded_pixel_groups": []
+    },
+    "input_hashes_still_match_at_evidence_assembly": true,
+    "contact_sheet": {
+      "generated_path": "build/reports/calibration-similarity/neighbors-001.png",
+      "sha256": "50244394fee51bf4d8f42c4ec05d6807aa1a9b56d259b708977dd8d2b177e2ed",
+      "actually_inspected_by": [
+        "engineering_audit",
+        "catalogue_art"
+      ],
+      "classification": "Technical comparison, not application screenshot or approved artwork; reproducible from the bound input bytes."
+    },
+    "current_pair_observations": [
+      {
+        "scenes": [
+          "001",
+          "013"
+        ],
+        "whole_hamming": 28,
+        "lower_hamming": 28,
+        "interpretation": "Nearest in this tiny sample; clearly different train/valley and lighthouse/mangrove arrangements. This establishes no duplicate."
+      },
+      {
+        "scenes": [
+          "013",
+          "037"
+        ],
+        "whole_hamming": 38,
+        "lower_hamming": 32,
+        "interpretation": "Whole and lower rankings diverge; quiet darkness and bright focal masses can affect a fixed regional descriptor."
+      }
+    ]
+  },
+  "independent_review": {
+    "record": "docs/evidence/collection-similarity/independent-review.json",
+    "reviewer": "catalogue_art",
+    "finding": "No required change after inspecting the restored013 panel and checking its current input hashes. Complete frames and separate rankings support composition triage; no art approval or duplication verdict."
+  },
+  "scale_measurement": {
+    "measured_at_utc": "2026-12-03T12:17:20.587656+00:00",
+    "scope": "Pair-ranking benchmark only: 366 in-memory descriptors from two synthetic arrangements, not 366 produced artworks; excludes full-collection decoding and contact-sheet I/O.",
+    "records": 366,
+    "pair_count": 66795,
+    "elapsed_seconds": 6.477347957000347,
+    "process_max_rss_kib": 49372,
+    "candidate_pair_count": 1086,
+    "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f"
+  },
+  "limitations": [
+    "The three-image sample cannot establish ranking precision across 366 varied artworks.",
+    "Quiet space may extend below the removed upper 25%, so dark-background false neighbors remain possible.",
+    "The 180px-wide sheet is too small to judge material or fold reuse; full-image review is required.",
+    "The synthetic 366-record benchmark measures pair ranking only, excluding full-collection decoding and contact-sheet I/O; it is not Android performance.",
+    "This task changes no artwork, metadata, app/core code, collection approval or production-release gate."
+  ],
+  "evidence_files": [
+    {
+      "file": "docs/evidence/collection-similarity/approved-only-report.json",
+      "sha256": "817a26b0270fdfbb3074cd37bfd235b62b70a077bbc4ae3e89fc5fe508d4f08c",
+      "bytes": 3318
+    },
+    {
+      "file": "docs/evidence/collection-similarity/calibration-report.json",
+      "sha256": "eefc813cfa631a7d25afd5ace7670aa92397efc3d2b6cf95bc2d662b76c1cd18",
+      "bytes": 8430
+    },
+    {
+      "file": "docs/evidence/collection-similarity/historical-recomposed-approved-only-report.json",
+      "sha256": "a40041774f1df9f2c7143c8fb7fe13404b5fdb4e0f91d2421e07d7540aeb9fd8",
+      "bytes": 3317
+    },
+    {
+      "file": "docs/evidence/collection-similarity/historical-recomposed-calibration-report.json",
+      "sha256": "9f300c84f3b72d3f67c9fbc328708cf323e1832288cf949a22e37147b29f98d8",
+      "bytes": 8434
+    },
+    {
+      "file": "docs/evidence/collection-similarity/historical-recomposed-independent-review.json",
+      "sha256": "f9804278a2114906ce649f8da34606337db147b4716b9bfd44793deb894b4b2a",
+      "bytes": 2804
+    },
+    {
+      "file": "docs/evidence/collection-similarity/independent-review.json",
+      "sha256": "cf27053cf147adcd99c6f8401aa18f299767202f94a725d5b6eab2353437546d",
+      "bytes": 4646
+    },
+    {
+      "file": "docs/evidence/collection-similarity/pair-ranking-benchmark.json",
+      "sha256": "134327045389a9147df1072057033a48eb40394ce9677513a8a8df7363bfaf74",
+      "bytes": 481
+    },
+    {
+      "file": "docs/evidence/collection-similarity/production-tests.txt",
+      "sha256": "aafd7fd53f7cbee7be6db9d5ff7be59594ff1287688b22bcdf8a0d08349af2e8",
+      "bytes": 6762
+    }
+  ],
+  "sample_revision": {
+    "reason": "Owner directive restored the preferred original013; current reports were regenerated against its exact current WebP, metadata and review.",
+    "restored_scene_id": "013",
+    "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "metadata_sha256": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+    "review_sha256": "dc169a486def425b20cd67d59e766178a07e59c14eda27fd02a1e77a8d3c901b",
+    "source_and_tests_changed": false,
+    "fixture_results_reused": "The same 43 passing fixtures bind unchanged source/tests. Only actual selected-input reports and their pixel review were refreshed.",
+    "historical_records": "The three historical-recomposed-* files preserve the earlier report/review of WebP108b632c. Their creative selection is superseded; they are not current output."
+  }
+}

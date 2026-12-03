@@ -1,0 +1,252 @@
+{
+  "scene_count": 3,
+  "compared_pair_count": 3,
+  "neighbors_per_scene_per_view": 3,
+  "scenes": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "status": "provisional",
+      "wallpaper": "artwork/001/wallpaper.webp",
+      "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "decoded_rgba_sha256": "f7af3d1831082f9bd44c0e164f9721cef35a4acc7906d6ed4921f559049b34cb",
+      "bytes": 318422,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "43f8378540fa7e05",
+      "lower_phash63": "366447d87a3e2e05",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 25.5443
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 25.5443
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "status": "approved",
+      "wallpaper": "artwork/013/wallpaper.webp",
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "decoded_rgba_sha256": "ab9f49d9cd2480b0dee32d8ebb843f460fe78e43d6ce47fd7fe8a9ce08d422e2",
+      "bytes": 253722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e4db3a4e65b0b24",
+      "lower_phash63": "4f537a4e5b1b2424",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 38,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 29.276
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 38,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 29.276
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "status": "provisional",
+      "wallpaper": "artwork/037/wallpaper.webp",
+      "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+      "decoded_rgba_sha256": "74e6e82fef38f5023a7f91dda6b78292ab12ee57bbe24aa5ac7523c1ccf3b4ec",
+      "bytes": 232306,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7a118cfa11ce3e51",
+      "lower_phash63": "5985ee7301ce3271",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 32,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 25.5443
+          },
+          {
+            "scene_id": "013",
+            "rank": 2,
+            "full_hamming": 38,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 29.276
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 38,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 29.276
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 25.5443
+          }
+        ]
+      }
+    }
+  ],
+  "exact_encoded_groups": [],
+  "exact_decoded_pixel_groups": [],
+  "candidate_pairs": [
+    {
+      "a": "001",
+      "b": "013",
+      "full_hamming": 28,
+      "lower_hamming": 28,
+      "lower_rgb_grid_mae": 19.1745,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:1",
+        "001:lower_three_quarters:1",
+        "013:whole_frame:1",
+        "013:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "013",
+      "b": "037",
+      "full_hamming": 38,
+      "lower_hamming": 32,
+      "lower_rgb_grid_mae": 29.276,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "013:whole_frame:2",
+        "013:lower_three_quarters:2",
+        "037:whole_frame:2",
+        "037:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "001",
+      "b": "037",
+      "full_hamming": 32,
+      "lower_hamming": 36,
+      "lower_rgb_grid_mae": 25.5443,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:2",
+        "001:lower_three_quarters:2",
+        "037:whole_frame:1",
+        "037:lower_three_quarters:2"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-03T12:37:48.299594+00:00",
+  "purpose": "Read-only collection similarity review; no artistic decision is made",
+  "approval_or_rejection": "none",
+  "include_provisional": true,
+  "approved_count": 1,
+  "provisional_count": 2,
+  "excluded_provisional_scene_ids": [],
+  "input_sha256": {
+    "catalogue/catalogue.json": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "artwork/001/metadata.json": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "artwork/001/review.json": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd",
+    "artwork/001/wallpaper.webp": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+    "artwork/013/metadata.json": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+    "artwork/013/review.json": "dc169a486def425b20cd67d59e766178a07e59c14eda27fd02a1e77a8d3c901b",
+    "artwork/013/wallpaper.webp": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "artwork/037/metadata.json": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1",
+    "artwork/037/review.json": "022b9e52568fdb2aa62f45599e348e331536c6f59b10bc26e37f7eeb8c5951f9",
+    "artwork/037/wallpaper.webp": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+  },
+  "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+  "pillow_version": "13.0.0",
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "limitations": [
+    "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+    "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+    "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+    "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+    "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+    "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review."
+  ],
+  "contact_sheets": [
+    {
+      "file": "neighbors-001.png",
+      "sha256": "50244394fee51bf4d8f42c4ec05d6807aa1a9b56d259b708977dd8d2b177e2ed"
+    }
+  ]
+}
