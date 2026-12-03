@@ -74,7 +74,7 @@ jobs:
         run: >-
           ./gradlew :core:test :app:testDebugUnitTest :app:lintDebug
           :app:assembleDebug :app:bundleDebug :app:assembleDebugAndroidTest
-          --stacktrace --no-daemon --max-workers=2
+          --stacktrace --info --refresh-dependencies --no-daemon --max-workers=2
       - name: Upload verification reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -165,7 +165,7 @@ jobs:
           ./gradlew :app:connectedDebugAndroidTest \
             -Pandroid.testInstrumentationRunnerArguments.yoruIsolatedDevice=true \
             -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true \
-            --stacktrace --no-daemon --max-workers=2
+            --stacktrace --info --refresh-dependencies --no-daemon --max-workers=2
           SCRIPT
       - name: Run actual Android tests in a light-system emulator
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0

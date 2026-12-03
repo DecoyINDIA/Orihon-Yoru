@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Observe and refresh dependency resolution after repeated Kotlin plugin marker failures.",
+  "changes": [
+    "Add --info and --refresh-dependencies to both existing Gradle build/device invocations.",
+    "Keep Gradle, AGP, Kotlin, dependency, SDK and action versions unchanged."
+  ],
+  "workflow_before_sha256": "77a4e2c0b3f10509f4c9d42ba84420bb18609a3cf6fbd4f081fffbdf1c057f79",
+  "workflow_after_sha256": "73e36c045ca87e8edafef64d19c27c87b52863afd0c2f91d90e0c9323da4080a",
+  "observed": [
+    "Baseline 639f42a attempt 2 succeeded with the same plugin/dependency versions after attempt 1 failed at Kotlin 2.4.21 marker resolution.",
+    "The successful baseline retry hit the immutable primary Gradle home cache key and reported that it would not save that cache.",
+    "0b37007 restored the baseline 639f42a cache, then failed before compilation at the same plugin marker and saved a new cache.",
+    "7537b0c restored the failed 0b37007 cache, then failed before compilation at the same marker and saved another cache.",
+    "Both later failures occurred after 7 seconds of Gradle execution; their device jobs were skipped.",
+    "Direct public Plugin Portal and Maven Central marker POM requests, plus the Maven Central implementation POM, returned HTTP 200 from this workspace. Exact URLs, hashes and server dates are preserved."
+  ],
+  "hypothesis": "A missing-module resolution entry or incomplete state retained from an earlier failed run may be propagating through the restored Gradle home. This is an inference, not a demonstrated root cause.",
+  "not_established": [
+    "The existing --stacktrace logs do not show the decisive HTTP requests/responses or cache lookup that prevented plugin resolution.",
+    "A successful workspace HTTP probe does not prove identical connectivity from a hosted GitHub runner.",
+    "No evidence establishes an incompatible or nonexistent Kotlin version; the same pins have built locally and in baseline CI."
+  ],
+  "diagnostic_rationale": "Gradle documents that its metadata cache records missing modules by repository. --refresh-dependencies performs fresh resolution while reusing valid downloaded bytes. --info records resolution details without enabling debug-level logging.",
+  "primary_sources": [
+    "https://docs.gradle.org/current/userguide/dependency_caching.html",
+    "https://github.com/gradle/actions/blob/main/docs/setup-gradle.md"
+  ],
+  "runs": [
+    {
+      "commit": "639f42a7791b0608f96b2fe210cb3b78fcb421a1",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423464",
+      "device_result": "failed independent favorite-selector test; separate reliability fix exists",
+      "build_attempt_2": "success"
+    },
+    {
+      "commit": "0b37007be929e3ea6d94d9dc3d14e2efc6e4ef7f",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47097006489",
+      "build": "failure before compilation",
+      "device": "skipped"
+    },
+    {
+      "commit": "7537b0cda5e997c624187a1d2f0a3b125c41c57c",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47097221966",
+      "build": "failure before compilation",
+      "device": "skipped"
+    }
+  ],
+  "log_evidence": {
+    "baseline_639f42a_retry": {
+      "full_log_sha256": "23529361773629f8f08eff7765b8e8f8754aaf8c7023a19666f93a1c812f4366",
+      "excerpt": "ci-resolution-diagnostic/baseline_639f42a_retry.log"
+    },
+    "reliability_0b37007": {
+      "full_log_sha256": "e1e53f7378a606e8a38837bd34a0ae408989de89b00099a5715786b9c2813bf8",
+      "excerpt": "ci-resolution-diagnostic/reliability_0b37007.log"
+    },
+    "permission_7537b0c": {
+      "full_log_sha256": "faf34e6a1707fbc66a30bd4da582bf684ef04478e174f6d813ec66124349f2c9",
+      "excerpt": "ci-resolution-diagnostic/permission_7537b0c.log"
+    }
+  },
+  "static_validation": {
+    "actionlint_version": "1.7.12",
+    "actionlint_exit_code": 0,
+    "shellcheck_run": false,
+    "bash_n_steps": 11,
+    "bash_n_failures": 0
+  },
+  "execution_status": "Not yet published or run with these diagnostic flags.",
+  "next_action": "Run the latest committed UI/content-gate revision with these flags, inspect actual resolution logs and all 4 device-test results, then decide whether the diagnostic refresh is still needed. This change does not add automatic retries or suppress any failure.",
+  "evidence_sha256": {
+    "baseline_639f42a_retry.log": "57f92b496a4e78d741d2a65c94ddb134a79fe0096c21f5ff32cbdd4c174047ea",
+    "permission_7537b0c.log": "60e1092aead87f7c17ac8713a51952e36e68b9f87307bef94d0223f0b22e049c",
+    "reliability_0b37007.log": "eb1229eb22e9a061cc5f247d8f4d97c39acc18f9e5f17c5621d327c7f5a2ed85",
+    "upstream-probe.json": "5d53ddda582c0c2369ff3e8cee12269b52cd378e32a5c6a5711539df00bd0067"
+  }
+}

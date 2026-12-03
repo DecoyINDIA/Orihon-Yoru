@@ -1,0 +1,5 @@
+2026-12-03T11:34:49.2118985Z Cache hit for restore-key: gradle-home-v2|Linux-X64|build[e0559a73a41ae6edcca12f859d8c0458]-0b37007be929e3ea6d94d9dc3d14e2efc6e4ef7f
+2026-12-03T11:35:04.5456984Z Plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.4.21', apply: false] was not found in any of the following sources:
+2026-12-03T11:35:04.5467754Z org.gradle.api.plugins.UnknownPluginException: Plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.4.21', apply: false] was not found in any of the following sources:
+2026-12-03T11:35:04.5647254Z BUILD FAILED in 7s
+2026-12-03T11:35:06.6413165Z Saved cache entry with key gradle-home-v2|Linux-X64|build[e0559a73a41ae6edcca12f859d8c0458]-7537b0cda5e997c624187a1d2f0a3b125c41c57c from /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 223ms

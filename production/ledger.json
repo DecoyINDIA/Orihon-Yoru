@@ -277,7 +277,7 @@
       "id": "T019",
       "title": "Reopen artistic calibration and exclude provisional studies from production packaging",
       "status": "verified",
-      "commit": "self",
+      "commit": "8cbb3afe7a91cbe33d593438879ed589d6ad6efd",
       "evidence": [
         "docs/evidence/artistic-recalibration.json",
         "docs/evidence/provisional-content-gate.json",
@@ -287,7 +287,18 @@
       "approved_count": 0,
       "provisional_count": 3,
       "release_gate": "Expected failure confirmed through actual Gradle release task; no release assets created",
-      "debug_gate": "Exactly001/013/037 packaged as explicit development studies"
+      "debug_gate": "Exactly001/013/037 packaged as explicit development studies",
+      "remote_verification": "Fetched main; all29 actual blobs matched including the reopened reviews and approval statuses"
+    },
+    {
+      "id": "T020",
+      "title": "Diagnose repeated hosted plugin resolution failures with refreshed metadata",
+      "status": "static_validation_passed_execution_pending",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/ci-resolution-diagnostic.json"
+      ],
+      "verification": "actionlint passes and11 shell syntax checks pass; versions unchanged; cached absence remains a hypothesis"
     }
   ],
   "blockers": [
