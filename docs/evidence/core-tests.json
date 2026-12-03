@@ -1,0 +1,40 @@
+{
+  "executed_on": "2026-12-03",
+  "command": ":core:test",
+  "java": "Temurin21.0.13.1+2",
+  "gradle": "9.6.0",
+  "total_tests": 42,
+  "simulated_civil_dates": 12785,
+  "suites": [
+    {
+      "name": "com.orihon.yoru.core.ImagePlacementTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.046"
+    },
+    {
+      "name": "com.orihon.yoru.core.RotationTest",
+      "tests": "29",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.785"
+    },
+    {
+      "name": "com.orihon.yoru.core.ScheduleTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.017"
+    }
+  ],
+  "source_sha256": {
+    "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt": "614406c5c91efc9c1cc0ce1023029a1a4d2eee651c08aa93728c5efdfaf2165e",
+    "core/src/main/kotlin/com/orihon/yoru/core/Schedule.kt": "29a1e51bc00aad6f12d01dbc56f947eb60601e854c0108d782a01c1082d7cd10",
+    "core/src/test/kotlin/com/orihon/yoru/core/ImagePlacementTest.kt": "ffeec77aee1becfc9d7c0c4285fe6029e477630d8baab49212a14437dfcefb79",
+    "core/src/test/kotlin/com/orihon/yoru/core/RotationTest.kt": "ffbe3e34a5de4c2a7c7b48d72463632cfbae042450aa48853a6647c4cbeafe34",
+    "core/src/test/kotlin/com/orihon/yoru/core/ScheduleTest.kt": "bad3281c8b81f6fba7fa5eaa5bdfa3115a1464e4f0d1f510d3479afe66ceb1c8"
+  },
+  "scope": "Pure JVM rotation, calendar scheduling and crop geometry; not Android device evidence"
+}
