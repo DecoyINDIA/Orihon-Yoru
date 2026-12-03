@@ -1,0 +1,48 @@
+font/fraunces.ttf
+https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf
+SHA-256 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb
+
+font/fraunces_italic.ttf
+https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces-Italic%5BSOFT,WONK,opsz,wght%5D.ttf
+SHA-256 b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01
+
+font/instrument_sans.ttf
+https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf
+SHA-256 b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1
+
+raw/fraunces_ofl.txt
+https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/OFL.txt
+SHA-256 bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b
+
+raw/instrument_sans_ofl.txt
+https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt
+SHA-256 9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966
+
+Generated static font instances
+Generator: tools/platform/build_static_fonts.py (fontTools 4.61.1)
+These instances remain licensed under the bundled SIL Open Font License 1.1.
+Creation/modification timestamps are inherited from the verified sources.
+
+font/fraunces_light.ttf
+Source: font/fraunces.ttf
+Source SHA-256 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb
+Axes: {"SOFT": 0, "WONK": 1, "opsz": 144, "wght": 300}
+SHA-256 2b72d0fb713f6f6a2fe3864c0d0cf4ad21e0a5f084f62c570b9b6ad31a76c82a
+
+font/fraunces_soft.ttf
+Source: font/fraunces.ttf
+Source SHA-256 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb
+Axes: {"SOFT": 100, "WONK": 1, "opsz": 144, "wght": 300}
+SHA-256 9609dc76092271da6c649dc8e6c4b593389d42f929e0e148ecc5de08ce25ee96
+
+font/fraunces_light_italic.ttf
+Source: font/fraunces_italic.ttf
+Source SHA-256 b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01
+Axes: {"SOFT": 0, "WONK": 1, "opsz": 144, "wght": 300}
+SHA-256 367c78ba89cb25a9f447a36a9f106115e28fd8e96daf55b50a15fb0143990f65
+
+font/instrument_medium.ttf
+Source: font/instrument_sans.ttf
+Source SHA-256 b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1
+Axes: {"wdth": 100, "wght": 500}
+SHA-256 aff6ebdd95ce7bf949b4306b7e851d5629dd377703ba6973ea0f3cc7f8c9d1b7
