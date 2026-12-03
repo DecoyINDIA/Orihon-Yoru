@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "prior_master_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+  "prior_asset_commit": "55d1433e9c6fff9e78f7860b7b9de7e91a3fb7c6",
+  "prior_disposition": "Superseded provisional artwork after independent hierarchy/lighting review; not an owner rejection of this candidate",
+  "new_master_sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+  "new_disposition": "Independently approved exact processed revision",
+  "owner_feedback_correction": "The owner 5/10 criticism applied to037/061, not001 or013. Original013 remains owner-preferred. This001 revision follows our comparative review; it is not described as owner-approved.",
+  "historical_record_notice": "The original archived review is byte-preserved and contains a stale013/037 owner-score attribution. The corrected owner directive identifies037/061; do not treat the archived error as current fact.",
+  "retention": "Historical binaries remain in their existing Git commits; only the newly approved master is stored at the current asset path. Reproducible crop panels are represented by processing geometry, exact hashes and actual review records.",
+  "review_records": {
+    "001-comparative-audit.json": "41e23447473fc3346b2c04f887a99598d32b93f2a8c91ae3cf595ee17ca5bb3d",
+    "001-comparative-audit.md": "164503f29b3f6154f7f279c2eac8a03bac10c98b4f3ff22af3e6a6bf61b265f1",
+    "001-lighting-hierarchy-revision-generation.json": "f953970d929bd9db7c1cd02c0ab7d51fa313d17246c781c04833bb98078a6d46",
+    "001-lighting-independent-challenge.json": "876132ab1f0e01f97b77a39ba58fce3f11c04700c6327dcde9ea577c123f8b12",
+    "before-lighting-revision-metadata.json": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "before-lighting-revision-review.json": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "reviewer": "engineering_audit",
+  "independent_of_creation": true,
+  "recorded_on": "2026-12-03",
+  "candidate": {
+    "path": "generated_images/exec-9b62ba66-232d-4f7f-8ae6-7bfd52ad41a0.png",
+    "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+    "bytes": 1862935
+  },
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "decision": "advance_to_exact_processed_asset_review",
+  "publication_approved": false,
+  "numeric_score": null,
+  "conclusion": "The revision materially improves the nocturnal hierarchy and is strong enough to advance to final WebP/thumbnail review. The headlamp, front of the locomotive and immediately approaching bend form one clear subject. This is a native-candidate assessment, not approval of unexamined processed bytes.",
+  "inspected_inputs": [
+    {
+      "path": "orihon-yoru/artwork/001/master.png",
+      "sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+      "bytes": 2212774
+    },
+    {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606
+    },
+    {
+      "path": "orihon-yoru/artwork/037/master.png",
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "bytes": 1417626
+    },
+    {
+      "path": "orihon-yoru/artwork/061/master.png",
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "bytes": 2276864
+    }
+  ],
+  "inspection": [
+    "Actual full native candidate and current001 master.",
+    "Actual approved013,037 and061 masters for collection comparison.",
+    "240-pixel-wide proportional candidate preview.",
+    "Actual technical9:16,9:20 and9:22 candidate-versus-centre crop panels using current core placement geometry; no upscale."
+  ],
+  "strengths": [
+    "The strongest light belongs to the headlamp and the next part of the track. It now directs the eye through a bend instead of competing with an equally lit house, monument and bright steam ribbon.",
+    "Cold dark-blue locomotive planes remain separated from the hillside; the golden rail and folded terrace edges form a legible warm-light pool rather than an unrelated decorative glow.",
+    "The steam has become a subordinate folded translucent strip. Mountains retain enough cold separation to establish distance without occupying the quiet upper quarter.",
+    "The locomotive remains an intentional paper construction: faceted front, folded roof, two visible near-side coupled drivers and a connecting rod. The actual visible count is two; this review does not certify every historical mechanical dimension.",
+    "The looping railway, garden/obelisk and mountainous setting retain the catalogue\u2019s Batasia scene cues. The full locomotive and visible coaches remain complete in the inspected native and technical viewport frames.",
+    "Compared with the existing collection, this adds a moving landscape and a continuous illuminated route while sharing013\u2019s folded construction,037\u2019s selective warm-light hierarchy and061\u2019s use of darkness to expose edges."
+  ],
+  "remaining_reservations": [
+    "The terraced paper forms still repeat several similar diagonal folds. Selective light makes them subordinate enough to accept for processing, but the underlying arrangement remains more regular than a natural hillside.",
+    "The headlamp pool is stylized and conspicuous. It is directionally motivated and integrated with the rails/fold faces in the inspected image; it is not a measured photometric simulation.",
+    "The9:22 frame at candidatefocal(.55,.50) sacrifices part of the outer left loop and peripheral garden fencing. The locomotive/coaches, monument shaft and primary narrative remain intact; side margins are still limited.",
+    "Native841-pixel width is unchanged. No native1080/4K detail, physical-OLED quality, launcher-specific crop or manufacturer behavior has been established."
+  ],
+  "framing": {
+    "candidate_focal_point": [
+      0.55,
+      0.5
+    ],
+    "native_clock_quiet": true,
+    "all_three_technical_upper_quarters_quiet": true,
+    "primary_train_complete_in_all_inspected_crops": true,
+    "preference": ".55 horizontal focus gives the right-side coaches more room in9:22 than centre framing; .50 vertical focus preserves useful quiet sky in9:16.",
+    "technical_geometry_report": {
+      "path": "research/reviews/001-independent-candidate/framing.json",
+      "sha256": "cb05677af73345524479e98a40ca5e66830a5c845026a965465397cbe04a9746",
+      "bytes": 5125
+    }
+  },
+  "preview_files": [
+    {
+      "path": "research/reviews/001-independent-candidate/candidate-small.png",
+      "sha256": "b30ea99e76eecababd934f3f25aec4ca2a4297fa80cfab9d9de50edfd8cedf9c",
+      "bytes": 144618
+    },
+    {
+      "path": "research/reviews/001-independent-candidate/crop-9x16.png",
+      "sha256": "cc555581048b3a7e668801677bf945fac73ac84072071f712b60b24b996076c2",
+      "bytes": 342914
+    },
+    {
+      "path": "research/reviews/001-independent-candidate/crop-9x20.png",
+      "sha256": "cb5dc1463701190fee931ff45dbba1f68f679106b602a9bf996fe7e31e14afef",
+      "bytes": 410218
+    },
+    {
+      "path": "research/reviews/001-independent-candidate/crop-9x22.png",
+      "sha256": "b03108c2bca9d30587f9b3403cb5ac94c6339db50d774e0760862777df9915bf",
+      "bytes": 819460
+    }
+  ],
+  "required_next_gate": [
+    "Create actual application-ready wallpaper and thumbnail without stretching or invented high-resolution claims.",
+    "Inspect those exact decoded bytes and all three device-aspect crop panels independently before integration.",
+    "Preserve this reviewed native master and bind processing metadata to its exact hash."
+  ],
+  "production_mutation": false,
+  "approval_count_change": 0
+}

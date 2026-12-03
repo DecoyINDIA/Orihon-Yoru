@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "packager_commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "packager_sha256": "f8fdab07714733dc9116a6606789ea00b40dd7eda9cfc41628760e4953089597",
+  "scope": "Executed exact currently published packager in isolated copied-art tree; pending privacy changes are excluded. Not an Android build or device-display check.",
+  "result": {
+    "content_mode": "approved_only",
+    "packaged_count": 4,
+    "approved_count": 4,
+    "provisional_count": 0,
+    "catalogue_scenes": 366
+  },
+  "entry": {
+    "title": "Batasia Steam Loop",
+    "category": "Night Trains & Mountain Viaducts",
+    "subject": "Narrow-gauge steam locomotive curving across a spiral hill embankment",
+    "setting": "Real \u2014 Darjeeling Himalayan Railway, West Bengal, India",
+    "leap_day_only": false,
+    "id": 1,
+    "category_id": 1,
+    "wallpaper": "wallpapers/001.webp",
+    "thumbnail": "thumbnails/001.webp",
+    "focal_x": 0.55,
+    "focal_y": 0.5,
+    "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+    "artwork_status": "approved"
+  },
+  "actual_packaged_files": {
+    "wallpapers/001.webp": {
+      "bytes": 157306,
+      "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034"
+    },
+    "thumbnails/001.webp": {
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    }
+  },
+  "masters_excluded": true,
+  "available_scene_count": 4
+}

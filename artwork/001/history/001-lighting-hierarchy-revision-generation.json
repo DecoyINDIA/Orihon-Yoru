@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "title": "Batasia Steam Loop",
+  "recorded_at_utc": "2026-12-03T16:00:27.030741+00:00",
+  "status": "candidate_only_pending_independent_review",
+  "approved_for_collection_integration": false,
+  "creator": "/root/catalogue_art",
+  "prior_involvement": "Authored this specific prompt and made the one imagegen edit recorded here; also previously reviewed and processed the original origami-first 001. This record is a creator inspection, not an independent approval.",
+  "authorization": "Root explicitly authorized one revised full portrait using the existing master as edit target. No additional generation was performed.",
+  "tool": {
+    "name": "built-in image_gen.imagegen",
+    "mode": "edit",
+    "referenced_image_paths": [
+      "/workspace/scratch/96fada439f82/orihon-yoru/artwork/001/master.png"
+    ],
+    "transparent_background": false,
+    "num_last_images_to_include": "omitted"
+  },
+  "edit_target": {
+    "path": "orihon-yoru/artwork/001/master.png",
+    "bytes": 2212774,
+    "sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "prompt_file": {
+    "path": "research/reviews/001-lighting-hierarchy-revision-prompt.txt",
+    "bytes": 2955,
+    "sha256": "0aa8d3d4263a328a563bb6e14feedb7757a02dfc10a63d56f1cfb1ded326d60f"
+  },
+  "exact_tool_prompt_encoding": "UTF-8 text of the prompt file with its single terminal LF omitted",
+  "exact_tool_prompt_sha256": "78b5efadbb05932b379cd522f8c0553dea777f070572e79a9e40a5a11ec6d786",
+  "candidate": {
+    "path": "generated_images/exec-9b62ba66-232d-4f7f-8ae6-7bfd52ad41a0.png",
+    "bytes": 1862935,
+    "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "research_preview": {
+    "path": "research/reviews/001-lighting-hierarchy-revision-preview.png",
+    "bytes": 320259,
+    "sha256": "a89a57f9e63951a0db339d276528e9a00e1e52480f44a5ffc257b08636ad0a37",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB"
+  },
+  "inspection": {
+    "native_candidate_actual_pixels_inspected": true,
+    "proportional_360px_preview_actual_pixels_inspected": true,
+    "technical_crop_views_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "observed_changes": [
+      "The engine and short illuminated approaching curve now form the brightest continuous group. Warm lamp falloff crosses the near rail and selected terrace faces instead of equally displaying the entire hillside.",
+      "The pale steam is now a narrow translucent folded trace that fades into the background. The monument, fence, house and background vegetation are darker and secondary.",
+      "The large foreground leaf display has been removed; a darker folded bank provides near depth. Green terrain remains visible in selected planes.",
+      "The compact blue folded body and cab, two near-side pleated drivers and connecting rod, folded coaches, looping track, memorial and Himalayan ridges remain visible. No new decorative inventory or text was observed.",
+      "The native tall canvas remains 841×1870 and the upper quarter is quiet."
+    ],
+    "remaining_reservations": [
+      "The original overall camera and regular terrace arrangement largely remain. Independent reviewers should decide whether the new hierarchy creates enough artistic distinction rather than accepting a merely darker version.",
+      "The requested larger train side margins improved little. The right coach remains fairly close to the native edge; research crops retain it at focal (0.55, 0.50), but arbitrary launcher zoom is not covered.",
+      "The headlamp pool is stronger and golden. It is connected to an actual light source, but reviewers should challenge whether its emphasis is too theatrical for the quiet nocturnal brief.",
+      "Many secondary landscape features now sit in deep shadow. Their visibility on physical displays and at low brightness is unverified."
+    ],
+    "creator_assessment": "The intended lighting/hierarchy improvements are visibly present and the origami subject survives. Submit this exact candidate for root and engineering challenge; no final or processed-asset approval is issued here."
+  },
+  "framing": {
+    "scope": "Creator technical preview only; not processed assets or Android screenshots.",
+    "source_sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+    "candidate_focal": [
+      0.55,
+      0.5
+    ],
+    "crops": [
+      {
+        "aspect": "9:16",
+        "path": "research/reviews/001-lighting-hierarchy-crops/crop-9x16.png",
+        "sha256": "fbad7d7b4fce08b90bab2ebe48eb4180973dd15a4a00a38c324920b67b8a2ae1",
+        "width": 360,
+        "height": 640,
+        "focal_point": [
+          0.55,
+          0.5
+        ],
+        "placement": {
+          "scale": 0.4280618311533888,
+          "left": 0.0,
+          "top": -80.23781212841851,
+          "width": 360.0,
+          "height": 800.475624256837
+        },
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ],
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 187.44444444444437,
+          "right": 0.0,
+          "bottom": 187.44444444444457
+        },
+        "upscaled": false
+      },
+      {
+        "aspect": "9:20",
+        "path": "research/reviews/001-lighting-hierarchy-crops/crop-9x20.png",
+        "sha256": "0bbeeb56d8d809556e08b78807130a575b0c5bf1e2b797b2f1be2354c5bab219",
+        "width": 360,
+        "height": 800,
+        "focal_point": [
+          0.55,
+          0.5
+        ],
+        "placement": {
+          "scale": 0.4280618311533888,
+          "left": 0.0,
+          "top": -0.2378121284185113,
+          "width": 360.0,
+          "height": 800.475624256837
+        },
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ],
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 0.5555555555554667,
+          "right": 0.0,
+          "bottom": 0.5555555555556566
+        },
+        "upscaled": false
+      },
+      {
+        "aspect": "9:22",
+        "path": "research/reviews/001-lighting-hierarchy-crops/crop-9x22.png",
+        "sha256": "100d6e088230cf1282ad9e19160a8625e94758e8870a05e80fc3d5f023ca01e4",
+        "width": 360,
+        "height": 880,
+        "focal_point": [
+          0.55,
+          0.5
+        ],
+        "placement": {
+          "scale": 0.47058823529411764,
+          "left": -35.76470588235293,
+          "top": 0.0,
+          "width": 395.7647058823529,
+          "height": 880.0
+        },
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ],
+        "native_pixels_clipped": {
+          "left": 75.99999999999997,
+          "top": 0.0,
+          "right": 0.0,
+          "bottom": 0.0
+        },
+        "upscaled": false
+      }
+    ]
+  },
+  "scope_limits": [
+    "Candidate is not integrated or counted as approved.",
+    "No production master, WebP, thumbnail, metadata, review or ledger was altered. Only research previews/crop evidence were derived.",
+    "The generated native dimensions are 841×1870, approximately 9:20; there was no stretching, source crop or upscale. No claim of native full-HD/4K quality is made.",
+    "No WebP compression or Android device-display review has occurred for this candidate.",
+    "The owner feedback remains correctly attributed: 5/10 concerned 037/061, not current 001; this candidate carries no owner approval."
+  ]
+}

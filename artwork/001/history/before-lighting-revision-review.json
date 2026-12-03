@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "scene_title": "Batasia Steam Loop",
+  "reviewed_at": "2026-12-03",
+  "verdict": "provisional",
+  "approved_for_collection_integration": false,
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "status_reason": "Owner requires artistic recalibration beyond origami compliance; historical integration approval is reopened.",
+  "owner_feedback": {
+    "reported_score": "5/10 for scenes013 and037",
+    "scope": "Owner-reported critique; not an independent model score",
+    "target": "10/10 is an aspiration, not a claimed achieved score or owner approval"
+  },
+  "reviewers": [
+    {
+      "id": "root",
+      "role": "Integrator reopening approval under owner directive",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2212774,
+      "sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 318422,
+      "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 55312,
+      "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+    }
+  },
+  "findings": [
+    "The folded train and terrain pass the material gate, but overall artistic distinction must be reassessed against the elevated standalone-artwork standard.",
+    "Night atmosphere and the visually staged scenic arrangement need independent comparative challenge; the previous integration approval is not a final artistic approval."
+  ],
+  "historical_review": "review-before-excellence-directive.json",
+  "engineering_use": "Real study assets may be used only by explicitly configured development builds. They do not count toward artistic completion.",
+  "next_action": "Independent comparison with physical paper craftsmanship and a stronger original composition; regenerate or revise as needed, inspect processed assets, then commit each corrected artwork individually."
+}

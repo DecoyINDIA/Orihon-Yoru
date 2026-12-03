@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "scene_title": "Batasia Steam Loop",
+  "reviewed_at_utc": "2026-12-03T15:55:06.054085+00:00",
+  "repository_head": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+  "verdict": "targeted_artistic_revision_recommended",
+  "approved_for_collection_integration": false,
+  "decision": "Retain the current train construction and local identity as a sound foundation. Do not renew collection approval until lighting/hierarchy better support a distinct passing-train moment; the metadata crop correction alone is insufficient.",
+  "reviewer": {
+    "id": "/root/catalogue_art",
+    "actual_pixels_inspected": true,
+    "independent_of_current_master_generation": true,
+    "fresh_independent_reviewer": false,
+    "prior_involvement": "Previously performed artistic review and derivative processing of this exact 001 origami-first asset. No new generation in this audit."
+  },
+  "owner_feedback_scope": {
+    "global_excellence_directive": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "feedback_correction": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "positive_railway_reference": "4db6455850c5e170207b4232cd4b41a51139784d",
+    "corrected_5_of_10_scenes": [
+      "037",
+      "061"
+    ],
+    "scene001_owner_score": null,
+    "scene001_owner_rejection": false,
+    "note": "The earlier realistic001 train rejection concerned an older image. The present origami-first audit is not an assertion of owner rejection."
+  },
+  "catalogue": {
+    "file": {
+      "path": "docs/MASTER_ARTWORK_CATALOGUE.txt",
+      "bytes": 199977,
+      "sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6"
+    },
+    "line": 97,
+    "category": "01 Night Trains & Mountain Viaducts",
+    "subject": "Narrow-gauge steam locomotive curving across a spiral hill embankment",
+    "composition": "High three-quarter view; terraced accordion tea-slope layers wrap the lower half while an unbroken dark Himalayan sky leaves the top quarter calm",
+    "palette_and_light": "Coal slate, pine charcoal; warm brass headlamp cone & firebox ember glow",
+    "setting": "Real — Darjeeling Himalayan Railway, West Bengal, India"
+  },
+  "assets": {
+    "master.png": {
+      "path": "artwork/001/master.png",
+      "bytes": 2212774,
+      "sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "wallpaper.webp": {
+      "path": "artwork/001/wallpaper.webp",
+      "bytes": 318422,
+      "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "thumbnail.webp": {
+      "path": "artwork/001/thumbnail.webp",
+      "bytes": 55312,
+      "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  },
+  "comparative_pixels": [
+    {
+      "scene_id": "013",
+      "file": {
+        "path": "artwork/013/master.png",
+        "bytes": 2121606,
+        "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      "additional_thumbnail": {
+        "path": "artwork/013/thumbnail.webp",
+        "bytes": 39826,
+        "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      "status": "Exact owner-preferred original; restored unchanged.",
+      "comparison": "The tower and its leftward beam are one readable gesture. Nearby leaves and distant delta remain supporting layers. Scene 001 has equivalent explicit fold readability but divides attention among bright steam, pale memorial, wheels, rails, building and foreground leaves."
+    },
+    {
+      "scene_id": "037",
+      "file": {
+        "path": "artwork/037/master.png",
+        "bytes": 1417626,
+        "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+        "width": 810,
+        "height": 1800,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      "status": "Independently approved recalibration, not an additional owner approval.",
+      "comparison": "The near boat, departure gap and small distant boats establish scale and an intimate action; diya light falls across selected paper planes. Scene 001 presents its location clearly, but the locomotive and terraced landscape are more uniformly displayed. Preserve the railway narrative rather than copying a glowing central object."
+    },
+    {
+      "scene_id": "061",
+      "file": {
+        "path": "artwork/061/master.png",
+        "bytes": 2276864,
+        "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      "status": "Newly approved calibration at e2f6d09e252cf36a0025be56fab8557aae37b4ff; reviewer authored its preceding material study.",
+      "comparison": "Open channels, thin returned edges and a restrained cool rake define a specific construction idea. Scene 001 also has convincing construction, particularly pleated wheels and folded terrain; this is a reason to retain its material language. The wheel does not establish a rule that every scene must be monochrome or an isolated hero."
+    },
+    {
+      "title": "Moonlit Paper Railway Viaduct",
+      "file": {
+        "path": "research/railway-reference/Moonlit Paper Railway Viaduct.png",
+        "bytes": 2760504,
+        "sha256": "775cdc163f9242cdbe7d819b3417ce98292cf7e42c47eb9247ff0478801bc451",
+        "width": 941,
+        "height": 1672,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      "status": "Actual retrieved owner-positive reference; research only, not a scene 001 approval or production asset.",
+      "comparison": "Near rocks, the bridge crossing, dark trees and distant mountains have clear scale and tonal separation, while a continuous journey gives the landscape purpose. Apply that depth discipline to Batasia; do not copy the viaduct, moon, blossoms or relatively realistic locomotive."
+    }
+  ],
+  "findings": [
+    {
+      "id": "ART001-FOLD",
+      "classification": "retain",
+      "observation": "At native and actual 360px thumbnail size, faceted blue locomotive body/cab, pleated circular drivers, folded coach walls and translucent polygonal steam unmistakably read as paper. Accordion terraces and separate ridge sheets share that material language.",
+      "judgment": "The current image passes the focal origami gate. It must not be conflated with the earlier realistic train rejected before this revision."
+    },
+    {
+      "id": "ART001-IDENTITY",
+      "classification": "retain",
+      "observation": "Two large near-side drivers joined by a rod, compact steam engine, short coaches, tight curving hillside railway, central obelisk-like memorial and layered Himalayan ridges preserve the intended scene.",
+      "judgment": "No new primary cultural-identity blocker was found. Tea-like terrace abstraction, simplified monument and building placement remain interpretive; retain those limits."
+    },
+    {
+      "id": "ART001-HIERARCHY",
+      "classification": "targeted_artistic_revision",
+      "observation": "At thumbnail scale, pale steam rises as a large bright zigzag; the pale memorial/fence and driver wheels compete with the blue engine. Oversized foreground leaf clusters and multiple small shrubs/buildings add separate display points.",
+      "judgment": "The train is identifiable, but the eye repeatedly leaves it for similarly emphasized supporting objects. This is the main reason the reviewer does not renew approval."
+    },
+    {
+      "id": "ART001-NIGHT",
+      "classification": "targeted_artistic_revision",
+      "observation": "The sky and distant ridges clearly establish a night palette; a warm headlamp pool is visible on the near rail and a cab/firebox opening glows. However, much of the green terracing, memorial, pale wheels and foreground foliage remains evenly legible with similar edge emphasis.",
+      "judgment": "The nocturnal light does not select the subject as decisively as the approved calibration. Keep visible craft and green variation; reduce equal display illumination rather than applying a global dark filter."
+    },
+    {
+      "id": "ART001-SPACE",
+      "classification": "targeted_artistic_revision",
+      "observation": "The image contains real foreground/midground/background layers and an effective curved rail. Yet regularly exposed terrace bands, separated individual trees, central monument and forward-facing train present a scenic tabletop more than a discovered passing moment.",
+      "judgment": "Give the train and next turn one directional action, with stronger occlusion and tonal separation around secondary scenery. Do not add more objects, haze or decorative light."
+    },
+    {
+      "id": "ART001-CROP",
+      "classification": "metadata_correction_if_existing_pixels_retained",
+      "observation": "Actual9:16 comparison at focal(.55,.65) clips 374.89 native rows from the top, bringing bright mountain edges into the upper quarter. Proposed(.55,.50) clips 187.44 rows top/bottom and leaves the mountain peak below the quarter. At 9:22 retaining X=.55 preserves the entire source right edge and more coach clearance than X=.50; a peripheral part of the memorial fence/left framing is lost.",
+      "judgment": "For these exact pixels use(.55,.50), subject to root integration. This improves technical framing but cannot by itself resolve the artistic hierarchy."
+    },
+    {
+      "id": "ART001-RECORD",
+      "classification": "concrete_record_correction",
+      "observation": "Existingreview.json at SHAdbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd still reports the owner score as 5/10 for 013/037. Owner 57afa1f explicitly corrected that to 037/061.",
+      "judgment": "Preserve the exact old record as history and correct the current record. Do not assign an owner rating or owner rejection to001; the revision recommendation here is this reviewer's assessment."
+    }
+  ],
+  "source_checks": [
+    {
+      "url": "https://whc.unesco.org/en/list/944/",
+      "retrieved_in_this_audit": true,
+      "supports": "DHR in the Himalayan foothills of West Bengal, 610mm gauge, engineered loops and surviving B-class steam locomotives.",
+      "claim_limit": "Does not prove an exact generated wheelbase, mountain silhouette, overnight service or arrangement of site buildings."
+    },
+    {
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=102919",
+      "retrieved_in_this_audit": true,
+      "supports": "The Ministry of Railways describes B-777 as a 0-4-0 saddle and well tank locomotive. The two visible coupled driver wheels and compact tank-like folded body are a credible simplified cue.",
+      "claim_limit": "The image is an interpretation, not a locomotive engineering drawing or exact depiction of B-777."
+    },
+    {
+      "url": "https://darjeeling.gov.in/tourist-place/batasia-loop-gorkha-war-memorial/",
+      "retrieved_in_this_audit": true,
+      "supports": "Batasia is between Ghoom and Darjeeling, with a central Gorkha War Memorial and Himalayan/Kanchenjunga views.",
+      "claim_limit": "Only location, memorial and mountain-view identity are used; no copied altitude or operational claim."
+    }
+  ],
+  "technical_processing": {
+    "master_and_processed_files_actually_viewed": true,
+    "metadata_hashes_match_actual_assets": true,
+    "visible_compression_failure_found": false,
+    "native_dimensions_unchanged": true,
+    "upscaling_observed": false,
+    "current_focal": [
+      0.55,
+      0.65
+    ],
+    "proposed_existing_pixel_focal": [
+      0.55,
+      0.5
+    ],
+    "current_comparisons": [
+      {
+        "path": "build/reports/crop-previews/001-9x16-comparison.png",
+        "bytes": 1508251,
+        "sha256": "dc95b76e95c3bebb8bf7d319acb45f4ea84065d8f260350d015c0bb3653021d2",
+        "width": 1140,
+        "height": 1144,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "build/reports/crop-previews/001-9x22-comparison.png",
+        "bytes": 1803220,
+        "sha256": "cb4791c1cfab94f78be9cbe8267ddf7e671efc94eb3d1193608b4f4354da3f4a",
+        "width": 1140,
+        "height": 1504,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      }
+    ],
+    "proposed_crops": [
+      {
+        "path": "research/reviews/001-comparative-audit/crop-proposed-9x16.png",
+        "bytes": 345083,
+        "sha256": "b02f9fdf1c9f41ba55aa9b95842bd57fd521109ae3499755da4664e99234603a",
+        "width": 360,
+        "height": 640,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/001-comparative-audit/crop-proposed-9x20.png",
+        "bytes": 420846,
+        "sha256": "60c2f3639c3e46e68a5386928396680a462d9e6dc770d1a158ce6d84b85f59da",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/001-comparative-audit/crop-proposed-9x22.png",
+        "bytes": 451021,
+        "sha256": "717bb00dde0b831ea75580972718cad19fc723d29a5686696da4ceeaee2905d7",
+        "width": 360,
+        "height": 880,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      }
+    ],
+    "crop_geometry": {
+      "scope": "Research-only crop previews from exact existing processed001; no production edits or pixel regeneration.",
+      "source": "artwork/001/wallpaper.webp",
+      "source_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "geometry_source_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+      "renderer": "Existing preview_crops.py inverse affine, uniform scale and translation, Pillow bicubic; not Android pixel rendering.",
+      "proposed_focal": [
+        0.55,
+        0.5
+      ],
+      "crops": [
+        {
+          "aspect": "9:16",
+          "file": "crop-proposed-9x16.png",
+          "sha256": "b02f9fdf1c9f41ba55aa9b95842bd57fd521109ae3499755da4664e99234603a",
+          "width": 360,
+          "height": 640,
+          "focal_point": [
+            0.55,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.4280618311533888,
+            "left": 0.0,
+            "top": -80.23781212841851,
+            "width": 360.0,
+            "height": 800.475624256837
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.44444444444437,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.44444444444437,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        {
+          "aspect": "9:20",
+          "file": "crop-proposed-9x20.png",
+          "sha256": "60c2f3639c3e46e68a5386928396680a462d9e6dc770d1a158ce6d84b85f59da",
+          "width": 360,
+          "height": 800,
+          "focal_point": [
+            0.55,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.4280618311533888,
+            "left": 0.0,
+            "top": -0.2378121284185113,
+            "width": 360.0,
+            "height": 800.475624256837
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.5555555555554667,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.5555555555554667,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        {
+          "aspect": "9:22",
+          "file": "crop-proposed-9x22.png",
+          "sha256": "717bb00dde0b831ea75580972718cad19fc723d29a5686696da4ceeaee2905d7",
+          "width": 360,
+          "height": 880,
+          "focal_point": [
+            0.55,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.47058823529411764,
+            "left": -35.76470588235293,
+            "top": 0.0,
+            "width": 395.7647058823529,
+            "height": 880.0
+          },
+          "visible_source_rectangle": [
+            75.99999999999997,
+            -0.0,
+            841.0,
+            1870.0
+          ],
+          "native_pixels_clipped": {
+            "left": 75.99999999999997,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 0.0
+          },
+          "upscaled": false
+        }
+      ]
+    }
+  },
+  "targeted_revision": {
+    "approach": "Target the existing material/composition concept first; a wholesale remake is not required merely because status is provisional. Root chooses the image-editing or recomposition method after independent challenge.",
+    "emotional_premise": "A small folded train approaches the next turn through a quiet mountain night. The lit rail reveals the turn; the surrounding loop and remembered memorial sit back into shadow.",
+    "retain": [
+      "Compact, unmistakably folded DHR-like train with two visible coupled drivers and short coaches.",
+      "High three-quarter curving Batasia embankment, accordion terrain, memorial as subordinate local context, Himalayan distance.",
+      "Restrained pine/olive colour variation, folded steam, paper texture, dark quiet sky and warm lamp/firebox accents."
+    ],
+    "change": [
+      "Make locomotive and near curved rail one dominant value/lighting group. Let the lamp illuminate only the useful arc and a few adjacent folds; reduce competing pale memorial/wheel/steam emphasis without hiding construction.",
+      "Subordinate the memorial, warm building, shrubs and large foreground leaves. Use one nearer occluding paper bank or limited leaf edge and more unevenly revealed terracing to create scale and depth.",
+      "Keep smoke visibly folded but less broad and evenly luminous; its direction should support the passing train rather than become a second unrelated centerpiece.",
+      "Reserve useful lateral room around every coach and preserve a quiet quarter after 9:16 cropping. Recalculate the focal point from any changed master."
+    ],
+    "avoid": [
+      "Do not copy the reference viaduct or moon; Batasia is the scene identity.",
+      "Do not replace the engine with a realistic miniature.",
+      "Do not turn every green plane black, add arbitrary fog/glow, or multiply decorative objects.",
+      "Do not treat the owner's positive railway reference as direct approval of this scene."
+    ],
+    "acceptance_evidence": [
+      "Compare a native master and its actual thumbnail: the train/next turn must read first while the memorial and foliage remain secondary.",
+      "Confirm selective night light reveals plausible folds and leaves distinct near/mid/far layers, with an affirmative sense of motion through this particular place.",
+      "Inspect final WebP/thumbnail and measured 9:16/20/22 crops; preserve full engine and coaches and quiet upper area.",
+      "Obtain another actual-pixel challenge because this reviewer previously approved and processed the current asset."
+    ]
+  },
+  "record_preservation": {
+    "existing_current_review": {
+      "path": "artwork/001/review.json",
+      "bytes": 2244,
+      "sha256": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd"
+    },
+    "exact_research_copy": {
+      "path": "research/reviews/001-review-before-current-audit.json",
+      "bytes": 2244,
+      "sha256": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd"
+    },
+    "historical_origami_approval": {
+      "path": "artwork/001/review-before-excellence-directive.json",
+      "bytes": 8265,
+      "sha256": "363648eefc7852d17d7108b181e754bd996e43ad48559f17010b774491bd5e31"
+    },
+    "current_metadata": {
+      "path": "artwork/001/metadata.json",
+      "bytes": 1333,
+      "sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8"
+    },
+    "proposed_corrected_review": "research/reviews/001-proposed-current-review.json",
+    "proposed_destination_historical_filename": "artwork/001/review-before-current-audit.json",
+    "proposed_destination_audit_filename": "artwork/001/comparative-audit.json"
+  },
+  "limitations": [
+    "Reviewer previously reviewed/approved the current origami-first revision and generated its WebP/thumbnail; this is a comparative reassessment, not a fully fresh independent reviewer. The reviewer did not generate the current 001 master.",
+    "The reviewer also reviewed 013/037 and authored the preceding 061 construction study; comparisons are disclosed judgments, not independent owner endorsements.",
+    "The native 841x1870 image is below 1080px width. No native full-HD/1440p/4K claim is supported.",
+    "The exact WebP and thumbnail show no conspicuous compression defect in this inspection; that does not establish OLED banding, outdoor readability or quality on all displays.",
+    "Technical previews use existing core crop geometry and Pillow sampling. No real launcher/OEM zoom, TalkBack, memory or device performance inference is made.",
+    "No production image,metadata,ledger or approval count was changed. No image was generated during this audit."
+  ]
+}
