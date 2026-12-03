@@ -1,0 +1,23 @@
+{
+  "scene_id": "037",
+  "commit": "977966045bb209d30c516d1201710ed55e80511e",
+  "remote_ref": "refs/heads/main",
+  "verified_on": "2026-12-03",
+  "method": "Fetch main and read actual remote Git blob bytes; compare independently reviewed SHA-256 and byte lengths",
+  "verified_actual_bytes": true,
+  "git_lfs": false,
+  "files": {
+    "master.png": {
+      "bytes": 1985744,
+      "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793"
+    },
+    "wallpaper.webp": {
+      "bytes": 232306,
+      "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+    },
+    "thumbnail.webp": {
+      "bytes": 36100,
+      "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+    }
+  }
+}

@@ -168,12 +168,31 @@
         ".github/workflows/content.yml",
         "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt"
       ],
-      "device_execution": "Android hosted build in progress; device step pending",
+      "device_execution": "Emulator tests running; no result claimed",
       "remote_verification": "Main fetched and matched; workflows triggered on push",
       "content_execution": {
         "status": "passed",
         "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423446"
+      },
+      "android_build_execution": {
+        "status": "passed_after_one_transient_resolution_retry",
+        "tests": 70,
+        "failures": 0,
+        "lint_errors": 0,
+        "lint_warnings": 23,
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423464"
       }
+    },
+    {
+      "id": "T013",
+      "title": "Portable build instructions and architecture documentation",
+      "status": "verified_locally",
+      "commit": "self",
+      "evidence": [
+        "docs/BUILDING.md",
+        "docs/ARCHITECTURE.md"
+      ],
+      "verification": "Commands reflect successful local and fresh-runner builds; local document links inspected"
     }
   ],
   "blockers": [

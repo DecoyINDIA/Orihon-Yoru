@@ -1,0 +1,140 @@
+# Building Orihon Yoru
+
+Run commands from the repository root. The checked-in Gradle wrapper and build
+files define the toolchain; no Orihon checkout, source signing key, backend or
+image-generation account is needed to build already approved content.
+
+## Toolchain
+
+| Component | Verified configuration |
+| --- | --- |
+| JDK | Full JDK 21; verified with Temurin 21.0.13.1+2 |
+| Gradle | Wrapper 9.6.0 with a pinned distribution SHA-256 |
+| Android Gradle Plugin / Kotlin | 9.4.1 / 2.4.21 |
+| Android SDK platform | `platforms;android-37.1` |
+| Android Build Tools | `build-tools;36.0.0` |
+| Application SDK range | Minimum 26; target 36 |
+| Java/Kotlin bytecode | 17 |
+| Python | 3.12; Pillow pinned in `tools/production/requirements.txt` |
+
+Install a JDK, Android SDK command-line tools and Python first. Set `JAVA_HOME`
+to the JDK directory, and `ANDROID_HOME` to the SDK directory. Confirm that
+`javac`, not only `java`, is installed. For a POSIX shell:
+
+```sh
+export JAVA_HOME=/absolute/path/to/jdk-21
+export ANDROID_HOME=/absolute/path/to/android-sdk
+export PATH="$JAVA_HOME/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+java -version
+javac -version
+sdkmanager --licenses
+sdkmanager 'platform-tools' 'platforms;android-37.1' 'build-tools;36.0.0'
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install --requirement tools/production/requirements.txt
+```
+
+Review and accept the SDK licences through `sdkmanager`. On Windows use the
+equivalent environment settings, virtual-environment activation, `sdkmanager.bat`
+and `gradlew.bat`. Android Studio should use the same JDK and SDK. Network access
+is needed for the initial SDK, Gradle, Maven and Python dependency downloads;
+the application itself packages its approved artwork for offline use.
+
+## Validate and build development artifacts
+
+```sh
+python3 tools/production/validate_production.py
+python3 -m unittest discover -s tools/production -p 'test_*.py' -v
+./gradlew :core:test :app:testDebugUnitTest :app:lintDebug \
+  :app:assembleDebug :app:bundleDebug :app:compileDebugAndroidTestKotlin \
+  --console=plain
+```
+
+`preBuild` invokes `tools/production/prepare_app_assets.py`. It validates approved
+images and their review hashes, then creates `app/build/generated/yoruAssets`.
+Do not edit that generated directory. Only approved WebP wallpapers, thumbnails
+and runtime catalogue metadata are packaged; production masters remain outside
+the application. Development builds permit an unfinished collection and expose
+only installed approved images. They do not substitute placeholders for artwork.
+
+| Output | Location |
+| --- | --- |
+| Debug APK | `app/build/outputs/apk/debug/app-debug.apk` |
+| Debug AAB | `app/build/outputs/bundle/debug/app-debug.aab` |
+| Core test results | `core/build/test-results/test/` |
+| Application unit-test results | `app/build/test-results/testDebugUnitTest/` |
+| Lint report | `app/build/reports/lint-results-debug.html` |
+
+The debug application ID is `com.orihon.yoru.debug`; the version has a `-preview`
+suffix. Debug APKs and bundles use a local Android debug certificate. They are
+development artifacts, not publisher-signed releases.
+
+## Device verification
+
+Use a disposable emulator: the opt-in smoke suite can change its wallpaper.
+Wallpaper mutation is restricted to emulators in the test itself. A physical
+device run skips that mutation test and must not be counted as wallpaper-apply
+verification. An API 36 emulator is the configured CI baseline. Connect only
+that test device with ADB. The dark-theme smoke test requires the system to be in
+light mode before launch:
+
+```sh
+adb devices
+adb shell cmd uimode night no
+./gradlew :app:connectedDebugAndroidTest \
+  -Pandroid.testInstrumentationRunnerArguments.yoruIsolatedDevice=true \
+  -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true
+mkdir -p build/device-evidence
+adb pull /sdcard/Android/data/com.orihon.yoru.debug/files/screenshots build/device-evidence/
+```
+
+Actual device results appear in `app/build/outputs/androidTest-results/` and
+`app/build/reports/androidTests/`. The smoke suite writes screenshots and device
+metadata under the target debug application's directory shown above, not the
+instrumentation APK's directory. Compiling the suite does not mean it ran. The
+initial local software emulator failed to finish booting; its attempted run
+supplies no UI, wallpaper or performance approval.
+
+## Production gate and signing
+
+```sh
+python3 tools/production/validate_production.py --release
+./gradlew :app:assembleRelease :app:bundleRelease --console=plain
+```
+
+`preReleaseBuild` requires all 366 individually reviewed, hash-verified artworks.
+An incomplete collection deliberately fails this gate. Do not bypass it to
+produce a release-labelled preview.
+
+Release signing reads these four environment variables together:
+
+- `YORU_KEYSTORE`: path to the independent Yoru keystore.
+- `YORU_KEYSTORE_PASSWORD`: keystore password.
+- `YORU_KEY_ALIAS`: publisher key alias.
+- `YORU_KEY_PASSWORD`: key password.
+
+Provide them through a secure local environment or CI secret store. Do not put
+credentials in repository files or logs. Partial configuration fails immediately.
+If all four are absent, no publisher signing configuration is attached: a
+successful unsigned release build would still not be a publishable signed
+release. Never reuse or transfer the original Orihon signing material.
+
+Release builds enable R8 and resource shrinking, so release compilation, signing,
+installation and device checks must be verified independently when the content
+gate passes. Inspect the resulting APK with `apksigner verify --verbose
+--print-certs`, and validate the AAB with the official `bundletool validate`.
+Neither command proves Google Play acceptance or product readiness.
+
+## Evidence and reproducibility
+
+[android-tests.json](evidence/android-tests.json) records the verified 2026-12-03
+debug snapshot: 70 passing tests, 12,785 simulated civil dates, zero lint errors,
+22 assessed warnings, source hashes and binary hashes. Those exact binaries
+contained scene 001 only; later artwork commits require new builds. Raw JUnit,
+lint and build records accompany the report. Independent packaging checks are
+in [debug-artifact-review.json](../release/evidence/debug-artifact-review.json).
+
+Rebuild from an exact commit with the pinned toolchain and preserve its new
+reports and hashes. Byte-for-byte reproducibility across different machines has
+not been demonstrated. Do not substitute an earlier artifact's evidence for a
+new source, dependency, manifest or artwork revision.

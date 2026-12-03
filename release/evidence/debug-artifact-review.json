@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "artifact": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "e2c288287a3ea3298991fea8220d3e1d4a76bdfd32541c54287d04b345a08131",
+      "native_libraries": [
+        {
+          "file": "lib/arm64-v8a/libandroidx.graphics.path.so",
+          "elf_class": 2,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "lib/armeabi-v7a/libandroidx.graphics.path.so",
+          "elf_class": 1,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "lib/x86/libandroidx.graphics.path.so",
+          "elf_class": 1,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "lib/x86_64/libandroidx.graphics.path.so",
+          "elf_class": 2,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        }
+      ],
+      "wallpapers": [
+        "assets/wallpapers/001.webp"
+      ],
+      "bytes": 15049273
+    },
+    {
+      "artifact": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "f156ced645c285051746e103a57692238d38f29000c0b750904ac1b8d0402b48",
+      "native_libraries": [
+        {
+          "file": "base/lib/arm64-v8a/libandroidx.graphics.path.so",
+          "elf_class": 2,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "base/lib/armeabi-v7a/libandroidx.graphics.path.so",
+          "elf_class": 1,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "base/lib/x86/libandroidx.graphics.path.so",
+          "elf_class": 1,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        },
+        {
+          "file": "base/lib/x86_64/libandroidx.graphics.path.so",
+          "elf_class": 2,
+          "load_segment_alignment": [
+            16384,
+            16384,
+            16384
+          ],
+          "at_least_16k": true
+        }
+      ],
+      "wallpapers": [
+        "base/assets/wallpapers/001.webp"
+      ],
+      "bytes": 12742009
+    }
+  ],
+  "apk_16k_zipalign_exit_code": 0,
+  "limits": "Debug artifact static checks only; not a release build or a 16KB-device execution.",
+  "schema_version": 1,
+  "reviewed_at": "2026-12-03",
+  "reviewer": "release_review",
+  "review_scope": "Independent static inspection of the exact debug binaries, not release approval or device execution.",
+  "source_commit_binding": "Pending integrator binding; these checks identify binaries by SHA256 and do not claim that current unbuilt artwork changes are included.",
+  "bundletool": {
+    "version": "1.18.3",
+    "published_at": "2025-12-15T20:10:39Z",
+    "url": "https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar",
+    "bytes": 32520401,
+    "sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+    "upstream_digest": "sha256:a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+    "upstream_digest_verified": true,
+    "validate_exit_code": 0,
+    "bundle_sha256": "f156ced645c285051746e103a57692238d38f29000c0b750904ac1b8d0402b48"
+  },
+  "observations": [
+    "The packaged catalogue currently contains wallpaper 001 only. Scene 013 production integration occurred after these debug binaries were built.",
+    "AndroidX graphics-path contributes native libraries despite Kotlin application source. Every inspected PT_LOAD alignment is 16384.",
+    "APK ZIP alignment with the 16 KB page-size option passed. A 16 KB runtime device test has not been performed.",
+    "Bundletool structural validation passed. This is not Google Play upload approval or a production signing certification."
+  ]
+}
