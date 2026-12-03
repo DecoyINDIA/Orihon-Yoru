@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:31:42.437245+00:00",
+  "reviewer": "engineering_audit independent source/protocol-fixture review",
+  "scope": "Isolated proposed seventh-case plan and host identity-guard extension;project plan remains the protected six-case version.",
+  "candidate_sha256": {
+    "seventh-plan.patch": "1ebbd14f4bf3b3bc58b94e3b38e676160bc0a211edf3ca3fe4c27b63b219a6de",
+    "candidate.json": "a19c9bc3d2101604244e87aab4bbef8495f02a8829c48c03bbeb899c3ca15dcc",
+    "device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+    "harness-tests.txt": "7fb66488c5c0cabd09bdebf2081012a2ecea0772b73be90b228f17833cd24a7f"
+  },
+  "source_binding": {
+    "memory_test": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+    "six_case_test": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000"
+  },
+  "review_findings": [
+    "The proposed plan retains all six current identities and adds exactly the independent memory lifecycle case.",
+    "The broadened identity guard inspects both current Kotlin test classes,asserts supported declarations and compares exact class-plus-method identities through the existing validated plan loader.",
+    "The new seven-case fixture deliberately repeats method names across two classes and validates the JUnit identity set.",
+    "A failure in the second fixture class remains a failed suite with the correct class/method entry;the parser implementation and production failure semantics are unchanged.",
+    "Both actual instrumentation sources in the isolated mirror are byte-identical to current frozen source.",
+    "The preserved host log records32 passing fixtures,0.074s;this reviewer inspected it rather than claiming a second execution."
+  ],
+  "verdict": "No blocking finding in this bounded review.",
+  "limits": [
+    "The source guard covers the present Kotlin @Test/top-level-class convention;it is not a general Kotlin parser.",
+    "The proposed seventh Android case has compiled but has not executed on a device.",
+    "The active six-case plan must remain unchanged until root confirms its publication and preserves the protected run outcome."
+  ]
+}

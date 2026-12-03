@@ -349,7 +349,7 @@
     {
       "id": "T020",
       "title": "Diagnose repeated hosted plugin resolution failures with refreshed metadata",
-      "status": "static_validation_passed_execution_pending",
+      "status": "verified_in_subsequent_hosted_builds",
       "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
       "evidence": [
         "docs/evidence/ci-resolution-diagnostic.json"
@@ -364,7 +364,12 @@
         "lint_warnings": 23,
         "device": "blocked before instrumentation by three Maven HTTP429 responses during redundant Gradle configuration",
         "evidence": "docs/evidence/ci-5b7b5c7.json"
-      }
+      },
+      "previous_status": "static_validation_passed_execution_pending",
+      "resolution_evidence": [
+        "docs/evidence/ci-086935d.json",
+        "docs/evidence/ci-fd36455.json"
+      ]
     },
     {
       "id": "T021",
@@ -492,7 +497,7 @@
     {
       "id": "T027",
       "title": "Add real LOCK/BOTH and enlarged-type landscape device checks",
-      "status": "device_execution_incomplete_timeout",
+      "status": "verified_on_api36_after_diagnosis_and_corrections",
       "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
       "evidence": [
         "docs/evidence/device-scope-extension.json"
@@ -509,7 +514,9 @@
       "actual_device_passes": 2,
       "actual_incomplete_cases": 1,
       "actual_not_started_cases": 3,
-      "new_cases_completed": 0
+      "new_cases_completed": 0,
+      "initial_execution_status": "device_execution_incomplete_timeout",
+      "latest_outcome_evidence": "docs/evidence/ci-fd36455.json"
     },
     {
       "id": "T028",
@@ -611,7 +618,7 @@
     {
       "id": "T033",
       "title": "Repair enlarged Apply dialog and post-apply recreation verification",
-      "status": "compiled_and_independently_reviewed_pending_exact_six_case_retry",
+      "status": "verified_on_api36_emulator",
       "baseline_tested_commit": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
       "evidence": [
         "docs/evidence/ci-814fe85.json",
@@ -622,18 +629,23 @@
       "baseline_device_passes": 4,
       "baseline_device_failures": 2,
       "expected_corrected_device_cases": 6,
-      "corrected_device_cases_completed": 0,
+      "corrected_device_cases_completed": 6,
       "product_change": "Make only the constrained Apply dialog body scrollable; preserve title, actions, target semantics and text scaling.",
       "test_change": "Existence queries tolerate absent roots; apply completion requires a positive navigation anchor and absent dialog in the same snapshot. Capture destination controls after their reachability and selection checks.",
       "scope": "Original six case identities and OS ID/history/journal assertions preserved. Exact publication source excludes incomplete privacy changes.",
-      "limitation": "Local combined build is compilation/lint evidence and contains other pending cache/live/privacy code; actual fixed-device verdict requires the next exact CI run.",
+      "limitation": "One API36 emulator configuration;no full OEM,physical-device,TalkBack,failed-apply feedback or release-signing claim.",
       "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
-      "remote_verification": "Fetched main; all79 selected files matched exact published bytes, including isolated dialog source;12 original PNGs decoded successfully."
+      "remote_verification": "Fetched main; all79 selected files matched exact published bytes, including isolated dialog source;12 original PNGs decoded successfully.",
+      "corrected_device_passes": 6,
+      "corrected_device_failures": 0,
+      "outcome_evidence": "docs/evidence/ci-fd36455.json",
+      "actual_configuration_restored": true,
+      "observed_feedback_limitation": "LOCK and BOTH capture payloads match because queued LOCK success feedback remains visible;OS IDs and persistence prove BOTH application. Separate feedback correction remains pending."
     },
     {
       "id": "T034",
       "title": "Recompose and independently approve Konark Chariot Wheel",
-      "status": "artistic_and_technical_verification_complete_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "artwork/061/review.json",
         "artwork/061/review-independent.json",
@@ -650,12 +662,15 @@
         "Native841x1870; no native full-HD or4K claim",
         "Physical OLED,high-density sharpness and additional OEM crops remain unverified",
         "Whole-collection calibration remains open;001 is provisional"
-      ]
+      ],
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "remote_verification": "All39 selected task files and all3 decoded remote image assets matched exact reviewed bytes.",
+      "remote_receipt": "production/receipts/061.json"
     },
     {
       "id": "T035",
       "title": "Measure and bound offline artwork storage before collection scaling",
-      "status": "verified_decision_prepared_for_related_artwork_checkpoint",
+      "status": "verified",
       "evidence": [
         "docs/ASSET_STORAGE.md",
         "docs/evidence/asset-storage-review.json",
@@ -663,7 +678,28 @@
       ],
       "measured_commit": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
       "decision": "Retain regular Git master provenance and offline WebP delivery; avoid routine duplicate native originals/full-size reproducible crop panels; remeasure after calibration/every25approvals/resolution changes. No service,cost or LFS introduced.",
-      "limitation": "Small dark sub-full-HD sample is not a reliable final-install or clone-size forecast; measure final device-specific bundle before release."
+      "limitation": "Small dark sub-full-HD sample is not a reliable final-install or clone-size forecast; measure final device-specific bundle before release.",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "remote_verification": "Fetched main;all39 associated task files matched actual remote bytes."
+    },
+    {
+      "id": "T036",
+      "title": "Bound UI bitmap ownership and live callbacks;add matching real memory measurement case",
+      "status": "verified_locally_pending_exact_seven_case_device_run",
+      "evidence": [
+        "docs/evidence/runtime-lifecycle-checkpoint.json",
+        "docs/evidence/ui-cache-lifecycle.json",
+        "docs/evidence/live-frame-coalescing.json",
+        "docs/evidence/seventh-device-plan.json"
+      ],
+      "historical_jvm_tests_passed": 78,
+      "host_fixture_tests_passed": 32,
+      "expected_device_cases": 7,
+      "seventh_memory_case_executed": false,
+      "production_source_independent_review": true,
+      "source_scope": "Release UI cache on process stop,refuse late cache admission,clear stopped Compose state without recycling shared images,and coalesce stale live-frame callbacks. No privacy changes.",
+      "local_build_qualification": "Historical75/78-test and supplemental38.216s instrumentation builds retain exact original inputs/artifact hashes. They are not a new exact-head APK. The next CI build will include the newly committed061 asset.",
+      "actual_performance_measurements_for_new_cache": "pending"
     }
   ],
   "blockers": [
@@ -676,10 +712,15 @@
       "id": "B003",
       "description": "Approved native artwork remains below1080-pixel width (013/061841x1870;037810x1800 crop). Representative display sharpness,OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
+    },
+    {
+      "id": "B004",
+      "description": "Transient success feedback can queue a stale LOCK caption after BOTH application and disappear across normal Activity recreation. Wallpaper OS IDs/ownership are correct. Source/test correction is being prepared.",
+      "scope": "UI result feedback;documented in actualfd36455 captures"
     }
   ],
   "release_ready": false,
-  "next_action": "Publish061 individual artwork and related measured storage decision; verify all remote assets. Preserve successful fd36455 six-case evidence,then publish frozen runtime cache/live/seventh-case chunk and finish offline policy.",
+  "next_action": "Publish frozen runtime lifecycle/seventh-case checkpoint with exactfd36455 success evidence and061 remote receipt. Verify remote bytes and exact seven-case execution. Complete offline-policy Gradle/CI integration and latest-result feedback correction;continue001 comparative audit.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -742,7 +783,7 @@
   "calibration": {
     "state": "Owner-preferred013 and independently approved037/061;001 remains provisional",
     "new_scene_production": "Broader scaling waits for061 recalibration and001 comparative audit",
-    "scene061": "Exact master/WebP/thumbnail independently approved; individual remote verification pending",
+    "scene061": "Approved exact processed assets committed and actual remote bytes verified",
     "next_artwork": "After061 remote bytes are verified, conduct001 comparative audit; no automatic approval or regeneration",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
@@ -829,7 +870,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Individually approved061 artwork,its complete review history and related measured asset-retention decision",
+    "current_chunk": "Runtime cache/live lifecycle source and matching seventh-case plan,with preserved exact six-case outcome and061 remote receipt",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
   }
 }

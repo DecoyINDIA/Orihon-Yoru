@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "release_review",
+  "scope": "Read-only review of UI bitmap cache lifetime, retained Compose image state, process lifecycle wiring and proposed emulator measurement case.",
+  "product_findings": "No blocking defect found in the inspected cache ownership/recycle paths. This is bounded source review, not a device or performance result.",
+  "observations": [
+    "Cache mutations and visibility are serialized; stopping UI ownership evicts references and rejects late background admission.",
+    "Eviction does not recycle bitmaps which a painter can still reference. The UI state reference is released when its Activity lifecycle stops.",
+    "Process lifecycle initialization is retained in the manifest; the observer runs at Application scope. Wallpaper-service frame ownership is separate."
+  ],
+  "resolved_test_findings": [
+    {
+      "finding": "The late-result probe recycled its bitmap even if unexpected cache admission made the assertion fail, risking a poisoned cached bitmap.",
+      "resolution": "The finalizer recycles only when the cache does not own the probe."
+    },
+    {
+      "finding": "Requiring a full wallpaper to populate the 16 MiB cache could reject valid larger artwork and allow an oversized late result to evade the admission check.",
+      "resolution": "Use actual bounded Gallery thumbnails for lifecycle ownership and the late-result probe, with an explicit fit check; retain full-wallpaper allocation/timing observations separately."
+    },
+    {
+      "finding": "If the new test class ran first, completing onboarding would prevent the existing smoke class from capturing Welcome.",
+      "resolution": "The memory class now waits for the actual onboarding/navigation state and, when it encounters Welcome, waits for decoded art and uses frame-synchronized DeviceCapture before completion. Original PNG bytes and SHA/device metadata are preserved; capture allocation is disclosed in measurement limits."
+    }
+  ],
+  "new_test_source_sha256": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c",
+  "source_sha256": {
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c"
+  },
+  "remaining_verification": [
+    "Compile and execute the seventh case after the independent six-test scope is published and its run completes.",
+    "Inspect actual Activity stop/resume, cache ownership samples and real decode results on the emulator.",
+    "Physical-device, release startup/frame/battery and long-running live-service measurements remain unverified."
+  ],
+  "tests_run_by_reviewer": 0,
+  "source_edits_by_reviewer": false
+}

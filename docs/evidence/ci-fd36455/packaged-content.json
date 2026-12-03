@@ -1,0 +1,37 @@
+{
+  "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "catalogue_path": "assets/catalogue.json",
+  "content_mode": "development_studies",
+  "catalogue_identities": 366,
+  "approved_count": 2,
+  "provisional_count": 1,
+  "packaged_wallpapers": [
+    {
+      "path": "assets/wallpapers/001.webp",
+      "bytes": 318422,
+      "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "scene_id": 1,
+      "artwork_status": "provisional",
+      "focal_x": 0.55,
+      "focal_y": 0.65
+    },
+    {
+      "path": "assets/wallpapers/013.webp",
+      "bytes": 253722,
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "scene_id": 13,
+      "artwork_status": "approved",
+      "focal_x": 0.64,
+      "focal_y": 0.48
+    },
+    {
+      "path": "assets/wallpapers/037.webp",
+      "bytes": 99186,
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "scene_id": 37,
+      "artwork_status": "approved",
+      "focal_x": 0.535,
+      "focal_y": 0.48
+    }
+  ]
+}

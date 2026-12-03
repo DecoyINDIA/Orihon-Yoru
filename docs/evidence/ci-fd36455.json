@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47139565778",
+  "run_id": 47139565778,
+  "attempt": 1,
+  "overall_status": "passed_exact_six_case_scope_with_documented_feedback_capture_limitation",
+  "jobs": {
+    "build": {
+      "id": 144370998619,
+      "conclusion": "success"
+    },
+    "device": {
+      "id": 144372802920,
+      "conclusion": "success"
+    }
+  },
+  "build_verification": {
+    "core_tests": 42,
+    "app_tests": 28,
+    "jvm_failures": 0,
+    "jvm_errors": 0,
+    "jvm_skipped": 0,
+    "junit_stderr_empty": true,
+    "ci_harness_fixtures": 30,
+    "harness_failures": 0,
+    "lint_errors": 0,
+    "lint_warnings": 23,
+    "artifact_bytes_verified": true,
+    "apk_debug_signature_verified": true,
+    "apk_16k_zip_alignment_verified": true,
+    "aab_bundletool_validation_passed": true,
+    "production_signing_verified": false,
+    "google_play_acceptance_verified": false
+  },
+  "device_execution": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+    "system_light_mode": true,
+    "expected_tests": 6,
+    "started_tests": 6,
+    "completed_tests": 6,
+    "passed_tests": 6,
+    "failed_tests": 0,
+    "skipped_tests": 0,
+    "incomplete_tests": 0,
+    "not_started_tests": 0,
+    "adb_exit_code": 0,
+    "tee_exit_code": 0,
+    "final_codes": [
+      -1
+    ],
+    "raw_stream_sha256": "0afd0e0030a1a12fbb1796e8cea874ee77b3bab1af3e853a1c77c608f34b73db",
+    "independent_parser_matches_downloaded_report": true,
+    "named_outcomes": [
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+        "outcome": "passed"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable",
+        "outcome": "passed"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+        "outcome": "passed"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+        "outcome": "passed"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+        "outcome": "passed"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+        "outcome": "passed"
+      }
+    ]
+  },
+  "resolved_prior_findings": [
+    {
+      "baseline": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+      "finding": "Apply destinations inaccessible at font scale 2.0 in landscape",
+      "evidence": "The unchanged reachability/selection checks for Home, Lock and Both completed. Actual12b capture shows all three choices, the selected Both option and both dialog actions. The title/actions remain outside the scrolled body."
+    },
+    {
+      "baseline": "814fe85e48e974c4e58de6d554d22c4de00c93a8",
+      "finding": "HOME completion polling throws when the Activity temporarily has no Compose hierarchy",
+      "evidence": "The exact HOME case passed all OS ID, persisted ownership/history, journal and screenshot checks. Logcat also records wallpaper completion and an actual resource-update Activity recreation during that case; the positive-anchor polling correction did not suppress failure or change product wallpaper behavior."
+    }
+  ],
+  "observations": [
+    "All six exact named cases completed successfully on the same commit-bound APK/test-APK pair. This is separate from the locally prepared seven-case memory plan.",
+    "The enlarged-type test reached Tonight, full-portrait detail, Apply choices/actions, Collection filters and Settings destination controls at actual font scale 2.0 in a 731 \u00d7 411 dp landscape configuration.",
+    "Actual restoration confirms font setting 1.0, portrait orientation and requested orientation -1 after all layout assertions completed.",
+    "HOME changed the system ID from 0 to 2 and persisted 2. LOCK preserved Home 2 and changed Lock 0 to 3. BOTH changed Home 2 to 4 and represented the shared Lock image as -1; durable ownership matched each actual OS result.",
+    "Ordinary unconstrained WorkManager execution completed without the removed network/foreground-service permissions; its history and wallpaper IDs stayed unchanged.",
+    "Sixteen actual capture files were retrieved and all hashes/dimensions match sidecars. Fifteen image payloads are unique because 08 and 09 captured the same still-visible LOCK snackbar; no extra visual proof is inferred from that duplicate."
+  ],
+  "configuration_restoration": {
+    "schema_version": 1,
+    "original_font_setting": "1.0",
+    "original_requested_orientation": -1,
+    "original_orientation": 1,
+    "layout_assertions_completed": true,
+    "restoration_completed": true,
+    "scope": "Actual font and orientation restoration is recorded separately from layout assertions; no TalkBack or error-state claim.",
+    "restored_font_setting": "1.0",
+    "restored_frame": {
+      "font_scale": 1,
+      "orientation": 1,
+      "requested_orientation": -1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731,
+      "window_width_px": 1080,
+      "window_height_px": 1920
+    },
+    "device_after_restoration": {
+      "api": 36,
+      "model": "Android SDK built for x86_64",
+      "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "application_id": "com.orihon.yoru.debug",
+      "version": "0.1.0-preview",
+      "ui_mode": 17,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731,
+      "process_pss_kib": 140453,
+      "managed_heap_used_bytes": 9706272,
+      "native_heap_allocated_bytes": 30922096,
+      "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile"
+    }
+  },
+  "home_application": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17,
+    "font_scale": 1,
+    "orientation": 1,
+    "screen_width_dp": 411,
+    "screen_height_dp": 731,
+    "process_pss_kib": 140854,
+    "managed_heap_used_bytes": 8619104,
+    "native_heap_allocated_bytes": 30753600,
+    "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile",
+    "scene_id": 1,
+    "surface": "HOME",
+    "before_wallpaper_id": 0,
+    "after_wallpaper_id": 2,
+    "persisted_wallpaper_id": 2,
+    "observed_apply_elapsed_ms": 1690,
+    "measurement_note": "Single emulator UI-to-persist observation, not a benchmark",
+    "existing_wallpaper_pixels_read": false
+  },
+  "wallpaper_destinations": [
+    {
+      "surface": "LOCK",
+      "scene_id": 1,
+      "home_before": 2,
+      "home_after": 2,
+      "lock_before": 0,
+      "lock_after": 3,
+      "persisted_ownership": {
+        "home": 2,
+        "lock": 3
+      }
+    },
+    {
+      "surface": "BOTH",
+      "scene_id": 1,
+      "home_before": 2,
+      "home_after": 4,
+      "lock_before": 3,
+      "lock_after": -1,
+      "persisted_ownership": {
+        "home": 4,
+        "lock": -1
+      }
+    }
+  ],
+  "ordinary_worker": {
+    "work_id": "0979f4bb-db5e-46e4-aaea-5973b3a055c2",
+    "platform_job_id": 0,
+    "state": "SUCCEEDED",
+    "run_attempt_count": 1,
+    "requested_permissions": [
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.SET_WALLPAPER",
+      "android.permission.WAKE_LOCK",
+      "com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "history_unchanged": true,
+    "wallpaper_ids_unchanged": true,
+    "enqueue_to_completion_ms": 15045,
+    "timing_limit": "Includes the deliberately requested 15-second initial delay; this is not a scheduling latency benchmark, Doze test or exact-midnight guarantee."
+  },
+  "content": {
+    "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+    "catalogue_path": "assets/catalogue.json",
+    "content_mode": "development_studies",
+    "catalogue_identities": 366,
+    "approved_count": 2,
+    "provisional_count": 1,
+    "packaged_wallpapers": [
+      {
+        "path": "assets/wallpapers/001.webp",
+        "bytes": 318422,
+        "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+        "scene_id": 1,
+        "artwork_status": "provisional",
+        "focal_x": 0.55,
+        "focal_y": 0.65
+      },
+      {
+        "path": "assets/wallpapers/013.webp",
+        "bytes": 253722,
+        "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+        "scene_id": 13,
+        "artwork_status": "approved",
+        "focal_x": 0.64,
+        "focal_y": 0.48
+      },
+      {
+        "path": "assets/wallpapers/037.webp",
+        "bytes": 99186,
+        "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+        "scene_id": 37,
+        "artwork_status": "approved",
+        "focal_x": 0.535,
+        "focal_y": 0.48
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "00-welcome-system-light.png",
+      "bytes": 377109,
+      "sha256": "b1305bc1cd6033c3593a495295280f18e6cf9047f58dffe84dc87bf266926adb",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "11ab9503b47bc638f945371e22342672f4eb1d57e9252ea8cc4e5387b9939651"
+    },
+    {
+      "file": "01-tonight-system-light.png",
+      "bytes": 538659,
+      "sha256": "1d33c18c03de42148a6c99f232beec277dc21ad30942f64b27cdedc8ce4ec572",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "1995571ea9bc4a38610af3a6f0cbfa50fbb2a294eb9e1e53131792b9c1e9bb15"
+    },
+    {
+      "file": "02-scene-detail-system-light.png",
+      "bytes": 1006963,
+      "sha256": "636670f50449513ad3d3e11b583d87e86810371caff32182b902109fea34d1b0",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "f8bf79292c7ffaa3c44c4ae61601741704c4486e9d9b8b140855f8b7eb21d475"
+    },
+    {
+      "file": "03-apply-preview-system-light.png",
+      "bytes": 320753,
+      "sha256": "39ac506de8df96c46af7673b036cef6623031f6d8eedee5f40c1e7d62eec7c5b",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "b7f4f254da6a19437dbabdd805bf65ee882e1ab9224a71a9076ef2e1e274cb94"
+    },
+    {
+      "file": "04-collection-system-light.png",
+      "bytes": 616973,
+      "sha256": "e1817c42cbf83b9fa3361a53405f81b138719e16796fe937c155c80b452ed1b9",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "a46228964c5f3f9ed222f8ee05f1a0fb6893bc9deabe9552664a2f161fb9e35d"
+    },
+    {
+      "file": "05-settings-system-light.png",
+      "bytes": 153963,
+      "sha256": "f3a59df9dedd03797bd846e7c12dff15d2b60fe94c4862ca06007cafaa386f7e",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "4abac62fe71ae316a4a3aa24ffbd0cb9af5747694a3b2bdca1c2d97a50ed66f2"
+    },
+    {
+      "file": "06-privacy-system-light.png",
+      "bytes": 144132,
+      "sha256": "8da57e1aa0f2b7eeba8f1a7dc3a85a113a36b54727682c2d0a9017d1081ecaa3",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "6753f18e7f25a881df260f35e487d8c94d2f0aaedc4bce78a045637d39b7c576"
+    },
+    {
+      "file": "07-after-real-wallpaper-apply.png",
+      "bytes": 537665,
+      "sha256": "7aaa55f13f52abd73fedfb20a2a3a532dfd4a314c6e60123e1b4894520f838b9",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "6f9cad5056f19acb710817b2a8ec278debdbf87742534801f543c0893b3d58ee"
+    },
+    {
+      "file": "08-after-lock-apply.png",
+      "bytes": 541497,
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "a35879e09fd46c9625d7de2cf3e284f3a0de869bd2f15df6c0a0cf02bbd99441"
+    },
+    {
+      "file": "09-after-both-apply.png",
+      "bytes": 541497,
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "width": 1080,
+      "height": 1920,
+      "font_scale": 1,
+      "orientation": 1,
+      "sidecar_sha256": "648d8655f2fa614db36205deaee7d965ebf0c15fb02771f09c7834ca1efd2446"
+    },
+    {
+      "file": "10-tonight-large-type-landscape.png",
+      "bytes": 200479,
+      "sha256": "7990f8ff859abe4de7c46403320acfbcca4fc87509648b2f071322cd4f4f7fe1",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "bda48f5cecfd2e77f5fe7c009c6f92b528302a6ee439721a68e077a008a9acea"
+    },
+    {
+      "file": "11-detail-large-type-landscape.png",
+      "bytes": 346167,
+      "sha256": "0b71bf1b2f5b86f9e7f5967783f291feded57f76e93735c2827f5f0bc9c7f9ec",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "8f66fc651849135b8ff431ad04dd51a745b70d64fc29ee7b232d2e0a6473e954"
+    },
+    {
+      "file": "12-apply-large-type-landscape.png",
+      "bytes": 84544,
+      "sha256": "7ee5b1089d9b81c59650ced755971b4cd26106d2167851daa2b353a511b2bcbd",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "c8bbe5b2adea0a528952662e60c30f56c020e928f41124c7d2d0d76d56d5f4e2"
+    },
+    {
+      "file": "12b-apply-destinations-large-type-landscape.png",
+      "bytes": 74874,
+      "sha256": "414d49d36156fa57df16e473f4130f794c25d045c3856baf2d8c7ba1737332fd",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "e85679d45e04b46738cc85b8abeef283be950d468168b74ffd5e19f8481e1378"
+    },
+    {
+      "file": "13-collection-large-type-landscape.png",
+      "bytes": 93700,
+      "sha256": "0da4d087a5210ab0d92174116bc2f86808be89459780bb567c4758b1767d1333",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "999a693468d14551f62947376ea3dabf71c0d3e10c7e3b165e624467b809fb71"
+    },
+    {
+      "file": "14-settings-large-type-landscape.png",
+      "bytes": 120385,
+      "sha256": "bccd1f23cfa6f31820a3b8b829b4aa42138cb3399a55fbbfe7afc9b569cba0cb",
+      "width": 1920,
+      "height": 1080,
+      "font_scale": 2,
+      "orientation": 2,
+      "sidecar_sha256": "70a4dd5271fa6865a0d162f68f59685c639536574ae7c39faddd403309d010fa"
+    }
+  ],
+  "independent_visual_review": {
+    "reviewer": "catalogue_art",
+    "record": "ci-fd36455/independent-visual-review.json",
+    "inspected_capture_records": 9,
+    "unique_inspected_image_payloads": 8,
+    "confirmed": "Repaired destination choices in 12b and reachable Collection/Settings content in 13/14.",
+    "root_review": "Root separately viewed 12b and confirmed all destination choices are visible."
+  },
+  "remaining_feedback_capture_finding": {
+    "status": "open_separate_follow_up",
+    "files": [
+      "08-after-lock-apply.png",
+      "09-after-both-apply.png"
+    ],
+    "identical_png_sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+    "observed_message": "Lock-screen wallpaper set.",
+    "interpretation": "The BOTH capture is a genuine app frame taken after successful OS/persistence verification, but it still displays the earlier queued LOCK success message. It is not visual confirmation of the BOTH destination, and it does not overturn the independently verified platform result.",
+    "next_action": "Diagnose and correct latest-operation feedback in a separate source patch, then synchronize capture with a positively displayed matching success message. Keep the frozen cache/live/runtime checkpoint separate."
+  },
+  "measurement_scope": {
+    "home_apply_elapsed_ms": 1690,
+    "home_apply_note": "One instrumented emulator UI-to-persist observation, not a benchmark.",
+    "process_memory_note": "Recorded PSS/native/managed values are point-in-time instrumented emulator samples. No release performance, battery or representative-device claim."
+  },
+  "limits": [
+    "The exact build contains 2 approved wallpapers and 1 provisional development study across 366 catalogue identities. It is not a complete release collection.",
+    "After-apply screenshots are app views. Launcher and lock-screen rendering/cropping on physical devices or other OEMs is not established by these captures.",
+    "No TalkBack, keyboard traversal, failed-apply dialog state, every viewport, lower Settings content, Doze, device reboot or release-performance coverage is claimed from this six-case run.",
+    "The seventh cache/memory case and pending live/cache runtime changes are not included in these exact APKs or these six passes.",
+    "The stale queued feedback/capture finding remains open; a successful CI run does not establish an absence of product defects.",
+    "Production signing, full release content, final release manifest and Google Play submission remain separate release gates."
+  ],
+  "next_action": "Publish this preserved exact-scope outcome with the next related runtime verification checkpoint, then execute its separately declared seven-case plan. Keep the stale-feedback follow-up and offline-policy work explicit.",
+  "compressed_log_original_sha256": {
+    "logcat.txt": "d218ca58ee9f3bde108a0778291e1108247712362097c808c9432a9e8ac9ed92",
+    "build-job.log": "0ec9c5df1be54f6a009cca8e283973d5bef8f4e301bc6b1adaa9119a57200f51",
+    "device-job.log": "4e4b44d217bd20eb7ff08e681a40d03dd310ea510274168ec5c0f2ce52e753f5"
+  },
+  "evidence_sha256": {
+    "apk-16k-zip-alignment.txt": "5412f0d4d84e90d7fd9583460aacd6a5f684fd0d8374c081bea904b58f69d5d9",
+    "apk-signature.txt": "2b32993f0745a5ff11e83084265d0f2074418f236a01a34b951e99bc25435b0e",
+    "artifact-verification.json": "5e380815ec76fe7bd0cf28d57eea552765971767c7bd91cfd1dc40133decbc2e",
+    "binary-validation.json": "9ed17fabc27e613c7b58507788838bb79641035f8c945bf47d4e4ee82bf3c92b",
+    "build-job.log.gz": "c63027066220275bba10bb45561ee2712e9fe55722a493b4719cba4d7e20e2d2",
+    "build-verification.json": "33226526dd7c392737cf5e160ebbb98777480cc45925ba772a005e1cf40a1046",
+    "bundletool-validate.txt": "4c325ac9e7cbabb8313344394c5cee6e76ddf974a842865d529ddbac8ca7ed5e",
+    "debug-artifact.json": "0d4a01c72f53c86697f26821027eecf43e161b7304af5d4137175a5c6090f910",
+    "device-artifact.json": "92bbdc429b2c09e2a1aec273c9b9266a1e32f73a537e2956dc2cfa00ac23db02",
+    "device-job.log.gz": "2dc6bfb93cb36c2211240fe7458d3e3b32aab3c5116a46ddeec6ef2781f42ffa",
+    "device-junit.xml": "379ae38f8f62755f1597426251de80f615171014ec53b94f3985dedf24d65457",
+    "harness-tests.txt": "61ecaec987b9ee4357adb77daf40aca5544b4de656b44cb4a582294ee2165e12",
+    "home-apply-lifecycle.log": "072692835d8b3bbae4a3fe902ce6462f44d9c5359a23bca5275d2d83386e21dd",
+    "independent-verification.json": "2bbd23b7acdca103f4f04d2d52cd602bda9d7271c309d146dcf5e901aca9c714",
+    "independent-visual-review.json": "dbe0e14b4129c9a02cf1b9d13bce8773c84cbbe01362817357726ff02421bbec",
+    "installed-instrumentation.txt": "ff6bed06adf9915f4b0df1ff869adb53845408d0ea414c79e4bf37709e8cba58",
+    "instrumentation-process-status.json": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd",
+    "instrumentation-result.json": "b9c9550afd4190ff4da005553f524ad88da290d434484143a7956f01047ae31c",
+    "instrumentation.txt": "0afd0e0030a1a12fbb1796e8cea874ee77b3bab1af3e853a1c77c608f34b73db",
+    "jvm/TEST-com.orihon.yoru.core.ImagePlacementTest.xml": "d580d0aa4ee77c0f78346f6ee0a3a791ed7c9fb97a9503562f6cd95f86cd50d3",
+    "jvm/TEST-com.orihon.yoru.core.RotationTest.xml": "c21d3173082bb9201fa9a27e40cdfb786e6b0a4716c6f533cfb4a03df2482141",
+    "jvm/TEST-com.orihon.yoru.core.ScheduleTest.xml": "af8ad6a0d3a04f1f0aee6d7a3af781695f364b9892d25c30a5c298249c2055f9",
+    "jvm/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml": "9a15171f9eca2c12234ff696309fcf3561b264a9cd1a487c2e842d1064e3d291",
+    "jvm/TEST-com.orihon.yoru.data.RotationStoreTest.xml": "0f1260e266e09bbb06a8aeb32f5b1c2f560d9fea004d86db87c13d3e0f450e37",
+    "jvm/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml": "0ebdac1ca1794e5ac4e006a9c4cd5d018e2db3c79d237c96535114616c5d367f",
+    "lint-results-debug.txt": "20df69d4eabd2fc4421217f1d0316456788f34d19f15b59206fa9ed9ff7f7891",
+    "lint-results-debug.xml": "95ab73ed8cb86af08c0e9f1b88650f55656e98811fc511427f9afdd7a6dc4550",
+    "logcat.txt.gz": "07134a7ded252f46ec2e87160bc3b5bfe146a2538a18b5781999c71cebb2b7bc",
+    "memory-after-tests.txt": "8d358401471b53527318fac9801a19782c2be4781aba810ce80896bd26d27eeb",
+    "package.txt": "896df60a7e0ca1d8761d44da2e85e0fe92b11cd0ffb43932c4a3c21fbfa364a7",
+    "packaged-content.json": "d1061f037f519c25339c72dc9b68c53c8e3b5b30c2a81870c3c2a06a39c82e40",
+    "production-validation.json": "643e465cbf3081ec1cbd283c3120facaaeaaf00ec7be425fc3f4efcdd2dc8540",
+    "screenshots/00-welcome-system-light.json": "11ab9503b47bc638f945371e22342672f4eb1d57e9252ea8cc4e5387b9939651",
+    "screenshots/00-welcome-system-light.png": "b1305bc1cd6033c3593a495295280f18e6cf9047f58dffe84dc87bf266926adb",
+    "screenshots/01-tonight-system-light.json": "1995571ea9bc4a38610af3a6f0cbfa50fbb2a294eb9e1e53131792b9c1e9bb15",
+    "screenshots/01-tonight-system-light.png": "1d33c18c03de42148a6c99f232beec277dc21ad30942f64b27cdedc8ce4ec572",
+    "screenshots/02-scene-detail-system-light.json": "f8bf79292c7ffaa3c44c4ae61601741704c4486e9d9b8b140855f8b7eb21d475",
+    "screenshots/02-scene-detail-system-light.png": "636670f50449513ad3d3e11b583d87e86810371caff32182b902109fea34d1b0",
+    "screenshots/03-apply-preview-system-light.json": "b7f4f254da6a19437dbabdd805bf65ee882e1ab9224a71a9076ef2e1e274cb94",
+    "screenshots/03-apply-preview-system-light.png": "39ac506de8df96c46af7673b036cef6623031f6d8eedee5f40c1e7d62eec7c5b",
+    "screenshots/04-collection-system-light.json": "a46228964c5f3f9ed222f8ee05f1a0fb6893bc9deabe9552664a2f161fb9e35d",
+    "screenshots/04-collection-system-light.png": "e1817c42cbf83b9fa3361a53405f81b138719e16796fe937c155c80b452ed1b9",
+    "screenshots/05-settings-system-light.json": "4abac62fe71ae316a4a3aa24ffbd0cb9af5747694a3b2bdca1c2d97a50ed66f2",
+    "screenshots/05-settings-system-light.png": "f3a59df9dedd03797bd846e7c12dff15d2b60fe94c4862ca06007cafaa386f7e",
+    "screenshots/06-privacy-system-light.json": "6753f18e7f25a881df260f35e487d8c94d2f0aaedc4bce78a045637d39b7c576",
+    "screenshots/06-privacy-system-light.png": "8da57e1aa0f2b7eeba8f1a7dc3a85a113a36b54727682c2d0a9017d1081ecaa3",
+    "screenshots/07-after-real-wallpaper-apply.json": "6f9cad5056f19acb710817b2a8ec278debdbf87742534801f543c0893b3d58ee",
+    "screenshots/07-after-real-wallpaper-apply.png": "7aaa55f13f52abd73fedfb20a2a3a532dfd4a314c6e60123e1b4894520f838b9",
+    "screenshots/08-after-lock-apply.json": "a35879e09fd46c9625d7de2cf3e284f3a0de869bd2f15df6c0a0cf02bbd99441",
+    "screenshots/08-after-lock-apply.png": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+    "screenshots/09-after-both-apply.json": "648d8655f2fa614db36205deaee7d965ebf0c15fb02771f09c7834ca1efd2446",
+    "screenshots/09-after-both-apply.png": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+    "screenshots/10-tonight-large-type-landscape.json": "bda48f5cecfd2e77f5fe7c009c6f92b528302a6ee439721a68e077a008a9acea",
+    "screenshots/10-tonight-large-type-landscape.png": "7990f8ff859abe4de7c46403320acfbcca4fc87509648b2f071322cd4f4f7fe1",
+    "screenshots/11-detail-large-type-landscape.json": "8f66fc651849135b8ff431ad04dd51a745b70d64fc29ee7b232d2e0a6473e954",
+    "screenshots/11-detail-large-type-landscape.png": "0b71bf1b2f5b86f9e7f5967783f291feded57f76e93735c2827f5f0bc9c7f9ec",
+    "screenshots/12-apply-large-type-landscape.json": "c8bbe5b2adea0a528952662e60c30f56c020e928f41124c7d2d0d76d56d5f4e2",
+    "screenshots/12-apply-large-type-landscape.png": "7ee5b1089d9b81c59650ced755971b4cd26106d2167851daa2b353a511b2bcbd",
+    "screenshots/12b-apply-destinations-large-type-landscape.json": "e85679d45e04b46738cc85b8abeef283be950d468168b74ffd5e19f8481e1378",
+    "screenshots/12b-apply-destinations-large-type-landscape.png": "414d49d36156fa57df16e473f4130f794c25d045c3856baf2d8c7ba1737332fd",
+    "screenshots/13-collection-large-type-landscape.json": "999a693468d14551f62947376ea3dabf71c0d3e10c7e3b165e624467b809fb71",
+    "screenshots/13-collection-large-type-landscape.png": "0da4d087a5210ab0d92174116bc2f86808be89459780bb567c4758b1767d1333",
+    "screenshots/14-settings-large-type-landscape.json": "70a4dd5271fa6865a0d162f68f59685c639536574ae7c39faddd403309d010fa",
+    "screenshots/14-settings-large-type-landscape.png": "bccd1f23cfa6f31820a3b8b829b4aa42138cb3399a55fbbfe7afc9b569cba0cb",
+    "screenshots/configuration-restoration.json": "7983ac0d1908df64f1d20c03a6c967038b1fb64c2b9f45f207cde8bc45589b73",
+    "screenshots/large-type-progress.json": "dd2502d46c4126be2611c4bcf9936d90cba38c10b1e6e7f0b04fb15d70da7d14",
+    "screenshots/ordinary-worker.json": "c13e511cef375f6d9ec52894efb4f0971c2f44a3c9708464da0b62bdb719a014",
+    "screenshots/wallpaper-apply.json": "35ab002dca28b39b1aa736d58787eb2131b4fa42faeaf2cc69c1ebc2a7502d0f",
+    "screenshots/wallpaper-destinations.json": "db60e11259337b5e039e4cd753cfd83bf38d4f90dd5b6ae6a0f118d82ffd9d17",
+    "test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+    "verification-artifact.json": "d93340ca9cffda141e187298816a19c8c37a164c622ac8be384e70173d474fd8",
+    "verified-inputs.json": "dba0a2632d26cdf0b6957793bd510d5d54634834ce0470a252e0035ee1d63e04",
+    "workflow-metadata.json": "65b8b76a8a2298ce8e1814680e381b8eec4c9cee22ab026b0282ee9241912605"
+  }
+}

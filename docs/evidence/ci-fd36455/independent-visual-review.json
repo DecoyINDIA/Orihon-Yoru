@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:42:47.069407+00:00",
+  "reviewer": "catalogue_art independent actual-pixel review",
+  "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "actions_run_id": "47139565778",
+  "scope": "Nine supplied PNG records verified against sidecars. Eight unique image payloads inspected visually; frame09 is byte-identical to visually inspected frame08. Actual large-type conditions are font scale 2.0, 731×411dp landscape on the API36 emulator. No source edits or new test execution by this reviewer.",
+  "verdict": "The previously demonstrated large-text Apply destination reachability defect is resolved in the inspected run. Newly reached Collection and Settings controls are visibly legible. One separate stale-success-message/capture issue remains in the after-BOTH frame; do not use it as visual proof of BOTH feedback.",
+  "actual_images": [
+    {
+      "path": "research/ci/fd36455/device/screenshots/07-after-real-wallpaper-apply.png",
+      "bytes": 537665,
+      "sha256": "7aaa55f13f52abd73fedfb20a2a3a532dfd4a314c6e60123e1b4894520f838b9",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/07-after-real-wallpaper-apply.json",
+        "bytes": 862,
+        "sha256": "6f9cad5056f19acb710817b2a8ec278debdbf87742534801f543c0893b3d58ee"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 1,
+        "orientation": 1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/08-after-lock-apply.png",
+      "bytes": 541497,
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/08-after-lock-apply.json",
+        "bytes": 852,
+        "sha256": "a35879e09fd46c9625d7de2cf3e284f3a0de869bd2f15df6c0a0cf02bbd99441"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 1,
+        "orientation": 1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/09-after-both-apply.png",
+      "bytes": 541497,
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/09-after-both-apply.json",
+        "bytes": 852,
+        "sha256": "648d8655f2fa614db36205deaee7d965ebf0c15fb02771f09c7834ca1efd2446"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 1,
+        "orientation": 1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/10-tonight-large-type-landscape.png",
+      "bytes": 200479,
+      "sha256": "7990f8ff859abe4de7c46403320acfbcca4fc87509648b2f071322cd4f4f7fe1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/10-tonight-large-type-landscape.json",
+        "bytes": 864,
+        "sha256": "bda48f5cecfd2e77f5fe7c009c6f92b528302a6ee439721a68e077a008a9acea"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/11-detail-large-type-landscape.png",
+      "bytes": 346167,
+      "sha256": "0b71bf1b2f5b86f9e7f5967783f291feded57f76e93735c2827f5f0bc9c7f9ec",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/11-detail-large-type-landscape.json",
+        "bytes": 863,
+        "sha256": "8f66fc651849135b8ff431ad04dd51a745b70d64fc29ee7b232d2e0a6473e954"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/12-apply-large-type-landscape.png",
+      "bytes": 84544,
+      "sha256": "7ee5b1089d9b81c59650ced755971b4cd26106d2167851daa2b353a511b2bcbd",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/12-apply-large-type-landscape.json",
+        "bytes": 862,
+        "sha256": "c8bbe5b2adea0a528952662e60c30f56c020e928f41124c7d2d0d76d56d5f4e2"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "bytes": 74874,
+      "sha256": "414d49d36156fa57df16e473f4130f794c25d045c3856baf2d8c7ba1737332fd",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/12b-apply-destinations-large-type-landscape.json",
+        "bytes": 877,
+        "sha256": "e85679d45e04b46738cc85b8abeef283be950d468168b74ffd5e19f8481e1378"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/13-collection-large-type-landscape.png",
+      "bytes": 93700,
+      "sha256": "0da4d087a5210ab0d92174116bc2f86808be89459780bb567c4758b1767d1333",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/13-collection-large-type-landscape.json",
+        "bytes": 867,
+        "sha256": "999a693468d14551f62947376ea3dabf71c0d3e10c7e3b165e624467b809fb71"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/14-settings-large-type-landscape.png",
+      "bytes": 120385,
+      "sha256": "bccd1f23cfa6f31820a3b8b829b4aa42138cb3399a55fbbfe7afc9b569cba0cb",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sidecar": {
+        "path": "research/ci/fd36455/device/screenshots/14-settings-large-type-landscape.json",
+        "bytes": 865,
+        "sha256": "70a4dd5271fa6865a0d162f68f59685c639536574ae7c39faddd403309d010fa"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "configuration": {
+        "api": 36,
+        "model": "Android SDK built for x86_64",
+        "ui_mode": 17,
+        "font_scale": 2,
+        "orientation": 2,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "APPLY-DESTINATION-CLIPPED",
+      "status": "resolved_in_recorded_configuration",
+      "evidence": [
+        "12-apply-large-type-landscape.png",
+        "12b-apply-destinations-large-type-landscape.png"
+      ],
+      "observation": "The initial dialog still needs scrolling at this enlarged text size. After the recorded scroll,12b shows Home, Lock and Both completely within the body, with Both visibly selected. The title, Set wallpaper and Cancel remain visible. The explanatory text can occupy different scroll positions without shrinking it.",
+      "runtime_corroboration": "The test source iterates all three target controls, requires reachability, clicks and checks selection, then captures12b. It also checks Confirm/Cancel reachability and cancels. The exact run completes this case successfully.",
+      "limit": "This confirms the tested font/window combination and normal dialog state, not TalkBack or error-state behavior."
+    },
+    {
+      "id": "TONIGHT-DETAIL-LARGE-TYPE",
+      "status": "observed_no_new_defect",
+      "observation": "At the recorded scrolled Tonight position, the title/category, Apply, bookmark and navigation labels are visible. In Detail, the complete narrow portrait fits between header and sticky Apply action without visible stretching. The Tonight hero is partly scrolled above the viewport; no claim that all content fits simultaneously is made."
+    },
+    {
+      "id": "COLLECTION-LARGE-TYPE",
+      "status": "observed_no_new_defect_in_captured_controls",
+      "observation": "The collection heading/count, search field, selected category, Saved filter and bottom navigation are visible and legible. The test has actually opened and chosen a category before this frame.",
+      "limit": "No artwork tile is visible in this particular large-text frame. The source puts header and artwork items in one LazyVerticalGrid, but this screenshot/test segment does not independently prove large-text gallery-tile interaction or preview opening from that grid."
+    },
+    {
+      "id": "SETTINGS-LARGE-TYPE",
+      "status": "observed_no_new_defect_in_captured_controls",
+      "observation": "At the recorded scrolled position, the rotation switch/label, explanatory copy, destination heading and Home/Lock/Both controls are visible. Home is selected. Navigation remains visible. Upper section heading content is scrolled partly off-screen; this is not an observed inaccessible-control defect.",
+      "limit": "The captured scope ends at the daily controls. Lower picker/about/privacy/license sections at this font/window size are not shown."
+    },
+    {
+      "id": "BOTH-STALE-SUCCESS-FRAME",
+      "status": "confirmed_visual_feedback_or_capture_timing_issue",
+      "evidence": [
+        "08-after-lock-apply.png",
+        "09-after-both-apply.png"
+      ],
+      "observation": "The two PNG files are byte-identical, including the visible text “Lock-screen wallpaper set.” The frame labelled after-BOTH therefore still displays the preceding LOCK success message.",
+      "actual_application_status": "The passed destination case and wallpaper-destinations.json record BOTH with Home ID2→4 and Lock ID3→−1, persisted as Home4/Lock−1. This metadata supports successful BOTH application; the stale message does not establish a wallpaper-application failure.",
+      "source_context": "The tested UI maps BOTH to a distinct both-screens resource and invokes snackbar.showSnackbar without dismissing prior feedback. The tested destination loop waits for actual platform/persisted state and artwork readiness, then captures without waiting for the matching success text. The visible stale message is consistent with queued prior feedback; this review does not infer another unobserved cause.",
+      "next_action": "Preserve the existing PNG as diagnostic evidence. In a separate verified change, wait for the destination-specific success message before capturing destination feedback. Assess whether new success feedback should replace older queued success messages for rapid user actions; do not silently alter the frozen run."
+    },
+    {
+      "id": "PORTRAIT-POST-APPLY",
+      "status": "observed",
+      "observation": "07 shows the returned Tonight screen after the HOME case with the complete portrait hero, title/category, Apply, bookmark and navigation visible.08 shows the same app layout with a legible LOCK snackbar. These are application screens, not screenshots of the Android Home or Lock surfaces."
+    },
+    {
+      "id": "DARK-SURFACES",
+      "status": "observed",
+      "observation": "All inspected app and dialog surfaces remain dark under sidecar ui_mode17. Bright system symbols and warm selected controls are legible. Stills cannot certify the absence of transient light flashes."
+    }
+  ],
+  "run_records": [
+    {
+      "path": "research/ci/fd36455/device/verified-inputs.json",
+      "bytes": 1657,
+      "sha256": "dba0a2632d26cdf0b6957793bd510d5d54634834ce0470a252e0035ee1d63e04"
+    },
+    {
+      "path": "research/ci/fd36455/device/instrumentation-result.json",
+      "bytes": 1592,
+      "sha256": "b9c9550afd4190ff4da005553f524ad88da290d434484143a7956f01047ae31c"
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/configuration-restoration.json",
+      "bytes": 1222,
+      "sha256": "7983ac0d1908df64f1d20c03a6c967038b1fb64c2b9f45f207cde8bc45589b73"
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/large-type-progress.json",
+      "bytes": 7214,
+      "sha256": "dd2502d46c4126be2611c4bcf9936d90cba38c10b1e6e7f0b04fb15d70da7d14"
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/wallpaper-destinations.json",
+      "bytes": 1227,
+      "sha256": "db60e11259337b5e039e4cd753cfd83bf38d4f90dd5b6ae6a0f118d82ffd9d17"
+    }
+  ],
+  "source_records": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+      "sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+      "sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000"
+    }
+  ],
+  "run_results_read": {
+    "expected": 6,
+    "started": 6,
+    "completed": 6,
+    "passed": 6,
+    "failed": 0,
+    "protocol_errors": [],
+    "large_type_layout_assertions_completed": true,
+    "configuration_restoration_completed": true,
+    "restored_font_scale": 1.0,
+    "restored_orientation": "portrait",
+    "note": "These are the supplied actual-run records, read by this reviewer. This reviewer did not execute the run."
+  },
+  "duplicate_capture_payload": {
+    "files": [
+      "08-after-lock-apply.png",
+      "09-after-both-apply.png"
+    ],
+    "byte_identical": true,
+    "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+    "interpretation": "Same visible app frame, not independent visual evidence of two different destination messages."
+  },
+  "remaining_limits": [
+    "No TalkBack, switch-access, hardware-keyboard, error-state, physical-phone or OEM behavior is inferred.",
+    "No performance, memory ceiling or battery conclusion is drawn from screenshot sidecars.",
+    "Collection artwork count3 is the current bundled development scope, not proof of complete366 production content.",
+    "Scene001 appearing in device captures remains a development asset; this UI review grants no artistic approval.",
+    "The six passing tests do not establish that every screen/state or every font/window configuration is defect-free."
+  ],
+  "production_mutations": false,
+  "tests_executed_by_reviewer": false
+}

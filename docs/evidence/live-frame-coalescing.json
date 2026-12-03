@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T14:12:33.915532+00:00",
+  "task": "Coalesce an older live-frame timer when its newer explicit refresh starts",
+  "base_repository_head_at_recording": "a9a5f9788d70efd3cbb54a1e88d561dfb1d5f8e1",
+  "source_sha256": {
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a"
+  },
+  "confirmed_defect": "An explicit refresh queued during a draw could survive alongside that draw's delayed midnight or retry callback. After the newer refresh completed, both delayed callbacks remained. The deterministic baseline observed two callbacks instead of one in both overlap cases.",
+  "correction": "Remove queued instances of this engine's frame Runnable at renderFrame entry, before reading current repository and surface state. Requests arriving during the active draw remain queued. The next refresh removes the previous frame's stale delayed callback when it starts.",
+  "production_behavior_change_lines": 1,
+  "regression": {
+    "before": {
+      "tests": 3,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "system_out_characters": 0,
+      "system_err_characters": 0,
+      "cases": [
+        {
+          "name": "refreshDuringPresentationLeavesOneMidnightCallbackAndStillRedraws",
+          "failures": [
+            "java.lang.AssertionError: A successful refresh must leave one future midnight callback expected:<1> but was:<2>"
+          ]
+        },
+        {
+          "name": "successfulRefreshAlsoReplacesTheOlderFailedFramesRetry",
+          "failures": [
+            "java.lang.AssertionError: A successful refresh must not retain the older one-second retry expected:<1> but was:<2>"
+          ]
+        },
+        {
+          "name": "hidingDuringPresentationCancelsTheQueuedRefreshAndFutureTimer",
+          "failures": []
+        }
+      ]
+    },
+    "after": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "system_out_characters": 0,
+      "system_err_characters": 0,
+      "cases": [
+        {
+          "name": "refreshDuringPresentationLeavesOneMidnightCallbackAndStillRedraws",
+          "failures": []
+        },
+        {
+          "name": "successfulRefreshAlsoReplacesTheOlderFailedFramesRetry",
+          "failures": []
+        },
+        {
+          "name": "hidingDuringPresentationCancelsTheQueuedRefreshAndFutureTimer",
+          "failures": []
+        }
+      ]
+    }
+  },
+  "test_methodology": {
+    "environment": "Robolectric 4.18.1, SDK 36, paused renderer Handler looper, existing JUnit4 dependency. No new dependency.",
+    "production_paths": "Actual PaperEngine, Handler queue and YoruRepository execution. A latch holds the controlled Surface lock while the main/test thread queues an explicit onSurfaceRedrawNeeded request. The newer request must actually post a frame before the queue-count assertion.",
+    "fixtures": [
+      "Plain test Application and explicitly initialized WorkManager; a YoruApplication object is only a repository holder for the service. This does not test app startup.",
+      "Neutral empty catalogue isolates scheduling from artwork production and decoding.",
+      "System-supplied attached drawing/non-preview flags and controlled Android Surface calls.",
+      "API 36 message queue inspected under its lock, counting only this Handler and its frame Runnable; fixed sleeps are not used to create the overlap."
+    ],
+    "controls": [
+      "The midpoint retains the queued refresh and older delayed callback. Removing callbacks at completion would discard the newer draw and fail this test.",
+      "Successful overlap checks the refreshed frame is drawn and the following scheduled check retains one callback.",
+      "Transient-failure overlap checks its obsolete retry is removed after the refreshed frame succeeds.",
+      "Hiding during a held draw leaves no queued refresh or future timer."
+    ]
+  },
+  "fixture_setup_history": "Earlier setup attempts corrected an unattached-engine flag and an unsupported paused-queue inspection API. A first passing replay revealed fixture-only WorkManager startup exceptions in stderr; explicit initialization removed them. Final before/after records bind the cleaned unchanged fixture and have empty stdout/stderr. These setup issues were not classified as production defects.",
+  "verification": {
+    "build_status": "passed",
+    "command": [
+      ":core:test",
+      ":app:testDebugUnitTest",
+      ":app:lintDebug",
+      ":app:assembleDebug",
+      ":app:bundleDebug",
+      ":app:assembleDebugAndroidTest",
+      "--console=plain"
+    ],
+    "elapsed_build_text": "53s",
+    "input_changes_during_build": [],
+    "unit_tests": {
+      "total": 78,
+      "core": 42,
+      "app": 36,
+      "new_cases": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "all_suite_stderr_empty": true,
+      "execution_note": "The 36 app tests executed. Gradle reused passing core results for unchanged sources. Debug artifact tasks reused valid identical outputs where Gradle reported UP-TO-DATE; source/art snapshots and final artifact bytes are recorded.",
+      "results": [
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.ImagePlacementTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.046,
+          "system_err_characters": 0
+        },
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.RotationTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.RotationTest.xml",
+          "tests": 29,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.785,
+          "system_err_characters": 0
+        },
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.ScheduleTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.017,
+          "system_err_characters": 0
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.LeapOwnershipTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.006,
+          "system_err_characters": 0
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.RotationStoreTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.426,
+          "system_err_characters": 0
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.WallpaperOwnershipTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.001,
+          "system_err_characters": 0
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 5.343,
+          "system_err_characters": 0
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.ui.ArtworkCacheTest",
+          "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.203,
+          "system_err_characters": 0
+        }
+      ]
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "warning_types": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 1,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 15,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      },
+      "assessment": "Unchanged 22-warning local baseline. No new renderer-specific warning."
+    },
+    "artifacts": [
+      {
+        "file": "app/build/outputs/apk/debug/app-debug.apk",
+        "bytes": 15827166,
+        "sha256": "80ce7c546aebc4b81b4a83749262de70a46dacfd3533b117cb065c2e12e95ff7",
+        "configuration": "debug",
+        "catalogue_scene_count": 366,
+        "packaged_scene_count": 3,
+        "verified_packaged_assets": [
+          {
+            "id": 1,
+            "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+            "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+          },
+          {
+            "id": 13,
+            "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+            "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+          },
+          {
+            "id": 37,
+            "wallpaper_sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+            "thumbnail_sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+          }
+        ]
+      },
+      {
+        "file": "app/build/outputs/bundle/debug/app-debug.aab",
+        "bytes": 13318692,
+        "sha256": "c63dd371a16a0b8de3381148adb378581314247608865fb515e00340af34f10f",
+        "configuration": "debug",
+        "catalogue_scene_count": 366,
+        "packaged_scene_count": 3,
+        "verified_packaged_assets": [
+          {
+            "id": 1,
+            "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+            "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+          },
+          {
+            "id": 13,
+            "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+            "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+          },
+          {
+            "id": 37,
+            "wallpaper_sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+            "thumbnail_sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+          }
+        ]
+      },
+      {
+        "file": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1185662,
+        "sha256": "4a1967bbb5e15595cbd60caba5b4cbedd5fadcf27d51148156383c74787cc8cd",
+        "configuration": "debug"
+      }
+    ],
+    "independent_review": "docs/evidence/live-frame-coalescing/independent-review.json"
+  },
+  "protected_prior_tasks": {
+    "docs/evidence/ui-cache-lifecycle.json": {
+      "sha256": "3ce0a8b94ee523f214c4ccb1448197e505169e33bb9487b745408d31e649522e",
+      "all_bound_source_hashes_unchanged": true
+    },
+    "docs/evidence/collection-similarity.json": {
+      "sha256": "bf3484e970d0a7240ea21dc73f7378d89ac7c09b6d59522f53de1279d2f5d755",
+      "all_bound_source_hashes_unchanged": true
+    },
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": {
+      "sha256": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+      "unchanged": true
+    },
+    "tools/ci/device-test-plan.json": {
+      "sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+      "unchanged": true
+    }
+  },
+  "primary_references": [
+    {
+      "url": "https://developer.android.com/reference/android/os/Handler#removeCallbacks(java.lang.Runnable)",
+      "application": "Removal affects pending matching callbacks, not the currently executing frame."
+    },
+    {
+      "url": "https://robolectric.org/javadoc/4.18/org/robolectric/shadows/ShadowPausedLooper.html",
+      "application": "Controlled execution of actual looper tasks for deterministic overlap."
+    }
+  ],
+  "limits": [
+    "The test uses controlled JVM/Android fixtures. It does not establish actual OS Surface presentation, artwork decoding, civil-date transitions or OEM behavior.",
+    "No physical-device battery, CPU, frame-rate or long-running live-wallpaper measurement is claimed.",
+    "The debug artifacts still contain three actual available scenes: restored owner-approved 013 and provisional 001/037. They are not a complete production art release.",
+    "The existing six-test device plan is unchanged. This task adds JVM regressions only; no new device pass is claimed."
+  ],
+  "evidence_files": [
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "sha256": "c29b5b5ea63fcc9e329b912bab2f4e641072fdb105cedad17235bc09413dd761",
+      "bytes": 1351
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "sha256": "16898aaaee155aede9d162ff149547dd7be1aa62863cac4dabdd0a1d98893970",
+      "bytes": 4386
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "sha256": "857f3dafb85ef6983a949d152e42325889e1857b300fd3f84dfa1efd051026b9",
+      "bytes": 1103
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "sha256": "df586978bdc76809fcb1bf4bf66c97bae3e22b2980679d0486fb8f6c5166e50a",
+      "bytes": 1826
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "sha256": "89ab1d5ad1414e770c9843c486ccf133ae80357da9e5f3eaa60c20990af44e02",
+      "bytes": 2210
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "sha256": "a30275baea1cc22f16067706fe45ff5ed21b016855d0953734ebf2f27c25a132",
+      "bytes": 955
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+      "sha256": "2c6aa286c9b3294169e9fa53f5917d583e03c46efa3c71bfefb406c5d0f46cac",
+      "bytes": 803
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "sha256": "9b91ef519cae1b3fd54b568f12236c7521fc77e033b080fe4915efd4629213f9",
+      "bytes": 991
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/independent-review.json",
+      "sha256": "a2a2745a3078120223e3004c39b3e18154c952279d5afd03ca8eb0e014628ca1",
+      "bytes": 5786
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/lint-results-debug.xml",
+      "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249",
+      "bytes": 23664
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-after-junit.xml",
+      "sha256": "2c6aa286c9b3294169e9fa53f5917d583e03c46efa3c71bfefb406c5d0f46cac",
+      "bytes": 803
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-after-result.json",
+      "sha256": "740c241b5e25b7ab059766871e9d7c079f4f7bdb1577abe26dda7d807ff09ec1",
+      "bytes": 8897
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-after.log",
+      "sha256": "0e0700dde69637865d9f1eb19ee706d10b7ad2180e3a10e4496f6a61210380d9",
+      "bytes": 6585
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-before-junit.xml",
+      "sha256": "405d8ac34f8b14de81f397a19b7bb014fa974a7d70134e0eaaff818ab3cd62b5",
+      "bytes": 6503
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-before-result.json",
+      "sha256": "c11b393b747fb79a699b1fd6c1c7ef1563c140db0d0794cb657b6144e221c86a",
+      "bytes": 612
+    },
+    {
+      "file": "docs/evidence/live-frame-coalescing/live-frame-before.log",
+      "sha256": "4a5832b43903d8a3dded051efdd306a272a706de109ea854e2a639305a6f5862",
+      "bytes": 3216
+    }
+  ]
+}

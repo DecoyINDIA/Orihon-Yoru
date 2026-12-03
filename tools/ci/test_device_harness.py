@@ -9,7 +9,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 
-from device_artifacts import FILES, MANIFEST, create, verify
+from device_artifacts import FILES, MANIFEST, create, load_plan, verify
 from parse_instrumentation import junit, parse
 
 PLAN = {'schema_version': 1,
@@ -18,8 +18,8 @@ PLAN = {'schema_version': 1,
 COMMIT = '1234567890abcdef1234567890abcdef12345678'
 
 
-def event(index, code, *, method=None, total=4, stack=''):
-    values = {'class': 'fixture.Example', 'current': str(index), 'id': 'AndroidJUnitRunner',
+def event(index, code, *, method=None, total=4, stack='', class_name='fixture.Example'):
+    values = {'class': class_name, 'current': str(index), 'id': 'AndroidJUnitRunner',
               'numtests': str(total), 'test': method or f'fixture{index}', 'stream': '.'}
     if stack:
         values['stack'] = stack
@@ -33,14 +33,49 @@ def transcript(codes=(0, 0, 0, 0), *, total=4, summary_count=4):
         f'INSTRUMENTATION_RESULT: stream=\nTime: 1.234\n\nOK ({summary_count} tests)\n\nINSTRUMENTATION_CODE: -1\n'
 
 
+def seven_case_fixture(last_code=0):
+    plan = copy.deepcopy(PLAN)
+    # Repeated method names across classes ensure identity remains class + method.
+    plan['expected_tests'] = [
+        {'class': cls, 'method': f'fixture{i}'}
+        for cls, count in [('fixture.Screens', 4), ('fixture.Memory', 3)]
+        for i in range(1, count + 1)
+    ]
+    events = []
+    for index, row in enumerate(plan['expected_tests'], start=1):
+        code = last_code if index == 7 else 0
+        events.append(event(index, 1, method=row['method'], total=7, class_name=row['class']))
+        events.append(event(index, code, method=row['method'], total=7, class_name=row['class'],
+                            stack='java.lang.AssertionError: fixture failure' if code else ''))
+    summary = 'OK (7 tests)' if last_code == 0 else 'FAILURES!!!\nTests run: 7,  Failures: 1'
+    return plan, ''.join(events) + \
+        f'INSTRUMENTATION_RESULT: stream=\nTime: 1.234\n\n{summary}\n\nINSTRUMENTATION_CODE: -1\n'
+
+
 class InstrumentationProtocolTest(unittest.TestCase):
     def test_committed_plan_names_every_current_device_test(self):
         root = Path(__file__).resolve().parents[2]
-        source = (root / 'app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt').read_text()
-        methods = set(re.findall(r'@Test\s+fun\s+(\w+)\(', source))
-        plan = json.loads((root / 'tools/ci/device-test-plan.json').read_text())
-        self.assertEqual({(row['class'], row['method']) for row in plan['expected_tests']},
-                         {('com.orihon.yoru.YoruDeviceSmokeTest', method) for method in methods})
+        declared = set()
+        for path in sorted((root / 'app/src/androidTest').rglob('*.kt')):
+            source = path.read_text()
+            annotations = re.findall(r'(?m)^\s*@Test\b', source)
+            if not annotations:
+                continue
+            methods = re.findall(r'@Test\s+fun\s+(\w+)\(', source)
+            self.assertEqual(len(annotations), len(methods),
+                             f'Unsupported test declaration in {path.name}; update this identity guard')
+            package = re.search(r'(?m)^package\s+([\w.]+)', source)
+            classes = re.findall(r'(?m)^class\s+(\w+)', source)
+            self.assertIsNotNone(package, f'Missing package in {path.name}')
+            self.assertEqual(len(classes), 1,
+                             f'Expected one top-level test class in {path.name}; update this identity guard')
+            identities = {(f'{package.group(1)}.{classes[0]}', method) for method in methods}
+            self.assertEqual(len(methods), len(identities), f'Duplicate test method in {path.name}')
+            self.assertFalse(declared & identities, f'Duplicate test identity in {path.name}')
+            declared.update(identities)
+        plan = load_plan(root / 'tools/ci/device-test-plan.json')
+        self.assertTrue(declared, 'No instrumentation tests were discovered')
+        self.assertEqual({(row['class'], row['method']) for row in plan['expected_tests']}, declared)
 
     def test_complete_exact_run_is_accepted_and_junit_contains_only_observed_tests(self):
         report = parse(transcript(), PLAN)
@@ -50,6 +85,24 @@ class InstrumentationProtocolTest(unittest.TestCase):
         self.assertEqual(xml.attrib['tests'], '4')
         self.assertEqual(len(xml.findall('testcase')), 4)
         self.assertFalse(xml.findall('.//error'))
+
+    def test_seven_expected_tests_across_classes_are_accepted(self):
+        plan, raw = seven_case_fixture()
+        report = parse(raw, plan)
+        self.assertTrue(report['passed'], report['errors'])
+        self.assertEqual((report['started_count'], report['completed_count'], report['passed_count']), (7, 7, 7))
+        xml = ET.fromstring(junit(report))
+        self.assertEqual({(row['class'], row['method']) for row in plan['expected_tests']},
+                         {(case.attrib['classname'], case.attrib['name']) for case in xml.findall('testcase')})
+
+    def test_failure_in_second_class_is_not_a_suite_success(self):
+        plan, raw = seven_case_fixture(last_code=-2)
+        report = parse(raw, plan)
+        self.assertFalse(report['passed'])
+        self.assertEqual((report['completed_count'], report['passed_count'], report['failed_count']), (7, 6, 1))
+        failures = [case for case in ET.fromstring(junit(report)).findall('testcase') if case.find('failure') is not None]
+        self.assertEqual([(case.attrib['classname'], case.attrib['name']) for case in failures],
+                         [('fixture.Memory', 'fixture3')])
 
     def test_real_failure_cannot_be_hidden_by_successful_adb_exit_or_optimistic_summary(self):
         report = parse(transcript(codes=(-2, 0, 0, 0)), PLAN, 0)

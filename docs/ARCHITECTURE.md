@@ -110,6 +110,15 @@ application further caps output at 1440×3200. Uniform scaling and a focal-point
 crop cover the target without stretching. These are allocation guards, not
 measured device-memory or visual-quality claims.
 
+UI artwork has a separate 16 MiB byte-bounded cache. The application observes
+`ProcessLifecycleOwner`: once the UI stops, it drops cache references and rejects
+late decode results until the UI starts again. UI-hidden/background trim callbacks
+also evict references. Each Compose artwork loader runs only while its Activity
+is started and clears its own image state when stopped. Eviction never recycles
+pixels that a painter may still hold; releasing these owners does not guarantee
+immediate garbage collection or a specific PSS reduction. This follows Android's
+[bitmap memory guidance](https://developer.android.com/topic/performance/memory/bitmaps).
+
 `YoruWallpaperService` renders on a dedicated HandlerThread, holds one decoded
 image, and schedules no animation or minute-clock loop. It redraws while visible
 for surface, date, configuration or explicit-refresh events. Failed frames have

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "release_review",
+  "scope": "Independent source review of the separate memory test readiness correction; no Android execution claimed.",
+  "source_sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+  "patch_sha256": "754502e2187785196f20c0dd247e1be4d2ffa0e8a47f5c318570a1cd4a63cc5d",
+  "findings": [
+    "Positive onboarding and navigation probes now explicitly permit temporary absence of Compose roots. Empty roots remain false readiness.",
+    "Decoded-image, loading and error markers are obtained in one optional-root snapshot. Readiness requires an actual image node and no loading node; an empty snapshot cannot pass. A visible error still fails the test.",
+    "The Gallery card visibility assertion follows positive decoded/cache readiness. Cache ownership, byte limit, late decode admission, Activity stop/resume and measured sample collection are unchanged.",
+    "Actual Welcome capture still waits for decoded artwork and verifies its displayed dark surface. The correction does not replace decoded images with fixture content."
+  ],
+  "unresolved_blocking_findings": [],
+  "limitations": [
+    "The source still requires affected compilation and actual device execution under the future exact seven-case plan.",
+    "This is a preventive polling-contract correction informed by the real HOME recreation failure, not a claim that the unpublished memory case previously failed on a device."
+  ],
+  "six_case_source_unchanged_sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+  "six_case_plan_unchanged_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+}

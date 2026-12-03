@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "status": "remote_actual_bytes_verified",
+  "verification_method": "Fetched remote main and read each actual Git blob;all39 selected files matched SHA256. Decoded all three actual remote image blobs and matched dimensions/mode/bytes. No LFS pointers were used.",
+  "task_files_verified": 39,
+  "assets": [
+    {
+      "path": "artwork/061/master.png",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "git_blob": "39815e21523c40a874cb042842edd99a6fd962e1"
+    },
+    {
+      "path": "artwork/061/thumbnail.webp",
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+      "git_blob": "3ada880a7138477d30d57dda37163879bc9ffb20"
+    },
+    {
+      "path": "artwork/061/wallpaper.webp",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "bytes": 245606,
+      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+      "git_blob": "8c88631d97efc7a8bee5936adfbceef86b3290f4"
+    }
+  ],
+  "metadata_sha256": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+  "review_sha256": "f1b4ee9380e771d9f5d448494f7e71d81a23e754d861ad034ecae0cf5aa8f0b7",
+  "receipt_checkpoint_policy": "Recorded after remote verification;include with the next meaningful checkpoint,not a receipt-only push."
+}

@@ -1,0 +1,68 @@
+{
+  "jvm_suites": [
+    {
+      "file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    },
+    {
+      "file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    },
+    {
+      "file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    },
+    {
+      "file": "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    },
+    {
+      "file": "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    },
+    {
+      "file": "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_empty": true
+    }
+  ],
+  "jvm_total": 70,
+  "jvm_failures": 0,
+  "jvm_skipped": 0,
+  "junit_stderr_empty": true,
+  "lint": {
+    "errors": 0,
+    "warnings": 23
+  },
+  "harness_fixtures": 30,
+  "binary_check_exit_codes": {
+    "apk-signature": 0,
+    "apk-16k-zip-alignment": 0,
+    "bundletool-validate": 0
+  },
+  "named_device_plan_count": 6,
+  "device_execution": "pending"
+}

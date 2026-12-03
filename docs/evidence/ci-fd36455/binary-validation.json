@@ -1,0 +1,44 @@
+{
+  "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "scope": "Actual downloaded debug artifacts; not production signing or Play acceptance.",
+  "checks": {
+    "apk-signature": {
+      "exit_code": 0,
+      "command": [
+        "/workspace/scratch/96fada439f82/toolchain/android-sdk/build-tools/36.0.0/apksigner",
+        "verify",
+        "--verbose",
+        "--print-certs",
+        "/workspace/scratch/96fada439f82/research/ci/fd36455/debug/apk/debug/app-debug.apk"
+      ],
+      "log": "apk-signature.txt",
+      "log_sha256": "2b32993f0745a5ff11e83084265d0f2074418f236a01a34b951e99bc25435b0e"
+    },
+    "apk-16k-zip-alignment": {
+      "exit_code": 0,
+      "command": [
+        "/workspace/scratch/96fada439f82/toolchain/android-sdk/build-tools/36.0.0/zipalign",
+        "-c",
+        "-P",
+        "16",
+        "-v",
+        "4",
+        "/workspace/scratch/96fada439f82/research/ci/fd36455/debug/apk/debug/app-debug.apk"
+      ],
+      "log": "apk-16k-zip-alignment.txt",
+      "log_sha256": "5412f0d4d84e90d7fd9583460aacd6a5f684fd0d8374c081bea904b58f69d5d9"
+    },
+    "bundletool-validate": {
+      "exit_code": 0,
+      "command": [
+        "/workspace/scratch/96fada439f82/toolchain/jdk21/bin/java",
+        "-jar",
+        "/workspace/scratch/96fada439f82/toolchain/bundletool/bundletool-all-1.18.3.jar",
+        "validate",
+        "--bundle=/workspace/scratch/96fada439f82/research/ci/fd36455/debug/bundle/debug/app-debug.aab"
+      ],
+      "log": "bundletool-validate.txt",
+      "log_sha256": "4c325ac9e7cbabb8313344394c5cee6e76ddf974a842865d529ddbac8ca7ed5e"
+    }
+  }
+}

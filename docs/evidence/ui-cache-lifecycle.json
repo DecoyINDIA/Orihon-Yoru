@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T12:44:13.195357+00:00",
+  "task": "Release UI bitmap cache ownership when the app stops",
+  "base_repository_head_at_recording": "4db6455850c5e170207b4232cd4b41a51139784d",
+  "source_sha256": {
+    "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+    "app/src/test/java/com/orihon/yoru/ui/ArtworkCacheTest.kt": "bf21f071384edf4b1f3bfd8fa1c3f92138d40919f34a5954d64b7f4cfba658b9",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c",
+    "docs/ARCHITECTURE.md": "17b6938c2d8258d11bdbd0484af5bed4fef0a72164ee33effa912d35f85d7da7"
+  },
+  "confirmed_gap": "The process-wide UI cache previously retained up to 16 MiB after the Activity stopped, and each stopped artwork composable retained its image state. A live wallpaper service can keep that process alive. This was a source-level retention finding, not a measured OOM or battery failure.",
+  "changes": [
+    "ProcessLifecycleOwner starts/stops UI cache admission; stop evicts references and rejects late decode admission.",
+    "UI-hidden/background memory callbacks evict cached references.",
+    "Artwork loading follows the Activity STARTED state and clears its image state on stop; bitmap eviction never recycles pixels a renderer may hold.",
+    "Keep the existing 16 MiB byte budget and independent single-frame live-wallpaper ownership.",
+    "Declare the existing lifecycle-process 2.11.1 component directly, with no resolved dependency or notice changes."
+  ],
+  "scope_not_changed": [
+    "Artwork bytes, metadata, creative approval, annual rotation/core logic, daily scheduling and the live renderer are unchanged by this task.",
+    "No speculative animation loop, network component, cache abstraction or arbitrary performance pass threshold was introduced."
+  ],
+  "verification": {
+    "full_build": {
+      "record": "docs/evidence/ui-cache-lifecycle/full-build.json",
+      "status": "passed",
+      "elapsed_build_text": "1m 46s",
+      "inputs_changed_during_build": false
+    },
+    "supplemental_capture_compile": {
+      "record": "docs/evidence/ui-cache-lifecycle/capture-compile.json",
+      "status": "passed",
+      "elapsed_build_text": "40s",
+      "reason": "New test preserves a decoded, frame-synchronized Welcome capture independently of JUnit class order. Product source unchanged since full build."
+    },
+    "unit_tests": {
+      "total": 75,
+      "core": 42,
+      "app": 33,
+      "new_cache_cases": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "execution_note": "The 33 app tests executed in this build. Gradle reused the passing 42 core test results for unchanged sources; exact inputs are preserved in full-build.json.",
+      "results": [
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.ImagePlacementTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.046
+        },
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.RotationTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.RotationTest.xml",
+          "tests": 29,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.785
+        },
+        {
+          "module": "core",
+          "class": "com.orihon.yoru.core.ScheduleTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.017
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.LeapOwnershipTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.014
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.RotationStoreTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 4.447
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.data.WallpaperOwnershipTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.002
+        },
+        {
+          "module": "app",
+          "class": "com.orihon.yoru.ui.ArtworkCacheTest",
+          "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "elapsed_seconds": 0.163
+        }
+      ]
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "warning_types": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 1,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 15,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      },
+      "assessment": "Same 22-warning local baseline: dependency/target advisories, unused resources, resource-version/icon analysis and one KTX suggestion. No new cache-specific lint warning. AndroidTest uses the existing deprecated Compose test rule pending a separately verified migration."
+    },
+    "artifacts": [
+      {
+        "file": "app/build/outputs/apk/debug/app-debug.apk",
+        "bytes": 15827166,
+        "sha256": "60002be1eee7069e57ec335a2f721e2b0331c0ae00010289e7daa7668a7e2711",
+        "configuration": "debug",
+        "catalogue_scene_count": 366,
+        "packaged_scene_count": 3,
+        "verified_packaged_assets": [
+          {
+            "id": 1,
+            "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+            "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+          },
+          {
+            "id": 13,
+            "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+            "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+          },
+          {
+            "id": 37,
+            "wallpaper_sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+            "thumbnail_sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+          }
+        ]
+      },
+      {
+        "file": "app/build/outputs/bundle/debug/app-debug.aab",
+        "bytes": 13318693,
+        "sha256": "625044a2a59e9b832690bd54e95b71294a475ed1da7a423e12b6a5399af299de",
+        "configuration": "debug",
+        "catalogue_scene_count": 366,
+        "packaged_scene_count": 3,
+        "verified_packaged_assets": [
+          {
+            "id": 1,
+            "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+            "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+          },
+          {
+            "id": 13,
+            "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+            "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+          },
+          {
+            "id": 37,
+            "wallpaper_sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+            "thumbnail_sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+          }
+        ]
+      },
+      {
+        "file": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1185662,
+        "sha256": "4a1967bbb5e15595cbd60caba5b4cbedd5fadcf27d51148156383c74787cc8cd",
+        "configuration": "debug",
+        "test_source_sha256": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c"
+      }
+    ],
+    "dependency_comparison": "docs/evidence/ui-cache-lifecycle/dependency-comparison.json",
+    "independent_review": "docs/evidence/ui-cache-lifecycle/independent-review.json"
+  },
+  "minimum_device_measurement": {
+    "status": "compiled_not_executed",
+    "method": "com.orihon.yoru.ArtworkMemorySmokeTest#uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+    "output": "Target app external files/screenshots/memory-lifecycle.json",
+    "assertions": [
+      "Actual Gallery thumbnails populate the foreground UI cache.",
+      "Actual Activity CREATED/stop clears cache ownership and rejects a real late thumbnail decode.",
+      "Actual Activity RESUMED reloads visible artwork without a decode error."
+    ],
+    "observations": [
+      "Two sequential real packaged WebP decodes per selected scene, up to three scenes, with elapsed time, dimensions and allocation bytes.",
+      "PSS, native heap, managed heap and exact cache-owned bytes at four phases. No forced GC or arbitrary PSS target."
+    ],
+    "test_order": "When this class sees onboarding first, it waits for decoded artwork and captures the real Welcome frame before completing onboarding. The screenshot bitmap is recycled before measurement; the process is not a cold or screenshot-free benchmark.",
+    "runner_plan": "Existing six-test plan left unchanged until its separate publication. The reviewer owns adding this seventh case afterwards."
+  },
+  "static_runtime_review": {
+    "inspected_sources": [
+      "app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt",
+      "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt",
+      "app/src/main/java/com/orihon/yoru/platform/RotationScheduler.kt",
+      "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt"
+    ],
+    "strengths": [
+      "Decode dimension, encoded byte and sampled pixel caps are present. Static rendering/apply recycles exclusively owned intermediates.",
+      "Live rendering holds one decoded frame per engine, has event-driven visible rendering and only two bounded failure retries; there is no animation or minute polling loop.",
+      "Daily work is ordinary inexact WorkManager work with bounded I/O retries."
+    ],
+    "measurement_limit": "Source review establishes these ownership and scheduling paths, not actual live-service CPU, battery or physical-device behavior."
+  },
+  "primary_guidance": [
+    {
+      "url": "https://developer.android.com/topic/performance/memory/bitmaps",
+      "applied_to": "Dropping UI bitmap-cache ownership when UI is no longer visible."
+    }
+  ],
+  "limitations": [
+    "No device measurement from this new case has run yet; the earlier four-test CI pass does not cover this fix.",
+    "Releasing references does not guarantee immediate GC, PSS reduction or release-performance improvement. A painter may retain its last pixels safely.",
+    "Physical-device, signed release, full 366-scene load, sustained live-wallpaper CPU/battery and frame-timing profiling remain unverified.",
+    "The debug APK/AAB contain one owner-approved restored artwork and two explicit provisional studies. They are not production-ready art releases."
+  ],
+  "evidence_files": [
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "sha256": "c29b5b5ea63fcc9e329b912bab2f4e641072fdb105cedad17235bc09413dd761",
+      "bytes": 1351
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "sha256": "16898aaaee155aede9d162ff149547dd7be1aa62863cac4dabdd0a1d98893970",
+      "bytes": 4386
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "sha256": "857f3dafb85ef6983a949d152e42325889e1857b300fd3f84dfa1efd051026b9",
+      "bytes": 1103
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "sha256": "fe05b87c92f8e97274a42e90bc7d622c767a7fdee35f9455e2b0c8765701d09b",
+      "bytes": 1826
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "sha256": "3b33c26275954466413718378d6e7d1a551db9a601424bbba14dc30fb6124ff2",
+      "bytes": 2210
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "sha256": "3b0a4aab3f7aa8c496a90b7b3a2b7d88a6800024f054224554a8ec1c00e6ee5f",
+      "bytes": 957
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "sha256": "2bfd517f574c09b114809c777d16a51dceb4a2a3892dbb169be3381e832ec7ab",
+      "bytes": 993
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/capture-compile.json",
+      "sha256": "71760a8ff4f3c6c14e159980d1cc857365aa4b79835aae8eee18378007ab9ed9",
+      "bytes": 766
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/capture-compile.log",
+      "sha256": "ebebb7ec8cc959b82b372907e9f564c0fdae3189788b2a51dd818229020e2f60",
+      "bytes": 5170
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/dependency-comparison.json",
+      "sha256": "7a1b65aac139a357b3363955ca19ef324bc05bc9e6f7bbb4739e8b3e232650a1",
+      "bytes": 10956
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/full-build.json",
+      "sha256": "d580372dadbeed6eb2f1d532d4c08331cc982155d69904697536196b81982ea2",
+      "bytes": 8762
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/full-build.log",
+      "sha256": "55ade363fce8836d7e8f18e466cb5edc6ec471e41c03d40d6133e657be2e8844",
+      "bytes": 9453
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/independent-review.json",
+      "sha256": "2e9a62d884643951b7edef76b2e259501831c6b134682fe437c854d2395cb054",
+      "bytes": 3116
+    },
+    {
+      "file": "docs/evidence/ui-cache-lifecycle/lint-results-debug.xml",
+      "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249",
+      "bytes": 23664
+    }
+  ]
+}

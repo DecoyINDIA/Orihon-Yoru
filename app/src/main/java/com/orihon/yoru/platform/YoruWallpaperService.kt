@@ -89,6 +89,10 @@ class YoruWallpaperService : WallpaperService() {
         }
 
         private fun renderFrame() {
+            // A refresh can arrive while the previous frame is still drawing.
+            // When that refresh starts, discard the older frame's delayed timer.
+            // Requests arriving during this draw must remain queued for later.
+            handler.removeCallbacks(frame)
             if (destroyed || !visible || !surfaceReady) return
             val repository = (application as YoruApplication).repository
             // This dedicated renderer thread blocks, never Android's main thread.

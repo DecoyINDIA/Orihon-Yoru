@@ -1,0 +1,30 @@
+12-03 15:36:35.484  2061  2341 I TestRunner: started: acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest)
+12-03 15:36:35.560  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: PRE_ON_CREATE
+12-03 15:36:35.566  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: CREATED
+12-03 15:36:35.567  2061  2061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@a8e2c07
+12-03 15:36:35.567  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: STARTED
+12-03 15:36:35.569  2061  2061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@a8e2c07
+12-03 15:36:35.573  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: RESUMED
+12-03 15:36:35.573  2061  2061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@a8e2c07
+12-03 15:36:37.773   626  1485 V WallpaperManagerService: updateWallpaperBitmapLocked() : id=2 name= file=wallpaper_orig
+12-03 15:36:38.928  2061  2343 D WallpaperManager: Wallpaper set completion.
+12-03 15:36:39.367  2479  2479 I ActivityThread: ApplicationInfo updating for com.orihon.yoru.debug.test, new timestamp: 104081
+12-03 15:36:39.573  2061  2061 I ActivityThread: ApplicationInfo updating for com.orihon.yoru.debug, new timestamp: 104086
+12-03 15:36:39.577  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: PAUSED
+12-03 15:36:39.577  2061  2061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@a8e2c07
+12-03 15:36:39.588  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: STOPPED
+12-03 15:36:39.588  2061  2061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@a8e2c07
+12-03 15:36:39.606  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@a8e2c07 in: DESTROYED
+12-03 15:36:39.616  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: PRE_ON_CREATE
+12-03 15:36:39.622  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: CREATED
+12-03 15:36:39.623  2061  2061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@81c324b
+12-03 15:36:39.623  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: STARTED
+12-03 15:36:39.623  2061  2061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@81c324b
+12-03 15:36:39.625  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: RESUMED
+12-03 15:36:39.625  2061  2061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@81c324b
+12-03 15:36:40.330  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: PAUSED
+12-03 15:36:40.330  2061  2061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@81c324b
+12-03 15:36:40.757  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: STOPPED
+12-03 15:36:40.758  2061  2061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@81c324b
+12-03 15:36:40.788  2061  2061 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@81c324b in: DESTROYED
+12-03 15:36:41.103  2061  2341 I TestRunner: finished: acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest)

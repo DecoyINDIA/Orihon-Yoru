@@ -3,6 +3,10 @@
   "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
   "expected_tests": [
     {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+    },
+    {
       "class": "com.orihon.yoru.YoruDeviceSmokeTest",
       "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
     },

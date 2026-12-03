@@ -1,0 +1,17 @@
+{
+  "started_at_utc": "2026-12-03T12:42:39.004689+00:00",
+  "command": [
+    ":app:assembleDebugAndroidTest",
+    ":app:lintDebug",
+    "--console=plain"
+  ],
+  "input_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+    "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440"
+  },
+  "finished_at_utc": "2026-12-03T12:43:19.546363+00:00",
+  "exit_code": 0,
+  "changed_inputs": []
+}

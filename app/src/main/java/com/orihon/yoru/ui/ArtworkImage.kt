@@ -1,7 +1,6 @@
 package com.orihon.yoru.ui
 
 import android.graphics.Bitmap
-import android.util.LruCache
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -19,21 +18,15 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.orihon.yoru.R
 import com.orihon.yoru.data.YoruScene
 import com.orihon.yoru.platform.ArtworkLoader
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.withContext
-
-/** Bounded decoded-image cache; values are not recycled while Compose may still draw them. */
-private object ArtworkCache {
-    private val cache = object : LruCache<String, Bitmap>(16 * 1024 * 1024) {
-        override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
-    }
-
-    @Synchronized fun get(key: String): Bitmap? = cache.get(key)
-    @Synchronized fun put(key: String, bitmap: Bitmap) { cache.put(key, bitmap) }
-}
 
 private data class ImageResult(val bitmap: Bitmap? = null, val finished: Boolean = false)
 
@@ -45,17 +38,28 @@ fun ArtworkImage(
     contentDescription: String? = scene.title,
 ) {
     val context = LocalContext.current.applicationContext
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
     val loader = remember(context) { ArtworkLoader(context) }
     val cacheKey = "${scene.id}:${scene.sha256}:${if (thumbnail) scene.thumbnail else scene.wallpaper}:$thumbnail"
     // A scene change must not briefly display the previous bitmap under a new
     // title or accessibility label while the next decode is pending.
-    val result by key(cacheKey) {
+    val result by key(cacheKey, lifecycle) {
         produceState(ImageResult()) {
-            value = withContext(Dispatchers.IO) {
-                val bitmap = ArtworkCache.get(cacheKey) ?: runCatching {
-                    if (thumbnail) loader.thumbnail(scene) else loader.decodeWallpaper(scene, 1080, 2400)
-                }.getOrNull()?.also { ArtworkCache.put(cacheKey, it) }
-                ImageResult(bitmap, finished = true)
+            lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                try {
+                    value = withContext(Dispatchers.IO) {
+                        val bitmap = ArtworkCache.get(cacheKey) ?: runCatching {
+                            if (thumbnail) loader.thumbnail(scene) else loader.decodeWallpaper(scene, 1080, 2400)
+                        }.getOrNull()?.also { ArtworkCache.put(cacheKey, it) }
+                        ImageResult(bitmap, finished = true)
+                    }
+                    awaitCancellation()
+                } finally {
+                    // A stopped Activity can remain alive beside the wallpaper
+                    // service. Drop this state reference without recycling pixels
+                    // that Compose's last rendered painter may still hold.
+                    value = ImageResult()
+                }
             }
         }
     }

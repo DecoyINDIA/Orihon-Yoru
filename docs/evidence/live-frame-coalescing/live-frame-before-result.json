@@ -1,0 +1,16 @@
+{
+  "started_at_utc": "2026-12-03T14:08:53.549874+00:00",
+  "input_sha256": {
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "45c402aac09416ec4306ae38967a3417bed3f211e853008388ff8ce84cd1c45f",
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a"
+  },
+  "command": [
+    ":app:testDebugUnitTest",
+    "--tests",
+    "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+    "--console=plain"
+  ],
+  "finished_at_utc": "2026-12-03T14:09:33.602934+00:00",
+  "exit_code": 1,
+  "changed_inputs": []
+}

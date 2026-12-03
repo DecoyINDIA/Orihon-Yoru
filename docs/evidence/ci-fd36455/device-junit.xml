@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="AndroidJUnitRunner" tests="6" failures="0" skipped="0" errors="0">
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="acceptedWallpaperApplyCommitsTheActualPlatformId" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="largeTextAndShortLandscapeKeepControlsReachable" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="lockAndBothApplicationsCommitTheActualSurfaceIds" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="realScreensAndApplyPreviewRemainDarkUnderLightSystem" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="savedArtworkAndDestinationSurviveActivityRecreation" />
+</testsuite>

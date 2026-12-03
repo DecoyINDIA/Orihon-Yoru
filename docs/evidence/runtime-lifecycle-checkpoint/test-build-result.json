@@ -1,0 +1,19 @@
+{
+  "started_at_utc": "2026-12-03T15:30:15.348021+00:00",
+  "finished_at_utc": "2026-12-03T15:30:53.680655+00:00",
+  "elapsed_seconds": 38.216,
+  "exit_code": 0,
+  "command": [
+    "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+    ":app:assembleDebugAndroidTest",
+    "--console=plain"
+  ],
+  "changed_inputs": [],
+  "input_snapshot_sha256": "cab00444c54c64245e954621f631f41e166a929b04c1dcb24392d4371f54d122",
+  "log_sha256": "f2eb234a06be1c79fed77f440fe02ad25a00eb6bdf2555861abe43203624dbdd",
+  "test_apk": {
+    "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+    "sha256": "92d35a9d92d3e8f16e2fb2a79480618603ae4479a32bd488b79c9e50bb1695e3",
+    "bytes": 1202578
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Extend the exact device plan for actual artwork-cache lifecycle measurement",
+  "status": "Locally applied, independently reviewed and host-verified; publication is held until the protected six-case outcome is preserved.",
+  "protected_six_case_commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "protected_six_case_run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47139565778",
+  "previous_plan_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+  "new_plan_sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+  "expected_tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+    }
+  ],
+  "changes": [
+    "Add only ArtworkMemorySmokeTest.uiBitmapCacheReleasesAfterStopAndReloadsOnResume to the existing six exact identities.",
+    "Discover all current Kotlin instrumentation test classes for the host source/plan identity guard. Unsupported declaration or class shapes, duplicate identities and plan mismatches fail explicitly.",
+    "Add two protocol fixtures for seven tests across two classes with repeated method names: a complete passing transcript and a failure in the second class. Class plus method remains the identity, and one failed class cannot be hidden by other passes."
+  ],
+  "verification": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools/ci",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "tests": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "scope": "Host protocol/artifact/source-identity fixtures on the actual local project files; not Android device execution.",
+    "source_sha256": {
+      "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+      "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+      "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f"
+    },
+    "log_sha256": "a047b1e58c584aa392d589636eaa374ba1fddc807417dab26ea9c335b6c48c79"
+  },
+  "independent_review": {
+    "reviewer": "engineering_audit",
+    "record": "seventh-device-plan/independent-review.json",
+    "source_review_result": "No blocking finding in the scoped plan/guard change."
+  },
+  "device_execution": {
+    "seventh_case_executed": false,
+    "seven_case_plan_executed": false
+  },
+  "limitations": [
+    "The new memory class has separate local compilation evidence, but has not yet run under this exact seven-case plan on an Android emulator.",
+    "Host fixtures are synthetic protocol inputs and do not imply Android UI, cache, performance, wallpaper or battery success.",
+    "The six-case run uses its immutable published source and plan. Local preparation does not change those inputs or authorize cancelling it.",
+    "The intended runtime checkpoint must include the matching memory-test source, cache/live implementation and this plan together; incomplete privacy work remains separate."
+  ],
+  "source_sha256": {
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f"
+  },
+  "evidence_sha256": {
+    "harness-result.json": "5c44201b3359c43b73bce9700230f5771e2c595e540bbcf65222e91bff270fce",
+    "harness-tests.txt": "a047b1e58c584aa392d589636eaa374ba1fddc807417dab26ea9c335b6c48c79",
+    "independent-review.json": "8b8e18e64bf7f5f2dc061b81478690203aae5de58c05063f4a9de72aed7506e7",
+    "plan-and-guard.patch": "1ebbd14f4bf3b3bc58b94e3b38e676160bc0a211edf3ca3fe4c27b63b219a6de"
+  }
+}

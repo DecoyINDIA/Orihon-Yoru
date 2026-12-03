@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T15:34:47.658280+00:00",
+  "task": "Related UI bitmap ownership,live-frame callback coalescing and matching seventh device case",
+  "status": "locally_verified_checkpoint_prepared_publication_held_for_protected_six_case_outcome",
+  "protected_device_run": {
+    "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+    "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47139565778",
+    "instruction": "Preserve the immutable six-case result before this Android-triggering checkpoint is published."
+  },
+  "changes": [
+    "Release process-wide UI cache ownership when the UI stops,refuse late background cache admission and clear stopped Compose image state without recycling a bitmap held by a renderer.",
+    "Keep the existing16MiB cache budget and declare the already-resolved lifecycle-process2.11.1 dependency directly.",
+    "Coalesce an older live-renderer timer at frame entry while preserving newer refresh requests that arrive during drawing.",
+    "Add one actual emulator measurement case for Gallery thumbnail ownership across Activity stop/resume,real bounded WebP decode timings and observational memory samples.",
+    "Use optional-root positive UI readiness in that memory test;require loaded imagery and no loading/error from the same semantics snapshot,so an empty hierarchy cannot pass.",
+    "Extend the device plan from six to seven exact identities and retain fail-closed protocol/artifact checks across both test classes."
+  ],
+  "source_sha256": {
+    "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+    "app/src/test/java/com/orihon/yoru/ui/ArtworkCacheTest.kt": "bf21f071384edf4b1f3bfd8fa1c3f92138d40919f34a5954d64b7f4cfba658b9",
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+    "docs/ARCHITECTURE.md": "17b6938c2d8258d11bdbd0484af5bed4fef0a72164ee33effa912d35f85d7da7"
+  },
+  "verification": {
+    "cache_history": "docs/evidence/ui-cache-lifecycle.json",
+    "live_frame_history": "docs/evidence/live-frame-coalescing.json",
+    "historical_unit_suite": {
+      "core": 42,
+      "app": 36,
+      "total": 78,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "qualification": "Exact saved source/result records are retained.36 app tests executed in the live-frame checkpoint;42 core results were reused for unchanged sources. This is not a claim that the whole suite was re-executed by the supplemental instrumentation-only build."
+    },
+    "live_overlap_regression": {
+      "baseline_tests": 3,
+      "baseline_failures": 2,
+      "corrected_tests": 3,
+      "corrected_failures": 0,
+      "scope": "Production scheduling code under controlled Robolectric Surface/queue fixtures,not actual OS presentation or battery measurement."
+    },
+    "memory_readiness_independent_review": "docs/evidence/runtime-lifecycle-checkpoint/memory-readiness-independent-review.json",
+    "supplemental_android_test_build": {
+      "record": "docs/evidence/runtime-lifecycle-checkpoint/test-build-result.json",
+      "exit_code": 0,
+      "elapsed_seconds": 38.216,
+      "changed_inputs": [],
+      "input_count": 149,
+      "test_apk": {
+        "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+        "sha256": "92d35a9d92d3e8f16e2fb2a79480618603ae4479a32bd488b79c9e50bb1695e3",
+        "bytes": 1202578
+      },
+      "scope": "Compiles/packages the final483d2483 memory test with frozen cache/live sources. Local combined worktree also contains pending privacy work,which is excluded from this publication scope. No device execution."
+    },
+    "plan_and_host_verification": {
+      "record": "docs/evidence/seventh-device-plan.json",
+      "host_tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scope": "Actual project source/plan identity checks and synthetic protocol/artifact fixtures. Not Android test results."
+    },
+    "plan_timing": "The seventh plan was applied locally after the instrumentation build. It is a driver input rather than a Kotlin/APK source;the subsequent32 host checks bind it to the exact compiled test identities.",
+    "latest_local_lint": "The immediately preceding frozen production-source build recorded0 errors/22 existing warnings in docs/evidence/apply-dialog-reachability.json. Only memory AndroidTest and plan/host fixtures changed afterwards;no additional lint execution is claimed."
+  },
+  "scope_isolation": {
+    "audit": "docs/evidence/runtime-lifecycle-checkpoint/scope-audit.json",
+    "privacy_contamination": false,
+    "required_source_overrides": [],
+    "app_gradle": "The entire scoped app/build.gradle.kts diff is the direct lifecycle-process dependency. It contains no privacy-policy task inputs.",
+    "architecture_doc": "The scoped architecture change is only the cache/Activity lifecycle explanation.",
+    "excluded": "YoruApp PrivacyPolicy regions,PrivacyPolicyContent,strings,BUILDING,policy/declaration changes and production packaging/test changes remain in the separate privacy task."
+  },
+  "evidence_preservation": "The original cache/live summaries,tests,independent reviews and asset hashes are preserved as historical checkpoints. The optional-root memory-source revision is bound here and in supplemental build evidence;old source hashes were not silently rewritten.",
+  "measurement_readiness": {
+    "memory_test_executed": false,
+    "seven_case_plan_executed": false,
+    "expected_output": "Target app external files/screenshots/memory-lifecycle.json",
+    "actual_memory_or_timing_numbers_available": false,
+    "limits": [
+      "No PSS reduction,physical-device performance,battery use or frame-rate result is claimed.",
+      "The memory case uses real bounded Gallery thumbnails for ownership;full wallpaper decodes are timed separately and may exceed the UI cache budget legitimately.",
+      "A seven-case pass must be established from the actual published build artifact and fail-closed instrumentation result after publication."
+    ]
+  },
+  "next_boundary": "After this related runtime checkpoint is published and verified,integrate the two exact canonical-policy Gradle task inputs and four policy CI path filters as the separate complete privacy task.",
+  "supporting_evidence_sha256": {
+    "docs/evidence/runtime-lifecycle-checkpoint/memory-readiness-independent-review.json": "91d2e6179cbd689bd066ddda29f59e763f0a72fb8b7d0fa71435f23271ff7dc8",
+    "docs/evidence/runtime-lifecycle-checkpoint/memory-readiness.patch": "754502e2187785196f20c0dd247e1be4d2ffa0e8a47f5c318570a1cd4a63cc5d",
+    "docs/evidence/runtime-lifecycle-checkpoint/scope-audit.json": "c5356bf5601221a4d7ac1acdcee3866700bd4557dc303a893debe7fa7af21b63",
+    "docs/evidence/runtime-lifecycle-checkpoint/seventh-plan-independent-review.json": "8b8e18e64bf7f5f2dc061b81478690203aae5de58c05063f4a9de72aed7506e7",
+    "docs/evidence/runtime-lifecycle-checkpoint/test-build-inputs.json": "cab00444c54c64245e954621f631f41e166a929b04c1dcb24392d4371f54d122",
+    "docs/evidence/runtime-lifecycle-checkpoint/test-build-result.json": "0ac97643243e2b108d69207539063c383abf625ac38f5edc8700524e430c633a",
+    "docs/evidence/runtime-lifecycle-checkpoint/test-build.txt": "f2eb234a06be1c79fed77f440fe02ad25a00eb6bdf2555861abe43203624dbdd"
+  }
+}

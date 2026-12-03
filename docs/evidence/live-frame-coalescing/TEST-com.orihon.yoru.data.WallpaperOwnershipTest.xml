@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.data.WallpaperOwnershipTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-03T14:10:51.114Z" hostname="7b6e9c5e76ff" time="0.001">
+  <properties/>
+  <testcase name="an inherited lock remaining shared follows the newly applied home" classname="com.orihon.yoru.data.WallpaperOwnershipTest" time="0.0"/>
+  <testcase name="lock only changes retain separately owned home history" classname="com.orihon.yoru.data.WallpaperOwnershipTest" time="0.001"/>
+  <testcase name="a home change cannot claim an unrelated external lock wallpaper" classname="com.orihon.yoru.data.WallpaperOwnershipTest" time="0.0"/>
+  <testcase name="manual home choice retains owned lock when Android preserves the previous home there" classname="com.orihon.yoru.data.WallpaperOwnershipTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

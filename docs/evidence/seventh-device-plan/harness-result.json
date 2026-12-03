@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/ci",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests": 32,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "scope": "Host protocol/artifact/source-identity fixtures on the actual local project files; not Android device execution.",
+  "source_sha256": {
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f"
+  },
+  "log_sha256": "a047b1e58c584aa392d589636eaa374ba1fddc807417dab26ea9c335b6c48c79"
+}

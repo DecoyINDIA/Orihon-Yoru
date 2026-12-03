@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T14:11:45.185276+00:00",
+  "reviewer": "release_review",
+  "scope": "Independent source and preserved red/green evidence review of overlapping live-wallpaper refresh scheduling.",
+  "verdict": "No unresolved blocking finding in this bounded scheduling correction.",
+  "source_sha256": {
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": {
+      "before": "45c402aac09416ec4306ae38967a3417bed3f211e853008388ff8ce84cd1c45f",
+      "after": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff"
+    }
+  },
+  "actual_observed_regression": {
+    "before": {
+      "tests": 3,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "method": "refreshDuringPresentationLeavesOneMidnightCallbackAndStillRedraws",
+          "failures": [
+            "java.lang.AssertionError: A successful refresh must leave one future midnight callback expected:<1> but was:<2>"
+          ]
+        },
+        {
+          "method": "successfulRefreshAlsoReplacesTheOlderFailedFramesRetry",
+          "failures": [
+            "java.lang.AssertionError: A successful refresh must not retain the older one-second retry expected:<1> but was:<2>"
+          ]
+        },
+        {
+          "method": "hidingDuringPresentationCancelsTheQueuedRefreshAndFutureTimer",
+          "failures": []
+        }
+      ],
+      "stdout_empty": true,
+      "stderr_empty": true
+    },
+    "after": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_cases": [
+        {
+          "method": "refreshDuringPresentationLeavesOneMidnightCallbackAndStillRedraws",
+          "failures": []
+        },
+        {
+          "method": "successfulRefreshAlsoReplacesTheOlderFailedFramesRetry",
+          "failures": []
+        },
+        {
+          "method": "hidingDuringPresentationCancelsTheQueuedRefreshAndFutureTimer",
+          "failures": []
+        }
+      ],
+      "stdout_empty": true,
+      "stderr_empty": true
+    }
+  },
+  "reasoning": [
+    "The same frozen regression source runs production PaperEngine, Handler and repository code. While a frame is inside its controlled Surface call, the test/main thread queues a newer refresh. The test then verifies that the newer refresh actually draws and leaves exactly one delayed callback.",
+    "Before correction, both successful-draw and transient-failure overlap cases fail at expected one callback versus actual two. The hide-during-draw case passes. The observed failures are scheduling assertions, not the earlier unattached-engine setup failures.",
+    "The correction removes queued frame callbacks at renderFrame entry, before reading the current repository/surface state. A request arriving during that draw remains queued. When that newer request starts, it removes the older delayed midnight/retry callback.",
+    "Removing callbacks at completion could discard the newer refresh; the implemented entry-time correction avoids that behavior. The test retains its midpoint expectation of two queued entries, so the passing final assertion is not achieved by dropping the new draw.",
+    "The corrected run executes all three unchanged cases with zero failures, errors or skips; the exact input hashes are unchanged during both recorded runs."
+  ],
+  "fixtures_and_limits": [
+    "Robolectric SDK36, paused renderer looper, neutral empty catalogue, explicitly initialized WorkManager, attached-window drawing/non-preview flags and a controlled Surface boundary make the overlap deterministic.",
+    "A plain Robolectric Application supplies the real repository context; a YoruApplication holder supplies that repository to the service without exercising product Application/provider startup.",
+    "This does not establish application startup, actual Android Surface presentation, artwork decoding, midnight civil-date behavior, real-device battery cost, OEM behavior or a device-test result.",
+    "The green run records a successful combined unit/lint/debug APK/AAB/test-APK build. This review binds the three-case scheduling subset; artifact verification is recorded separately by engineering.",
+    "The previously frozen six-test instrumentation source and plan were not modified by this review."
+  ],
+  "evidence_sha256": {
+    "live-frame-before-result.json": "c11b393b747fb79a699b1fd6c1c7ef1563c140db0d0794cb657b6144e221c86a",
+    "live-frame-before-junit.xml": "405d8ac34f8b14de81f397a19b7bb014fa974a7d70134e0eaaff818ab3cd62b5",
+    "live-frame-before.log": "4a5832b43903d8a3dded051efdd306a272a706de109ea854e2a639305a6f5862",
+    "live-frame-after-result.json": "740c241b5e25b7ab059766871e9d7c079f4f7bdb1577abe26dda7d807ff09ec1",
+    "live-frame-after-junit.xml": "2c6aa286c9b3294169e9fa53f5917d583e03c46efa3c71bfefb406c5d0f46cac",
+    "live-frame-after.log": "0e0700dde69637865d9f1eb19ee706d10b7ad2180e3a10e4496f6a61210380d9"
+  },
+  "fixture_cleanup": {
+    "finding": "An earlier otherwise-passing fixture allowed asynchronous WorkManager-not-initialized startup errors in JUnit stderr.",
+    "resolution": "The final fixture initializes WorkManager explicitly in a plain Application before constructing the real repository, then injects that repository into the service Application holder. Both red and green runs were replayed on this same cleaned source; suite stdout/stderr are empty.",
+    "production_initialization_finding": false,
+    "earlier_review": "research/live-frame-independent-review-before-fixture-cleanup.json",
+    "earlier_review_sha256": "f9b86955539af2a16b1b74828617994d3f9be9f6f3cfb3e9569e31f09b180715"
+  }
+}

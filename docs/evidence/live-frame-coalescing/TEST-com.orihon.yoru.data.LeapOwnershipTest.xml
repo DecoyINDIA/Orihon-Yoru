@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.data.LeapOwnershipTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-03T14:10:50.664Z" hostname="7b6e9c5e76ff" time="0.006">
+  <properties/>
+  <testcase name="ordinary home application cannot forget a leap lock wallpaper" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.001"/>
+  <testcase name="inherited lock ownership includes the current home identity" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="external changes are pruned without claiming ownership of new wallpaper" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="home replacement preserves expiry when Android migrates old home art to lock" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.001"/>
+  <testcase name="neutral expiry clears only the requested surface" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.001"/>
+  <testcase name="external home change cannot hide an inherited leap image migrated to lock" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="replacing only lock preserves a leap home wallpaper" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="an unconfirmed inherited lock cannot be claimed over a regular home" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="both leap surfaces followed by ordinary home retains independent lock expiry" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <testcase name="replacing home clears leap lock if it continues to inherit the new home" classname="com.orihon.yoru.data.LeapOwnershipTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

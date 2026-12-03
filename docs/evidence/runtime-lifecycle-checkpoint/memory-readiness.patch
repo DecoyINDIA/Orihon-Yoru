@@ -1,0 +1,85 @@
+--- a/app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt
++++ b/app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt
+@@ -8,10 +8,10 @@
+ import android.os.SystemClock
+ import androidx.compose.ui.test.assertIsDisplayed
+ import androidx.compose.ui.test.assertIsSelected
++import androidx.compose.ui.test.hasContentDescription
++import androidx.compose.ui.test.hasText
+ import androidx.compose.ui.test.junit4.createAndroidComposeRule
+-import androidx.compose.ui.test.onAllNodesWithContentDescription
+ import androidx.compose.ui.test.onAllNodesWithTag
+-import androidx.compose.ui.test.onAllNodesWithText
+ import androidx.compose.ui.test.onNodeWithTag
+ import androidx.compose.ui.test.performClick
+ import androidx.compose.ui.test.performScrollTo
+@@ -52,15 +52,12 @@
+         compose.waitUntil(TIMEOUT) { !repository.state.value.loading }
+         assertFalse(repository.state.value.stateCorrupt)
+         assertFalse("Keep automatic changes disabled during this isolated measurement", repository.state.value.autoRotation)
+-        compose.waitUntil(TIMEOUT) {
+-            compose.onAllNodesWithTag("welcome_enter").fetchSemanticsNodes().isNotEmpty() ||
+-                compose.onAllNodesWithTag("nav_tonight").fetchSemanticsNodes().isNotEmpty()
+-        }
+-        if (compose.onAllNodesWithTag("welcome_enter").fetchSemanticsNodes().isNotEmpty()) {
++        compose.waitUntil(TIMEOUT) { hasTag("welcome_enter") || hasTag("nav_tonight") }
++        if (hasTag("welcome_enter")) {
+             captureWelcome()
+             compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
+         }
+-        compose.waitUntil(TIMEOUT) { compose.onAllNodesWithTag("nav_tonight").fetchSemanticsNodes().isNotEmpty() }
++        compose.waitUntil(TIMEOUT) { hasTag("nav_tonight") }
+         val installed = repository.state.value.scenes.filter { it.available && !it.leapDayOnly }.take(3)
+         assertTrue("Measure actual packaged wallpapers", installed.isNotEmpty())
+         // Gallery decodes are guaranteed to fit this cache. A legitimate full-size
+@@ -145,13 +142,7 @@
+         // before this test completes onboarding on behalf of the whole suite.
+         val scene = repository.state.value.currentScene?.takeIf { it.available }
+             ?: requireNotNull(repository.state.value.scenes.firstOrNull { it.available && !it.leapDayOnly })
+-        val loading = context.getString(R.string.artwork_loading)
+-        val failure = context.getString(R.string.artwork_load_error)
+-        compose.waitUntil(TIMEOUT) {
+-            compose.onAllNodesWithContentDescription(scene.title, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() &&
+-                compose.onAllNodesWithText(loading, useUnmergedTree = true).fetchSemanticsNodes().isEmpty()
+-        }
+-        assertTrue(compose.onAllNodesWithText(failure, useUnmergedTree = true).fetchSemanticsNodes().isEmpty())
++        compose.waitUntil(TIMEOUT) { decodedArtworkIsReady(scene, useUnmergedTree = true) }
+         compose.waitForIdle()
+         val configuration = compose.activity.resources.configuration
+         assertEquals("The isolated capture must use system light mode", Configuration.UI_MODE_NIGHT_NO,
+@@ -190,17 +181,27 @@
+     }
+ 
+     private fun awaitLoadedThumbnail(scene: YoruScene) {
+-        compose.onNodeWithTag("scene_${scene.id}").assertIsDisplayed()
+-        val loading = context.getString(R.string.artwork_loading)
+-        val failure = context.getString(R.string.artwork_load_error)
+         compose.waitUntil(TIMEOUT) {
+             ArtworkCache.snapshot().let { it.acceptingWrites && it.bytes > 0 } &&
+-                compose.onAllNodesWithText(loading).fetchSemanticsNodes().isEmpty() &&
+-                compose.onAllNodesWithContentDescription(scene.title).fetchSemanticsNodes().isNotEmpty()
+-        }
+-        assertTrue("Artwork must reload after the Activity resumes",
+-            compose.onAllNodesWithText(failure).fetchSemanticsNodes().isEmpty())
++                decodedArtworkIsReady(scene)
++        }
++        compose.onNodeWithTag("scene_${scene.id}").assertIsDisplayed()
+         assertTrue(ArtworkCache.snapshot().bytes <= ArtworkCache.MAX_BYTES)
++    }
++
++    private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag)
++        .fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()
++
++    private fun decodedArtworkIsReady(scene: YoruScene, useUnmergedTree: Boolean = false): Boolean {
++        val image = hasContentDescription(scene.title)
++        val loading = hasText(context.getString(R.string.artwork_loading))
++        val failure = hasText(context.getString(R.string.artwork_load_error))
++        // Activity stop/resume can temporarily leave no Compose roots. Require
++        // decoded artwork and absence of loading/error from one optional-root snapshot.
++        val nodes = compose.onAllNodes(image or loading or failure, useUnmergedTree = useUnmergedTree)
++            .fetchSemanticsNodes(atLeastOneRootRequired = false)
++        assertTrue("Artwork must decode successfully after the Activity resumes", nodes.none { failure.matches(it) })
++        return nodes.any { image.matches(it) } && nodes.none { loading.matches(it) }
+     }
+ 
+     private fun decodeSample(loader: ArtworkLoader, scene: YoruScene, pass: Int): JSONObject =

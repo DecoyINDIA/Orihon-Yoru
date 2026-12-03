@@ -1,0 +1,191 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        2341564 com.orihon.yoru.debug/com.orihon.yoru.MainActivity filter e09c3cd
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        7caacfc com.orihon.yoru.debug/androidx.profileinstaller.ProfileInstallReceiver filter 765860b
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        7caacfc com.orihon.yoru.debug/androidx.profileinstaller.ProfileInstallReceiver filter 8e89f85
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      android.intent.action.TIMEZONE_CHANGED:
+        15f0482 com.orihon.yoru.debug/com.orihon.yoru.platform.RotationReceiver filter 760b793
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      android.intent.action.TIME_SET:
+        15f0482 com.orihon.yoru.debug/com.orihon.yoru.platform.RotationReceiver filter 760b793
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      androidx.profileinstaller.action.SKIP_FILE:
+        7caacfc com.orihon.yoru.debug/androidx.profileinstaller.ProfileInstallReceiver filter 184a1da
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        7caacfc com.orihon.yoru.debug/androidx.profileinstaller.ProfileInstallReceiver filter c939ce8
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        15f0482 com.orihon.yoru.debug/com.orihon.yoru.platform.RotationReceiver filter 760b793
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+        acf23d0 com.orihon.yoru.debug/androidx.work.impl.background.systemalarm.RescheduleReceiver filter 9fbcfc9
+          Action: "android.intent.action.BOOT_COMPLETED"
+      android.intent.action.DATE_CHANGED:
+        15f0482 com.orihon.yoru.debug/com.orihon.yoru.platform.RotationReceiver filter 760b793
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        7fce6ce com.orihon.yoru.debug/androidx.work.impl.diagnostics.DiagnosticsReceiver filter 65539ef
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      android.intent.action.MY_PACKAGE_REPLACED:
+        15f0482 com.orihon.yoru.debug/com.orihon.yoru.platform.RotationReceiver filter 760b793
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.service.wallpaper.WallpaperService:
+        818af01 com.orihon.yoru.debug/com.orihon.yoru.platform.YoruWallpaperService filter 39b01a6 permission android.permission.BIND_WALLPAPER
+          Action: "android.service.wallpaper.WallpaperService"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (34c7d7e):
+    sourcePackage=com.orihon.yoru.debug
+    uid=10150 gids=[] type=0 prot=signature
+    perm=PermissionInfo{34202df com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.orihon.yoru.debug/androidx.startup.InitializationProvider:
+    Provider{7755b2c com.orihon.yoru.debug/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.orihon.yoru.debug.androidx-startup]:
+    Provider{7755b2c com.orihon.yoru.debug/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ec769f5 com.orihon.yoru.debug}
+
+Key Set Manager:
+  [com.orihon.yoru.debug]
+      Signing KeySets: 20
+
+Packages:
+  Package [com.orihon.yoru.debug] (5aef38a):
+    appId=10150
+    pkg=Package{6dedfb com.orihon.yoru.debug}
+    codePath=/data/app/~~khTbqUTXLIse6-M9ug5E-A==/com.orihon.yoru.debug-bCiVX585DcVeLR2aUPmzHw==
+    resourcePath=/data/app/~~khTbqUTXLIse6-M9ug5E-A==/com.orihon.yoru.debug-bCiVX585DcVeLR2aUPmzHw==
+    legacyNativeLibraryDir=/data/app/~~khTbqUTXLIse6-M9ug5E-A==/com.orihon.yoru.debug-bCiVX585DcVeLR2aUPmzHw==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=26 targetSdk=36
+    minExtensionVersions=[]
+    versionName=0.1.0-preview
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-12-03 15:35:47
+    lastUpdateTime=2026-12-03 15:35:47
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{872fe18 version:2, signatures:[bed35f80], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.SET_WALLPAPER
+      com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.WAKE_LOCK
+    install permissions:
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=352323 deDataInode=49371 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.orihon.yoru.debug
+      firstInstallTime=2026-12-03 15:35:47
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-OdsC.frro
+        /data/resource-cache/com.android.systemui-accent-Lb4s.frro
+        /data/resource-cache/com.android.systemui-dynamic-VLeW.frro
+      runtime permissions:
+      disabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+    com.orihon.yoru.debug:
+      com.orihon.yoru.debug.test
+    com.orihon.yoru.debug.test:
+      com.orihon.yoru.debug
+  queries via component:
+    com.android.wallpaperbackup:
+      com.orihon.yoru.debug
+    com.android.settings.intelligence:
+      com.orihon.yoru.debug
+    com.android.wallpaper:
+      com.orihon.yoru.debug
+  queryable via interaction:
+    User 0:
+      [com.android.server.telecom,com.android.location.fused,android,com.android.dynsystem,com.android.settings,com.android.emulator.multidisplay,com.android.providers.settings,com.android.keychain,com.android.inputdevices,com.android.localtransport,com.android.DeviceAsWebcam]:
+        com.orihon.yoru.debug
+      com.android.inputmethod.latin:
+        com.orihon.yoru.debug
+  queryable via uses-library:
+
+Dexopt state:
+  [com.orihon.yoru.debug]
+    path: /data/app/~~khTbqUTXLIse6-M9ug5E-A==/com.orihon.yoru.debug-bCiVX585DcVeLR2aUPmzHw==/base.apk
+      x86_64: [status=run-from-apk] [reason=unknown] [primary-abi]
+        [location is error]
+
+Compiler stats:
+  [com.orihon.yoru.debug]
+    (No recorded stats)

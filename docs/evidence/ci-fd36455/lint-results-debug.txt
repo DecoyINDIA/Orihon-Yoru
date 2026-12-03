@@ -1,0 +1,212 @@
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build.gradle.kts:20: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 36
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build.gradle.kts:94: Warning: A newer version of androidx.compose:compose-bom than 2026.11.01 is available: 2026.12.00 [GradleDependency]
+    implementation(platform("androidx.compose:compose-bom:2026.11.01"))
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build.gradle.kts:105: Warning: A newer version of androidx.compose:compose-bom than 2026.11.01 is available: 2026.12.00 [GradleDependency]
+    androidTestImplementation(platform("androidx.compose:compose-bom:2026.11.01"))
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build.gradle.kts:92: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.10.2 is available: 1.11.0 [NewerVersionAvailable]
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build.gradle.kts:104: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.2 is available: 1.11.0 [NewerVersionAvailable]
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/colors.xml:3: Warning: The resource R.color.yoru_surface appears to be unused [UnusedResources]
+    <color name="yoru_surface">#151A24</color>
+           ~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/colors.xml:4: Warning: The resource R.color.yoru_paper appears to be unused [UnusedResources]
+    <color name="yoru_paper">#ECE7DD</color>
+           ~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/colors.xml:5: Warning: The resource R.color.yoru_lilac appears to be unused [UnusedResources]
+    <color name="yoru_lilac">#A8A4C6</color>
+           ~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/raw/font_sources.txt: Warning: The resource R.raw.font_sources appears to be unused [UnusedResources]
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml:1: Warning: The resource R.mipmap.ic_launcher_round appears to be unused [UnusedResources]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:4: Warning: The resource R.string.app_tagline appears to be unused [UnusedResources]
+    <string name="app_tagline">A quieter kind of night.</string>
+            ~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.tonight_eyebrow appears to be unused [UnusedResources]
+    <string name="tonight_eyebrow">TONIGHT’S PAPER WORLD</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:28: Warning: The resource R.string.choose_theme appears to be unused [UnusedResources]
+    <string name="choose_theme">Choose a theme</string>
+            ~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:30: Warning: The resource R.string.saved_artworks appears to be unused [UnusedResources]
+    <string name="saved_artworks">Show saved artworks only</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:34: Warning: The resource R.string.open_full_preview appears to be unused [UnusedResources]
+    <string name="open_full_preview">View the artwork</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:55: Warning: The resource R.string.done appears to be unused [UnusedResources]
+    <string name="done">Done</string>
+            ~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:56: Warning: The resource R.string.retry appears to be unused [UnusedResources]
+    <string name="retry">Try again</string>
+            ~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:58: Warning: The resource R.string.scene_details appears to be unused [UnusedResources]
+    <string name="scene_details">About this scene</string>
+            ~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:61: Warning: The resource R.string.daily_on_short appears to be unused [UnusedResources]
+    <string name="daily_on_short">A new scene each day.</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/values/strings.xml:62: Warning: The resource R.string.daily_off_short appears to be unused [UnusedResources]
+    <string name="daily_off_short">Set up automatic daily rotation.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests=true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests=true.
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml:1: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   The system may use the coloring of the user's chosen wallpaper and theme to
+   tint app icons. Providing a <monochrome> layer (which will be used for
+   tinting) for every adaptive icon is strongly recommended, otherwise Android
+   16 QPR 2 and above will simply tint the color version of the icon, which
+   may look unusual. Devices running earlier Android versions will (with no
+   monochrome layer) show the untinted color icon for your app, which will
+   look inconsistent.
+
+/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt:55: Warning: Use the KTX function createBitmap instead? [UseKtx]
+        return Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888).also { result ->
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling
+
+   ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+0 errors, 23 warnings
