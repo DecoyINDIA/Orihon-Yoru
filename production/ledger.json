@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "product": "Orihon Yoru",
+  "mandate": "YORU-MASTER-001 v2",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "source_commit": "d49bd0d978f559fd26abb6ab06570c283563e08f",
+  "updated_on": "2026-12-03",
+  "expected": {"categories": 61, "regular_scenes": 365, "leap_scenes": 1, "artworks": 366},
+  "approved_artworks": [],
+  "rejected_artworks": [],
+  "tasks": [
+    {"id": "T001", "title": "Verify destination and establish production ledger", "status": "verified", "evidence": ["docs/DECISIONS.md"], "commit": "self", "remote_verification": "recorded in the next ledger update"},
+    {"id": "T002", "title": "Import and validate the complete supplied catalogue", "status": "in_progress"},
+    {"id": "T003", "title": "Audit source and establish independent Android foundation", "status": "in_progress"},
+    {"id": "T004", "title": "Verify one image through generation, review, packaging and remote Git bytes", "status": "pending"},
+    {"id": "T005", "title": "Annual daily rotation and calendar simulations", "status": "pending"},
+    {"id": "T006", "title": "Dark-only application, wallpaper application and resilient scheduling", "status": "pending"},
+    {"id": "T007", "title": "Complete individual artwork production and collection review", "status": "pending"},
+    {"id": "T008", "title": "Brand assets and Google Play release preparation", "status": "pending"},
+    {"id": "T009", "title": "Build, device, performance, security and release verification", "status": "pending"}
+  ],
+  "blockers": [
+    {"id": "B001", "description": "Android SDK and emulator not present in initial local tool inventory; provisioning and remote CI capabilities to be checked", "scope": "local Android builds and device verification"},
+    {"id": "B002", "description": "Publisher release signing credentials have not been supplied or verified", "scope": "signed production artifacts"}
+  ],
+  "release_ready": false,
+  "next_action": "Import the validated catalogue, then establish the reusable Android foundation and first artwork transport proof."
+}

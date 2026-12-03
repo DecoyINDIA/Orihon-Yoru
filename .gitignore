@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+!*.example
+__pycache__/
+*.pyc
+.DS_Store
+
