@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "reviewed_at_utc": "2026-12-03T14:40:16.043215+00:00",
+  "reviewer": "catalogue_art independent sub-agent",
+  "scope": "New composition master, an exact research-only aspect crop, proportional preview and three viewport comparisons. No generated or processed production asset is approved by implication.",
+  "verdict": "Accept the composition for documented crop and processed-asset review; no regeneration is required for the observed format/framing issue.",
+  "final_production_approval": false,
+  "reason_final_approval_pending": "The final compressed WebP and thumbnail have not yet been produced or inspected for this candidate.",
+  "source": {
+    "path": "generated_images/exec-7de7fc5e-6554-4729-8ed3-b999f8d1f5c6.png",
+    "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+    "bytes": 1806621,
+    "dimensions": [
+      817,
+      1926
+    ],
+    "mode": "RGB",
+    "actual_pixels_inspected": true
+  },
+  "prompt": {
+    "path": "research/reviews/037-recomposition-prompt.txt",
+    "sha256": "85b2f0101bf61c02c6c4f6ba5c10245acb137c2b61928885d8de4abcc74d751c",
+    "read_in_full": true
+  },
+  "independent_artistic_judgment": {
+    "standalone_reason_to_keep": "A sheltered small flame moves away from the near shore inside a turned, fragile folded hull. The near step, open gap, oblique sail and two unequal distant offerings express release and continuation. This is a distinct intimate gesture rather than the previous broadside procession.",
+    "fold_structure": "The hull is organized by substantial triangular folded faces, overlapping corner flaps and a deep turned gunwale. The sail has a narrow illuminated return face beside a broad shadowed face; it reads as folded paper rather than a texture applied to a smooth miniature. The lamp has an angular shallow bowl and visibly short dark wick.",
+    "material_unity": "The plain dark ghat planes, sharply simplified far trees/shore, fibrous boat, thinner sail and cut-paper flower/leaf forms belong to one paper scene. There is no camera-blurred far bank or photographed stone texture comparable to the first study. Heavy local wrinkles remain visible, but large folds carry the boat’s form.",
+    "light": "Light originates inside the low diya, catches the inner folds and sail crease, and falls away across the exterior hull and broad sail face. The two distant lamps are unequal and subordinate. Short interrupted amber reflection shapes replace the previous repeated golden water lanes.",
+    "spatial_hierarchy": "The nearby cut-off ghat gives the viewer a specific place to stand. The main boat overlaps the dark water interval, distant offerings establish recession, and the dim far ghat closes the space without becoming a second focal object.",
+    "cultural_intent": "The visible shallow lamp and short wick avoid a candle or metal tea-light substitution. Flowers and a dark folded leaf are partially concealed instead of displayed as a full inventory. This fits the previously researched Boita Bandana offering brief. No exact shrine identity, flower species, oil composition or architectural reconstruction is claimed.",
+    "remaining_qualifications": [
+      "The two pale ripple arcs are deliberately graphic paper strips; they communicate movement but are the least physically integrated part of the water treatment. They are small and do not invalidate the scene.",
+      "The far shrine is an understated interpretive silhouette, not a verified reconstruction of a particular Bindu Sagar building.",
+      "The strongest proof of material and shadow quality remains the native image; physical OLED rendering and full-HD sharpness are still unverified."
+    ]
+  },
+  "comparison_to_benchmarks": {
+    "previous_037_studies": "Retains the left study’s departure idea while reducing the flame, shadowing the sail, removing the bright background step, simplifying water and replacing the camera-like background blur. The right study’s two equally displayed boats are not repeated.",
+    "owner_preferred_013": "Shares credible structural paper, a small motivated warm source, dark contextual layers and useful quiet space. Its close oblique boat and departure gap are a different spatial/emotional gesture from the lighthouse’s upright beacon and broad leftward beam.",
+    "owner_railway_reference": "Uses an occupied foreground, middle subject and receding context rather than adding more decorative objects. It does not copy the viaduct, moon, blossom branch or mountain inventory, and the focal boat reads more explicitly as folded paper than that reference’s realistic locomotive.",
+    "owner_approval_claimed": false,
+    "numeric_score_assigned": false
+  },
+  "aspect_and_crop": {
+    "native_dimensions": [
+      817,
+      1926
+    ],
+    "native_meets_9x20": false,
+    "recommended_integer_crop": [
+      3,
+      64,
+      813,
+      1864
+    ],
+    "crop_edge_convention": "left, top, exclusive right, exclusive bottom",
+    "output_dimensions": [
+      810,
+      1800
+    ],
+    "exact_9x20": true,
+    "operation": "Crop only; no stretching, upscaling, new pixels or creative alteration.",
+    "crop_pixel_bytes_verified_against_native_rectangle": true,
+    "removed_edges": {
+      "left": 3,
+      "right": 4,
+      "top": 64,
+      "bottom": 62
+    },
+    "visual_crop_verdict": "Safe. The complete main boat, lamp, sail, two far offerings, quiet top, far shrine and step-to-water relationship survive. Only marginal blank sky, outer edge pixels and the already-cut-off near step are removed.",
+    "recommended_focal_point": [
+      0.535,
+      0.48
+    ],
+    "viewports": {
+      "9:16": "The full hull, sail, lamp and short reflections remain visible. y=.48 keeps the far shrine tip just below the upper-quarter boundary; centre y=.5 brings its top into that boundary.",
+      "9:20": "Exact full cropped portrait; both tested focal points produce the same framing.",
+      "9:22": "The complete hull survives. Centre framing leaves the far prow only about1% from the right border; proposed x=.535 retains approximately4–5% side clearance around both hull ends. The local near-step context and small distant craft remain visible."
+    },
+    "limitations": "Technical cover-placement previews use the current core geometry and Pillow resampling. They are not Android screenshots and cannot guarantee additional OEM launcher crop behavior."
+  },
+  "inspected_research_derivatives": {
+    "crop": {
+      "path": "research/reviews/037-recomposition-crops/crop-810x1800.png",
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "bytes": 1417626,
+      "dimensions": [
+        810,
+        1800
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "proportional_preview": {
+      "path": "research/reviews/037-recomposition-crops/preview-360x800.png",
+      "sha256": "1087e3dd16a0a65b4fb5a17125bcf0683829815eb6a0bcdd63fb86c9f9419cdd",
+      "bytes": 284947,
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "comparisons": [
+      {
+        "path": "research/reviews/037-recomposition-crops/comparison-9x16.png",
+        "sha256": "deab213cbc7e9da7cf054b924f9295f5dcb79504774d2ae46903314564b0e1bb",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/037-recomposition-crops/comparison-9x20.png",
+        "sha256": "dc60ed9d27b6cc62c7ccb23bf64169ec5f9d2a19a00a2288c5d32fd95b013c61",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/037-recomposition-crops/comparison-9x22.png",
+        "sha256": "ef7f480b1ffc644071e79558435fa0caed39941bc6617ef0c51a6a1d559c0fd3",
+        "actual_pixels_inspected": true
+      }
+    ]
+  },
+  "processing_record": {
+    "path": "research/reviews/037-recomposition-crops/processing.json",
+    "sha256": "a79b804ae44f9b55d5e7d277d872081a18ec86ab382ffc4e66881fd2da59fd85",
+    "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0"
+  },
+  "prior_evidence": [
+    {
+      "path": "research/reviews/037-studies-review.json",
+      "sha256": "a6f24f9e487533c5c53fd8a8666e161ba56ee1e3487b6223faf072cf63666664"
+    },
+    {
+      "path": "research/reviews/037-recalibration-brief.json",
+      "sha256": "aae2d9719bce9d90c1e80b5251195e5735e0cc8fcf580d422f08882a54494a18"
+    },
+    {
+      "path": "research/013-owner-restoration-review.json",
+      "sha256": "cec9b7fd5b613764cf44fea825cb5724cc67ce257ffc9d1cf2af5e33aca99021"
+    },
+    {
+      "path": "research/railway-reference-review.json",
+      "sha256": "2e51618b621e48a945161024be4ff2fc66c91f9776267a3598142953fd3fbfa6"
+    }
+  ],
+  "next_action": "Root may retain the exact native original for provenance, derive the810×1800 crop and application-ready WebP/thumbnail, then request review of those exact processed files and their hashes before integration or approval.",
+  "production_mutations": false,
+  "image_generation_performed": false
+}

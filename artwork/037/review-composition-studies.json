@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "reviewed_at": "2026-12-03",
+  "reviewer": "catalogue_art",
+  "independent_of_generation": true,
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "image": {
+    "path": "generated_images/exec-bf8ad3e0-5072-4026-a4ea-c2b8d3375063.png",
+    "width": 1190,
+    "height": 1322,
+    "mode": "RGB",
+    "bytes": 1724653,
+    "sha256": "3a30d36258552ddbd6d3ee8efbf4c3561068c49adbbd1cdea629ff11500384fc",
+    "actual_pixels_inspected": true
+  },
+  "status": "studies_only",
+  "selected_direction": "left_just_released",
+  "verdict": "develop_left_with_material_and_framing_revisions",
+  "approved_for_collection_integration": false,
+  "owner_approval_claimed": false,
+  "inspected_derivatives": [
+    {
+      "path": "research/reviews/037-study-left.png",
+      "dimensions": [
+        591,
+        1318
+      ],
+      "sha256": "c17c3afb8b5385ee175da160c971d75e0e22097028490d2d21c485886545d48f",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/037-study-right.png",
+      "dimensions": [
+        589,
+        1318
+      ],
+      "sha256": "325a8d79c15c4e29807430533074639b6ddee310460b17313ca4a2300af15f9c",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/037-study-left-small.png",
+      "dimensions": [
+        359,
+        800
+      ],
+      "sha256": "f043a65ce435fd7a3ac2f218c7b60f5488bcec28391dd86d4c8cfcbfa16417f1",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/037-study-right-small.png",
+      "dimensions": [
+        358,
+        800
+      ],
+      "sha256": "fb4fe27f89f06168e51af21b6f3ef2a89bcda2402eea147e9b888301aa3ec060",
+      "actual_pixels_inspected": false
+    }
+  ],
+  "left": {
+    "reason_to_develop": "The diagonal hull, near heavy step and opening water gap make a readable departure. Near/far scale and the smaller scattered craft connect one offering to a shared ritual. This is more specific than the earlier evenly displayed flotilla.",
+    "what_works": [
+      "A whole folded hull and large oblique sail remain recognizable at the actual359-pixel-wide review preview.",
+      "The warmer inner faces contrast with the darker outer hull; the step-to-boat relationship gives the foreground a useful tension.",
+      "A shallow diya with visible wick, betel-like leaf and flowers preserves the supported ritual details. The flame is much smaller than the old faceted flame ornament.",
+      "The local ripple strips and short reflection keep the scene distinct from013’s sweeping channel."
+    ],
+    "findings": [
+      {
+        "id": "037-STUDY-MATERIAL-WORLD",
+        "finding": "The near steps read as photographic rough stone, distant foliage/architecture as camera-blurred scenery, and the warm reflection as metallic water glints. The focal boat is folded, but the entire scene does not yet share a confident paper-art construction."
+      },
+      {
+        "id": "037-STUDY-FOLD-HIERARCHY",
+        "finding": "Strong hull faces coexist with bark/wood-like longitudinal texture and a largely flat triangular sail. Make a few larger structural sail/hull folds dominate the material impression instead of increasing crumple or grain."
+      },
+      {
+        "id": "037-STUDY-LIGHT",
+        "finding": "The inner boat is still broadly warm and presented for inspection. Preserve a meaningful unlit sail/hull face. The bright background steps introduce a second unexplained warm accent; suppress or motivate it. The flame can be smaller while its bowl and dark wick remain legible."
+      },
+      {
+        "id": "037-STUDY-RIGHT-MARGIN",
+        "finding": "The far prow nearly touches the right panel edge. It has insufficient safe room for a taller9:22 crop. Recompose the complete boat inward rather than crop or stretch it."
+      },
+      {
+        "id": "037-STUDY-CLOCK-AREA",
+        "finding": "The distant shrine, foliage and warm stair highlight enter the upper quarter. Lower and quiet that distant edge so a shorter centered crop retains calm clock space."
+      }
+    ]
+  },
+  "right": {
+    "verdict": "not_selected",
+    "strengths": [
+      "The pale and darker boats distinguish paper colors/materials, and both are readable folded forms.",
+      "A pair creates a different basic mass from the lone departing boat."
+    ],
+    "reason": "The two open hulls, similar lamps and fully displayed flower/leaf contents return to arranged still-life logic. Their similar light pools and separate little reflections give them near-equal emphasis. The large dark interval above them contributes little relation to the distant boat and high cropped steps. The study does not realize the intended overlapping-sail intimacy strongly enough.",
+    "additional_limits": [
+      "The rear boat is too close to the right edge for taller crops.",
+      "Photographic-looking stone/water and repeated warm contents remain.",
+      "The study’s elevated viewpoint weakens the supplied low-water suggestion without delivering a stronger alternative narrative."
+    ]
+  },
+  "full_frame_development": [
+    "Use the left study as a gesture reference, not a finished image to enlarge. Generate a single native portrait at the requested9:20 target, with no study border or second panel.",
+    "Keep the complete departing hull and oblique sail. Move or modestly reduce the boat to leave approximately8–10% lateral breathing room at its widest extent, then inspect actual9:16 and9:22 crops.",
+    "Keep the near ghat corner as a heavy dark mass, but construct it from a few thick folded/laminated charcoal-card planes with visible cut edges. Avoid a photographic stone slab texture.",
+    "Let one crisp fold turn the sail into light and leave its other face muted. Keep the outer hull substantially dark; local longitudinal fibers can suggest banana material but must remain secondary to folded construction.",
+    "Keep a tiny oil-lamp flame and a visible wick at a shallow diya lip. Reveal a small leaf plane and a modest flower cluster, with no jewel-like flame or broad uniform warm wash.",
+    "Replace metallic glints and depth-of-field blur with quiet paper planes, a few localized displaced ripple arcs, and sharply simplified low-contrast distant craft. No S-shaped water ribbon or repeated waves.",
+    "Lower and subdue the far ghat/temple context; retain the site through a restrained regional edge, not a brightly staged secondary monument. Keep the upper quarter quiet after shorter cropping.",
+    "Judge whether the gap and movement remain the emotional premise after generation. Reject the result if it becomes an evenly illuminated paper-boat product photograph."
+  ],
+  "cultural_scope": "The primary source checks are in research/reviews/037-recalibration-brief.md. The scene is Bindu Sagar; Cuttack references support regional ritual practice, not exact local temple geometry. Shallow oil/ghee lamps, betel offerings and flowers are supported; cotton wick is specified by the catalogue. No exact shrine identification or boat-rig authenticity is asserted from these studies.",
+  "limitations": [
+    "No processed production file or actual Android crop has been approved.",
+    "The study panels are about591x1318 and589x1318; they are composition references, not final-resolution wallpaper masters.",
+    "Native study pixels and proportional review previews were inspected; no artistic score is assigned."
+  ],
+  "production_files_changed": false,
+  "next_action": "Root generates one full-frame interpretation of the left direction with the named material, light and framing corrections; independent master and processed review follows."
+}

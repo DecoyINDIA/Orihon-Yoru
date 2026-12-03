@@ -1,0 +1,42 @@
+{
+  "disposition": "Historical provisional broadside procession, replaced after owner critique by the independently reviewed departure composition",
+  "records_from_commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "original_asset_commit": "977966045bb209d30c516d1201710ed55e80511e",
+  "old_assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1985744,
+      "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793"
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 232306,
+      "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 36100,
+      "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+    }
+  },
+  "historical_receipt": "production/receipts/037.json",
+  "binary_retention": "Exact original assets remain available in Git history; they are not duplicated or packaged as the current scene",
+  "feedback_correction": {
+    "owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "criticized_scenes": [
+      "037",
+      "061"
+    ],
+    "preferred_scene": "013",
+    "note": "The archived review is preserved byte-for-byte, including an earlier misattributed reference to013. That attribution is superseded by the owner correction."
+  }
+}

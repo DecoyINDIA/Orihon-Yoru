@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "status": "composition_direction_only",
+  "production_art_changed": false,
+  "image_generated": false,
+  "catalogue_scene": {
+    "id": "037",
+    "category_id": "07",
+    "category": "Midnight Boats & Floating Lanterns",
+    "title": "Bindu Sagar Boitas",
+    "subject": "Miniature folded banana-bark and paper boats carrying tiny flames on a temple tank before dawn",
+    "composition": "Low macro-to-mid water perspective across lower half with crisp origami boita sails; quiet dark tank reflection below top 25%",
+    "palette_and_light": "Tank obsidian, warm marigold-ochre; flickering cotton-wick oil lamps in boats",
+    "setting": "Real — Bindu Sagar Boita Bandana (Kartik Purnima), Bhubaneswar, Odisha, India",
+    "setting_kind": "real",
+    "source_labels": [
+      "Indian Express"
+    ],
+    "source_line": 174,
+    "leap_day_only": false
+  },
+  "current_master": {
+    "path": "artwork/037/master.png",
+    "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793",
+    "bytes": 1985744,
+    "actual_pixels_inspected": true
+  },
+  "preferred_concept": "Just released",
+  "backup_concept": "A small gathering",
+  "preferred_reason": "A readable gap between a heavy dark ghat step and one fragile departing folded boat carries an intimate action; selective lamplight and a few quieter distant craft connect it to the shared ritual.",
+  "distinct_from_013": "Near-contact scale, diagonal hull/sail and local still-water marks; no sweeping channel or S-ribbon.",
+  "cultural_boundaries": [
+    "Bindusagar explicitly named in the 2017 primary Odisha Review text.",
+    "Use a small oil/ghee diya rather than a tall wax candle; cotton wick is specified by the supplied catalogue.",
+    "Betel leaves/nuts and flowers are documented; particular flower species and exact arrangement are artistic interpretation.",
+    "Cuttack/Mahanadi references establish regional ritual practice, not Bindu Sagar architecture.",
+    "Sholapith and banana material are distinct; do not repeat a source wording that conflates them.",
+    "No fixed silhouette or sail rig is claimed as mandatory for every actual offering boat."
+  ],
+  "sources": [
+    {
+      "url": "https://magazines.odisha.gov.in/orissareview/2017/November/engpdf/32-33.pdf",
+      "access": "primary PDF parsed text; screenshot/direct binary unavailable"
+    },
+    {
+      "url": "https://magazines.odisha.gov.in/Orissareview/2019/Nov/engpdf/54-57.pdf",
+      "access": "indexed primary text; direct PDF unavailable"
+    },
+    {
+      "url": "https://magazines.odisha.gov.in/orissareview/2020/Feb_Mar/engpdf/44-48.pdf",
+      "access": "indexed primary text; direct PDF unavailable"
+    },
+    {
+      "url": "https://odishatourism.gov.in/en/bali-jatra",
+      "access": "direct official page"
+    },
+    {
+      "url": "https://odishatourism.gov.in/en/spiritual-sacred-odisha",
+      "access": "direct official page"
+    }
+  ],
+  "reference_photo": {
+    "path": "research/037-primary/sacred-ponds-ghats",
+    "url": "https://odishatourism.gov.in/documents/d/guest/sacredponds-ghats-1",
+    "sha256": "3ae3d3424484ff03f0df7f04db2319325fadec45b12aa6e31800d9569c3b63f9",
+    "actual_pixels_inspected": true,
+    "scope": "Official generic sacred-ponds/ghats section photo; no exact temple or viewpoint identification asserted from its filename. Research only, not a deliverable asset."
+  },
+  "next_action": "Root develops and generates the preferred composition; independent review of actual pixels follows. No artwork approval issued by this brief."
+}

@@ -2,49 +2,66 @@
   "schema_version": 1,
   "scene_id": "037",
   "title": "Bindu Sagar Boitas",
-  "status": "provisional",
+  "status": "approved",
   "date": "2026-12-03",
   "focal_point": [
-    0.47,
-    0.72
+    0.535,
+    0.48
   ],
   "generation": {
     "tool": "built-in image_gen",
-    "attempts": 2,
+    "attempts": 4,
+    "current_revision_generation_calls": 2,
     "native_resolution": true,
+    "native_source_dimensions": [
+      817,
+      1926
+    ],
+    "crop_only_no_upscale": true,
     "prompt_files": [
-      "prompt.txt",
-      "portrait-prompt.txt"
-    ]
+      "calibration-studies-prompt.txt",
+      "recomposition-prompt.txt"
+    ],
+    "note": "One two-composition study call and one final portrait call followed the two historical attempts. The selected portrait was safely cropped to exact9:20 without synthesizing or stretching pixels."
   },
-  "remote_verification": "Verified actual Git bytes at 977966045bb209d30c516d1201710ed55e80511e; see production/receipts/037.json",
+  "remote_verification": "Pending individual recalibration commit and actual remote binary receipt",
+  "native_source": {
+    "file": "source-native.png",
+    "width": 817,
+    "height": 1926,
+    "mode": "RGB",
+    "bytes": 1806621,
+    "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+  },
   "master": {
     "file": "master.png",
-    "width": 841,
-    "height": 1870,
+    "width": 810,
+    "height": 1800,
     "mode": "RGB",
-    "bytes": 1985744,
-    "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793"
+    "bytes": 1417626,
+    "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
   },
   "wallpaper": {
     "file": "wallpaper.webp",
-    "width": 841,
-    "height": 1870,
+    "width": 810,
+    "height": 1800,
     "mode": "RGB",
-    "bytes": 232306,
-    "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+    "bytes": 99186,
+    "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
     "width": 360,
     "height": 800,
     "mode": "RGB",
-    "bytes": 36100,
-    "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+    "bytes": 17560,
+    "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
   },
-  "artistic_reassessment": {
-    "owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-    "historical_approval_preserved": true,
-    "release_approval": false
+  "revision_selection": {
+    "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "previous_master_sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793",
+    "reason": "Replace separately displayed boats with a specific moment of release, coherent folded structure, selective light and spatial hierarchy",
+    "owner_approval_claimed": false,
+    "historical_records": "alternates/provisional-13dd4cf/README.json"
   }
 }

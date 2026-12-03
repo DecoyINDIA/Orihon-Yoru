@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "content_mode": "development_studies",
+  "approved_count": 2,
+  "provisional_count": 1,
+  "packaged_scenes": 3,
+  "scene": {
+    "title": "Bindu Sagar Boitas",
+    "category": "Midnight Boats & Floating Lanterns",
+    "subject": "Miniature folded banana-bark and paper boats carrying tiny flames on a temple tank before dawn",
+    "setting": "Real \u2014 Bindu Sagar Boita Bandana (Kartik Purnima), Bhubaneswar, Odisha, India",
+    "leap_day_only": false,
+    "id": 37,
+    "category_id": 7,
+    "wallpaper": "wallpapers/037.webp",
+    "thumbnail": "thumbnails/037.webp",
+    "focal_x": 0.535,
+    "focal_y": 0.48,
+    "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "artwork_status": "approved"
+  },
+  "packaged_assets": [
+    {
+      "path": "wallpapers/037.webp",
+      "bytes": 99186,
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "equals_approved_source": true
+    },
+    {
+      "path": "thumbnails/037.webp",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+      "equals_approved_source": true
+    }
+  ],
+  "masters_not_packaged": true,
+  "scope": "Actual development asset preparation and copied-byte validation, not a rebuilt APK or on-device result"
+}

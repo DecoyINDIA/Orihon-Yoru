@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "reviewed_at_utc": "2026-12-03T14:43:57.802297+00:00",
+  "reviewer": "catalogue_art independent sub-agent",
+  "independent_review": true,
+  "verdict": "approved",
+  "approved": true,
+  "approval_scope": "Independent artistic and technical approval of these exact final source/master/wallpaper/thumbnail bytes for integration. This is not owner approval, a release-readiness decision, or permission to skip the individual commit and remote-binary verification boundary.",
+  "candidate_verdict": "approved after documented exact9:20 crop and safe focal placement",
+  "processed_verdict": "approved; no compression or framing defect requiring revision was found in the inspected final files",
+  "assets": {
+    "source-native.png": {
+      "file": "source-native.png",
+      "research_path": "research/037-ready/source-native.png",
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+      "bytes": 1806621,
+      "width": 817,
+      "height": 1926,
+      "mode": "RGB",
+      "actual_pixels_inspected": true,
+      "inspection_note": "Same exact original byte stream inspected in candidate review, independently rechecked against retained generation."
+    },
+    "master.png": {
+      "file": "master.png",
+      "research_path": "research/037-ready/master.png",
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "bytes": 1417626,
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true,
+      "inspection_note": "Exact final file inspected at its native dimensions in this review."
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "research_path": "research/037-ready/wallpaper.webp",
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "bytes": 99186,
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true,
+      "inspection_note": "Exact final file inspected at its native dimensions in this review."
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "research_path": "research/037-ready/thumbnail.webp",
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+      "bytes": 17560,
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true,
+      "inspection_note": "Exact final file inspected at its native dimensions in this review."
+    }
+  },
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Folded triangular hull faces, turned corners, gunwale thickness and the sail’s narrow return face remain immediately visible at native and thumbnail sizes."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Large folds define hull volume, rim and overlapping corners; the sail crease separates a lit narrow face from the large shadowed face. The construction is not dependent on surface grain."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "The small angular offering, paper lamp/flowers, planar water marks and simplified dark ghat belong to a crafted paper scene. There is no realistic focal object surrounded by paper scenery."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "The upper quarter is quiet in the full portrait and all selected crop variants. The complete boat survives9:16/9:20/9:22 with focal(.535,.48); no stretching, watermark, text or mockup is present."
+    }
+  },
+  "artistic_reason_for_approval": "The sheltered flame and oblique fragile hull establish a small departure from the weighty near step. The gap, displaced local ripples and unequal distant offerings make the quiet water purposeful. Partial concealment of the offering and the dark broad sail face give the work an intimate hierarchy, distinct from the prior broadside procession and the two owner benchmarks.",
+  "adversarial_processed_findings": [
+    "The black wick remains separate from the bright flame and angular bowl at native size; the lamp does not become a crystal, candle or generic glow patch.",
+    "The shaded sail retains fine fibers and its large planar fold. Compression does not merge its outer edge with the water or flatten the lit return face.",
+    "Exterior hull planes and the folded rim remain readable in shadow; the dark betel-like leaf stays subordinate but visible.",
+    "The quiet sky remains softly textured without a visible new banding or block pattern in the inspected display. The dim far shore is still distinguishable.",
+    "At360×800 the principal fold structure, flame, silhouette and step-to-water separation remain clear. The tiny wick is understandably less distinct than at native scale.",
+    "All three exact-processed-source crop panels preserve the intended subject. At9:22 the selected x=.535 framing gives noticeably more far-prow clearance than centre framing; both hull ends remain inside the viewport."
+  ],
+  "technical_verification": {
+    "original_generation": {
+      "path": "generated_images/exec-7de7fc5e-6554-4729-8ed3-b999f8d1f5c6.png",
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+      "source_native_file_byte_identical": true
+    },
+    "crop": {
+      "box": [
+        3,
+        64,
+        813,
+        1864
+      ],
+      "convention": "left,top,exclusive right,exclusive bottom",
+      "retained_pixels_identical": true,
+      "output_dimensions": [
+        810,
+        1800
+      ],
+      "exact_9x20": true,
+      "no_resizing_or_upscaling": true
+    },
+    "all_four_asset_hashes_sizes_dimensions_and_modes_rechecked": true,
+    "all_three_comparison_hashes_rechecked": true,
+    "wallpaper_encoding_record": {
+      "format": "WebP",
+      "quality": 94,
+      "method": 6,
+      "resize": false
+    },
+    "thumbnail_encoding_record": {
+      "dimensions": [
+        360,
+        800
+      ],
+      "resampling": "LANCZOS",
+      "format": "WebP",
+      "quality": 92,
+      "method": 6
+    },
+    "compression_measurements_independently_recomputed": {
+      "mean_absolute_rgb_error_8bit": [
+        1.0236893004115226,
+        0.9084218106995885,
+        1.160664609053498
+      ],
+      "psnr_db": 44.729610321578086,
+      "interpretation": "Compression diagnostics only; not an artistic score or proof of imperceptibility."
+    },
+    "focal_point": [
+      0.535,
+      0.48
+    ]
+  },
+  "crop_previews": [
+    {
+      "aspect_ratio": "9:16",
+      "file": "research/037-ready/037-9x16-comparison.png",
+      "sha256": "481bf2023349dd336bc47cc6f536fbe0719882f17b0f91239db7d9d3eb9395fc",
+      "viewport": [
+        360,
+        640
+      ],
+      "actual_pixels_inspected": true,
+      "focal_point_used": [
+        0.535,
+        0.48
+      ]
+    },
+    {
+      "aspect_ratio": "9:20",
+      "file": "research/037-ready/037-9x20-comparison.png",
+      "sha256": "8bb629594a950dd4ced82aa30e04de667a5a501e89dba793bfeb6fad95e4014c",
+      "viewport": [
+        360,
+        800
+      ],
+      "actual_pixels_inspected": true,
+      "focal_point_used": [
+        0.535,
+        0.48
+      ]
+    },
+    {
+      "aspect_ratio": "9:22",
+      "file": "research/037-ready/037-9x22-comparison.png",
+      "sha256": "bc733c4dd76b4ee26d01e9d67e935a4bb84e1448e7c0752fbd3d404c1881f0db",
+      "viewport": [
+        360,
+        880
+      ],
+      "actual_pixels_inspected": true,
+      "focal_point_used": [
+        0.535,
+        0.48
+      ]
+    }
+  ],
+  "limitations": [
+    "The810×1800 master and wallpaper remain below full-HD portrait width. No higher-resolution native detail or upscale quality is claimed.",
+    "Physical Android/OLED shadow rendering, brightness-dependent black crush and high-density-screen sharpness have not been tested for this artwork.",
+    "The crop comparisons apply current core coverPlacement geometry with Pillow resampling. They are not Android screenshots and do not cover additional OEM launcher crops or every clock/widget arrangement.",
+    "The two ripple strips remain stylized graphic paper arcs; they are small and subordinate. The distant shrine is an interpretive silhouette, not a verified reconstruction of a particular building.",
+    "No numerical art score or owner approval is assigned. The individual repository commit and remote actual-byte verification remain root’s next execution boundary."
+  ],
+  "evidence": {
+    "processing": {
+      "path": "research/037-ready/processing.json",
+      "sha256": "adcd5d612684449f90f1ac615d9bd19d22025cf94e390e7c504a176ab2c6f120"
+    },
+    "candidate_review": {
+      "path": "research/reviews/037-recomposition-review.json",
+      "sha256": "c4a43d0312ef51e81abcd0bf5b6e187dd13d3974db3b18271dd9344a134d0234"
+    },
+    "cultural_brief": {
+      "path": "research/reviews/037-recalibration-brief.json",
+      "sha256": "aae2d9719bce9d90c1e80b5251195e5735e0cc8fcf580d422f08882a54494a18"
+    },
+    "origami_directive": {
+      "path": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+      "sha256": "fabfc567c0d94c61c28e986053c5163a630e01e3a51b9ce91d2dc12dbbe059cc"
+    },
+    "geometry": {
+      "path": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+      "sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0"
+    }
+  },
+  "production_mutations": false,
+  "image_generation_performed": false
+}

@@ -3,52 +3,139 @@
   "scene_id": "037",
   "scene_title": "Bindu Sagar Boitas",
   "reviewed_at": "2026-12-03",
-  "verdict": "provisional",
-  "approved_for_collection_integration": false,
-  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-  "status_reason": "Owner requires artistic recalibration beyond origami compliance; historical integration approval is reopened.",
-  "owner_feedback": {
-    "reported_score": "5/10 for scenes013 and037",
-    "scope": "Owner-reported critique; not an independent model score",
-    "target": "10/10 is an aspiration, not a claimed achieved score or owner approval"
-  },
+  "review_revision": 3,
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact independently inspected source/master/WebP/thumbnail and technical crop previews; no owner score, physical-device or production-release claim",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
   "reviewers": [
     {
+      "id": "catalogue_art",
+      "role": "independent artistic, processed-file and crop reviewer",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "source-native.png",
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-processed.json",
+      "record_sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb"
+    },
+    {
       "id": "root",
-      "role": "Integrator reopening approval under owner directive",
+      "role": "creative director and integrator; actual processed-file and crop reviewer",
       "independent_of_generation": false,
-      "actual_pixels_inspected": true
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root.json",
+      "record_sha256": "49e8d205dc69753c8e49d85aaeeed30fa467db58bd34a24bfae1ee48d322ac99"
     }
   ],
   "assets": {
-    "master.png": {
-      "width": 841,
-      "height": 1870,
+    "source-native.png": {
+      "width": 817,
+      "height": 1926,
       "mode": "RGB",
-      "bytes": 1985744,
-      "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793"
+      "bytes": 1806621,
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+    },
+    "master.png": {
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "bytes": 1417626,
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
     },
     "wallpaper.webp": {
-      "width": 841,
-      "height": 1870,
+      "width": 810,
+      "height": 1800,
       "mode": "RGB",
-      "bytes": 232306,
-      "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+      "bytes": 99186,
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
     },
     "thumbnail.webp": {
       "width": 360,
       "height": 800,
       "mode": "RGB",
-      "bytes": 36100,
-      "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
     }
   },
-  "findings": [
-    "Five comfortably spaced, similarly lit boats read as separately displayed objects.",
-    "Repeated amber accents and uniform paper-wave rhythm weaken distance and the sense of a shared ritual.",
-    "Reconsider the moment of release, focal hierarchy, connected movement and spatial relationships rather than adding surface detail."
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Folded triangular hull faces, turned corners, gunwale thickness and the sail’s narrow return face remain immediately visible at native and thumbnail sizes."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Large folds define hull volume, rim and overlapping corners; the sail crease separates a lit narrow face from the large shadowed face. The construction is not dependent on surface grain."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "The small angular offering, paper lamp/flowers, planar water marks and simplified dark ghat belong to a crafted paper scene. There is no realistic focal object surrounded by paper scenery."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "The upper quarter is quiet in the full portrait and all selected crop variants. The complete boat survives9:16/9:20/9:22 with focal(.535,.48); no stretching, watermark, text or mockup is present."
+    }
+  },
+  "artistic_reason_for_approval": "The sheltered flame and oblique fragile hull establish a small departure from the weighty near step. The gap, displaced local ripples and unequal distant offerings make the quiet water purposeful. Partial concealment of the offering and the dark broad sail face give the work an intimate hierarchy, distinct from the prior broadside procession and the two owner benchmarks.",
+  "processed_inspection": [
+    "The black wick remains separate from the bright flame and angular bowl at native size; the lamp does not become a crystal, candle or generic glow patch.",
+    "The shaded sail retains fine fibers and its large planar fold. Compression does not merge its outer edge with the water or flatten the lit return face.",
+    "Exterior hull planes and the folded rim remain readable in shadow; the dark betel-like leaf stays subordinate but visible.",
+    "The quiet sky remains softly textured without a visible new banding or block pattern in the inspected display. The dim far shore is still distinguishable.",
+    "At360×800 the principal fold structure, flame, silhouette and step-to-water separation remain clear. The tiny wick is understandably less distinct than at native scale.",
+    "All three exact-processed-source crop panels preserve the intended subject. At9:22 the selected x=.535 framing gives noticeably more far-prow clearance than centre framing; both hull ends remain inside the viewport."
   ],
-  "historical_review": "review-before-excellence-directive.json",
-  "engineering_use": "Real study assets may be used only by explicitly configured development builds. They do not count toward artistic completion.",
-  "next_action": "Independent comparison with physical paper craftsmanship and a stronger original composition; regenerate or revise as needed, inspect processed assets, then commit each corrected artwork individually."
+  "framing": {
+    "focal_point": [
+      0.535,
+      0.48
+    ],
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "all_complete_hull_retained": true,
+    "technical_previews_only": true
+  },
+  "compression_measurements": {
+    "mean_absolute_rgb_error_8bit": [
+      1.0236893004115226,
+      0.9084218106995885,
+      1.160664609053498
+    ],
+    "psnr_db": 44.729610321578086,
+    "meaning": "Compression diagnostic only, not an artistic score or proof of imperceptibility"
+  },
+  "limitations": [
+    "The810×1800 master and wallpaper remain below full-HD portrait width. No higher-resolution native detail or upscale quality is claimed.",
+    "Physical Android/OLED shadow rendering, brightness-dependent black crush and high-density-screen sharpness have not been tested for this artwork.",
+    "The crop comparisons apply current core coverPlacement geometry with Pillow resampling. They are not Android screenshots and do not cover additional OEM launcher crops or every clock/widget arrangement.",
+    "The two ripple strips remain stylized graphic paper arcs; they are small and subordinate. The distant shrine is an interpretive silhouette, not a verified reconstruction of a particular building.",
+    "No numerical art score or owner approval is assigned. The individual repository commit and remote actual-byte verification remain root’s next execution boundary."
+  ],
+  "cultural_research": "creative-brief.json",
+  "historical_review": "alternates/provisional-13dd4cf/review-at-main.json",
+  "owner_feedback": {
+    "criticized_previous_037": true,
+    "corrected_criticized_scenes": [
+      "037",
+      "061"
+    ],
+    "new_artwork_owner_approval_claimed": false,
+    "new_artwork_numeric_score": null
+  },
+  "remote_verification_status": "Pending individual commit and actual remote byte verification; see the subsequent production receipt"
 }

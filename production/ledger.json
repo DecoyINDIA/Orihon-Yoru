@@ -13,7 +13,8 @@
     "artworks": 366
   },
   "approved_artworks": [
-    "013"
+    "013",
+    "037"
   ],
   "rejected_artworks": [
     {
@@ -51,6 +52,13 @@
       "attempt": 5,
       "sha256": "08e194883c79eaf8d0ebb18960912f4288e74c97c500417711483cbb891d5f3c",
       "reason": "Improved shadow and channel, but mangrove identity was lost and native887x1774 failed9:20."
+    },
+    {
+      "scene_id": "037",
+      "attempt": 2,
+      "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793",
+      "reason": "Historical integration reopened after owner criticism; five similarly displayed boats lacked spatial and emotional distinction. Replaced by independently reviewed departure composition.",
+      "historical_records": "artwork/037/alternates/provisional-13dd4cf/README.json"
     }
   ],
   "tasks": [
@@ -466,7 +474,7 @@
       "id": "T027",
       "title": "Add real LOCK/BOTH and enlarged-type landscape device checks",
       "status": "compiled_and_independently_reviewed_pending_device_execution",
-      "commit": null,
+      "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
       "evidence": [
         "docs/evidence/device-scope-extension.json"
       ],
@@ -474,7 +482,9 @@
       "new_device_cases": 2,
       "new_cases_executed": 0,
       "ci_harness_fixture_tests_passed": 30,
-      "limitation": "ApplyDialog reachability at200% type and short landscape remains an explicit risk under test; source compilation is not a device result"
+      "limitation": "ApplyDialog reachability at200% type and short landscape remains an explicit risk under test; source compilation is not a device result",
+      "remote_verification": "Fetched main; all8 source, plan, evidence and ledger blobs matched exact bytes",
+      "hosted_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47128175100"
     },
     {
       "id": "T028",
@@ -488,6 +498,26 @@
       "promotional_publication_allowed": false,
       "scope": "Retain logo/icon integration review; scene001 feature derivatives remain development-only until artwork and promotional review finish",
       "remote_verification": "Fetched main; all7 task files matched exact remote bytes"
+    },
+    {
+      "id": "T029",
+      "title": "Recompose and independently approve Bindu Sagar Boitas",
+      "status": "verified_locally_pending_individual_remote_commit",
+      "evidence": [
+        "artwork/037/review.json",
+        "artwork/037/review-processed.json",
+        "artwork/037/processing.json"
+      ],
+      "independent_pixel_reviewers": 1,
+      "integrator_pixel_review": true,
+      "assets": 4,
+      "application_assets": 2,
+      "approved_catalogue_count": 2,
+      "limitations": [
+        "Native crop810×1800; no native full-HD or4K claim",
+        "Physical OLED and additional OEM launcher crops remain unverified",
+        "Whole-collection artistic calibration remains open"
+      ]
     }
   ],
   "blockers": [
@@ -498,12 +528,12 @@
     },
     {
       "id": "B003",
-      "description": "Native image output is 841×1870; representative display quality and OLED/crop checks remain unverified",
+      "description": "Approved native artwork is below1080-pixel width (013841×1870;037810×1800 crop). Representative display sharpness, OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
     }
   ],
   "release_ready": false,
-  "next_action": "Run the exact six-test build on the hosted emulator and preserve actual results; continue037 artwork production. Cache and live-renderer fixes remain separately verified and await publication after this device outcome.",
+  "next_action": "Publish and verify the individual037 revision; preserve the exact13dd six-device-test result. Cache and live-renderer fixes remain separate completed local tasks awaiting their publication boundary.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -549,23 +579,23 @@
     },
     {
       "scene_id": "037",
-      "status": "provisional under owner excellence review",
+      "status": "Resolved by independently reviewed recomposition; individual remote verification pending",
       "findings": [
         "Five comfortably spaced, similarly lit boats read as separately displayed objects.",
         "Repeated amber accents and uniform paper-wave rhythm weaken distance and the sense of a shared ritual.",
         "Reconsider the moment of release, focal hierarchy, connected movement and spatial relationships rather than adding surface detail."
-      ]
+      ],
+      "resolution_evidence": "artwork/037/review-processed.json"
     }
   ],
   "provisional_artworks": [
-    "001",
-    "037"
+    "001"
   ],
   "calibration": {
-    "state": "Owner-selected original013 is the benchmark;037 and061 remain under artistic revision",
-    "new_scene_production": "paused until037/061 recalibration is convincing;001 audit remains provisional",
+    "state": "Owner-selected original013 and independently approved037 departure composition;061 remains under artistic revision and001 remains provisional",
+    "new_scene_production": "Broader scaling waits for061 recalibration and001 comparative audit",
     "scene061": "unapproved candidate; no framing-only approval permitted",
-    "next_artwork": "Restore exact original013 and verify the remote bytes, then finish037 recomposition before061",
+    "next_artwork": "Finish037 individual remote verification, then recompose061 from its cultural identity and a stronger artistic premise",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
@@ -622,5 +652,14 @@
     "remote_inspection": "Remote main contains owner commits through a9a5f97; the restoration had not been pushed",
     "preserved_work": "All local artwork, engineering changes, reviews and task snapshots retained",
     "correction": "Publication helper and per-step state now checkpoint to scratch files; always inspect external state before retrying"
-  }
+  },
+  "artwork_studies": [
+    {
+      "scene_id": "037",
+      "generation_call": 3,
+      "sha256": "3a30d36258552ddbd6d3ee8efbf4c3561068c49adbbd1cdea629ff11500384fc",
+      "disposition": "Left Just released study developed into the final portrait; right A small gathering not selected. Neither study counted as a completed wallpaper.",
+      "review": "artwork/037/review-composition-studies.json"
+    }
+  ]
 }
