@@ -13,10 +13,23 @@ remain recorded; that run does not qualify the app's unobstructed visual experie
 
 `tools/ci/run_device_tests.sh` first verifies the downloaded APK hashes, commit and
 seven-case test plan. Before installation or device setup, `device_health.py`
-captures all log buffers, WindowManager and ActivityManager state, boot status and
-identity, and a system screenshot. A reported ANR/crash, error dialog, crashing
-process, incomplete boot, missing focus, or unavailable/malformed required
-observation rejects that environment. No instrumentation result is fabricated.
+waits for valid boot/focus observations within a 60-second total budget. It retries
+only a reported `sys.boot_completed=0` or a valid `mCurrentFocus=null` observation.
+A reported ANR/crash, error dialog, crashing process, changed boot identity, or
+unavailable/denied/malformed required observation fails immediately without another
+readiness attempt. Every observation and wait decision is retained. No application
+is installed during this phase.
+
+Once readiness is observed, a fresh strict capture checks all log buffers,
+WindowManager and ActivityManager state, the same boot identity, and a system
+screenshot. The remaining readiness budget also bounds this capture. A failure or
+deadline expiry rejects the environment; no instrumentation result is fabricated.
+
+The first actual gate run, [e369ae0](https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47160077176),
+stopped before installation because the emulator still showed “Phone is starting…”
+and had no focused window even though `sys.boot_completed` was already `1`. That
+run executed zero of the seven cases. It motivated the bounded readiness phase;
+it does not demonstrate that the revised wait succeeds on a real emulator.
 
 After a healthy preflight, a host `adb logcat` reader preserves the run continuously.
 The exit handler checks its lifetime, obtains another health snapshot, verifies the
@@ -25,7 +38,10 @@ recognized Android platform tags and event prefixes; mentions in test prose and
 normal process teardown are not treated as crashes. A recovered incident remains
 a failure even when its dialog is gone or its original ring-buffer entry rotated.
 
-Required captures have ten-second command deadlines. The host log reader receives
+Required captures have ten-second command deadlines, shortened to the remaining
+total readiness budget before installation. No new command starts after that
+budget expires; an unavailable final screenshot or additional diagnostic is
+recorded as incomplete, never as a healthy result. The host log reader receives
 TERM and a two-second grace period; forced host-process termination or premature
 exit fails the observation. This does not terminate any device application. Failure
 diagnostics also request the last ANR and system-app ANR DropBox entries. The driver
@@ -37,6 +53,8 @@ Under `build/device-evidence/`, inspect:
 
 - `health-before-install/health.json` and `health-after-run/health.json`, with each
   command's exit status, captured bytes and hash, raw output, stderr and screenshot.
+- `health-before-install/readiness.json` and `readiness/attempt-*/observation.json`
+  for each bounded startup observation, its hash, elapsed time and final reason.
 - `run-logcat.txt` and `logcat-monitor.json` for continuous capture and shutdown status.
 - `instrumentation-process-status.json`, the unchanged raw `instrumentation.txt`,
   `instrumentation-result.json` and `device-junit.xml` for actual test outcomes.
@@ -44,8 +62,10 @@ Under `build/device-evidence/`, inspect:
   result makes this nonzero even if all observed test cases passed.
 
 The workflow uploads the evidence on success or failure. A pre-install rejection
-has system diagnostics and no test count. Preserve it and rerun on a fresh emulator;
-investigate repeated infrastructure failures instead of hiding their symptoms.
+has no executed instrumentation cases. Preserve the observed failure and resolve
+its cause before a focused follow-up run. Broad raw runtime logs remain private or
+within their original CI retention; public repository evidence uses identified
+screenshots, bounded findings and hashes rather than copying full system dumps.
 
 ## Scope and verification
 
@@ -59,8 +79,10 @@ bash -n tools/ci/run_device_tests.sh
 Fixtures include exact recorded 401 log lines and isolated executions of the real
 driver with a synthetic `adb`, including service failures, mid-run crashes, missing
 logs, a TERM-resistant recorder and failed evidence writes. These are host tests,
-not additional Android passes. The gate's first actual device run remains a separate
-verification requirement.
+not additional Android passes. Readiness fixtures cover valid startup progress,
+persistent startup reaching its deadline, an ANR during waiting, malformed or
+denied observations, reboot detection and propagation of the remaining command
+budget. A successful revised real-device run remains a separate requirement.
 
 The observed dump structure is grounded in AOSP's
 [WindowManagerService](https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r3/services/core/java/com/android/server/wm/WindowManagerService.java),

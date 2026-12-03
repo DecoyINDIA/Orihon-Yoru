@@ -1,0 +1,57 @@
+[
+  {
+    "path": "tools/ci/device-test-plan.json",
+    "bytes": 1109,
+    "sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7"
+  },
+  {
+    "path": "tools/ci/device_artifacts.py",
+    "bytes": 3305,
+    "sha256": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924"
+  },
+  {
+    "path": "tools/ci/parse_instrumentation.py",
+    "bytes": 9218,
+    "sha256": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482"
+  },
+  {
+    "path": "tools/ci/run_device_tests.sh",
+    "bytes": 5369,
+    "sha256": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf"
+  },
+  {
+    "path": "tools/ci/device_health.py",
+    "bytes": 11078,
+    "sha256": "3f02ed4cfd19b4e4b5ad3e3add1e2b7d889005ccf0aa99ee61ce0405f565b102"
+  },
+  {
+    "path": ".github/workflows/android.yml",
+    "bytes": 6807,
+    "sha256": "ed4f4bdcacda433ddedce35aeff0230251fc07ba41f03d3b25fc15278abe6606"
+  },
+  {
+    "path": ".github/workflows/content.yml",
+    "bytes": 2125,
+    "sha256": "7e7755c08e372bd566ca6e94939124611ebe3b38023b92a614c31121abddebb4"
+  },
+  {
+    "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+    "bytes": 55436,
+    "sha256": "e9bc5ead266862ada3bfa991847d77b11ddbfdf8ba26dbee0278a422bb6219fc"
+  },
+  {
+    "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+    "bytes": 13391,
+    "sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f"
+  },
+  {
+    "path": "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt",
+    "bytes": 9900,
+    "sha256": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57"
+  },
+  {
+    "path": "release/PRIVACY_POLICY.md",
+    "bytes": 4373,
+    "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7"
+  }
+]

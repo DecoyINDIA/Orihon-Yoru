@@ -6,11 +6,14 @@ import shutil
 import struct
 import subprocess
 import tempfile
+import time
 import unittest
+from unittest.mock import patch
 import zlib
 
 from device_artifacts import FILES, create
-from device_health import assess, log_events, png_complete
+from device_health import (BOOT_PENDING, FOCUS_PENDING, assess, capture, log_events,
+                           png_complete, wait_for_readiness)
 
 ROOT = Path(__file__).resolve().parents[2]
 BOOT = '12345678-1234-1234-1234-123456789abc'
@@ -137,6 +140,106 @@ class HealthObservationTest(unittest.TestCase):
         self.assertFalse(png_complete(damaged))
 
 
+class ReadinessWaitingTest(unittest.TestCase):
+    def run_wait(self, alterations, *, budget=5.0, observation_seconds=.1):
+        temporary = tempfile.TemporaryDirectory(); self.addCleanup(temporary.cleanup)
+        output = Path(temporary.name)
+        elapsed = [0.0]
+        calls, pauses = [], []
+
+        def observe(directory, *, phase, deadline, include_screen):
+            self.assertEqual(phase, 'before-install')
+            self.assertFalse(include_screen)
+            self.assertEqual(deadline, budget)
+            index = min(len(calls), len(alterations) - 1)
+            data = snapshot(); data.update(alterations[index])
+            calls.append(data)
+            elapsed[0] += min(observation_seconds, max(0.0, deadline - elapsed[0]))
+            report = assess(data, phase=phase); report['commands'] = {}
+            return report
+
+        def pause(seconds):
+            pauses.append(seconds); elapsed[0] += seconds
+
+        state, report, directory = wait_for_readiness(
+            output, deadline=budget, clock=lambda: elapsed[0], pause=pause, observe=observe)
+        self.assertEqual(state, json.loads((output / 'readiness.json').read_text()))
+        return state, report, calls, pauses, elapsed[0], directory
+
+    @staticmethod
+    def no_focus():
+        return {'windows.txt': snapshot()['windows.txt'].replace('Window{123 u0 fixture.launcher/Main}', 'null')}
+
+    def test_valid_boot_then_focus_progress_is_observed_before_acceptance(self):
+        pending = self.no_focus()
+        state, report, calls, pauses, _, _ = self.run_wait([
+            dict(pending, **{'boot-completed.txt': '0'}), pending, {}])
+        self.assertTrue(state['passed']); self.assertTrue(report['passed'])
+        self.assertEqual(state['final_reason'], 'ready'); self.assertEqual(len(calls), 3)
+        self.assertEqual(len(pauses), 2); self.assertEqual(state['boot_id'], BOOT)
+        self.assertEqual(state['attempts'][0]['errors'], [BOOT_PENDING, FOCUS_PENDING])
+        self.assertEqual(state['attempts'][1]['errors'], [FOCUS_PENDING])
+
+    def test_persistent_startup_reaches_deadline_without_accepting_or_oversleeping(self):
+        state, report, calls, pauses, elapsed, _ = self.run_wait([self.no_focus()], budget=2.5)
+        self.assertFalse(state['passed']); self.assertFalse(report['passed'])
+        self.assertEqual(state['final_reason'], 'deadline_exceeded')
+        self.assertEqual(elapsed, 2.5); self.assertGreater(len(calls), 1)
+        self.assertTrue(all(0 < value <= 1 for value in pauses))
+        self.assertIn('Readiness deadline exhausted', report['errors'][-1])
+
+    def test_anr_during_startup_is_terminal_even_if_a_later_snapshot_would_be_healthy(self):
+        state, report, calls, pauses, _, _ = self.run_wait([
+            self.no_focus(), dict(self.no_focus(), **{'logcat.txt': GOOD + ANR}), {}])
+        self.assertFalse(state['passed']); self.assertEqual(len(calls), 2)
+        self.assertEqual(len(pauses), 1)
+        self.assertEqual(state['final_reason'], 'unhealthy_or_invalid_observation')
+        self.assertEqual([event['kind'] for event in report['events']], ['anr'])
+
+    def test_invalid_denied_error_window_or_crashing_observation_is_never_retried(self):
+        invalid = [
+            {'boot-completed.txt': ''}, {'boot-completed.txt': 'unexpected'},
+            {'windows.txt': 'Permission Denial'},
+            {'windows.txt': snapshot()['windows.txt'].replace('Window{123 u0 fixture.launcher/Main}', 'unknown')},
+            {'processes.txt': "Can't find service: activity"},
+            {'windows.txt': snapshot()['windows.txt'] + 'Window{456 u0 Application Error: fixture.app}\n'},
+            {'processes.txt': snapshot()['processes.txt'] + 'notResponding=true\n'},
+            {'logcat.txt': GOOD + CRASH},
+        ]
+        for changed in invalid:
+            with self.subTest(changed=changed):
+                state, report, calls, pauses, _, _ = self.run_wait([changed, {}])
+                self.assertFalse(state['passed']); self.assertFalse(report['passed'])
+                self.assertEqual(len(calls), 1); self.assertEqual(pauses, [])
+                self.assertEqual(state['final_reason'], 'unhealthy_or_invalid_observation')
+
+    def test_reboot_during_startup_cannot_become_a_new_healthy_baseline(self):
+        state, report, calls, _, _, _ = self.run_wait([
+            self.no_focus(), {'boot-id.txt': 'aaaaaaaa-1234-1234-1234-123456789abc'}])
+        self.assertFalse(state['passed']); self.assertEqual(len(calls), 2)
+        self.assertEqual(state['boot_id'], BOOT)
+        self.assertIn('Device boot identity changed while waiting for readiness', report['errors'])
+
+    def test_observation_finishing_at_deadline_does_not_pass(self):
+        state, report, _, _, elapsed, _ = self.run_wait([{}], budget=.1, observation_seconds=.1)
+        self.assertFalse(state['passed']); self.assertFalse(report['passed'])
+        self.assertEqual(elapsed, .1); self.assertEqual(state['final_reason'], 'deadline_exceeded')
+
+    def test_each_command_receives_only_remaining_budget_and_expired_command_never_starts(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary)
+            with patch('device_health.time.monotonic', return_value=10.0), \
+                    patch('device_health.subprocess.run') as run:
+                run.return_value.returncode = 0
+                result = capture(['shell', 'fixture'], output/'bounded.txt', deadline=10.25)
+                self.assertEqual(run.call_args.kwargs['timeout'], .25)
+                self.assertEqual(result['timeout_seconds'], .25)
+                run.reset_mock()
+                result = capture(['shell', 'fixture'], output/'expired.txt', deadline=10.0)
+                run.assert_not_called(); self.assertIsNone(result['exit_code'])
+                self.assertEqual(result['timeout_seconds'], 0.0)
+
+
 # This executable exercises the actual shell driver in a temporary checkout.
 # It never opens adb or a real device. All seven protocol identities come from
 # the current plan, but every returned event/image is explicitly synthetic.
@@ -146,11 +249,14 @@ c=json.loads(pathlib.Path(os.environ['YORU_HEALTH_FIXTURE']).read_text())
 root=pathlib.Path(c['root']); args=sys.argv[1:]; mode=c['mode']
 with (root/'calls.txt').open('a') as f:f.write(json.dumps(args)+'\n')
 done=root/'instrumented'
+window_count=root/'window-observations'
+observed_windows=int(window_count.read_text()) if window_count.exists() else 0
 if args and args[0]=='logcat':
     if '-d' not in args and mode=='monitor_ignores_term':signal.signal(signal.SIGTERM,signal.SIG_IGN)
     print(c['good'],end='',flush=True)
     if '-d' in args:
-        if mode=='preexisting' or (mode=='post_anr' and done.exists()):print(c['anr'],end='')
+        if mode=='preexisting' or (mode=='post_anr' and done.exists()) or \
+                (mode=='startup_then_anr' and observed_windows>=1):print(c['anr'],end='')
         sys.exit(0)
     if mode=='monitor_failure':sys.exit(0)
     printed=False
@@ -159,14 +265,20 @@ if args and args[0]=='logcat':
             print(c['crash'],end='',flush=True);printed=True
         time.sleep(.01)
 if args==['shell','dumpsys','window']:
+    observed_windows+=1;window_count.write_text(str(observed_windows))
     if mode=='observation_failure':sys.exit(7)
     if mode=='unavailable_window' and done.exists():print("Can't find service: window");sys.exit(0)
-    print(c['windows'])
+    if mode in ('startup_then_ready','startup_then_anr','startup_then_reboot') and observed_windows==1:
+        print(c['windows'].replace('Window{123 u0 fixture.launcher/Main}','null'))
+    else:print(c['windows'])
 elif args==['shell','dumpsys','activity','processes']:
     if mode=='unavailable_process':print("Can't find service: activity");sys.exit(0)
     print(c['processes'])
 elif args==['shell','getprop','sys.boot_completed']:print('1')
-elif args==['shell','cat','/proc/sys/kernel/random/boot_id']:print(c['boot'])
+elif args==['shell','cat','/proc/sys/kernel/random/boot_id']:
+    if mode in ('startup_then_reboot','reboot_after_ready') and observed_windows>=2:
+        print('aaaaaaaa-1234-1234-1234-123456789abc')
+    else:print(c['boot'])
 elif args==['exec-out','screencap','-p']:
     sys.stdout.buffer.write((root/'fixture.png').read_bytes())
 elif args and args[0]=='install':
@@ -232,6 +344,33 @@ class ActualDriverHealthTest(unittest.TestCase):
         self.assertEqual(report['status'],'environment_rejected_before_install')
         self.assertTrue((evidence/'health-before-install/screen.png').is_file())
         self.assertTrue((evidence/'health-before-install/dropbox-system-app-anr.txt').is_file())
+
+    def test_startup_can_reach_strict_health_before_the_actual_driver_installs(self):
+        root, result = self.run_driver('startup_then_ready')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        evidence = root/'build/device-evidence'
+        health = json.loads((evidence/'health-before-install/health.json').read_text())
+        self.assertTrue(health['passed']); self.assertEqual(len(health['readiness']['attempts']), 2)
+        self.assertEqual(health['readiness']['attempts'][0]['errors'], [FOCUS_PENDING])
+        calls = [json.loads(line) for line in (root/'calls.txt').read_text().splitlines()]
+        install_index = next(i for i, call in enumerate(calls) if call[0] == 'install')
+        self.assertEqual(calls[:install_index].count(['shell','dumpsys','window']), 3)
+        self.assertTrue(json.loads((evidence/'instrumentation-result.json').read_text())['passed'])
+
+    def test_anr_or_reboot_during_readiness_stops_the_actual_driver_before_install(self):
+        for mode in ('startup_then_anr', 'startup_then_reboot', 'reboot_after_ready'):
+            with self.subTest(mode=mode):
+                root, result = self.run_driver(mode)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertFalse((root/'installed').exists()); self.assertFalse((root/'instrumented').exists())
+                evidence = root/'build/device-evidence'
+                health = json.loads((evidence/'health-before-install/health.json').read_text())
+                self.assertFalse(health['passed'])
+                if mode == 'reboot_after_ready':
+                    self.assertTrue(health['readiness']['passed'])
+                    self.assertIn('Device boot identity changed after readiness before strict assessment', health['errors'])
+                else:
+                    self.assertEqual(health['readiness']['final_reason'], 'unhealthy_or_invalid_observation')
 
     def test_midrun_anr_or_recovered_stream_crash_fails_without_rewriting_junit_passes(self):
         for mode in ('post_anr','stream_only_crash'):

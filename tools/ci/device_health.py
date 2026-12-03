@@ -11,15 +11,21 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import shutil
 import struct
 import subprocess
 import sys
+import time
 import zlib
 
 LOG_LINE = re.compile(
     r'^\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}\.\d+\s+\d+\s+\d+\s+'
     r'(?P<priority>[VDIWEFAS])\s+(?P<tag>[^:]+?)\s*:\s?(?P<message>.*)$')
 BOOT_ID = re.compile(r'^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$')
+BOOT_PENDING = 'Android has not reported completed boot'
+FOCUS_PENDING = 'No focused window is established before installation'
+READINESS_TIMEOUT_SECONDS = 60.0
+READINESS_POLL_SECONDS = 1.0
 COMMANDS = {
     'logcat.txt': ['logcat', '-b', 'all', '-d', '-v', 'threadtime'],
     'windows.txt': ['shell', 'dumpsys', 'window'],
@@ -96,8 +102,11 @@ def assess(snapshot: dict[str, str], *, phase: str, stream: str | None = None,
     boot_id = snapshot.get('boot-id.txt', '').strip()
     if not BOOT_ID.fullmatch(boot_id):
         errors.append('Device boot identity is missing or invalid')
-    if snapshot.get('boot-completed.txt', '').strip() != '1':
-        errors.append('Android has not reported completed boot')
+    boot_completed = snapshot.get('boot-completed.txt', '').strip()
+    if boot_completed not in {'0', '1'}:
+        errors.append('Android boot-completed observation is missing or invalid')
+    elif boot_completed == '0':
+        errors.append(BOOT_PENDING)
     windows = snapshot.get('windows.txt', '')
     processes = snapshot.get('processes.txt', '')
     focus = re.findall(r'^\s*mCurrentFocus=(.+)$', windows, re.MULTILINE)
@@ -105,11 +114,14 @@ def assess(snapshot: dict[str, str], *, phase: str, stream: str | None = None,
     # Require recognizable platform output, not merely nonempty bytes.
     if 'WINDOW MANAGER WINDOWS (dumpsys window windows)' not in windows or not focus:
         errors.append('Window-manager observation lacks its windows section or current-focus record')
+    if any(value.strip() != 'null' and not re.fullmatch(r'Window\{[^}\n]+\}', value.strip())
+           for value in focus):
+        errors.append('Window-manager current-focus record is malformed')
     if 'ACTIVITY MANAGER RUNNING PROCESSES (dumpsys activity processes)' not in processes or \
             not re.search(r'\bProcessRecord\{[^}\n]+\}', processes):
         errors.append('Activity-manager observation lacks its processes section or process records')
     if phase == 'before-install' and (not focus or all(value.strip() == 'null' for value in focus)):
-        errors.append('No focused window is established before installation')
+        errors.append(FOCUS_PENDING)
     if re.search(r'Window\{[^}\n]*Application (?:Not Responding|Error):', windows):
         errors.append('System error dialog is present in the window snapshot')
     if re.search(r'\b(?:m)?(?:crashing|notResponding)=true\b',
@@ -134,19 +146,105 @@ def assess(snapshot: dict[str, str], *, phase: str, stream: str | None = None,
             'snapshot_log_records': count}
 
 
-def capture(command: list[str], destination: Path) -> dict:
+def capture(command: list[str], destination: Path, *, deadline: float | None = None) -> dict:
     error_file = destination.with_name(destination.name + '.stderr.txt')
+    timeout = 10.0 if deadline is None else max(0.0, min(10.0, deadline - time.monotonic()))
     result = {'command': ['adb', *command], 'stdout': destination.name,
-              'stderr': error_file.name, 'timeout_seconds': 10}
+              'stderr': error_file.name, 'timeout_seconds': timeout}
     with destination.open('wb') as output, error_file.open('wb') as error:
-        try:
-            process = subprocess.run(['adb', *command], stdout=output, stderr=error, timeout=10)
-            result['exit_code'] = process.returncode
-        except (subprocess.TimeoutExpired, OSError) as failure:
-            result.update(exit_code=None, error=str(failure))
+        if timeout <= 0:
+            result.update(exit_code=None, error='Readiness deadline exhausted before command; command not started')
+        else:
+            try:
+                process = subprocess.run(['adb', *command], stdout=output, stderr=error, timeout=timeout)
+                result['exit_code'] = process.returncode
+            except (subprocess.TimeoutExpired, OSError) as failure:
+                result.update(exit_code=None, error=str(failure))
     result.update(bytes=destination.stat().st_size,
                   sha256=hashlib.sha256(destination.read_bytes()).hexdigest())
     return result
+
+
+def capture_observation(output: Path, *, phase: str, deadline: float | None = None,
+                        include_screen: bool = True, stream: str | None = None,
+                        baseline: dict | None = None, monitor: dict | None = None) -> dict:
+    commands = {name: capture(command, output / name, deadline=deadline)
+                for name, command in COMMANDS.items() if include_screen or name != 'screen.png'}
+    snapshot = {name: (output / name).read_text(errors='replace')
+                for name in commands if name != 'screen.png'}
+    report = assess(snapshot, phase=phase, stream=stream, baseline=baseline, monitor=monitor)
+    report['commands'] = commands
+    for name, result in commands.items():
+        if result['exit_code'] != 0:
+            report['errors'].append(f'Required {name} command failed: {result}')
+    if include_screen:
+        report['screenshot_complete_png'] = png_complete((output / 'screen.png').read_bytes())
+        if not report['screenshot_complete_png']:
+            report['errors'].append('Required system screenshot is missing, corrupt or truncated')
+    report['passed'] = not report['errors']
+    return report
+
+
+def wait_for_readiness(output: Path, *, deadline: float, clock=None, pause=None,
+                       observe=None) -> tuple[dict, dict, Path]:
+    """Retry only valid boot/focus-pending snapshots; never retry a health failure.
+
+    The same deadline covers every adb observation, pause and the subsequent
+    strict pre-install capture. Each attempted observation is retained.
+    Injectable clock/observer boundaries support deterministic host fixtures.
+    """
+    clock = clock or time.monotonic
+    pause = pause or time.sleep
+    observe = observe or capture_observation
+    started = clock()
+    state = {'passed': False, 'timeout_seconds': max(0.0, deadline - started),
+             'poll_interval_seconds': READINESS_POLL_SECONDS, 'attempts': [],
+             'boot_id': None, 'final_reason': None}
+    last_report = None
+    last_directory = output / 'readiness'
+    while True:
+        if state['attempts'] and clock() >= deadline:
+            state['final_reason'] = 'deadline_exceeded'
+            break
+        last_directory = output / 'readiness' / f"attempt-{len(state['attempts']) + 1:03d}"
+        last_directory.mkdir(parents=True, exist_ok=False)
+        last_report = observe(last_directory, phase='before-install', deadline=deadline,
+                              include_screen=False)
+        observed_boot = last_report.get('boot_id')
+        if state['boot_id'] is None and isinstance(observed_boot, str) and BOOT_ID.fullmatch(observed_boot):
+            state['boot_id'] = observed_boot
+        elif state['boot_id'] is not None and observed_boot != state['boot_id']:
+            last_report['errors'].append('Device boot identity changed while waiting for readiness')
+            last_report['passed'] = False
+        if clock() >= deadline:
+            state['final_reason'] = 'deadline_exceeded'
+        elif last_report['passed']:
+            state['passed'] = True
+            state['final_reason'] = 'ready'
+        elif not set(last_report['errors']).issubset({BOOT_PENDING, FOCUS_PENDING}):
+            state['final_reason'] = 'unhealthy_or_invalid_observation'
+        report_file = last_directory / 'observation.json'
+        report_bytes = (json.dumps(last_report, indent=2) + '\n').encode()
+        report_file.write_bytes(report_bytes)
+        state['attempts'].append({'number': len(state['attempts']) + 1,
+                                  'elapsed_seconds': max(0.0, clock() - started),
+                                  'report': report_file.relative_to(output).as_posix(),
+                                  'report_sha256': hashlib.sha256(report_bytes).hexdigest(),
+                                  'errors': list(last_report['errors']),
+                                  'decision': state['final_reason'] or 'wait_for_boot_or_focus'})
+        state['elapsed_seconds'] = max(0.0, clock() - started)
+        (output / 'readiness.json').write_text(json.dumps(state, indent=2) + '\n')
+        if state['final_reason']:
+            break
+        pause(min(READINESS_POLL_SECONDS, max(0.0, deadline - clock())))
+    state['elapsed_seconds'] = max(0.0, clock() - started)
+    (output / 'readiness.json').write_text(json.dumps(state, indent=2) + '\n')
+    assert last_report is not None
+    if state['final_reason'] == 'deadline_exceeded':
+        last_report = dict(last_report, errors=[*last_report['errors'],
+                                               'Readiness deadline exhausted before a strict healthy capture'],
+                           passed=False)
+    return state, last_report, last_directory
 
 
 def main() -> int:
@@ -156,12 +254,14 @@ def main() -> int:
     parser.add_argument('--baseline', type=Path)
     parser.add_argument('--stream', type=Path)
     parser.add_argument('--monitor', type=Path)
+    parser.add_argument('--readiness-timeout-seconds', type=float, default=READINESS_TIMEOUT_SECONDS,
+                        help='Before-install total observation/wait budget; positive and at most 120 seconds')
     args = parser.parse_args()
+    if not 0 < args.readiness_timeout_seconds <= 120:
+        parser.error('--readiness-timeout-seconds must be positive and at most 120')
     # Do not overwrite a previous health record or erase logs to make a rerun pass.
     args.output.mkdir(parents=True, exist_ok=False)
-    commands = {name: capture(command, args.output / name) for name, command in COMMANDS.items()}
-    snapshot = {name: (args.output / name).read_text(errors='replace')
-                for name in COMMANDS if name != 'screen.png'}
+    deadline = time.monotonic() + args.readiness_timeout_seconds if args.phase == 'before-install' else None
     extra_errors = []
     extras = {}
     for name in ('baseline', 'monitor'):
@@ -178,24 +278,41 @@ def main() -> int:
     except OSError as failure:
         stream = None
         extra_errors.append(f'Cannot read continuous stream: {failure}')
-    report = assess(snapshot, phase=args.phase, stream=stream, **extras)
+    readiness = None
+    if args.phase == 'before-install':
+        readiness, last_report, last_directory = wait_for_readiness(args.output, deadline=deadline)
+    if readiness is not None and not readiness['passed']:
+        # Keep the rejected observation as the final basis; a later snapshot
+        # must not erase an ANR, reboot or invalid observation already seen.
+        for path in last_directory.iterdir():
+            if path.name != 'observation.json':
+                shutil.copyfile(path, args.output / path.name)
+        report = last_report
+        report['commands']['screen.png'] = capture(COMMANDS['screen.png'], args.output / 'screen.png',
+                                                   deadline=deadline)
+        report['screenshot_complete_png'] = png_complete((args.output / 'screen.png').read_bytes())
+        if report['commands']['screen.png']['exit_code'] != 0 or not report['screenshot_complete_png']:
+            report['errors'].append('Rejected environment screenshot could not complete within the deadline')
+    else:
+        report = capture_observation(args.output, phase=args.phase, deadline=deadline,
+                                     stream=stream, **extras)
+        if readiness is not None and report['boot_id'] != readiness['boot_id']:
+            report['errors'].append('Device boot identity changed after readiness before strict assessment')
+        if deadline is not None and time.monotonic() >= deadline:
+            report['errors'].append('Readiness deadline exhausted before a strict healthy capture')
+    if readiness is not None:
+        report['readiness'] = readiness
     report['errors'].extend(extra_errors)
-    report['commands'] = commands
-    for name, result in commands.items():
-        if result['exit_code'] != 0:
-            report['errors'].append(f'Required {name} command failed: {result}')
-    report['screenshot_complete_png'] = png_complete((args.output / 'screen.png').read_bytes())
-    if not report['screenshot_complete_png']:
-        report['errors'].append('Required system screenshot is missing, corrupt or truncated')
     report['passed'] = not report['errors']
     report['status'] = 'healthy' if report['passed'] else (
         'environment_rejected_before_install' if args.phase == 'before-install' else 'system_health_failed')
     if not report['passed']:
         report['additional_diagnostics'] = {
-            'last-anr.txt': capture(['shell', 'dumpsys', 'activity', 'lastanr'], args.output / 'last-anr.txt'),
+            'last-anr.txt': capture(['shell', 'dumpsys', 'activity', 'lastanr'], args.output / 'last-anr.txt',
+                                    deadline=deadline),
             'dropbox-system-app-anr.txt': capture(
                 ['shell', 'dumpsys', 'dropbox', '--print', 'system_app_anr'],
-                args.output / 'dropbox-system-app-anr.txt'),
+                args.output / 'dropbox-system-app-anr.txt', deadline=deadline),
         }
     report['scope'] = ('System/emulator observation only. JUnit counts remain in instrumentation-result.json. '
                        'No logs cleared, dialogs dismissed or launcher disabled; screenshot CRCs do not confer visual approval.')

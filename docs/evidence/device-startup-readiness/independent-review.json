@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-03T17:32:09.960626+00:00",
+  "reviewer": "/root/engineering_audit",
+  "verdict": "no_blocking_finding_in_frozen_readiness_correction",
+  "source_hashes": {
+    "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+    "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "docs/DEVICE_HEALTH.md": "13917a6cb02d9d874aa3d941cd6846e622cd3485558d944f289c4bd18614e88e"
+  },
+  "reviewed_change_scope": [
+    "tools/ci/device_health.py",
+    "tools/ci/test_device_health.py",
+    "docs/DEVICE_HEALTH.md"
+  ],
+  "independence": "Reviewer did not implement the readiness correction. Read full changed production module and diff, relevant actual driver ordering, new fixtures, documentation, actual e369 health output and both screenshots; ran additional boundary probes without editing product/CI sources.",
+  "source_findings": [
+    {
+      "boundary": "Recognized transient states only",
+      "finding": "Only valid boot_completed=0 and/or valid null focus errors may retry. Invalid/missing boot values, malformed focus, denied/unavailable required observations, nonzero command exits, ANR/crash events, error windows and crashing processes are outside the retry set."
+    },
+    {
+      "boundary": "Fatal state cannot be forgotten",
+      "finding": "A failed readiness observation is retained as the final basis. The code does not replace it with a later healthy snapshot. Each attempt and its decision has a SHA-bound JSON record; earlier observation outputs remain in their attempt directories."
+    },
+    {
+      "boundary": "Whole readiness deadline",
+      "finding": "A single monotonic deadline reaches every probe and strict-capture command. Each adb timeout is capped at min(10 seconds, remaining budget), and a command is not started after expiry. Sleep uses at most the remaining budget. Completing observation/capture at the deadline is a rejection."
+    },
+    {
+      "boundary": "Boot continuity",
+      "finding": "The first valid boot identity is retained. A changed identity during waiting terminates it; a changed identity during the fresh strict capture also fails preflight. Existing postrun same-boot checks remain unchanged."
+    },
+    {
+      "boundary": "No install before strict health",
+      "finding": "The unchanged shell driver uses errexit and invokes the health CLI before setup/install. Intermediate readiness alone cannot permit install: the fresh strict log/window/process/boot/screenshot capture must also pass."
+    },
+    {
+      "boundary": "Evidence on expiry",
+      "finding": "The gate writes an explicit rejection when the budget is exhausted. Screenshot and extra-diagnostic commands that cannot start are recorded as unavailable; they are not represented as completed or healthy. Persistent expiry can therefore have no complete final screenshot, a documented evidence limit."
+    },
+    {
+      "boundary": "App and assertion scope",
+      "finding": "Application/core sources, instrumentation plan, raw-protocol parser, shell driver and Android workflow are unchanged by this correction. No test assertion is relaxed and no device outcome is fabricated."
+    }
+  ],
+  "independent_executed_probes": {
+    "record": "research/ci-readiness-independent/probes.json",
+    "sha256": "2646f0d2e4e0967fed022489611d581f55de0be5de5e97d720a007c8a5be1d5e",
+    "script": "research/ci-readiness-independent/check.py",
+    "script_sha256": "4105a4ec1a67fc7f4f91673ba19f5794681d03b6bc2515e046d817cdd9c23bd8",
+    "count": 4,
+    "all_passed": true,
+    "cases": [
+      "strict_focus_loss",
+      "valid_stdout_failed_command",
+      "actual_cli_deadline_and_unavailable_diagnostics",
+      "actual_e369_classification"
+    ],
+    "scope": "Three synthetic host failure-path executions plus actual preserved-observation reclassification. These are not additional Android passes."
+  },
+  "author_suite_verified_from_exact_output": {
+    "record": "research/ci-readiness/host-test-result.json",
+    "record_sha256": "2b8bfde17630e3eecbe112bec4a8469b3754aed278d9159d56e39dfc8d67c3f8",
+    "output_sha256": "b35bf8c3cb7db114c10e123b58b02fc332a2f38ef1c64c4d52d27964c351f0c3",
+    "tests": 60,
+    "reported_test_seconds": 25.15,
+    "exit_code": 0,
+    "independently_reran_full_suite": false,
+    "reason": "Root owns the separate full-suite rerun; this review added distinct targeted probes rather than duplicating that run."
+  },
+  "actual_failure_basis": {
+    "commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+    "health_json_sha256": "99138460b1dcea689b82091a2f20d9ae0d6c02e7bcdd7c3d86a3c127bc95a08b",
+    "observed": "The captured boot-completed value was1, focus was null, and no configured ANR/crash signature was reported. The actual preflight PNG visibly says Phone is starting. The later exit PNG is black with navigation buttons; it does not demonstrate recovery.",
+    "timeline_utc": {
+      "runner_boot_ready": "2026-12-03T17:19:13.6557867Z",
+      "driver_started": "2026-12-03T17:19:14.7646909Z",
+      "preflight_rejection": "2026-12-03T17:19:19.2468279Z"
+    },
+    "inference": "The existing gate ran about1.1seconds after the runner accepted boot completion. An explicit bounded wait for valid focus addresses this observed readiness gap without weakening the unhealthy-environment gate.",
+    "instrumentation_cases_executed": 0,
+    "actual_later_healthy_recovery_observed": false,
+    "preflight_png_sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726",
+    "exit_png_sha256": "1f5f3b2662d6d4e645a89f6b1e389fba61b9ee92785f8d79884c8cec8474deb7"
+  },
+  "bounded_e369_public_evidence_check": {
+    "manifest": "research/ci-e369ae0-task-files.json",
+    "manifest_sha256": "13d11a174a465a9acdfe0db727dc27d42ca9c6e04977245949309d5398f735f8",
+    "selected_paths": 20,
+    "hash_or_size_mismatches": 0,
+    "public_preflight_png_matches_exact_original": true,
+    "actual_per_boot_identifier_absent_from_selected_files": true,
+    "public_jvm_counts": {
+      "tests": 78,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "device_result_correctly_distinguished_from_build_results": true,
+    "raw_retention_status_at_review": "Unconfirmed durable private archive, stated explicitly; this review does not claim upload completion.",
+    "scope": "The bounded public records preserve0/7 execution and the actual startup image. Broad raw logs/dumps are not included."
+  },
+  "remaining_verification": [
+    "A new actual API36 emulator run must demonstrate readiness progress and a complete healthy device-test run; host fixtures do not establish that outcome.",
+    "Screenshot file integrity is not visual approval; actual resulting frames still require inspection.",
+    "This gate checks specific observable platform failures and cannot prove universal device health or eliminate the ordinary observation-to-action race."
+  ],
+  "blocking_findings": [],
+  "production_edits_by_reviewer": false
+}

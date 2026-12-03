@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.platform.LiveFrameSchedulingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-03T17:16:28.552Z" hostname="runnervmdxvd2" time="0.524">
+  <properties/>
+  <testcase name="refreshDuringPresentationLeavesOneMidnightCallbackAndStillRedraws" classname="com.orihon.yoru.platform.LiveFrameSchedulingTest" time="0.431"/>
+  <testcase name="successfulRefreshAlsoReplacesTheOlderFailedFramesRetry" classname="com.orihon.yoru.platform.LiveFrameSchedulingTest" time="0.051"/>
+  <testcase name="hidingDuringPresentationCancelsTheQueuedRefreshAndFutureTimer" classname="com.orihon.yoru.platform.LiveFrameSchedulingTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

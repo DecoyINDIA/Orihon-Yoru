@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T17:31:12.096723+00:00",
+  "scope": "Bounded read-only readiness before strict disposable-emulator health assessment; no app or device-test changes.",
+  "motivating_run": {
+    "commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+    "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47160077176",
+    "evidence": "docs/evidence/ci-e369ae0.json",
+    "observation": "Boot-completed property1, valid window observation with null focus, actual Phone is starting... image. Strict gate stopped before installation; no seven-case instrumentation execution.",
+    "root_cause_limit": "No later healthy recovery is asserted."
+  },
+  "changes": {
+    "total_default_budget_seconds": 60,
+    "per_command_maximum_seconds": 10,
+    "poll_interval_seconds": 1,
+    "only_retryable_observations": [
+      "Valid Android boot-completed value0",
+      "Valid WindowManager observation with all current-focus values null"
+    ],
+    "terminal_failures": [
+      "Platform ANR or crash event",
+      "System error window or reported crashing/not-responding process",
+      "Nonzero or timed-out required command",
+      "Missing, denied or malformed required observation",
+      "Changed boot identity during waiting or between readiness and strict capture",
+      "Deadline reached before the strict healthy capture completes"
+    ],
+    "state_preservation": "Each readiness observation is retained in a separate numbered directory with SHA-bound attempt records. The final strict capture does not erase earlier unhealthy evidence.",
+    "deadline_propagation": "Every pre-install adb command, sleep, final strict capture and optional failure diagnostic shares one monotonic deadline; an expired command is recorded without starting adb.",
+    "read_only": "No log clearing, dialog dismissal, device-process killing, launcher disabling or application installation during waiting. A timed-out host adb observation can be terminated to enforce its deadline."
+  },
+  "host_verification": {
+    "tests": 60,
+    "passed": true,
+    "raw_result": "docs/evidence/device-startup-readiness/host-test-result.json",
+    "raw_output": "docs/evidence/device-startup-readiness/host-tests.txt",
+    "cases": [
+      "Valid boot/focus progress reaches strict health before driver installation",
+      "Persistent startup stops at its deadline",
+      "ANR during waiting cannot be erased by a hypothetical later healthy state",
+      "Denied/malformed/error-window/crashing observations do not retry",
+      "Reboot during waiting and after readiness stops installation",
+      "Observation finishing at deadline cannot pass",
+      "Command timeout is capped to remaining budget and an expired command never starts",
+      "Existing protocol, artifact, continuous-log and failure-write guards remain passing"
+    ],
+    "device_result": false
+  },
+  "source_hashes": {
+    "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+    "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+    "docs/DEVICE_HEALTH.md": "13917a6cb02d9d874aa3d941cd6846e622cd3485558d944f289c4bd18614e88e"
+  },
+  "unchanged_driver_plan_and_protocol": {
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924"
+  },
+  "independent_review_status": "Completed: no blocking finding in scoped independent source/evidence review and four additional probes.",
+  "real_device_verification": "Pending source publication and a fresh exact-commit run. No unchanged retry has been requested.",
+  "known_limits": [
+    "Focus/boot probes address the demonstrated startup readiness boundary on the configured API36 emulator; they do not prove universal system health.",
+    "A later strict-capture failure still rejects the run.",
+    "A failed deadline may leave the final screenshot/additional diagnostic unavailable; this is recorded and never converted to a pass.",
+    "No new application behavior, physical-device performance or release readiness is claimed."
+  ],
+  "independent_review": {
+    "reviewer": "/root/engineering_audit",
+    "record": "docs/evidence/device-startup-readiness/independent-review.json",
+    "sha256": "16504c022e8789a9cedf11cd84ba9cdbbb892fcfa863e25e8f92e3052b77eab1",
+    "probes_record": "docs/evidence/device-startup-readiness/independent-probes.json",
+    "probes_sha256": "2646f0d2e4e0967fed022489611d581f55de0be5de5e97d720a007c8a5be1d5e",
+    "all_four_passed": true,
+    "scope": "Three synthetic host failure-path executions plus exact preserved e369 observation reclassification, not a new Android run.",
+    "original_reference_mapping": {
+      "research/ci-readiness-independent/probes.json": "docs/evidence/device-startup-readiness/independent-probes.json",
+      "research/ci-readiness/host-test-result.json": "docs/evidence/device-startup-readiness/host-test-result.json"
+    },
+    "independent_script_retention": "The reviewer script remains in research with its exact hash recorded in the review; it is not a selected public file."
+  }
+}

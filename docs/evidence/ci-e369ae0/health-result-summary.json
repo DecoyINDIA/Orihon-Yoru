@@ -1,0 +1,63 @@
+{
+  "commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+  "original_health_json_sha256": "99138460b1dcea689b82091a2f20d9ae0d6c02e7bcdd7c3d86a3c127bc95a08b",
+  "original_health_json_bytes": 3666,
+  "phase": "before-install",
+  "passed": false,
+  "status": "environment_rejected_before_install",
+  "errors": [
+    "No focused window is established before installation"
+  ],
+  "focused_windows": [
+    "null"
+  ],
+  "boot_completed_observed": "1",
+  "matched_anr_or_crash_events": 0,
+  "snapshot_log_records": 19887,
+  "required_commands": {
+    "logcat.txt": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 2912631,
+      "sha256": "24c0c3e2b2259bbe0315c026f0578683edeba7c708d187c6ccbce5bd7fac8276"
+    },
+    "windows.txt": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 22997,
+      "sha256": "a140bd689526b2ddb11517bd858a841e857ff43914e11cdce2e8baceabd12c53"
+    },
+    "processes.txt": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 151263,
+      "sha256": "ec2ece756600dfbf80f1dc0750d972404676a9b3a68603f2cefce175137abfb1"
+    },
+    "boot-completed.txt": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "d57373ffad773e22ac5a6c0ac693842b26fe886d15d07dac140b41ffc4489bc1"
+    },
+    "screen.png": {
+      "timeout_seconds": 10,
+      "exit_code": 0,
+      "bytes": 796052,
+      "sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726"
+    }
+  },
+  "independent_assessment_replay_matches": true,
+  "screenshot_complete_png": true,
+  "private_runtime_fields_removed": [
+    "Per-boot UUID",
+    "Full logcat/window/process dumps"
+  ],
+  "basis": "Exact tested device_health.py replayed against the locally retained original observations; the derived assessment fields match.",
+  "interpretation": "The preflight correctly rejected an unready emulator. This is neither an application exception nor a failed or passed instrumentation case."
+}

@@ -1,0 +1,16 @@
+{
+  "command": "python -m unittest discover -s tools/ci -p test_*.py -v",
+  "exit_code": 0,
+  "elapsed_seconds": 25.306,
+  "source_hashes": {
+    "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+    "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924"
+  },
+  "source_unchanged_during_run": true,
+  "output_sha256": "b35bf8c3cb7db114c10e123b58b02fc332a2f38ef1c64c4d52d27964c351f0c3",
+  "scope": "Host fixtures including command doubles; no real Android device execution"
+}

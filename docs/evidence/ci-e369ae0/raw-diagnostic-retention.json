@@ -1,0 +1,49 @@
+{
+  "raw_diagnostics_publicly_published": false,
+  "scope": "Full device/job logs, runtime dumps, per-boot identifiers and the original device ZIP are retained only in research/CI artifacts. This public record contains bounded conclusions, input hashes and the directly identified preflight PNG.",
+  "ci_artifact_expires_at": "2026-12-17T17:19:21Z",
+  "private_durable_archive_status": "Not yet requested or confirmed for this new e369 diagnostic set. Research and CI retention alone are not permanent.",
+  "sources": [
+    {
+      "research_path": "research/ci/e369ae0/device.zip",
+      "bytes": 1687816,
+      "sha256": "cd573a6011aa8dee71384f7b8e0367d1f46ce767ec33d1087fab113633f884e2"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device-job.log",
+      "bytes": 60569,
+      "sha256": "b7eb4abd7de8cb0f53cb2cf38fee9ffd632b1fa2efb1d31f18427ec8f95eeefa"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/health-before-install/health.json",
+      "bytes": 3666,
+      "sha256": "99138460b1dcea689b82091a2f20d9ae0d6c02e7bcdd7c3d86a3c127bc95a08b"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/health-before-install/logcat.txt",
+      "bytes": 2912631,
+      "sha256": "24c0c3e2b2259bbe0315c026f0578683edeba7c708d187c6ccbce5bd7fac8276"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/health-before-install/windows.txt",
+      "bytes": 22997,
+      "sha256": "a140bd689526b2ddb11517bd858a841e857ff43914e11cdce2e8baceabd12c53"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/health-before-install/processes.txt",
+      "bytes": 151263,
+      "sha256": "ec2ece756600dfbf80f1dc0750d972404676a9b3a68603f2cefce175137abfb1"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/logcat.txt",
+      "bytes": 3353907,
+      "sha256": "8dba86457379081461d9481c11f7a4300d8fa9ff0a5e24150172b0f876924746"
+    },
+    {
+      "research_path": "research/ci/e369ae0/device/exit-screen.png",
+      "bytes": 14923,
+      "sha256": "1f5f3b2662d6d4e645a89f6b1e389fba61b9ee92785f8d79884c8cec8474deb7"
+    }
+  ],
+  "signed_download_urls_in_public_files": false
+}

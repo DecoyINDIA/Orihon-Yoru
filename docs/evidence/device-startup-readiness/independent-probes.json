@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-03T17:30:53.420884+00:00",
+  "scope": "Independent host/fault probes plus reassessment of preserved actual failure; no new Android run",
+  "sources": {
+    "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+    "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "docs/DEVICE_HEALTH.md": "13917a6cb02d9d874aa3d941cd6846e622cd3485558d944f289c4bd18614e88e"
+  },
+  "sources_unchanged": true,
+  "probes": [
+    {
+      "name": "strict_focus_loss",
+      "passed": true,
+      "driver_exit_nonzero": true,
+      "no_install_or_instrumentation": true,
+      "instrumentation_result_not_fabricated": true,
+      "attempt_count": 1,
+      "attempt_hashes_verified": true,
+      "strict_preflight_passed": false,
+      "readiness_final_reason": "ready"
+    },
+    {
+      "name": "valid_stdout_failed_command",
+      "passed": true,
+      "driver_exit_nonzero": true,
+      "no_install_or_instrumentation": true,
+      "instrumentation_result_not_fabricated": true,
+      "attempt_count": 1,
+      "attempt_hashes_verified": true,
+      "strict_preflight_passed": false,
+      "readiness_final_reason": "unhealthy_or_invalid_observation"
+    },
+    {
+      "name": "actual_cli_deadline_and_unavailable_diagnostics",
+      "passed": true,
+      "budget_seconds": 0.2,
+      "elapsed_seconds": 0.2934,
+      "only_first_adb_command_started": true,
+      "expired_observations_and_diagnostics_recorded_without_starting": true,
+      "overall_status": "environment_rejected_before_install",
+      "screenshot_unavailable_explicitly_reported": true
+    },
+    {
+      "name": "actual_e369_classification",
+      "passed": true,
+      "errors": [
+        "No focused window is established before installation"
+      ],
+      "events_count": 0,
+      "retry_eligible_as_a_known_pending_state": true,
+      "actual_later_recovery_observed": false
+    }
+  ],
+  "script_sha256": "4105a4ec1a67fc7f4f91673ba19f5794681d03b6bc2515e046d817cdd9c23bd8"
+}

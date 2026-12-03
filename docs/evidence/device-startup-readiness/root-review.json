@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root",
+  "recorded_at": "2026-12-03T23:11:50.038193+05:30",
+  "scope": "Bounded startup readiness correction and exact preceding e369 outcome; not a new Android result.",
+  "decision": "approve_source_checkpoint_pending_exact_commit_device_run",
+  "frozen_checkpoint_sha256": "0229b35b6f265fab070cb7fc626527052e3ded5c969803a85426fbb0441e98cb",
+  "selected_checkpoint_files_rehashed": 29,
+  "hash_mismatches": 0,
+  "source_review": [
+    "Reviewed the readiness source, test and documentation changes. One monotonic deadline governs observations, polling, final strict capture and failure diagnostics.",
+    "Only valid boot-incomplete and null-focus observations are retryable. Invalid or denied observations, command failure, ANR/crash, error windows and changed boot identity remain terminal.",
+    "The final strict capture can still reject after a transient readiness observation. Earlier observations are preserved and installation remains after the successful health gate.",
+    "Application code, instrumentation identities, driver ordering, protocol parser and seven-case test plan are unchanged by this checkpoint."
+  ],
+  "root_execution": {
+    "command": "python -m unittest discover -s tools/ci -p 'test_*.py' -v",
+    "exit_code": 0,
+    "tests": 60,
+    "unittest_seconds": 23.442,
+    "wall_seconds": 23.571701138000208,
+    "source_unchanged": true,
+    "source_sha256": {
+      "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+      "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+      "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+      "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+      "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7"
+    },
+    "output": "docs/evidence/device-startup-readiness/root-host-tests.txt",
+    "result": "docs/evidence/device-startup-readiness/root-host-result.json",
+    "log_sha256": "f2844f87439dfecf09f6059ef82a266c3dd00407fd1cf088f40893d8bf320999"
+  },
+  "independent_challenge": {
+    "record": "docs/evidence/device-startup-readiness/independent-review.json",
+    "sha256": "16504c022e8789a9cedf11cd84ba9cdbbb892fcfa863e25e8f92e3052b77eab1",
+    "additional_probes": 4,
+    "result": "No blocking finding; independent reviewer did not claim to rerun the full 60-test suite."
+  },
+  "actual_preceding_run": {
+    "source_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+    "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47160077176",
+    "device_cases_executed": 0,
+    "observation": "Gate rejected pre-install null focus. Root directly inspected the original preflight PNG showing Phone is starting… and a progress indicator on generic emulator wallpaper. No recovery inferred."
+  },
+  "preflight_image_disclosure": {
+    "path": "docs/evidence/ci-e369ae0/preflight.png",
+    "sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726",
+    "bytes": 796052,
+    "root_actual_pixels_inspected": true,
+    "visible_contents": "Generic emulator startup wallpaper, Phone is starting… label and progress indicator; no app/account/messages or personal content visible.",
+    "metadata_review": "Bounded independent PNG identification and chunk/CRC review preserved unchanged in preflight-image-identification.json.",
+    "unchanged_original_bytes": true,
+    "purpose": "Show the specific rejected pre-install readiness state."
+  },
+  "limits": [
+    "Host fixtures and synthetic probes do not substitute for an actual successful emulator run.",
+    "This fixes the demonstrated startup observation boundary; it does not establish the underlying cause of the earlier launcher ANR.",
+    "No physical-device performance, clean new application screenshots or production release approval is claimed.",
+    "The separate 401 capture set remains blocked pending explicit publication permission and is excluded from this checkpoint."
+  ]
+}

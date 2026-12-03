@@ -1,0 +1,14 @@
+{
+  "command": "python -m unittest discover -s tools/ci -p 'test_*.py' -v",
+  "exit_code": 0,
+  "seconds": 23.571701138000208,
+  "source_sha256": {
+    "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+    "tools/ci/test_device_health.py": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7"
+  },
+  "source_unchanged_during_run": true,
+  "log_sha256": "f2844f87439dfecf09f6059ef82a266c3dd00407fd1cf088f40893d8bf320999"
+}

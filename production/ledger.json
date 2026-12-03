@@ -998,7 +998,7 @@
     {
       "id": "T045",
       "title": "Approve Rani-ki-Vav Inverted Descent with lossless dark-field preservation",
-      "status": "verified_artwork_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "artwork/067/review.json",
         "artwork/067/review-independent.json",
@@ -1032,7 +1032,50 @@
       "packaging_exact_bytes_verified": true,
       "similarity_pairs_computed": 15,
       "original_history_records_verified": 20,
-      "q94_history_records_verified": 9
+      "q94_history_records_verified": 9,
+      "commit": "d3d7875ef8633d96236d8997623649e54973359b",
+      "remote_verification": "All57 selected files and3 decoded images match exact fetched remote bytes",
+      "remote_receipt": "production/receipts/067-rani-ki-vav.json"
+    },
+    {
+      "id": "T046",
+      "title": "Wait for bounded emulator startup readiness while preserving strict health rejection",
+      "status": "verified_source_pending_remote_publication_and_exact_commit_device_run",
+      "evidence": [
+        "docs/evidence/device-startup-readiness.json",
+        "docs/evidence/device-startup-readiness/root-review.json",
+        "docs/evidence/device-startup-readiness/independent-review.json",
+        "docs/evidence/device-startup-readiness/root-host-result.json",
+        "docs/evidence/device-startup-readiness/archive-confirmation-addendum.json",
+        "docs/evidence/ci-e369ae0.json"
+      ],
+      "host_tests_passed": 60,
+      "root_independent_host_tests_passed": 60,
+      "root_unittest_seconds": 23.442,
+      "additional_independent_failure_probes": 4,
+      "device_cases_unchanged": 7,
+      "application_and_instrumentation_unchanged": true,
+      "default_readiness_budget_seconds": 60,
+      "retryable_states": [
+        "valid boot-completed value0",
+        "valid null current focus"
+      ],
+      "terminal_failures_preserved": [
+        "command failure or timeout",
+        "invalid or denied observations",
+        "ANR or crash",
+        "system error window",
+        "changed boot identity",
+        "deadline expiry"
+      ],
+      "preceding_run_device_cases_executed": 0,
+      "preceding_run_source_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+      "new_device_run_status": "Not yet executed; requires this source publication.",
+      "private_e369_device_archive_sha256": "cd573a6011aa8dee71384f7b8e0367d1f46ce767ec33d1087fab113633f884e2",
+      "limits": [
+        "Host tests do not establish a successful emulator run.",
+        "No launcher root cause, physical-device performance or production release approval claimed."
+      ]
     }
   ],
   "blockers": [
@@ -1063,7 +1106,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Complete067 exact integration checks, commit and verify its remote assets. Then revise the flagged001/013/037/061 delivery encodings individually, preserve native artwork, and complete the emulator readiness correction and a fresh exact-source run. Await explicit permission for the reviewed401 screenshots without blocking other work.",
+  "next_action": "Publish and remotely verify the bounded readiness correction, then preserve its exact-source Android run. Complete001 lossless delivery review and individual publication before starting013,037 and061 encoding revisions. Await explicit permission for401 diagnostic captures without blocking unrelated work.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1124,10 +1167,10 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Six scene identities have independent creative approvals; five were remotely verified and067 awaits its individual publication. Four earlier delivery encodings are under targeted revision review; full12-scene calibration remains incomplete.",
+    "state": "Six scene identities are independently approved and individually remotely verified:001,013,037,061,067,259. Targeted delivery-encoding revisions are open for001/013/037/061; full12-scene calibration remains incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "First verify067 individual publication, then address identified delivery-encoding revisions individually before continuing the remaining planned calibration scenes.",
+    "next_artwork": "Complete encoding-only revisions001,013,037,061 individually; preserve all native compositions, including owner-preferred013. Then continue109,200,217,247,314,366 calibration scenes.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
@@ -1136,7 +1179,7 @@
     },
     "scene001": "Individually committed and exact remote binary bytes verified",
     "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
-    "scene067": "Exact lossless wallpaper and retained overview thumbnail independently approved; publication and remote-byte verification pending."
+    "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
@@ -1216,7 +1259,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Individually publish and verify067 after final lossless/crop/packaging checks. Continue bounded readiness correction and per-art encoding reviews; honor the pending diagnostic-screenshot permission boundary.",
+    "current_chunk": "Bounded emulator startup correction with preserved prior-run evidence, followed by individually reviewed delivery-encoding revisions; no transmission of the pending401 screenshot set.",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push",
     "public_diagnostics": "Publish only necessary sanitized diagnostics and original product screenshots; privately checkpoint broad raw emulator/job logs where needed. Do not bypass automatic approval review through encoding or transport changes. Preserve precise original hashes and distinguish raw versus derived evidence."
   }

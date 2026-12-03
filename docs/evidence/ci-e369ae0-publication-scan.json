@@ -1,0 +1,12 @@
+{
+  "reviewed_at_utc": "2026-12-03T17:29:31.688086+00:00",
+  "manifest_sha256": "13d11a174a465a9acdfe0db727dc27d42ca9c6e04977245949309d5398f735f8",
+  "selected_files": 20,
+  "text_files_scanned": 19,
+  "bytes": 864406,
+  "all_selected_hashes_match": true,
+  "secret_signed_url_private_library_id_runtime_uuid_findings": [],
+  "broad_raw_logs_in_scope": false,
+  "binary_payload_scope": "One directly inspected preflight PNG; standard PNG chunks and CRCs checked in preflight-image-identification.json.",
+  "limit": "Bounded pattern/content checks of the selected public files, not a guarantee about unrelated data or every possible sensitive encoding."
+}

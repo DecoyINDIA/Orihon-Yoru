@@ -1,0 +1,38 @@
+{
+  "reviewer": "/root/release_review",
+  "purpose": "Exact-payload identification and disclosure assessment of the original pre-install screenshot, plus a separately identified exit image retained only in research.",
+  "actual_direct_pixel_inspection": true,
+  "file": "preflight.png",
+  "bytes": 796052,
+  "sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "mode": "RGBA",
+  "chunk_types": [
+    "IDAT",
+    "IEND",
+    "IHDR",
+    "sBIT",
+    "sRGB"
+  ],
+  "all_crcs_valid": true,
+  "no_bytes_after_iend": true,
+  "info_keys": [
+    "srgb"
+  ],
+  "content": "Android default emulator background with Phone is starting... and a progress indicator. No Yoru application surface is displayed.",
+  "personal_account_message_contact_or_credential_content_observed": false,
+  "embedded_text_exif_location_metadata_present": false,
+  "capture_provenance": "Read-only adb exec-out screencap -p issued by the exact SHA-bound pre-install health gate in the disposable API 36 x86_64 CI emulator, before APK installation.",
+  "unchanged_bytes": true,
+  "visual_limit": "Shows an unready system, not a clean app UI or completed launch.",
+  "exit_image_not_published": {
+    "bytes": 14923,
+    "sha256": "1f5f3b2662d6d4e645a89f6b1e389fba61b9ee92785f8d79884c8cec8474deb7",
+    "actual_visible_content": "Black screen with standard Android navigation buttons only; no launcher/Yoru surface or personal content.",
+    "recovery_not_inferred": true
+  },
+  "approval_scope": "Identity/disclosure evidence only. Any external publication remains subject to the normal approval mechanism; no image alteration or transport workaround is proposed."
+}

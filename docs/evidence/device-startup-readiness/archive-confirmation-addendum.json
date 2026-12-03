@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T17:41:50.560996+00:00",
+  "scope": "New archive-confirmation addendum; existing checkpoint records retain their historical unconfirmed-retention statements unchanged.",
+  "related_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+  "frozen_checkpoint": {
+    "manifest": "research/readiness-checkpoint-task-files.json",
+    "sha256": "0229b35b6f265fab070cb7fc626527052e3ded5c969803a85426fbb0441e98cb",
+    "files": 29,
+    "all_existing_files_unchanged": true
+  },
+  "superseded_retention_status_only": {
+    "record": "docs/evidence/ci-e369ae0/raw-diagnostic-retention.json",
+    "historical_status": "Private durable archive unconfirmed at the time of the original record.",
+    "current_status": "The exact original device artifact ZIP has now been privately checkpointed successfully."
+  },
+  "confirmed_private_archive": {
+    "bytes": 1687816,
+    "sha256": "cd573a6011aa8dee71384f7b8e0367d1f46ce767ec33d1087fab113633f884e2",
+    "original_archive_member_count": 23,
+    "all_member_crc_checks_passed": true,
+    "original_zip_bytes_unchanged": true,
+    "confirmation_basis": "Root confirmed the successful private save receipt. Release reviewer independently rechecked the local original ZIP byte count, SHA-256 and all member CRCs.",
+    "private_access_ids_urls_or_credentials_included": false,
+    "public_raw_archive_or_runtime_log_publication": false
+  },
+  "coverage_limit": "This confirmed checkpoint covers the original 23-member device artifact ZIP only. It does not assert that the separately fetched device-job log, build APK/AAB archives or unrelated research files were privately archived. Their existing retention limits remain applicable.",
+  "separate_root_host_verification": {
+    "result": "docs/evidence/device-startup-readiness/root-host-result.json",
+    "result_sha256": "3d3da36b64602f95b8910c2ed246761df63812830548315378c4734ed2895a42",
+    "log": "docs/evidence/device-startup-readiness/root-host-tests.txt",
+    "log_sha256": "f2844f87439dfecf09f6059ef82a266c3dd00407fd1cf088f40893d8bf320999",
+    "byte_identical_to_root_records": true,
+    "tests": 60,
+    "unittest_seconds": 23.442,
+    "wall_seconds": 23.571701138000208,
+    "exit_code": 0,
+    "source_unchanged_during_run": true,
+    "scope": "Independent host fixture rerun, not an Android emulator test execution."
+  },
+  "no_result_reclassification": "The e369 run still executed zero of seven instrumentation cases and rejected the starting emulator. No new CI run or retry, clean app-capture claim, production signing claim or release gate closure is added."
+}
