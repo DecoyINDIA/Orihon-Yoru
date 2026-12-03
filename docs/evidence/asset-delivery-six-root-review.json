@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root",
+  "reviewed_at": "2026-12-03T23:21:01.975563+05:30",
+  "decision": "retain_current_base_delivery_during_calibration_and_remeasure_before_scaling",
+  "scope": "Independent challenge of six-scene delivery measurements and current authoritative limits; no asset-pack implementation or new image encoding.",
+  "input_records": {
+    "asset-delivery-six-measurements.json": "16a0e08f19f8d273698664b6f09a03aea9a51637cd50ea7f9977e37507fdb774",
+    "asset-delivery-six-review.json": "1b1d67c5650dbb9866fbb55273bfa19242b50794d7b8d9336346f93b240fb970",
+    "asset-delivery-six-review.md": "815e6535cb70b8bc899e734ac807ef847650e77dd6f80029140d4f2507e5d59d"
+  },
+  "published_asset_identity_checks": [
+    {
+      "scene_id": "001",
+      "measured_asset_hashes_match_published_d3d7875": true
+    },
+    {
+      "scene_id": "013",
+      "measured_asset_hashes_match_published_d3d7875": true
+    },
+    {
+      "scene_id": "037",
+      "measured_asset_hashes_match_published_d3d7875": true
+    },
+    {
+      "scene_id": "061",
+      "measured_asset_hashes_match_published_d3d7875": true
+    },
+    {
+      "scene_id": "067",
+      "measured_asset_hashes_match_published_d3d7875": true
+    },
+    {
+      "scene_id": "259",
+      "measured_asset_hashes_match_published_d3d7875": true
+    }
+  ],
+  "pinned_asset_commit": "d3d7875ef8633d96236d8997623649e54973359b",
+  "all18_original_asset_hashes_verified": true,
+  "arithmetic_recomputed": {
+    "six_image_pairs_before001_revision": 2057024,
+    "candidate_four_flagged_lossless_pairs_total": 6639564,
+    "candidate_increase_bytes": 4582540,
+    "six_mean_at366": 405013404,
+    "five_lossless_mean_plus_thumbnail_mean_at366": 476798740.8,
+    "largest_candidate_pair_at366": 564445200
+  },
+  "later_observation": {
+    "commit": "18db7e6eaeca0147005bcbe46290c48ef350d809",
+    "001_lossless_candidate_now_individually_verified": true,
+    "current_six_image_pairs_bytes": 3177332,
+    "other_three_candidates_not_claimed_published": true
+  },
+  "primary_sources_root_opened": [
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859372?hl=en",
+      "finding": "Compressed-download limits: base500MB, individual pack1.5GB, modules plus install-time4GB; Play calculates final size."
+    },
+    {
+      "url": "https://developer.android.com/guide/app-bundle/faq",
+      "finding": "Specific current FAQ corroborates500MB base and4GB cumulative limit."
+    },
+    {
+      "url": "https://developer.android.com/guide/playcore/asset-delivery/integrate-java",
+      "finding": "Install-time pack assets use AssetManager at launch. Optional delivery library applies to fast-follow/on-demand; split installation needs verification."
+    },
+    {
+      "url": "https://developer.android.com/guide/playcore/asset-delivery/test",
+      "finding": "Local bundletool install-time tests exist; Play internal testing is required for actual delivery/update behavior."
+    },
+    {
+      "url": "https://developer.android.com/guide/playcore/asset-delivery",
+      "finding": "Install-time packs are delivered with the app; they do not reduce total payload and increase installation/update free-space requirements."
+    }
+  ],
+  "risk_assessment": [
+    "Six deliberately selected scenes cannot forecast the remaining360. Higher native resolution or complex paper texture can materially increase size.",
+    "The 405MB arithmetic image scenario triggers the existing400MB review threshold but is not an actual compressed base size.",
+    "The approximately12.40MB non-image scenario baseline is an older debug archive; it must not be substituted for final release or Play measurements.",
+    "An install-time pack is a contingent delivery design, not verified implementation. Complete standaloneAPK content and real split installs must both be tested if adopted."
+  ],
+  "next_measurement": "At12 calibration scenes, recompute actual encoded pairs and repository footprint; repeat after resolution or retention changes. Before release measure actual bundletool/device-specific Play size.",
+  "product_mutations": false,
+  "new_backend_cost_permission_or_business_model_change": false,
+  "new_release_gates_closed": 0
+}

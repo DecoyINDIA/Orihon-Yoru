@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-03T17:30:04.886843+00:00",
+  "scope": "Read-only bounded delivery research. No product variant files, architecture, status, ledger, catalogue or next-scene changes.",
+  "measurement_record": {
+    "path": "research/asset-delivery-six-measurements.json",
+    "sha256": "16a0e08f19f8d273698664b6f09a03aea9a51637cd50ea7f9977e37507fdb774"
+  },
+  "local_inputs": [
+    {
+      "path": "docs/ASSET_STORAGE.md",
+      "sha256": "adc13ba9f0b8fa2aaf9d104b4ca76034022519f5a27cb77116e0e8eb7bec0915"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "17b6938c2d8258d11bdbd0484af5bed4fef0a72164ee33effa912d35f85d7da7"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "7fafa297d5d0fa67ad16ae2b2d5d803e673b4033244d0438a61c4b534a700d9e"
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "4b442b707abd6f2f210b87d8f08f99477eb54fc2ae12d8197636e501b772dcc2"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "1986d1b6299a774b25c4bdefdda5e2abd044d463909b22b03edbe73f627f1787"
+    },
+    {
+      "path": "tools/production/prepare_app_assets.py",
+      "sha256": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905"
+    },
+    {
+      "path": "tools/production/validate_production.py",
+      "sha256": "ae8635c9fedbaccb6c5dddeb05bf37383fc54cf21feb92bb0df7583d46d85951"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt",
+      "sha256": "fcebdcd876f5fc5aed6d86dc36308f0614e77d7c2c169cace1270faabbf7bdaa"
+    }
+  ],
+  "actual_current_source_image_payload": {
+    "wallpaper_bytes": 1884656,
+    "thumbnail_bytes": 172368,
+    "combined_bytes": 2057024,
+    "master_bytes_not_packaged": 10941581
+  },
+  "candidate_payload_without_product_mutation": {
+    "wallpaper_bytes": 6467196,
+    "thumbnail_bytes": 172368,
+    "combined_bytes": 6639564,
+    "increase_bytes": 4582540,
+    "rule": "001013037061 encoded losslessly in memory;067 already lossless;259 retains currentQ94; all thumbnails unchanged."
+  },
+  "in_memory_lossless_results": [
+    {
+      "scene_id": "001",
+      "format": "WebP",
+      "lossless": true,
+      "method": 6,
+      "quality_argument_omitted": true,
+      "bytes": 1277614,
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "decoded_pixel_identical_to_master": true,
+      "variant_file_created": false,
+      "increase_over_current_wallpaper_bytes": 1120308
+    },
+    {
+      "scene_id": "013",
+      "format": "WebP",
+      "lossless": true,
+      "method": 6,
+      "quality_argument_omitted": true,
+      "bytes": 1433240,
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "decoded_pixel_identical_to_master": true,
+      "variant_file_created": false,
+      "increase_over_current_wallpaper_bytes": 1179518
+    },
+    {
+      "scene_id": "037",
+      "format": "WebP",
+      "lossless": true,
+      "method": 6,
+      "quality_argument_omitted": true,
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "decoded_pixel_identical_to_master": true,
+      "variant_file_created": false,
+      "increase_over_current_wallpaper_bytes": 1029696
+    },
+    {
+      "scene_id": "061",
+      "format": "WebP",
+      "lossless": true,
+      "method": 6,
+      "quality_argument_omitted": true,
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "decoded_pixel_identical_to_master": true,
+      "variant_file_created": false,
+      "increase_over_current_wallpaper_bytes": 1253018
+    }
+  ],
+  "build_context": {
+    "path": "app/build/outputs/bundle/debug/app-debug.aab",
+    "sha256": "98ca08f7f8dacf6f551fe585724aec3b05031d6ff345179caddbdb2761384222",
+    "archive_bytes": 13468882,
+    "image_uncompressed_bytes": 1073210,
+    "image_zip_bytes": 1073560,
+    "nonimage_archive_remainder_bytes": 12395322,
+    "packaged_scene_ids": [
+      1,
+      13,
+      37,
+      61
+    ],
+    "packaged_approval_counts": {
+      "approved": 3,
+      "provisional": 1
+    },
+    "scope": "Existing older four-scene debug artifact, including earlier001. This is an overhead scenario baseline only, not a current six-scene or release build and not a Play compressed-download measurement."
+  },
+  "projection_scenarios": [
+    {
+      "name": "Six-scene selective-encoding mean repeated366 times",
+      "image_payload_bytes": 405013404.0,
+      "assumption": "Five lossless images including067 and currentQ94 scene259, plus unchanged thumbnails; uses the six-scene proportions.",
+      "with_pinned_debug_nonimage_archive_remainder_bytes": 417408726.0
+    },
+    {
+      "name": "Five lossless-wallpaper mean plus six-thumbnail mean repeated366 times",
+      "image_payload_bytes": 476798740.8,
+      "assumption": "All future wallpapers average the five measured lossless files;259 is excluded from wallpaper mean, not from thumbnail mean.",
+      "with_pinned_debug_nonimage_archive_remainder_bytes": 489194062.8
+    },
+    {
+      "name": "Largest measured candidate pair repeated366 times",
+      "image_payload_bytes": 564445200,
+      "assumption": "Every pair equals scene061 at1542200 bytes; an upper-size scenario within this sample, not a forecast.",
+      "with_pinned_debug_nonimage_archive_remainder_bytes": 576840522
+    }
+  ],
+  "projection_limit": "Six deliberately varied calibration scenes are not a statistical sample. Twelve-scene calibration is unfinished. These raw image/archive budget scenarios are not forecasts, actual 366-file collections, release builds, Play download sizes, installed bytes or bitmap-memory estimates. Native resolution and image complexity can change future sizes.",
+  "verified_official_limits": {
+    "basis": "Play-calculated compressed device download, not rawAAB upload size",
+    "base_module_mb": 500,
+    "individual_asset_pack_gb": 1.5,
+    "modules_plus_install_time_gb": 4,
+    "maximum_asset_packs": 100,
+    "mobile_data_notice_threshold_mb": 200,
+    "legacy_apk_publishing_mb": 100,
+    "unit_note": "Official tables useMB/GB. Arithmetic scenarios here use decimal bytes explicitly."
+  },
+  "source_conflict_resolution": "Some general PAD/game-size/size-optimization pages still mention 200 MB. The current central Play limits table and the AABFAQ updated 2026-10-06 explicitly say 500 MB; 200 MB is retained as the mobile-data notice threshold. Do not treat old generic 200 MB wording as the current base cap.",
+  "recommendation": {
+    "immediate": "Keep the existing base-asset implementation during remaining calibration. The measured six-image current payload is2.06MB; proposed selective lossless payload is6.64MB. Do not compromise the four flagged images solely to preserve an assumed size target.",
+    "decision_point": "The selective mean projection is405.01MB of images and crosses the repository’s existing400MB internal review trigger. This report satisfies evaluation, but does not justify implementing a new delivery module today. Recalculate after12 calibration images and after meaningful native-resolution/encoding changes; measure the real release bundle with bundletool and Play Console.",
+    "smallest_fallback_if_base_budget_exceeds_limit_or_has_inadequate_headroom": "One install-time Play Asset Delivery pack containing full-resolution wallpapers. Keep catalogue, thumbnails, policy and app code in base. Add further packs only if an actual pack approaches the1.5GB limit; the measured scenarios fit one pack.",
+    "why_install_time": "After successful complete installation, AssetManager-based reads can remain local and all scenes are available without a later app download. Play hosts the payload; no backend/CDN account or recurring service is introduced. Fast-follow/on-demand would add missing-content, download and lifecycle states contrary to the current complete-offline goal.",
+    "runtime_inference": "Current ArtworkLoader already uses application AssetManager streams and hash checks. The same relative wallpapers/<id>.webp names can be preserved. Verify this context actually resolves install-time packs in a real split install; do not assume runtime compatibility from documentation alone.",
+    "build_changes_if_needed": [
+      "Add one asset-pack Gradle module using the existing AGP version; configure install-time mode and include it in settings/app assetPacks.",
+      "Extend the current verified asset-preparation step to partition full wallpapers into the pack while retaining metadata/thumb/policy in base, with unchanged approval/hash gates and separate debug/release generated trees.",
+      "CI must build theAAB and install its complete split set with bundletool before running offline decode, hash, rotation and restart checks. A base-only adb install is insufficient evidence.",
+      "Preserve a complete standaloneAPK deliverable from the same verified assets if required, via an explicit fully bundled build/export path. Do not label a bare baseAPK as a complete offline product or assume universalAPK asset-pack inclusion.",
+      "Before release, use Play internal testing for real install/update behaviour and airplane-mode access. Recheck permissions/privacy statements against the actual implementation."
+    ],
+    "tradeoffs": [
+      "Install-time packs move bytes outside the base-module cap, but do not reduce total download, installed image payload or update disk requirements.",
+      "Play-specific pack delivery adds build and test work; standaloneAPK and other-store delivery need explicit packaging.",
+      "Current Android minSdk26 exceeds the documented minimumAPI21 for apps above1GB, but that does not establish performance or storage suitability."
+    ]
+  },
+  "primary_sources": [
+    {
+      "id": "play_limits",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859372?hl=en",
+      "tool_reference": "turn688849804view0",
+      "accessed_on": "2026-12-03",
+      "claims": "Limits use Play-calculated compressed download size: base500MB, individual asset pack1.5GB, cumulative modules plus install-time packs4GB, up to100 packs. Mobile-data notice above200MB. LegacyAPK publishing limit100MB is separate."
+    },
+    {
+      "id": "bundle_faq",
+      "url": "https://developer.android.com/guide/app-bundle/faq",
+      "tool_reference": "turn688849804view1",
+      "accessed_on": "2026-12-03",
+      "page_updated_on": "2026-10-06",
+      "claims": "Confirms500MB base and4GB cumulative device download; large apps and games can use Play delivery services. AABs do not support legacyOBB expansion files."
+    },
+    {
+      "id": "bundle_format",
+      "url": "https://developer.android.com/guide/app-bundle/app-bundle-format",
+      "tool_reference": "turn626761761view0",
+      "accessed_on": "2026-12-03",
+      "claims": "Describes asset packs for large graphically demanding apps or games; assets are hosted and served by Google Play."
+    },
+    {
+      "id": "pad_delivery",
+      "url": "https://developer.android.com/guide/playcore/asset-delivery",
+      "tool_reference": "turn954133676view3",
+      "accessed_on": "2026-12-03",
+      "claims": "Install-time packs arrive with installation as splitAPKs and are usable at app launch; they update with the base app. PAD is free and uses Play hosting. Install/update storage needs at least twice asset-pack size. Fast-follow/on-demand need separate availability handling and are inappropriate for guaranteed all-art first-launch offline access."
+    },
+    {
+      "id": "pad_kotlin",
+      "url": "https://developer.android.com/guide/playcore/asset-delivery/integrate-java",
+      "tool_reference": "turn688849804view2",
+      "accessed_on": "2026-12-03",
+      "claims": "One com.android.asset-pack module can declare install-time delivery, be included in settings and app assetPacks, and hold assets. Install-time data uses AssetManager; the extra Play Asset Delivery Library step is optional for fast-follow/on-demand. Bundle/split deployment must be tested instead of assuming a bare standaloneAPK includes packs."
+    },
+    {
+      "id": "pad_test",
+      "url": "https://developer.android.com/guide/playcore/asset-delivery/test",
+      "tool_reference": "turn626761761view1",
+      "accessed_on": "2026-12-03",
+      "claims": "bundletool build-apks --local-testing and install-apks support local tests; install-time packs are installed with the app. Local tests do not cover Play network failures, Wi-Fi waits or updates, so internal sharing/testing remains a release gate."
+    },
+    {
+      "id": "bundletool",
+      "url": "https://developer.android.com/tools/bundletool",
+      "tool_reference": "turn626761761view2",
+      "accessed_on": "2026-12-03",
+      "claims": "Use device-specific APK sets and download estimates from the real bundle; Play Console remains authoritative for its final compressed sizes."
+    }
+  ],
+  "production_mutations": false,
+  "imagegen_calls": 0,
+  "lossless_variant_files_written": 0,
+  "status_note": "067 was provisional in the measurement snapshot; later root approval/publication is outside that snapshot.",
+  "repository_implications": {
+    "current_six_master_plus_candidate_delivery_image_bytes": 17581145,
+    "mean_six_at366_image_tree_bytes": 1072449845.0,
+    "scope": "Raw image-tree arithmetic only, before cropped-source backups, historical revisions, verification captures, application code or Git object compression. This is not measured repository size or a clone-transfer forecast.",
+    "decision": "Lossless replacements add4,582,540 current-tree bytes for the four measured images and retain old blobs when committed. Keep the existing individual artwork commit/remote-byte verification and master/history retention policy. Revisit the repository’s documented storage checkpoint at12-scene calibration; do not introduceLFS, erase history or assume costs without a separate verified decision."
+  }
+}

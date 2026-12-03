@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "18db7e6eaeca0147005bcbe46290c48ef350d809",
+  "parent": "94e6f0f8c13bb0b7c0927fb6fcc48439572ba9f8",
+  "verified_at_utc": "2026-12-03T17:48:49.895600+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 25,
+  "decoded_images": [
+    {
+      "path": "artwork/001/wallpaper.webp",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+    }
+  ],
+  "files": [
+    {
+      "path": "artwork/001/evidence/lossless-encoding-independent-technical.json",
+      "sha256": "dc7ed9172e00e6371824670c4197225419a546cc7c3764720c672196697ddd59",
+      "git_sha": "ddf51ffe2c1def78bba1937e2dcc4b1a363e1486",
+      "bytes": 6268
+    },
+    {
+      "path": "artwork/001/evidence/lossless-encoding-packaging.json",
+      "sha256": "3489f5921b1e536746225686ffd942e16fdb79e765ac15fd616110a5e1563fcc",
+      "git_sha": "d0746e4b6be1d63a1a723d1812db5179b96c7905",
+      "bytes": 2603
+    },
+    {
+      "path": "artwork/001/evidence/lossless-encoding-preapproval-validation.json",
+      "sha256": "fd4a3472db57b9855030076280c08e9543a54edd388ee3878823d822c8c16aab",
+      "git_sha": "6a3a773c404b4ec7f7a3f824ab84b3c74c2b3a41",
+      "bytes": 1629
+    },
+    {
+      "path": "artwork/001/evidence/lossless-encoding-validation.json",
+      "sha256": "2084c8161586388fba4d0ed1701a482b8bf6a24ffa121f55de62d1bd0a45d9a5",
+      "git_sha": "ba74498ac3156313eb547996158b13110f1bc4d5",
+      "bytes": 1627
+    },
+    {
+      "path": "artwork/001/history/001-delivery-encoding-decision.json",
+      "sha256": "4d5b46da0bb0239d42eba4f60b281d3bd0ae4ccf40546602f3bf6cda4dc9852c",
+      "git_sha": "9358e7ecd60a334224bfca33eab28d45bdde781f",
+      "bytes": 5525
+    },
+    {
+      "path": "artwork/001/history/001-lossless-processed-creator-review.json",
+      "sha256": "37a1581a8811f75c78b0bf11de7f0b777318e84da730e75fd9b613ec0716005c",
+      "git_sha": "c17d154b0ac83f515a202ef8032bfe646b7ce563",
+      "bytes": 7805
+    },
+    {
+      "path": "artwork/001/history/encoding-lossless-preapproval/metadata.json",
+      "sha256": "0d09a7687a4d4281283729372fd3bb4e454a327727729e985dc537ba57a9dae3",
+      "git_sha": "78bf45111bcbfeba5d2823a084ab4f3c2e24f371",
+      "bytes": 2524
+    },
+    {
+      "path": "artwork/001/history/encoding-lossless-preapproval/review.json",
+      "sha256": "3a2f6d4086d21af3adaa61207ab5a5cff515f19dabfa0bbf51d09894b4d26991",
+      "git_sha": "ee87434544c78e69409dc1bda9e55fcfe0ab0554",
+      "bytes": 7388
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/archive-manifest.json",
+      "sha256": "6050ebde655fac9fa948ecd1708e2d40633f19b98bcde0497e142bd3b675d3e0",
+      "git_sha": "af575c9cb90133043bd018b9941716286a7510f1",
+      "bytes": 3631
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/index-before-encoding-decision.json",
+      "sha256": "54f203dc7bf0de5b042ead4b6a3c7512bbd04ac9ff68524cefd74be419b51f54",
+      "git_sha": "0a383aa3b74c7531e09d0ca69d576dedb4fe856b",
+      "bytes": 1903
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/metadata.json",
+      "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "git_sha": "747024df0b06892eb5687e0595ed6ac699cd82a4",
+      "bytes": 1869
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/processing.json",
+      "sha256": "87d67e866f7248c0f442abf774aad9d32cf90e18fcf39e08eb33bbcce7176f12",
+      "git_sha": "6ee0a582c85f7526ebe753b53e8eaaf31051b6fe",
+      "bytes": 7801
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review-independent.json",
+      "sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d",
+      "git_sha": "0d74693726ca1b36362860b7f67f1106f6afc542",
+      "bytes": 4801
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review-root.json",
+      "sha256": "c2360e0f0cb80265b39a92d43d528d781db0e748a3a0a73b6dc8ed319c9f2d66",
+      "git_sha": "01e08c341b7aa4b5ef8af0344d5acf95c0998db9",
+      "bytes": 3370
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review.json",
+      "sha256": "c27feea00d07b11b6db60e79ba2433c838669f7a25b852f8f9be3958f1442fcc",
+      "git_sha": "81e9b33b7c71495414b3605f791ed278efb9ca38",
+      "bytes": 5168
+    },
+    {
+      "path": "artwork/001/history/index.json",
+      "sha256": "68b789588d4c9b969f00770995b7d2edfbebffcf823d2f5bf8724b6eeac2f0f9",
+      "git_sha": "30e0731031ee65f88dfd017d0ac6d7425138bc91",
+      "bytes": 3239
+    },
+    {
+      "path": "artwork/001/history/lossless-crop-evidence.json",
+      "sha256": "1ef33f9dfd246f99934e3362a37856a809f00376dd9cd3ad57b78e809a4b0b70",
+      "git_sha": "5d5382bb1aa1874f5b810c736984518ae7b0694b",
+      "bytes": 5526
+    },
+    {
+      "path": "artwork/001/metadata.json",
+      "sha256": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+      "git_sha": "d1c4279868d46fef85fb8593aab09e4a19230611",
+      "bytes": 2512
+    },
+    {
+      "path": "artwork/001/processing.json",
+      "sha256": "9b433208fea52f6b05c66c574f7e7b6d4b61aa00730d11abb8557169270ead0a",
+      "git_sha": "4e299851d5c2640fc4a2552908c0606617ca11ea",
+      "bytes": 9517
+    },
+    {
+      "path": "artwork/001/review-independent-encoding.json",
+      "sha256": "90540be1c1a85371f5f9057ad26715627528e40da7a1102754c18d3c9f2b5a72",
+      "git_sha": "228a26421d71820a1043ee9182d65366bf95e02d",
+      "bytes": 9532
+    },
+    {
+      "path": "artwork/001/review-root-encoding.json",
+      "sha256": "ad5c4524ca419ceccebea8406d48026ea2530e1bc55e4cdb24e992ab804036d5",
+      "git_sha": "59f5a1ef116152cbe3480d52e52c68e79afca7ad",
+      "bytes": 4562
+    },
+    {
+      "path": "artwork/001/review.json",
+      "sha256": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25",
+      "git_sha": "900e380b71051370e06a5d6df76eb31dec9c8860",
+      "bytes": 8175
+    },
+    {
+      "path": "artwork/001/wallpaper.webp",
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "git_sha": "59c9d16b76a964696038a227c3adbe67ad3da27b",
+      "bytes": 1277614
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "3a8fdb4d86aaece6acbc5ea3d2dc9d33e1e6980434c24d2f1347b321bb028af5",
+      "git_sha": "12e75de343d33c3ad88a4942f59bf2b39b73cbb0",
+      "bytes": 66950
+    },
+    {
+      "path": "production/receipts/startup-readiness.json",
+      "sha256": "54df333e7d3c4872bf3059c3e0465f552cf919b22e19e9659c3090356955db3c",
+      "git_sha": "4b50c5b970069088a03371ddf5af17c736ff8b24",
+      "bytes": 9605
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

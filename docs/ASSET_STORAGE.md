@@ -20,7 +20,25 @@ The measured debug AAB has a 12.38 MB non-image baseline. It contains the earlie
 
 MB denotes decimal bytes; MiB denotes binary bytes. These are archive-budget models. A two-artwork, dark, sub-full-HD sample cannot forecast the final collection's detail, resolution or colour complexity reliably. Raw AAB size is not the same as device-specific download size, installed storage or bitmap memory.
 
-The subsequent approved061 pair adds289,182 bytes. Its unchanged native master is stored once; that additional sample does not retroactively change the pinned measurements or justify a delivery-service change.
+The subsequent approved 061 pair adds 289,182 bytes. Its unchanged native master is stored once; that additional sample does not retroactively change the pinned measurements or justify a delivery-service change.
+
+## Six-scene encoding review
+
+The later [six-scene measurements](evidence/asset-delivery-six-measurements.json) capture the exact 001, 013, 037, 061, 067 and 259 image pairs before 001's lossless revision. Their 18 asset hashes match the individually published six-scene tree at `d3d7875ef8633d96236d8997623649e54973359b`. The original measurement records 067's then-provisional status; it is a size sample, not a retroactive approval claim.
+
+Those six pairs occupy 2,057,024 bytes. Encoding the four images whose fine dark fields showed visible compression loss (001, 013, 037 and 061) losslessly would bring the six-pair total to 6,639,564 bytes. The 067 wallpaper is already lossless; 259 retains its current encoding after targeted review. Thumbnails remain unchanged. All four candidate lossless encodings were measured in memory against the exact native masters. This comparison does not authorize publishing multiple artwork revisions together.
+
+| Explicit six-scene scenario | Image payload for 366 | Including the stated older debug overhead |
+| --- | ---: | ---: |
+| Selective encoding sample mean | 405.01 MB | 417.41 MB |
+| Five lossless wallpaper mean plus six-thumbnail mean | 476.80 MB | 489.19 MB |
+| Largest measured candidate pair at every scene | 564.45 MB | 576.84 MB |
+
+These are arithmetic scenarios from six selected scenes, not forecasts or Play download measurements. The 12.40 MB non-image addition belongs to a pinned older debug archive; actual release code, packaging and device splits will differ. Native resolution and future image complexity remain material unknowns. The [root review](evidence/asset-delivery-six-root-review.json) checks the original hashes and arithmetic without rewriting the earlier evidence. It also records the later individually verified 001 revision at `18db7e6eaeca0147005bcbe46290c48ef350d809`, where the six image pairs occupy 3,177,332 bytes.
+
+The selective scenario crosses the 400 MB internal review threshold. Complete the 12-scene calibration using the current base assets, then measure again before scaling production. Preserve image fidelity while measuring the resulting budget. No delivery module is added at this checkpoint.
+
+If actual size and required headroom call for a different layout, the smallest evaluated fallback is one install-time asset pack for full wallpapers, with catalogue, thumbnails, policy and code in base. Google's [Kotlin/Java guide](https://developer.android.com/guide/playcore/asset-delivery/integrate-java) documents launch-time access through `AssetManager`; this is a compatibility hypothesis until a complete split install is tested. An install-time pack preserves first-launch offline availability after successful installation, but does not reduce total payload and adds installation/update storage requirements. Keep a complete standalone APK path if introducing packs; a bare base APK is not the full application. [Local bundletool testing](https://developer.android.com/guide/playcore/asset-delivery/test) must be followed by actual Play install/update testing before release.
 
 ## Retention decisions
 
@@ -38,7 +56,7 @@ Recalculate actual mean/max processed sizes and complete-history footprint after
 
 GitHub's [large-file guidance](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) warns above 50 MiB, blocks files above 100 MiB, and recommends repositories ideally below 1 GB and strongly below 5 GB. Its separate [repository guidance](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) lists a 10 GB on-disk recommendation, a 2 GB push limit and activity guidance; these are not a product storage budget or a guarantee of supportability. Open a storage/clone-time review at 500 MB of locally compressed Git or a forecast approaching 5 GB of reachable history. Preserve history; do not force-push a cleanup.
 
-Current [Google Play limits](https://support.google.com/googleplay/android-developer/answer/9859372) use Play-calculated compressed download size: 500 MB for the base module and 4 GB cumulatively for modules plus install-time asset packs. A mobile-data notice appears above 200 MB. Review the download budget at a 150 MB projection; at 400 MB projected/measured compressed base, evaluate verified install-time asset delivery if necessary before scaling further. Those 150/400 MB checkpoints are internal planning thresholds. No asset-pack change is currently justified or implemented.
+Current [Google Play limits](https://support.google.com/googleplay/android-developer/answer/9859372) use Play-calculated compressed download size: 500 MB for the base module and 4 GB cumulatively for modules plus install-time asset packs. A mobile-data notice appears above 200 MB. Review the download budget at a 150 MB projection; at 400 MB projected/measured compressed base, evaluate verified install-time asset delivery if necessary before scaling further. Those 150/400 MB checkpoints are internal planning thresholds. The six-scene review evaluates this threshold; no asset pack has been implemented. The specific current limits table and [AAB FAQ](https://developer.android.com/guide/app-bundle/faq) agree on 500 MB, despite older 200 MB wording on some general delivery pages.
 
 Before release, measure the complete release bundle with bundletool and verify device-specific download/install sizes in Play Console and on representative devices. Keep offline availability and artistic quality as product requirements. Any material cost or business-model change requires explicit justification and the applicable authorization.
 
@@ -46,5 +64,8 @@ Before release, measure the complete release bundle with bundletool and verify d
 
 - [Independent review](evidence/asset-storage-review.json)
 - [Pinned raw measurements](evidence/asset-storage-measurements.json)
+- [Six-scene delivery assessment](evidence/asset-delivery-six-review.md)
+- [Six-scene exact decision inputs](evidence/asset-delivery-six-review.json)
+- [Independent root verification](evidence/asset-delivery-six-root-review.json)
 
 The source Orihon repository was not opened or changed for this storage review. The evidence's current-working-file notes distinguish the pending offline-policy packager change from the pinned Git-size snapshot.

@@ -1083,7 +1083,7 @@
     {
       "id": "T047",
       "title": "Preserve native Batasia sky texture with exact lossless delivery",
-      "status": "verified_pending_individual_remote_publication",
+      "status": "verified",
       "scene_id": "001",
       "evidence": [
         "artwork/001/review.json",
@@ -1101,7 +1101,32 @@
       "generation_calls_added": 0,
       "approved_scene_count_unchanged": 6,
       "historical_approval_records_preserved": true,
-      "physical_device_validation_claimed": false
+      "physical_device_validation_claimed": false,
+      "commit": "18db7e6eaeca0147005bcbe46290c48ef350d809",
+      "remote_verification": "All25 selected files match actual fetched remote bytes; replacement wallpaper decoded.",
+      "remote_receipt": "production/receipts/001-lossless-encoding.json"
+    },
+    {
+      "id": "T048",
+      "title": "Evaluate six-scene lossless delivery budget against current Play limits",
+      "status": "verified_pending_remote_publication",
+      "evidence": [
+        "docs/ASSET_STORAGE.md",
+        "docs/evidence/asset-delivery-six-measurements.json",
+        "docs/evidence/asset-delivery-six-review.json",
+        "docs/evidence/asset-delivery-six-root-review.json"
+      ],
+      "verified_published_asset_hashes": 18,
+      "sample_count": 6,
+      "calibration_target": 12,
+      "six_pairs_with_four_flagged_lossless_bytes": 6639564,
+      "selective_mean_image_scenario_at366_bytes": 405013404,
+      "scenario_is_forecast": false,
+      "actual_Play_download_measured": false,
+      "decision": "Retain existing base delivery through12-scene calibration; measured size/headroom can justify one install-time full-wallpaper pack with base metadata/thumbs/policy. Verify complete split installs and standaloneAPK if adopted.",
+      "new_runtime_backend_or_cost": false,
+      "delivery_module_implemented": false,
+      "release_gates_closed": 0
     }
   ],
   "blockers": [
@@ -1132,7 +1157,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Individually publish and remotely verify001 lossless delivery, then begin013 encoding-only revision. Preserve exact94e6f0f CI outcome; do not transmit pending401 diagnostic captures without explicit permission.",
+  "next_action": "Complete013 exact lossless encoding review, commit and remote verification, then037 and061 individually. Preserve94e6f0f CI outcome. Old401 diagnostic screenshot publication still awaits explicit permission.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1193,17 +1218,17 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Six scene identities approved;001 lossless revision pending remote verification,013/037/061 encoding reviews remain open. Full12-scene calibration remains incomplete.",
+    "state": "Six scene identities approved and remotely verified.001/067 lossless deliveries verified;013/037/061 encoding revisions remain open. Full12-scene calibration remains incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "Complete encoding-only revisions001,013,037,061 individually; preserve all native compositions, including owner-preferred013. Then continue109,200,217,247,314,366 calibration scenes.",
+    "next_artwork": "013 encoding-only revision, then037 and061; preserve all native compositions. Resume109,200,217,247,314,366 after individual remote boundaries.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
       "selection": "owner explicit preference",
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
-    "scene001": "Exact lossless encoding independently approved; individual publication pending. Native artwork and thumbnail remain unchanged.",
+    "scene001": "Exact lossless delivery individually committed at18db7e6 and remotely verified; native master, thumbnail and focal unchanged.",
     "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
     "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified."
   },

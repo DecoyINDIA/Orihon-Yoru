@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "measured_utc": "2026-12-03T17:27:10.550574+00:00",
+  "scope": "Read-only source candidate application image payload for six local scenes; not a measured Play compressed download size or actual six-scene APK.",
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "scenes": [
+    {
+      "scene_id": "001",
+      "status_at_measurement": "approved",
+      "metadata_sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "focal_point": [
+        0.55,
+        0.5
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 1862935,
+          "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "bytes": 157306,
+          "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "bytes": 30338,
+          "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      },
+      "lossless_in_memory": {
+        "format": "WebP",
+        "lossless": true,
+        "method": 6,
+        "quality_argument_omitted": true,
+        "bytes": 1277614,
+        "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+        "decoded_pixel_identical_to_master": true,
+        "variant_file_created": false,
+        "increase_over_current_wallpaper_bytes": 1120308
+      }
+    },
+    {
+      "scene_id": "013",
+      "status_at_measurement": "approved",
+      "metadata_sha256": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+      "focal_point": [
+        0.64,
+        0.48
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 2121606,
+          "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "bytes": 253722,
+          "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "bytes": 39826,
+          "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      },
+      "lossless_in_memory": {
+        "format": "WebP",
+        "lossless": true,
+        "method": 6,
+        "quality_argument_omitted": true,
+        "bytes": 1433240,
+        "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+        "decoded_pixel_identical_to_master": true,
+        "variant_file_created": false,
+        "increase_over_current_wallpaper_bytes": 1179518
+      }
+    },
+    {
+      "scene_id": "037",
+      "status_at_measurement": "approved",
+      "metadata_sha256": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+      "focal_point": [
+        0.535,
+        0.48
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 1417626,
+          "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+          "dimensions": [
+            810,
+            1800
+          ]
+        },
+        "wallpaper": {
+          "bytes": 99186,
+          "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "dimensions": [
+            810,
+            1800
+          ]
+        },
+        "thumbnail": {
+          "bytes": 17560,
+          "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      },
+      "lossless_in_memory": {
+        "format": "WebP",
+        "lossless": true,
+        "method": 6,
+        "quality_argument_omitted": true,
+        "bytes": 1128882,
+        "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+        "decoded_pixel_identical_to_master": true,
+        "variant_file_created": false,
+        "increase_over_current_wallpaper_bytes": 1029696
+      }
+    },
+    {
+      "scene_id": "061",
+      "status_at_measurement": "approved",
+      "metadata_sha256": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+      "focal_point": [
+        0.48,
+        0.48
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 2276864,
+          "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "bytes": 245606,
+          "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "bytes": 43576,
+          "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      },
+      "lossless_in_memory": {
+        "format": "WebP",
+        "lossless": true,
+        "method": 6,
+        "quality_argument_omitted": true,
+        "bytes": 1498624,
+        "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+        "decoded_pixel_identical_to_master": true,
+        "variant_file_created": false,
+        "increase_over_current_wallpaper_bytes": 1253018
+      }
+    },
+    {
+      "scene_id": "067",
+      "status_at_measurement": "provisional",
+      "metadata_sha256": "ebf8ff98d1f1b0f705e5a150cadf3d1a135d6410dc9989a0e6bec898eacdd20e",
+      "focal_point": [
+        0.5,
+        0.47
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 1634261,
+          "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "bytes": 1031644,
+          "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "bytes": 19458,
+          "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "259",
+      "status_at_measurement": "approved",
+      "metadata_sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+      "focal_point": [
+        0.52,
+        0.5
+      ],
+      "current_assets": {
+        "master": {
+          "bytes": 1628289,
+          "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "bytes": 97192,
+          "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "bytes": 21610,
+          "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    }
+  ],
+  "actual_current_payload": {
+    "wallpaper_bytes": 1884656,
+    "thumbnail_bytes": 172368,
+    "combined_bytes": 2057024,
+    "master_bytes_not_packaged": 10941581
+  },
+  "candidate_payload_four_flagged_lossless_no_product_edits": {
+    "wallpaper_bytes": 6467196,
+    "thumbnail_bytes": 172368,
+    "combined_bytes": 6639564,
+    "increase_bytes": 4582540,
+    "rule": "001013037061 encoded losslessly in memory;067 already lossless;259 retains currentQ94; all thumbnails unchanged."
+  },
+  "illustrative_mean_only_projections": {
+    "planned_collection_count": 366,
+    "sample_count": 6,
+    "calibration_target": 12,
+    "current_six_mean_payload_at366_bytes": 125478464.0,
+    "candidate_six_mean_payload_at366_bytes": 405013404.0,
+    "sampling_limit": "Six deliberately varied calibration scenes are not a random or complete sample. These are arithmetic scenarios, not a forecast or a final download estimate."
+  },
+  "production_mutations": false
+}
