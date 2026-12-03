@@ -54,12 +54,13 @@
     {
       "id": "T004",
       "title": "Verify one image through generation, review, packaging and remote Git bytes",
-      "status": "verified_locally",
+      "status": "verified",
       "evidence": [
         "artwork/001/review.json",
         "artwork/001/metadata.json"
       ],
-      "remote_verification": "pending commit and fetched-binary hash comparison"
+      "remote_verification": "Fetched remote main and SHA-256 compared all three actual image blobs against approved metadata",
+      "commit": "b6e501c3650c0cf24f83af311c47127ff8c6ab10"
     },
     {
       "id": "T005",
@@ -89,14 +90,14 @@
   ],
   "blockers": [
     {
-      "id": "B001",
-      "description": "Android SDK and emulator not present in initial local tool inventory; provisioning and remote CI capabilities to be checked",
-      "scope": "local Android builds and device verification"
-    },
-    {
       "id": "B002",
       "description": "Publisher release signing credentials have not been supplied or verified",
       "scope": "signed production artifacts"
+    },
+    {
+      "id": "B003",
+      "description": "Native image output is 841\u00d71870; representative display quality and OLED/crop checks remain unverified",
+      "scope": "release art quality"
     }
   ],
   "release_ready": false,
