@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "title": "Bindu Sagar Boitas",
+  "reviewer": "catalogue_art",
+  "review_role": "independent artistic challenge",
+  "candidate": "generated_images/exec-e2b3ee44-a38d-4cbf-8d4a-44da3eec185d.png",
+  "sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59",
+  "width": 1064,
+  "height": 1478,
+  "mode": "RGB",
+  "bytes": 2027533,
+  "actual_full_image_inspected": true,
+  "actual_thumbnail_inspected": "research/reviews/037-candidate1-thumbnail.png",
+  "verdict": "requires_portrait_recomposition; not approved",
+  "blocking_findings": [
+    "Native ratio1064:1478 fails the9:20 portrait creative target. Simple center-cropping would truncate the broad foreground boat."
+  ],
+  "craft_findings": [
+    "Hull, sail, folded lamp bowl and faceted paper flame are visibly constructed forms rather than a texture overlay.",
+    "The foreground boat remains unmistakably folded paper in the360px thumbnail.",
+    "Layered paper water and restrained distant architecture continue the material language without overpowering the ritual subject.",
+    "Local lamp light provides a coherent warm source and readable folds; no watermark, text or phone mockup observed."
+  ],
+  "cultural_findings": [
+    "Miniature paper/banana-derived boats, small lamps, flowers and a betel-like leaf are consistent with the documented Boita Bandana offering tradition.",
+    "A temple tank, ghats and pre-dawn setting preserve the supplied Bindu Sagar scene identity.",
+    "The background architecture is a simplified regional context; it is not verified as a faithful reconstruction of a named temple.",
+    "Do not conflate the Bindu Sagar tank in Bhubaneswar with the Cuttack/Mahanadi Bali Jatra fair location described on the general tourism page."
+  ],
+  "recomposition_constraints": [
+    "Keep the complete foreground hull, sail and offering readable with side breathing room.",
+    "Retain the low water perspective and receding boat scale.",
+    "Keep the upper quarter quiet without using a disproportionately large empty sky merely to satisfy aspect ratio.",
+    "Reinspect the actual corrected master, processed wallpaper and thumbnail before approval."
+  ],
+  "sources": [
+    {
+      "url": "https://odishatourism.gov.in/en/bali-jatra",
+      "type": "Odisha Department of Tourism",
+      "access": "opened",
+      "scope": "regional Boita Bandana context, paper/banana-stem boats, lights and flowers"
+    },
+    {
+      "url": "https://magazines.odisha.gov.in/orissareview/2020/Feb_Mar/engpdf/44-48.pdf",
+      "type": "Odisha Review, government publication",
+      "access": "primary-source indexed text verified through two search engines; direct open returned an error",
+      "scope": "page47 describes replica boats with small oil lamps, betel and flowers"
+    },
+    {
+      "url": "https://www.newindianexpress.com/states/odisha/2015/Nov/26/thousands-of-boitas-set-sail-in-bindusagar-848213.html",
+      "type": "contemporaneous local reporting,2015",
+      "access": "opened",
+      "scope": "Bindu Sagar-specific event, miniature boats, lamps, betel leaves and early-morning gathering"
+    }
+  ],
+  "limitations": [
+    "No production-ready asset approval yet.",
+    "No real-device crop, OLED or clock/widget testing performed.",
+    "Artwork is an interpreted paper scene, not documentary architectural evidence."
+  ]
+}

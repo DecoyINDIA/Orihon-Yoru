@@ -14,7 +14,8 @@
   },
   "approved_artworks": [
     "001",
-    "013"
+    "013",
+    "037"
   ],
   "rejected_artworks": [
     {
@@ -34,6 +35,12 @@
       "attempt": 1,
       "reason": "Focal tower read as smooth masonry miniature; visible origami construction required",
       "sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e"
+    },
+    {
+      "scene_id": "037",
+      "attempt": 1,
+      "reason": "1064\u00d71478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
+      "sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59"
     }
   ],
   "tasks": [
@@ -155,13 +162,18 @@
       "id": "T012",
       "title": "Hosted content checks and isolated Android smoke/screenshot CI",
       "status": "statically_verified",
-      "commit": "self",
+      "commit": "639f42a7791b0608f96b2fe210cb3b78fcb421a1",
       "evidence": [
         ".github/workflows/android.yml",
         ".github/workflows/content.yml",
         "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt"
       ],
-      "device_execution": "pending first hosted run"
+      "device_execution": "Android hosted build in progress; device step pending",
+      "remote_verification": "Main fetched and matched; workflows triggered on push",
+      "content_execution": {
+        "status": "passed",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423446"
+      }
     }
   ],
   "blockers": [
@@ -177,7 +189,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Publish CI/instrumentation, run actual hosted Android device checks, and continue calibration scene037 after scene013 remote verification.",
+  "next_action": "Verify scene037 remote binary receipt before starting calibration scene061; inspect actual hosted device results and complete isolated permission cleanup after the baseline run.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
