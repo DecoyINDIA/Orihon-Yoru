@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-03T16:51:25.153746+00:00",
+  "finished_utc": "2026-12-03T16:51:40.644025+00:00",
+  "duration_seconds": 15.49,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/ci",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "checks": [
+    {
+      "command": [
+        "bash",
+        "-n",
+        "tools/ci/run_device_tests.sh"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "scope": "Host Python and isolated actual-driver fixtures with synthetic adb only; no emulator or application source executed."
+}

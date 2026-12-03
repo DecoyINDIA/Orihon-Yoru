@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "reviewer": "root",
+  "independent_of_implementation": true,
+  "reviewed_at_utc": "2026-12-03T16:54:30.057945+00:00",
+  "verdict": "approve_for_hosted_execution",
+  "source_sha256": {
+    "tools/ci/device_health.py": "3f02ed4cfd19b4e4b5ad3e3add1e2b7d889005ccf0aa99ee61ce0405f565b102",
+    "tools/ci/test_device_health.py": "43f6694a9fd6b58808fa9befb1536f2b7c854dcd9302d62e7f94f0145384bfc1",
+    "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+    "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/device-test-plan.json": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+    "tools/ci/fixtures/quickstep-4017193.log": "c2995bc004a597d9d7af91b87be9b7987bdf826f72bee8efa47583b6a3bd1e5b"
+  },
+  "actual_code_review": true,
+  "root_host_execution": {
+    "passed": 51,
+    "exit_code": 0,
+    "elapsed_seconds": 15.623,
+    "log_sha256": "ef1701ac6e6ce2f1c14f4685180cf85414bdf2bc01b189516fe97aab489485bc",
+    "log_path": "research/device-health-root-tests.txt",
+    "synthetic_adb": true,
+    "actual_device_tests_run": 0
+  },
+  "verified_decisions": [
+    "Known pre-install ANR rejects environment before APK installation; no fabricated JUnit result.",
+    "Mid-run or recovered crashes remain health failures even when all seven synthetic protocol identities pass.",
+    "Platform tag and prefix matching avoids interpreting test prose and normal process teardown as crashes.",
+    "Required command failures, exit-zero unavailable dumpsys, invalid boot identity and missing monitor evidence fail closed.",
+    "Only the host log reader is stopped; bounded TERM/KILL path cannot suppress a device application or modal.",
+    "Instrumentation sources, seven-case plan and protocol parser retain their existing assertions.",
+    "Exact two-line defect fixture contains isolated emulator event signatures only; no full raw log is part of this source change."
+  ],
+  "findings": [],
+  "limits": [
+    "Host synthetic fixtures and source review approve publication for a real API36 run, not that run itself.",
+    "Final screenshots still need actual pixel review; PNG CRCs and healthy snapshots do not prove all visual/accessibility behavior.",
+    "No device crash root-cause, physical performance or release readiness claim."
+  ]
+}

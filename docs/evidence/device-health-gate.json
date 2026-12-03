@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-03T16:52:12.116927+00:00",
+  "task": "Reject unhealthy disposable-emulator environments while preserving actual instrumentation outcomes",
+  "status": "host_verified_actual_health_gated_emulator_run_pending",
+  "trigger": {
+    "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+    "observed": "Quickstep ANR reported before driver invocation, Yoru installation and process start; seven real assertions completed, all19 frames occluded.",
+    "independent_diagnosis_sha256": "10fba5985463c181d69ba2c1d2632a05b3abb0d0ab32138463051af596d4fb05",
+    "raw_log_sha256": "88da9993f6bd220c79dd684a1b5111039e802a6fe046760a4c8c533ea7686baa",
+    "raw_logs_included": false,
+    "fixture_scope": "Two exact anchored ANR event lines only; no installation paths or full historical log."
+  },
+  "changes": [
+    "Required before-install system snapshot and failure status without invented test counts.",
+    "Continuous all-buffer log capture, final snapshot and same-boot verification; strict platform-tag event signatures.",
+    "Independent postrun health result fails the job without rewriting observed JUnit passes.",
+    "Bounded read-only diagnostics and host-recorder TERM/KILL shutdown; abnormal capture fails closed.",
+    "Required dump structure, valid screenshot framing/CRCs, and observation command statuses checked."
+  ],
+  "source_files": [
+    {
+      "path": "tools/ci/device_health.py",
+      "bytes": 11078,
+      "sha256": "3f02ed4cfd19b4e4b5ad3e3add1e2b7d889005ccf0aa99ee61ce0405f565b102"
+    },
+    {
+      "path": "tools/ci/test_device_health.py",
+      "bytes": 16638,
+      "sha256": "43f6694a9fd6b58808fa9befb1536f2b7c854dcd9302d62e7f94f0145384bfc1"
+    },
+    {
+      "path": "tools/ci/run_device_tests.sh",
+      "bytes": 5369,
+      "sha256": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf"
+    },
+    {
+      "path": "tools/ci/fixtures/quickstep-4017193.log",
+      "bytes": 358,
+      "sha256": "c2995bc004a597d9d7af91b87be9b7987bdf826f72bee8efa47583b6a3bd1e5b"
+    },
+    {
+      "path": "docs/DEVICE_HEALTH.md",
+      "bytes": 4371,
+      "sha256": "fd0051a9dfce6448cb81cb6c0009d04c968a5fd22f64c63b0f26ac8ed83e18ae"
+    }
+  ],
+  "unchanged_boundaries": [
+    {
+      "path": "tools/ci/device-test-plan.json",
+      "bytes": 1109,
+      "sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7"
+    },
+    {
+      "path": "tools/ci/parse_instrumentation.py",
+      "bytes": 9218,
+      "sha256": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482"
+    },
+    {
+      "path": "tools/ci/device_artifacts.py",
+      "bytes": 3305,
+      "sha256": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "bytes": 55436,
+      "sha256": "e9bc5ead266862ada3bfa991847d77b11ddbfdf8ba26dbee0278a422bb6219fc"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+      "bytes": 13391,
+      "sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f"
+    },
+    {
+      "path": ".github/workflows/android.yml",
+      "bytes": 6807,
+      "sha256": "ed4f4bdcacda433ddedce35aeff0230251fc07ba41f03d3b25fc15278abe6606"
+    }
+  ],
+  "verification": {
+    "command": "python3 -m unittest discover -s tools/ci -p test_*.py -v",
+    "host_tests": 51,
+    "existing_protocol_artifact_tests": 32,
+    "health_tests": 19,
+    "failures": 0,
+    "errors": 0,
+    "duration_reported_seconds": 15.351,
+    "actual_driver_fixture_cases": [
+      "healthy",
+      "preexisting ANR",
+      "midrun ANR",
+      "stream-only recovered crash",
+      "required command failure",
+      "exit-0 activity service unavailable",
+      "exit-0 window service unavailable",
+      "premature log reader exit",
+      "TERM-resistant log reader",
+      "tee evidence-write failure"
+    ],
+    "type": "Host fixtures using synthetic adb; no Android app or emulator execution.",
+    "bash_syntax": "passed",
+    "diff_whitespace": "passed"
+  },
+  "independent_findings_resolved": [
+    {
+      "finding": "Unbounded wait after TERM could prevent final evidence.",
+      "fix": "Two-second bounded grace, KILL escalation of host reader, forced-stop status and failing health outcome.",
+      "verification": "TERM-resistant actual-driver fixture returns nonzero and preserves passing synthetic protocol."
+    },
+    {
+      "finding": "Exit0 plus nonempty dumpsys error could be mistaken for a required observation.",
+      "fix": "Require exact platform section headers, current-focus records and process records.",
+      "verification": "Unavailable-service fixtures before/after run; Android16_r3 source header inspection."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/evidence/device-health/host-tests.txt",
+      "bytes": 8218,
+      "sha256": "6ed5341e6522530669c2be0c3ebe12d11ae92beab47a49f548ed2e44695a07ac"
+    },
+    {
+      "path": "docs/evidence/device-health/host-verification.json",
+      "bytes": 793,
+      "sha256": "40032f3a6b9424be3fd0df102b699ed1c14134519c539942464115530a29c880"
+    },
+    {
+      "path": "docs/evidence/device-health/primary-source-check.json",
+      "bytes": 1350,
+      "sha256": "ea6212107b6922ada5e48ee476b29021e3b380840269ceac66e41256e9145de9"
+    },
+    {
+      "path": "docs/evidence/device-health/recorded-log-replay.json",
+      "bytes": 1762,
+      "sha256": "001b3e53f435002ef3b2b1280f2e73c9e3bc4b5e0971f0e65853e5d7590699b3"
+    },
+    {
+      "path": "docs/evidence/device-health/root-host-tests.txt",
+      "bytes": 8218,
+      "sha256": "ef1701ac6e6ce2f1c14f4685180cf85414bdf2bc01b189516fe97aab489485bc"
+    },
+    {
+      "path": "docs/evidence/device-health/root-independent-review.json",
+      "bytes": 2607,
+      "sha256": "dc67a753d7b23d3ebbcf2aab731ec765889eeb420d404e0aa7471201fb0da4c6"
+    }
+  ],
+  "limitations": [
+    "No fresh actual emulator execution of this gate yet.",
+    "Captured log events identify affected processes and chronology; they do not prove platform root cause.",
+    "Screenshot CRC/framing does not confer unobstructed visual acceptance.",
+    "The observation format targets the configured API36 emulator; OEM/physical-device behavior remains outside this host result.",
+    "A frozen raw401 log was read locally for replay, but is not included in this public source task."
+  ],
+  "independent_final_review": {
+    "reviewer": "root (did not author the health implementation)",
+    "verdict": "no blocking source finding",
+    "separate_host_tests": 51,
+    "failures": 0,
+    "errors": 0,
+    "duration_reported_seconds": 15.623,
+    "sources_stable": true,
+    "bash_syntax": "passed",
+    "scope": "Independent source review and a separate host fixture run; actual health-gated emulator remains pending.",
+    "review": {
+      "path": "docs/evidence/device-health/root-independent-review.json",
+      "bytes": 2607,
+      "sha256": "dc67a753d7b23d3ebbcf2aab731ec765889eeb420d404e0aa7471201fb0da4c6"
+    },
+    "test_output": {
+      "path": "docs/evidence/device-health/root-host-tests.txt",
+      "bytes": 8218,
+      "sha256": "ef1701ac6e6ce2f1c14f4685180cf85414bdf2bc01b189516fe97aab489485bc"
+    }
+  }
+}

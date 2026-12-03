@@ -785,7 +785,7 @@
       "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
       "implementation": "Read exact packaged policy in native dark selectable text;track semantic latest success event across recreation and replace stale queued wallpaper feedback;preserve underlying OS/persistence assertions.",
       "local_artifact_qualification": "Local APK/AAB built before001 replacement contain3 approved artworks and1 old001 provisional study;their exact bytes are preserved,not relabelled as the new published head.",
-      "remaining_verification": "A Quickstep ANR predating Yoru installation obstructed all19 actual screenshots. Raw policy/feedback/OS-ID assertions passed, but clean visual acceptance requires an emulator health gate and an uncontaminated run. Exact evidence is being preserved separately.",
+      "remaining_verification": "Raw seven-case assertions passed and all19 screenshots are preserved, with pre-install Quickstep ANR obstruction. Obtain healthy-emulator execution and clean actual full-policy/feedback captures after the health gate is published.",
       "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
       "remote_verification": "All137 selected files and16 decoded PNGs match exact remote bytes",
       "remote_receipt": "production/receipts/ui-privacy-checkpoint.json",
@@ -796,7 +796,8 @@
       "exact_ci_lint_warnings": 23,
       "exact_device_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47149944620",
       "clean_device_captures": 0,
-      "contaminated_device_captures": 19
+      "contaminated_device_captures": 19,
+      "outcome_evidence": "docs/evidence/ci-4017193.json"
     },
     {
       "id": "T039",
@@ -868,7 +869,7 @@
     {
       "id": "T042",
       "title": "Approve Queen of the Night Bloom and integrate exact processed assets",
-      "status": "verified_locally_pending_individual_remote_commit",
+      "status": "verified",
       "evidence": [
         "artwork/259/review.json",
         "artwork/259/review-independent.json",
@@ -896,6 +897,74 @@
         "Fine vein-like marks and some rounded filaments remain visible, but gathered bases, returned edges, folded anthers and stem planes now dominate the material reading.",
         "This is a researched paper interpretation of Epiphyllum oxypetalum, not a measured botanical reconstruction.",
         "No numerical score, owner approval or whole-product release approval is claimed."
+      ],
+      "commit": "17da969642473fe6a2db15b241b6964a59637a60",
+      "remote_verification": "All32 selected files and3decoded image assets match exact reviewed remote bytes",
+      "remote_receipt": "production/receipts/259-queen-of-the-night.json"
+    },
+    {
+      "id": "T043",
+      "title": "Preserve exact UI/privacy device assertions and identify contaminated visual evidence",
+      "status": "verified_evidence_publication_pending_exact_screenshot_disclosure_review",
+      "evidence": [
+        "docs/evidence/ci-4017193.json",
+        "docs/evidence/ci-4017193/log-observations.json",
+        "docs/evidence/ci-4017193/independent-launcher-anr-review-summary.json",
+        "docs/evidence/ci-4017193/independent-visual-review.json",
+        "docs/evidence/ci-4017193/publication-sanitization.json",
+        "docs/evidence/ci-4017193-public-minimization-review.json",
+        "docs/evidence/ci-4017193/screenshot-png-metadata.json",
+        "docs/evidence/ci-4017193/screenshot-disclosure-root-review.json",
+        "docs/evidence/ci-4017193/screenshot-disclosure-independent-review.json"
+      ],
+      "tested_commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+      "jvm_tests_passed": 78,
+      "content_tests_passed": 46,
+      "host_fixtures_passed": 32,
+      "actual_device_assertions_passed": 7,
+      "actual_device_assertion_failures": 0,
+      "original_captures": 19,
+      "system_modal_obstructed_captures": 19,
+      "clean_visual_captures": 0,
+      "visual_acceptance": "blocked",
+      "root_actual_pixel_check": [
+        "09-after-both-apply.png"
+      ],
+      "independent_all_frame_pixel_review": true,
+      "launcher_anr_predates_app_installation": true,
+      "scope": "Preserved diagnostic evidence, not app release approval or representative performance. Underlying policies, success messages and OS IDs were positively asserted; whole-screen presentation remains unverified in this run.",
+      "public_diagnostic_scope": "Minimized sanitized timeline, exact test/source/artifact identities and original19captures. Full raw logs and unnecessary package/verbose binary dumps are excluded from the public commit; four exact raw logs are privately checkpointed.",
+      "automatic_review_resolution": "Raw logcat publication was rejected for potential sensitive runtime/filesystem metadata. The rejected payload is not retried through another public transport or encoding. A materially minimized scope receives independent review before publication.",
+      "private_raw_archive_sha256": "47b47811a45d019feb957b79ae8d9796d66442cc703f36cba025f40ad87f1a3e",
+      "independent_public_scope_review": "No remaining blocking finding;107-file scope preserves106 reviewed files and adds the unchanged independent review.",
+      "public_scope_files": 110,
+      "screenshot_publication_review": "Initial collection screenshot transmission was rejected as insufficiently identified. Root and an independent reviewer then inspected its actual pixels, exact origin and PNG chunks; no personal/account/message data or text/EXIF/location metadata was identified. One exact-byte retry through the same operation was accepted. All19 files retain original bytes and the visual obstruction classification.",
+      "remote_status": "No evidence commit or branch update yet; automatic review requested exact-payload identification for another screenshot after accepting the identified04 unchanged-byte retry. All actual test results and original artifacts are preserved locally and in source CI; independent scope and disclosure review continue."
+    },
+    {
+      "id": "T044",
+      "title": "Reject unhealthy emulators before installation and detect platform failures during device tests",
+      "status": "verified_source_pending_remote_commit_actual_device_run_pending",
+      "evidence": [
+        "docs/DEVICE_HEALTH.md",
+        "docs/evidence/device-health-gate.json",
+        "docs/evidence/device-health/root-independent-review.json",
+        "docs/evidence/device-health/recorded-log-replay.json"
+      ],
+      "host_tests_passed": 51,
+      "root_independent_host_tests_passed": 51,
+      "root_host_test_seconds": 15.623,
+      "new_health_host_cases": 19,
+      "existing_host_cases_unchanged": 32,
+      "device_test_cases_unchanged": 7,
+      "actual_health_gated_device_execution": false,
+      "behavior": "Read-only bounded pre/post observations and continuous host log monitoring fail closed on platform ANR/crash, invalid observation, incomplete boot or changed boot. Actual test statuses remain separately preserved. No dismissal, app suppression or log clearing.",
+      "source_and_fixture_hashes_verified": true,
+      "documentation_publication_change": "Root replaced only the pending relative401 evidence hyperlink with the exact existing Actions run; eleven other prepared files and all source/test bytes are unchanged.",
+      "limits": [
+        "Host tests and historical replay do not substitute for a new emulator run.",
+        "No underlying launcher root cause or physical-device behavior is proven.",
+        "Original401 test assertions passed but all19 captures remain visually obstructed."
       ]
     }
   ],
@@ -922,7 +991,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Publish259 individually and verify actual remote assets before the next artwork. Preserve exact401 assertion-pass/visual-blocked outcome and implement the narrow emulator health gate before a clean rerun.",
+  "next_action": "Monitor the exact health-gate source commit in Android CI. Complete exact screenshot disclosure review and publish the pending401 evidence/checklist. Independently verify final067 assets, integrate and publish that one artwork before selecting another scene.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -983,10 +1052,10 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Five of12 planned calibration artworks locally approved:001,013,037,061,259;259 individual remote publication pending.",
+    "state": "Five of12 planned calibration artworks approved and remotely verified:001,013,037,061,259.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "Complete259 remote-byte verification before selecting or producing the next planned calibration scene.",
+    "next_artwork": "067: read exact catalogue scene and begin its individual creative cycle.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
@@ -994,7 +1063,7 @@
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
     "scene001": "Individually committed and exact remote binary bytes verified",
-    "scene259": "Independent exact processed review and integration verification complete; individual remote publication pending."
+    "scene259": "Individually committed at17da969 and actual remote binary bytes verified."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
@@ -1074,7 +1143,8 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Refresh promotional assets,verify the existing public policy URL,and document the working four-artwork signature;retain UI/privacy remote receipt",
-    "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
+    "current_chunk": "Publish independently verified emulator health gate while exact screenshot disclosure review continues, then inspect a fresh actual Android run. Preserve task and artwork commit boundaries.",
+    "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push",
+    "public_diagnostics": "Publish only necessary sanitized diagnostics and original product screenshots; privately checkpoint broad raw emulator/job logs where needed. Do not bypass automatic approval review through encoding or transport changes. Preserve precise original hashes and distinguish raw versus derived evidence."
   }
 }

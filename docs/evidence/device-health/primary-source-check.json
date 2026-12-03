@@ -1,0 +1,31 @@
+{
+  "scope": "Official Android16_r3 source retrieved and inspected; exact emulator binary provenance is separate.",
+  "sources": [
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r3/services/core/java/com/android/server/am/ProcessList.java?format=TEXT",
+      "sha256": "406c5e73227eac6d4fc9120af950bd13f7eab3353d853a0eca7982b27f60d793",
+      "bytes": 272531,
+      "file_name": "ProcessList.java",
+      "verified_sha256": "406c5e73227eac6d4fc9120af950bd13f7eab3353d853a0eca7982b27f60d793",
+      "matching_lines": [
+        {
+          "number": 4508,
+          "text": "pw.println(\"ACTIVITY MANAGER RUNNING PROCESSES (dumpsys activity processes)\");"
+        }
+      ]
+    },
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r3/services/core/java/com/android/server/wm/DisplayContent.java?format=TEXT",
+      "sha256": "aeaca2567396bacdaae43f272947326e6623386797437da6bff44a35507b74bb",
+      "bytes": 320131,
+      "file_name": "DisplayContent.java",
+      "verified_sha256": "aeaca2567396bacdaae43f272947326e6623386797437da6bff44a35507b74bb",
+      "matching_lines": [
+        {
+          "number": 3760,
+          "text": "pw.print(prefix); pw.print(\"mCurrentFocus=\"); pw.println(mCurrentFocus);"
+        }
+      ]
+    }
+  ]
+}

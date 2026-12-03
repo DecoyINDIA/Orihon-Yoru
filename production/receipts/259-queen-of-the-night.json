@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "17da969642473fe6a2db15b241b6964a59637a60",
+  "parent": "5fb833da0fc9be82f70b5abe4ce17d0e5ccdfc8d",
+  "verified_at_utc": "2026-12-03T16:42:57.524032+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 32,
+  "decoded_images": [
+    {
+      "path": "artwork/259/master.png",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41"
+    },
+    {
+      "path": "artwork/259/thumbnail.webp",
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+    },
+    {
+      "path": "artwork/259/wallpaper.webp",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+    }
+  ],
+  "files": [
+    {
+      "path": "artwork/259/evidence/integration-verification.json",
+      "sha256": "6496c07ca8d78b3d68a280855c0aa78daecb3493299dbce8918944b2eb8bbdb1",
+      "git_sha": "2d6dd97131b6317fe3f5bb295bb47be0d5a3307f",
+      "bytes": 1725
+    },
+    {
+      "path": "artwork/259/evidence/packaging.json",
+      "sha256": "47dd1d6a838f7d4443e71714c627223aee21b20a51ce972c1bc12640cf708dd3",
+      "git_sha": "f5ccb0754263b36ffffc6c8d16277347fcb6f274",
+      "bytes": 1630
+    },
+    {
+      "path": "artwork/259/evidence/production-validation.json",
+      "sha256": "63ab3370bd19b0aca3b8398043afee14d28c1291a6ef569537ba359623a34e83",
+      "git_sha": "db0a82995bf79d7488686cbcc3e08028c2fabcf0",
+      "bytes": 1413
+    },
+    {
+      "path": "artwork/259/evidence/similarity.json",
+      "sha256": "0e8d2b40e4c337b51a7e70a527608a9a352164a120a99ebab89792ccb14a0916",
+      "git_sha": "e11e88999b68aaa613553784b7719e85252d6359",
+      "bytes": 16164
+    },
+    {
+      "path": "artwork/259/history/259-independent-art-challenge.json",
+      "sha256": "a3b03e7c40952607095abf2bfe125b33b19bb18bae9f4636ba7de3dcf2854922",
+      "git_sha": "0ed1092adba18b1d18394ae9173510fc0655bd7b",
+      "bytes": 9357
+    },
+    {
+      "path": "artwork/259/history/259-independent-challenge-resolution.json",
+      "sha256": "12256f6f2cb153393a4e8b3a334a743c165b1c9477b3c19a7ad4c524981a4d16",
+      "git_sha": "2e0872c907d590658697b8d919be96c17d99b9a7",
+      "bytes": 1433
+    },
+    {
+      "path": "artwork/259/history/259-processed-creator-review.json",
+      "sha256": "1a5fb158426893e0891a453976250c5d24a97311c06d2a06a5bf190c57289e96",
+      "git_sha": "e222d9f6806f0f05764836c0d7a306309a49066d",
+      "bytes": 3419
+    },
+    {
+      "path": "artwork/259/history/259-third-independent-art-challenge.json",
+      "sha256": "487bdb1a23be6dfb45532d4aecf7a9f045bba47e227195f2f3be75aafa659826",
+      "git_sha": "de87a88d05cf485f21a3171e455f61eebcaa3597",
+      "bytes": 7875
+    },
+    {
+      "path": "artwork/259/history/first-generation.json",
+      "sha256": "e618c0840c90128ac3e803cd4e6eb2d954dbcbd765ea3403b66a7f62ff56306d",
+      "git_sha": "d5899ec14f15c4abfca4030610d2561dd3367534",
+      "bytes": 2931
+    },
+    {
+      "path": "artwork/259/history/index.json",
+      "sha256": "303c67f191976d0be68db9e263b5ca5e1a26e08917224c70868618b2e6a61d2b",
+      "git_sha": "05311c3ae7bf4268fb0de5e4ff9cbf474c6775ee",
+      "bytes": 5829
+    },
+    {
+      "path": "artwork/259/history/provenance.json",
+      "sha256": "e83c6a095422be45b57b7a60459c8c27a671f7b05a718ec1190d2d4f52fc26cb",
+      "git_sha": "97baa44bef3843772b717ef970b572a63080ca10",
+      "bytes": 15366
+    },
+    {
+      "path": "artwork/259/history/second-crop-evidence.json",
+      "sha256": "7ad9d13a582c6c0bf4d490e204cf7867f8babaa13adfd642a17044cf0cd584d2",
+      "git_sha": "53f4eed7e02e06c7d33fa8914cb7b13a889e4568",
+      "bytes": 3917
+    },
+    {
+      "path": "artwork/259/history/second-generation.json",
+      "sha256": "364e9af7f9336ff456c92a50a27bc53cadc9860bef7ad208cb2169f6f4f51214",
+      "git_sha": "114b2c27bb2da1ae294ee62100db939a967fdbf2",
+      "bytes": 14333
+    },
+    {
+      "path": "artwork/259/history/third-creator-review.md",
+      "sha256": "0a8dd5988f2d415f5a919c544fd98aeba4816ac5265bb79602444e78643c9193",
+      "git_sha": "5a17e8a285325db28fb454d6c8f64a6041684bca",
+      "bytes": 2074
+    },
+    {
+      "path": "artwork/259/history/third-crop-evidence.json",
+      "sha256": "52f7f1217e96ba5931089c73b81e3c6de074013b01a81aa27fa1d4dcff206adc",
+      "git_sha": "d74c2e67f0b9f55632d48518a114de05cf0e7fd1",
+      "bytes": 3019
+    },
+    {
+      "path": "artwork/259/history/third-generation.json",
+      "sha256": "908595fffbf996db4c676445c0a715cdd9ab9ccd24c547c4f8e0b92e249d775b",
+      "git_sha": "7640301974ae5d0449a40bd2f88024b9a22076f5",
+      "bytes": 8638
+    },
+    {
+      "path": "artwork/259/master.png",
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+      "git_sha": "036b0b5b17017a87ff5f3be7436393e59f6506ce",
+      "bytes": 1628289
+    },
+    {
+      "path": "artwork/259/metadata.json",
+      "sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+      "git_sha": "3134143e77ef9a5a110f8e30dbe0f1024475c69f",
+      "bytes": 1470
+    },
+    {
+      "path": "artwork/259/processing.json",
+      "sha256": "dfbc6f9354ce8ad9ff26070b1c4a8670cf808fe1df7d12cc04e5f11d89f776e4",
+      "git_sha": "c4c85972233c28b8f56bef94f316efef10d4477a",
+      "bytes": 7840
+    },
+    {
+      "path": "artwork/259/prompts/259-construction-revision-prompt.txt",
+      "sha256": "430d4d368adebaf3568e135ec375fec281fe7b71598d45a0ac3e5f4f0611152f",
+      "git_sha": "a69fa8ef3eed289bcb244902c0f55511b5906a0b",
+      "bytes": 3907
+    },
+    {
+      "path": "artwork/259/prompts/259-first-interpretation-prompt.txt",
+      "sha256": "d6b648a5b2a644d6c5bb6d4787dd95c8fc08a7fd37520decfdafdda05b56ca83",
+      "git_sha": "78d9358fc8a0403db9f49a8a6dc1b01f1e92c940",
+      "bytes": 4040
+    },
+    {
+      "path": "artwork/259/prompts/259-framing-material-revision-prompt.txt",
+      "sha256": "b82a729e2fb892dbfa15b5ffb25335dbde7801a806de21b5350f115617ae00e7",
+      "git_sha": "2f807f7b52607328a4c5d7ea10e020337579009e",
+      "bytes": 2467
+    },
+    {
+      "path": "artwork/259/review-independent.json",
+      "sha256": "ecc3e58dc17d48c51db9ea55c90c93a423462b4b113b684f9ef607e634a12dfc",
+      "git_sha": "d473029f6e8a977fea452459930ce6e743c8ae69",
+      "bytes": 7269
+    },
+    {
+      "path": "artwork/259/review-root.json",
+      "sha256": "58a991251b06ad4d6a1416ca1f5c554f5eb4ba5a3b7ad18f1ed6e1e7eca540ee",
+      "git_sha": "91cc46e70dc81e88c08288212508583b36cc217f",
+      "bytes": 3667
+    },
+    {
+      "path": "artwork/259/review.json",
+      "sha256": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2",
+      "git_sha": "b2faad809c301d1e6e9f7accc7e00fe391568e3e",
+      "bytes": 5917
+    },
+    {
+      "path": "artwork/259/source-research/botanical-brief.md",
+      "sha256": "6163bd162bddcfd662931d5a7d85c9b5e584baf5317cd41822e6e9889960c0b9",
+      "git_sha": "19d5f6a9c262eedf4927472b736dcfeb04d961d9",
+      "bytes": 4055
+    },
+    {
+      "path": "artwork/259/source-research/botanical-reference-provenance.json",
+      "sha256": "6822d9bda2cd0dc8bbf97f0b5621909087849e5a0b47fab54f02b57e52cd34d1",
+      "git_sha": "9e488132e372ad0bacbc01ac3effb9599a6a1f61",
+      "bytes": 2958
+    },
+    {
+      "path": "artwork/259/source-research/original-photo-retrieval.json",
+      "sha256": "dbf95f8c72b3cf685b8ad1ec145904be5d547b8f601e0a7b192b24361eb075b8",
+      "git_sha": "551dabb3547e616f492abfdc10dc93d406673eb6",
+      "bytes": 1201
+    },
+    {
+      "path": "artwork/259/thumbnail.webp",
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+      "git_sha": "f0712e7268f0c8a846e702f31007b1c8390b5cd8",
+      "bytes": 21610
+    },
+    {
+      "path": "artwork/259/wallpaper.webp",
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "git_sha": "40566a4793cdbcc8446ee235e5234d28f0a2f2bb",
+      "bytes": 97192
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "d684b6b599f96e5c982db566bc5833261881373725680cef599bf2435387d5f9",
+      "git_sha": "a6abef4ad4e1429e937451bd283ef30598ce0c54",
+      "bytes": 53235
+    },
+    {
+      "path": "production/receipts/brand-policy-checkpoint.json",
+      "sha256": "62d7db149c815d6619dfce9944e13798685437763fbba91d873a582d5cb09dc5",
+      "git_sha": "8ef1f8d319fb7583e6b545cff442cb8ec5f02f4a",
+      "bytes": 6981
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

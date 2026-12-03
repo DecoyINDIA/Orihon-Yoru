@@ -1,0 +1,42 @@
+[
+  {
+    "commit_prefix": "4017193",
+    "source": "/workspace/scratch/96fada439f82/research/ci/4017193/device/logcat.txt",
+    "bytes": 4399982,
+    "sha256": "88da9993f6bd220c79dd684a1b5111039e802a6fe046760a4c8c533ea7686baa",
+    "parseable_records": 31416,
+    "event_records": [
+      {
+        "kind": "anr",
+        "line_number": 19819,
+        "tag": "WindowManager",
+        "text": "12-03 16:27:57.425   627   729 I WindowManager: ANR in ActivityRecord{150568946 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t7}.  Reason: Input dispatching timed out (Application does not have a focused window)."
+      },
+      {
+        "kind": "anr",
+        "line_number": 20211,
+        "tag": "ActivityManager",
+        "text": "12-03 16:27:58.114   627  1917 E ActivityManager: ANR in com.android.launcher3 (com.android.launcher3/.uioverrides.QuickstepLauncher)"
+      }
+    ],
+    "scope": "Recorded full log replay only; not a new device run or complete health snapshot."
+  },
+  {
+    "commit_prefix": "87e0698",
+    "source": "/workspace/scratch/96fada439f82/research/ci/87e0698/device/logcat.txt",
+    "bytes": 4482642,
+    "sha256": "8058bea736ab3006e1390e1e756c9b1bf48c0e6aa5f82104f884a435d4d0ebec",
+    "parseable_records": 32178,
+    "event_records": [],
+    "scope": "Recorded full log replay only; not a new device run or complete health snapshot."
+  },
+  {
+    "commit_prefix": "fd36455",
+    "source": "/workspace/scratch/96fada439f82/research/ci/fd36455/device/logcat.txt",
+    "bytes": 4445853,
+    "sha256": "d218ca58ee9f3bde108a0778291e1108247712362097c808c9432a9e8ac9ed92",
+    "parseable_records": 32026,
+    "event_records": [],
+    "scope": "Recorded full log replay only; not a new device run or complete health snapshot."
+  }
+]
