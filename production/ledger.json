@@ -264,13 +264,30 @@
       "id": "T018",
       "title": "Fit portrait artwork around measured controls and guard initial viewport visibility",
       "status": "compiled_pending_device_reverification",
-      "commit": "self",
+      "commit": "d36a5721523e6a4189d3e1a2cdae01c8f2f69737",
       "evidence": [
         "docs/evidence/ui-responsive-layout.json",
         "docs/evidence/responsive-android-build.json",
         "docs/evidence/ui-assertion-compile.json"
       ],
-      "verification": "APK/AAB,70 test results and lint0 errors/22 warnings; final visibility assertions separately compiled; new screenshots pending"
+      "verification": "APK/AAB,70 test results and lint0 errors/22 warnings; final visibility assertions separately compiled; new screenshots pending",
+      "remote_verification": "Fetched main; all17 actual blobs matched selected UI task snapshots"
+    },
+    {
+      "id": "T019",
+      "title": "Reopen artistic calibration and exclude provisional studies from production packaging",
+      "status": "verified",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/artistic-recalibration.json",
+        "docs/evidence/provisional-content-gate.json",
+        "docs/evidence/provisional-gate-android.json"
+      ],
+      "production_tests_passed": 31,
+      "approved_count": 0,
+      "provisional_count": 3,
+      "release_gate": "Expected failure confirmed through actual Gradle release task; no release assets created",
+      "debug_gate": "Exactly001/013/037 packaged as explicit development studies"
     }
   ],
   "blockers": [
@@ -286,7 +303,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Recompose scene013 around a stronger nocturnal narrative and spatial hierarchy; independently review actual studies before a final asset. Finish and individually publish verified Android test, permission and responsive UI fixes. Development studies never count as approved release art.",
+  "next_action": "Independently critique scene013 full recomposition candidate after three composition studies; refine and review processed assets before a single artwork revision commit. Run the latest hosted Android verification after the dedicated dependency-resolution diagnostic change.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,

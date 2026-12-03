@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scene_id": "037",
   "title": "Bindu Sagar Boitas",
-  "status": "approved",
+  "status": "provisional",
   "date": "2026-12-03",
   "focal_point": [
     0.47,
@@ -41,5 +41,10 @@
     "mode": "RGB",
     "bytes": 36100,
     "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+  },
+  "artistic_reassessment": {
+    "owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "historical_approval_preserved": true,
+    "release_approval": false
   }
 }

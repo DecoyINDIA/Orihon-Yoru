@@ -1,0 +1,119 @@
+{
+  "development_validation": {
+    "schema_version": 1,
+    "catalogue_scenes": 366,
+    "categories": 61,
+    "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "approved_count": 0,
+    "provisional_count": 3,
+    "release_check": false,
+    "errors": [],
+    "approved_scene_ids": [],
+    "provisional_scene_ids": [
+      "001",
+      "013",
+      "037"
+    ],
+    "verified_records": {
+      "001": {
+        "metadata_sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+        "review_sha256": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd"
+      },
+      "013": {
+        "metadata_sha256": "32ff4d8b116e83ae576607afc3b188b170652815445ebf7071d2fbaa9adfe7cc",
+        "review_sha256": "835814a1fb965ad552f6e7986b762c144aca0100d7ff38f801b67b855f05d04a"
+      },
+      "037": {
+        "metadata_sha256": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1",
+        "review_sha256": "022b9e52568fdb2aa62f45599e348e331536c6f59b10bc26e37f7eeb8c5951f9"
+      }
+    }
+  },
+  "release_validation": {
+    "schema_version": 1,
+    "catalogue_scenes": 366,
+    "categories": 61,
+    "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "approved_count": 0,
+    "provisional_count": 3,
+    "release_check": true,
+    "errors": [
+      "Release excludes provisional development studies: 001, 013, 037",
+      "Release requires 366 approved artworks; found 0"
+    ],
+    "approved_scene_ids": [],
+    "provisional_scene_ids": [
+      "001",
+      "013",
+      "037"
+    ],
+    "verified_records": {
+      "001": {
+        "metadata_sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+        "review_sha256": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd"
+      },
+      "013": {
+        "metadata_sha256": "32ff4d8b116e83ae576607afc3b188b170652815445ebf7071d2fbaa9adfe7cc",
+        "review_sha256": "835814a1fb965ad552f6e7986b762c144aca0100d7ff38f801b67b855f05d04a"
+      },
+      "037": {
+        "metadata_sha256": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1",
+        "review_sha256": "022b9e52568fdb2aa62f45599e348e331536c6f59b10bc26e37f7eeb8c5951f9"
+      }
+    }
+  },
+  "default_packaging": {
+    "content_mode": "approved_only",
+    "packaged_count": 0,
+    "approved_count": 0,
+    "provisional_count": 0,
+    "catalogue_scenes": 366,
+    "output": "/workspace/scratch/96fada439f82/orihon-yoru/app/build/generated/yoruAssets/debug",
+    "catalogue_sha256": "d4921aa9cb023566ad5a36f2ba3f9d617bd3aa84663360bb1b6a538298e696af"
+  },
+  "study_packaging": {
+    "content_mode": "development_studies",
+    "packaged_count": 3,
+    "approved_count": 0,
+    "provisional_count": 3,
+    "catalogue_scenes": 366,
+    "output": "/workspace/scratch/96fada439f82/orihon-yoru/app/build/generated/yoruAssets/debug",
+    "packaged_assets": [
+      {
+        "scene_id": "001",
+        "kind": "wallpaper",
+        "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+      },
+      {
+        "scene_id": "001",
+        "kind": "thumbnail",
+        "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+      },
+      {
+        "scene_id": "013",
+        "kind": "wallpaper",
+        "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+      },
+      {
+        "scene_id": "013",
+        "kind": "thumbnail",
+        "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+      },
+      {
+        "scene_id": "037",
+        "kind": "wallpaper",
+        "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+      },
+      {
+        "scene_id": "037",
+        "kind": "thumbnail",
+        "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+      }
+    ],
+    "catalogue_sha256": "b1ccc6a108ad5eb7e87e07bf71edbcd4a2b890cd27df8e768a5feca140bbe7f8"
+  },
+  "actual_release_packaging": {
+    "outcome": "blocked_as_required",
+    "message": "Release excludes provisional development studies: 001, 013, 037\nRelease requires 366 approved artworks; found 0"
+  }
+}

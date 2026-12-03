@@ -42,7 +42,10 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
-    sourceSets.getByName("main").assets.directories.add(layout.buildDirectory.dir("generated/yoruAssets").get().asFile.path)
+    // Development studies have a separate source directory and can never be
+    // inherited through main assets by a release build.
+    sourceSets.getByName("debug").assets.directories.add(layout.buildDirectory.dir("generated/yoruAssets/debug").get().asFile.path)
+    sourceSets.getByName("release").assets.directories.add(layout.buildDirectory.dir("generated/yoruAssets/release").get().asFile.path)
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -54,19 +57,31 @@ android {
 }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 
-val prepareArt = tasks.register<Exec>("prepareArt") {
+val prepareDebugArt = tasks.register<Exec>("prepareDebugArt") {
     workingDir(rootProject.projectDir)
-    commandLine("python3", "tools/production/prepare_app_assets.py", "--output", layout.buildDirectory.dir("generated/yoruAssets").get().asFile)
+    commandLine("python3", "tools/production/prepare_app_assets.py", "--include-provisional", "--output",
+        layout.buildDirectory.dir("generated/yoruAssets/debug").get().asFile)
     inputs.file(rootProject.file("catalogue/catalogue.json"))
     inputs.dir(rootProject.file("artwork"))
-    outputs.dir(layout.buildDirectory.dir("generated/yoruAssets"))
+    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
+    outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/debug"))
 }
-tasks.named("preBuild").configure { dependsOn(prepareArt) }
 val verifyReleaseContent = tasks.register<Exec>("verifyReleaseContent") {
     workingDir(rootProject.projectDir)
     commandLine("python3", "tools/production/validate_production.py", "--release")
 }
-tasks.matching { it.name == "preReleaseBuild" }.configureEach { dependsOn(verifyReleaseContent) }
+val prepareReleaseArt = tasks.register<Exec>("prepareReleaseArt") {
+    dependsOn(verifyReleaseContent)
+    workingDir(rootProject.projectDir)
+    commandLine("python3", "tools/production/prepare_app_assets.py", "--release", "--output",
+        layout.buildDirectory.dir("generated/yoruAssets/release").get().asFile)
+    inputs.file(rootProject.file("catalogue/catalogue.json"))
+    inputs.dir(rootProject.file("artwork"))
+    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
+    outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/release"))
+}
+tasks.matching { it.name == "preDebugBuild" }.configureEach { dependsOn(prepareDebugArt) }
+tasks.matching { it.name == "preReleaseBuild" }.configureEach { dependsOn(prepareReleaseArt) }
 
 dependencies {
     implementation(project(":core"))

@@ -3,25 +3,21 @@
   "scene_id": "037",
   "scene_title": "Bindu Sagar Boitas",
   "reviewed_at": "2026-12-03",
-  "review_revision": 2,
-  "verdict": "approve",
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
-  "approval_scope": "Artistic approval under the origami-first directive and integrity of the exact native processed files inspected; not device QA, remote verification, or product release approval.",
-  "approved_for_collection_integration": true,
-  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
-  "supersedes": "review-attempt1.json",
+  "verdict": "provisional",
+  "approved_for_collection_integration": false,
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "status_reason": "Owner requires artistic recalibration beyond origami compliance; historical integration approval is reopened.",
+  "owner_feedback": {
+    "reported_score": "5/10 for scenes013 and037",
+    "scope": "Owner-reported critique; not an independent model score",
+    "target": "10/10 is an aspiration, not a claimed achieved score or owner approval"
+  },
   "reviewers": [
     {
-      "id": "catalogue_art",
-      "role": "independent artistic and processed-file reviewer",
-      "independent_of_generation": true,
-      "actual_pixels_inspected": true,
-      "inspected_files": [
-        "master.png",
-        "wallpaper.webp",
-        "thumbnail.webp"
-      ]
+      "id": "root",
+      "role": "Integrator reopening approval under owner directive",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true
     }
   ],
   "assets": {
@@ -47,97 +43,12 @@
       "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
     }
   },
-  "origami_first_gates": [
-    {
-      "gate": "Origami is immediately recognizable in the focal subject",
-      "verdict": "pass",
-      "evidence": "The foreground boita is unmistakably constructed from folded paper: overlapping angular hull panels, raised folded bow and stern, creased triangular sail, rolled-paper mast and faceted lamp bowl. These features remain readable in the actual 360-pixel thumbnail. The flame itself is interpreted as a folded translucent form."
-    },
-    {
-      "gate": "Folds are structurally meaningful rather than decorative",
-      "verdict": "pass",
-      "evidence": "Folds establish the hull volume and turned ends, the sail planes, and the pleated bowl. Layer edges and fold valleys carry the form independently of the fibrous surface texture. The supporting layered water and folded background architecture continue the same craft language."
-    },
-    {
-      "gate": "Intentional paper artwork rather than advertisement or realistic render",
-      "verdict": "pass",
-      "evidence": "The ritual objects are deliberately simplified paper sculptures, including the lamp, flower, leaf and boats. Lighting is motivated by the lamps and stays local; there is no lens flare, branding, photorealistic miniature subject or decorative neon spectacle."
-    },
-    {
-      "gate": "Quiet clock area and dark wallpaper usability",
-      "verdict": "pass",
-      "evidence": "The corrected portrait keeps the upper quarter as quiet dark paper sky. The foreground hull and complete sail now fit with visible side margins; smaller boats lead through the lower water to a subdued ghat. Bright reflected lamplight remains concentrated below the clock area. No unwanted text, watermark or phone mockup is visible."
-    }
+  "findings": [
+    "Five comfortably spaced, similarly lit boats read as separately displayed objects.",
+    "Repeated amber accents and uniform paper-wave rhythm weaken distance and the sense of a shared ritual.",
+    "Reconsider the moment of release, focal hierarchy, connected movement and spatial relationships rather than adding surface detail."
   ],
-  "revision_resolution": {
-    "finding_id": "ART037-PORTRAIT-FRAMING",
-    "resolved": true,
-    "evidence": "The first 1064 by 1478 candidate could not meet the portrait target without truncating the foreground boat. The regenerated 841 by 1870 master recomposes the complete boat, sail and offerings inside the tall frame rather than center-cropping or stretching the rejected composition."
-  },
-  "artistic_findings": [
-    "The miniature boats carry small lamps, flowers and a betel-like leaf; these preserve the Boita Bandana ritual identity documented in the primary regional sources.",
-    "The low water perspective, miniature-to-distant scale progression and temple-tank ghat preserve the supplied Bindu Sagar scene intent.",
-    "A complete pale foreground boat is balanced by a smaller ochre boat at the right and three quieter distant lights. The broad paper-water layers create depth without competing with the focal folds.",
-    "The dark tank water and marigold-ochre light follow the catalogue palette, while the close craft scale and still offering distinguish the scene from the train and beacon calibration works.",
-    "Background architecture is a simplified regional context. The image does not establish a measured reconstruction of any named Bindu Sagar temple."
-  ],
-  "processed_inspection": {
-    "wallpaper_native_pixels_inspected": true,
-    "thumbnail_actual_pixels_inspected": true,
-    "visible_compression_defects_found": false,
-    "observations": "The exact wallpaper WebP retains the sail folds, hull creases, flower construction and layered water. No conspicuous ringing, block artifacts or stepped sky bands were visible in this inspection. The actual thumbnail preserves a clear folded boat and a quiet upper area.",
-    "wallpaper_dimensions_unchanged": true,
-    "wallpaper_format": "WebP",
-    "thumbnail_format": "WebP",
-    "native_ratio": 0.4497326203208556,
-    "target_ratio": 0.45,
-    "relative_ratio_error_percent": 0.05941770647653888,
-    "ratio_interpretation": "Native dimensions differ from exact 9:20 by less than one source pixel of width; proportional integer-pixel derivatives preserve the composition without an intentional aspect-ratio stretch.",
-    "mean_absolute_rgb_error_8bit": [
-      1.2416113997214928,
-      0.977714968811003,
-      1.599568886034578
-    ],
-    "psnr_db": 41.47936467068475,
-    "metric_interpretation": "PNG-versus-WebP compression comparisons only; these are not artistic quality scores or evidence of imperceptibility on every display."
-  },
-  "limitations": [
-    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
-    "No physical Android display, OLED banding, home/lock crop or clock/widget overlay was inspected for this scene. Other launcher aspect ratios remain a release check.",
-    "The background temple, ghats, boat spacing and exact ceremonial arrangement are artistic interpretations rather than measured historical or architectural reconstruction.",
-    "The general Bali Jatra source describes Cuttack and the Mahanadi. Bindu Sagar in Bhubaneswar is supported separately by the supplied catalogue and local reporting; those locations must not be conflated.",
-    "A visual pass at native size does not establish collection-wide diversity or final device suitability."
-  ],
-  "source_checks": [
-    {
-      "url": "https://odishatourism.gov.in/en/bali-jatra",
-      "supports": "Odisha Department of Tourism describes miniature paper and banana-stem boats, lights and flowers in the regional Boita Bandana tradition. Opened directly."
-    },
-    {
-      "url": "https://magazines.odisha.gov.in/orissareview/2020/Feb_Mar/engpdf/44-48.pdf",
-      "supports": "Odisha Review page47 describes replica boats carrying small oil lamps, betel and flowers. Primary-source indexed text was inspected through two search engines; direct PDF open returned an error."
-    },
-    {
-      "url": "https://www.newindianexpress.com/states/odisha/2015/Nov/26/thousands-of-boitas-set-sail-in-bindusagar-848213.html",
-      "supports": "Contemporaneous 2015 local reporting places the ritual at Bindu Sagar tank, with boats, lamps, betel leaves and early-morning gathering. Opened directly."
-    }
-  ],
-  "rejected_attempts": [
-    {
-      "master_sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59",
-      "width": 1064,
-      "height": 1478,
-      "bytes": 2027533,
-      "verdict": "requires_portrait_recomposition",
-      "included_in_application": false,
-      "reason": "Wrong portrait ratio. Simple center-cropping to 9:20 would cut the wide foreground boat; no artistic integration approval was issued.",
-      "review_record": "review-attempt1.json"
-    }
-  ],
-  "release_gates_pending": [
-    "actual Android display quality",
-    "launcher/home/lock cropping and clock overlays",
-    "collection-wide comparative review"
-  ],
-  "remote_verification_status": "pending integrator individual commit and remote binary verification"
+  "historical_review": "review-before-excellence-directive.json",
+  "engineering_use": "Real study assets may be used only by explicitly configured development builds. They do not count toward artistic completion.",
+  "next_action": "Independent comparison with physical paper craftsmanship and a stronger original composition; regenerate or revise as needed, inspect processed assets, then commit each corrected artwork individually."
 }

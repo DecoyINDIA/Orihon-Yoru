@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scene_id": "001",
   "title": "Batasia Steam Loop",
-  "status": "approved",
+  "status": "provisional",
   "date": "2026-12-03",
   "focal_point": [
     0.55,
@@ -42,5 +42,10 @@
     "mode": "RGB",
     "bytes": 55312,
     "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+  },
+  "artistic_reassessment": {
+    "owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "historical_approval_preserved": true,
+    "release_approval": false
   }
 }

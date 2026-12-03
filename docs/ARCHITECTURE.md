@@ -60,7 +60,7 @@ All mutations run away from Android's main thread under the repository mutex.
 The critical application section is non-cancellable so coroutine cancellation
 after an OS change cannot skip its history write. Static application follows:
 
-1. Check platform support/policy, verify and decode the approved image, and
+1. Check platform support/policy, verify and decode the packaged image, and
    confirm the civil date has not changed.
 2. Atomically write `yoru-pending-apply.json`, including the proposed state and a
    unique transaction UUID.
@@ -141,9 +141,20 @@ the system or their respective applications.
 ## Assets, inheritance and verification
 
 The production catalogue preserves 61 categories and 366 identities. Build-time
-validation checks each approved master, wallpaper, thumbnail and independent
-review against actual bytes. Runtime paths are non-null only for approved
-packaged images. Masters are not shipped. No fallback source artwork is used.
+validation checks each master, wallpaper, thumbnail and pixel-review record
+against actual bytes. Approved art requires an independent pixel review.
+Approval and technical integrity are separate:
+provisional studies retain their inspected-byte evidence while explicitly
+withholding collection approval.
+
+The default Python packaging mode includes approved art only. The debug Gradle
+task explicitly opts in to provisional studies for engineering checks and writes
+its own variant asset directory. Its generated catalogue identifies the
+development mode and each included image's status. Release uses a separate
+directory and requires all 366 identities to have current approval; even calling
+the packager directly with the release output path enforces that gate. Runtime
+image paths are non-null only for that variant's verified packaged images.
+Masters are not shipped. No fallback source artwork is used.
 
 Reusable principles came from read-only Orihon commit
 `d49bd0d978f559fd26abb6ab06570c283563e08f`: stable shuffle, visible-only rendering,

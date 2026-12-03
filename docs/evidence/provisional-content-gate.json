@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "purpose": "Separate verified development studies from artistic approval and release packaging.",
+  "owner_directive_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "source_sha256": {
+    "tools/production/validate_production.py": "ae8635c9fedbaccb6c5dddeb05bf37383fc54cf21feb92bb0df7583d46d85951",
+    "tools/production/prepare_app_assets.py": "f8fdab07714733dc9116a6606789ea00b40dd7eda9cfc41628760e4953089597",
+    "tools/production/test_production.py": "41a8e2133dae92a4f67bb3e6532f98e65acd751e913f8c10182412b014f6b668",
+    "app/build.gradle.kts": "127345985618d8c7e498a6c5aaa95d5d2972c0c5dddefd125d566f4771aed0c5"
+  },
+  "current_real_collection": {
+    "catalogue_scenes": 366,
+    "categories": 61,
+    "approved_count": 0,
+    "provisional_count": 3,
+    "provisional_scene_ids": [
+      "001",
+      "013",
+      "037"
+    ]
+  },
+  "policy": {
+    "approved": "Requires current independent pixel review, explicit collection approval and exact reviewed asset bytes.",
+    "provisional": "Requires current actual pixel inspection, explicit collection approval=false and exact reviewed asset bytes. Does not imply independent current approval or artistic completion.",
+    "default_packaging": "Includes approved records only; real repository currently yields no packaged images.",
+    "study_packaging": "Only explicit --include-provisional into the fixed debug asset directory can include real studies.",
+    "release_packaging": "The release output directory always requires all 366 approved assets, even if --release is omitted, and refuses --include-provisional."
+  },
+  "validation": {
+    "python_test_command": "python3 -m unittest discover -s tools/production -p 'test_*.py' -v",
+    "tests": 31,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "test_report": "provisional-content-gate/production-tests.txt",
+    "actual_data_report": "provisional-content-gate/actual-packaging.json",
+    "default_packaged_images": 0,
+    "explicit_debug_packaged_images": 3,
+    "actual_release_attempt": "Blocked as required; no release artifact claimed.",
+    "copy_integrity": "All six packaged wallpaper/thumbnail WebPs match the inspected source SHA-256 values; no master is packaged.",
+    "fixture_limit": "The positive 366-approved case uses tiny synthetic pixels only in a temporary unit-test fixture. Those files are never product artwork, real approvals or committed collection assets."
+  },
+  "regression_coverage": [
+    "Provisional assets verify bytes but count as zero approved.",
+    "Approval and current pixel-review requirements cannot be supplied as truthy strings.",
+    "Default packaging excludes studies and removes earlier opted-in study files.",
+    "Release directory enforces approval and rejects study opt-in.",
+    "366 total assets with even one provisional image fail release.",
+    "A complete synthetic approved test fixture can pass the release gate.",
+    "Missing files, altered bytes, wrong dimensions, duplicate images and review identity/hash mismatches fail.",
+    "Python optimization does not disable integrity checks.",
+    "Metadata revision after validation, review revocation after validation and review change during copying fail before replacing a prior output.",
+    "Arbitrary output directories cannot be removed by the packager.",
+    "Catalogue changes after validation or during copying fail before publishing a mixed catalogue/artwork snapshot."
+  ],
+  "independent_review": {
+    "reviewer": "/root/engineering_audit",
+    "initial_variant_isolation_review": "No direct debug-study leakage found in separate source paths, strict release output and opt-in restriction.",
+    "resolved_finding": "Packaging previously re-read metadata after validation without binding its bytes to the validated snapshot. It now hashes the exact parsed metadata/review bytes, rejects changed snapshots before copying, validates copied asset hashes against that snapshot and rechecks metadata/reviews before publishing. The same validation snapshot now binds catalogue bytes, with pre-copy and pre-publish checks.",
+    "updated_source_and_gradle_integration_review": "Engineering independently reviewed catalogue/metadata/review snapshots and verified the reported concurrent-update cases are closed. Actual Gradle evidence is in provisional-gate-android.json."
+  },
+  "android_integration": {
+    "debug_assets": "app/build/generated/yoruAssets/debug",
+    "release_assets": "app/build/generated/yoruAssets/release",
+    "main_assets": "No generated Yoru asset parent registered in main source set.",
+    "debug_dependency": "preDebugBuild -> prepareDebugArt, with explicit --include-provisional.",
+    "release_dependency": "preReleaseBuild -> prepareReleaseArt -> verifyReleaseContent.",
+    "actual_gradle_task_graph_and_compilation": "Verified separately by engineering: only001/013/037 study assets merged into debug with0 approved; separate release source path and verifyReleaseContent dependency; actual prepareReleaseArt refused and created no release assets. See provisional-gate-android.json."
+  },
+  "release_ready": false,
+  "limitations": [
+    "Hash and schema validation do not determine artistic excellence.",
+    "Current studies remain provisional under the owner directive; these results approve neither art nor publication.",
+    "No corrected device screenshot, ordinary-worker device run or new performance benchmark is claimed by this content-gate evidence."
+  ],
+  "evidence_sha256": {
+    "actual-packaging.json": "870882cb1849817933ded9ac7817d4a914333ceb76399751a236773f970f79fb",
+    "development-validation.json": "9e1fa4c517a81125c9e23fae926ad04ad53812cb50420565f5688cd3de57367b",
+    "production-tests.txt": "369b07356f45757f29e00b08f6ea367462288e16cd43a562be0027fe8de11299",
+    "release-validation.json": "13f044c4f3d52f0361b09eacbd854ad6b37e4b6d69706a11b1ec5335db9661b9"
+  },
+  "instrumentation_wording": {
+    "source": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+    "previous_verified_source_sha256": "ea3c6f2910f3a4676b084d4b677db79d877bf0ed8286ff9290860951e0d87385",
+    "current_source_sha256": "04619127a33b3f3e480c95dbdfbfe8ca7ffa38bbb3d2fba88e795b535ea57a25",
+    "change": "Replace two stale approved-art phrases in one comment and one assertion failure message with available artwork; no test logic or pixel data changes.",
+    "validation": "The previous exact source compiled successfully. The wording-only revision will be compiled by the next CI run; no new device result is claimed."
+  }
+}

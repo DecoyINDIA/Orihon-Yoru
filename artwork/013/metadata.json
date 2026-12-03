@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scene_id": "013",
   "title": "False Point Delta Beacon",
-  "status": "approved",
+  "status": "provisional",
   "date": "2026-12-03",
   "focal_point": [
     0.64,
@@ -41,5 +41,10 @@
     "mode": "RGB",
     "bytes": 39826,
     "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+  },
+  "artistic_reassessment": {
+    "owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "historical_approval_preserved": true,
+    "release_approval": false
   }
 }

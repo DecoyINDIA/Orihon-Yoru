@@ -62,7 +62,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 /**
- * Exercises the installed app and its packaged, approved artwork. No scene/image fixtures.
+ * Exercises the installed app and its packaged, available artwork. No scene/image fixtures.
  *
  * The CI device must start in system light mode (`adb shell cmd uimode night no`).
  * Screenshots are real display captures in target external files/screenshots, accompanied
@@ -346,7 +346,7 @@ class YoruDeviceSmokeTest {
         awaitTag("nav_tonight")
         compose.onNodeWithTag("nav_tonight").performClick()
         compose.waitUntil(TIMEOUT) { repository.state.value.welcomed }
-        assertTrue("Device smoke tests require at least one actual approved artwork",
+        assertTrue("Device smoke tests require at least one actual available artwork",
             repository.state.value.scenes.any { it.available && !it.leapDayOnly })
     }
 

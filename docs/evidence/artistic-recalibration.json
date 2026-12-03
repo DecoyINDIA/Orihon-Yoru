@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "directive_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "reviewer": "/root/catalogue_art; independent visual reviewer",
+  "status": "calibration_reopened",
+  "approved_by_this_review": [],
+  "numeric_scores": null,
+  "owner_approval_claimed": false,
+  "decision": "Existing001/013/037 approvals are provisional;061 needs a concept review as well as framing correction. No scaling before stronger calibration.",
+  "artwork": [
+    {
+      "scene_id": "001",
+      "path": "artwork/001/master.png",
+      "sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+      "actual_pixels_inspected": true,
+      "verdict": "Rework before final artistic approval; strongest current scene narrative, but excessive even detail and toy-diorama staging limit atmosphere."
+    },
+    {
+      "scene_id": "013",
+      "path": "artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "actual_pixels_inspected": true,
+      "verdict": "Recompose before final artistic approval; current specimen-style tower and symmetric foliage lack narrative tension."
+    },
+    {
+      "scene_id": "037",
+      "path": "artwork/037/master.png",
+      "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793",
+      "actual_pixels_inspected": true,
+      "verdict": "Recompose before final artistic approval; attractive craft but procession reads as separately displayed ornaments."
+    },
+    {
+      "scene_id": "061",
+      "research_file": "generated_images/exec-4b15eafc-2455-4e0c-b006-3401743e779c.png",
+      "sha256": "bbe9014c0ade54bf407c2171ca67d053c024c0ebe51366a4e164edc30b358151",
+      "actual_pixels_inspected": true,
+      "committed_asset": false,
+      "verdict": "No approval. Framing correction alone is insufficient; cultural construction is sound but the composition remains an illustrative ornament inventory."
+    }
+  ],
+  "benchmarks": [
+    {
+      "source_repository": "DecoyINDIA/orihon",
+      "source_commit": "d49bd0d978f559fd26abb6ab06570c283563e08f",
+      "path": "assets/wallpapers/originals/dark/001-red-crowned-crane.png",
+      "sha256": "0433173e39dbab287341a3cc5ae2fcb92bba59a54409957c8e73d19fbd3f34a8",
+      "source_matches_inspected_copy": true,
+      "actual_pixels_inspected": true,
+      "url": "https://github.com/DecoyINDIA/orihon/blob/d49bd0d978f559fd26abb6ab06570c283563e08f/assets/wallpapers/originals/dark/001-red-crowned-crane.png"
+    },
+    {
+      "source_repository": "DecoyINDIA/orihon",
+      "source_commit": "d49bd0d978f559fd26abb6ab06570c283563e08f",
+      "path": "assets/wallpapers/originals/dark/035-blue-morpho.png",
+      "sha256": "dc83a7143c71e8f926cb89c6e0e486d5bb9d2204048ff04b632e140f6bb92ef8",
+      "source_matches_inspected_copy": true,
+      "actual_pixels_inspected": true,
+      "url": "https://github.com/DecoyINDIA/orihon/blob/d49bd0d978f559fd26abb6ab06570c283563e08f/assets/wallpapers/originals/dark/035-blue-morpho.png"
+    },
+    {
+      "source_repository": "DecoyINDIA/orihon",
+      "source_commit": "d49bd0d978f559fd26abb6ab06570c283563e08f",
+      "path": "assets/wallpapers/originals/dark/044-humpback-whale.png",
+      "sha256": "7d3525b28c00420e7a3ce551ea6dcc3995d5e37c314b4360f2d7960becfb2681",
+      "source_matches_inspected_copy": true,
+      "actual_pixels_inspected": true,
+      "url": "https://github.com/DecoyINDIA/orihon/blob/d49bd0d978f559fd26abb6ab06570c283563e08f/assets/wallpapers/originals/dark/044-humpback-whale.png"
+    },
+    {
+      "source_repository": "DecoyINDIA/orihon",
+      "source_commit": "d49bd0d978f559fd26abb6ab06570c283563e08f",
+      "path": "assets/wallpapers/originals/dark/046-king-protea.png",
+      "sha256": "917d6d76924668032c21168fb0dafeca3d9c1cbeac182dd5c5b1f434d55f7d5e",
+      "source_matches_inspected_copy": true,
+      "actual_pixels_inspected": true,
+      "url": "https://github.com/DecoyINDIA/orihon/blob/d49bd0d978f559fd26abb6ab06570c283563e08f/assets/wallpapers/originals/dark/046-king-protea.png"
+    },
+    {
+      "research_file": "research/primary-paper-art/callesen-ocean-of-only-paper-2023.png",
+      "sha256": "8a4515aa13b4ac920c5a358e668b1b3441c6a85ca7fc74c635b09aa2029501c9",
+      "actual_pixels_inspected": true,
+      "committed_asset": false
+    },
+    {
+      "research_file": "research/primary-paper-art/callesen-paper-boat-2023.jpg",
+      "sha256": "d84f2f4207875770627b1cfe4bb803edc4cc4a1449dca5e3eb9f907fe253ac2e",
+      "actual_pixels_inspected": true,
+      "committed_asset": false
+    },
+    {
+      "research_file": "research/primary-paper-art/shlian-omoplata387-2026.jpg",
+      "sha256": "e8dd72c5cc9751d21a34b173ca7f5eb2f52bf6354f0ef18c6a8f7fc68d615150",
+      "actual_pixels_inspected": true,
+      "committed_asset": false
+    }
+  ],
+  "primary_art_sources": [
+    {
+      "artist": "Peter Callesen",
+      "work": "Paper Boat (2023); Ocean of Only Paper (2023)",
+      "page": "https://www.petercallesen.com/works/a4-papercuts",
+      "image_pixels_inspected": true,
+      "notes": "Source gallery identifies paper weights and glue. Actual downloaded image pixels were inspected separately."
+    },
+    {
+      "artist": "Matt Shlian",
+      "work": "Omoplata387 in Black Paper (2026)",
+      "page": "https://www.mattshlian.com/2026",
+      "image_pixels_inspected": true,
+      "notes": "Actual downloaded black folded-paper relief photo inspected."
+    },
+    {
+      "artist": "Hari & Deepti",
+      "work": "Tapestry-Of-Life; A Painted Sky And Stars Pierced (2025)",
+      "pages": [
+        "https://www.gallerynucleus.com/detail?id=43190",
+        "https://www.gallerynucleus.com/detail?id=43193"
+      ],
+      "image_pixels_inspected": false,
+      "notes": "Representing-gallery medium/process descriptions read. Linked image download returned403; no visual conclusions are attributed to unseen images."
+    }
+  ],
+  "third_party_assets": "Research inspection only. Do not incorporate artist photographs into application, marketing, or repository artwork; no reproduction license inferred.",
+  "next_action": "Recompose013 using an asymmetric tidal passage and mid-distance origami beacon, then inspect actual master, processed assets and crops; commit and remotely verify a successful single revision before proceeding.",
+  "composition_013_comparison": [
+    {
+      "concept": "Asymmetric tidal passage",
+      "decision": "preferred",
+      "strength": "A spatial encounter with a wayfinding light, readable folded tower and recognizable mangrove location.",
+      "risk": "Generic dark foreground frame or tower too small to show construction."
+    },
+    {
+      "concept": "Close lantern volume",
+      "decision": "backup experiment",
+      "strength": "Monumental folded mass and intimate directional light.",
+      "risk": "Product-render staging, loss of striped tower/location, or inconsistent elevated/low viewpoint."
+    },
+    {
+      "concept": "High oblique broad delta",
+      "decision": "deferred",
+      "strength": "Scale, silence and materially expressive landforms.",
+      "risk": "Small focal beacon loses meaningful origami detail and becomes a generic point of light."
+    }
+  ]
+}

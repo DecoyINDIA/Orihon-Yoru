@@ -2,7 +2,7 @@
 
 Run commands from the repository root. The checked-in Gradle wrapper and build
 files define the toolchain; no Orihon checkout, source signing key, backend or
-image-generation account is needed to build already approved content.
+image-generation account is needed to build the checked-in content.
 
 ## Toolchain
 
@@ -38,7 +38,7 @@ Review and accept the SDK licences through `sdkmanager`. On Windows use the
 equivalent environment settings, virtual-environment activation, `sdkmanager.bat`
 and `gradlew.bat`. Android Studio should use the same JDK and SDK. Network access
 is needed for the initial SDK, Gradle, Maven and Python dependency downloads;
-the application itself packages its approved artwork for offline use.
+the application itself packages its selected variant's artwork for offline use.
 
 ## Validate and build development artifacts
 
@@ -50,12 +50,21 @@ python3 -m unittest discover -s tools/production -p 'test_*.py' -v
   --console=plain
 ```
 
-`preBuild` invokes `tools/production/prepare_app_assets.py`. It validates approved
-images and their review hashes, then creates `app/build/generated/yoruAssets`.
-Do not edit that generated directory. Only approved WebP wallpapers, thumbnails
-and runtime catalogue metadata are packaged; production masters remain outside
-the application. Development builds permit an unfinished collection and expose
-only installed approved images. They do not substitute placeholders for artwork.
+`preDebugBuild` runs `prepareDebugArt`, which explicitly passes
+`--include-provisional` to `tools/production/prepare_app_assets.py`. The script
+verifies the inspected image bytes and writes
+`app/build/generated/yoruAssets/debug`. This debug configuration includes
+provisional calibration studies for engineering checks; it does not approve
+their artistic quality. The generated catalogue records separate approved and
+provisional counts and a `development_studies` content mode.
+
+The Python packager excludes provisional studies unless that flag is supplied.
+Release assets use a separate `app/build/generated/yoruAssets/release`
+directory, which always requires all 366 artworks to be approved. A release
+build cannot inherit the debug asset directory. Do not edit either generated
+directory. Only processed WebPs, thumbnails and catalogue metadata are shipped;
+masters remain outside the application. Missing artwork has no runtime image
+path and is not replaced with a placeholder.
 
 | Output | Location |
 | --- | --- |
@@ -94,6 +103,9 @@ metadata under the target debug application's directory shown above, not the
 instrumentation APK's directory. Compiling the suite does not mean it ran. The
 initial local software emulator failed to finish booting; its attempted run
 supplies no UI, wallpaper or performance approval.
+The later hosted baseline run and its test-selector failure are documented in
+[ci-639f42a.json](evidence/ci-639f42a.json). Use fresh device results for revised
+test, UI, manifest or asset-gate sources.
 
 ## Production gate and signing
 
@@ -133,6 +145,14 @@ debug snapshot: 70 passing tests, 12,785 simulated civil dates, zero lint errors
 contained scene 001 only; later artwork commits require new builds. Raw JUnit,
 lint and build records accompany the report. Independent packaging checks are
 in [debug-artifact-review.json](../release/evidence/debug-artifact-review.json).
+
+[responsive-android-build.json](evidence/responsive-android-build.json) records a
+later frozen local snapshot with three packaged development studies, responsive
+UI changes and revised instrumentation. It preserves 28 rerun application tests,
+42 unchanged core test results, zero lint errors and the exact new binary
+hashes. Those binaries predate the explicit provisional-content gate and later
+UI clipping assertions; they are historical engineering evidence, not artistic
+or release approval.
 
 Rebuild from an exact commit with the pinned toolchain and preserve its new
 reports and hashes. Byte-for-byte reproducibility across different machines has

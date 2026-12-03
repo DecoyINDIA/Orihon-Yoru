@@ -1,0 +1,25 @@
+import groovy.json.JsonOutput
+
+gradle.projectsEvaluated {
+    def application = gradle.rootProject.project(':app')
+    application.tasks.register('auditYoruVariantAssets') {
+        doLast {
+            def android = application.extensions.getByName('android')
+            def directories = ['main', 'debug', 'release'].collectEntries { name ->
+                [(name): android.sourceSets.getByName(name).assets.directories.collect { it.toString() }.sort()]
+            }
+            def ancestors = [] as Set
+            def walk
+            walk = { task ->
+                task.taskDependencies.getDependencies(task).each { dependency ->
+                    if (ancestors.add(dependency.path)) walk(dependency)
+                }
+            }
+            walk(application.tasks.getByName('mergeReleaseAssets'))
+            println 'YORU_VARIANT_ASSETS=' + JsonOutput.toJson([
+                source_sets: directories,
+                merge_release_assets_dependencies: ancestors.toList().sort()
+            ])
+        }
+    }
+}

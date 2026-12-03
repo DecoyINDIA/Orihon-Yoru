@@ -3,24 +3,23 @@
   "scene_id": "001",
   "scene_title": "Batasia Steam Loop",
   "reviewed_at": "2026-12-03",
-  "verdict": "approve",
-  "approval_scope": "Artistic quality and processed-file integrity at the native dimensions listed here; this is not device QA or release approval.",
-  "approved_for_collection_integration": true,
+  "verdict": "provisional",
+  "approved_for_collection_integration": false,
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "status_reason": "Owner requires artistic recalibration beyond origami compliance; historical integration approval is reopened.",
+  "owner_feedback": {
+    "reported_score": "5/10 for scenes013 and037",
+    "scope": "Owner-reported critique; not an independent model score",
+    "target": "10/10 is an aspiration, not a claimed achieved score or owner approval"
+  },
   "reviewers": [
     {
-      "id": "catalogue_art",
-      "role": "independent artistic and processed-asset reviewer",
-      "independent_of_generation": true,
-      "actual_pixels_inspected": true,
-      "inspected_files": [
-        "master.png",
-        "wallpaper.webp",
-        "thumbnail.webp"
-      ]
+      "id": "root",
+      "role": "Integrator reopening approval under owner directive",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true
     }
   ],
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
   "assets": {
     "master.png": {
       "width": 841,
@@ -44,123 +43,11 @@
       "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
     }
   },
-  "revision_resolution": {
-    "finding_id": "ART001-ORIGAMI-FIRST",
-    "resolved": true,
-    "evidence": "The locomotive is now visibly constructed from folded paper: a faceted folded boiler/saddle enclosure, angular creased cab, pleated paper-disc wheels and folded coach walls. The two-driver-per-side compact silhouette remains. Folded scenery complements rather than substitutes for the focal subject."
-  },
-  "artistic_findings": [
-    "The focal locomotive, coaches and steam now visibly carry the origami language at native and thumbnail scale.",
-    "The compact steam train, curved hillside rails, memorial and layered Himalayan setting preserve the scene identity without photographic literalism.",
-    "Paper thickness, polygonal boiler construction, pleated wheels, creased roofs and folded foliage form a consistent material system.",
-    "Warm lamp and cabin light remain restrained; the upper sky provides a quiet dark field.",
-    "The diagonal railway and varying landscape layers provide a readable composition without duplicating Orihon isolated-subject staging."
+  "findings": [
+    "The folded train and terrain pass the material gate, but overall artistic distinction must be reassessed against the elevated standalone-artwork standard.",
+    "Night atmosphere and the visually staged scenic arrangement need independent comparative challenge; the previous integration approval is not a final artistic approval."
   ],
-  "processed_inspection": {
-    "wallpaper_native_pixels_inspected": true,
-    "thumbnail_actual_pixels_inspected": true,
-    "visible_compression_defects_found": false,
-    "observations": "The exact Q96 wallpaper WebP preserves fold boundaries, quiet sky and subtle material texture without conspicuous ringing or stepped bands in this inspection. The actual Q92 360px thumbnail clearly retains folded locomotive/wheels and paper steam. The origami-first identity survives reduction.",
-    "wallpaper_dimensions_unchanged": true,
-    "upscaling_applied": false,
-    "wallpaper_encoding": {
-      "format": "WebP",
-      "quality": 96,
-      "method": 6
-    },
-    "thumbnail_encoding": {
-      "format": "WebP",
-      "quality": 92,
-      "method": 6,
-      "resampling": "Pillow LANCZOS thumbnail, preserving aspect ratio with integer-pixel rounding"
-    },
-    "mean_absolute_rgb_error_8bit": [
-      1.1522881469093962,
-      0.9254974025065653,
-      1.4697368170054748
-    ],
-    "psnr_db": 42.960351522616584,
-    "metric_interpretation": "These are calculated compression comparisons, not artistic quality scores or proof of imperceptibility on every display."
-  },
-  "limitations": [
-    "Master and wallpaper are natively 841 by 1870 pixels. They are below 1080-pixel width and must not be marketed as native full-HD, 1440p or 4K artwork.",
-    "No physical Android display, OLED banding, launcher crop, widget/clock overlay or outdoor-brightness verification has been performed. Real-device image quality remains a release gate.",
-    "The nocturnal atmosphere, simplified tea terraces and building placement are artistic interpretations of the Batasia railway setting, not a documentary reconstruction.",
-    "No scheduled overnight service or exact current rolling-stock configuration is claimed.",
-    "A single completed scene does not establish collection-wide diversity; later artworks need comparative review."
-  ],
-  "release_gates_pending": [
-    "native image quality on representative Android displays",
-    "real launcher and lock-screen crops",
-    "collection-wide comparative review"
-  ],
-  "rejected_attempts": [
-    {
-      "sha256": "247c4a12bc320792d3d768715e9bf409ceeacd947e41b9d6014f26719f2ce596",
-      "width": 841,
-      "height": 1870,
-      "verdict": "revise",
-      "reason": "Foreground locomotive had three visible coupled drivers per side and a generic long exposed boiler, weakening the DHR B-class identity.",
-      "included_in_application": false
-    },
-    {
-      "sha256": "aceccec47c3d1822771d6d2f07dd96938bd18530857a55d6fa03dc295680c5bd",
-      "width": 841,
-      "height": 1870,
-      "wallpaper_sha256": "7f31b73e8115cfefda529b5c106105a9711b3835e8b72795dddd2bab9e490426",
-      "thumbnail_sha256": "b82c3a17800336be0353bc88493a6214b476e654921c2ba3051f5e3dc520e841",
-      "verdict": "approval_withdrawn_after_origami_first_review",
-      "reason": "Although compact locomotive identity was improved, the earlier focal train remained a realistic miniature with surface texture. The owner rejected its advertisement aesthetic and independent reinspection agreed that it failed the focal-subject origami gate.",
-      "previous_review": "review-before-origami-first.json",
-      "included_in_application": false
-    }
-  ],
-  "source_checks": [
-    {
-      "url": "https://whc.unesco.org/en/list/944/",
-      "supports": "DHR identity, Himalayan foothills location in West Bengal and 610mm narrow gauge"
-    },
-    {
-      "url": "https://rb.indianrailways.gov.in/public/cms/viewContents?documentMasterId=12189",
-      "supports": "Batasia location between Ghum and Darjeeling; B-class steam and short coach formation"
-    },
-    {
-      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=102919",
-      "supports": "National Rail Museum restoration of DHR B-777; 0-4-0 saddle and well tank locomotive"
-    },
-    {
-      "url": "https://artsandculture.google.com/story/everyone-s-cup-of-tea-darjeeling-s-most-beloved-locomotive-national-rail-museum/TgXRGx6GezocLg?hl=en",
-      "supports": "National Rail Museum account of the B-777 wheel arrangement and saddle water tank"
-    },
-    {
-      "url": "https://darjeeling.gov.in/tourist-place/batasia-loop-gorkha-war-memorial/",
-      "supports": "Central Gorkha War Memorial and Kanchenjunga panorama"
-    }
-  ],
-  "remote_verification_status": "pending integrator replacement commit and remote asset verification",
-  "review_revision": 2,
-  "supersedes": "review-before-origami-first.json",
-  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
-  "origami_first_gates": [
-    {
-      "gate": "Origami is immediately recognizable in the focal subject",
-      "verdict": "pass",
-      "evidence": "At native and 360px thumbnail sizes, locomotive boiler, wheels, cab and coaches visibly read as paper sculptures rather than realistic metal machinery."
-    },
-    {
-      "gate": "Folds are structurally meaningful rather than decorative",
-      "verdict": "pass",
-      "evidence": "Fold planes construct the boiler cross-section, cabin corners, coach sides, pleated wheel discs and folded paper steam. Visible edge thickness and purposeful joints reinforce the material."
-    },
-    {
-      "gate": "Intentional paper artwork rather than advertisement or realistic render",
-      "verdict": "pass",
-      "evidence": "The simplified train and origami trees, leaves, memorial and mountain layers share one coherent sculptural language; restrained illumination reveals the folds rather than overwhelming them."
-    },
-    {
-      "gate": "Quiet clock area and dark wallpaper usability",
-      "verdict": "pass",
-      "evidence": "The upper quarter is unbroken dark indigo, with mountain edges and steam below it. No text, bright clock-area lights, watermark or device mockup is visible."
-    }
-  ]
+  "historical_review": "review-before-excellence-directive.json",
+  "engineering_use": "Real study assets may be used only by explicitly configured development builds. They do not count toward artistic completion.",
+  "next_action": "Independent comparison with physical paper craftsmanship and a stronger original composition; regenerate or revise as needed, inspect processed assets, then commit each corrected artwork individually."
 }
