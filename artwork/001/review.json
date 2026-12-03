@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "scene_title": "Batasia Steam Loop",
+  "reviewed_at": "2026-12-03",
+  "verdict": "approve",
+  "approval_scope": "Artistic quality and processed-file integrity at the native dimensions listed here; this is not device QA or release approval.",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "catalogue_art",
+      "role": "independent artistic and processed-asset reviewer",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ]
+    }
+  ],
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2064705,
+      "sha256": "aceccec47c3d1822771d6d2f07dd96938bd18530857a55d6fa03dc295680c5bd"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 296906,
+      "sha256": "7f31b73e8115cfefda529b5c106105a9711b3835e8b72795dddd2bab9e490426"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 54594,
+      "sha256": "b82c3a17800336be0353bc88493a6214b476e654921c2ba3051f5e3dc520e841"
+    }
+  },
+  "revision_resolution": {
+    "finding_id": "ART001-LOCO",
+    "resolved": true,
+    "evidence": "The revised locomotive has two visible coupled driving wheels on the near side, a short compact body and a saddle-tank-like upper enclosure. The dominant silhouette is credible as a stylized paper DHR B-class interpretation; it is not presented as an engineering drawing."
+  },
+  "artistic_findings": [
+    "The upper quarter remains an uncluttered low-contrast indigo sky; the mountain ridge and steam are below it.",
+    "Curving rails, compact locomotive, understated memorial and Himalayan layers retain the named scene identity while allowing poetic topographic simplification.",
+    "Rag-paper terrain edges, layered mountain planes, folded leaves and translucent steam establish differentiated material behaviour.",
+    "The locomotive lamp, cabin and distant building windows create motivated local warm pools against restrained cool surroundings.",
+    "The foreground route guides attention to the train without sacrificing the quiet clock area."
+  ],
+  "processed_inspection": {
+    "wallpaper_native_pixels_inspected": true,
+    "thumbnail_actual_pixels_inspected": true,
+    "visible_compression_defects_found": false,
+    "observations": "The exact WebP preserves scene layout, paper edges, shadow detail and gentle sky transitions without conspicuous ringing or stepped bands in this inspection. The 360px thumbnail keeps the train, loop and memorial readable; fine paper fibres naturally become less visible at that scale.",
+    "wallpaper_dimensions_unchanged": true,
+    "upscaling_applied": false,
+    "wallpaper_encoding": {
+      "format": "WebP",
+      "quality": 96,
+      "method": 6
+    },
+    "thumbnail_encoding": {
+      "format": "WebP",
+      "quality": 92,
+      "method": 6,
+      "resampling": "Pillow LANCZOS thumbnail, preserving aspect ratio with integer-pixel rounding"
+    },
+    "mean_absolute_rgb_error_8bit": [
+      1.117902039207208,
+      0.8586645640852817,
+      1.38323615253041
+    ],
+    "psnr_db": 43.32177224148671,
+    "metric_interpretation": "These are calculated compression comparisons, not artistic quality scores or proof of imperceptibility on every display."
+  },
+  "limitations": [
+    "Master and wallpaper are natively 841 by 1870 pixels. They are below 1080-pixel width and must not be marketed as native full-HD, 1440p or 4K artwork.",
+    "No physical Android display, OLED banding, launcher crop, widget/clock overlay or outdoor-brightness verification has been performed. Real-device image quality remains a release gate.",
+    "The nocturnal atmosphere, simplified tea terraces and building placement are artistic interpretations of the Batasia railway setting, not a documentary reconstruction.",
+    "No scheduled overnight service or exact current rolling-stock configuration is claimed.",
+    "A single completed scene does not establish collection-wide diversity; later artworks need comparative review."
+  ],
+  "release_gates_pending": [
+    "native image quality on representative Android displays",
+    "real launcher and lock-screen crops",
+    "collection-wide comparative review"
+  ],
+  "rejected_attempts": [
+    {
+      "sha256": "247c4a12bc320792d3d768715e9bf409ceeacd947e41b9d6014f26719f2ce596",
+      "width": 841,
+      "height": 1870,
+      "verdict": "revise",
+      "reason": "Foreground locomotive had three visible coupled drivers per side and a generic long exposed boiler, weakening the DHR B-class identity.",
+      "included_in_application": false
+    }
+  ],
+  "source_checks": [
+    {
+      "url": "https://whc.unesco.org/en/list/944/",
+      "supports": "DHR identity, Himalayan foothills location in West Bengal and 610mm narrow gauge"
+    },
+    {
+      "url": "https://rb.indianrailways.gov.in/public/cms/viewContents?documentMasterId=12189",
+      "supports": "Batasia location between Ghum and Darjeeling; B-class steam and short coach formation"
+    },
+    {
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=102919",
+      "supports": "National Rail Museum restoration of DHR B-777; 0-4-0 saddle and well tank locomotive"
+    },
+    {
+      "url": "https://artsandculture.google.com/story/everyone-s-cup-of-tea-darjeeling-s-most-beloved-locomotive-national-rail-museum/TgXRGx6GezocLg?hl=en",
+      "supports": "National Rail Museum account of the B-777 wheel arrangement and saddle water tank"
+    },
+    {
+      "url": "https://darjeeling.gov.in/tourist-place/batasia-loop-gorkha-war-memorial/",
+      "supports": "Central Gorkha War Memorial and Kanchenjunga panorama"
+    }
+  ],
+  "remote_verification_status": "pending integrator commit and remote asset verification"
+}

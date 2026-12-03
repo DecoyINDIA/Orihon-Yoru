@@ -12,8 +12,17 @@
     "leap_scenes": 1,
     "artworks": 366
   },
-  "approved_artworks": [],
-  "rejected_artworks": [],
+  "approved_artworks": [
+    "001"
+  ],
+  "rejected_artworks": [
+    {
+      "scene_id": "001",
+      "attempt": 1,
+      "reason": "Foreground locomotive had three visible coupled drivers per side and a generic long exposed boiler, weakening the DHR B-class identity.",
+      "sha256": "247c4a12bc320792d3d768715e9bf409ceeacd947e41b9d6014f26719f2ce596"
+    }
+  ],
   "tasks": [
     {
       "id": "T001",
@@ -34,8 +43,8 @@
         "catalogue/source-catalogue.txt",
         "tools/production/import_catalogue.py"
       ],
-      "commit": "self",
-      "remote_verification": "to be confirmed after publication"
+      "commit": "cb04f133a1c3997001b1505d6943b8b0397f4169",
+      "remote_verification": "Fetched catalogue commit and confirmed remote main"
     },
     {
       "id": "T003",
@@ -45,7 +54,12 @@
     {
       "id": "T004",
       "title": "Verify one image through generation, review, packaging and remote Git bytes",
-      "status": "pending"
+      "status": "verified_locally",
+      "evidence": [
+        "artwork/001/review.json",
+        "artwork/001/metadata.json"
+      ],
+      "remote_verification": "pending commit and fetched-binary hash comparison"
     },
     {
       "id": "T005",
