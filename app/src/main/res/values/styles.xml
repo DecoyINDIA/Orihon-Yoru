@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Yoru.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/yoru_background</item>
+        <item name="android:colorBackground">@color/yoru_background</item>
+        <item name="android:colorAccent">@color/yoru_lamplight</item>
+        <item name="android:statusBarColor">@color/yoru_background</item>
+        <item name="android:navigationBarColor">@color/yoru_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Theme.Yoru.Platform" parent="Theme.Yoru.Base" />
+    <style name="Theme.Yoru" parent="Theme.Yoru.Platform" />
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Yoru" parent="Theme.Yoru.Platform">
+        <item name="android:windowSplashScreenBackground">@color/yoru_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_yoru_mark</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/yoru_background</item>
+    </style>
+</resources>

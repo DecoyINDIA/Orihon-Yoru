@@ -93,7 +93,20 @@
     {
       "id": "T006",
       "title": "Dark-only application, wallpaper application and resilient scheduling",
-      "status": "pending"
+      "status": "verified_debug_implementation",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/android-tests.json",
+        "docs/evidence/ui-static-review.json"
+      ],
+      "tests_passed": 70,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "limitations": [
+        "Device execution, screenshots, performance and accessibility execution pending",
+        "Recorded local APK/AAB contain scene001 only; later art integration requires another build",
+        "Production collection and signing gates remain open"
+      ]
     },
     {
       "id": "T007",
@@ -151,7 +164,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Verify scene013 remote binary receipt before selecting the next calibration scene. Commit final verified Android platform and dark UI, then CI; continue one artwork at a time.",
+  "next_action": "Publish CI/instrumentation, run actual hosted Android device checks, and continue calibration scene037 after scene013 remote verification.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,

@@ -1,0 +1,68 @@
+{
+  "scope": "Static authored UI and dark-resource review; actual device testing not claimed",
+  "date": "2026-12-03",
+  "files": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/MainActivity.kt",
+      "sha256": "fa39d379a308997ceb19dffd66d9a5e50eed38305339d1fceee8f96f1764e9af"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt",
+      "sha256": "9432206bb40a0e7f2832a4548eeb825e68ab98e3e60900b6ecc51a6ed3546777"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/Theme.kt",
+      "sha256": "ff20daf3ae366a2a541224b90fd4c544e2930339bd53cdd1340fe2db08f1e7c6"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "sha256": "cbe0f0a4deabd245ef90bbb33d6484a9762beb1458b76654ca9e8e002686d1b6"
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "8fde91886f4c343274a42c76f91fe36338603e40a6e1268e205322fc994621b1"
+    },
+    {
+      "path": "app/src/main/res/values-v27/styles.xml",
+      "sha256": "74b8df11fa795ab751c906713e56a9bd1e793a2140b733dc28d76b93a48181cd"
+    },
+    {
+      "path": "app/src/main/res/values-v29/styles.xml",
+      "sha256": "3e59e8492a96fdfd313b37e29ba317feece2eec9e021d80de655cab3abfd9400"
+    },
+    {
+      "path": "app/src/main/res/values-v31/styles.xml",
+      "sha256": "2e12dcefada208337ed0100700b5b9e1010e70d79bcef378ad2f9f88f1394ae7"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "9085dcf799739a2284cfcd261ae3be29e9b0e9ecdfd8e54266f032ba2cbab901"
+    }
+  ],
+  "resolved_findings": [
+    "Version-specific native window attributes were incorrectly placed in the API26 base style; moved to values-v27/v29 layers inherited by API31 splash.",
+    "Resource reads through LocalContext could be stale across locale/configuration changes; now use Compose LocalResources or stringResource.",
+    "Explicit UI date could remain stale after foreground time/timezone changes with equal StateFlow emissions; STARTED receiver resets midnight timer and refreshes date.",
+    "Artwork changes could retain a prior decoded bitmap under a new scene label; keyed composition resets the image result.",
+    "Wallpaper apply failures were hidden behind the modal and kept controls busy while a snackbar waited; inline polite live-region error now allows retry.",
+    "Fixed collection controls could consume all available height at large font scales or landscape; controls and artworks now share one scrollable lazy grid.",
+    "Disabled favorites retained full visual emphasis; muted disabled color now matches semantic state.",
+    "Modal details and information pages hid the root snackbar for non-apply failures; those errors now open a fixed-dark dialog above the active modal.",
+    "A midnight hidden-leap fallback could be mistaken for the annual daily candidate; apply is daily only when the displayed ID matches the repository current ID. Expired leap detail/apply IDs are also cleared."
+  ],
+  "static_findings": [
+    "One fixed darkColorScheme; no system-theme-dependent or light theme branch.",
+    "Startup/native platform styles, API31 splash, Compose containers and inverse/snackbar surfaces use dark colors.",
+    "System bars explicitly request light icons on dark content; platform-controlled wallpaper picker is explained in copy.",
+    "Main actions, favorites, navigation and target controls provide minimum48dp targets; headings, save/unsave descriptions and target selection roles present.",
+    "Only available artwork is shown; leap-only artwork/detail/apply removed outside Feb29.",
+    "Actual runtime catalogue titles, category labels and image assets are used;366 integration count is debug only.",
+    "Images decode on Dispatchers.IO with a bounded16MiB UI cache and proportional Fit display.",
+    "Current manual scenes use manual apply semantics; automatic daily wording and platform timing limits are exposed.",
+    "Library/scene inspection and apply controls retain instrumentation tags provided to independent test author."
+  ],
+  "limitations": [
+    "Final Gradle compilation/lint is being performed by engineering agent; this record is not a build result.",
+    "Actual screenshots, TalkBack traversal, large-font device behavior, OEM/system picker appearance and startup flashes require emulator/device evidence."
+  ]
+}

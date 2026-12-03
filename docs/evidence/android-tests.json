@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "product": "Orihon Yoru",
+  "scope": "Verified Android debug implementation snapshot; not a production-release approval.",
+  "recorded_at_utc": "2026-12-03T10:52:03.162644+00:00",
+  "source_snapshot_recorded_at_utc": "2026-12-03T10:48:19.100940+00:00",
+  "build_finished_at_utc": "2026-12-03T10:49:39.675132+00:00",
+  "source_inputs_unchanged_at_build_completion": true,
+  "command": "./gradlew :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:bundleDebug :app:compileDebugAndroidTestKotlin --console=plain",
+  "environment_launcher": "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+  "build_result": {
+    "status": "passed",
+    "elapsed_seconds_from_gradle": 101,
+    "tasks_executed": 35,
+    "tasks_up_to_date": 44,
+    "build_transcript": "docs/evidence/android-build.txt",
+    "build_transcript_sha256": "15cd4ba8cba29d3f1c75603254d2ed74ee1d5d4868d36854396c9e333c18a430",
+    "core_test_task": "up-to-date from matching source hashes; XML records original execution timestamps"
+  },
+  "toolchain": {
+    "java": "Temurin21.0.13.1+2",
+    "gradle": "9.6.0",
+    "android_gradle_plugin": "9.4.1",
+    "kotlin": "2.4.21",
+    "compile_sdk": "37.1",
+    "target_sdk": 36,
+    "min_sdk": 26,
+    "build_tools": "36.0.0",
+    "bytecode_target": 17,
+    "robolectric": "4.18.1",
+    "junit": "4.13.2"
+  },
+  "test_summary": {
+    "total": 70,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "core": 42,
+    "app": 28,
+    "simulated_civil_dates": 12785,
+    "timing_scope": "Host JVM/Robolectric duration; not phone startup, rendering, memory, battery or frame performance."
+  },
+  "test_suites": [
+    {
+      "module": "core",
+      "name": "com.orihon.yoru.core.ImagePlacementTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 0.046,
+      "executed_at_utc": "2026-12-03T10:30:20.125Z",
+      "result_file": "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "sha256": "c29b5b5ea63fcc9e329b912bab2f4e641072fdb105cedad17235bc09413dd761",
+      "stderr_empty": true
+    },
+    {
+      "module": "core",
+      "name": "com.orihon.yoru.core.RotationTest",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 0.785,
+      "executed_at_utc": "2026-12-03T10:30:20.185Z",
+      "result_file": "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "sha256": "16898aaaee155aede9d162ff149547dd7be1aa62863cac4dabdd0a1d98893970",
+      "stderr_empty": true
+    },
+    {
+      "module": "core",
+      "name": "com.orihon.yoru.core.ScheduleTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 0.017,
+      "executed_at_utc": "2026-12-03T10:30:20.974Z",
+      "result_file": "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "sha256": "857f3dafb85ef6983a949d152e42325889e1857b300fd3f84dfa1efd051026b9",
+      "stderr_empty": true
+    },
+    {
+      "module": "app",
+      "name": "com.orihon.yoru.data.LeapOwnershipTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 0.02,
+      "executed_at_utc": "2026-12-03T10:48:41.281Z",
+      "result_file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "sha256": "bf19919a23b34aa3daac3337225eb8142bb544ec1e7eddd969e3ac5b1169ff43",
+      "stderr_empty": true
+    },
+    {
+      "module": "app",
+      "name": "com.orihon.yoru.data.RotationStoreTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 5.502,
+      "executed_at_utc": "2026-12-03T10:48:41.563Z",
+      "result_file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "sha256": "ab4ebab10e80c499172e99d1ccc5153da921b1c7b6b351b7866423a0c68c01b8",
+      "stderr_empty": true
+    },
+    {
+      "module": "app",
+      "name": "com.orihon.yoru.data.WallpaperOwnershipTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 0.001,
+      "executed_at_utc": "2026-12-03T10:48:47.068Z",
+      "result_file": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "durable_result_file": "docs/evidence/junit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "sha256": "64692cd0c81e6423a192a1332be8384ec3a0a26d2f844c67ebe5f5b6863f4e36",
+      "stderr_empty": true
+    }
+  ],
+  "lint": {
+    "status": "passed",
+    "errors": 0,
+    "warnings": 22,
+    "source_report": "app/build/reports/lint-results-debug.xml",
+    "durable_report": "docs/evidence/lint-debug.xml",
+    "sha256": "2c6363930cd10eb78ed466f1351d7ec37e302d7e37a442ca9a990146dde25136",
+    "assessed_warnings": [
+      {
+        "id": "OldTargetApi",
+        "count": 1,
+        "assessment": "targetSdk36 is pinned; lint sees SDK37. Raising the target requires behavior/device validation and a separate release decision."
+      },
+      {
+        "id": "GradleDependency",
+        "count": 2,
+        "assessment": "Two Compose BOM declarations are pinned to 2026.11.01; lint reports 2026.12.00. No dependency upgrade or security conclusion is inferred from this notice."
+      },
+      {
+        "id": "NewerVersionAvailable",
+        "count": 1,
+        "assessment": "Coroutines-test is pinned to 1.10.2 with the runtime; lint reports 1.11.0. Test dependency update remains a separate compatibility change."
+      },
+      {
+        "id": "ObsoleteSdkInt",
+        "count": 1,
+        "assessment": "The adaptive-icon v26 qualifier is redundant with minSdk26. It does not change resource selection on supported versions."
+      },
+      {
+        "id": "UnusedResources",
+        "count": 15,
+        "assessment": "Fifteen unused color, string, publisher/font-source or round-icon resources remain. They are cleanup opportunities; release resource shrinking is configured but the release variant is not verified here."
+      },
+      {
+        "id": "MonochromeLauncherIcon",
+        "count": 1,
+        "assessment": "Base v26 icon has no monochrome tag; the v33 variant contains ic_yoru_mono. API33+ selects that variant. Actual launcher rendering remains a device gate."
+      },
+      {
+        "id": "UseKtx",
+        "count": 1,
+        "assessment": "Bitmap.createBitmap style suggestion only; no incorrect allocation or API-level call is indicated."
+      }
+    ]
+  },
+  "independent_review": {
+    "reviewer": "/root/release_review",
+    "method": "Independent source/Android-platform review; findings challenged implementation and produced fixes/regressions. No claim of device execution or artistic review in this report.",
+    "findings_and_fixes": [
+      {
+        "id": "RV01",
+        "finding": "Concurrent manual, worker and live draws could overwrite annual history.",
+        "fix": "One application repository mutex serializes select/apply/persist, with NonCancellable protection once an OS operation begins. Each year retains its own ledger.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt",
+          "com.orihon.yoru.data.RotationStoreTest.correctedYearCanRecoverItsOwnEarlierUsedIds"
+        ],
+        "validation": "Source inspection plus persistence regression; real-device concurrency remains unmeasured."
+      },
+      {
+        "id": "RV02",
+        "finding": "A failed state write after OS success could silently replay an already displayed scene.",
+        "fix": "Atomic pending-apply journal precedes OS mutation; committed main history follows confirmed success. Unconfirmed journals pause automatic rotation and are preserved.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/data/RotationStore.kt",
+          "com.orihon.yoru.data.RotationStoreTest.interruptedApplyDoesNotConsumeHistoryAndRemainsDetectableAfterRestart",
+          "com.orihon.yoru.data.RotationStoreTest.committedApplyWithStaleJournalIsRecoveredWithoutDrawingAgain"
+        ],
+        "validation": "Executed Robolectric AtomicFile tests; no actual device process-kill test."
+      },
+      {
+        "id": "RV03",
+        "finding": "Idempotent same-scene reapplication could falsely match an old committed logical state during crash recovery.",
+        "fix": "Each actual wallpaper transaction receives a unique persisted UUID; reconciliation compares it, while ignoring only OS-derived ownership IDs.",
+        "evidence": [
+          "com.orihon.yoru.data.RotationStoreTest.idempotentReapplyCannotBeMistakenForAnAlreadyCommittedTransaction",
+          "com.orihon.yoru.data.RotationStoreTest.sameSceneReapplyRecoversOnlyAfterItsOwnTransactionWasCommitted"
+        ],
+        "validation": "Both regressions pass."
+      },
+      {
+        "id": "RV04",
+        "finding": "Known OS policy denial before a wallpaper write could incorrectly mark healthy history as corrupt.",
+        "fix": "Wallpaper capability/policy preflight runs before journaling and again before setBitmap. Its typed known-preflight failure clears only a newly created journal; preexisting uncertain state is preserved.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt",
+          "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt"
+        ],
+        "validation": "Independent source review and compile/lint only; real device policy-denial exercise remains pending."
+      },
+      {
+        "id": "RV05",
+        "finding": "A single last-applied scene field could forget a leap artwork still installed on the other wallpaper surface.",
+        "fix": "Independent per-surface leap ownership survives ordinary changes on the other surface; expiry only replaces still-owned leap images.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/data/LeapOwnership.kt",
+          "com.orihon.yoru.data.LeapOwnershipTest"
+        ],
+        "validation": "Ten ownership regressions pass; actual OS expiry timing remains platform-dependent."
+      },
+      {
+        "id": "RV06",
+        "finding": "Android may migrate an inherited home image to independent lock during HOME-only changes.",
+        "fix": "Leap and ordinary ownership recognize only the tracked old-home ID becoming the new independent lock ID. Unrelated external IDs are not adopted.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/data/LeapOwnership.kt",
+          "app/src/main/java/com/orihon/yoru/data/WallpaperOwnership.kt",
+          "com.orihon.yoru.data.WallpaperOwnershipTest",
+          "com.orihon.yoru.data.LeapOwnershipTest"
+        ],
+        "validation": "Migration, shared-lock, independent-lock and external-change regressions pass. Observed framework behavior was researched in Android14 AOSP; OEM behavior still needs device verification.",
+        "primary_reference": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android14-release/services/core/java/com/android/server/wallpaper/WallpaperManagerService.java"
+      },
+      {
+        "id": "RV07",
+        "finding": "An empty ownership map would pass all{} and could falsely claim an external wallpaper.",
+        "fix": "WallpaperActions.stillOwns returns false for empty ownership; automatic replacement checks recorded relevant IDs and pauses after detected external changes.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt"
+        ],
+        "validation": "Independent source review; external-app race cannot be made atomic by WallpaperManager."
+      },
+      {
+        "id": "RV08",
+        "finding": "A transient live-surface/decode failure could leave the wallpaper unchanged until the next day.",
+        "fix": "Visible live renderer retries once after 1 second and once after 5 seconds, then waits for the next midnight or lifecycle refresh. No continuous animation or retry loop.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt"
+        ],
+        "validation": "Source review and compile/lint; actual SurfaceHolder failures not injected on a device."
+      },
+      {
+        "id": "RV09",
+        "finding": "Explicit Today action on a paused live wallpaper could keep the old held scene.",
+        "fix": "Explicit daily application clears the held/manual live selection; the renderer records a draw only after the real surface is posted. Preview frames never consume annual draws.",
+        "evidence": [
+          "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt"
+        ],
+        "validation": "Source review and compile; live picker/device confirmation still pending."
+      },
+      {
+        "id": "RV10",
+        "finding": "Robolectric persistence fixture launched product scheduling without a WorkManager initializer.",
+        "fix": "RotationStoreTest now declares a plain Application; persistence tests use AtomicFile without starting application workers.",
+        "evidence": [
+          "app/src/test/java/com/orihon/yoru/data/RotationStoreTest.kt"
+        ],
+        "validation": "Final test stdout/stderr contains no uncaught WorkManager initialization exception."
+      }
+    ],
+    "test_result_cross_check": "The independent reviewer separately parsed the final six XML suites and confirmed 70 tests, zero failures, errors or skips."
+  },
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "bytes": 15049273,
+      "sha256": "e2c288287a3ea3298991fea8220d3e1d4a76bdfd32541c54287d04b345a08131",
+      "variant": "debug",
+      "catalogue_entries": 366,
+      "bundled_approved_scene_count": 1,
+      "bundled_scenes": [
+        {
+          "scene_id": 1,
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "wallpaper_bytes": 318422,
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        }
+      ],
+      "catalogue_sha256": "84e08ef20774e866174936c5559fd41d2059b4e7857be73d93fde791f4cfc1d3",
+      "asset_entries": [
+        "assets/catalogue.json",
+        "assets/thumbnails/001.webp",
+        "assets/wallpapers/001.webp"
+      ],
+      "production_signed": false
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "bytes": 12742009,
+      "sha256": "f156ced645c285051746e103a57692238d38f29000c0b750904ac1b8d0402b48",
+      "variant": "debug",
+      "catalogue_entries": 366,
+      "bundled_approved_scene_count": 1,
+      "bundled_scenes": [
+        {
+          "scene_id": 1,
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "wallpaper_bytes": 318422,
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        }
+      ],
+      "catalogue_sha256": "84e08ef20774e866174936c5559fd41d2059b4e7857be73d93fde791f4cfc1d3",
+      "asset_entries": [
+        "base/assets/catalogue.json",
+        "base/assets/thumbnails/001.webp",
+        "base/assets/wallpapers/001.webp"
+      ],
+      "production_signed": false
+    }
+  ],
+  "artifact_inspection": {
+    "package_id": "com.orihon.yoru.debug",
+    "label": "Orihon Yoru",
+    "version_code": 1,
+    "version_name": "0.1.0-preview",
+    "debuggable": true,
+    "apk_signature": "apksigner verify exit0; APK Signature Scheme v2; Android Debug self-signed certificate",
+    "apk_certificate_sha256": "0126fce2482f0873a20a617c0545465506ce77fa8d720aba0d1b11673a44c50f",
+    "aab_jar_signature": "jarsigner -verify exit0, jar verified; self-signed/no-timestamp warnings and manifest-order JarFile-vs-JarInputStream warnings observed. This is not Google Play acceptance.",
+    "merged_apk_permissions": [
+      "android.permission.SET_WALLPAPER",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.WAKE_LOCK",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.FOREGROUND_SERVICE",
+      "com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "internet_permission_present": false,
+    "least_privilege_followup": "Independent review identified unused WorkManager foreground-service and emoji-font initializer declarations for a later manifest cleanup; this snapshot records the pre-cleanup manifest."
+  },
+  "instrumentation": {
+    "compilation": "passed",
+    "device_execution": "not performed",
+    "test_source": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+    "remaining_compile_warning": "createAndroidComposeRule v1 API deprecated in favor of v2; current source compiles, runtime synchronization behavior not yet exercised."
+  },
+  "known_limits": [
+    "Only one approved wallpaper is bundled in these exact debug binaries, scene001. Later art commits do not change these artifact hashes.",
+    "Full 366-artwork production is incomplete. Release content validation must pass before a release variant can build.",
+    "Publisher signing credentials were not used. Debug artifacts are not production-signed releases.",
+    "Device/emulator UI, wallpaper manager, boot/timezone execution, accessibility, OLED/crop and real performance measurements remain unverified. The release reviewer reported software emulator boot did not complete within its allotted attempt.",
+    "WorkManager is intentionally inexact: Doze, stopped packages and manufacturer policy can delay static changes and leap-day expiry. Live drawing reconciles the date when visible.",
+    "Ownership checks use wallpaper IDs and cannot atomically exclude an external app changing the wallpaper between a read and apply.",
+    "Within a year, correcting the clock to before the last successful daily date holds that regular scene until the date catches up; retained per-year ledgers avoid forgetting history when correcting the year.",
+    "Corrupt or uncertain saved history is preserved and disables automatic rotation; no silent reseed or claimed automatic repair. Manual regular wallpapers remain available.",
+    "No security vulnerability-free or defect-free conclusion is implied by successful tests/lint. Dependency update notices and unused manifest declarations remain assessed follow-up work."
+  ],
+  "source_sha256": {
+    "app/build.gradle.kts": "ff00526b7a3948c24419e7bbd53bcb809ce5e163f2186ff904a9b1a96de5aafa",
+    "app/proguard-rules.pro": "183144795b8703eb5b7620d988e42889004d39424c519e7676c6ecfecbf08a61",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "84dfbc3b229e84fb86bad955b4cbdc8ba4e421d76ba804ba1a5294871130d1a4",
+    "app/src/main/AndroidManifest.xml": "21d9a3b4a634e74f8e5e1c5b8c734eaf8bb03ef8adf81bc0a1b4e7d7dc43eb0f",
+    "app/src/main/java/com/orihon/yoru/MainActivity.kt": "fa39d379a308997ceb19dffd66d9a5e50eed38305339d1fceee8f96f1764e9af",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "8a8c272ecbf8bde8ace0e60833f61e33a5a116754ad42d46d11ad528961ea122",
+    "app/src/main/java/com/orihon/yoru/data/CatalogueReader.kt": "ef6f709df38f7e8fb822ffcab7c1f89f48caab1e267eecd38bd53c55a17d18af",
+    "app/src/main/java/com/orihon/yoru/data/LeapOwnership.kt": "233dde1eb1d830e1a146defc4d49d5368fdc4988d020cfa77eb27ce744a8ceb3",
+    "app/src/main/java/com/orihon/yoru/data/RotationStore.kt": "ed810aafcf1b0b1931fbab80b4420c9751063091e3bfe5e1c8362b44239d31c4",
+    "app/src/main/java/com/orihon/yoru/data/WallpaperOwnership.kt": "5c745d3bf9d6116d0af216b62c51b80edd285abb35beb23deb2a5cafb69272d2",
+    "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt": "752f29f5d0c97709210742e9f0b18cfda3c6132243ee93d721e20222fe45e61f",
+    "app/src/main/java/com/orihon/yoru/data/YoruScene.kt": "13f2641d1818a638a6b3743f00b5b5929380e58398c3d6c0b8baf9383b88e003",
+    "app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt": "fcebdcd876f5fc5aed6d86dc36308f0614e77d7c2c169cace1270faabbf7bdaa",
+    "app/src/main/java/com/orihon/yoru/platform/RotationScheduler.kt": "7c8dee4b2a781980161785085046a0d0f0e9e61a910e13153ab875c0c2a90c6f",
+    "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt": "95f3b60e9d146a3c72ea4a031d92c6b07d88e1ed3594b7b2beffe4986d24be46",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "45c402aac09416ec4306ae38967a3417bed3f211e853008388ff8ce84cd1c45f",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "9432206bb40a0e7f2832a4548eeb825e68ab98e3e60900b6ecc51a6ed3546777",
+    "app/src/main/java/com/orihon/yoru/ui/Theme.kt": "ff20daf3ae366a2a541224b90fd4c544e2930339bd53cdd1340fe2db08f1e7c6",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "cbe0f0a4deabd245ef90bbb33d6484a9762beb1458b76654ca9e8e002686d1b6",
+    "app/src/main/res/drawable/ic_yoru_mark.xml": "414725d9a8431292615bf68100b4e0ec77cf540287a6006c5874895065e2b4a7",
+    "app/src/main/res/drawable/ic_yoru_mono.xml": "eab1e4f6f6e2e3a9763d0c63cdf0b716f67dc9a4b5ef7643e7b8c24ce4ffbfad",
+    "app/src/main/res/font/fraunces_light.ttf": "2b72d0fb713f6f6a2fe3864c0d0cf4ad21e0a5f084f62c570b9b6ad31a76c82a",
+    "app/src/main/res/font/fraunces_light_italic.ttf": "367c78ba89cb25a9f447a36a9f106115e28fd8e96daf55b50a15fb0143990f65",
+    "app/src/main/res/font/instrument_medium.ttf": "aff6ebdd95ce7bf949b4306b7e851d5629dd377703ba6973ea0f3cc7f8c9d1b7",
+    "app/src/main/res/font/instrument_sans.ttf": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": "cc251bbded98c3d2341b4fca5f8ad9ddbafaa9565cf46d9642b672ecda804dc2",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": "cc251bbded98c3d2341b4fca5f8ad9ddbafaa9565cf46d9642b672ecda804dc2",
+    "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml": "3e73b5f707c130ca25515651d2b784ebca92fca93ddb89b6537d2051fbe91ce4",
+    "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml": "3e73b5f707c130ca25515651d2b784ebca92fca93ddb89b6537d2051fbe91ce4",
+    "app/src/main/res/raw/font_sources.txt": "f25851028ce24ed44bedda5afcd98fbbc7959c01fa996147862261c9615195b6",
+    "app/src/main/res/raw/fraunces_ofl.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+    "app/src/main/res/raw/instrument_sans_ofl.txt": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+    "app/src/main/res/values/colors.xml": "6521721ef3cb8714be6bf1460f8048044f8af8b7c6f7d86091a5b26b77684522",
+    "app/src/main/res/values/strings.xml": "9085dcf799739a2284cfcd261ae3be29e9b0e9ecdfd8e54266f032ba2cbab901",
+    "app/src/main/res/values/styles.xml": "8fde91886f4c343274a42c76f91fe36338603e40a6e1268e205322fc994621b1",
+    "app/src/main/res/values-v27/styles.xml": "74b8df11fa795ab751c906713e56a9bd1e793a2140b733dc28d76b93a48181cd",
+    "app/src/main/res/values-v29/styles.xml": "3e59e8492a96fdfd313b37e29ba317feece2eec9e021d80de655cab3abfd9400",
+    "app/src/main/res/values-v31/styles.xml": "2e12dcefada208337ed0100700b5b9e1010e70d79bcef378ad2f9f88f1394ae7",
+    "app/src/main/res/xml/data_extraction_rules.xml": "6e9da7920bf3f75898a44756e5c57ff7166d9a972ac8a7a125b2a4b5dc963d49",
+    "app/src/main/res/xml/wallpaper.xml": "f0c174d7775e0a71719bfadde35c83d24f51be0744f9bb2a54e08b1ae7d16a93",
+    "app/src/test/java/com/orihon/yoru/data/LeapOwnershipTest.kt": "65e743f6b335f3f11691ea723976d2fa2f0bb4a2b84fe8f7793533513df93903",
+    "app/src/test/java/com/orihon/yoru/data/RotationStoreTest.kt": "1aee5366956686401e35693f4e703585c388e442aad890dbdff5d6796cea593e",
+    "app/src/test/java/com/orihon/yoru/data/WallpaperOwnershipTest.kt": "e85064064efaab7eaecbd510b1114aea854f1f603a8dc13ed059588edb84a721",
+    "artwork/001/metadata.json": "d9e3cec56166c27049a6a7824b246cff0a9567382c9308e8f23f08ad4e99365a",
+    "artwork/001/thumbnail.webp": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8",
+    "artwork/001/wallpaper.webp": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+    "build.gradle.kts": "4b442b707abd6f2f210b87d8f08f99477eb54fc2ae12d8197636e501b772dcc2",
+    "catalogue/catalogue.json": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "core/build.gradle.kts": "d669b43888176f3b111b8cb7472cc51a2efb356fd83f558d00b498b0df816956",
+    "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt": "614406c5c91efc9c1cc0ce1023029a1a4d2eee651c08aa93728c5efdfaf2165e",
+    "core/src/main/kotlin/com/orihon/yoru/core/Schedule.kt": "29a1e51bc00aad6f12d01dbc56f947eb60601e854c0108d782a01c1082d7cd10",
+    "core/src/test/kotlin/com/orihon/yoru/core/ImagePlacementTest.kt": "ffeec77aee1becfc9d7c0c4285fe6029e477630d8baab49212a14437dfcefb79",
+    "core/src/test/kotlin/com/orihon/yoru/core/RotationTest.kt": "ffbe3e34a5de4c2a7c7b48d72463632cfbae042450aa48853a6647c4cbeafe34",
+    "core/src/test/kotlin/com/orihon/yoru/core/ScheduleTest.kt": "bad3281c8b81f6fba7fa5eaa5bdfa3115a1464e4f0d1f510d3479afe66ceb1c8",
+    "gradle/wrapper/gradle-wrapper.jar": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7",
+    "gradle/wrapper/gradle-wrapper.properties": "f34e21a981617b8ab59ecbb41b541b35dcf724e01c246e1c0fc8c5420cb66ec0",
+    "gradle.properties": "af3d688f98f0222b2488abae7ac96261f3ef60857ca97fd9f63622f1b2e3554f",
+    "production/ledger.json": "024dad10eb81665f25c79f2b5d03ba975044fc45d33a18d0e76e5c1f40a9ed60",
+    "settings.gradle.kts": "7fafa297d5d0fa67ad16ae2b2d5d803e673b4033244d0438a61c4b534a700d9e",
+    "tools/production/prepare_app_assets.py": "97b73a618b358ef38d750c3ce930a6a3df3513f59c2a2a491da8b615c245782b",
+    "tools/production/validate_production.py": "9c52403c6d602440ae8befa4d28d2cd967e9b1cf20822c09eda6b3a02793fa45"
+  }
+}
