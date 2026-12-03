@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T14:45:38.642780+00:00",
+  "scope": "Documentation-only correction of previously stale Google Play declaration inputs. No app, manifest, dependency, artwork, test or runner-plan change; no build or new device run.",
+  "repository_head": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "task_files": [
+    "release/PLAY_DECLARATIONS.md",
+    "docs/evidence/play-declaration-update.json"
+  ],
+  "document_sha256": "73a9e9b598d647fed273b8e895070292276cffeb1c0a9731abdbe4a16f6a983c",
+  "corrections": [
+    "Replace the superseded 639f42a baseline with evidence that ACCESS_NETWORK_STATE, FOREGROUND_SERVICE and SystemForegroundService have been removed while ordinary WorkManager scheduling/recovery components remain.",
+    "Record the removed EmojiCompatInitializer startup metadata, retained transitive emoji dependency and retained WorkManager, lifecycle and profile startup entries.",
+    "Cite the actual four-test 086935d API36 emulator result for ordinary JobScheduler acceptance and RotationWorker completion, separately from local compile evidence and pending later tests.",
+    "State the exact remaining full-policy in-app integration, publisher contact and public policy URL work, without changing app business/data practices or inventing values."
+  ],
+  "verified_manifest": {
+    "path": "docs/evidence/dependency-notices/manifest-after.xml",
+    "variant": "debug",
+    "permissions": [
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.SET_WALLPAPER",
+      "android.permission.WAKE_LOCK",
+      "com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "startup_initializers": [
+      "androidx.lifecycle.ProcessLifecycleInitializer",
+      "androidx.profileinstaller.ProfileInstallerInitializer",
+      "androidx.work.WorkManagerInitializer"
+    ],
+    "system_foreground_service_absent": true,
+    "system_job_service_retained": true,
+    "backup_and_cleartext_flags_false": true,
+    "final_release_manifest_verified": false
+  },
+  "device_evidence": {
+    "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+    "summary": "docs/evidence/ci-086935d.json",
+    "worker_record": "docs/evidence/ci-086935d/screenshots/ordinary-worker.json",
+    "test_result": "docs/evidence/ci-086935d/instrumentation-result.json",
+    "api": 36,
+    "passed_tests": 4,
+    "failed_tests": 0,
+    "skipped_tests": 0,
+    "worker_state": "SUCCEEDED",
+    "observed_platform_job_id": 0,
+    "history_and_wallpaper_ids_unchanged": true,
+    "limit": "A real ordinary unconstrained worker ran on that emulator; foreground execution was permitted. This is not an exact-time, Doze, OEM, current six-test or release-artifact guarantee."
+  },
+  "remaining_release_work": [
+    "The current Privacy dialog is the short privacy_body string only. It has no complete policy text or policy URL; implement full policy access separately.",
+    "The prepared full policy identifies the existing public GitHub support tracker and retention/deletion practices, but the final publisher email/contact details on the proposed Play listing are not verified.",
+    "Select, publish and verify an active public policy webpage and the matching Play Console URL; no URL is invented by this task.",
+    "Inspect the final merged release manifest, resolved SDK behavior and signed production artifact before submitting declarations."
+  ],
+  "verification": {
+    "parsed_manifest_permission_startup_and_service_assertions": "passed",
+    "parsed_actual_worker_and_four_test_result_assertions": "passed",
+    "current_privacy_ui_and_prepared_policy_cross_check": "passed",
+    "relative_document_links": [
+      "app/src/main/AndroidManifest.xml",
+      "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "app/src/main/res/values/strings.xml",
+      "docs/evidence/ci-086935d.json",
+      "docs/evidence/ci-086935d/screenshots/ordinary-worker.json",
+      "docs/evidence/dependency-notices.json",
+      "docs/evidence/dependency-notices/manifest-after.xml",
+      "docs/evidence/least-privilege.json",
+      "release/PRIVACY_POLICY.md"
+    ],
+    "all_relative_links_resolve": true,
+    "frozen_cache_live_and_six_test_sources_unchanged": true,
+    "frozen_source_sha256": {
+      "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+      "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+      "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+      "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+      "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+      "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a",
+      "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c",
+      "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+      "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+    },
+    "no_new_android_build_or_device_test": true,
+    "independent_review": {
+      "reviewer": "/root/release_review",
+      "scope": "Bounded read of corrected declaration text against current manifest, historical086 device evidence, current privacy_body/full-policy sources and official User Data/Data Safety policy pages.",
+      "findings": [
+        {
+          "issue": "Include the official non-editable public policy requirement.",
+          "resolution": "Added non-editable to the public policy URL sentence."
+        }
+      ],
+      "outcome": "No unsupported current privacy/business claim identified in the scoped review; one documentation completeness finding corrected.",
+      "limitations": "No new device execution, final release manifest/signature inspection or Play Console submission; no broader security certification."
+    },
+    "whitespace_check": "git diff --check -- release/PLAY_DECLARATIONS.md docs/evidence/play-declaration-update.json passed"
+  },
+  "primary_references": [
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en",
+      "accessed_on": "2026-12-03",
+      "supports": "Policy text or link inside the app, public policy URL, contact mechanism, data handling and retention/deletion disclosures. The source allows a contact mechanism; this task does not represent the existing support tracker as absent."
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+      "accessed_on": "2026-12-03",
+      "supports": "Local-only versus transmitted data, responsibility for SDK data practices, no-collection form and privacy-policy requirements."
+    }
+  ],
+  "source_and_evidence_sha256": {
+    "app/src/main/AndroidManifest.xml": "8d632f423640935f366f5193a1c6997f32c2f388833d8b169e838fa5f917942f",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "565f0d1bfff7d1d93912cb95bf152f339dfa5bafdf9df2b80e6381b21db426c2",
+    "app/src/main/res/values/strings.xml": "dac87d5a0092338600fbc99b2db536820cd4571d89f14617b9933019b001bd94",
+    "app/src/main/res/xml/data_extraction_rules.xml": "6e9da7920bf3f75898a44756e5c57ff7166d9a972ac8a7a125b2a4b5dc963d49",
+    "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt": "95f3b60e9d146a3c72ea4a031d92c6b07d88e1ed3594b7b2beffe4986d24be46",
+    "app/src/main/java/com/orihon/yoru/platform/RotationScheduler.kt": "7c8dee4b2a781980161785085046a0d0f0e9e61a910e13153ab875c0c2a90c6f",
+    "release/PRIVACY_POLICY.md": "8ba81e3c635c3b0e3f480606a7f268ba968ec2d70ded36e9c6c880027e290c10",
+    "docs/evidence/least-privilege.json": "04973dd01bdab71c1d9b0e5db666fb474fe1f0d209fc937ec7e0cb59a280b6ed",
+    "docs/evidence/dependency-notices.json": "1650664e5a2836ad559e67315165d940fe5586b9695edcfba98cd776ae268e9b",
+    "docs/evidence/dependency-notices/manifest-after.xml": "9fdd710d02d52741f5ad735a87956420899afbd694d5cd97305b28db352134d6",
+    "docs/dependencies/release-runtime.json": "5c11ab8ed844882cbdd4ac83f64a482dbacacac789d89757dff9ecf15616b60d",
+    "docs/evidence/ci-086935d.json": "96c0e26d82e0eb27f282628eea248a9c5b2fa9181d24137fa91c5806b76d0384",
+    "docs/evidence/ci-086935d/screenshots/ordinary-worker.json": "b7f0e43cabcf3b1fd375ac90a7cf3a7289eb0b08918db62680cf0730d6199c71",
+    "docs/evidence/ci-086935d/instrumentation-result.json": "564b441ed7a966608f0e4f8b88d4fcd35029a473dd4f27ec48536989c072bbc7"
+  }
+}

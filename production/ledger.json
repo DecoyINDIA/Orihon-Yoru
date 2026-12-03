@@ -522,6 +522,18 @@
       "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
       "remote_verification": "All25 task blobs and all four decoded image assets matched exact reviewed bytes",
       "remote_receipt": "production/receipts/037-recalibrated.json"
+    },
+    {
+      "id": "T030",
+      "title": "Reconcile Play declaration inputs with verified permissions and privacy gaps",
+      "status": "verified_locally_pending_remote_commit",
+      "evidence": [
+        "docs/evidence/play-declaration-update.json"
+      ],
+      "application_code_changes": false,
+      "relative_links_verified": 9,
+      "independent_review": "release_review",
+      "scope": "Correct stale removal/startup statements using actual086 device evidence; full in-app policy and final public policy/contact publication remain pending"
     }
   ],
   "blockers": [
