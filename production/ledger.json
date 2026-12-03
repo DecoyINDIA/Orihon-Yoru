@@ -236,14 +236,28 @@
       "id": "T016",
       "title": "Remove unused network/foreground service permissions and verify ordinary background work",
       "status": "local_build_verified_pending_new_device_run",
-      "commit": "self",
+      "commit": "7537b0cda5e997c624187a1d2f0a3b125c41c57c",
       "evidence": [
         "docs/evidence/least-privilege.json",
         "docs/evidence/workmanager-permissions.json"
       ],
       "tests_passed": 28,
       "lint_errors": 0,
-      "lint_warnings": 22
+      "lint_warnings": 22,
+      "remote_verification": "Fetched main and compared all12 exact remote blobs to the selected task snapshots"
+    },
+    {
+      "id": "T017",
+      "title": "Verify display crop geometry and provide deterministic framing previews",
+      "status": "verified",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/crop-framing.json"
+      ],
+      "geometry_fixtures": 23,
+      "compared_values": 115,
+      "maximum_difference": 0.0,
+      "limitation": "Existing focal point revisions deferred until artwork recomposition; no artistic approval or device screenshot claim"
     }
   ],
   "blockers": [

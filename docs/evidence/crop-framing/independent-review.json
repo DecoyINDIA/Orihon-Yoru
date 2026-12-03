@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "reviewer": "independent art/product reviewer /root/catalogue_art",
+  "status": "technical_framing_evidence_only",
+  "artistic_status": "All calibration artwork is provisional after owner directive536570043bb4883f177bfc90afb3709a41c2f876. This is not renewed artistic approval.",
+  "files": [
+    {
+      "file": "001-9x16-comparison.png",
+      "sha256": "dc95b76e95c3bebb8bf7d319acb45f4ea84065d8f260350d015c0bb3653021d2",
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "001-9x22-comparison.png",
+      "sha256": "cb4791c1cfab94f78be9cbe8267ddf7e671efc94eb3d1193608b4f4354da3f4a",
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "013-9x16-comparison.png",
+      "sha256": "767735956ffd124c54e2f79ea2f552f5362329940dee5ac4ecf3da8c0a047379",
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "013-9x22-comparison.png",
+      "sha256": "1919eba169aab706d6bc455e18606032927f2f0ccc2b1677a2c0ecef5c6ac702",
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "037-9x16-comparison.png",
+      "sha256": "d317617c81b628188d3068b6da83c8578306387f236f6b532b5d82405fc815ad",
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "037-9x22-comparison.png",
+      "sha256": "454b8639aa12539ee5c6d0f0f8c392c0a38c96e8340e7298a7c02f879888de81",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "recommendation": {
+    "current_assets_only": "Centre(.5,.5) is preferable across all6 inspected views.",
+    "001": "At9:16 centre retains the complete engine/front wheels and stronger quiet upper quarter. Existing focalY=.65 raises mountains and warm building into clock space. Both9:22 crops keep the primary engine complete; centre improves left memorial context.",
+    "013": "At9:16 centre keeps the full beacon and moves its bright head/beam below the upper quarter. Existing focalY=.58 puts the red spike and lit optical head in clock space. Both9:22 crops retain the beacon.",
+    "037": "At9:16 centre keeps the full foreground boita while protecting quiet sky; existing focalY=.72 raises temple/shore into the upper quarter. At9:22 current focalX=.47 clips the secondary orange boat right bow; centre nearly preserves it but still leaves very little side margin. Main foreground boita stays complete in both."
+  },
+  "limits": [
+    "These are mathematical preview crops, not Android screenshots.",
+    "Focal metadata must be reassessed on any artistically revised master.",
+    "No metadata or image changes were made by this reviewer."
+  ]
+}

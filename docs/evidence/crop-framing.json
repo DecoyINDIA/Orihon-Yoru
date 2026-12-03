@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T11:27:32.340629+00:00",
+  "status": "Technical framing review complete; artistic approvals remain provisional and metadata edits are deferred.",
+  "owner_directive": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "tool": {
+    "path": "tools/production/preview_crops.py",
+    "sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+    "command": "python3 tools/production/preview_crops.py 001 013 037 --output build/reports/crop-previews --width 540",
+    "pillow_version": "13.0.0",
+    "approval_policy": "Accepts matching existing metadata and validated image bytes regardless of art approval status. Records status only; it never updates artwork, metadata, ledgers or app packaging gates."
+  },
+  "geometry": {
+    "reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+    "reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "native_sources": [
+      [
+        841,
+        1870
+      ]
+    ],
+    "viewports": [
+      [
+        540,
+        960
+      ],
+      [
+        540,
+        1200
+      ],
+      [
+        540,
+        1320
+      ]
+    ],
+    "native_source_upscaled": false,
+    "aspect_preserving": true,
+    "algorithm_changed": false,
+    "parity_fixture_count": 23,
+    "parity_numeric_comparisons": 115,
+    "maximum_absolute_difference": 0.0,
+    "parity_method": "Compile CropParity.java against the actual compiled core module and Kotlin stdlib, feed fixture_values from geometry-parity.json, and compare its scale,left,top,width,height to preview_crops.cover_placement. All23 cases matched exactly."
+  },
+  "actual_visual_inspection": {
+    "engineering_reviewer": "/root/engineering_audit",
+    "engineering_panels_inspected": 9,
+    "independent_reviewer": "/root/catalogue_art",
+    "independent_panels_inspected": 6,
+    "independent_scope": "All three scenes at9:16 and9:22. Exact inspected PNG hashes are in independent-review.json.",
+    "post_status_render_check": "The tool was rerun after metadata became provisional. All six independently reviewed PNG hashes remained identical; status changes do not alter rendered artwork pixels."
+  },
+  "conclusion": "For these exact processed studies, centre(.5,.5) is the stronger technical framing choice. At9:16 it protects more quiet sky while retaining each primary subject. At9:22 it avoids the proven037 secondary-boat cut but still leaves narrow margins. This finding does not approve the artwork or justify a global cropping change.",
+  "decisions": [
+    "No artwork, focal metadata, application source or global crop algorithm was changed.",
+    "Reassess each recomposed calibration master before any per-scene focal revision.",
+    "Use these labelled mathematical previews to reject unsuitable crops early, then verify actual wallpaper application and launcher behavior on devices."
+  ],
+  "limitations": [
+    "These are technical panels, not Android application screenshots or phone mockups.",
+    "Geometry matches core coverPlacement exactly for the tested fixtures; Pillow bicubic pixels are not claimed identical to Android Canvas filtering.",
+    "No clock, launcher, icon, widget, or additional Android/OEM crop is simulated. Quiet-space judgment is visual and relative, not a measured universal clock guarantee.",
+    "Native artwork841x1870 was never upscaled for these outputs. This does not claim native4K assets or equivalent detail.",
+    "PNG previews are reproducible derived outputs under build/reports/crop-previews and are not stored again as production artwork."
+  ],
+  "scenes": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "source_file": "artwork/001/wallpaper.webp",
+      "source_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "source_bytes_last_changed_commit": "55d1433e9c6fff9e78f7860b7b9de7e91a3fb7c6",
+      "metadata_sha256_at_render": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+      "metadata_status_at_render": "provisional",
+      "current_focal_point": [
+        0.55,
+        0.65
+      ],
+      "comparison_focal_point": [
+        0.5,
+        0.5
+      ],
+      "observations": {
+        "9:16": "Centre retains the complete engine, front wheels and carriages. It moves the mountain silhouette below the upper-quarter ticks, making the clock area quieter. Some lower foreground rails and plants are cropped instead of extra sky.",
+        "9:20": "No meaningful visual difference: native841x1870 is within about one source pixel of9:20, so the clamped rectangles are almost identical.",
+        "9:22": "Both preserve the train and upper sky. Centre preserves more left-side memorial/building context, but the rear coach has little right margin. Future compositions should leave more lateral room."
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "source_file": "artwork/013/wallpaper.webp",
+      "source_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "source_bytes_last_changed_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+      "metadata_sha256_at_render": "32ff4d8b116e83ae576607afc3b188b170652815445ebf7071d2fbaa9adfe7cc",
+      "metadata_status_at_render": "provisional",
+      "current_focal_point": [
+        0.64,
+        0.58
+      ],
+      "comparison_focal_point": [
+        0.5,
+        0.5
+      ],
+      "observations": {
+        "9:16": "Centre retains the full lighthouse and puts its bright lantern room and beam below the upper quarter. The thin red spire still approaches the quarter boundary; this improves quiet space without proving every possible clock placement is clear. Some foreground roots are cropped.",
+        "9:20": "No meaningful visual difference; the full lighthouse and surrounding mangroves remain.",
+        "9:22": "Both retain the lighthouse. Centre balances the side crop and preserves more of the left beam/foreground context."
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "source_file": "artwork/037/wallpaper.webp",
+      "source_sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+      "source_bytes_last_changed_commit": "977966045bb209d30c516d1201710ed55e80511e",
+      "metadata_sha256_at_render": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1",
+      "metadata_status_at_render": "provisional",
+      "current_focal_point": [
+        0.47,
+        0.72
+      ],
+      "comparison_focal_point": [
+        0.5,
+        0.5
+      ],
+      "observations": {
+        "9:16": "Centre retains the complete main foreground boita and lowers the temple/shore below the upper quarter. It trades some low foreground water for additional quiet sky; the main reflection remains visible.",
+        "9:20": "No meaningful visual difference; all main scene elements retain their original framing.",
+        "9:22": "Current focalX=.47 visibly cuts the secondary orange boat right bow. Centre nearly restores the bow, but its right margin remains very tight. The main foreground boita remains complete in both versions."
+      }
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "docs/evidence/crop-framing/CropParity.java",
+      "sha256": "ca5c1b1422f97d0dc556df87c6ae6b9d2319d659370bff5bdf4de8a0f1644d49"
+    },
+    {
+      "path": "docs/evidence/crop-framing/geometry-parity.json",
+      "sha256": "039b6f105f99c562278ddb8c7b02646b78186046c157af036f5be223729968ec"
+    },
+    {
+      "path": "docs/evidence/crop-framing/independent-review.json",
+      "sha256": "36d843f1f88d45b804ce966d78037475ce7643aea276a259376772ba37d8a386"
+    },
+    {
+      "path": "docs/evidence/crop-framing/render-report.json",
+      "sha256": "60f0ff526fa3d428a3f7caee4576f75259fc1a847c1c5add106e6ca02c860205"
+    }
+  ]
+}
