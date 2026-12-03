@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "title": "False Point Delta Beacon",
+  "status": "approved",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.64,
+    0.58
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "prompt_files": [
+      "prompt.txt",
+      "origami-first-prompt.txt"
+    ]
+  },
+  "remote_verification": "pending in subsequent production receipt",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 2121606,
+    "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 253722,
+    "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 39826,
+    "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+  }
+}

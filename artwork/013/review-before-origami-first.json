@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "scene_title": "False Point Delta Beacon",
+  "reviewed_at": "2026-12-03",
+  "verdict": "approve",
+  "approval_scope": "Artistic quality and processed-file integrity at the native dimensions listed here; this is not device QA or release approval.",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "release_review",
+      "role": "independent artistic and processed-asset reviewer",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ]
+    }
+  ],
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1964127,
+      "sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 213754,
+      "sha256": "23d621287697d3d01c01031e8fa612481b92ddd45a4d8dca25beea1b37647ccb"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 36670,
+      "sha256": "45dac3cecd49ed968d827b504479c56774b00bb869f1b4e84fc985038bd2dda6"
+    }
+  },
+  "artistic_findings": [
+    "The circular red-and-ivory banded tower, flat watery horizon and dense mangrove canopy preserve the named delta-beacon identity without adding mountains.",
+    "The tower sits off centre below the quiet upper quarter; the beam and lantern remain below the main clock area.",
+    "Layered cut-paper leaf clusters, folded leaves, visibly constructed prop roots, textured rolled-paper tower and translucent beam establish differentiated paper materials.",
+    "The restrained pale beacon and water reflections provide motivated illumination without neon effects or excessive glow.",
+    "The foreground waterway and overlapping tree silhouettes create depth while keeping the tower legible. No text, watermark, phone mockup or conspicuous anatomical/material distortion was found."
+  ],
+  "processed_inspection": {
+    "wallpaper_native_pixels_inspected": true,
+    "thumbnail_actual_pixels_inspected": true,
+    "visible_compression_defects_found": false,
+    "observations": "The exact Q96 WebP preserves canopy separation, cut edges, tower texture, lamp structure and restrained sky gradation without conspicuous block artifacts, ringing or stepped bands in this inspection. The exact 360px thumbnail retains the lighthouse silhouette, red/ivory bands, roots and waterway; fine fibres are naturally less visible at that size.",
+    "wallpaper_dimensions_unchanged": true,
+    "upscaling_applied": false,
+    "wallpaper_encoding": {
+      "format": "WebP",
+      "quality": 96,
+      "method": 6
+    },
+    "thumbnail_encoding": {
+      "format": "WebP",
+      "quality": 92,
+      "method": 6,
+      "resampling": "Pillow LANCZOS thumbnail, preserving aspect ratio with integer-pixel rounding"
+    },
+    "mean_absolute_rgb_error_8bit": [
+      1.0433612900354174,
+      0.8512764915716584,
+      1.1510723800924543
+    ],
+    "psnr_db": 44.73794719777365,
+    "metric_interpretation": "These are calculated compression comparisons, not artistic quality scores or proof of imperceptibility on every display."
+  },
+  "limitations": [
+    "Master and wallpaper are natively 841 by 1870 pixels. They are below 1080-pixel width and must not be marketed as native full-HD, 1440p or 4K artwork.",
+    "No physical Android display, OLED banding, launcher crop, widget/clock overlay or outdoor-brightness verification has been performed. Real-device image quality remains a release gate.",
+    "The foliage proportions, foreground waterway, architectural details, visible lens and beam are artistic interpretations, not a surveyed reconstruction or navigation reference.",
+    "The official ledger specifies grouped white flashes; this static artwork cannot demonstrate or verify the actual temporal flashing characteristic.",
+    "Two calibration artworks do not establish collection-wide diversity. Later artworks need comparative review."
+  ],
+  "release_gates_pending": [
+    "native image quality on representative Android displays",
+    "real launcher and lock-screen crops",
+    "collection-wide comparative review"
+  ],
+  "rejected_attempts": [],
+  "source_checks": [
+    {
+      "url": "https://www.dgll.nic.in/DGLL-light-house-location/about-kolkata/false-point-lighthouse",
+      "supports": "Official False Point Lighthouse identity and its origin as a landfall light at the Mahanadi river mouth on the Bay of Bengal."
+    },
+    {
+      "url": "https://lighthouse.nic.in/sites/default/files/2024-10/kalkata3.pdf",
+      "supports": "Official ledger: circular masonry tower, red and white bands, grouped two white flashes, Kendrapara address, and water-channel access."
+    }
+  ],
+  "remote_verification_status": "pending integrator commit and remote asset verification"
+}

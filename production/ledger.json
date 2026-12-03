@@ -13,7 +13,8 @@
     "artworks": 366
   },
   "approved_artworks": [
-    "001"
+    "001",
+    "013"
   ],
   "rejected_artworks": [
     {
@@ -123,8 +124,8 @@
     {
       "id": "T011",
       "title": "Fold-book brand, native launcher layers, reproducible vector exports and Play graphics",
-      "status": "verified_locally",
-      "commit": "self",
+      "status": "verified",
+      "commit": "7de94ff8fb0d5325c215cbac5b011d6d36cd8c24",
       "evidence": [
         "docs/BRAND.md",
         "branding/review.json",
@@ -133,7 +134,8 @@
       "limitations": [
         "Actual launcher and Play rendering pending",
         "Trademark clearance not performed"
-      ]
+      ],
+      "remote_verification": "All 14 exported assets retrieved from remote Git objects and SHA-256/byte lengths matched"
     }
   ],
   "blockers": [
@@ -149,7 +151,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Revise scene013 as structurally folded origami, independently review final assets, commit individually and verify remote bytes; complete final Android recovery tests and builds in parallel.",
+  "next_action": "Verify scene013 remote binary receipt before selecting the next calibration scene. Commit final verified Android platform and dark UI, then CI; continue one artwork at a time.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -170,10 +172,5 @@
     ],
     "status": "Full owner catalogue read by catalogue reviewer; all 366 rows compared unchanged. Origami-first gate applied to scene001 replacement and scene013 rejection."
   },
-  "artwork_requiring_revision": [
-    {
-      "scene_id": "013",
-      "status": "Focal tower failed origami-first gate; scene001 replacement is remotely verified, so scene013 revision may proceed."
-    }
-  ]
+  "artwork_requiring_revision": []
 }

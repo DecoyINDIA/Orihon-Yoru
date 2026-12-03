@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "scene_title": "False Point Delta Beacon",
+  "reviewed_at": "2026-12-03",
+  "verdict": "revise",
+  "approved_for_collection_integration": false,
+  "supersedes": "review.json",
+  "reason_for_reassessment": "Apply the newer owner directive docs/ORIGAMI_FIRST_ART_DIRECTION.md at commit 6d251864557b660a4c15786eaeb55781c5e5de00.",
+  "reviewer": {
+    "id": "release_review",
+    "role": "independent artistic reviewer",
+    "independent_of_generation": true,
+    "actual_pixels_inspected": true,
+    "inspected_files": [
+      "master.png",
+      "wallpaper.webp",
+      "thumbnail.webp"
+    ]
+  },
+  "asset_hashes": {
+    "master.png": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e",
+    "wallpaper.webp": "23d621287697d3d01c01031e8fa612481b92ddd45a4d8dca25beea1b37647ccb",
+    "thumbnail.webp": "45dac3cecd49ed968d827b504479c56774b00bb869f1b4e84fc985038bd2dda6"
+  },
+  "gate_results": {
+    "origami_immediately_recognizable_in_focal_subject": false,
+    "structurally_meaningful_folds_in_focal_subject": false,
+    "intentional_folded_artwork_rather_than_realistic_miniature": false,
+    "quiet_clock_area_and_dark_wallpaper_usability": true
+  },
+  "rejection_findings": [
+    "The main tower reads as a smoothly tapered, painted masonry miniature. Its weathered texture and curved band surfaces do not reveal structural folds.",
+    "Roof panel seams, fine railings and a realistic curved lantern do not make the primary tower unmistakably folded paper, particularly at thumbnail size.",
+    "The foreground is credible layered paper, but paper surroundings cannot substitute for folded construction in the focal subject under the new directive."
+  ],
+  "revision_direction": [
+    "Rebuild the tower as an elegant folded-paper interpretation of a circular lighthouse: coherent planar facets, alternating mountain/valley creases, visible folded band edges and intentional paper thickness. Avoid merely drawing crease lines over the existing smooth cylinder.",
+    "Simplify the lantern, roof and balcony into physically legible folded or cut-and-folded elements; reduce miniature architectural realism.",
+    "Preserve the red/ivory identity, mangrove delta, restrained pale beacon, off-centre tower and quiet upper quarter. Simplification must remain distinctive rather than generic low-poly geometry."
+  ],
+  "production_status": "HOLD. Do not count or integrate this candidate as approved. Scene001 replacement must be reviewed, individually committed and remotely verified before scene013 replacement production proceeds.",
+  "historical_note": "The earlier approval used the original broader paper-sculpture/diorama medium allowance. This separate reassessment records the changed acceptance gate without rewriting the previous evidence or image bytes.",
+  "limitations": [
+    "No device QA or native high-resolution approval is implied.",
+    "This reassessment does not generate or approve a replacement."
+  ],
+  "remote_verification_status": "uncommitted candidate and reassessment; integrator owns the next commit"
+}
