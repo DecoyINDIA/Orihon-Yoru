@@ -1,56 +1,7 @@
 {
   "schema_version": 1,
-  "status": "approved_for_integration",
+  "status": "brand_integration_review_retained_promotion_provisional",
   "review_date": "2026-12-03",
-  "reviewers": [
-    {
-      "id": "catalogue_art",
-      "role": "brand author and actual-pixel inspection",
-      "inspected": [
-        "48px and 96px raster icon previews",
-        "512px RGBA Play icon",
-        "1024x500 RGB feature graphic",
-        "Inkscape-rendered horizontal SVG lockup",
-        "Inkscape-rendered outlined SVG feature layout",
-        "Inkscape-rendered monochrome mark",
-        "108px circle and rounded-square mask previews"
-      ],
-      "verdict": "approved for integration"
-    },
-    {
-      "id": "root",
-      "role": "independent review",
-      "inspected": [
-        "branding/previews/icon-48.png",
-        "release/google-play/graphics/feature-1024x500.png"
-      ],
-      "verdict": "approved for integration",
-      "finding": "Three distinct folded planes remain legible at 48px. Feature hierarchy, quiet field, actual approved origami scene001 crop, name and tagline are readable. Actual Play and device validation still required."
-    }
-  ],
-  "technical_verification": {
-    "artifacts": 14,
-    "artifact_hashes_and_byte_counts_match": true,
-    "all_svg_xml_parses": true,
-    "svg_live_font_dependencies": false,
-    "svg_external_resource_dependencies": false,
-    "png_dimensions_and_modes_match": true,
-    "play_icon_size": [
-      512,
-      512
-    ],
-    "play_icon_mode": "RGBA",
-    "play_icon_alpha_extrema": [
-      255,
-      255
-    ],
-    "play_feature_size": [
-      1024,
-      500
-    ],
-    "play_feature_mode": "RGB",
-    "repeat_generation_identical": true
-  },
   "reviewed_assets": [
     {
       "path": "branding/feature-layout.svg",
@@ -155,10 +106,91 @@
     }
   ],
   "limitations": [
+    "The scene001 feature PNG and embedded-art SVG are provisional development assets pending001 recalibration, derivative refresh and independent final promotional review. Historical brand approval does not authorize store publication.",
     "Device launcher masks, adaptive motion, native splash and real store presentation have not been verified by this brand review.",
     "Illustrative mask previews are deterministic renderings, not Android screenshots.",
     "Trademark clearance has not been performed.",
     "No external publication has occurred.",
     "Promotional artwork derives from native841x1870 source; no higher native-resolution claim is made."
-  ]
+  ],
+  "review_status_updated": "2026-12-03",
+  "review_scope": "The original logo, wordmark and icon integration review remains valid for unchanged asset bytes. Scene001 promotional derivatives are provisional development assets; no current store-publication approval is granted.",
+  "brand_identity_integration_status": "approved_for_integration",
+  "historical_review": {
+    "file": "branding/review-before-artistic-recalibration.json",
+    "sha256": "c0bead942d1c15d74f13e4715f163167c56501a4f40a8ef058b01ad4fa1ec4a6",
+    "status_at_time": "approved_for_integration",
+    "context": "Original pixel/technical inspection before owner directive536570043bb4883f177bfc90afb3709a41c2f876 reopened artwork approval. Retained verbatim, not current promotional approval."
+  },
+  "historical_reviewers": [
+    {
+      "id": "catalogue_art",
+      "role": "brand author and actual-pixel inspection",
+      "inspected": [
+        "48px and 96px raster icon previews",
+        "512px RGBA Play icon",
+        "1024x500 RGB feature graphic",
+        "Inkscape-rendered horizontal SVG lockup",
+        "Inkscape-rendered outlined SVG feature layout",
+        "Inkscape-rendered monochrome mark",
+        "108px circle and rounded-square mask previews"
+      ],
+      "verdict": "approved for integration"
+    },
+    {
+      "id": "root",
+      "role": "independent review",
+      "inspected": [
+        "branding/previews/icon-48.png",
+        "release/google-play/graphics/feature-1024x500.png"
+      ],
+      "verdict": "approved for integration",
+      "finding": "Three distinct folded planes remain legible at 48px. Feature hierarchy, quiet field, actual approved origami scene001 crop, name and tagline are readable. Actual Play and device validation still required."
+    }
+  ],
+  "historical_technical_verification": {
+    "artifacts": 14,
+    "artifact_hashes_and_byte_counts_match": true,
+    "all_svg_xml_parses": true,
+    "svg_live_font_dependencies": false,
+    "svg_external_resource_dependencies": false,
+    "png_dimensions_and_modes_match": true,
+    "play_icon_size": [
+      512,
+      512
+    ],
+    "play_icon_mode": "RGBA",
+    "play_icon_alpha_extrema": [
+      255,
+      255
+    ],
+    "play_feature_size": [
+      1024,
+      500
+    ],
+    "play_feature_mode": "RGB",
+    "repeat_generation_identical": true
+  },
+  "promotional_publication": {
+    "status": "provisional_development_asset",
+    "publication_allowed": false,
+    "source_scene_id": "001",
+    "source_artwork_status": "provisional",
+    "source_master_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+    "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "reason": "Scene001 artistic approval is reopened. Recalibrate and approve the artwork, refresh its promotional derivatives, then independently review the final graphic.",
+    "affected_artifacts": [
+      "branding/feature-layout.svg",
+      "release/google-play/graphics/feature-1024x500.png"
+    ]
+  },
+  "status_update": {
+    "type": "documentation_and_metadata_correction",
+    "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "source_metadata": "artwork/001/metadata.json",
+    "source_metadata_sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "graphics_regenerated": false,
+    "new_pixel_review_claimed": false,
+    "asset_hashes_unchanged": true
+  }
 }

@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-03",
+  "task": "Correct promotional artwork publication status after artistic recalibration directive",
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "conclusion": "Logo, wordmark and icon integration review is retained. Feature PNG and embedded-art SVG derive from provisional001 and are development-only; publication remains blocked pending recalibration, derivative refresh and independent promotional review.",
+  "changed_files": {
+    "docs/BRAND.md": "440da8f16ce5aa4ed00ff99fa5254715c770765a7a96129cd4d24c223bacd953",
+    "branding/build_assets.py": "7d789a56665a40f1e905e942257c163afdfedb2102d74f85d7ea480d9df07c43",
+    "branding/review.json": "d2b12582e168e69318d81bd181559557fbda0247124769598b96a568a6379126",
+    "branding/asset-manifest.json": "a49f31a4fd485c23f1872ee703ab8e2782c8d0ce02ab0c8879985ff55005912b",
+    "branding/review-before-artistic-recalibration.json": "c0bead942d1c15d74f13e4715f163167c56501a4f40a8ef058b01ad4fa1ec4a6"
+  },
+  "historical_review_preserved": {
+    "file": "branding/review-before-artistic-recalibration.json",
+    "sha256": "c0bead942d1c15d74f13e4715f163167c56501a4f40a8ef058b01ad4fa1ec4a6",
+    "byte_identical_to_pre_change_review": true
+  },
+  "source_artwork": {
+    "metadata": "artwork/001/metadata.json",
+    "metadata_sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "status": "provisional",
+    "master_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e"
+  },
+  "verification": {
+    "json_files_parsed": true,
+    "generator_python_syntax_valid": true,
+    "actual_metadata_function_matches_manifest_and_review": true,
+    "provisional_source_publication_allowed": false,
+    "approved_source_also_requires_promotional_review": true,
+    "unchanged_asset_count": 14,
+    "all_asset_hashes_and_byte_counts_match_prior_review": true,
+    "all_png_dimensions_and_modes_unchanged": true
+  },
+  "unchanged_assets": [
+    {
+      "path": "branding/feature-layout.svg",
+      "bytes": 558050,
+      "sha256": "2e9a60c21441a6c68d75a1a923dc513d047eb1ed1722ae56b929eccba1637fe1"
+    },
+    {
+      "path": "branding/logo-horizontal-dark.svg",
+      "bytes": 8212,
+      "sha256": "401c2db1ef9208a9fb32adb3ac883bc7091bc6a36630b83082f6d9f2e8957ae4"
+    },
+    {
+      "path": "branding/logo-horizontal-transparent.svg",
+      "bytes": 8165,
+      "sha256": "a4968ac5d40aed43df70a275862ea83ee147742b152aa5b0ea1e931e28260067"
+    },
+    {
+      "path": "branding/mark-monochrome.svg",
+      "bytes": 185,
+      "sha256": "e39bd88b1ed79d594a79979bfac39ca5491eb1a47b28817a16d9ec2025bdeb3e"
+    },
+    {
+      "path": "branding/mark-on-dark.svg",
+      "bytes": 370,
+      "sha256": "e7b779bd3bcf0061e536f382478a04a5425065fd5c966a563c5b537017dd630a"
+    },
+    {
+      "path": "branding/mark.svg",
+      "bytes": 323,
+      "sha256": "555eae32a317fc08a79dea899bba6839b1ab41e813b582aad9d3b1e2aa78c44d"
+    },
+    {
+      "path": "branding/previews/adaptive-circle-108.png",
+      "bytes": 5317,
+      "sha256": "73c221d583e59eff2d181889d337ba66fc41137e978dacfe261331fbd0c1ff8f",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA"
+    },
+    {
+      "path": "branding/previews/adaptive-rounded-square-108.png",
+      "bytes": 3638,
+      "sha256": "13eb15ba71411acddd71aa4fb14246e7938040e34036be6cc19b3dfc51d1892a",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA"
+    },
+    {
+      "path": "branding/previews/icon-48.png",
+      "bytes": 1015,
+      "sha256": "cb69edada847f1bf582bfa080a4c461f46469484c66c88f518960fa19bb8c06c",
+      "width": 48,
+      "height": 48,
+      "mode": "RGB"
+    },
+    {
+      "path": "branding/previews/icon-96.png",
+      "bytes": 1962,
+      "sha256": "568393ae86c00f5b5a2b6f9f565a396459f2a67e50c419794ed25264eecf9e8f",
+      "width": 96,
+      "height": 96,
+      "mode": "RGB"
+    },
+    {
+      "path": "branding/previews/monochrome-108.png",
+      "bytes": 1042,
+      "sha256": "970fad3a75c77e60fa495dece3a2e44277b3627a0c9b1b4ff614b3d3e140cbb5",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA"
+    },
+    {
+      "path": "branding/wordmark.svg",
+      "bytes": 7861,
+      "sha256": "bf20924f1c7caa955f495dc181156be5e0d57d71ddbeeb53dd0ab28919eaf502"
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "bytes": 437587,
+      "sha256": "e61236dcf911e3cd10f54463cd0bd36ce430e26b6e908f1748b8836f0d8c4371",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB"
+    },
+    {
+      "path": "release/google-play/graphics/icon-512.png",
+      "bytes": 7761,
+      "sha256": "8b3f9603437945612ee4148a94d72a789b66a770c5f05ade87bb3a0ff1907568",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    }
+  ],
+  "scope_limits": [
+    "No images, SVG geometry, fonts, artwork, application code or production ledger were regenerated or edited.",
+    "No new pixel inspection, device verification, trademark clearance or external publication is claimed.",
+    "The generator was imported for its status function only; main() was not executed."
+  ],
+  "next_action": "Root publishes this correction as an individual task. Scene001 remains provisional until its own recalibration and review; promotional derivatives then need replacement and a new independent review."
+}

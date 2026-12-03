@@ -424,8 +424,8 @@
     {
       "id": "T025",
       "title": "Add read-only collection similarity review with verified source bytes",
-      "status": "verified_pending_remote_commit",
-      "commit": null,
+      "status": "verified",
+      "commit": "4604a2567f0dbed8310fa13207382f22e575aa2b",
       "evidence": [
         "docs/evidence/collection-similarity.json"
       ],
@@ -436,7 +436,8 @@
       "limitations": [
         "Current collection sample is three images; ranking precision across366 is unmeasured",
         "366-descriptor measurement excludes image loading and is not Android performance"
-      ]
+      ],
+      "remote_verification": "Fetched main; all13 task files matched exact remote bytes"
     },
     {
       "id": "T026",
@@ -460,6 +461,18 @@
       "owner_numerical_score": null,
       "remote_verification": "All18 task files and three decoded original image blobs matched exact reviewed bytes",
       "remote_receipt": "production/receipts/013-owner-restored.json"
+    },
+    {
+      "id": "T028",
+      "title": "Keep provisional artwork out of promotional publication approval",
+      "status": "verified_pending_remote_commit",
+      "commit": null,
+      "evidence": [
+        "docs/evidence/brand-publication-status.json"
+      ],
+      "existing_graphic_files_unchanged": 14,
+      "promotional_publication_allowed": false,
+      "scope": "Retain logo/icon integration review; scene001 feature derivatives remain development-only until artwork and promotional review finish"
     }
   ],
   "blockers": [

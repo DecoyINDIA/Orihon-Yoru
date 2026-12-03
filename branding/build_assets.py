@@ -114,7 +114,32 @@ def contrast(a: str, b: str) -> float:
     return (first + .05) / (second + .05)
 
 
+def promotional_publication(source_metadata: dict) -> dict:
+    """Describe prepared derivatives without granting publication approval."""
+    source_status = source_metadata['status']
+    provisional = source_status == 'provisional'
+    return {
+        'status': 'provisional_development_asset' if provisional else 'prepared_requires_review',
+        'publication_allowed': False,
+        'source_scene_id': source_metadata['scene_id'],
+        'source_artwork_status': source_status,
+        'source_master_sha256': source_metadata['master']['sha256'],
+        'governing_owner_commit': source_metadata.get('artistic_reassessment', {}).get('owner_commit'),
+        'reason': ('Scene001 artistic approval is reopened. Recalibrate and approve the artwork, '
+                   'refresh its promotional derivatives, then independently review the final graphic.'
+                   if provisional else
+                   'Prepared derivatives require independent promotional review and project release gates; '
+                   'source artwork approval does not approve store publication.'),
+        'affected_artifacts': ['branding/feature-layout.svg',
+                               'release/google-play/graphics/feature-1024x500.png'],
+    }
+
+
 def main() -> None:
+    master = ROOT/'artwork/001/master.png'
+    source_metadata = json.loads(master.with_name('metadata.json').read_text())
+    if hashlib.sha256(master.read_bytes()).hexdigest() != source_metadata['master']['sha256']:
+        raise ValueError('Scene001 master differs from its metadata; verify artwork before deriving assets')
     OUT.mkdir(exist_ok=True)
     PLAY.mkdir(parents=True, exist_ok=True)
     (OUT / "previews").mkdir(exist_ok=True)
@@ -154,8 +179,8 @@ def main() -> None:
     draw_mark(mono,monochrome,0,0,4)
     mono.resize((108,108),Image.Resampling.LANCZOS).save(OUT/'previews/monochrome-108.png')
 
-    # Gallery-like promotional layout, using an existing approved artwork only.
-    master = ROOT/'artwork/001/master.png'
+    # Prepared promotional layout. Source status is recorded below; rendering
+    # a provisional development artwork does not approve its publication.
     scene = Image.open(master).convert('RGB')
     canvas = Image.new('RGB',(2048,1000),NIGHT)
     art = ImageOps.fit(scene,(1004,1000),method=Image.Resampling.LANCZOS,centering=(.5,.66))
@@ -197,6 +222,7 @@ def main() -> None:
     report={
         'schema_version':1,'artwork_source':'artwork/001/master.png',
         'artwork_sha256':hashlib.sha256(master.read_bytes()).hexdigest(),
+        'promotional_publication':promotional_publication(source_metadata),
         'native_artwork_dimensions':list(scene.size),
         'feature_artwork_crop':'Aspect-preserving cover crop, centered horizontally and at 66% of excess vertical extent; original artwork unchanged.',
         'palette_contrast_on_night':{name:round(contrast(color,NIGHT),2) for name,color in [('paper',PAPER),('mist',MIST),('lamplight',WARM)]},
