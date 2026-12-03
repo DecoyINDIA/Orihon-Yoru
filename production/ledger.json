@@ -473,19 +473,24 @@
     {
       "id": "T027",
       "title": "Add real LOCK/BOTH and enlarged-type landscape device checks",
-      "status": "compiled_and_independently_reviewed_pending_device_execution",
+      "status": "device_execution_incomplete_timeout",
       "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
       "evidence": [
         "docs/evidence/device-scope-extension.json"
       ],
       "expected_device_tests": 6,
       "new_device_cases": 2,
-      "new_cases_executed": 0,
+      "new_cases_executed": 1,
       "ci_harness_fixture_tests_passed": 30,
-      "limitation": "ApplyDialog reachability at200% type and short landscape remains an explicit risk under test; source compilation is not a device result",
+      "limitation": "Enlarged-type landscape began but produced no terminal result before the8-minute timeout; LOCK/BOTH was not reached. Neither a six-test pass nor a dialog-clipping defect is established.",
       "remote_verification": "Fetched main; all8 source, plan, evidence and ledger blobs matched exact bytes",
       "hosted_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47128175100",
-      "execution_update": "Hosted runner reported two passing cases followed by an8-minute timeout during the enlarged-type landscape case. Exact artifacts are under review; no six-test pass or dialog defect is claimed."
+      "execution_update": "Hosted runner reported two passing cases followed by an8-minute timeout during the enlarged-type landscape case. Exact artifacts are under review; no six-test pass or dialog defect is claimed.",
+      "execution_evidence": "docs/evidence/ci-13dd4cf.json",
+      "actual_device_passes": 2,
+      "actual_incomplete_cases": 1,
+      "actual_not_started_cases": 3,
+      "new_cases_completed": 0
     },
     {
       "id": "T028",
@@ -526,14 +531,53 @@
     {
       "id": "T030",
       "title": "Reconcile Play declaration inputs with verified permissions and privacy gaps",
-      "status": "verified_locally_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "docs/evidence/play-declaration-update.json"
       ],
       "application_code_changes": false,
       "relative_links_verified": 9,
       "independent_review": "release_review",
-      "scope": "Correct stale removal/startup statements using actual086 device evidence; full in-app policy and final public policy/contact publication remain pending"
+      "scope": "Correct stale removal/startup statements using actual086 device evidence; full in-app policy and final public policy/contact publication remain pending",
+      "commit": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
+      "remote_verification": "Fetched main; all3 task files matched exact remote bytes"
+    },
+    {
+      "id": "T031",
+      "title": "Preserve exact-build partial device results and investigate landscape timeout",
+      "status": "verified_evidence_pending_remote_commit",
+      "tested_commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+      "evidence": [
+        "docs/evidence/ci-13dd4cf.json"
+      ],
+      "jvm_tests_passed": 70,
+      "ci_harness_fixture_tests_passed": 30,
+      "actual_device_passes": 2,
+      "actual_device_incomplete": 1,
+      "actual_device_not_started": 3,
+      "actual_pngs_independently_inspected": 7,
+      "root_png_spot_checks": 3,
+      "lint_errors": 0,
+      "lint_warnings": 23,
+      "scope": "Failure record and bounded diagnosis; no successful six-case or enlarged-type layout verdict",
+      "next_action": "Separate test-only bounded readiness/scroll correction and diagnostic phases, preserving all six intended assertions"
+    },
+    {
+      "id": "T032",
+      "title": "Bound native configuration and test scroll progress; retain exact failure diagnostics",
+      "status": "compiled_and_reviewed_pending_exact_six_case_device_retry",
+      "evidence": [
+        "docs/evidence/layout-test-synchronization.json"
+      ],
+      "new_application_behavior": false,
+      "host_fixture_tests_passed": 30,
+      "expected_device_cases": 6,
+      "corrected_device_cases_completed": 0,
+      "source_reviewers": [
+        "engineering_audit",
+        "root"
+      ],
+      "limitation": "Individual framework calls may still stall;90-second thread snapshots and unchanged8-minute CI deadline expose failures. Local combined build contains other pending work and is not the six-case CI artifact."
     }
   ],
   "blockers": [
@@ -549,7 +593,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Recompose061 after the verified037 boundary. Preserve and diagnose the exact13dd large-font instrumentation timeout; publish completed cache/live tasks and release-document corrections separately.",
+  "next_action": "Publish and verify the related six-test correction/failure-evidence checkpoint; protect its exact hosted result while continuing061 art. Runtime lifecycle plus seventh device scope and offline policy remain subsequent verified chunks.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -560,16 +604,17 @@
     "authoritative_source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6"
   },
   "owner_directives_acknowledged": {
-    "commit": "a9a5f9788d70efd3cbb54a1e88d561dfb1d5f8e1",
+    "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
     "catalogue_commit": "6170608",
     "files": [
       "docs/OWNER_DIRECTIVES.md",
       "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
-      "docs/MASTER_ARTWORK_CATALOGUE.txt"
+      "docs/MASTER_ARTWORK_CATALOGUE.txt",
+      "OWNER-DIRECTIVE-2026-12-03-BATCH-COMMITS.md"
     ],
-    "status": "All three latest owner updates read and adopted. Exact preferred lighthouse restored without regeneration. Actual railway reference retrieved and inspected by root and an independent reviewer. Recovery resumes the verified checkpoint without restarting completed work.",
-    "previous_commit": "4db6455850c5e170207b4232cd4b41a51139784d"
+    "status": "Latest batching directive read and adopted. Related work is grouped into verified production checkpoints; no push per minor edit or tool operation. Individual artwork remains a meaningful reviewed unit; its remote receipt may join the next checkpoint. Existing art, catalogue and completion standards remain in force.",
+    "previous_commit": "a9a5f9788d70efd3cbb54a1e88d561dfb1d5f8e1"
   },
   "artwork_requiring_revision": [
     {
@@ -678,5 +723,13 @@
       "disposition": "Left Just released study developed into the final portrait; right A small gathering not selected. Neither study counted as a completed wallpaper.",
       "review": "artwork/037/review-composition-studies.json"
     }
-  ]
+  ],
+  "execution_policy": {
+    "owner_commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
+    "meaningful_chunks": true,
+    "minor_edit_pushes": false,
+    "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
+    "current_chunk": "Exact13dd failure evidence and bounded six-case instrumentation correction,62 task files plus ledger",
+    "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
+  }
 }

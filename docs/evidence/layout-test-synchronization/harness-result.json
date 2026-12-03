@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/ci",
+    "-p",
+    "test_device_harness.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests": 30,
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "273233aa56415e3bd2069a25a1fe4cad65555599e28a2b8de22165d548cb0d82",
+    "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+    "tools/ci/test_device_harness.py": "fd8b60dd16b54739d0861991221159bc3aba40dc2810bcb4f59228fa7c1d7103"
+  },
+  "inputs_unchanged": true,
+  "scope": "Host-side protocol/artifact fixtures and unchanged six-test identity guard; not Android execution."
+}

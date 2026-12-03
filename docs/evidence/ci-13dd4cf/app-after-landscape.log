@@ -1,0 +1,44 @@
+12-03 14:38:37.097  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@d84edea in: PAUSED
+12-03 14:38:37.097  2021  2021 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@d84edea
+12-03 14:38:37.108  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@d84edea in: STOPPED
+12-03 14:38:37.121  2021  2021 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@d84edea
+12-03 14:38:37.139  2021  2021 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@7e49abc
+12-03 14:38:37.139  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@d84edea in: DESTROYED
+12-03 14:38:37.139  2021  2021 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 14:38:37.142  2021  2021 D ViewRootImpl: Skipping stats log for color mode
+12-03 14:38:37.146  2021  2021 I ihon.yoru.debug: AssetManager2(0x71327a73c658) locale list changing from [] to [en-US]
+12-03 14:38:37.153  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: PRE_ON_CREATE
+12-03 14:38:37.153  2021  2021 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-03 14:38:37.164  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: CREATED
+12-03 14:38:37.164  2021  2021 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@db24f3b
+12-03 14:38:37.164  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: STARTED
+12-03 14:38:37.164  2021  2021 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@db24f3b
+12-03 14:38:37.170  2021  2021 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 14:38:37.171  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: RESUMED
+12-03 14:38:37.171  2021  2021 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@db24f3b
+12-03 14:38:37.526  2021  2021 D InsetsController: hide(ime(), fromIme=false)
+12-03 14:38:37.527  2021  2021 I ImeTracker: com.orihon.yoru.debug:7f5ffdaf: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-03 14:38:37.598  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: PAUSED
+12-03 14:38:37.599  2021  2021 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.orihon.yoru.MainActivity@db24f3b
+12-03 14:38:37.609  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: STOPPED
+12-03 14:38:37.609  2021  2021 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.orihon.yoru.MainActivity@db24f3b
+12-03 14:38:37.637  2021  2021 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@5725b9c
+12-03 14:38:37.638  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@db24f3b in: DESTROYED
+12-03 14:38:37.638  2021  2021 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 14:38:37.642  2021  2021 D ViewRootImpl: Skipping stats log for color mode
+12-03 14:38:37.657  2021  2021 I ihon.yoru.debug: AssetManager2(0x71327a733cd8) locale list changing from [] to [en-US]
+12-03 14:38:37.662  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@4fc4787 in: PRE_ON_CREATE
+12-03 14:38:37.662  2021  2021 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-03 14:38:37.671  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@4fc4787 in: CREATED
+12-03 14:38:37.671  2021  2021 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.orihon.yoru.MainActivity@4fc4787
+12-03 14:38:37.671  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@4fc4787 in: STARTED
+12-03 14:38:37.672  2021  2021 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.orihon.yoru.MainActivity@4fc4787
+12-03 14:38:37.674  2021  2021 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 14:38:37.676  2021  2021 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@4fc4787 in: RESUMED
+12-03 14:38:37.676  2021  2021 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.orihon.yoru.MainActivity@4fc4787
+12-03 14:38:37.945  2021  2021 D InsetsController: hide(ime(), fromIme=false)
+12-03 14:38:37.945  2021  2021 I ImeTracker: com.orihon.yoru.debug:69d10f0c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-03 14:38:38.137  2021  2027 W ihon.yoru.debug: Cleared Reference was only reachable from finalizer (only reported once)
+12-03 14:42:23.421  2021  2140 I ihon.yoru.debug: Waiting for a blocking GC ProfileSaver
+12-03 14:42:23.436  2021  2140 I ihon.yoru.debug: WaitForGcToComplete blocked ProfileSaver on Background for 14.952ms
+12-03 14:46:05.933  2021  2423 V UiAutomation: Init UiAutomation@1d20c32[id=-1, displayId=0, flags=0]

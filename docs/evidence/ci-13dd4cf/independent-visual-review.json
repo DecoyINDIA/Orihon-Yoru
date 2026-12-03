@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T14:50:05.514525+00:00",
+  "reviewer": "catalogue_art independent sub-agent",
+  "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "scope": "Read-only actual-pixel review of the seven available portrait screenshots00–06 from this exact run, plus PNG/sidecar integrity checks. No app source edit.",
+  "device_scope": {
+    "api": 36,
+    "device": "Android SDK built for x86_64 emulator",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17,
+    "font_scale": 1,
+    "orientation": 1,
+    "screen_dp": [
+      411,
+      731
+    ],
+    "capture_pixels": [
+      1080,
+      1920
+    ]
+  },
+  "finding": "No new concrete portrait visual defect found in these seven captured states.",
+  "images": [
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/00-welcome-system-light.png",
+      "sha256": "c609912b07875e84614c8fc69af533d04b0b0ec15f4109949e3ba31882713e94",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/00-welcome-system-light.json",
+      "sidecar_sha256": "875f56382d228eb09c34de2177d0d15453b3349ce8ea2b61f04fca72ceebcf6f",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "Decoded artwork, both headline lines, explanatory copy, rotation toggle and full Enter Yoru button are visible. No loading state or clipped action is shown."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/01-tonight-system-light.png",
+      "sha256": "c5b9860fca037230e207c0f446ba17553ef6a6efdbf009ada9ce00b5205d4321",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/01-tonight-system-light.json",
+      "sidecar_sha256": "ad148f64dd60f2840b67f4a72800013feaa57e637b187e3818ece419f224d0cf",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "Date, complete hero, scene title/category, full Set wallpaper action, bookmark and bottom navigation are visible without overlap."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/02-scene-detail-system-light.png",
+      "sha256": "987252358ba1d53bdb60b2f1a095197d235a574b759af73ac848838ed386cdb6",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/02-scene-detail-system-light.json",
+      "sidecar_sha256": "8c436feccc79b15d948b6d2a1d5d79e216ed0f40ac3d6d4f304fd71bb21bcec3",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "The complete portrait artwork fits in the initial frame, including its upper sky and lower water. Back, bookmark and the sticky Set wallpaper action remain visible."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/03-apply-preview-system-light.png",
+      "sha256": "ac472f0212cc399bad6bc9c8b65c5c1b9b270c2b6ed658b6917c5ba1a9212898",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/03-apply-preview-system-light.json",
+      "sidecar_sha256": "03c9689b7ee0021fb2cab1f802e6510d36659420f4fc2995c62ad310b079ac50",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "The dark modal title, all manual-choice explanatory text, Home/Lock/Both targets, Cancel and Set wallpaper actions are fully legible at this captured font scale."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/04-collection-system-light.png",
+      "sha256": "2c920795a91415fd452afa5f0fc083ca88000a183b300bd672247addf6a771a9",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/04-collection-system-light.json",
+      "sidecar_sha256": "e37980d60bfa303c787795b152dafdac50e2077204bcf2c561a3c996b36575eb",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "Heading/count, search field, theme filter, Saved filter and bookmark controls are visible. The restored red/ivory lighthouse appears in the second tile. Gallery content continues below the scroll viewport; that is not a clipped-action defect."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/05-settings-system-light.png",
+      "sha256": "ceabfb5fa0b3427c0035205339b5dea772bb1fdc758dbddcfdc379c8a27b1fd8",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/05-settings-system-light.json",
+      "sidecar_sha256": "21db6a104c0201c35fb8fd741d2680d0515f54d9fb73d418f11c3512ca425379",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "Visible heading, daily rotation toggle, destination choices, timing qualification, live-wallpaper explanation and picker button are legible. The captured page is dark."
+    },
+    {
+      "file": "research/ci/13dd4cf/device/screenshots/06-privacy-system-light.png",
+      "sha256": "ccd3408a6e8af2c68ccef4414b88634fff65e5aed47a019d09df13650ec246fd",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sidecar": "research/ci/13dd4cf/device/screenshots/06-privacy-system-light.json",
+      "sidecar_sha256": "f6d4d3cacf64d0057ec5bc7111ad602ae42b76700ad1b58bcf9dccfd1e83f77f",
+      "sidecar_matches_actual_png": true,
+      "actual_pixels_inspected": true,
+      "observations": "The dark privacy dialog displays both complete paragraphs and its Close action. The dimmed background is visually separate; this does not establish accessibility focus containment."
+    }
+  ],
+  "confirmed_in_captured_pixels": [
+    "All pictured app surfaces and dialogs remain dark under the sidecars’ system-light configuration.",
+    "The previously corrected Welcome/Tonight action visibility and initial full-portrait SceneDetail framing remain visible in this run.",
+    "The normal-font portrait ApplyDialog presents all target controls and actions without clipping.",
+    "The named captured states match their labels; Welcome is not an Opening/loading frame."
+  ],
+  "artwork_scope": "This exact development run displays provisional001 and the prior provisional037, alongside the restored original013. It does not show the newly processed037 replacement and does not establish store-ready screenshots or new artistic approval.",
+  "execution_scope_reported_by_release_review": {
+    "complete_run_pass": false,
+    "reported_completed_tests": 2,
+    "planned_tests": 6,
+    "reported_result": "Dark-screen and ordinary-worker tests passed; the enlarged-font/landscape case stalled before any10+ screenshot and the instrumentation command timed out with status124.",
+    "review_does_not_independently_certify_test_execution": true
+  },
+  "explicitly_unverified": [
+    "200% text scaling, landscape layout and enlarged-text ApplyDialog reachability; no corresponding screenshot or completed result exists in the supplied captures.",
+    "TalkBack reading order, focus containment, keyboard traversal and semantics of nested dialogs.",
+    "Transient startup flashes, animation preference behavior or transitions between these still frames.",
+    "The incomplete run’s remaining tests, including its new LOCK/BOTH cases.",
+    "Physical-device/OLED rendering, production-release performance or a complete accessibility audit."
+  ],
+  "changes": "Only this new research review record was written. All seven original PNGs and sidecars remain unchanged."
+}

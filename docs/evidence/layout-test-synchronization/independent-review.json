@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T15:01:50.551362+00:00",
+  "reviewer": "/root/engineering_audit",
+  "scope": "Independent read-only challenge of the test-only synchronization/diagnostic response to the exact13dd timeout. No production app change and no device-pass inference.",
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "273233aa56415e3bd2069a25a1fe4cad65555599e28a2b8de22165d548cb0d82",
+    "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "finding": "No blocking scoped source issue identified; current implementation is suitable for targeted compilation and an actual diagnostic device retry.",
+  "inspected_boundaries": [
+    "The font-scale and orientation transitions are serialized. A native main-Handler/lifecycle observer waits for an actual RESUMED MainActivity with the requested Configuration and a fresh OnDraw/post-draw callback from its attached, visible window; dimensions must agree with orientation.",
+    "Lifecycle registration, activity access, listener maps and listener removal run on main. Atomic cancellation flags protect queued work after deadline; CountDownLatch waits use20-second deadlines without Compose idling in their conditions.",
+    "The native barrier rechecks lifecycle/configuration/window attachment after the draw before accepting its snapshot. It does not accept only a global setting update or a fixed sleep as ready.",
+    "The scroll helper keeps unclipped size versus clipped bounds checks and the original1-pixel tolerance. It finds a real ScrollBy ancestor, accounts for axis/reverse/RTL direction, requires an accepted action and observed position progress, and bounds its own iteration count and elapsed deadline.",
+    "A clipped control without a scrollable ancestor or a target larger than the viewport fails explicitly. There is no direct invocation of a hidden button or removal of target-selection, full-visibility, portrait-ratio or wallpaper-ID assertions.",
+    "Phase records distinguish transition readiness, Compose readiness, first scroll and capture boundaries. The90-second watchdog records real thread stacks and last phase; it does not turn a timeout into a successful assertion.",
+    "Restoration writes an incomplete record before attempting system changes, verifies the restored setting and configuration, and retains the original failure while adding restoration failure as suppressed. The probe is closed after recording restoration outcome.",
+    "All six named test methods match the unchanged committed plan. Other baseline cases keep their behavior; the new bounded scroll helper is used by the enlarged-type case."
+  ],
+  "limits": [
+    "A source review cannot establish which unbounded boundary the13dd run actually entered; preserved logs lack the required stack/phase evidence.",
+    "Only the native waits and scroll iteration/progress rules are bounded by this helper. Individual Compose semantics/frame-synchronization calls may still block; the90-second stack snapshot and existing outer8-minute CI deadline remain diagnostic containment.",
+    "Compilation is in progress at record creation and is reported separately. No successful six-case device run, large-font layout result, screenshot or restoration result is claimed.",
+    "Actual platform scheduling and failures during process termination are outside this helper review; finally cannot be guaranteed after external process termination."
+  ],
+  "tests_matched_to_plan": [
+    "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+    "savedArtworkAndDestinationSurviveActivityRecreation",
+    "acceptedWallpaperApplyCommitsTheActualPlatformId",
+    "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+    "lockAndBothApplicationsCommitTheActualSurfaceIds",
+    "largeTextAndShortLandscapeKeepControlsReachable"
+  ],
+  "source_changes_by_reviewer": false
+}

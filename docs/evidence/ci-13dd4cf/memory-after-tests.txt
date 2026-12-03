@@ -1,0 +1,66 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 520585 Realtime: 520585
+
+** MEMINFO in pid 2021 [com.orihon.yoru.debug] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    22159    22100        0        0    25820    36980    28244     3890
+  Dalvik Heap     7974     7824        0        0    15508    13954     6977     6977
+ Dalvik Other    12850     6188        0        0    20120                           
+        Stack     1472     1472        0        0     1484                           
+       Ashmem       13        0        0        0      612                           
+    Other dev       14        0       12        0      324                           
+     .so mmap     3270      772      260        0    41868                           
+    .jar mmap     3567        0      152        0    49304                           
+    .apk mmap      291        0       48        0     1684                           
+    .ttf mmap       53        0        0        0      320                           
+    .dex mmap       14        0        0        0      944                           
+    .oat mmap       37        0        0        0     1832                           
+    .art mmap     9974     9520        0        0    32088                           
+   Other mmap     3748        4      152        0     9084                           
+      Unknown    73143    73136        0        0    74044                           
+        TOTAL   138579   121016      624        0   275036    50934    35221    10867
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    17344                          47596
+         Native Heap:    22100                          25820
+                Code:     1404                         109432
+               Stack:     1472                           1484
+            Graphics:        0                              0
+       Private Other:    79320
+              System:    16939
+             Unknown:                                   90704
+ 
+           TOTAL PSS:   138579            TOTAL RSS:   275036      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       16         ViewRootImpl:        1
+         AppContexts:        8           Activities:        2
+              Assets:       10        AssetManagers:        0
+       Local Binders:       26        Proxy Binders:       54
+       Parcel memory:        9         Parcel count:       39
+    Death Recipients:        0             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      463                             42
+ Other (nonmalloced):       91                             64
+   Bitmap (malloced):        3                           8393
+ 
+ SQL
+         MEMORY_USED:      303
+  PAGECACHE_OVERFLOW:      165          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104             18    67   214     1  /data/user/0/com.orihon.yoru.debug/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             21    23    46     1  /data/user/0/com.orihon.yoru.debug/no_backup/androidx.work.workdb (1)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             90           264           354  /data/user/0/com.orihon.yoru.debug/no_backup/androidx.work.workdb

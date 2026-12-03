@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Synchronize the six-case layout test with native configuration changes and bound scroll progress",
+  "status": "Independently reviewed and locally compiled; corrected device execution is pending.",
+  "baseline_evidence": "docs/evidence/ci-13dd4cf.json",
+  "baseline_commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "demonstrated_baseline": "Two cases passed, then the enlarged-type/landscape case did not finish before the external eight-minute deadline. Android reached a resumed/drawn landscape Activity. No enlarged-type screenshot or restoration record was produced; the exact blocked call is unproven.",
+  "changes": [
+    "Serialize actual font-scale and orientation changes. A native lifecycle observer waits for the matching resumed MainActivity and a fresh draw from its attached, correctly sized window before any Compose synchronization. Each native wait has a 20-second latch deadline.",
+    "Replace the layout test's potentially endless performScrollTo calls with at most 12 real semantics scroll actions, a 20-second loop deadline, actual position-progress checks and the original full-visibility assertions. No invisible control is clicked as a shortcut.",
+    "Persist named configuration, Compose-readiness, scroll and capture phases. If still active after 90 seconds, collect actual JVM thread stacks without reporting success or suppressing the failure.",
+    "Record restoration as incomplete before attempting it; restore font and requested orientation through the bounded native barrier, record actual restored values, and preserve the original assertion failure if restoration also fails.",
+    "Keep the six original test identities, destination/history assertions, screenshot controls and isolated-emulator opt-in. No application behavior, workflow, test plan or artwork changed in this correction."
+  ],
+  "bounds": {
+    "native_wait_seconds": 20,
+    "scroll_max_actions": 12,
+    "scroll_loop_deadline_seconds": 20,
+    "diagnostic_thread_snapshot_after_seconds": 90,
+    "unchanged_ci_instrumentation_deadline_seconds": 480
+  },
+  "verification": {
+    "independent_source_review": {
+      "engineering_audit": "No unresolved blocking source-review finding; full record preserved.",
+      "root": "Reviewed actual class diff and native probe; no blocking finding. Source review only, not a device result."
+    },
+    "host_protocol_artifact_fixtures": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "local_combined_build": {
+      "exit_code": 0,
+      "elapsed_seconds": 82.779,
+      "commands": [
+        ":app:lintDebug",
+        ":app:assembleDebug",
+        ":app:bundleDebug",
+        ":app:assembleDebugAndroidTest"
+      ],
+      "input_files": 149,
+      "all_recorded_inputs_unchanged": true,
+      "lint_errors": 0,
+      "lint_warnings": 22
+    },
+    "corrected_device_cases_executed": 0,
+    "local_test_apk": {
+      "sha256": "ebf60ed1ea3065ed2d1b89af87bddd208590754d422dd29744209be4e7cdeada",
+      "scope": "The combined local working tree includes pending cache, live-renderer and offline-policy changes plus the seventh memory-measurement class. This proves compilation of the corrected sources; it is not a CI input artifact or device result for this six-test checkpoint."
+    }
+  },
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "273233aa56415e3bd2069a25a1fe4cad65555599e28a2b8de22165d548cb0d82",
+    "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "limitations": [
+    "Native configuration and scroll-loop controls are bounded, but underlying individual Compose framework calls can still block. Phase/thread diagnostics and the unchanged outer CI timeout expose that failure; they do not manufacture a completed case.",
+    "No root cause is retroactively assigned to the original timeout without a thread trace. Both the detached-root frame wait and no-progress scroll path are source-supported candidates.",
+    "No successful font/layout, LOCK/BOTH, physical-device, accessibility or release-readiness result is claimed before the exact follow-up run."
+  ],
+  "next_action": "Publish the correction with the preserved related 13dd failure evidence, then run the unchanged six-test plan on exact same-build APK artifacts and review its raw outcome and captures.",
+  "evidence_sha256": {
+    "harness-result.json": "b781b9d1ff4992c33ec7f913be0b4a68364eacf3b7c422abd2b5b06e28d57908",
+    "harness-tests.txt": "cb7eb6001489c98acaba3a393c2b769567b36beb384eb6b915a97c230d995b82",
+    "independent-review.json": "e0298dfa5787b20982bb29018929c5c7ac13b1b4e4dd8225c1baa8595d313f75",
+    "local-artifact-verification.json": "16a0f59da6b58a3f8258ee028611495d7ebe3a84ff3550edb1d6f93ce631f326",
+    "local-build-inputs.json": "01e1a7a9fabaa3f26a64a9e2163e76b8a50ff5050b0af3d93b0ac4a175076d69",
+    "local-build-result.json": "4114af3a08be8c3aaff435b003fecb86ef61b4b49cdef51a5881fddf79643152",
+    "local-build.log": "9768ce6a1b917206b2460ab8d6329c6c1f8c2d5fbd6cdfb912b35d76c0f98fba"
+  }
+}

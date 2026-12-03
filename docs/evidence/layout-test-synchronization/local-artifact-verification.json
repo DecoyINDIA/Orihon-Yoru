@@ -1,0 +1,97 @@
+{
+  "recorded_at_utc": "2026-12-03T15:03:20.816405+00:00",
+  "scope": "Actual local debug APK/AAB bytes after the coordinated source build; no production release or successful device execution claimed. Canonical Gradle input declarations remain pending.",
+  "canonical_policy": {
+    "path": "release/PRIVACY_POLICY.md",
+    "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "bytes": 4373
+  },
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "cfb89ac1737225e87fcee7981093113d322d65bad5fb0625761081257f03c195",
+      "bytes": 15151188,
+      "variant": "debug",
+      "production_signed": false,
+      "policy_entry": "assets/privacy-policy.md",
+      "policy_bytes": 4373,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "canonical_policy_exact_match": true,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "bundled_artwork": [
+        {
+          "id": 1,
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "dfe62f94f7481bab253359c048da91f9941e13b7dcf701069bb0382b5f874b15",
+      "bytes": 13177395,
+      "variant": "debug",
+      "production_signed": false,
+      "policy_entry": "base/assets/privacy-policy.md",
+      "policy_bytes": 4373,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "canonical_policy_exact_match": true,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "bundled_artwork": [
+        {
+          "id": 1,
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "ebf60ed1ea3065ed2d1b89af87bddd208590754d422dd29744209be4e7cdeada",
+      "bytes": 1201721,
+      "variant": "androidTest/debug",
+      "executed": false,
+      "scope": "Contains both the corrected six-test class and the separately pending cache-measurement class from the combined local working tree. Not a CI device-input artifact for the six-test commit."
+    }
+  ],
+  "lint": {
+    "errors": 0,
+    "warnings": 22,
+    "warnings_by_id": {
+      "OldTargetApi": 1,
+      "GradleDependency": 2,
+      "NewerVersionAvailable": 1,
+      "ObsoleteSdkInt": 1,
+      "UnusedResources": 15,
+      "MonochromeLauncherIcon": 1,
+      "UseKtx": 1
+    },
+    "report": "app/build/reports/lint-results-debug.xml",
+    "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249"
+  },
+  "permissions_dump": "/workspace/scratch/96fada439f82/research/offline-policy-apk-permissions.txt",
+  "permissions_dump_sha256": "d758e7d9bd5052ddb8134dab71c32ee365ca7cef08c57199078d376e596747aa",
+  "network_and_unused_foreground_permissions_absent": true
+}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="AndroidJUnitRunner" tests="3" failures="0" skipped="0" errors="1">
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="realScreensAndApplyPreviewRemainDarkUnderLightSystem" />
+  <testcase classname="yoru.ci" name="instrumentation_protocol">
+    <error message="Device run did not satisfy the committed plan">adb/timeout process exited with status 124
+Expected one normal final instrumentation code -1; observed []
+Expected tests did not finish: com.orihon.yoru.YoruDeviceSmokeTest#acceptedWallpaperApplyCommitsTheActualPlatformId, com.orihon.yoru.YoruDeviceSmokeTest#largeTextAndShortLandscapeKeepControlsReachable, com.orihon.yoru.YoruDeviceSmokeTest#lockAndBothApplicationsCommitTheActualSurfaceIds, com.orihon.yoru.YoruDeviceSmokeTest#savedArtworkAndDestinationSurviveActivityRecreation
+Executed test identities do not exactly match the committed test plan
+Missing or wrong-count successful JUnit summary</error>
+  </testcase>
+</testsuite>

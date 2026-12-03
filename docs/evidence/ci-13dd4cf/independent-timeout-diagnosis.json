@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T14:51:43.771286+00:00",
+  "scope": "Independent read-only diagnosis of exact13dd device timeout. No app, test, runner, cache or renderer edits; no local build or new device run.",
+  "tested_commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "reviewer": "/root/engineering_audit",
+  "observed_result": {
+    "expected_tests": 6,
+    "started": 3,
+    "completed": 2,
+    "passed": 2,
+    "process_exit": 124,
+    "passed_methods": [
+      "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+    ],
+    "unfinished_method": "largeTextAndShortLandscapeKeepControlsReachable",
+    "remaining_three_tests_not_started": true,
+    "no_terminal_runner_code": true,
+    "no_large_type_capture_or_restoration_record": true,
+    "timeline": [
+      {
+        "log_time": "14:38:36.225",
+        "event": "TestRunner starts enlarged-type/landscape test."
+      },
+      {
+        "log_time": "14:38:37.014",
+        "event": "SettingsShellCmd receives font_scale=2.0."
+      },
+      {
+        "log_time": "14:38:37.171",
+        "event": "First replacement MainActivity is RESUMED after font-scale change."
+      },
+      {
+        "log_time": "14:38:37.676",
+        "event": "Second replacement MainActivity is RESUMED after landscape request."
+      },
+      {
+        "log_time": "14:38:37.865",
+        "event": "WindowManager reports finishDrawing of the relaunched Yoru Activity."
+      },
+      {
+        "log_time": "14:46:05.933",
+        "event": "After outer8min adb timeout, collection observes UiAutomation activity; no test completion."
+      }
+    ],
+    "application_failure_trace": "No app-process exception or ANR was found in the collected interval. No thread dump was collected; absence of such a record is not proof the app or test could not block."
+  },
+  "source_proven_hazards": [
+    {
+      "id": "TEST-CONFIG-001",
+      "test_path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "test_lines": "441-443 and621-630",
+      "fact": "awaitConfiguration puts compose.runOnIdle and compose.activity inside a waitUntil20s condition immediately after requestedOrientation returns. Exact Compose waitUntil checks the deadline only after its condition returns. A nested blocking call is not interrupted by the outer timeout; broad runCatching also obscures an exception if it does return.",
+      "upstream_path": "ui-test-android-1.13.0-sources/androidMain/androidx/compose/ui/test/ComposeUiTest.android.kt",
+      "upstream_lines": "828-855,963-967,1000-1022",
+      "mechanism": "waitForIdle calls waitForNextChoreographerFrame. It chooses an attached root once, posts an animation callback followed by view.post, and loops until frameHit with no deadline or attachment recheck. Detachment during Activity recreation can leave that particular callback unobserved.",
+      "certainty": "The unbounded source path is verified against official versioned sources and resolved-AAR bytecode. Its execution in this failed run is a plausible inference, not established by a thread stack or phase trace."
+    },
+    {
+      "id": "TEST-SCROLL-001",
+      "test_path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "test_lines": "449-451",
+      "fact": "The first large-type tonight_apply.performScrollTo runs before screenshot10. Exact Compose performScrollTo loops while scrollToNode returns true; scrollToNode returns true for a nonzero desired delta without checking the amount actually consumed or progress.",
+      "upstream_path": "ui-test-android-1.13.0-sources/commonMain/androidx/compose/ui/test/Actions.kt",
+      "upstream_lines": "80-94 and104-149",
+      "mechanism": "An impossible/no-progress or residual-rounding scroll could repeat indefinitely. This is another boundary consistent with no new screenshot.",
+      "certainty": "The loop is source-proven; no observed geometry or marker establishes that this run reached it or failed to progress."
+    },
+    {
+      "id": "TEST-CAPTURE-001",
+      "test_path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "test_lines": "674-679",
+      "fact": "capture first calls compose.waitForIdle before DeviceCapture logs any message. No DeviceCapture entry after landscape narrows the stall to an earlier boundary, but does not exclude capture initial waitForIdle.",
+      "certainty": "Source order and missing capture entries verified; exact stuck frame unresolved."
+    }
+  ],
+  "app_review": {
+    "inputs": "Exact committed13dd sources extracted with git show into research/configuration-timeout-source/committed-app; uncommitted cache/live modifications were not treated as tested code.",
+    "findings": [
+      "MainActivity does not declare configChanges, so OS recreation for font scale/orientation is expected and observed.",
+      "MainActivity launches refresh in lifecycle coroutines. Repository.refresh suspends ready.await then switches to Dispatchers.IO for its Mutex; no main-thread runBlocking found in that path.",
+      "The date loop suspends until next local midnight and is canceled/restarted through repeatOnLifecycle; no continuous frame loop or font/orientation state write found.",
+      "Committed ArtworkImage decodes in Dispatchers.IO; ResponsiveArtworkColumn performs bounded measurement without state writes. No concrete blocking-main app defect established by this read."
+    ]
+  },
+  "recommended_next_verification": [
+    "Preserve the failed exact-commit evidence; do not claim clipping or adjust UI based on timeout alone.",
+    "Record flushed phase markers before/after font setting, configuration observation, orientation request, the first semantic scroll, and capture initial synchronization. Include actual Activity identity/lifecycle/configuration without nesting Compose idle waits.",
+    "Observe replacement Activity readiness/configuration through a bounded asynchronous main-thread/lifecycle snapshot before invoking Compose synchronization, rather than invoking runOnIdle inside the configuration-poll condition. Keep actual200percent system font scale, landscape and every layout assertion.",
+    "On a diagnostic deadline, capture test/main thread stacks and current phase before the outer adb timeout, plus restored-setting results. A host timeout alone cannot guarantee the test finally block ran.",
+    "Only change a scroll or product layout after the instrumented phase/geometry identifies its failure. Do not broadly raise the8minute timeout or weaken test identities/assertions."
+  ],
+  "upstream_artifacts": [
+    {
+      "file": "ui-test-junit4-android-1.13.0-sources.jar",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-test-junit4-android/1.13.0/ui-test-junit4-android-1.13.0-sources.jar",
+      "bytes": 27418,
+      "sha256": "d821494fd897f3700f2da23483c021766da5c10c62039d467ae2403750c609f7"
+    },
+    {
+      "file": "ui-test-android-1.13.0-sources.jar",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-test-android/1.13.0/ui-test-android-1.13.0-sources.jar",
+      "bytes": 245260,
+      "sha256": "46af05bfdc009ad1e1e28d280efcca76e6476e6f7a9b9e0286320a5a8f5af28b"
+    },
+    {
+      "file": "core-1.7.0-sources.jar",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/test/core/1.7.0/core-1.7.0-sources.jar",
+      "bytes": 36982,
+      "sha256": "82d0bdf80bebb561b9b46f2dee164fa2d1ae839c99918fb3e1e2939633badba7"
+    },
+    {
+      "file": "junit-1.3.0-sources.jar",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/test/ext/junit/1.3.0/junit-1.3.0-sources.jar",
+      "bytes": 7237,
+      "sha256": "0b89b5e8878c5711831a554e9e76f126f4265b8ff696720f035cc4f9c050a924"
+    }
+  ],
+  "primary_documentation": [
+    {
+      "url": "https://developer.android.com/develop/ui/compose/testing/synchronization",
+      "accessed_on": "2026-12-03",
+      "supports": "Compose actions/assertions synchronize; waitForIdle waits for layout/draw; main-thread synchronization behavior is version-sensitive."
+    },
+    {
+      "url": "https://developer.android.com/guide/components/activities/testing",
+      "accessed_on": "2026-12-03",
+      "supports": "Use ActivityScenario for real Activity lifecycle/configuration testing."
+    }
+  ],
+  "evidence_sha256": {
+    "ci/13dd4cf/device/instrumentation-result.json": "ef0b00a975945c6df7d99d928f18fd3f7cd6678a6378bcf1b021c3be7a2603eb",
+    "ci/13dd4cf/device/instrumentation.txt": "129cd78eb0a94c2d7134049d5575b603c911f736ed33a517b323cf842457ffc3",
+    "ci/13dd4cf/device/logcat.txt": "7e054cb79e7ab79abf40c2852b53d646cf29f9bc465925ee75994deaf8b4fdf1",
+    "ci/13dd4cf/app-after-landscape.log": "eac4db9cea53f400ab2c24d613493a3911734b7698df32e0348bdbeb8a24daf9",
+    "ci/13dd4cf/device-job.log": "d3b3f778591937d73666c7ae8e13b906e259432ed7cdb5056cf1ff546b183d0b",
+    "configuration-timeout-source/ui-test-android-1.13.0-sources/androidMain/androidx/compose/ui/test/ComposeUiTest.android.kt": "61cc4ad645a95b44eebf6ecd60507b32c0a2597bcfdb87ce55056bc89897d880",
+    "configuration-timeout-source/ui-test-android-1.13.0-sources/commonMain/androidx/compose/ui/test/Actions.kt": "3d7f53017daca36fd1c2012178dea41610ba1d76fc6d005a8f9804dd6c4708e9",
+    "configuration-timeout-source/core-1.7.0-sources/androidx/test/core/app/ActivityScenario.java": "8bda0ed4cb0815dfbd3f391f423d0fd9d65dccec6e8b0912a028e0752c34aec1",
+    "configuration-timeout-source/ui-test-junit4-android-1.13.0-sources/androidMain/androidx/compose/ui/test/junit4/AndroidComposeTestRule.android.kt": "56a0ca614947cc6c08388c9aa5d0b81a60790ff256c4b007f537e02442aca1b0"
+  },
+  "committed_app_inputs": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/MainActivity.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/MainActivity.kt",
+      "sha256": "fa39d379a308997ceb19dffd66d9a5e50eed38305339d1fceee8f96f1764e9af"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/YoruApplication.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/YoruApplication.kt",
+      "sha256": "8a8c272ecbf8bde8ace0e60833f61e33a5a116754ad42d46d11ad528961ea122"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/YoruRepository.kt",
+      "sha256": "752f29f5d0c97709210742e9f0b18cfda3c6132243ee93d721e20222fe45e61f"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/ArtworkImage.kt",
+      "sha256": "9432206bb40a0e7f2832a4548eeb825e68ab98e3e60900b6ecc51a6ed3546777"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ResponsiveArtworkColumn.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/ResponsiveArtworkColumn.kt",
+      "sha256": "2564166264f4433571f7d2302a990f728ef8cefd11120fef4773562a71a74afe"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/YoruApp.kt",
+      "sha256": "565f0d1bfff7d1d93912cb95bf152f339dfa5bafdf9df2b80e6381b21db426c2"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/YoruDeviceSmokeTest.kt",
+      "sha256": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "file": "/workspace/scratch/96fada439f82/research/configuration-timeout-source/committed-app/AndroidManifest.xml",
+      "sha256": "8d632f423640935f366f5193a1c6997f32c2f388833d8b169e838fa5f917942f"
+    }
+  ],
+  "frozen_working_sources_unchanged": true,
+  "frozen_source_sha256": {
+    "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a",
+    "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt": "9e6fdef8aa0970a222e6867821f9516a38eba0b3b3cadb6cda23b8a241fa191c",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "conclusion": "The test contains source-proven unbounded synchronization/scroll paths consistent with the timeout. The available device evidence does not identify the exact path and does not prove a product deadlock or clipping defect."
+}

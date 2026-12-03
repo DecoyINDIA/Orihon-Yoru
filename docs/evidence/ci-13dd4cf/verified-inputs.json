@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "test_plan": {
+    "schema_version": 1,
+    "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+    "expected_tests": [
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 15089835,
+      "sha256": "3f2889948ee5d22fa2536a98cb49ae4bdd3278fdcfea85c24502702c4cd8b7d3"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1153212,
+      "sha256": "391cdca4de971d7d394bd34aa695352c00aaf5f8c802d5b56ed260e48d1bdf5d"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 13316639,
+      "sha256": "f7cfc015fe2e6ce0c9e57db0d512242731c8d40d2f8afdc88c0e6ebf0836db35"
+    }
+  ]
+}

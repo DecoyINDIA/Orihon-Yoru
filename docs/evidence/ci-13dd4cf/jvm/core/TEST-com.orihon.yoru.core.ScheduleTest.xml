@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.core.ScheduleTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-03T14:35:11.763Z" hostname="runnervm0j63q" time="0.009">
+  <properties/>
+  <testcase name="timezone change schedules midnight in the newly selected zone" classname="com.orihon.yoru.core.ScheduleTest" time="0.004"/>
+  <testcase name="skipped civil day normalizes to the next valid start" classname="com.orihon.yoru.core.ScheduleTest" time="0.001"/>
+  <testcase name="leap and common year boundaries use actual local dates" classname="com.orihon.yoru.core.ScheduleTest" time="0.002"/>
+  <testcase name="next local midnight is strictly after the current instant" classname="com.orihon.yoru.core.ScheduleTest" time="0.001"/>
+  <testcase name="autumn daylight saving day is 25 hours" classname="com.orihon.yoru.core.ScheduleTest" time="0.0"/>
+  <testcase name="spring daylight saving day is 23 hours" classname="com.orihon.yoru.core.ScheduleTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

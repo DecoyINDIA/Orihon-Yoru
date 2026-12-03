@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "expected_count": 6,
+  "started_count": 3,
+  "completed_count": 2,
+  "passed_count": 2,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "adb_exit_code": 124,
+  "final_codes": [],
+  "passed": false,
+  "errors": [
+    "adb/timeout process exited with status 124",
+    "Expected one normal final instrumentation code -1; observed []",
+    "Expected tests did not finish: com.orihon.yoru.YoruDeviceSmokeTest#acceptedWallpaperApplyCommitsTheActualPlatformId, com.orihon.yoru.YoruDeviceSmokeTest#largeTextAndShortLandscapeKeepControlsReachable, com.orihon.yoru.YoruDeviceSmokeTest#lockAndBothApplicationsCommitTheActualSurfaceIds, com.orihon.yoru.YoruDeviceSmokeTest#savedArtworkAndDestinationSurviveActivityRecreation",
+    "Executed test identities do not exactly match the committed test plan",
+    "Missing or wrong-count successful JUnit summary"
+  ],
+  "protocol_errors": [
+    "adb/timeout process exited with status 124",
+    "Expected one normal final instrumentation code -1; observed []",
+    "Expected tests did not finish: com.orihon.yoru.YoruDeviceSmokeTest#acceptedWallpaperApplyCommitsTheActualPlatformId, com.orihon.yoru.YoruDeviceSmokeTest#largeTextAndShortLandscapeKeepControlsReachable, com.orihon.yoru.YoruDeviceSmokeTest#lockAndBothApplicationsCommitTheActualSurfaceIds, com.orihon.yoru.YoruDeviceSmokeTest#savedArtworkAndDestinationSurviveActivityRecreation",
+    "Executed test identities do not exactly match the committed test plan",
+    "Missing or wrong-count successful JUnit summary"
+  ],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "129cd78eb0a94c2d7134049d5575b603c911f736ed33a517b323cf842457ffc3"
+}

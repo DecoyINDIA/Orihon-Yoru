@@ -1,0 +1,25 @@
+{
+  "commit": "13dd4cf4a90d9981cfee21c5265ff8514d25495b",
+  "manifest_sha256": "8fd40b3fd1d0b41f738637ca4f0e85cbaed2558b9e5794b5ba9bb514b7d20cab",
+  "test_plan_sha256": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049",
+  "named_test_count": 6,
+  "file_sizes_and_sha256_match": true,
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 15089835,
+      "sha256": "3f2889948ee5d22fa2536a98cb49ae4bdd3278fdcfea85c24502702c4cd8b7d3"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1153212,
+      "sha256": "391cdca4de971d7d394bd34aa695352c00aaf5f8c802d5b56ed260e48d1bdf5d"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 13316639,
+      "sha256": "f7cfc015fe2e6ce0c9e57db0d512242731c8d40d2f8afdc88c0e6ebf0836db35"
+    }
+  ],
+  "scope": "Local independent verification of downloaded same-build artifacts; actual installation and device result recorded separately."
+}

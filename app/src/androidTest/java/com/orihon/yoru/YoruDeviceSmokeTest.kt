@@ -14,6 +14,10 @@ import android.os.ParcelFileDescriptor
 import android.os.SystemClock
 import android.provider.Settings
 import android.view.inputmethod.InputMethodManager
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsNode
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsOff
@@ -33,6 +37,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.test.SemanticsNodeInteraction
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -83,6 +88,7 @@ class YoruDeviceSmokeTest {
     private val context get() = instrumentation.targetContext
     private val repository: YoruRepository
         get() = (context.applicationContext as YoruApplication).repository
+    private var layoutProbe: LayoutTestProbe? = null
 
     @Test
     fun realScreensAndApplyPreviewRemainDarkUnderLightSystem() {
@@ -433,32 +439,41 @@ class YoruDeviceSmokeTest {
         val originalFontScale = compose.activity.resources.configuration.fontScale
         val originalOrientation = compose.activity.resources.configuration.orientation
         val originalRequestedOrientation = compose.activity.requestedOrientation
+        val probe = LayoutTestProbe(context)
+        layoutProbe = probe
         var completed = false
+        var primaryFailure: Throwable? = null
 
         try {
-            // Shell settings changes are confined to the opt-in disposable emulator.
-            // Observe actual Activity configuration changes instead of using fixed waits.
+            // Serialize the two actual configuration changes. Native lifecycle/draw
+            // readiness must precede Compose synchronization against the new root.
+            probe.phase("font_change:start")
             runShell("settings put system font_scale 2.0")
-            compose.activityRule.scenario.onActivity { it.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE }
-            awaitConfiguration(2f, Configuration.ORIENTATION_LANDSCAPE)
+            probe.awaitConfiguration(2f, originalOrientation, "font_change")
+            probe.requestOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE)
+            val landscape = probe.awaitConfiguration(2f, Configuration.ORIENTATION_LANDSCAPE, "landscape")
+            probe.phase("configuration_ready")
             assertTrue("This case must exercise a short landscape viewport",
-                compose.activity.resources.configuration.screenHeightDp < 480)
+                landscape.configuration.screenHeightDp < 480)
+            probe.phase("compose_ready:start")
+            awaitTag("nav_tonight")
             assertFixedDarkThemeInLightSystem()
+            probe.phase("compose_ready:complete")
             val scene = currentVisibleScene()
 
-            compose.onNodeWithTag("tonight_apply").performScrollTo()
+            scrollIntoView(compose.onNodeWithTag("tonight_apply"), "Tonight Apply")
             assertFullyVisible("tonight_apply")
-            capture("10-tonight-large-type-landscape")
-            compose.onNodeWithTag("tonight_artwork").performScrollTo().performClick()
+            captureLayout("10-tonight-large-type-landscape")
+            scrollIntoView(compose.onNodeWithTag("tonight_artwork"), "Tonight artwork").performClick()
             awaitArtwork(scene)
             assertFullyVisible("detail_apply")
             assertCompleteDetailPortrait(scene)
-            capture("11-detail-large-type-landscape")
+            captureLayout("11-detail-large-type-landscape")
 
             compose.onNodeWithTag("detail_apply").performClick()
             awaitTag("apply_confirm")
             // Capture first so a real clipping/reachability failure remains reviewable.
-            capture("12-apply-large-type-landscape")
+            captureLayout("12-apply-large-type-landscape")
             for (target in WallpaperTarget.entries) {
                 val choice = compose.onNodeWithContentDescription(targetDescription(target))
                 requireReachable(choice, "Apply ${target.name}")
@@ -472,7 +487,7 @@ class YoruDeviceSmokeTest {
             compose.onNodeWithContentDescription(text(R.string.back)).performClick()
 
             compose.onNodeWithTag("nav_collection").performClick().assertIsSelected()
-            compose.onNodeWithTag("collection_search").performScrollTo()
+            scrollIntoView(compose.onNodeWithTag("collection_search"), "Collection search")
             assertFullyVisible("collection_search")
             val themes = compose.onNodeWithText(text(R.string.all_themes))
             requireReachable(themes, "Collection category chooser")
@@ -481,37 +496,56 @@ class YoruDeviceSmokeTest {
             requireReachable(category, "Collection category menu item")
             category.performClick()
             requireReachable(compose.onNodeWithText(text(R.string.saved_only)), "Saved filter")
-            capture("13-collection-large-type-landscape")
+            captureLayout("13-collection-large-type-landscape")
 
             compose.onNodeWithTag("nav_settings").performClick().assertIsSelected()
-            compose.onNodeWithTag("rotation_switch").performScrollTo()
+            scrollIntoView(compose.onNodeWithTag("rotation_switch"), "Rotation switch")
             assertFullyVisible("rotation_switch")
             for (target in WallpaperTarget.entries) {
                 val choice = compose.onNodeWithContentDescription(targetDescription(target))
                 requireReachable(choice, "Settings ${target.name}")
                 choice.assertIsEnabled()
             }
-            capture("14-settings-large-type-landscape")
+            captureLayout("14-settings-large-type-landscape")
             completed = true
+            probe.phase("layout_assertions_completed")
+        } catch (failure: Throwable) {
+            primaryFailure = failure
+            probe.failure(failure)
+            throw failure
         } finally {
-            if (originalFontValue == null) runShell("settings delete system font_scale")
-            else runShell("settings put system font_scale $originalFontValue")
-            compose.activityRule.scenario.onActivity { it.requestedOrientation = originalRequestedOrientation }
-            awaitConfiguration(originalFontScale, originalOrientation)
-            val restoredSetting = Settings.System.getString(context.contentResolver, Settings.System.FONT_SCALE)
-            if (originalFontValue == null) assertTrue("The initially absent setting must be removed", restoredSetting == null)
-            else assertEquals(originalFontValue, requireNotNull(restoredSetting).toFloat(), .001f)
-            assertEquals(originalRequestedOrientation, compose.activity.requestedOrientation)
-            File(screenshotDirectory(), "configuration-restoration.json").writeText(
-                deviceEvidence().put("original_font_setting", originalFontSetting ?: JSONObject.NULL)
+            val restoration = JSONObject().put("schema_version", 1)
+                .put("original_font_setting", originalFontSetting ?: JSONObject.NULL)
+                .put("original_requested_orientation", originalRequestedOrientation)
+                .put("original_orientation", originalOrientation)
+                .put("layout_assertions_completed", completed).put("restoration_completed", false)
+                .put("scope", "Actual font and orientation restoration is recorded separately from layout assertions; no TalkBack or error-state claim.")
+            val restorationFile = File(screenshotDirectory(), "configuration-restoration.json")
+            restorationFile.writeText(restoration.toString(2))
+            try {
+                probe.phase("restore_font:start")
+                if (originalFontValue == null) runShell("settings delete system font_scale")
+                else runShell("settings put system font_scale $originalFontValue")
+                probe.awaitConfiguration(originalFontScale, null, "restore_font")
+                probe.requestOrientation(originalRequestedOrientation)
+                val restored = probe.awaitConfiguration(originalFontScale, originalOrientation, "restore_orientation")
+                val restoredSetting = Settings.System.getString(context.contentResolver, Settings.System.FONT_SCALE)
+                if (originalFontValue == null) assertTrue("The initially absent setting must be removed", restoredSetting == null)
+                else assertEquals(originalFontValue, requireNotNull(restoredSetting).toFloat(), .001f)
+                assertEquals(originalRequestedOrientation, restored.requestedOrientation)
+                restoration.put("restoration_completed", true)
                     .put("restored_font_setting", restoredSetting ?: JSONObject.NULL)
-                    .put("original_requested_orientation", originalRequestedOrientation)
-                    .put("restored_requested_orientation", compose.activity.requestedOrientation)
-                    .put("original_orientation", originalOrientation)
-                    .put("layout_assertions_completed", completed)
-                    .put("scope", "200 percent system font scale and a short landscape window; settings restored even after a layout assertion fails. This does not establish TalkBack or error-state behavior.")
-                    .toString(2),
-            )
+                    .put("restored_frame", restored.json()).put("device_after_restoration", deviceEvidence())
+                probe.phase("restoration_completed")
+            } catch (failure: Throwable) {
+                restoration.put("restoration_failure", failure.stackTraceToString())
+                probe.failure(failure)
+                if (primaryFailure == null) throw failure else primaryFailure.addSuppressed(failure)
+            } finally {
+                restorationFile.writeText(restoration.toString(2))
+                layoutProbe = null
+                probe.close()
+            }
         }
     }
 
@@ -609,26 +643,75 @@ class YoruDeviceSmokeTest {
             abs(node.boundsInRoot.height - node.size.height) > 1f) {
             // A clipped control must be reachable by an actual scrollable ancestor.
             // A non-scrollable, clipped dialog should fail rather than bypassing its UI.
-            interaction.performScrollTo()
+            scrollIntoView(interaction, label)
         }
         assertFullyVisible(interaction, label)
+    }
+
+    /** Bound the test's scroll attempts and require actual movement, including rounding edges. */
+    private fun scrollIntoView(interaction: SemanticsNodeInteraction, label: String): SemanticsNodeInteraction {
+        val probe = requireNotNull(layoutProbe)
+        probe.phase("scroll:$label:start")
+        val deadline = SystemClock.uptimeMillis() + TIMEOUT
+        fun fullyVisible(node: SemanticsNode): Boolean = node.size.width > 0 && node.size.height > 0 &&
+            abs(node.boundsInRoot.width - node.size.width) <= 1f &&
+            abs(node.boundsInRoot.height - node.size.height) <= 1f
+        repeat(12) { attempt ->
+            assertTrue("$label scroll exceeded its deadline", SystemClock.uptimeMillis() < deadline)
+            val node = interaction.fetchSemanticsNode()
+            if (fullyVisible(node)) {
+                probe.phase("scroll:$label:complete", JSONObject().put("attempts", attempt))
+                return interaction
+            }
+            val parent = generateSequence(node.parent) { it.parent }.firstOrNull {
+                it.config.getOrNull(SemanticsActions.ScrollBy)?.action != null
+            } ?: throw AssertionError("$label is clipped and has no scrollable ancestor")
+            val viewport = parent.boundsInRoot
+            assertTrue("$label is larger than its scroll viewport", node.size.width <= viewport.width + 1f &&
+                node.size.height <= viewport.height + 1f)
+            val position = node.positionInRoot
+            var dx = when {
+                position.x < viewport.left - 1f -> position.x - viewport.left
+                position.x + node.size.width > viewport.right + 1f -> position.x + node.size.width - viewport.right
+                else -> 0f
+            }
+            var dy = when {
+                position.y < viewport.top - 1f -> position.y - viewport.top
+                position.y + node.size.height > viewport.bottom + 1f -> position.y + node.size.height - viewport.bottom
+                else -> 0f
+            }
+            val horizontal = parent.config.getOrNull(SemanticsProperties.HorizontalScrollAxisRange)
+            val vertical = parent.config.getOrNull(SemanticsProperties.VerticalScrollAxisRange)
+            if (horizontal == null) dx = 0f
+            else {
+                if (horizontal.reverseScrolling) dx = -dx
+                if (parent.layoutInfo.layoutDirection == LayoutDirection.Rtl) dx = -dx
+            }
+            if (vertical == null) dy = 0f else if (vertical.reverseScrolling) dy = -dy
+            assertTrue("$label remains clipped without a supported scroll direction", abs(dx) > .01f || abs(dy) > .01f)
+            probe.phase("scroll:$label:action", JSONObject().put("attempt", attempt + 1).put("dx", dx).put("dy", dy))
+            val accepted = compose.runOnUiThread { parent.config[SemanticsActions.ScrollBy].action?.invoke(dx, dy) == true }
+            assertTrue("$label scroll was rejected", accepted)
+            val after = interaction.fetchSemanticsNode()
+            if (fullyVisible(after)) {
+                probe.phase("scroll:$label:complete", JSONObject().put("attempts", attempt + 1))
+                return interaction
+            }
+            assertTrue("$label remains clipped and its scroll made no progress",
+                abs(after.positionInRoot.x - position.x) > .5f || abs(after.positionInRoot.y - position.y) > .5f)
+        }
+        throw AssertionError("$label did not become fully visible within 12 scroll actions")
+    }
+
+    private fun captureLayout(name: String) {
+        requireNotNull(layoutProbe).phase("capture:$name:start")
+        capture(name)
+        requireNotNull(layoutProbe).phase("capture:$name:complete")
     }
 
     private fun runShell(command: String): String =
         ParcelFileDescriptor.AutoCloseInputStream(instrumentation.uiAutomation.executeShellCommand(command))
             .bufferedReader().use { it.readText() }
-
-    private fun awaitConfiguration(fontScale: Float, orientation: Int) {
-        compose.waitUntil(TIMEOUT) {
-            runCatching {
-                compose.runOnIdle {
-                    val configuration = compose.activity.resources.configuration
-                    abs(configuration.fontScale - fontScale) < .01f && configuration.orientation == orientation
-                }
-            }.getOrDefault(false)
-        }
-        awaitTag("nav_tonight")
-    }
 
     private fun assertFixedDarkThemeInLightSystem() {
         compose.runOnIdle {
