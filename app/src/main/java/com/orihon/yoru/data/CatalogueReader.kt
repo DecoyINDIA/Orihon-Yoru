@@ -14,7 +14,7 @@ internal fun readCatalogue(context: Context): List<YoruScene> {
         val thumbnail = if (item.isNull("thumbnail")) null else item.getString("thumbnail")
         val sha = if (item.isNull("sha256")) null else item.getString("sha256")
         require((wallpaper == null) == (thumbnail == null) && (wallpaper == null) == (sha == null)) {
-            "Incomplete approved artwork entry $id"
+            "Incomplete packaged artwork entry $id"
         }
         if (wallpaper != null) {
             val identity = id.toString().padStart(3, '0')

@@ -1,0 +1,25 @@
+import groovy.json.JsonOutput
+
+gradle.projectsEvaluated {
+    def application = gradle.rootProject.project(':app')
+    application.tasks.register('auditYoruReleaseDependencies') {
+        doLast {
+            def configuration = application.configurations.getByName('releaseRuntimeClasspath')
+            def artifacts = configuration.resolvedConfiguration.resolvedArtifacts.collect { item ->
+                [coordinate: item.moduleVersion.id.toString(),
+                 name: item.name, type: item.type, classifier: item.classifier,
+                 file: item.file.canonicalPath]
+            }.sort { a, b -> a.coordinate <=> b.coordinate }
+            def modules = configuration.incoming.resolutionResult.allComponents.collect {
+                it.moduleVersion?.toString()
+            }.findAll { it != null }.sort()
+            def result = [configuration: configuration.name, artifacts: artifacts, modules: modules]
+            def output = gradle.rootProject.layout.buildDirectory.file('reports/dependencies/release-runtime.json').get().asFile
+            output.parentFile.mkdirs()
+            output.text = JsonOutput.prettyPrint(JsonOutput.toJson(result)) + '\n'
+            println 'YORU_RELEASE_DEPENDENCIES=' + JsonOutput.toJson([
+                artifact_count: artifacts.size(), module_count: modules.size(), output: output.path
+            ])
+        }
+    }
+}

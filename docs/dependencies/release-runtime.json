@@ -1,0 +1,1816 @@
+{
+  "schema_version": 1,
+  "configuration": "releaseRuntimeClasspath",
+  "resolved_on": "2026-12-03",
+  "unique_external_runtime_coordinates": 76,
+  "components": [
+    {
+      "coordinate": "androidx.activity:activity-compose:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/activity#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0.pom",
+      "pom_sha256": "cb6a8ff89ffb7f107f214050e9fb32b0d0b0f665d8de7c9e4e2a4d5fea9951e9",
+      "artifact_sha256": [
+        "2b5da3033d4924e833868e140c3edfc0c03208710b6b9fb2c9d9a47560ba55fa"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/activity/activity-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.activity:activity-ktx:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/activity#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0.pom",
+      "pom_sha256": "79d63d7b13c43f92faf63ade9fc6a4ab45e8e42493dbaa138c7a736184a4c775",
+      "artifact_sha256": [
+        "b5541dc5f74e35389f1e9fdca8b5770c49d2c1360de16f398ce5c1e07a003244"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/activity/activity-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.activity:activity:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/activity#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0.pom",
+      "pom_sha256": "a5c53e074754835d30621618616e783b5b71875c2e7988ab06082348152e314e",
+      "artifact_sha256": [
+        "bd4f19a5f00effed0eecad0a310b1f2169b9fc66236a3ba743a222eb77747ee1"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/activity/activity/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-experimental:1.4.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.4.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1.pom",
+      "pom_sha256": "fe57b228417f4d7c677903dc61fb4a7cf993d603499de26d8d8113e477cc4f1b",
+      "artifact_sha256": [
+        "6bd4c7c7476f8260cd3bdbb81183583e93fc9f790c27dea7dc314181cbf87aa0"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-jvm:1.10.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.10.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.10.0/annotation-jvm-1.10.0.pom",
+      "pom_sha256": "5eece0903b4810aa1da85414dc4c2746046d878a543aa12dd4f1fe74171f7506",
+      "artifact_sha256": [
+        "ddd072ddbb553178e205517ce777b2f05aa9e412982d9ecb4eedc74f1212f697"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/annotation/annotation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.arch.core:core-common:2.2.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.pom",
+      "pom_sha256": "1e17d4af8d6425be2a69f8af4d654a87e0456259a9eef1542869bcb023547e28",
+      "artifact_sha256": [
+        "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.arch.core:core-runtime:2.2.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0.pom",
+      "pom_sha256": "0f953706598140d9d8735cdd5aeb1fa35933f4e2f31c0bf3eb81a053a4c8c1a5",
+      "artifact_sha256": [
+        "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.autofill:autofill:1.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0.pom",
+      "pom_sha256": "3677abead5d4e06cf76cbacb954151e051779c2274494451fb424e375aa9e450",
+      "artifact_sha256": [
+        "c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.collection:collection-jvm:1.6.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/collection#1.6.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.6.0/collection-jvm-1.6.0.pom",
+      "pom_sha256": "87a94bb3e8b6a1472f3b0ddc177a9f121ef71aa01e1e30491d1a065b57d70712",
+      "artifact_sha256": [
+        "839fcec147704611a222159fa84e3e062f68eee80caa549ddd1222d5210a13df"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/collection/collection/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.collection:collection-ktx:1.6.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/collection#1.6.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.6.0/collection-ktx-1.6.0.pom",
+      "pom_sha256": "3ab4624b71ed2294dedca050ac68437799d1ec3c901b7345942c27db014f6258",
+      "artifact_sha256": [
+        "939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/collection/collection-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.animation:animation-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.13.0/animation-android-1.13.0.pom",
+      "pom_sha256": "5e428062db7536949ec167cbd6df9cdcc1dcf20b933f44cd8aea867de2276c70",
+      "artifact_sha256": [
+        "2ee220773b320285f19ae6234c01912e46aaf10eda55a7099875e4f9f22ce873"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/animation/animation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.animation:animation-core-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.13.0/animation-core-android-1.13.0.pom",
+      "pom_sha256": "976ed8b2da24d7b56b1ebe5a2504bcc89c15a68cdc0461b3b7910d1e91283f58",
+      "artifact_sha256": [
+        "2b8fc2beedd30bff72faeb44515110ad5c0b651304dcf5b25fc61f251d589b79"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.foundation:foundation-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.13.0/foundation-android-1.13.0.pom",
+      "pom_sha256": "6019dd70bd3373eea78d1767b2d31c2a6d5fdcb64218c9e639e8d6f255f76412",
+      "artifact_sha256": [
+        "9c97dbb937321607311a081ac095551f160293b78624df51129e17b25b627f2c"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.foundation:foundation-layout-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.13.0/foundation-layout-android-1.13.0.pom",
+      "pom_sha256": "c23307d737014010e1d39894f17d8958692164024b35f1abbd8353dd1f6e3e91",
+      "artifact_sha256": [
+        "32d2dd25683e8b18fd88370241072acab1cf275646e37cfb6b7677f52e107975"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.material3:material3-android:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0.pom",
+      "pom_sha256": "7657336a442c4965a3ce575c484544d2a91b3380afea2bb1213d122275ef6070",
+      "artifact_sha256": [
+        "dd17540643810cd13007f64c85091fd98c6f7e7619437d2fd18e0c2e41155ee1"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/material3/material3/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.material3:material3-ripple-android:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-ripple-android/1.5.0/material3-ripple-android-1.5.0.pom",
+      "pom_sha256": "5743fbae96014746c439ed73ccf1106e8f4c6c7fb30d24eda7585407ae15d87d",
+      "artifact_sha256": [
+        "8d947b02b21f6af335dbb92332a09d3029955cc5f62d8e3116b4474b04f30848"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/material3/material3-ripple/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.material:material-ripple-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-material#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.13.0/material-ripple-android-1.13.0.pom",
+      "pom_sha256": "69b21ef04b5fdf9e8f4d24e078e918ab1c8bb919ca1021b2b75e0a922740ae76",
+      "artifact_sha256": [
+        "c031c2416a283f8a7f58a969149c4247250237a194218fee4a9ff56cbd250cc2"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.0/runtime-android-1.13.0.pom",
+      "pom_sha256": "198f605b3af41e662c4430b0cce896063dc183f9b6cd2be912f3134f3456911d",
+      "artifact_sha256": [
+        "39caa686185abd9b3366c04eb4691eb38828af9469d5df1cd6455b89d3b43bd3"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-annotation-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.13.0/runtime-annotation-android-1.13.0.pom",
+      "pom_sha256": "c3771c6abc8a379c536ed93151b96ef392880529318ba446e2bcb673a3e36f33",
+      "artifact_sha256": [
+        "e2a54a464a34924dd824d54c4208cc69b3765adc981ad773bdc11297b1ce0781"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-retain-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-retain-android/1.13.0/runtime-retain-android-1.13.0.pom",
+      "pom_sha256": "f578f5cc96ae38054f059c76d685aa290ba6d4967afb50df046104b7133fa5ee",
+      "artifact_sha256": [
+        "cdd5001eaf098540aa7bf8d8b0b52c6d0f34deb116cdbd1eb6ef5bb02fa95c0b"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-saveable-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.13.0/runtime-saveable-android-1.13.0.pom",
+      "pom_sha256": "5b53fdc38da095f236bd3ffb0bf98c806021bef0bef3817dc4811e854ebee5a5",
+      "artifact_sha256": [
+        "b4adce846e4c5c5f557cb727897a329a46b8293d772b9f2f1be6e860b016ae49"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.0/ui-android-1.13.0.pom",
+      "pom_sha256": "df44b540314b4b22bc9cee75713ce4d86778faa6e4254d31acbd57295f7d01a7",
+      "artifact_sha256": [
+        "b5d23c05886f9c441e3cb004f8ac4614f96e9c1901795742bd9ddb5b8bad1b61"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-geometry-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.13.0/ui-geometry-android-1.13.0.pom",
+      "pom_sha256": "f95e472f1ff9e230aee3ee527eb48cf3d445fc4218c9dde94582834e403f329b",
+      "artifact_sha256": [
+        "d86f77f8f78b27c50755753d3e68bf4215c7071f9ee9ce6d3335f30b91eb0b18"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-graphics-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.13.0/ui-graphics-android-1.13.0.pom",
+      "pom_sha256": "264d4f5638b771a77fa1451733c4c6c338a82d3a20eb7410bedfee61132684c2",
+      "artifact_sha256": [
+        "4b0db977082ad677338f471a2b97776162e7fcbf578c74a55af712c843cc5917"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-text-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.13.0/ui-text-android-1.13.0.pom",
+      "pom_sha256": "7153495bff64b8b9ddbecc0b490d0f34d2c5747515fc93b505be22254928b03c",
+      "artifact_sha256": [
+        "da7a21ac01fde97c5377926719e8731ee4035e30a9bde77fae8ec56d1a09d115"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-tooling-preview-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.13.0/ui-tooling-preview-android-1.13.0.pom",
+      "pom_sha256": "d7c7ef38c935c623eee91730cd1c4a026ba24ad3076aea2c5e588c3e981d2af5",
+      "artifact_sha256": [
+        "898124443aca4ad75450b1f0ed03244a3cc340f028631eb2b827b41dd8fbe6a6"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-unit-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.13.0/ui-unit-android-1.13.0.pom",
+      "pom_sha256": "ca15c0262488a192fc2a5cb2848427cc5efb8a6a565d7b027110b7614ef50b70",
+      "artifact_sha256": [
+        "51dbb2719c5ffca99fb96afc7531b22225a69d2c455677558a4c6a89f40fe70e"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-util-android:1.13.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.13.0/ui-util-android-1.13.0.pom",
+      "pom_sha256": "4258949a2e23422bfb93d97a4b27f39f5c619b61cbdb6e05377d4954f56a8da1",
+      "artifact_sha256": [
+        "ef6862049e8eafc4e478e295aee38e015e11f6e35e3026c5ff45cdd626879f34"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/topic/libraries/architecture/index.html",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0.pom",
+      "pom_sha256": "c903f8f51e3f4ea5e7e1f0a6fe3be873c357221227d103d08d7fd042f4b7570c",
+      "artifact_sha256": [
+        "1968bf52039e38636aa6f114cd17d7256919d1e8997417716fef9d1da1f24d85"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures:1.1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/topic/libraries/architecture/index.html",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.pom",
+      "pom_sha256": "748a34eb5d13d19d187adecaea82667fded5f1b0b98a655e13ed2e4a8b3d8ae6",
+      "artifact_sha256": [
+        "0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.core:core-ktx:1.19.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/core#1.19.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.19.1/core-ktx-1.19.1.pom",
+      "pom_sha256": "df7efd0c621fa87d23e02b4354fc40e82935ae3b746b5aa246cc74a84472a3ba",
+      "artifact_sha256": [
+        "9a3e2919e64026ad18b42bf9931e8fea90a6a70e95e13a26519841e926fe5913"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.core:core-viewtree:1.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/core#1.0.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0.pom",
+      "pom_sha256": "d4f2ed1176fa8c5612b80f74c952a8799142a9ed36022a1a238fde5b140580d9",
+      "artifact_sha256": [
+        "dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/core/core-viewtree/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.core:core:1.19.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/core#1.19.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.19.1/core-1.19.1.pom",
+      "pom_sha256": "71341cd4c4d8d3b50c890852bacd373d9ce319b5f9c05aa2bd7a5b5610f33d6b",
+      "artifact_sha256": [
+        "08108ea780205bd54603088a62a6dd5378f63bd25542674be24cd4cdb8191a09"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/core/core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/customview#1.0.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0.pom",
+      "pom_sha256": "9fa62196c4c4e79b6a58dbb38a8c022bef8db21989d7dae2da0f6f5b66289a9c",
+      "artifact_sha256": [
+        "3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2:1.7.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/emoji2#1.7.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.7.0/emoji2-1.7.0.pom",
+      "pom_sha256": "ae1844ff8beaf74ae953346d5e3cc1581fda05372f3a267a3469b2276932465e",
+      "artifact_sha256": [
+        "121738bd60060c7bb3742f10c034edc93f2a38b6de8ca8648bc799eda65b1bbf"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/emoji2/emoji2/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.graphics:graphics-path:1.1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/graphics#1.1.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.1.0/graphics-path-1.1.0.pom",
+      "pom_sha256": "5f190798b00fe8fd49887962f2f9b7aab4315491f9087d8935449399bedbd3de",
+      "artifact_sha256": [
+        "d031370d45ba4129a175fe9de913328a512b01a3c267e0eaf6b9b759f35842ae"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/graphics/graphics-path/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.graphics:graphics-shapes-android:1.0.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/graphics#1.0.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-shapes-android/1.0.1/graphics-shapes-android-1.0.1.pom",
+      "pom_sha256": "81de7bcc8549084d104d5af33b120f93e10d45424a15a454cfa1f24304aa4d11",
+      "artifact_sha256": [
+        "7171269a4122feabb071768df46d10b362e47ac75fd0aa8dbcafa1f44f61b40c"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/graphics/graphics-shapes/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.interpolator:interpolator:1.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "http://developer.android.com/tools/extras/support-library.html",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.pom",
+      "pom_sha256": "0ddc07cc39699f48ecd9ec894b5830c0f09e22e82959294edf37217224c88b7b",
+      "artifact_sha256": [
+        "33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common-java8:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.11.1/lifecycle-common-java8-2.11.1.pom",
+      "pom_sha256": "003e83f02a1191accf9f304bd8f625aed1419690684b35a2f6ccb36cafdc5a15",
+      "artifact_sha256": [
+        "895e71679cd319db8140664d650af6695b0530f5896be9b8ecccd24cc4f6674f"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common-jvm:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.11.1/lifecycle-common-jvm-2.11.1.pom",
+      "pom_sha256": "6cbf5f7e94cb415eb0a82b8beeb0259b1d0ac128e38fdb22ed9dd2d06d0ec0c8",
+      "artifact_sha256": [
+        "e6a66e67b9f63a0fb6344f165c1d872376e5fe6d235bffb138af45122cf452a9"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core-ktx/2.11.1/lifecycle-livedata-core-ktx-2.11.1.pom",
+      "pom_sha256": "c8a006ebc4be37ecf721c9404c4db5a08a4f356796fa8a70c832cc24d657b9ab",
+      "artifact_sha256": [
+        "7b2fa180b01bc15304bc68b9823f7ab553aa5760f5b65c8cd9745fd90de2c0d8"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.11.1/lifecycle-livedata-core-2.11.1.pom",
+      "pom_sha256": "229493555df53cf4b5309f549b4b88302c877a93b88d8a20c73180296645c24c",
+      "artifact_sha256": [
+        "ca91fb3d46a7ba74eceeba816abfd28e885aa2121daa74851f021e1600c06d0e"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.11.1/lifecycle-livedata-2.11.1.pom",
+      "pom_sha256": "6126f05726ec01199d3083335f0270dbd1840288c6c525f3f9741344d71705af",
+      "artifact_sha256": [
+        "917081edc738291d8764fa95aa796730a3a0e2b5b70ac9e22cd5345134ce6405"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-process:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.11.1/lifecycle-process-2.11.1.pom",
+      "pom_sha256": "b026576bf0252e17f12eae0ee2af25570ed8dbc905b907fe95e33fd262d9600a",
+      "artifact_sha256": [
+        "b5a3dcc64a185badb88784c16a1c9b229529410cc8776cec3c4b624a4189135a"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-android:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.11.1/lifecycle-runtime-android-2.11.1.pom",
+      "pom_sha256": "59e583b7f9c521b00bba4b15e1f4d35059e5aedc512a5cf7fa2a0731b1646254",
+      "artifact_sha256": [
+        "f2d47c2a332fe66a0119958c5d7e4ad8e8f9c1da0672adf00bbd728791c91481"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.11.1/lifecycle-runtime-compose-android-2.11.1.pom",
+      "pom_sha256": "8fee5fc20edc4b3e3a7e24ce22c81f34666b37311639750860362ab9f227bca7",
+      "artifact_sha256": [
+        "74ba4d662557b0d88d32301f63b1e995c9d1b7d9e48dd72d1476c1d252b2d944"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.11.1/lifecycle-runtime-ktx-android-2.11.1.pom",
+      "pom_sha256": "acbd085226fa42d2c55288f19309bb52fb92efb286448a3da05149c6ab2b6eb9",
+      "artifact_sha256": [
+        "e455fb2d40292c6050d33fbfc5d7575487f957e17ddbbe38aa12f58088ce315a"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-service:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-service/2.11.1/lifecycle-service-2.11.1.pom",
+      "pom_sha256": "fefe4983adb7b6dac86d548eadf06a43fd9f5f5ca1b7ad6b7bc06fca94b52951",
+      "artifact_sha256": [
+        "741bb5eb9df9076cf737f391f66701a7c05546fd8929f338f968ef192f234df3"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-service/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-android:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.11.1/lifecycle-viewmodel-android-2.11.1.pom",
+      "pom_sha256": "531c1abdf880dc6c6a8db6ff451897973fa72c272d4a834340f95a039529ddb4",
+      "artifact_sha256": [
+        "5305020bb0eb1944014407ec16b1c056eba196baa5a4693c05b2267d32e96331"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.11.1/lifecycle-viewmodel-ktx-2.11.1.pom",
+      "pom_sha256": "a70c03d3d78a4a78dee21d05e78e7dbb0ad4dd6b34bcf5a3fdef7e296b9d7dd3",
+      "artifact_sha256": [
+        "9319f246bb273721a50cd03b50536cbb29f01694ce4df3c132787946dbb32070"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.11.1/lifecycle-viewmodel-savedstate-android-2.11.1.pom",
+      "pom_sha256": "9864405bfa5043a6feb82e768bf8438c2d0e6a66919091a49c5ccdd8294cb4d9",
+      "artifact_sha256": [
+        "0956b541392dbb4f05387b045829079433276c6fc221fc494e9cf4378cc95448"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.navigationevent:navigationevent-android:1.1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/navigationevent#1.1.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.1.0/navigationevent-android-1.1.0.pom",
+      "pom_sha256": "b0cf4fc58c165b9d1ee4836e6e21d512afebf8841746a9e2bd5fddf5d3a7714e",
+      "artifact_sha256": [
+        "ea7943bc61d52b42a7a2cbcbde14c9b10e7baf9e09a8fe54d8cb17d3bb5dbfd9"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/navigationevent/navigationevent/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.navigationevent:navigationevent-compose-android:1.1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/navigationevent#1.1.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.1.0/navigationevent-compose-android-1.1.0.pom",
+      "pom_sha256": "3528fc88ebfcaa55b4573015483ae555a3e1378ed6ab3005bab9131afea8ea69",
+      "artifact_sha256": [
+        "487fd434793393f4c6d2ceac0a9f5fc6d23b682f508ff6ff18793907b5882032"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/navigationevent/navigationevent-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.profileinstaller:profileinstaller:1.4.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0.pom",
+      "pom_sha256": "d5fe39981a3b4b7c39585130da0bfc93835054c834a438d3e63e065e5f78be55",
+      "artifact_sha256": [
+        "d502141fcce902430f62b674c32aecd0f75262e7ee2cd15c74adb617cd13130a"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.room:room-common-jvm:2.7.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/room#2.7.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/room/room-common-jvm/2.7.0/room-common-jvm-2.7.0.pom",
+      "pom_sha256": "8ea01b5d78a7eee5697975ab5d0ef5b8aad1f9566dc915b1807858f6b9270be8",
+      "artifact_sha256": [
+        "b2a00b88c8b8d810d07ecbdf92fdff47db7f0ea884efe5c31cda7a526c9b1ae5"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/room/room-common/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.room:room-runtime-android:2.7.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/room#2.7.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/room/room-runtime-android/2.7.0/room-runtime-android-2.7.0.pom",
+      "pom_sha256": "f592f541a9c19e506ab2b033d589a6124887aff58156ceb747db4cae4f1e83b0",
+      "artifact_sha256": [
+        "8310b9ba101646bd78f9dd65a5c8ae8c82171bcfa8341fc646893c9e8cc9a850"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/room/room-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-android:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.5.0/savedstate-android-1.5.0.pom",
+      "pom_sha256": "1b270ea1272838d496583dab77791f4706a3098f153e116eb23e919eeae33bfd",
+      "artifact_sha256": [
+        "c191b2b0d3ed2f765743e634f213c0e8150825547810789fc13487332bfc9cd3"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/savedstate/savedstate/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-compose-android:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.5.0/savedstate-compose-android-1.5.0.pom",
+      "pom_sha256": "e854c31eefbf8de709a1026fbdf6d07aed0f0c40adef0a178c3ca4bc9c23d1d3",
+      "artifact_sha256": [
+        "01682c0de6796d31f9c7863bb18e65443e512e4dc95a13cc8c3d0d4931c2c10b"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-ktx:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.5.0/savedstate-ktx-1.5.0.pom",
+      "pom_sha256": "ea6df978e1dccaff1d96c95a3942fca040a2d6ed6060fdddeab2f4bb7d8e6d72",
+      "artifact_sha256": [
+        "1de99f31e90d55828e1f00f856274410e6e3e997605a40d478e7065c38b3252e"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite-android:2.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/sqlite#2.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-android/2.5.0/sqlite-android-2.5.0.pom",
+      "pom_sha256": "e5dc07ce1a335bcd127c3d04b594dd2a83f61887a5e933327373866cc4edbf30",
+      "artifact_sha256": [
+        "2b02be3aed8d2994021afe072185af94e29422ffe8066df88868efaca1161ef0"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/sqlite/sqlite/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite-framework-android:2.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/sqlite#2.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-framework-android/2.5.0/sqlite-framework-android-2.5.0.pom",
+      "pom_sha256": "8d1f2657347e05d7145990bdc84d091a296a2ce1eccc007c25e71ebaef02ceec",
+      "artifact_sha256": [
+        "850de703d95b91f504774981a90fa829799cdfc9eab203692d24a0c40d7e71e7"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/sqlite/sqlite-framework/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.startup:startup-runtime:1.1.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/startup#1.1.1",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.pom",
+      "pom_sha256": "f4114b5c6859bb1bc3caf281cb6d6f25998fa7f7292c64ceaea74a93210e746b",
+      "artifact_sha256": [
+        "e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.tracing:tracing-ktx:1.2.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/tracing#1.2.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing-ktx/1.2.0/tracing-ktx-1.2.0.pom",
+      "pom_sha256": "8958b5a0153c1a82cb133703d3d11155898738280a354e92ca1817d7ca6f4cb7",
+      "artifact_sha256": [
+        "c33f9cbd931e6190ca38aa09bf8a7a8a19391d4b0fb7a7605a6b59f2d42580d1"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.tracing:tracing:1.2.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/tracing#1.2.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0.pom",
+      "pom_sha256": "f34bec4eb58871d31002901377108aaa1ebfe77fa6d882b8b86200b158e26ea1",
+      "artifact_sha256": [
+        "6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "http://developer.android.com/tools/extras/support-library.html",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.pom",
+      "pom_sha256": "5f51e65873ca612de3838fa90d2ee95b8d040efd31b9c390a19bf94d615cdb2f",
+      "artifact_sha256": [
+        "57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "androidx.window:window-core-android:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/window#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/window/window-core-android/1.5.0/window-core-android-1.5.0.pom",
+      "pom_sha256": "463c50b22a969c6274ebdb7b5f56ba1ea1dde352e9679f0a0ba90f3971dbcd57",
+      "artifact_sha256": [
+        "d0d50db0756194a6d49a66ad8dafd17b24b4c5fbd8379375056e2eb9bdfeaf22"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/window/window-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.window:window:1.5.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/window#1.5.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/window/window/1.5.0/window-1.5.0.pom",
+      "pom_sha256": "d4f22b991a69600e2ffc36b42ac199626fd96d5f1648c3beeccd35de06fcc351",
+      "artifact_sha256": [
+        "5de2d48aa578402f46deb5294a955cee62f0c7d8c1840ef626fc7afb8abe22f9"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/window/window/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.work:work-runtime-ktx:2.12.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/work#2.12.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/work/work-runtime-ktx/2.12.0/work-runtime-ktx-2.12.0.pom",
+      "pom_sha256": "f19d2d7fceb36ce076f9777e9924cc0643da62918bfbb8e4aa71a72f799a289a",
+      "artifact_sha256": [
+        "3289cd418c15179fd0a4e61c4985a691dd9004e3394baba39969f808ae362d78"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/work/work-runtime-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.work:work-runtime:2.12.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://developer.android.com/jetpack/androidx/releases/work#2.12.0",
+      "pom_url": "https://dl.google.com/dl/android/maven2/androidx/work/work-runtime/2.12.0/work-runtime-2.12.0.pom",
+      "pom_sha256": "68544d4ed7062252edc5cbc2540b3e071a31ab045baea017c6684c150d357379",
+      "artifact_sha256": [
+        "a967c776d2c2ff9a7a541679d2fb51cefdc78d4010fcf68f3fdd4c57c29e89dc"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": [
+        {
+          "path": "META-INF/androidx/work/work-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "coordinate": "com.google.guava:listenablefuture:1.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": null,
+      "pom_url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.pom",
+      "pom_sha256": "53873caf26bc1ed8a567ea6c939ab2aaa3f47a5e32d5cade95ddf5080d23238a",
+      "artifact_sha256": [
+        "e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069"
+      ],
+      "inherited_license": {
+        "coordinate": "com.google.guava:guava-parent:26.0-android",
+        "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom",
+        "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04"
+      },
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib:2.4.21",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "project_url": "https://kotlinlang.org/",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.pom",
+      "pom_sha256": "b92b23ec9c444b2578b9852447565efc72c24b3ea77b4c3bf4e644f685eeef07",
+      "artifact_sha256": [
+        "bd8250210584cb659847dce9cda660f8e9906e5def7fbebcea93dc6dcb6a88a3"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://github.com/Kotlin/kotlinx.coroutines",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.10.2/kotlinx-coroutines-android-1.10.2.pom",
+      "pom_sha256": "b92d3672e7f9e8f4c4e2ab187c3e31fecc506496396f4a5f27ee1c957a42b319",
+      "artifact_sha256": [
+        "e713f1f874244115a07571065cffa0f24f5e78300e9720fea16de3af1d75fd41"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://github.com/Kotlin/kotlinx.coroutines",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2.pom",
+      "pom_sha256": "658f576b96c832e7382406adb197d64d8e2e97de10e96dfa3700decfa2a60def",
+      "artifact_sha256": [
+        "5ca175b38df331fd64155b35cd8cae1251fa9ee369709b36d42e0a288ccce3fd"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://github.com/Kotlin/kotlinx.serialization",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3.pom",
+      "pom_sha256": "734f5f749208dd0bef3d98caa594cf9222afdf0fee5b6843347a8fe64e240427",
+      "artifact_sha256": [
+        "f0adde45864144475385cf4aa7e0b7feb27f61fcf9472665ed98cc971b06b1eb"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jetbrains:annotations:23.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "project_url": "https://github.com/JetBrains/java-annotations",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0.pom",
+      "pom_sha256": "c9490f655132328df2cfbcfdf743f53fc3916d6c1d10437175a6ca6e3a67771c",
+      "artifact_sha256": [
+        "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    },
+    {
+      "coordinate": "org.jspecify:jspecify:1.0.0",
+      "license": "Apache-2.0",
+      "declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "project_url": "http://jspecify.org/",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom",
+      "pom_sha256": "cdab929a3b95211f43d2090c5e2d0dfe8465960e378bc32b35841dab324433a6",
+      "artifact_sha256": [
+        "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+      ],
+      "inherited_license": null,
+      "upstream_license_resources": []
+    }
+  ],
+  "apache_license": {
+    "source": "androidx.activity:activity-compose:1.13.0!/META-INF/androidx/activity/activity-compose/LICENSE.txt",
+    "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "bytes": 10175
+  },
+  "source_snapshot": "Native-component provenance review and final compiled APK verification are recorded separately in the dependency/startup evidence.",
+  "native_component_attributions": {
+    "coordinate": "androidx.graphics:graphics-path:1.1.0",
+    "aar_sha256": "d031370d45ba4129a175fe9de913328a512b01a3c267e0eaf6b9b759f35842ae",
+    "source_endpoint": "https://android.googlesource.com/platform/frameworks/support/+/1c44f0be720ff16cd30357ad2375239bf97a1da8/graphics/graphics-path/",
+    "license": "Apache-2.0",
+    "copyright_lines": [
+      "Copyright 2022 The Android Open Source Project",
+      "Copyright (C) 2006 The Android Open Source Project",
+      "Copyright 2013 The Android Open Source Project",
+      "Copyright (C) 2017 The Android Open Source Project"
+    ],
+    "review_file": "docs/evidence/dependency-notices/graphics-path-native-review.json"
+  },
+  "notice_resource_sha256": "82f4e4311390974c0296e603da6b791a72cfe4aade13413438c79f433bd3819e"
+}

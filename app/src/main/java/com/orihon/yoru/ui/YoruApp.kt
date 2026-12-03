@@ -70,7 +70,7 @@ private enum class Destination(@StringRes val label: Int, val glyph: Glyph) {
     Collection(R.string.collection, Glyph.Collection),
     Settings(R.string.settings, Glyph.Settings),
 }
-private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument }
+private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices }
 private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down }
 
 @Composable
@@ -660,13 +660,20 @@ private fun InformationDialog(
         Information.Support -> R.string.support_title
         Information.Fraunces -> R.string.fraunces_license
         Information.Instrument -> R.string.instrument_license
+        Information.SoftwareNotices -> R.string.software_notices
     }
     val resources = LocalResources.current
+    val noticeResource = when (page) {
+        Information.Fraunces -> R.raw.fraunces_ofl
+        Information.Instrument -> R.raw.instrument_sans_ofl
+        Information.SoftwareNotices -> R.raw.third_party_notices
+        else -> null
+    }
     val license by produceState<String?>(null, page, resources) {
-        value = if (page == Information.Fraunces || page == Information.Instrument) {
+        value = if (noticeResource != null) {
             withContext(Dispatchers.IO) {
                 runCatching {
-                    resources.openRawResource(if (page == Information.Fraunces) R.raw.fraunces_ofl else R.raw.instrument_sans_ofl)
+                    resources.openRawResource(noticeResource)
                         .bufferedReader().use { it.readText() }
                 }.getOrElse { resources.getString(R.string.license_load_error) }
             }
@@ -689,6 +696,10 @@ private fun InformationDialog(
                         Spacer(Modifier.height(12.dp))
                         TextButton(onClick = { onInformation(Information.Fraunces) }) { Text(stringResource(R.string.fraunces_license)) }
                         TextButton(onClick = { onInformation(Information.Instrument) }) { Text(stringResource(R.string.instrument_license)) }
+                        TextButton(onClick = { onInformation(Information.SoftwareNotices) },
+                            modifier = Modifier.heightIn(min = 48.dp).testTag("software_notices_open")) {
+                            Text(stringResource(R.string.software_notices))
+                        }
                         TextButton(onClick = { onOpenLink(R.string.source_url) }) { Text(stringResource(R.string.source_code)) }
                     }
                     Information.Support -> {

@@ -1,0 +1,9 @@
+Picked up JAVA_TOOL_OPTIONS: -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=45597 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45597 -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts
+Starting a Gradle Daemon, 3 incompatible and 5 stopped Daemons could not be reused, use --status for details
+
+> Task :app:auditYoruReleaseDependencies
+YORU_RELEASE_DEPENDENCIES={"artifact_count":78,"module_count":119,"output":"/workspace/scratch/96fada439f82/research/dependency-audit/resolved-release.json"}
+
+BUILD SUCCESSFUL in 31s
+1 actionable task: 1 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.6.0/userguide/configuration_cache_enabling.html

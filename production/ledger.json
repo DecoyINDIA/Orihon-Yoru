@@ -294,11 +294,27 @@
       "id": "T020",
       "title": "Diagnose repeated hosted plugin resolution failures with refreshed metadata",
       "status": "static_validation_passed_execution_pending",
-      "commit": "self",
+      "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
       "evidence": [
         "docs/evidence/ci-resolution-diagnostic.json"
       ],
-      "verification": "actionlint passes and11 shell syntax checks pass; versions unchanged; cached absence remains a hypothesis"
+      "verification": "actionlint passes and11 shell syntax checks pass; versions unchanged; cached absence remains a hypothesis",
+      "remote_verification": "Fetched main; all7 exact diagnostic task blobs matched"
+    },
+    {
+      "id": "T021",
+      "title": "Remove unnecessary downloadable-font startup and package verified offline runtime notices",
+      "status": "verified_local_build_pending_device_check",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/dependency-notices.json",
+        "docs/DEPENDENCIES.md"
+      ],
+      "runtime_coordinates": 76,
+      "app_tests_passed": 28,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "verification": "Actual merged manifest and APK/AAB notice/font bytes verified; debug signature,16KiB ZIP alignment and bundletool validation pass"
     }
   ],
   "blockers": [

@@ -1,0 +1,205 @@
+{
+  "coordinate": "androidx.graphics:graphics-path:1.1.0",
+  "aar_sha256": "d031370d45ba4129a175fe9de913328a512b01a3c267e0eaf6b9b759f35842ae",
+  "reviewer": "/root/release_review",
+  "release_mapping": {
+    "official_release_page": "https://developer.android.com/jetpack/androidx/releases/graphics#graphics-path-1.1.0",
+    "release_date": "2026-05-06",
+    "release_notes_commit_range": "https://android.googlesource.com/platform/frameworks/support/+log/7620069dd1c615be201490afe981639f04cec40f..1c44f0be720ff16cd30357ad2375239bf97a1da8/graphics/graphics-path",
+    "source_endpoint_commit": "1c44f0be720ff16cd30357ad2375239bf97a1da8"
+  },
+  "source_base_url": "https://android.googlesource.com/platform/frameworks/support/+/1c44f0be720ff16cd30357ad2375239bf97a1da8/graphics/graphics-path/",
+  "native_binaries": [
+    {
+      "abi": "arm64-v8a",
+      "sha256": "17ee8d0a8f3c2a7b7b2f0b4e1a93c09e4fbdd1c9bfb335fee238c2767c2c03c1",
+      "bytes": 9952,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "undefined_symbols": [
+        "__cxa_finalize@LIBC",
+        "__cxa_atexit@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__system_property_get@LIBC",
+        "atoi@LIBC",
+        "malloc@LIBC",
+        "free@LIBC"
+      ]
+    },
+    {
+      "abi": "armeabi-v7a",
+      "sha256": "fb5c883968299dda07f2c8552f506aa69a7fff988f8f56285744e08797c4f7cc",
+      "bytes": 7224,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "undefined_symbols": [
+        "__cxa_finalize@LIBC",
+        "__cxa_atexit@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__system_property_get@LIBC",
+        "atoi@LIBC",
+        "malloc@LIBC",
+        "free@LIBC"
+      ]
+    },
+    {
+      "abi": "x86",
+      "sha256": "eec49b40872d5cde5f5156c22c94eee46beaa2d03f603eafc7700c1e7ab7070c",
+      "bytes": 8312,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "undefined_symbols": [
+        "__cxa_finalize@LIBC",
+        "__cxa_atexit@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__system_property_get@LIBC",
+        "atoi@LIBC",
+        "malloc@LIBC",
+        "free@LIBC"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "sha256": "c48fe70862aae15ba6fdb173d31a0285b3ae7ae2588f5d724f8d502a2208364c",
+      "bytes": 10104,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "undefined_symbols": [
+        "__cxa_finalize@LIBC",
+        "__cxa_atexit@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__system_property_get@LIBC",
+        "atoi@LIBC",
+        "malloc@LIBC",
+        "free@LIBC"
+      ]
+    }
+  ],
+  "source_files": [
+    {
+      "path": "build.gradle",
+      "sha256": "4200a2ceb81e6ead35172bf7278242981b1230858e6c29537db71b9bc73a9bbd",
+      "copyright": [
+        "Copyright (C) 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/CMakeLists.txt",
+      "sha256": "dc981826c335432c08cdbee3fd880fa38b5b3938247da67c7bdebc8d34ac35f5",
+      "copyright": [],
+      "apache_license_header": false
+    },
+    {
+      "path": "src/main/cpp/Conic.cpp",
+      "sha256": "49b3da93aa43480cf9cd481590be48705cb9340c52e5d09635efbd0ece07be83",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project",
+        "Copyright (C) 2006 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/Conic.h",
+      "sha256": "cd315ad7c8d030c72e96893e9a0feec463d72d2066209a203dedcf0925398a6f",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/Path.h",
+      "sha256": "4ee841338063d8c6f71ff4c655ecf52559f6c6df9af79835388dae1ebcd8b982",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/PathIterator.cpp",
+      "sha256": "3705946b43bf894e013f46ccc940f9923f43285340f8fc2128f95c59238ec7f8",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/math/TVecHelpers.h",
+      "sha256": "1b0d6b06c5bbd6b438f9d8440ac78cf93fb8a713761badc59a4412b6457c1014",
+      "copyright": [
+        "Copyright 2013 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/math/compiler.h",
+      "sha256": "d53e85383580e5dbf81cbcb24426b0fe1bf419b4837540242dbdca3f1df4cf66",
+      "copyright": [
+        "Copyright (C) 2017 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/math/vec2.h",
+      "sha256": "09e1a8eb3f8fdf9c1071500f1a4933f67caeb6d0f765d5c44ba968370de9fcb1",
+      "copyright": [
+        "Copyright 2013 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/pathway.cpp",
+      "sha256": "4be68d6fdb6376e95560f7c49a79aa0cd97218d758cf11ea3230ac9124485800",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/scalar.h",
+      "sha256": "b1d2bba80a4c9272d84473b6f09f700972b016f7579842d3a87bdbbdb2af1edc",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    },
+    {
+      "path": "src/main/cpp/PathIterator.h",
+      "url": "https://android.googlesource.com/platform/frameworks/support/+/1c44f0be720ff16cd30357ad2375239bf97a1da8/graphics/graphics-path/src/main/cpp/PathIterator.h?format=TEXT",
+      "sha256": "a16e99b0273fb7205607eb0cf51fc7be518a55f3446a304f92ecab353e77be6f",
+      "copyright": [
+        "Copyright 2022 The Android Open Source Project"
+      ],
+      "apache_license_header": true
+    }
+  ],
+  "findings": [
+    "The official release endpoint build.gradle passes -nostdlib++ and disables C++ exceptions/RTTI. Its CMake input compiles only Conic.cpp, PathIterator.cpp and pathway.cpp.",
+    "Inspected native files and Filament math headers carry Android Open Source Project Apache 2.0 notices; Conic.cpp names 2006 and 2022, vec2/TVecHelpers 2013, and compiler.h 2017.",
+    "Path.h defines the minimal layout needed to inspect the Android platform Skia-owned Path. This references platform internals; it does not by itself establish that a Skia library is redistributed.",
+    "All four AAR native binaries list only libm.so, libdl.so and libc.so as dynamic dependencies. No libc++ shared library is in the AAR.",
+    "Source inputs and linker flags provide no evidence of a statically linked libc++ or bundled Skia library. Do not invent those dependencies solely because the module is native."
+  ],
+  "notice_recommendation": "Retain the shipped Apache 2.0 license and Android Open Source Project native/Filament-math attributions within the graphics-path notice. A separate Skia or libc++ component entry is not supported by the inspected source and binary inventory.",
+  "limitations": [
+    "The source endpoint is mapped by official release notes; this audit did not rebuild native binaries reproducibly or prove every compiler-emitted instruction origin.",
+    "Generic C/C++ headers and Android system libraries are not evidence of a separately bundled library. This is a dependency-provenance assessment, not a claim that every legal question is resolved."
+  ]
+}
