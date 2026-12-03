@@ -463,16 +463,31 @@
       "remote_receipt": "production/receipts/013-owner-restored.json"
     },
     {
+      "id": "T027",
+      "title": "Add real LOCK/BOTH and enlarged-type landscape device checks",
+      "status": "compiled_and_independently_reviewed_pending_device_execution",
+      "commit": null,
+      "evidence": [
+        "docs/evidence/device-scope-extension.json"
+      ],
+      "expected_device_tests": 6,
+      "new_device_cases": 2,
+      "new_cases_executed": 0,
+      "ci_harness_fixture_tests_passed": 30,
+      "limitation": "ApplyDialog reachability at200% type and short landscape remains an explicit risk under test; source compilation is not a device result"
+    },
+    {
       "id": "T028",
       "title": "Keep provisional artwork out of promotional publication approval",
-      "status": "verified_pending_remote_commit",
-      "commit": null,
+      "status": "verified",
+      "commit": "7d5172d094e7c4ef07776c4110d8e6da37a00411",
       "evidence": [
         "docs/evidence/brand-publication-status.json"
       ],
       "existing_graphic_files_unchanged": 14,
       "promotional_publication_allowed": false,
-      "scope": "Retain logo/icon integration review; scene001 feature derivatives remain development-only until artwork and promotional review finish"
+      "scope": "Retain logo/icon integration review; scene001 feature derivatives remain development-only until artwork and promotional review finish",
+      "remote_verification": "Fetched main; all7 task files matched exact remote bytes"
     }
   ],
   "blockers": [
@@ -488,7 +503,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Publish separately frozen similarity, brand-status and six-test scope tasks, then continue037 production. Hold cache/live Android commits until the six-test device outcome is preserved.",
+  "next_action": "Run the exact six-test build on the hosted emulator and preserve actual results; continue037 artwork production. Cache and live-renderer fixes remain separately verified and await publication after this device outcome.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,

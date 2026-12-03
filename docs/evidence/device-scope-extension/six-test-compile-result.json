@@ -1,0 +1,15 @@
+{
+  "started_at_utc": "2026-12-03T12:25:09.913375+00:00",
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "command": [
+    ":app:compileDebugAndroidTestKotlin",
+    ":app:assembleDebugAndroidTest",
+    "--console=plain"
+  ],
+  "finished_at_utc": "2026-12-03T12:25:49.668632+00:00",
+  "exit_code": 0,
+  "source_unchanged": true
+}

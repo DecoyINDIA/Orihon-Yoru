@@ -3,13 +3,16 @@ package com.orihon.yoru
 import android.app.WallpaperManager
 import android.app.job.JobInfo
 import android.app.job.JobScheduler
+import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.Color
 import android.os.Build
 import android.os.Debug
+import android.os.ParcelFileDescriptor
 import android.os.SystemClock
+import android.provider.Settings
 import android.view.inputmethod.InputMethodManager
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
@@ -29,6 +32,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextReplacement
+import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -46,6 +50,7 @@ import com.orihon.yoru.platform.RotationWorker
 import java.io.File
 import java.security.MessageDigest
 import java.util.concurrent.TimeUnit
+import kotlin.math.abs
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
@@ -329,6 +334,187 @@ class YoruDeviceSmokeTest {
         }
     }
 
+    @Test
+    fun lockAndBothApplicationsCommitTheActualSurfaceIds() {
+        assumeTrue("Wallpaper mutation requires explicit disposable-device opt-in",
+            InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
+        assumeTrue("Wallpaper mutation is restricted to an Android emulator", isEmulator())
+        enterYoru()
+        val manager = WallpaperManager.getInstance(context)
+        assertTrue(manager.isWallpaperSupported)
+        assertTrue(manager.isSetWallpaperAllowed)
+        val originalTarget = repository.state.value.target
+        val originalAutoRotation = repository.state.value.autoRotation
+        val scene = firstRegularScene()
+        val observations = JSONArray()
+
+        try {
+            if (originalAutoRotation) runBlocking { repository.setRotationEnabled(false).getOrThrow() }
+            for (target in listOf(WallpaperTarget.LOCK, WallpaperTarget.BOTH)) {
+                openScene(scene)
+                compose.onNodeWithTag("detail_apply").performClick()
+                compose.onNodeWithContentDescription(targetDescription(target)).performClick().assertIsSelected()
+                val homeBefore = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+                val lockBefore = manager.getWallpaperId(WallpaperManager.FLAG_LOCK)
+                compose.onNodeWithTag("apply_confirm").performClick()
+                compose.waitUntil(APPLY_TIMEOUT) {
+                    val state = repository.state.value
+                    val changed = when (target) {
+                        WallpaperTarget.LOCK -> manager.getWallpaperId(WallpaperManager.FLAG_LOCK).let {
+                            it > 0 && it != lockBefore
+                        }
+                        else -> manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM).let {
+                            it > 0 && it != homeBefore
+                        }
+                    }
+                    state.currentIsManual && state.currentScene?.id == scene.id &&
+                        !hasTag("apply_confirm") && changed
+                }
+                val homeAfter = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+                val lockAfter = manager.getWallpaperId(WallpaperManager.FLAG_LOCK)
+                val saved = JSONObject(JSONObject(File(context.filesDir, "yoru-history.json").readText()).getString("payload"))
+                val ownership = saved.getJSONObject("wallpaper_ids")
+                assertEquals(scene.id, saved.getInt("last_applied"))
+                assertEquals(target.name, saved.getString("last_target"))
+                assertEquals("The durable lock ID must be the actual Android metadata", lockAfter, ownership.getInt("lock"))
+                if (target == WallpaperTarget.LOCK) {
+                    assertEquals("Applying only to Lock must preserve the existing Home wallpaper", homeBefore, homeAfter)
+                    assertTrue("Android must confirm an independent lock image", lockAfter > 0)
+                    assertNotEquals(lockBefore, lockAfter)
+                    assertTrue(WallpaperActions.stillOwns(context, mapOf("lock" to lockAfter)))
+                } else {
+                    assertTrue(homeAfter > 0)
+                    assertNotEquals(homeBefore, homeAfter)
+                    assertNotEquals("Both must replace the preceding independent lock image", lockBefore, lockAfter)
+                    // Android may represent a shared Home/Lock image with a negative lock
+                    // ID. Preserve the OS representation; do not invent a positive ID.
+                    assertEquals(homeAfter, ownership.getInt("home"))
+                    assertTrue(WallpaperActions.stillOwns(context, mapOf("home" to homeAfter, "lock" to lockAfter)))
+                }
+                assertFalse("A confirmed apply must clear its journal",
+                    File(context.filesDir, "yoru-pending-apply.json").exists())
+                observations.put(JSONObject().put("surface", target.name).put("scene_id", scene.id)
+                    .put("home_before", homeBefore).put("home_after", homeAfter)
+                    .put("lock_before", lockBefore).put("lock_after", lockAfter)
+                    .put("persisted_ownership", ownership))
+                // Persist each accepted result before the next mutation begins.
+                File(screenshotDirectory(), "wallpaper-destinations.json").writeText(
+                    deviceEvidence().put("applications", observations)
+                        .put("existing_wallpaper_pixels_read", false)
+                        .put("scope", "Actual static LOCK then BOTH application on an explicitly disposable emulator; no physical-device or OEM claim.")
+                        .toString(2),
+                )
+                compose.onNodeWithTag("nav_tonight").performClick().assertIsSelected()
+                awaitArtwork(scene)
+                capture(if (target == WallpaperTarget.LOCK) "08-after-lock-apply" else "09-after-both-apply")
+            }
+        } finally {
+            runBlocking {
+                if (repository.state.value.target != originalTarget) repository.setTarget(originalTarget).getOrThrow()
+                if (repository.state.value.autoRotation != originalAutoRotation) {
+                    repository.setRotationEnabled(originalAutoRotation).getOrThrow()
+                }
+            }
+        }
+    }
+
+    @Test
+    fun largeTextAndShortLandscapeKeepControlsReachable() {
+        assumeTrue("Device configuration changes require explicit disposable-device opt-in",
+            InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
+        assumeTrue("Device configuration changes are restricted to an Android emulator", isEmulator())
+        enterYoru()
+        val originalFontSetting = Settings.System.getString(context.contentResolver, Settings.System.FONT_SCALE)
+        val originalFontValue = originalFontSetting?.let { value ->
+            requireNotNull(value.toFloatOrNull()?.takeIf { it.isFinite() && it > 0f }) {
+                "The existing font-scale setting must be safely restorable"
+            }
+        }
+        val originalFontScale = compose.activity.resources.configuration.fontScale
+        val originalOrientation = compose.activity.resources.configuration.orientation
+        val originalRequestedOrientation = compose.activity.requestedOrientation
+        var completed = false
+
+        try {
+            // Shell settings changes are confined to the opt-in disposable emulator.
+            // Observe actual Activity configuration changes instead of using fixed waits.
+            runShell("settings put system font_scale 2.0")
+            compose.activityRule.scenario.onActivity { it.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE }
+            awaitConfiguration(2f, Configuration.ORIENTATION_LANDSCAPE)
+            assertTrue("This case must exercise a short landscape viewport",
+                compose.activity.resources.configuration.screenHeightDp < 480)
+            assertFixedDarkThemeInLightSystem()
+            val scene = currentVisibleScene()
+
+            compose.onNodeWithTag("tonight_apply").performScrollTo()
+            assertFullyVisible("tonight_apply")
+            capture("10-tonight-large-type-landscape")
+            compose.onNodeWithTag("tonight_artwork").performScrollTo().performClick()
+            awaitArtwork(scene)
+            assertFullyVisible("detail_apply")
+            assertCompleteDetailPortrait(scene)
+            capture("11-detail-large-type-landscape")
+
+            compose.onNodeWithTag("detail_apply").performClick()
+            awaitTag("apply_confirm")
+            // Capture first so a real clipping/reachability failure remains reviewable.
+            capture("12-apply-large-type-landscape")
+            for (target in WallpaperTarget.entries) {
+                val choice = compose.onNodeWithContentDescription(targetDescription(target))
+                requireReachable(choice, "Apply ${target.name}")
+                choice.assertIsEnabled().performClick().assertIsSelected()
+            }
+            requireReachable(compose.onNodeWithTag("apply_confirm"), "Apply confirmation")
+            compose.onNodeWithTag("apply_confirm").assertIsEnabled()
+            val cancel = compose.onNodeWithText(text(R.string.cancel))
+            requireReachable(cancel, "Apply cancellation")
+            cancel.performClick()
+            compose.onNodeWithContentDescription(text(R.string.back)).performClick()
+
+            compose.onNodeWithTag("nav_collection").performClick().assertIsSelected()
+            compose.onNodeWithTag("collection_search").performScrollTo()
+            assertFullyVisible("collection_search")
+            val themes = compose.onNodeWithText(text(R.string.all_themes))
+            requireReachable(themes, "Collection category chooser")
+            themes.performClick()
+            val category = compose.onNodeWithText(firstRegularScene().category)
+            requireReachable(category, "Collection category menu item")
+            category.performClick()
+            requireReachable(compose.onNodeWithText(text(R.string.saved_only)), "Saved filter")
+            capture("13-collection-large-type-landscape")
+
+            compose.onNodeWithTag("nav_settings").performClick().assertIsSelected()
+            compose.onNodeWithTag("rotation_switch").performScrollTo()
+            assertFullyVisible("rotation_switch")
+            for (target in WallpaperTarget.entries) {
+                val choice = compose.onNodeWithContentDescription(targetDescription(target))
+                requireReachable(choice, "Settings ${target.name}")
+                choice.assertIsEnabled()
+            }
+            capture("14-settings-large-type-landscape")
+            completed = true
+        } finally {
+            if (originalFontValue == null) runShell("settings delete system font_scale")
+            else runShell("settings put system font_scale $originalFontValue")
+            compose.activityRule.scenario.onActivity { it.requestedOrientation = originalRequestedOrientation }
+            awaitConfiguration(originalFontScale, originalOrientation)
+            val restoredSetting = Settings.System.getString(context.contentResolver, Settings.System.FONT_SCALE)
+            if (originalFontValue == null) assertTrue("The initially absent setting must be removed", restoredSetting == null)
+            else assertEquals(originalFontValue, requireNotNull(restoredSetting).toFloat(), .001f)
+            assertEquals(originalRequestedOrientation, compose.activity.requestedOrientation)
+            File(screenshotDirectory(), "configuration-restoration.json").writeText(
+                deviceEvidence().put("original_font_setting", originalFontSetting ?: JSONObject.NULL)
+                    .put("restored_font_setting", restoredSetting ?: JSONObject.NULL)
+                    .put("original_requested_orientation", originalRequestedOrientation)
+                    .put("restored_requested_orientation", compose.activity.requestedOrientation)
+                    .put("original_orientation", originalOrientation)
+                    .put("layout_assertions_completed", completed)
+                    .put("scope", "200 percent system font scale and a short landscape window; settings restored even after a layout assertion fails. This does not establish TalkBack or error-state behavior.")
+                    .toString(2),
+            )
+        }
+    }
+
     private fun enterYoru(captureWelcome: Boolean = true) {
         compose.waitUntil(TIMEOUT) { !repository.state.value.loading }
         assertFalse("The installed catalogue and durable state must load", repository.state.value.stateCorrupt)
@@ -402,15 +588,46 @@ class YoruDeviceSmokeTest {
     }
 
     private fun assertFullyVisible(tag: String): androidx.compose.ui.semantics.SemanticsNode {
-        val node = compose.onNodeWithTag(tag).assertIsDisplayed().fetchSemanticsNode()
+        return assertFullyVisible(compose.onNodeWithTag(tag), tag)
+    }
+
+    private fun assertFullyVisible(interaction: SemanticsNodeInteraction, label: String): androidx.compose.ui.semantics.SemanticsNode {
+        val node = interaction.assertIsDisplayed().fetchSemanticsNode()
         // SemanticsNode.size is unclipped; boundsInRoot includes ancestor clipping.
         // assertIsDisplayed alone also accepts the partial buttons seen in the baseline.
-        assertTrue("$tag must have a real layout size", node.size.width > 0 && node.size.height > 0)
-        assertEquals("$tag must not be clipped horizontally",
+        assertTrue("$label must have a real layout size", node.size.width > 0 && node.size.height > 0)
+        assertEquals("$label must not be clipped horizontally",
             node.size.width.toFloat(), node.boundsInRoot.width, 1f)
-        assertEquals("$tag must not be clipped vertically",
+        assertEquals("$label must not be clipped vertically",
             node.size.height.toFloat(), node.boundsInRoot.height, 1f)
         return node
+    }
+
+    private fun requireReachable(interaction: SemanticsNodeInteraction, label: String) {
+        val node = interaction.fetchSemanticsNode()
+        if (abs(node.boundsInRoot.width - node.size.width) > 1f ||
+            abs(node.boundsInRoot.height - node.size.height) > 1f) {
+            // A clipped control must be reachable by an actual scrollable ancestor.
+            // A non-scrollable, clipped dialog should fail rather than bypassing its UI.
+            interaction.performScrollTo()
+        }
+        assertFullyVisible(interaction, label)
+    }
+
+    private fun runShell(command: String): String =
+        ParcelFileDescriptor.AutoCloseInputStream(instrumentation.uiAutomation.executeShellCommand(command))
+            .bufferedReader().use { it.readText() }
+
+    private fun awaitConfiguration(fontScale: Float, orientation: Int) {
+        compose.waitUntil(TIMEOUT) {
+            runCatching {
+                compose.runOnIdle {
+                    val configuration = compose.activity.resources.configuration
+                    abs(configuration.fontScale - fontScale) < .01f && configuration.orientation == orientation
+                }
+            }.getOrDefault(false)
+        }
+        awaitTag("nav_tonight")
     }
 
     private fun assertFixedDarkThemeInLightSystem() {
@@ -490,6 +707,10 @@ class YoruDeviceSmokeTest {
         .put("model", Build.MODEL).put("fingerprint", Build.FINGERPRINT)
         .put("application_id", context.packageName).put("version", BuildConfig.VERSION_NAME)
         .put("ui_mode", compose.activity.resources.configuration.uiMode)
+        .put("font_scale", compose.activity.resources.configuration.fontScale)
+        .put("orientation", compose.activity.resources.configuration.orientation)
+        .put("screen_width_dp", compose.activity.resources.configuration.screenWidthDp)
+        .put("screen_height_dp", compose.activity.resources.configuration.screenHeightDp)
         .put("process_pss_kib", Debug.getPss())
         .put("managed_heap_used_bytes", Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory())
         .put("native_heap_allocated_bytes", Debug.getNativeHeapAllocatedSize())

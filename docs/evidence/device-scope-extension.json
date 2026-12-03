@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Add focused static-destination and enlarged-type device checks",
+  "status": "Source and test plan compiled and independently reviewed; new cases have not run on a device.",
+  "baseline_evidence": "docs/evidence/ci-086935d.json",
+  "baseline_actual_device_tests": 4,
+  "new_expected_device_tests": 6,
+  "new_cases": [
+    {
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+      "checks": [
+        "Real UI-driven LOCK application assigns a new positive lock ID and leaves the Home ID unchanged.",
+        "Actual BOTH application replaces the previous independent lock image and assigns a new Home ID.",
+        "The app journal clears and persisted ownership matches Android metadata, including the negative lock-ID representation permitted for a shared image.",
+        "Each accepted result is recorded before the next OS mutation; screenshots are actual device captures.",
+        "Preferences are restored; pre-existing wallpaper pixels are never read. The mutation remains restricted to an explicitly opted-in disposable emulator."
+      ]
+    },
+    {
+      "method": "largeTextAndShortLandscapeKeepControlsReachable",
+      "checks": [
+        "Change real system font scale to 200 percent and Activity orientation to landscape, then observe actual configuration rather than sleeping.",
+        "Check Tonight Apply, detail framing/action, Apply target selection/confirmation/cancellation, Collection search/category/Saved controls and Settings destination controls for complete visibility or reachability through a real scroll ancestor.",
+        "Capture the dialog before reachability assertions so a genuine clipping failure remains reviewable.",
+        "Restore the prior font-scale setting and requested orientation in finally, and record whether layout assertions completed."
+      ],
+      "limitations": [
+        "This case does not force an application failure or test the dialog error state.",
+        "It does not establish TalkBack focus, keyboard traversal, reduced-motion behavior or physical-device/OEM behavior."
+      ]
+    }
+  ],
+  "verification": {
+    "independent_reviewer": "engineering_audit",
+    "review_result": "No blocking test defect found in this scoped review.",
+    "compile_and_test_apk_assembly": {
+      "exit_code": 0,
+      "duration_seconds": 39,
+      "inputs_unchanged": true,
+      "scope": "Only the instrumentation APK was assembled; this is not a new paired application APK or a device-test result."
+    },
+    "ci_harness_fixture_tests": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual_new_device_tests_executed": 0,
+    "application_behavior_changes": false,
+    "test_apk": {
+      "file": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1178063,
+      "sha256": "e6bc7b4bdff0f76374f4624e75736a4f076450898234b9dbdcd4c567b9d2bc1e"
+    }
+  },
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "74b91e370ab482aaa313deb3ab4670139964d642396294cd77f53bb06d3f68b4",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  },
+  "known_risk_under_test": "The current ApplyDialog body has no scroll container. The new 200-percent landscape case may expose a genuine reachability defect; a compiled test does not resolve this risk.",
+  "evidence_sha256": {
+    "harness-tests.txt": "af31f32791d59986ff841d86f8f5a6ee99c5d4d569bfe906a92617ab25694338",
+    "six-test-compile-inputs.json": "80817e33eac5cfb3762704345d55f7b41b7ff8596427836fa6d5ff8c6b171fbe",
+    "six-test-compile-result.json": "009502c8dcf079b08d4566bcc2f396d862791038e394709d3a02a5c935bdbf71",
+    "six-test-compile.log": "202f846cfd6cd7a5ac89178bc7ef2aa7bfb8bef3c3911f3dacf36be334835b21"
+  },
+  "next_action": "Publish this test task separately and inspect its exact same-build six-test emulator result. Preserve any failure and fix the demonstrated product behavior before accepting the expanded scope."
+}
