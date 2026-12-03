@@ -38,7 +38,7 @@
     {
       "scene_id": "037",
       "attempt": 1,
-      "reason": "1064×1478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
+      "reason": "1064\u00d71478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
       "sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59"
     },
     {
@@ -484,7 +484,8 @@
       "ci_harness_fixture_tests_passed": 30,
       "limitation": "ApplyDialog reachability at200% type and short landscape remains an explicit risk under test; source compilation is not a device result",
       "remote_verification": "Fetched main; all8 source, plan, evidence and ledger blobs matched exact bytes",
-      "hosted_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47128175100"
+      "hosted_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47128175100",
+      "execution_update": "Hosted runner reported two passing cases followed by an8-minute timeout during the enlarged-type landscape case. Exact artifacts are under review; no six-test pass or dialog defect is claimed."
     },
     {
       "id": "T028",
@@ -502,7 +503,7 @@
     {
       "id": "T029",
       "title": "Recompose and independently approve Bindu Sagar Boitas",
-      "status": "verified_locally_pending_individual_remote_commit",
+      "status": "verified",
       "evidence": [
         "artwork/037/review.json",
         "artwork/037/review-processed.json",
@@ -514,10 +515,13 @@
       "application_assets": 2,
       "approved_catalogue_count": 2,
       "limitations": [
-        "Native crop810×1800; no native full-HD or4K claim",
+        "Native crop810\u00d71800; no native full-HD or4K claim",
         "Physical OLED and additional OEM launcher crops remain unverified",
         "Whole-collection artistic calibration remains open"
-      ]
+      ],
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "remote_verification": "All25 task blobs and all four decoded image assets matched exact reviewed bytes",
+      "remote_receipt": "production/receipts/037-recalibrated.json"
     }
   ],
   "blockers": [
@@ -528,12 +532,12 @@
     },
     {
       "id": "B003",
-      "description": "Approved native artwork is below1080-pixel width (013841×1870;037810×1800 crop). Representative display sharpness, OLED and OEM crop checks remain unverified.",
+      "description": "Approved native artwork is below1080-pixel width (013841\u00d71870;037810\u00d71800 crop). Representative display sharpness, OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
     }
   ],
   "release_ready": false,
-  "next_action": "Publish and verify the individual037 revision; preserve the exact13dd six-device-test result. Cache and live-renderer fixes remain separate completed local tasks awaiting their publication boundary.",
+  "next_action": "Recompose061 after the verified037 boundary. Preserve and diagnose the exact13dd large-font instrumentation timeout; publish completed cache/live tasks and release-document corrections separately.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -579,13 +583,14 @@
     },
     {
       "scene_id": "037",
-      "status": "Resolved by independently reviewed recomposition; individual remote verification pending",
+      "status": "Resolved: independently reviewed recomposition remotely verified",
       "findings": [
         "Five comfortably spaced, similarly lit boats read as separately displayed objects.",
         "Repeated amber accents and uniform paper-wave rhythm weaken distance and the sense of a shared ritual.",
         "Reconsider the moment of release, focal hierarchy, connected movement and spatial relationships rather than adding surface detail."
       ],
-      "resolution_evidence": "artwork/037/review-processed.json"
+      "resolution_evidence": "artwork/037/review-processed.json",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e"
     }
   ],
   "provisional_artworks": [
@@ -595,7 +600,7 @@
     "state": "Owner-selected original013 and independently approved037 departure composition;061 remains under artistic revision and001 remains provisional",
     "new_scene_production": "Broader scaling waits for061 recalibration and001 comparative audit",
     "scene061": "unapproved candidate; no framing-only approval permitted",
-    "next_artwork": "Finish037 individual remote verification, then recompose061 from its cultural identity and a stronger artistic premise",
+    "next_artwork": "Recompose061 from its cultural identity and a stronger artistic premise;037 original/master/WebP/thumbnail are remotely verified",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",

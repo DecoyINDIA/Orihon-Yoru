@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "artwork_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "verified_at_utc": "2026-12-03T14:50:09.733773+00:00",
+  "verification": "Fetched actual destination Git objects, matched all25 task files byte-for-byte, and decoded/hash-verified all four source/master/application image blobs. Regular Git objects, not LFS pointers.",
+  "task_files_verified": 25,
+  "assets": [
+    {
+      "path": "artwork/037/source-native.png",
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+      "bytes": 1806621,
+      "decoded_dimensions": [
+        817,
+        1926
+      ],
+      "git_blob": "b3a562ce6dd3b58315f39cb4c60738b3a26ab5b2",
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/3f8c25f67e5c38e37c5baa676934ac54f38a3e3e/artwork/037/source-native.png"
+    },
+    {
+      "path": "artwork/037/master.png",
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "bytes": 1417626,
+      "decoded_dimensions": [
+        810,
+        1800
+      ],
+      "git_blob": "827211e6b99993784d10d27c0aa0411f5365941a",
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/3f8c25f67e5c38e37c5baa676934ac54f38a3e3e/artwork/037/master.png"
+    },
+    {
+      "path": "artwork/037/wallpaper.webp",
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "bytes": 99186,
+      "decoded_dimensions": [
+        810,
+        1800
+      ],
+      "git_blob": "ba40a4b78e1e1d9a371b6ba0be2773a426fa636b",
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/3f8c25f67e5c38e37c5baa676934ac54f38a3e3e/artwork/037/wallpaper.webp"
+    },
+    {
+      "path": "artwork/037/thumbnail.webp",
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+      "bytes": 17560,
+      "decoded_dimensions": [
+        360,
+        800
+      ],
+      "git_blob": "a9e14c51072a33e482a7eafa3871c95577c262d1",
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/3f8c25f67e5c38e37c5baa676934ac54f38a3e3e/artwork/037/thumbnail.webp"
+    }
+  ],
+  "approved_artwork_count_after_revision": 2,
+  "provisional_scene_ids": [
+    "001"
+  ],
+  "independent_processed_review": "artwork/037/review-processed.json",
+  "independent_processed_review_sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb",
+  "original_source_preserved": true,
+  "cropped_master_dimensions": [
+    810,
+    1800
+  ],
+  "no_stretch_or_upscale": true,
+  "historical_provisional_asset_commit": "977966045bb209d30c516d1201710ed55e80511e",
+  "scope": "Individual original artwork and exact-byte integration verification; physical OLED, OEM crops and release readiness remain unverified"
+}
