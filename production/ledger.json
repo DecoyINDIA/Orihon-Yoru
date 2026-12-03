@@ -12,11 +12,7 @@
     "leap_scenes": 1,
     "artworks": 366
   },
-  "approved_artworks": [
-    "001",
-    "013",
-    "037"
-  ],
+  "approved_artworks": [],
   "rejected_artworks": [
     {
       "scene_id": "001",
@@ -168,7 +164,18 @@
         ".github/workflows/content.yml",
         "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt"
       ],
-      "device_execution": "Emulator tests running; no result claimed",
+      "device_execution": {
+        "status": "completed_with_one_test_selector_failure",
+        "passed": 2,
+        "failed": 1,
+        "dark_ui_check": "passed",
+        "actual_home_wallpaper_apply": "passed",
+        "capture_limitations": [
+          "Welcome captured a real loading frame",
+          "Post-apply screenshot still showed Collection during transition"
+        ],
+        "source_commit": "639f42a7791b0608f96b2fe210cb3b78fcb421a1"
+      },
       "remote_verification": "Main fetched and matched; workflows triggered on push",
       "content_execution": {
         "status": "passed",
@@ -186,13 +193,31 @@
     {
       "id": "T013",
       "title": "Portable build instructions and architecture documentation",
-      "status": "verified_locally",
-      "commit": "self",
+      "status": "verified",
+      "commit": "1f6f4fc6ae9059a47c275990eec32d29f9d44ae0",
       "evidence": [
         "docs/BUILDING.md",
         "docs/ARCHITECTURE.md"
       ],
-      "verification": "Commands reflect successful local and fresh-runner builds; local document links inspected"
+      "verification": "Commands reflect successful local and fresh-runner builds; local document links inspected",
+      "remote_verification": "Fetched matching main and documentation commit"
+    },
+    {
+      "id": "T014",
+      "title": "Prepare privacy policy, Play declaration inputs, listing copy and release checklist",
+      "status": "prepared_not_published_to_store",
+      "commit": "self",
+      "evidence": [
+        "release/PRIVACY_POLICY.md",
+        "release/PLAY_DECLARATIONS.md",
+        "release/RELEASE_CHECKLIST.md",
+        "release/google-play/listing/copy-review.json"
+      ],
+      "publication_allowed": false,
+      "limitations": [
+        "Target collection claims remain gated on366 approvals",
+        "Publisher account/signing/contact and final device/release review remain outstanding"
+      ]
     }
   ],
   "blockers": [
@@ -208,7 +233,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Verify scene037 remote binary receipt before starting calibration scene061; inspect actual hosted device results and complete isolated permission cleanup after the baseline run.",
+  "next_action": "Recompose scene013 around a stronger nocturnal narrative and spatial hierarchy; independently review actual studies before a final asset. Finish and individually publish verified Android test, permission and responsive UI fixes. Development studies never count as approved release art.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -219,7 +244,7 @@
     "authoritative_source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6"
   },
   "owner_directives_acknowledged": {
-    "commit": "f54c3b2039456e3722318189a9ab44e9b88c075e",
+    "commit": "536570043bb4883f177bfc90afb3709a41c2f876",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
     "catalogue_commit": "6170608",
     "files": [
@@ -227,7 +252,47 @@
       "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
       "docs/MASTER_ARTWORK_CATALOGUE.txt"
     ],
-    "status": "Full owner catalogue read by catalogue reviewer; all 366 rows compared unchanged. Origami-first gate applied to scene001 replacement and scene013 rejection."
+    "status": "Owner artistic-excellence directive read in full; all three prior approvals reopened. New-scene scaling paused pending stronger calibration.",
+    "previous_commit": "f54c3b2039456e3722318189a9ab44e9b88c075e"
   },
-  "artwork_requiring_revision": []
+  "artwork_requiring_revision": [
+    {
+      "scene_id": "001",
+      "status": "provisional under owner excellence review",
+      "findings": [
+        "The folded train and terrain pass the material gate, but overall artistic distinction must be reassessed against the elevated standalone-artwork standard.",
+        "Night atmosphere and the visually staged scenic arrangement need independent comparative challenge; the previous integration approval is not a final artistic approval."
+      ]
+    },
+    {
+      "scene_id": "013",
+      "status": "provisional under owner excellence review",
+      "findings": [
+        "Equal-strength foreground foliage frames an isolated, evenly lit tower; it reads as a neat specimen.",
+        "The rigid translucent beam has little interaction with atmosphere or space, and the sky functions mainly as blank fill.",
+        "Recompose around an asymmetric receding tidal passage, selective illumination and a clear emotional premise."
+      ]
+    },
+    {
+      "scene_id": "037",
+      "status": "provisional under owner excellence review",
+      "findings": [
+        "Five comfortably spaced, similarly lit boats read as separately displayed objects.",
+        "Repeated amber accents and uniform paper-wave rhythm weaken distance and the sense of a shared ritual.",
+        "Reconsider the moment of release, focal hierarchy, connected movement and spatial relationships rather than adding surface detail."
+      ]
+    }
+  ],
+  "provisional_artworks": [
+    "001",
+    "013",
+    "037"
+  ],
+  "calibration": {
+    "state": "reopened",
+    "new_scene_production": "paused",
+    "scene061": "unapproved candidate; no framing-only approval permitted",
+    "next_artwork": "013 recomposition",
+    "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison."
+  }
 }
