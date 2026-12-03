@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "artwork_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "verified_at_utc": "2026-12-03T14:29:49.557483+00:00",
+  "verification": "Fetched actual destination Git objects, matched all18 task files byte-for-byte, and decoded/hash-verified all three original image blobs. Regular Git objects, not LFS pointers.",
+  "task_files_verified": 18,
+  "assets": [
+    {
+      "kind": "master",
+      "path": "artwork/013/master.png",
+      "git_blob": "6ef1948a1329536ea7a1816dbe35a178f361da7e",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "decoded_dimensions": [
+        841,
+        1870
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/6b67c7f0a0a46c0045619cc6afa944f508697787/artwork/013/master.png"
+    },
+    {
+      "kind": "wallpaper",
+      "path": "artwork/013/wallpaper.webp",
+      "git_blob": "f1104ac1e65cbcea640d8662fc4c52f2b49b13fd",
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "bytes": 253722,
+      "decoded_dimensions": [
+        841,
+        1870
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/6b67c7f0a0a46c0045619cc6afa944f508697787/artwork/013/wallpaper.webp"
+    },
+    {
+      "kind": "thumbnail",
+      "path": "artwork/013/thumbnail.webp",
+      "git_blob": "3a0f373916a0824d186e2a483064de12737ee148",
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+      "bytes": 39826,
+      "decoded_dimensions": [
+        360,
+        800
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/6b67c7f0a0a46c0045619cc6afa944f508697787/artwork/013/thumbnail.webp"
+    }
+  ],
+  "owner_selection_directive": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+  "original_bytes_restored_without_regeneration": true,
+  "preserved_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+  "approved_artwork_count_after_revision": 1,
+  "provisional_scene_ids": [
+    "001",
+    "037"
+  ],
+  "scope": "Exact owner-selected image restoration and existing independent/crop review, not physical-device or release approval"
+}

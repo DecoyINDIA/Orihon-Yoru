@@ -424,8 +424,8 @@
     {
       "id": "T026",
       "title": "Restore the exact owner-preferred origami lighthouse and correct feedback attribution",
-      "status": "verified_pending_remote_commit",
-      "commit": null,
+      "status": "verified",
+      "commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
       "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
       "evidence": [
         "artwork/013/review-owner-restoration.json",
@@ -440,7 +440,9 @@
         0.48
       ],
       "alternate_retained_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
-      "owner_numerical_score": null
+      "owner_numerical_score": null,
+      "remote_verification": "All18 task files and three decoded original image blobs matched exact reviewed bytes",
+      "remote_receipt": "production/receipts/013-owner-restored.json"
     }
   ],
   "blockers": [
@@ -456,7 +458,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Commit and verify restored013, then resume037. Publish the frozen similarity, brand-status and six-test tasks individually; wait for six-test device results before the cache task.",
+  "next_action": "Publish separately frozen similarity, brand-status and six-test scope tasks, then continue037 production. Hold cache/live Android commits until the six-test device outcome is preserved.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -489,7 +491,7 @@
     },
     {
       "scene_id": "013",
-      "status": "Exact owner-preferred original restored; remote verification pending",
+      "status": "Resolved: exact owner-preferred original restored and remotely verified",
       "findings": [
         "Equal-strength foreground foliage frames an isolated, evenly lit tower; it reads as a neat specimen.",
         "The rigid translucent beam has little interaction with atmosphere or space, and the sky functions mainly as blank fill.",
@@ -497,7 +499,8 @@
       ],
       "resolution_evidence": "artwork/013/review-owner-restoration.json",
       "historical_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
-      "owner_correction": "Historical criticism below is reviewer opinion, not the owner feedback. Owner explicitly prefers original013;037 and061 were criticized."
+      "owner_correction": "Historical criticism below is reviewer opinion, not the owner feedback. Owner explicitly prefers original013;037 and061 were criticized.",
+      "commit": "6b67c7f0a0a46c0045619cc6afa944f508697787"
     },
     {
       "scene_id": "037",
@@ -539,7 +542,8 @@
       "catalogue_art"
     ],
     "lighthouse_numerical_score": null,
-    "restoration_status": "exact original assets restored and independently reverified; individual commit/remote receipt pending"
+    "restoration_status": "Restored and remotely verified",
+    "restoration_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787"
   },
   "corrected_historical_records": [
     {
