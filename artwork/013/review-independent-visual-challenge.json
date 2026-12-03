@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T12:01:28.314059+00:00",
+  "reviewer": "independent engineering_audit agent; did not develop this art direction",
+  "scene_id": "013",
+  "title": "False Point Delta Beacon",
+  "decision": "Recommend the revised candidate on artistic and processed-image grounds; parent retains final approval and publication responsibility.",
+  "production_status_changed": false,
+  "scope": "Research-only independent visual challenge. The current repository artwork remains provisional until the owner-led review and individual publication cycle are completed.",
+  "examined_files": [
+    {
+      "role": "generated_native",
+      "path": "generated_images/exec-a0e055d0-691a-4a9f-91bb-6ba484b5ed23.png",
+      "sha256": "3ed82d74fd9fcf2ad0901dcf0ccfbab37a42d4e66570feeae81e761d015a9145",
+      "bytes": 1620987,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actually_visually_inspected": true
+    },
+    {
+      "role": "old_provisional_master",
+      "path": "orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actually_visually_inspected": true
+    },
+    {
+      "role": "processed_wallpaper",
+      "path": "orihon-yoru/build/artwork-candidates/013/wallpaper.webp",
+      "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af",
+      "bytes": 83900,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actually_visually_inspected": true
+    },
+    {
+      "role": "small_preview",
+      "path": "orihon-yoru/build/artwork-candidates/013/thumbnail.webp",
+      "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7",
+      "bytes": 15324,
+      "dimensions": [
+        360,
+        800
+      ],
+      "actually_visually_inspected": true
+    },
+    {
+      "role": "technical_9x16_panel",
+      "path": "orihon-yoru/build/artwork-candidates/013/crop-9x16.png",
+      "sha256": "a85cbc968c2a1bbcd23a8d3b96b2bc1e26ec0710cb716d62cb1cd2e784ad4ce1",
+      "bytes": 763462,
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "actually_visually_inspected": true
+    },
+    {
+      "role": "technical_9x22_panel",
+      "path": "orihon-yoru/build/artwork-candidates/013/crop-9x22.png",
+      "sha256": "c34db2cf5720932c08825cc99dcd48e6d30eb05302d360bd98a645cc0aa6574b",
+      "bytes": 871594,
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "actually_visually_inspected": true
+    }
+  ],
+  "independence": "This conclusion is based on actual pixels and catalogue identity, not prior approvals, generation success, compression metrics, or other reviewers conclusions.",
+  "standalone_judgment": {
+    "publication_worthy": true,
+    "reason": "The asymmetrical beacon, winding paper creek, sparse mangrove canopies and selective light form an intentional nocturne with a clear visual path. It remains recognizable at thumbnail size and rewards closer inspection of the tower folds, lens and stilt roots.",
+    "comparison": "The old provisional image has clearer all-over paper texture but uniformly bright surfaces, busy foreground branches, repeated decorative leaves and a flat geometric light cone. The new image gains depth, silence and hierarchy without merely tinting the old composition darker.",
+    "not_a_claim": "A strong single wallpaper does not establish the quality or diversity of the eventual 366-scene collection."
+  },
+  "strengths": [
+    "The creek S-curve leads through foreground roots toward the lighthouse and then into the distance, giving the otherwise quiet frame a specific spatial structure.",
+    "A small near-white lantern, ivory tower bands and lit paper edges carry the focal hierarchy. Red is restrained and there is no ornamental neon, star field, text or watermark.",
+    "Tower facets and overlapping angular canopies remain legible in the processed WebP. The lantern is bright without a broad unmotivated halo.",
+    "The upper quarter is quiet, and the complete tower silhouette survives the inspected centre crops."
+  ],
+  "weaknesses_and_risks": [
+    {
+      "finding": "Deep shadow hides some root and canopy construction, especially in the 360x800 thumbnail.",
+      "severity": "Non-blocking visual tradeoff in the inspected renders.",
+      "recommendation": "Check the final artwork on a real OLED at normal and low brightness before claiming broad device qualification. If roots and bands disappear at normal use, adjust only their local tonal separation; do not globally brighten the night."
+    },
+    {
+      "finding": "The broad water surface is a visibly cut, patterned paper ribbon, rather than a naturalistic reflective creek.",
+      "severity": "Acceptable deliberate paper-art interpretation; could become formulaic if repeated across the collection.",
+      "recommendation": "Keep this construction language specific to this scene and vary water and landscape construction in future scenes."
+    },
+    {
+      "finding": "The native image is 841x1870.",
+      "severity": "Known resolution limit, not an artistic defect.",
+      "recommendation": "Describe its native resolution accurately. The inspected crop previews downsample; this review does not verify the later display upscale needed by higher-resolution devices."
+    },
+    {
+      "finding": "The architecture is stylized and no exact photographic or site-survey match was established.",
+      "severity": "Bounded cultural-fidelity limitation.",
+      "recommendation": "Present it as an artistic interpretation of False Point; do not claim documentary reproduction."
+    }
+  ],
+  "processed_review": {
+    "webp": "No visible loss of significant tower edges, paper folds, lantern structure or new compression artifact was found in the actual native WebP inspection.",
+    "thumbnail": "The lighthouse and S-curve remain clear. Fine roots and lens rings naturally lose detail; some shadowed craft becomes difficult to distinguish.",
+    "recommended_focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_9x16": "Centre removes 187.4 native pixels above and below, rather than 337.0 above and 37.8 below. The upper quarter remains clear of the tower finial; the complete main subject and principal foreground roots remain. The prior focal point moves the finial into the quiet quarter.",
+    "crop_9x22": "Centre trims 38 native pixels from each side. The complete lighthouse and principal root cluster survive. The left creek bend continues beyond the frame; this reads as intentional environmental continuation, not a clipped primary subject. Prior focal x trims 76 pixels from the left and none from the right.",
+    "method_limit": "These are labelled technical cover-crop comparisons, not Android screenshots. No native enlargement is used in the inspected panels."
+  },
+  "cultural_check": {
+    "catalogue_alignment": "The candidate retains the red/ivory banded lighthouse, coastal mangrove canopies, exposed roots, dark water and a pale beacon. It does not introduce an incompatible temple, unrelated religious symbol or decorative regional stereotype.",
+    "official_support": "DGLL identifies the tower at the Mahanadi mouth. Its master ledger describes a circular masonry tower with red/white bands and a white double-flash characteristic. These support the broad subject identity; the faceted tower is a paper translation. A still image cannot demonstrate the temporal flash sequence.",
+    "sources": [
+      {
+        "url": "https://www.dgll.nic.in/DGLL-light-house-location/about-kolkata/false-point-lighthouse",
+        "retrieved_at_utc": "2026-12-03",
+        "supports": "Mahanadi-mouth lighthouse identity"
+      },
+      {
+        "url": "https://lighthouse.nic.in/sites/default/files/2024-10/kalkata3.pdf",
+        "retrieved_at_utc": "2026-12-03",
+        "supports": "Circular masonry, red/white bands and white double-flash specification"
+      }
+    ],
+    "unverified": "Exact tower proportions, window placement, roof/finial, creek geometry and botanical species are not verified against a site photograph."
+  },
+  "release_limitations": [
+    "No app screen or physical device was used in this art review.",
+    "No claim of absence of all visual defects or of collection-wide excellence.",
+    "No production assets, focal metadata, approval records or Git state were changed by this reviewer."
+  ]
+}

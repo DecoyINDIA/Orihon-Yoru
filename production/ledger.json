@@ -12,7 +12,9 @@
     "leap_scenes": 1,
     "artworks": 366
   },
-  "approved_artworks": [],
+  "approved_artworks": [
+    "013"
+  ],
   "rejected_artworks": [
     {
       "scene_id": "001",
@@ -37,6 +39,24 @@
       "attempt": 1,
       "reason": "1064×1478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
       "sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59"
+    },
+    {
+      "scene_id": "013",
+      "attempt": 2,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "reason": "Historical approval reopened by owner; superseded after a stronger spatial and lighting recalibration."
+    },
+    {
+      "scene_id": "013",
+      "attempt": 4,
+      "sha256": "49210a518068cbad4a83aef0c81520867b4267b9140e910018df76bacd45b840",
+      "reason": "Evenly displayed tower and repetitive canopy returned inside a deeper but over-explained landscape."
+    },
+    {
+      "scene_id": "013",
+      "attempt": 5,
+      "sha256": "08e194883c79eaf8d0ebb18960912f4288e74c97c500417711483cbb891d5f3c",
+      "reason": "Improved shadow and channel, but mangrove identity was lost and native887x1774 failed9:20."
     }
   ],
   "tasks": [
@@ -305,7 +325,7 @@
       "id": "T021",
       "title": "Remove unnecessary downloadable-font startup and package verified offline runtime notices",
       "status": "verified_local_build_pending_device_check",
-      "commit": "self",
+      "commit": "41c1dd48ea293c71175510ac0a8169ac89f3f4fc",
       "evidence": [
         "docs/evidence/dependency-notices.json",
         "docs/DEPENDENCIES.md"
@@ -314,7 +334,27 @@
       "app_tests_passed": 28,
       "lint_errors": 0,
       "lint_warnings": 22,
-      "verification": "Actual merged manifest and APK/AAB notice/font bytes verified; debug signature,16KiB ZIP alignment and bundletool validation pass"
+      "verification": "Actual merged manifest and APK/AAB notice/font bytes verified; debug signature,16KiB ZIP alignment and bundletool validation pass",
+      "remote_verification": "Fetched main; all31 actual source, notice and evidence blobs exactly matched"
+    },
+    {
+      "id": "T022",
+      "title": "Recompose and independently approve False Point Delta Beacon",
+      "status": "approved_pending_remote_verification",
+      "commit": "self",
+      "evidence": [
+        "artwork/013/review.json",
+        "artwork/013/review-independent-visual-challenge.json",
+        "artwork/013/processing.json"
+      ],
+      "independent_pixel_reviewers": 2,
+      "asset_count": 3,
+      "approved_catalogue_count": 1,
+      "limits": [
+        "Native841x1870; not native full-HD/4K",
+        "Physical OLED and launcher qualification pending",
+        "Whole-collection calibration remains open"
+      ]
     }
   ],
   "blockers": [
@@ -330,7 +370,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Independently critique scene013 full recomposition candidate after three composition studies; refine and review processed assets before a single artwork revision commit. Run the latest hosted Android verification after the dedicated dependency-resolution diagnostic change.",
+  "next_action": "Commit and remotely verify the accepted013 revision, preserve its receipt, then recompose037. Publish the reviewed APK-artifact device-test harness and obtain real four-test Android results.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -363,12 +403,14 @@
     },
     {
       "scene_id": "013",
-      "status": "provisional under owner excellence review",
+      "status": "resolved by independently accepted recomposition",
       "findings": [
         "Equal-strength foreground foliage frames an isolated, evenly lit tower; it reads as a neat specimen.",
         "The rigid translucent beam has little interaction with atmosphere or space, and the sky functions mainly as blank fill.",
         "Recompose around an asymmetric receding tidal passage, selective illumination and a clear emotional premise."
-      ]
+      ],
+      "resolution_evidence": "artwork/013/review.json",
+      "commit": "self"
     },
     {
       "scene_id": "037",
@@ -382,14 +424,13 @@
   ],
   "provisional_artworks": [
     "001",
-    "013",
     "037"
   ],
   "calibration": {
-    "state": "reopened",
-    "new_scene_production": "paused",
+    "state": "one recalibrated artwork accepted; comparative calibration continues",
+    "new_scene_production": "paused while reopened001 and037 are reworked",
     "scene061": "unapproved candidate; no framing-only approval permitted",
-    "next_artwork": "013 recomposition",
+    "next_artwork": "Recompose037 after individual013 commit and actual remote-byte verification",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison."
   }
 }

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/catalogue_art",
+  "status": "composition_studies_only",
+  "approved": false,
+  "source": {
+    "path": "generated_images/exec-ed2add8f-9d21-4db6-aba6-5a026900ce81.png",
+    "sha256": "a90d1d76fb41143357e8122ce47839526685802969f194dd14d45065e3edeb09",
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  "reviewed_actual_full_triptych": true,
+  "reviewed_native_panel_crops": [
+    {
+      "panel": "a",
+      "path": "research/reviews/013-composition-study-a.png",
+      "sha256": "4057f7cb82158ca5716193e13fa324e4fb7b2a236c7c80fd32773524e713a4ce"
+    },
+    {
+      "panel": "b",
+      "path": "research/reviews/013-composition-study-b.png",
+      "sha256": "328ee1dec9e12872cf5863b1345f77d7fa57259be8adc961def41df75dcffb9e"
+    },
+    {
+      "panel": "c",
+      "path": "research/reviews/013-composition-study-c.png",
+      "sha256": "c72366baffa1f3f5bd88c030b434b934d7fe051e95a1db914a8e63f3401d07bc"
+    }
+  ],
+  "selected_direction": "C/right: high oblique delta with a mid-distance readable beacon, as actually generated",
+  "reason_for_updated_ranking": "C generated a larger beacon than A, avoiding the tiny far-marker problem of the proposed concept, while giving the channel the clearest spatial gesture.",
+  "mandatory_corrections": [
+    "Horizontal red/white ring banding across every visible tower face; current colors read as spiral stripes.",
+    "Make water/light materially coherent; A is especially photographic, C improves plane construction but still has glossy ripple ambiguity."
+  ],
+  "panel_decisions": {
+    "A": "Strong inside-passage premise, but oversized foreground root and bright reflection overpower a small remote tower.",
+    "B": "Strongest sculptural volume, but cropped tower and lens dominate, with a product-render risk and weaker site identity.",
+    "C": "Best coherent route through the delta and readable tower. Recede distant river highlights and preserve selective canopy-edge separation."
+  },
+  "numerical_score": null,
+  "owner_approval_claimed": false,
+  "no_app_build_or_asset_metadata_changes": true
+}

@@ -1,0 +1,12 @@
+{
+  "command": "python -m unittest discover -s tools/production -p 'test_*.py' -v",
+  "execution": "Observed real local process session23838 after integrating the approved013 bytes",
+  "tests": 31,
+  "failures": 0,
+  "errors": 0,
+  "result": "OK",
+  "duration_seconds": 3.992,
+  "exit_code": 0,
+  "scope": "Production gate fixtures; not Android device results or an artistic score",
+  "raw_log": "The tool process output was inspected; this file is a structured observation, not a copied raw log."
+}

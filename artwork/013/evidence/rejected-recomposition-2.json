@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "reviewer": "/root/catalogue_art",
+  "status": "revise",
+  "approved": false,
+  "source": {
+    "path": "generated_images/exec-9e9fc822-0292-431c-afde-cda82e6c46ba.png",
+    "sha256": "08e194883c79eaf8d0ebb18960912f4288e74c97c500417711483cbb891d5f3c",
+    "dimensions": [
+      887,
+      1774
+    ],
+    "bytes": 1613833,
+    "aspect_ratio": 0.5,
+    "creative_target_ratio": 0.45,
+    "format_pass": false
+  },
+  "inspection_thumbnail": {
+    "path": "research/reviews/013-recomposition-candidate2-thumbnail.png",
+    "sha256": "cb0cef3ef04076c13090b2fba675e966b934b34d14788bbb8a389c0ba89e1630",
+    "dimensions": [
+      360,
+      720
+    ],
+    "application_asset": false
+  },
+  "actual_master_and_thumbnail_inspected": true,
+  "retain": [
+    "Substantial continuous shaded tower side with readable red/ivory folded faces",
+    "Correct horizontal color bands",
+    "Single main channel gesture",
+    "Quieter material and distant detail"
+  ],
+  "restore": [
+    "Recognizable folded mangrove crown-trunk-prop-root relationship at the lighthouse bank",
+    "One quieter opposing-bank group and restrained far canopy silhouette",
+    "Selected cool-lit leaf/root edges to preserve environment craft at thumbnail scale"
+  ],
+  "do_not_restore": [
+    "Evenly lit whole tower",
+    "Regular root fencing or an inventory of equally described trees",
+    "Globally brighter shadows"
+  ],
+  "technical_blocker": "Native887x1774 is9:18, not9:20; no stretch or format approval.",
+  "next_direction": "Keep the current illumination and channel relation, restore a few structurally clear mangrove groups, and verify a9:20 composition.",
+  "processed_asset_review_authorized": false,
+  "numeric_score": null,
+  "owner_approval_claimed": false,
+  "production_files_changed": false
+}

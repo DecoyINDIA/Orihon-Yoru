@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "status": "technical_processing_record_before_independent_approval",
+  "pillow_version": "13.0.0",
+  "conversion": {
+    "master": "Unchanged native RGB PNG, no resizing or creative edits",
+    "wallpaper": "Native841x1870 WebP; quality96;method6; no resize",
+    "thumbnail": "ImageOps.fit360x800,LANCZOS,uniform scale and subpixel centre trim; WebPquality94,method6"
+  },
+  "compression_metrics": {
+    "mean_absolute_error_per_rgb_channel": [
+      0.7911825112706417,
+      0.6635352616887205,
+      0.948767382858451
+    ],
+    "maximum_error_per_rgb_channel": [
+      28,
+      14,
+      22
+    ],
+    "psnr_db": 46.96297987154219,
+    "interpretation": "Pixel error metrics do not establish perceptual or artistic quality; actual processed images require inspection"
+  },
+  "selected_focal_point": [
+    0.5,
+    0.5
+  ],
+  "crop_geometry": [
+    {
+      "aspect": "9:16",
+      "panel": "evidence/crop-9x16.png",
+      "sha256": "a85cbc968c2a1bbcd23a8d3b96b2bc1e26ec0710cb716d62cb1cd2e784ad4ce1",
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.64,
+            0.58
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -216.41379310344814,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            337.04444444444425,
+            841.0,
+            1832.1555555555553
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 337.04444444444425,
+            "right": 0.0,
+            "bottom": 37.84444444444466
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      }
+    },
+    {
+      "aspect": "9:20",
+      "panel": "evidence/crop-9x20.png",
+      "sha256": "67e9e50a7968fa4ea333b36bee66212115ac2cb566f52c1b2bb34752cc799b2d",
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.64,
+            0.58
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.7134363852555907,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            1.111111111111022,
+            841.0,
+            1870.0
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 1.111111111111022,
+            "right": 0.0,
+            "bottom": 0.0
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      }
+    },
+    {
+      "aspect": "9:22",
+      "panel": "evidence/crop-9x22.png",
+      "sha256": "c34db2cf5720932c08825cc99dcd48e6d30eb05302d360bd98a645cc0aa6574b",
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.64,
+            0.58
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -53.647058823529505,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            76.00000000000013,
+            -0.0,
+            841.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 76.00000000000013,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    }
+  ],
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1620987,
+      "sha256": "3ed82d74fd9fcf2ad0901dcf0ccfbab37a42d4e66570feeae81e761d015a9145"
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 83900,
+      "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 15324,
+      "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7"
+    }
+  },
+  "artistic_approval_record": "review.json"
+}

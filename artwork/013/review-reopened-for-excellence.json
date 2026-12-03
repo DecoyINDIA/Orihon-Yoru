@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "scene_title": "False Point Delta Beacon",
+  "reviewed_at": "2026-12-03",
+  "verdict": "provisional",
+  "approved_for_collection_integration": false,
+  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+  "status_reason": "Owner requires artistic recalibration beyond origami compliance; historical integration approval is reopened.",
+  "owner_feedback": {
+    "reported_score": "5/10 for scenes013 and037",
+    "scope": "Owner-reported critique; not an independent model score",
+    "target": "10/10 is an aspiration, not a claimed achieved score or owner approval"
+  },
+  "reviewers": [
+    {
+      "id": "root",
+      "role": "Integrator reopening approval under owner directive",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 253722,
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    }
+  },
+  "findings": [
+    "Equal-strength foreground foliage frames an isolated, evenly lit tower; it reads as a neat specimen.",
+    "The rigid translucent beam has little interaction with atmosphere or space, and the sky functions mainly as blank fill.",
+    "Recompose around an asymmetric receding tidal passage, selective illumination and a clear emotional premise."
+  ],
+  "historical_review": "review-before-excellence-directive.json",
+  "engineering_use": "Real study assets may be used only by explicitly configured development builds. They do not count toward artistic completion.",
+  "next_action": "Independent comparison with physical paper craftsmanship and a stronger original composition; regenerate or revise as needed, inspect processed assets, then commit each corrected artwork individually."
+}
