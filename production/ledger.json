@@ -1040,7 +1040,7 @@
     {
       "id": "T046",
       "title": "Wait for bounded emulator startup readiness while preserving strict health rejection",
-      "status": "source_verified_pending_exact_commit_device_outcome",
+      "status": "source_verified_device_environment_rejected_preinstall_ANR",
       "evidence": [
         "docs/evidence/device-startup-readiness.json",
         "docs/evidence/device-startup-readiness/root-review.json",
@@ -1070,7 +1070,7 @@
       ],
       "preceding_run_device_cases_executed": 0,
       "preceding_run_source_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
-      "new_device_run_status": "Published; exact-source CI outcome pending.",
+      "new_device_run_status": "Exact94e6f0f built and passed78 JVM/60 host tests; pre-install health gate rejected genuine Quickstep ANR on first readiness observation. Detailed preserved evidence and environment investigation pending.",
       "private_e369_device_archive_sha256": "cd573a6011aa8dee71384f7b8e0367d1f46ce767ec33d1087fab113633f884e2",
       "limits": [
         "Host tests do not establish a successful emulator run.",
@@ -1078,7 +1078,9 @@
       ],
       "commit": "94e6f0f8c13bb0b7c0927fb6fcc48439572ba9f8",
       "remote_verification": "All35 selected files match fetched remote bytes; original preflight PNG decoded.",
-      "remote_receipt": "production/receipts/startup-readiness.json"
+      "remote_receipt": "production/receipts/startup-readiness.json",
+      "actual_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47165688870",
+      "actual_device_cases_executed": 0
     },
     {
       "id": "T047",
@@ -1109,7 +1111,7 @@
     {
       "id": "T048",
       "title": "Evaluate six-scene lossless delivery budget against current Play limits",
-      "status": "verified_pending_remote_publication",
+      "status": "verified",
       "evidence": [
         "docs/ASSET_STORAGE.md",
         "docs/evidence/asset-delivery-six-measurements.json",
@@ -1126,7 +1128,32 @@
       "decision": "Retain existing base delivery through12-scene calibration; measured size/headroom can justify one install-time full-wallpaper pack with base metadata/thumbs/policy. Verify complete split installs and standaloneAPK if adopted.",
       "new_runtime_backend_or_cost": false,
       "delivery_module_implemented": false,
-      "release_gates_closed": 0
+      "release_gates_closed": 0,
+      "commit": "eb319899f622d32e8e39c8f11da2d450dea6035b",
+      "remote_verification": "All7 selected files match fetched remote bytes.",
+      "remote_receipt": "production/receipts/asset-delivery-six.json"
+    },
+    {
+      "id": "T049",
+      "title": "Restore original lighthouse paper texture through lossless delivery",
+      "status": "verified_pending_individual_remote_publication",
+      "scene_id": "013",
+      "evidence": [
+        "artwork/013/review.json",
+        "artwork/013/review-independent-encoding.json",
+        "artwork/013/review-root-encoding.json",
+        "artwork/013/evidence/lossless-encoding-validation.json",
+        "artwork/013/evidence/lossless-encoding-packaging.json"
+      ],
+      "new_wallpaper_sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "wallpaper_bytes": 1433240,
+      "increase_bytes": 1179518,
+      "native_pixels_preserved": true,
+      "master_thumbnail_focal_unchanged": true,
+      "generation_calls_added": 0,
+      "approved_scene_count_unchanged": 6,
+      "historical_approval_records_preserved": true,
+      "physical_device_validation_claimed": false
     }
   ],
   "blockers": [
@@ -1147,7 +1174,7 @@
     },
     {
       "id": "B005",
-      "description": "Exact401 hosted emulator reported a launcher ANR before Yoru installation; it persisted over all19 captures. Preserve contaminated evidence and require healthy emulator/run before clean visual acceptance.",
+      "description": "Exact401 and94e6 hosted emulators reported a Quickstep ANR before Yoru installation.94e6 health gate rejected it immediately with0 device cases. Preserve evidence and investigate the environment before a new changed-config run.",
       "scope": "device verification environment and screenshot acceptance"
     },
     {
@@ -1157,7 +1184,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Complete013 exact lossless encoding review, commit and remote verification, then037 and061 individually. Preserve94e6f0f CI outcome. Old401 diagnostic screenshot publication still awaits explicit permission.",
+  "next_action": "Individually publish and remotely verify013 lossless delivery; then begin037 and061 encoding revisions one at a time. Preserve and diagnose the94e6 pre-install launcher failure. Pending401 screenshot permission remains separate.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1230,7 +1257,8 @@
     },
     "scene001": "Exact lossless delivery individually committed at18db7e6 and remotely verified; native master, thumbnail and focal unchanged.",
     "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
-    "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified."
+    "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified.",
+    "scene013": "Exact lossless encoding independently approved; individual publication pending. Original native selection, thumbnail and focal point are unchanged."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",

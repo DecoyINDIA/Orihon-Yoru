@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "recorded_at_utc": "2026-12-03T17:52:26.157147+00:00",
+  "scope": "Delivery encoding only; preserve the exact owner-preferred artwork.",
+  "root_authorized_action": "Prepare lossless delivery from the original master, preserve exact thumbnail and (.64,.48), archive prior records and seek separate final independent approval.",
+  "defect_source": {
+    "research_path": "research/approved-encoding-review/independent-findings.json",
+    "sha256": "4b24234ecdba5881826e5161e0bd2a4c24fe239e3dd5117c5df356852276a058",
+    "reviewer": "/root/engineering_audit",
+    "scene013_finding_copied_verbatim": {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "source_hashes": {
+        "master": {
+          "path": "artwork/013/master.png",
+          "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+          "bytes": 2121606
+        },
+        "wallpaper": {
+          "path": "artwork/013/wallpaper.webp",
+          "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "bytes": 253722
+        }
+      },
+      "inspected_panel_hashes": [
+        {
+          "path": "research/approved-encoding-review/013-upper-left.png",
+          "sha256": "c2716b9cddb07fd7c5dafc3e4fa1f7597d5bace6f6d3635cb3ebdbce66e5e12f"
+        },
+        {
+          "path": "research/approved-encoding-review/013-upper-centre.png",
+          "sha256": "c7694418a7423e0492364066628c52dbb668826243bc66743f7a174abaaeed00"
+        },
+        {
+          "path": "research/approved-encoding-review/013-fine-fold.png",
+          "sha256": "2dfc943d29d11c281a3acb64be5fdf68deba0a8ab6ca80ca523341992b90a15a"
+        }
+      ],
+      "encoding_review_required": true,
+      "upper_field": "The native navy paper has a fine, consistent visible texture; the current app WebP noticeably smooths it into coarser patches in both regions. The same change surrounds the lighthouse in the detail comparison.",
+      "fine_fold": "The red roof folds, translucent lantern divisions, balcony edges and tower folds remain intact. The material-background loss is visible even though the main subject remains recognizable.",
+      "next_action": "Revise delivery encoding after an individual exact-master comparison, preserving the owner-preferred artwork and composition. This finding is not permission to regenerate or replace the art."
+    }
+  },
+  "prior_remote_receipt": {
+    "repository_path": "production/receipts/013-owner-restored.json",
+    "sha256": "beee4dfad86dad62b2617309bdbefdbc767a30d3bc37a2fd2def5605fc77704d"
+  },
+  "historical_archive": {
+    "path": "history/encoding-before-lossless/archive-manifest.json",
+    "sha256": "19387e84b0eafaa3338eef1d3b96534a35d3024e42e47dc6dc6b58707961ef41"
+  },
+  "replacement": {
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1433240,
+    "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+  },
+  "preserved": {
+    "master": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "thumbnail": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    },
+    "focal_point": [
+      0.64,
+      0.48
+    ]
+  },
+  "encoding": {
+    "format": "WebP",
+    "lossless": true,
+    "method": 6,
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
+  },
+  "pixel_identity": {
+    "comparison": "Decoded replacement RGB bytes against the entire original RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "c877e2a0d91ef190257376d62ad5fa8e7b3c1e5284e9a1bcbadde847edf9f398",
+    "meaning": "Exact decoded RGB equality only; not an artistic score or Android display qualification."
+  },
+  "size_tradeoff": {
+    "scope": "Delivery encoding only. The owner-selected master, composition, warm broad left beam, thumbnail and focal metadata are unchanged.",
+    "previous_wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "previous_wallpaper_bytes": 253722,
+    "replacement_wallpaper_bytes": 1433240,
+    "increase_bytes": 1179518,
+    "reason": "A later unadjusted 1:1 audit found fine navy paper variation smoothed into coarser patches in the published delivery WebP. Exact lossless delivery preserves that texture without regenerating the owner-preferred artwork.",
+    "historical_records": "history/encoding-before-lossless/archive-manifest.json",
+    "new_image_generation": false,
+    "master_unchanged": true,
+    "thumbnail_unchanged": true,
+    "focal_point_unchanged": true,
+    "collection_budget": "Measured per-asset correction. The complete collection delivery budget remains provisional until the 12-image calibration and actual release-package download measurements."
+  },
+  "independent_final_verdict": "pending",
+  "owner_feedback_correction": "The owner 5/10 criticism applied to scenes 037 and 061, not this original lighthouse. No new owner approval of an encoding is claimed."
+}

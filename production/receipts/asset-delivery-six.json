@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "eb319899f622d32e8e39c8f11da2d450dea6035b",
+  "parent": "18db7e6eaeca0147005bcbe46290c48ef350d809",
+  "verified_at_utc": "2026-12-03T17:52:51.104012+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 7,
+  "decoded_images": [],
+  "files": [
+    {
+      "path": "docs/ASSET_STORAGE.md",
+      "sha256": "028ad905af028ad1dd8235e1d1b502d33ea0dedddfaa50705f1a0e50dac3dfaf",
+      "git_sha": "7ec12093bbdf1d76e86396159f40be1b57ed3250",
+      "bytes": 9536
+    },
+    {
+      "path": "docs/evidence/asset-delivery-six-measurements.json",
+      "sha256": "16a0e08f19f8d273698664b6f09a03aea9a51637cd50ea7f9977e37507fdb774",
+      "git_sha": "4514db2c5ecdfe536f9a57aa35ef10d55cd31594",
+      "bytes": 8478
+    },
+    {
+      "path": "docs/evidence/asset-delivery-six-review.json",
+      "sha256": "1b1d67c5650dbb9866fbb55273bfa19242b50794d7b8d9336346f93b240fb970",
+      "git_sha": "7b629b915812e0be8cd10af335a0b5e19d33794d",
+      "bytes": 13971
+    },
+    {
+      "path": "docs/evidence/asset-delivery-six-review.md",
+      "sha256": "815e6535cb70b8bc899e734ac807ef847650e77dd6f80029140d4f2507e5d59d",
+      "git_sha": "c112d97107e559b2b054f0580da3f1e2b8d90f94",
+      "bytes": 5303
+    },
+    {
+      "path": "docs/evidence/asset-delivery-six-root-review.json",
+      "sha256": "e840f65356b055a80df68c7d744f2150d962935253bd24f1d94f0392b6ac7922",
+      "git_sha": "a8c0856f706771965914359a150973c4b03a491b",
+      "bytes": 4221
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "c1957da22ef43cbe31251b29f7b9f078b97aac125c1ef30c7ac08134c70d8726",
+      "git_sha": "99442cb4bcda69fe3dacf892ae8ff41a0ef57d13",
+      "bytes": 68226
+    },
+    {
+      "path": "production/receipts/001-lossless-encoding.json",
+      "sha256": "537019e93edd555149dfeab0abbfe21a3c8f07279ac870387c38aa37fae02749",
+      "git_sha": "52dcb0f0e08b73de960114c44ef6d26a469e3b6b",
+      "bytes": 6915
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

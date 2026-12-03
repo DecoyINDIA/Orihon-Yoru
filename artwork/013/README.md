@@ -1,6 +1,8 @@
 # False Point Delta Beacon
 
-The current master, wallpaper and thumbnail are the exact original origami image selected by the owner in directive `57afa1f7345e0acebb148f1fde315fbca68e569a`. They are byte-identical to commit `a791105c42012053e1a12701a2561ffbaac0a749`; no pixels were regenerated, resized or re-encoded for restoration.
+The current master and thumbnail remain byte-identical to the original origami image selected by the owner in directive `57afa1f7345e0acebb148f1fde315fbca68e569a`, published originally at `a791105c42012053e1a12701a2561ffbaac0a749`. The owner-restoration commit `6b67c7f0a0a46c0045619cc6afa944f508697787` restored all three historical files without re-encoding.
+
+A separate delivery correction now encodes that unchanged master as lossless WebP, preserving every decoded RGB pixel. It corrects the fine navy paper texture lost in the earlier application encoding; no artwork was generated, resized, recoloured or recomposed. The thumbnail and focal metadata are unchanged. This replacement delivery is pending exact independent review and individual remote publication. The prior approval, processing and this explanation are archived byte-for-byte under `history/encoding-before-lossless/`; `review.json` records the current encoding gate.
 
 The focal metadata is now `(0.64, 0.48)`. Actual technical crop comparisons keep the complete tower and calm upper quarter in a shorter9:16 viewport while retaining a small golden reflection. Some foreground roots and reflections fall outside that viewport. The original9:20 composition remains the full artwork. These previews are not Android screenshots or physical-display qualification.
 
@@ -8,6 +10,6 @@ The focal metadata is now `(0.64, 0.48)`. Actual technical crop comparisons keep
 
 The independently accepted composition from `7d2e24c77d78fec2b8ae01e531ab1008731befab` remains in Git history. `alternates/recalibrated-7d2e24c/README.json` identifies its actual image hashes and canonical historical file URLs. Its original metadata, review and processing records are archived there byte-for-byte. It was replaced to honor the owner’s specific preference, not because it failed its independent review.
 
-The recomposition prompts, `review-art-director.json`, `review-independent-visual-challenge.json`, and earlier `evidence/crop-9x*.png` refer to that alternate; their embedded hashes distinguish them from the current original. Earlier rejected generation attempts remain documented. `review-owner-restoration.json` is the current independent restoration inspection.
+The recomposition prompts, `review-art-director.json`, `review-independent-visual-challenge.json`, and earlier `evidence/crop-9x*.png` refer to that alternate; their embedded hashes distinguish them from the current original. Earlier rejected generation attempts remain documented. `review-owner-restoration.json` remains the unchanged independent inspection of the original restoration. New delivery-encoding review records are separate and do not replace its historical artistic findings.
 
 The prior attribution of the owner’s5/10 criticism to this lighthouse was incorrect. The clarification concerns037 and061. No numerical score is assigned to this lighthouse and no owner approval is inferred for other scenes.

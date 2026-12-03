@@ -1,447 +1,291 @@
 {
   "schema_version": 1,
-  "status": "verified exact historical asset restoration; no new image encoding",
-  "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
-  "asset_bytes_unchanged": true,
-  "new_generation": false,
-  "new_compression": false,
-  "source_sha256": {
-    "master": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
-    "wallpaper": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
-    "thumbnail": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+  "scene_id": "013",
+  "encoding_revision": 1,
+  "approval": "pending_exact_lossless_independent_review",
+  "source_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "master_is_exact_owner_selected_original": true,
+  "master_cropped_resized_recoloured_or_regenerated": false,
+  "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+  "restored_artwork_publication_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
+  "historical_restoration_processing": "history/encoding-before-lossless/processing.json",
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "wallpaper_encoding": {
+    "format": "WebP",
+    "lossless": true,
+    "method": 6,
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
   },
-  "historical_compression_measurements": {
-    "wallpaper_native_pixels_inspected": true,
-    "thumbnail_actual_pixels_inspected": true,
-    "visible_compression_defects_found": false,
-    "observations": "The exact wallpaper WebP retains the band folds, roof ribs, mangrove creases and quiet dark sky without conspicuous ringing or stepped colour bands in this inspection. The actual thumbnail preserves the focal tower's folded construction and leaves a readable dark clock area.",
-    "wallpaper_dimensions_unchanged": true,
-    "wallpaper_format": "WebP",
-    "thumbnail_format": "WebP",
-    "mean_absolute_rgb_error_8bit": [
-      1.1417105940852181,
-      0.9558311661060489,
-      1.2948291758601613
+  "thumbnail_encoding": {
+    "retained_existing_bytes": true,
+    "dimensions": [
+      360,
+      800
     ],
-    "psnr_db": 43.83767095419948,
-    "metric_interpretation": "Calculated PNG-versus-WebP compression comparisons only; not artistic quality scores or evidence of imperceptibility on every display."
+    "format": "WebP",
+    "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+    "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "new_encoding_performed": false,
+    "historical_encoder_recipe": "Not inferred or asserted. The current exact published thumbnail is retained and directly byte-verified."
   },
-  "selected_focal_point": [
+  "focal_point": [
     0.64,
     0.48
   ],
-  "focal_reason": "At 9:16 the historical y=.58 crop puts the finial and bright beam in the upper quarter. y=.48 places the finial approximately 26.8% down the viewport, preserves a little foreground golden reflection, and retains the complete tower and its middle-distance root context. It is a better balance than y=.45, which provides more sky but removes all near golden reflections. x=.64 retains the original right-edge alignment at 9:22.",
-  "crop_scope": "Technical previews, not device screenshots; no OEM launcher crop or clock configuration simulated.",
-  "crop_geometry": {
-    "source_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+  "focal_reason_unchanged": "At 9:16 the historical y=.58 crop puts the finial and bright beam in the upper quarter. y=.48 places the finial approximately 26.8% down the viewport, preserves a little foreground golden reflection, and retains the complete tower and its middle-distance root context. It is a better balance than y=.45, which provides more sky but removes all near golden reflections. x=.64 retains the original right-edge alignment at 9:22.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1433240,
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    }
+  },
+  "compression_verification": {
+    "comparison": "Decoded replacement RGB bytes against the entire original RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "c877e2a0d91ef190257376d62ad5fa8e7b3c1e5284e9a1bcbadde847edf9f398",
+    "meaning": "Exact decoded RGB equality only; not an artistic score or Android display qualification."
+  },
+  "crop_previews": {
     "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
     "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
-    "renderer": "Pillow bicubic inverse affine; same geometry, not identical Android Canvas pixels",
-    "all_four_comparison_panels_actually_inspected": true,
-    "historical_focal_point": [
-      0.64,
-      0.58
-    ],
-    "recommended_focal_point": [
-      0.64,
-      0.48
-    ],
-    "reason": "At 9:16 the historical y=.58 crop puts the finial and bright beam in the upper quarter. y=.48 places the finial approximately 26.8% down the viewport, preserves a little foreground golden reflection, and retains the complete tower and its middle-distance root context. It is a better balance than y=.45, which provides more sky but removes all near golden reflections. x=.64 retains the original right-edge alignment at 9:22.",
-    "comparison_9x16": {
-      "historical_064_058": "Finial around14.2% of viewport height; beam crosses the quiet-clock zone. More near roots/water survive, but clock area is unnecessarily busy.",
-      "suggested_064_045": "Finial around30.5%; ample quiet upper quarter, but all near golden reflections and more foreground root feet are cropped.",
-      "comparison_064_047": "Finial around28%; first gold reflection is only a clipped edge at the lower boundary.",
-      "recommended_064_048": "Finial around26.8%; upper quarter remains quiet, first gold reflection is visible, and tower structure remains complete.",
-      "centre_050_050": "Finial around24.3%; more water survives but the tip enters the upper-quarter boundary."
-    },
-    "comparison_9x20": "All variants are visually equivalent at this scale; native841×1870 differs from exact9:20 by about1.1source rows, the only cover-crop difference. Recommended y=.48 selects top alignment just like y=.45. Full composition is retained apart from that sub-display-pixel edge crop.",
-    "comparison_9x22": "Historical x=.64 and proposed x=.64 are identical, clipping76native pixels from the left and none from the right. Tower, lantern, full roof and near right roots remain within frame. Centre clips38pixels from both sides. y has no effect at this aspect because full native height is visible.",
-    "tradeoff": "A9:16 cover crop cannot retain both the entire native sky and all bottom roots/reflections. The proposed metadata protects the quiet top and complete focal tower; some foreground root feet and most near reflection shapes are outside that shorter viewport. The byte-identical9:20 artwork remains the authoritative full composition.",
-    "limitations": "Technical previews, not device screenshots; no OEM launcher crop or clock configuration simulated.",
+    "renderer_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+    "renderer": "Pillow inverse-affine BICUBIC; current app cover geometry, not bit-identical Android Canvas filtering",
+    "source_sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+    "research_directory": "research/reviews/013-lossless-processed",
+    "png_encoding": "Pillow default PNG encoding; optimize not passed",
+    "actual_device_screenshots": false,
     "comparisons": [
       {
         "aspect_ratio": "9:16",
-        "file": "research/restoration013/013-historical-9x16-comparison.png",
-        "sha256": "3b5f9023c4d08e46105fa36980cf486b5c615f5b9a08554639fb6d0886643c0f",
         "viewport": [
-          360,
-          640
+          540,
+          960
         ],
-        "variants": [
-          {
-            "name": "Historical",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.58
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": -144.27586206896547,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                337.04444444444437,
-                841.0,
-                1832.1555555555556
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 337.04444444444437,
-                "right": 0.0,
-                "bottom": 37.844444444444434
-              },
-              "upscaled": false
-            }
+        "file": "comparison-9x16.png",
+        "sha256": "f75430028b5d645c75e0314c505979a1881b04ffc1d5d29f213034c4d4e4d76e",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.64,
+              0.48
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -96.34244946492265,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              150.04444444444437,
+              841.0,
+              1645.1555555555556
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 150.04444444444437,
+              "right": 0.0,
+              "bottom": 224.84444444444443
+            },
+            "upscaled": false
           },
-          {
-            "name": "Proposed",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.45
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": -40.21403091557664,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                93.94444444444433,
-                841.0,
-                1589.0555555555554
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 93.94444444444433,
-                "right": 0.0,
-                "bottom": 280.94444444444457
-              },
-              "upscaled": false
-            }
-          },
-          {
-            "name": "Centre",
-            "geometry": {
-              "focal_point": [
-                0.5,
-                0.5
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": -80.23781212841851,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                187.44444444444437,
-                841.0,
-                1682.5555555555554
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 187.44444444444437,
-                "right": 0.0,
-                "bottom": 187.44444444444457
-              },
-              "upscaled": false
-            }
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
           }
-        ]
+        }
       },
       {
         "aspect_ratio": "9:20",
-        "file": "research/restoration013/013-historical-9x20-comparison.png",
-        "sha256": "b158c121d2267e648acfa2bd79c8198dfdb49534e68b58a57f802bfce90024a6",
         "viewport": [
-          360,
-          800
+          540,
+          1200
         ],
-        "variants": [
-          {
-            "name": "Historical",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.58
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": -0.4756242568370226,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                1.1111111111109333,
-                841.0,
-                1869.9999999999998
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 1.1111111111109333,
-                "right": 0.0,
-                "bottom": 2.2737367544323206e-13
-              },
-              "upscaled": false
-            }
+        "file": "comparison-9x20.png",
+        "sha256": "90e86b69ab8e7b97398a9cfafbe6a440661986c52d846a979482838a0de5313d",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.64,
+              0.48
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1868.888888888889
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 1.1111111111110858
+            },
+            "upscaled": false
           },
-          {
-            "name": "Proposed",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.45
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": 0.0,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                -0.0,
-                841.0,
-                1868.888888888889
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 0.0,
-                "right": 0.0,
-                "bottom": 1.1111111111110858
-              },
-              "upscaled": false
-            }
-          },
-          {
-            "name": "Centre",
-            "geometry": {
-              "focal_point": [
-                0.5,
-                0.5
-              ],
-              "placement": {
-                "scale": 0.4280618311533888,
-                "left": 0.0,
-                "top": -0.2378121284185113,
-                "width": 360.0,
-                "height": 800.475624256837
-              },
-              "visible_source_rectangle": [
-                -0.0,
-                0.5555555555554667,
-                841.0,
-                1869.4444444444443
-              ],
-              "native_pixels_clipped": {
-                "left": 0.0,
-                "top": 0.5555555555554667,
-                "right": 0.0,
-                "bottom": 0.5555555555556566
-              },
-              "upscaled": false
-            }
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
           }
-        ]
+        }
       },
       {
         "aspect_ratio": "9:22",
-        "file": "research/restoration013/013-historical-9x22-comparison.png",
-        "sha256": "b1b75fbbbf90483839602cdb34af80278947998251e117e36c0842e3ef1ca105",
         "viewport": [
-          360,
-          880
+          540,
+          1320
         ],
-        "variants": [
-          {
-            "name": "Historical",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.58
-              ],
-              "placement": {
-                "scale": 0.47058823529411764,
-                "left": -35.76470588235293,
-                "top": 0.0,
-                "width": 395.7647058823529,
-                "height": 880.0
-              },
-              "visible_source_rectangle": [
-                75.99999999999997,
-                -0.0,
-                841.0,
-                1870.0
-              ],
-              "native_pixels_clipped": {
-                "left": 75.99999999999997,
-                "top": 0.0,
-                "right": 0.0,
-                "bottom": 0.0
-              },
-              "upscaled": false
-            }
+        "file": "comparison-9x22.png",
+        "sha256": "1aa18d27ec76521f116a855a425f724213d253d651b7efce14727c3eed9f6535",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.64,
+              0.48
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -53.647058823529505,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              76.00000000000013,
+              -0.0,
+              841.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 76.00000000000013,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
           },
-          {
-            "name": "Proposed",
-            "geometry": {
-              "focal_point": [
-                0.64,
-                0.45
-              ],
-              "placement": {
-                "scale": 0.47058823529411764,
-                "left": -35.76470588235293,
-                "top": 0.0,
-                "width": 395.7647058823529,
-                "height": 880.0
-              },
-              "visible_source_rectangle": [
-                75.99999999999997,
-                -0.0,
-                841.0,
-                1870.0
-              ],
-              "native_pixels_clipped": {
-                "left": 75.99999999999997,
-                "top": 0.0,
-                "right": 0.0,
-                "bottom": 0.0
-              },
-              "upscaled": false
-            }
-          },
-          {
-            "name": "Centre",
-            "geometry": {
-              "focal_point": [
-                0.5,
-                0.5
-              ],
-              "placement": {
-                "scale": 0.47058823529411764,
-                "left": -17.882352941176464,
-                "top": 0.0,
-                "width": 395.7647058823529,
-                "height": 880.0
-              },
-              "visible_source_rectangle": [
-                37.999999999999986,
-                -0.0,
-                803.0,
-                1870.0
-              ],
-              "native_pixels_clipped": {
-                "left": 37.999999999999986,
-                "top": 0.0,
-                "right": 38.0,
-                "bottom": 0.0
-              },
-              "upscaled": false
-            }
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
           }
-        ]
-      }
-    ],
-    "focal_compromise_panel": {
-      "file": "research/restoration013/013-historical-9x16-focal-compromise.png",
-      "sha256": "31e9c253b2fbffad5115a41a863fe866d7a429895cfa1adfb422d1837c22f08d",
-      "variants": [
-        {
-          "focal_point": [
-            0.64,
-            0.45
-          ],
-          "placement": {
-            "scale": 0.4280618311533888,
-            "left": 0.0,
-            "top": -40.21403091557664,
-            "width": 360.0,
-            "height": 800.475624256837
-          },
-          "visible_source_rectangle": [
-            -0.0,
-            93.94444444444433,
-            841.0,
-            1589.0555555555554
-          ],
-          "native_pixels_clipped": {
-            "left": 0.0,
-            "top": 93.94444444444433,
-            "right": 0.0,
-            "bottom": 280.94444444444457
-          },
-          "upscaled": false
-        },
-        {
-          "focal_point": [
-            0.64,
-            0.47
-          ],
-          "placement": {
-            "scale": 0.4280618311533888,
-            "left": 0.0,
-            "top": -56.22354340071337,
-            "width": 360.0,
-            "height": 800.475624256837
-          },
-          "visible_source_rectangle": [
-            -0.0,
-            131.3444444444443,
-            841.0,
-            1626.4555555555553
-          ],
-          "native_pixels_clipped": {
-            "left": 0.0,
-            "top": 131.3444444444443,
-            "right": 0.0,
-            "bottom": 243.5444444444447
-          },
-          "upscaled": false
-        },
-        {
-          "focal_point": [
-            0.64,
-            0.48
-          ],
-          "placement": {
-            "scale": 0.4280618311533888,
-            "left": 0.0,
-            "top": -64.22829964328173,
-            "width": 360.0,
-            "height": 800.475624256837
-          },
-          "visible_source_rectangle": [
-            -0.0,
-            150.04444444444428,
-            841.0,
-            1645.1555555555553
-          ],
-          "native_pixels_clipped": {
-            "left": 0.0,
-            "top": 150.04444444444428,
-            "right": 0.0,
-            "bottom": 224.84444444444466
-          },
-          "upscaled": false
         }
-      ]
-    }
+      }
+    ]
   },
-  "reviewers": [
-    "catalogue_art",
-    "root"
-  ],
-  "reproduction": "Use tools/production/preview_crops.py with current scene013 metadata. All candidate focal/viewport values are retained in review-owner-restoration.json. Historical comparisons use the same cover placement and Pillow inverse-affine function."
+  "encoding_change": {
+    "scope": "Delivery encoding only. The owner-selected master, composition, warm broad left beam, thumbnail and focal metadata are unchanged.",
+    "previous_wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "previous_wallpaper_bytes": 253722,
+    "replacement_wallpaper_bytes": 1433240,
+    "increase_bytes": 1179518,
+    "reason": "A later unadjusted 1:1 audit found fine navy paper variation smoothed into coarser patches in the published delivery WebP. Exact lossless delivery preserves that texture without regenerating the owner-preferred artwork.",
+    "historical_records": "history/encoding-before-lossless/archive-manifest.json",
+    "new_image_generation": false,
+    "master_unchanged": true,
+    "thumbnail_unchanged": true,
+    "focal_point_unchanged": true,
+    "collection_budget": "Measured per-asset correction. The complete collection delivery budget remains provisional until the 12-image calibration and actual release-package download measurements."
+  },
+  "master_metadata_keys": [],
+  "limits": [
+    "Native master and wallpaper remain 841 x 1870, below full-HD portrait width; no upscale or extra detail is claimed.",
+    "The 9:16 viewport necessarily omits some foreground roots/reflections while preserving the quiet top and complete tower.",
+    "Technical crops do not simulate extra OEM zoom, clocks/widgets, physical OLED black crush or exact Android Canvas filtering."
+  ]
 }

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "reviewer": "/root",
+  "reviewed_at": "2026-12-03T23:26:51.434353+05:30",
+  "role": "Integrator and actual-pixel challenger; independent specialist review is retained unchanged.",
+  "decision": "approve_exact_lossless_encoding_revision",
+  "approved_for_collection_integration": true,
+  "scope": "Encoding only; no new artwork, generation, recolour, resize, composition, focal or thumbnail change.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1433240,
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    }
+  },
+  "focal_point": [
+    0.64,
+    0.48
+  ],
+  "actual_pixels_inspected": [
+    {
+      "path": "orihon-yoru/artwork/013/wallpaper.webp",
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+    },
+    {
+      "path": "orihon-yoru/artwork/013/thumbnail.webp",
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/upper-left-encoding-comparison.png",
+      "sha256": "ba55c2e72186b7acff198fa8b0d3983c83e1d2628a55d33497c48622e76f689b"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/upper-centre-encoding-comparison.png",
+      "sha256": "a1949bc9fd155cd0932408cd0ce60766ec64316134b865946e1147fe40da5613"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/lantern-folds-encoding-comparison.png",
+      "sha256": "945f02a3b01ecfc2aee3bf3cf0ca26b4d4c74906aaa85c61e9c233a6ba6bd7c7"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/comparison-9x16.png",
+      "sha256": "f75430028b5d645c75e0314c505979a1881b04ffc1d5d29f213034c4d4e4d76e"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/comparison-9x20.png",
+      "sha256": "90e86b69ab8e7b97398a9cfafbe6a440661986c52d846a979482838a0de5313d"
+    },
+    {
+      "path": "research/reviews/013-lossless-processed/comparison-9x22.png",
+      "sha256": "1aa18d27ec76521f116a855a425f724213d253d651b7efce14727c3eed9f6535"
+    }
+  ],
+  "findings": [
+    "The unadjusted native and lossless navy fields retain fine paper grain; the previous lossy image visibly smooths it into coarser uneven areas.",
+    "The faceted red roof, lantern framing, folded balcony supports, paper tower bands and leftward translucent beam remain identical to the selected original. No new surface detail is added.",
+    "The retained thumbnail still communicates the folded beacon, warm light and mangrove channel; its fine grain is intentionally reduced at overview scale.",
+    "All three current focal crops retain the complete beacon and quiet upper quarter. The shorter9:16 view trims lower root context while preserving the tower;9:22 trims peripheral left canopy and a portion of the beam. These are unchanged framing decisions.",
+    "The original owner-preferred composition and accepted alternate history remain intact. This is our delivery-quality correction, not a new owner selection."
+  ],
+  "checks": {
+    "decoded_wallpaper_rgb_equals_native": true,
+    "frozen_task_files_rehashed": 16,
+    "preserved_inputs_rehashed": 6,
+    "processing_record_preserved_unchanged": true
+  },
+  "independent_review": {
+    "path": "review-independent-encoding.json",
+    "sha256": "7f2aa8cec2b4013cb9b6c45143d089b837e2b15f08703e4e213bcc4af0012086",
+    "technical_path": "evidence/lossless-encoding-independent-technical.json",
+    "technical_sha256": "4797fa4f445dec2d39010bb79aeb5d22f57a20d2143b580d1ece1cb4f7ea6307"
+  },
+  "size_increase_bytes": 1179518,
+  "approval_history": "Five archived records preserve their actual published origins, and33 other pre-existing files remain unchanged. The original/restoration artistic decisions are not rewritten. processing.json retains its creation-stage pending approval, closed by these exact independent and root reviews.",
+  "limits": [
+    "No additional native detail, physical-display sharpness, OEM crop, clock overlay or OLED measurement is claimed.",
+    "The retained thumbnail is a lossy overview image.",
+    "Full collection download/install budget remains under calibration.",
+    "No new owner approval or whole-product release approval is claimed."
+  ]
+}

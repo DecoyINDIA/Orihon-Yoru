@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "scene_title": "False Point Delta Beacon",
+  "reviewed_at": "2026-12-03",
+  "review_revision": 5,
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approval_scope": "Owner-selected exact original plus independent reinspection of the historical master, processed assets and technical crops; no numerical score, physical-device/OLED or release approval",
+  "approved_for_collection_integration": true,
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "supersedes": "alternates/recalibrated-7d2e24c/review-at-commit.json",
+  "reviewers": [
+    {
+      "id": "release_review",
+      "role": "independent artistic and processed-file reviewer",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ]
+    },
+    {
+      "id": "catalogue_art",
+      "role": "independent exact-reference, processed-asset and crop reviewer",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-owner-restoration.json"
+    },
+    {
+      "id": "root",
+      "role": "restoration integrator and actual-pixel/crop reviewer",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ]
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 253722,
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    }
+  },
+  "origami_first_gates": [
+    {
+      "gate": "Origami is immediately recognizable in the focal subject",
+      "verdict": "pass",
+      "evidence": "The tower itself now reads as an assembled folded-paper sculpture: sharply faceted tapered walls, diagonal fold planes across the ivory bands, folded crimson panels, projecting paper ledges and a pleated polygonal roof. Those features remain legible in the actual 360-pixel thumbnail."
+    },
+    {
+      "gate": "Folds are structurally meaningful rather than decorative",
+      "verdict": "pass",
+      "evidence": "Fold planes establish the tower cross-section and taper; folded band edges and balcony supports carry the form. The lantern roof uses converging crease ribs. Paper thickness, dark fold valleys and angular foliage roots support the construction rather than relying on grain alone."
+    },
+    {
+      "gate": "Intentional paper artwork rather than advertisement or realistic render",
+      "verdict": "pass",
+      "evidence": "The deliberately simplified architectural model, folded mangrove crowns and angular stilt roots share a restrained sculptural language. Pale translucent-paper light wedges remain subordinate to the fold construction; no lens-flare spectacle, metallic realism, branding or advertisement text appears."
+    },
+    {
+      "gate": "Quiet clock area and dark wallpaper usability",
+      "verdict": "pass",
+      "evidence": "The native upper quarter is an uninterrupted dark navy paper field; the tower finial and light beam begin below it. The bright ivory bands occupy a limited off-center region, leaving dark open water and sky around the subject. No unwanted text, watermark or phone mockup is visible."
+    }
+  ],
+  "revision_resolution": {
+    "finding_id": "ART013-ORIGAMI-FIRST",
+    "resolved": true,
+    "evidence": "The rejected smooth cylindrical masonry-like tower has been replaced by visibly folded, faceted architecture. Its body, roof and balcony now provide the required focal-subject paper construction; folded scenery is no longer the sole origami cue."
+  },
+  "artistic_findings": [
+    "A banded crimson-and-ivory beacon rises off-center above a flat coastal mangrove setting, preserving the False Point scene identity without adding mountains or an inland cliff.",
+    "The calm sky and sparse warm light are distinct from scene001 train motion and Himalayan terrain; the shared paper edges and muted palette maintain collection cohesion.",
+    "Large foreground folded leaves and angular roots frame the tower and make the tidal setting readable. The water uses layered paper planes and a restrained sequence of pale reflection shapes.",
+    "The cylindrical real lighthouse has been translated into a tapered polygonal paper construction. This is an intentional origami interpretation, not a claim that the actual masonry tower is polygonal."
+  ],
+  "processed_inspection": {
+    "wallpaper_native_pixels_inspected": true,
+    "thumbnail_actual_pixels_inspected": true,
+    "visible_compression_defects_found": false,
+    "observations": "The exact wallpaper WebP retains the band folds, roof ribs, mangrove creases and quiet dark sky without conspicuous ringing or stepped colour bands in this inspection. The actual thumbnail preserves the focal tower's folded construction and leaves a readable dark clock area.",
+    "wallpaper_dimensions_unchanged": true,
+    "wallpaper_format": "WebP",
+    "thumbnail_format": "WebP",
+    "mean_absolute_rgb_error_8bit": [
+      1.1417105940852181,
+      0.9558311661060489,
+      1.2948291758601613
+    ],
+    "psnr_db": 43.83767095419948,
+    "metric_interpretation": "Calculated PNG-versus-WebP compression comparisons only; not artistic quality scores or evidence of imperceptibility on every display."
+  },
+  "limitations": [
+    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
+    "The taper, polygonal tower, simplified windows, balcony and mangrove arrangement are artistic interpretations, not measured architectural or geographical reconstruction.",
+    "A still image cannot demonstrate the real beacon's paired-flash timing. The translucent wedges communicate nocturnal illumination without claiming an operational flash sequence.",
+    "Visual review found no release-blocking material or compression defect at these native sizes. Collection-wide diversity and long-term display suitability require later comparative and device review.",
+    "Technical9:16/9:20/9:22 crop previews were inspected; physical OLED, launcher crops and actual clock/widgets remain unverified. A shorter9:16 cover viewport necessarily removes some near roots and reflections."
+  ],
+  "source_checks": [
+    {
+      "url": "https://www.dgll.nic.in/DGLL-light-house-location/about-kolkata/false-point-lighthouse",
+      "supports": "Official identity and coastal Odisha location of False Point Lighthouse"
+    },
+    {
+      "url": "https://lighthouse.nic.in/sites/default/files/2024-10/kalkata3.pdf",
+      "supports": "DGLL ledger describes the circular masonry tower with red/white bands, Kendrapara setting and grouped two white flashes; the artwork interprets these features in folded paper"
+    }
+  ],
+  "rejected_attempts": [
+    {
+      "master_sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e",
+      "wallpaper_sha256": "23d621287697d3d01c01031e8fa612481b92ddd45a4d8dca25beea1b37647ccb",
+      "thumbnail_sha256": "45dac3cecd49ed968d827b504479c56774b00bb869f1b4e84fc985038bd2dda6",
+      "verdict": "approval_withdrawn_after_origami_first_review",
+      "included_in_application": false,
+      "reason": "Earlier focal tower resembled a smooth painted masonry miniature with surface texture, despite folded scenery. It failed the stricter origami-first focal-subject and structural-fold gates.",
+      "historical_approval": "review-before-origami-first.json",
+      "reassessment": "review-origami-first.json"
+    }
+  ],
+  "release_gates_pending": [
+    "actual Android display quality",
+    "launcher/home/lock cropping and clock overlays",
+    "collection-wide comparative review"
+  ],
+  "remote_verification_status": "pending new individual owner-restoration commit and actual remote binary verification",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "owner_selection": {
+    "explicitly_preferred": true,
+    "exact_identifiers_matched": [
+      "Right-side folded lighthouse with horizontal crimson/red and ivory bands, a faceted tapered tower, and visibly structural triangular creases.",
+      "Red pleated/polygonal roof and finial.",
+      "Warm ivory/golden lantern with a broad translucent paper beam projecting left.",
+      "Expansive quiet navy upper sky.",
+      "Angular folded mangrove leaves and exposed folded prop-root structures.",
+      "Sparse flat golden reflection shapes between layered dark water planes."
+    ],
+    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "new_generation": false,
+    "numeric_score": null
+  },
+  "independent_restoration_record": "review-owner-restoration.json",
+  "selected_focal_point": [
+    0.64,
+    0.48
+  ],
+  "alternate_disposition": "Later independently accepted7d2e24c composition remains in repository history and alternates/recalibrated-7d2e24c; it is not a failed image"
+}

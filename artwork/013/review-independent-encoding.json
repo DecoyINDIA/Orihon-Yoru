@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "title": "False Point Delta Beacon",
+  "reviewed_at_utc": "2026-12-03T17:54:57.380027+00:00",
+  "reviewer": "engineering_audit — independent of scene generation and derivative preparation",
+  "decision": "approve_exact_lossless_encoding_revision_for_integration",
+  "approved": true,
+  "scope": "Current delivery encoding only, against the exact owner-selected original. This review does not alter the original composition, historical artistic reviews, owner preference, thumbnail or framing. Root must still integrate the current approval and verify the individual remote publication.",
+  "asset_identities": {
+    "master.png": {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    },
+    "wallpaper.webp": {
+      "path": "orihon-yoru/artwork/013/wallpaper.webp",
+      "bytes": 1433240,
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+    },
+    "thumbnail.webp": {
+      "path": "orihon-yoru/artwork/013/thumbnail.webp",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    }
+  },
+  "focal_point": [
+    0.64,
+    0.48
+  ],
+  "frozen_processing": {
+    "path": "orihon-yoru/artwork/013/processing.json",
+    "bytes": 10275,
+    "sha256": "9a61c93bf76d681e1eb8d0a9ae7ecf36f750f4f4bdfdafc32559f11c01765ef7"
+  },
+  "frozen_metadata_before_approval": {
+    "path": "orihon-yoru/artwork/013/metadata.json",
+    "bytes": 2335,
+    "sha256": "07756f89f90d1489df4780c3a76814ca428d7364666acf8ff5a3e285cd0f1818"
+  },
+  "processor_review_before_independent_gate": {
+    "path": "orihon-yoru/artwork/013/review.json",
+    "bytes": 10381,
+    "sha256": "c186909ffe3425c06087878a102b49c644f4a3a4117f011fdcd7dac00da0f426"
+  },
+  "freeze_manifest": {
+    "path": "research/reviews/013-lossless-task-freeze.json",
+    "bytes": 4950,
+    "sha256": "42779274ae54fb1dd5da63949dd91d10818c53e762b66b5ffff121c120cb2f5b"
+  },
+  "technical_record": {
+    "path": "research/reviews/013-lossless-independent-technical.json",
+    "bytes": 10293,
+    "sha256": "4797fa4f445dec2d39010bb79aeb5d22f57a20d2143b580d1ece1cb4f7ea6307"
+  },
+  "actual_visual_inspection": {
+    "full_processed_wallpaper": true,
+    "retained_360_by_800_thumbnail": true,
+    "native_vs_old_lossy_vs_final_unadjusted_1_to_1_panels": [
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/upper-left-encoding-comparison.png",
+          "bytes": 241571,
+          "sha256": "ba55c2e72186b7acff198fa8b0d3983c83e1d2628a55d33497c48622e76f689b"
+        },
+        "source_rectangle": [
+          0,
+          20,
+          400,
+          420
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/upper-centre-encoding-comparison.png",
+          "bytes": 240914,
+          "sha256": "a1949bc9fd155cd0932408cd0ce60766ec64316134b865946e1147fe40da5613"
+        },
+        "source_rectangle": [
+          300,
+          80,
+          700,
+          480
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/lantern-folds-encoding-comparison.png",
+          "bytes": 365839,
+          "sha256": "945f02a3b01ecfc2aee3bf3cf0ca26b4d4c74906aaa85c61e9c233a6ba6bd7c7"
+        },
+        "source_rectangle": [
+          360,
+          490,
+          760,
+          890
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      }
+    ],
+    "final_9_by_16_20_22_panels": [
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/comparison-9x16.png",
+          "bytes": 1524581,
+          "sha256": "f75430028b5d645c75e0314c505979a1881b04ffc1d5d29f213034c4d4e4d76e"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          150.04444444444437,
+          841.0,
+          1645.1555555555556
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/comparison-9x20.png",
+          "bytes": 1870580,
+          "sha256": "90e86b69ab8e7b97398a9cfafbe6a440661986c52d846a979482838a0de5313d"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/013-lossless-processed/comparison-9x22.png",
+          "bytes": 2017957,
+          "sha256": "1aa18d27ec76521f116a855a425f724213d253d651b7efce14727c3eed9f6535"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          76.00000000000013,
+          -0.0,
+          841.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "method": "Actual files were opened visually. One source pixel per comparison pixel was independently checked against each of the native PNG, original published WebP and replacement WebP; no exposure, gamma or sharpening adjustment was used."
+  },
+  "findings": [
+    {
+      "area": "Quiet navy upper field",
+      "observation": "At both upper-left and upper-centre, the published lossy column smooths the fine navy paper variation into wider, less articulated patches. The lossless column retains the same fine fibre/grain variation as the native column. This is a visible correction to a previously observed delivery defect, not added detail or brighter exposure.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Lantern folds, light and material",
+      "observation": "The 1:1 lantern panel retains the narrow roof folds, finial, cream balcony returns, translucent paper beam layers and fine paper texture. The complete final image retains the red-and-cream folded tower, angular mangrove leaves/root supports and gold water reflections. Whole-image decoded RGB equality proves that this encoding introduces no colour, geometry, joinery, subject or light change.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Thumbnail",
+      "observation": "The exact retained 360 by 800 thumbnail still conveys the folded tower, broad warm beam and mangrove setting without a new edge or clipping defect. Fine dark-field texture is softer at this scale. It remains a lossy overview and is not asserted to contain native-equivalent detail. Its historical encoder settings are undocumented; only its unchanged published bytes are verified.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:16 framing",
+      "observation": "The existing (.64,.48) placement keeps the finial just below the quiet upper quarter and preserves the complete visible tower and middle-distance roots. As in the restored version, the shorter viewport removes much of the nearest root feet and gold reflections, with a small reflection still visible. This known crop tradeoff was not changed by encoding.",
+      "visible_native_rectangle": [
+        -0.0,
+        150.04444444444437,
+        841.0,
+        1645.1555555555556
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:20 framing",
+      "observation": "The original portrait remains effectively complete; the exact cover geometry clips about 1.1 native rows at the bottom rather than stretching it. Clock space, warm beam, complete tower and foreground root/reflection pattern remain intact.",
+      "visible_native_rectangle": [
+        -0.0,
+        -0.0,
+        841.0,
+        1868.888888888889
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:22 framing",
+      "observation": "The right-biased historical framing removes 76 native pixels on the left, retaining the tower and right-side root context. Some left-edge foliage and beam width fall outside the viewport, as they did before. No new subject clipping or loss of construction clarity is introduced.",
+      "visible_native_rectangle": [
+        76.00000000000013,
+        -0.0,
+        841.0000000000001,
+        1869.9999999999998
+      ],
+      "blocking_issue_remaining": false
+    }
+  ],
+  "verification": {
+    "whole_image_decoded_rgb_matches_native": true,
+    "lossless_wallpaper_bytes_reproduced": true,
+    "all_three_crop_pngs_byte_reproduced": true,
+    "all_three_detail_triplets_verified_as_unadjusted_source_pixels": true,
+    "frozen_product_files_checked": 16,
+    "frozen_preserved_inputs_checked": 6,
+    "master_and_thumbnail_equal_both_git_commits": [
+      "a791105c42012053e1a12701a2561ffbaac0a749",
+      "6b67c7f0a0a46c0045619cc6afa944f508697787"
+    ],
+    "five_archived_records_equal_declared_git_origins": true,
+    "other_existing_scene_files_unchanged": 33,
+    "focal_and_owner_selection_metadata_unchanged": true,
+    "production_validator_exit": 0,
+    "production_validator_errors": [],
+    "preapproval_validation_state": "5 approved, 013 provisional. This is the temporary encoding-gate state, not a retraction of the historical owner-selected art."
+  },
+  "historical_provenance": {
+    "governing_owner_preference_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "owner_restoration_review_unchanged": {
+      "path": "orihon-yoru/artwork/013/review-owner-restoration.json",
+      "bytes": 18561,
+      "sha256": "cec9b7fd5b613764cf44fea825cb5724cc67ce257ffc9d1cf2af5e33aca99021"
+    },
+    "archive_manifest": {
+      "path": "orihon-yoru/artwork/013/history/encoding-before-lossless/archive-manifest.json",
+      "bytes": 10630,
+      "sha256": "19387e84b0eafaa3338eef1d3b96534a35d3024e42e47dc6dc6b58707961ef41"
+    },
+    "clarification": "The owner explicitly preferred the original lighthouse; the previous 5/10 attribution to it was corrected. This encoding review neither invents a new owner endorsement nor changes the alternate composition’s historical independent approval. Alternate-specific review files remain identified as alternate evidence.",
+    "historical_encoding_approval": "The earlier published delivery and its reviews remain unchanged in Git/history. Only its encoding suitability is superseded by this exact later finding."
+  },
+  "measured_storage_change": {
+    "previous_wallpaper_bytes": 253722,
+    "replacement_wallpaper_bytes": 1433240,
+    "increase_bytes": 1179518,
+    "interpretation": "One observed encoding defect corrected. No universal format migration or final 366-image download budget is approved here."
+  },
+  "remaining_limits": [
+    "841 by 1870 native dimensions remain below 1080-pixel portrait width; no upscale, 4K or extra-detail claim.",
+    "These are technical crop panels, not Android screenshots. Additional launcher/OEM zoom, clock/widgets, physical OLED rendering and exact Android Canvas filtering remain unverified.",
+    "No new Android memory, decode-time or installation-size measurement was made for this encoding.",
+    "Local Git blobs and preserved receipts establish the baseline; this review does not perform or claim new remote verification."
+  ],
+  "required_art_or_encoding_changes": [],
+  "production_mutations_by_reviewer": false
+}

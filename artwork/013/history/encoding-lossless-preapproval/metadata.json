@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "title": "False Point Delta Beacon",
+  "status": "provisional",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.64,
+    0.48
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "prompt_files": [
+      "prompt.txt",
+      "origami-first-prompt.txt"
+    ]
+  },
+  "remote_verification": "Replacement lossless delivery pending exact independent review, individual commit and actual remote verification; the original owner-restoration publication remains documented in history.",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 2121606,
+    "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1433240,
+    "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 39826,
+    "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+  },
+  "revision_selection": {
+    "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "reason": "Exact original origami lighthouse explicitly selected by owner; prior criticism was misattributed",
+    "regenerated": false,
+    "retained_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+    "focal_metadata": "Updated from(.64,.58) to(.64,.48) after actual9:16/9:20/9:22 comparison; source pixels remain byte-identical"
+  },
+  "delivery_encoding_revision": {
+    "revision": 1,
+    "status": "pending_exact_independent_review",
+    "scope": "Encoding only. Exact owner-preferred original master, composition, thumbnail and focal point are retained.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_native_master": true,
+    "previous_published_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
+    "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "published_receipt": "production/receipts/013-owner-restored.json",
+    "history": "history/encoding-before-lossless/archive-manifest.json"
+  }
+}

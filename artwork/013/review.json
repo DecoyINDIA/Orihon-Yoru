@@ -2,30 +2,55 @@
   "schema_version": 1,
   "scene_id": "013",
   "scene_title": "False Point Delta Beacon",
-  "reviewed_at": "2026-12-03",
-  "review_revision": 5,
-  "verdict": "approve",
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
-  "approval_scope": "Owner-selected exact original plus independent reinspection of the historical master, processed assets and technical crops; no numerical score, physical-device/OLED or release approval",
+  "reviewed_at": "2026-12-03T17:52:26.157147+00:00",
+  "review_revision": 6,
+  "encoding_revision": 1,
+  "verdict": "approved",
+  "candidate_verdict": "historical_artistic_approval_retained",
+  "processed_verdict": "approved_exact_lossless_assets",
   "approved_for_collection_integration": true,
+  "approval_scope": "Independent exact delivery review and integrator pixel review approve this lossless replacement. Historical artistic selection, native master, thumbnail and focal point remain unchanged.",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
   "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
-  "supersedes": "alternates/recalibrated-7d2e24c/review-at-commit.json",
+  "owner_selection": {
+    "explicitly_preferred": true,
+    "exact_identifiers_matched": [
+      "Right-side folded lighthouse with horizontal crimson/red and ivory bands, a faceted tapered tower, and visibly structural triangular creases.",
+      "Red pleated/polygonal roof and finial.",
+      "Warm ivory/golden lantern with a broad translucent paper beam projecting left.",
+      "Expansive quiet navy upper sky.",
+      "Angular folded mangrove leaves and exposed folded prop-root structures.",
+      "Sparse flat golden reflection shapes between layered dark water planes."
+    ],
+    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "new_generation": false,
+    "numeric_score": null
+  },
+  "historical_artistic_approval": {
+    "restored_published_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
+    "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "review": "history/encoding-before-lossless/review.json",
+    "restoration_review": "history/encoding-before-lossless/review-owner-restoration.json",
+    "preserved_byte_for_byte": true,
+    "new_owner_rejection_claimed": false
+  },
   "reviewers": [
     {
-      "id": "release_review",
-      "role": "independent artistic and processed-file reviewer",
-      "independent_of_generation": true,
+      "id": "catalogue_art",
+      "role": "Encoding processor and prior reference reviewer; current exact image/crop inspection is non-independent of delivery processing",
+      "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
         "master.png",
         "wallpaper.webp",
         "thumbnail.webp"
-      ]
+      ],
+      "record": "history/013-lossless-processed-creator-review.json",
+      "record_sha256": "6bc46ffa56a0453ee41ace8895273b6a9d6524975a784d447c4c193951ed8362"
     },
     {
-      "id": "catalogue_art",
-      "role": "independent exact-reference, processed-asset and crop reviewer",
+      "id": "engineering_audit",
+      "role": "Independent exact encoding and crop review",
       "independent_of_generation": true,
       "actual_pixels_inspected": true,
       "inspected_files": [
@@ -33,18 +58,20 @@
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-owner-restoration.json"
+      "record": "review-independent-encoding.json",
+      "record_sha256": "7f2aa8cec2b4013cb9b6c45143d089b837e2b15f08703e4e213bcc4af0012086"
     },
     {
       "id": "root",
-      "role": "restoration integrator and actual-pixel/crop reviewer",
+      "role": "Integrator actual-file, 1:1 comparison and final-crop review",
       "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
-        "master.png",
         "wallpaper.webp",
         "thumbnail.webp"
-      ]
+      ],
+      "record": "review-root-encoding.json",
+      "record_sha256": "3430365f9c6481a03a4a3dd037def2b2c453c1318c963cb28b080dc4409aeb9c"
     }
   ],
   "assets": {
@@ -59,8 +86,8 @@
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 253722,
-      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+      "bytes": 1433240,
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -92,11 +119,7 @@
       "evidence": "The native upper quarter is an uninterrupted dark navy paper field; the tower finial and light beam begin below it. The bright ivory bands occupy a limited off-center region, leaving dark open water and sky around the subject. No unwanted text, watermark or phone mockup is visible."
     }
   ],
-  "revision_resolution": {
-    "finding_id": "ART013-ORIGAMI-FIRST",
-    "resolved": true,
-    "evidence": "The rejected smooth cylindrical masonry-like tower has been replaced by visibly folded, faceted architecture. Its body, roof and balcony now provide the required focal-subject paper construction; folded scenery is no longer the sole origami cue."
-  },
+  "current_inspection_scope": "Creator, independent reviewer and root inspected the exact replacement, retained thumbnail, three unadjusted native/lossy/lossless comparisons and all three aspect panels.",
   "artistic_findings": [
     "A banded crimson-and-ivory beacon rises off-center above a flat coastal mangrove setting, preserving the False Point scene identity without adding mountains or an inland cliff.",
     "The calm sky and sparse warm light are distinct from scene001 train motion and Himalayan terrain; the shared paper edges and muted palette maintain collection cohesion.",
@@ -104,28 +127,45 @@
     "The cylindrical real lighthouse has been translated into a tapered polygonal paper construction. This is an intentional origami interpretation, not a claim that the actual masonry tower is polygonal."
   ],
   "processed_inspection": {
-    "wallpaper_native_pixels_inspected": true,
-    "thumbnail_actual_pixels_inspected": true,
-    "visible_compression_defects_found": false,
-    "observations": "The exact wallpaper WebP retains the band folds, roof ribs, mangrove creases and quiet dark sky without conspicuous ringing or stepped colour bands in this inspection. The actual thumbnail preserves the focal tower's folded construction and leaves a readable dark clock area.",
-    "wallpaper_dimensions_unchanged": true,
-    "wallpaper_format": "WebP",
-    "thumbnail_format": "WebP",
-    "mean_absolute_rgb_error_8bit": [
-      1.1417105940852181,
-      0.9558311661060489,
-      1.2948291758601613
-    ],
-    "psnr_db": 43.83767095419948,
-    "metric_interpretation": "Calculated PNG-versus-WebP compression comparisons only; not artistic quality scores or evidence of imperceptibility on every display."
+    "comparison": "Decoded replacement RGB bytes against the entire original RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "c877e2a0d91ef190257376d62ad5fa8e7b3c1e5284e9a1bcbadde847edf9f398",
+    "meaning": "Exact decoded RGB equality only; not an artistic score or Android display qualification."
   },
-  "limitations": [
-    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
-    "The taper, polygonal tower, simplified windows, balcony and mangrove arrangement are artistic interpretations, not measured architectural or geographical reconstruction.",
-    "A still image cannot demonstrate the real beacon's paired-flash timing. The translucent wedges communicate nocturnal illumination without claiming an operational flash sequence.",
-    "Visual review found no release-blocking material or compression defect at these native sizes. Collection-wide diversity and long-term display suitability require later comparative and device review.",
-    "Technical9:16/9:20/9:22 crop previews were inspected; physical OLED, launcher crops and actual clock/widgets remain unverified. A shorter9:16 cover viewport necessarily removes some near roots and reflections."
+  "focal_point": [
+    0.64,
+    0.48
   ],
+  "framing": {
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "metadata_unchanged": true,
+    "technical_previews_only": true,
+    "evidence": "history/lossless-crop-evidence.json",
+    "limits": [
+      "Native master and wallpaper remain 841 x 1870, below full-HD portrait width; no upscale or extra detail is claimed.",
+      "The 9:16 viewport necessarily omits some foreground roots/reflections while preserving the quiet top and complete tower.",
+      "Technical crops do not simulate extra OEM zoom, clocks/widgets, physical OLED black crush or exact Android Canvas filtering."
+    ]
+  },
+  "encoding_change": {
+    "scope": "Delivery encoding only. The owner-selected master, composition, warm broad left beam, thumbnail and focal metadata are unchanged.",
+    "previous_wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "previous_wallpaper_bytes": 253722,
+    "replacement_wallpaper_bytes": 1433240,
+    "increase_bytes": 1179518,
+    "reason": "A later unadjusted 1:1 audit found fine navy paper variation smoothed into coarser patches in the published delivery WebP. Exact lossless delivery preserves that texture without regenerating the owner-preferred artwork.",
+    "historical_records": "history/encoding-before-lossless/archive-manifest.json",
+    "new_image_generation": false,
+    "master_unchanged": true,
+    "thumbnail_unchanged": true,
+    "focal_point_unchanged": true,
+    "collection_budget": "Measured per-asset correction. The complete collection delivery budget remains provisional until the 12-image calibration and actual release-package download measurements."
+  },
   "source_checks": [
     {
       "url": "https://www.dgll.nic.in/DGLL-light-house-location/about-kolkata/false-point-lighthouse",
@@ -136,43 +176,23 @@
       "supports": "DGLL ledger describes the circular masonry tower with red/white bands, Kendrapara setting and grouped two white flashes; the artwork interprets these features in folded paper"
     }
   ],
-  "rejected_attempts": [
-    {
-      "master_sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e",
-      "wallpaper_sha256": "23d621287697d3d01c01031e8fa612481b92ddd45a4d8dca25beea1b37647ccb",
-      "thumbnail_sha256": "45dac3cecd49ed968d827b504479c56774b00bb869f1b4e84fc985038bd2dda6",
-      "verdict": "approval_withdrawn_after_origami_first_review",
-      "included_in_application": false,
-      "reason": "Earlier focal tower resembled a smooth painted masonry miniature with surface texture, despite folded scenery. It failed the stricter origami-first focal-subject and structural-fold gates.",
-      "historical_approval": "review-before-origami-first.json",
-      "reassessment": "review-origami-first.json"
-    }
+  "owner_feedback_correction": "The owner 5/10 criticism applied to scenes 037 and 061, not this original lighthouse. No new owner approval of an encoding is claimed.",
+  "alternate_disposition": "Later independently accepted7d2e24c composition remains in repository history and alternates/recalibrated-7d2e24c; it is not a failed image",
+  "limitations": [
+    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
+    "The taper, polygonal tower, simplified windows, balcony and mangrove arrangement are artistic interpretations, not measured architectural or geographical reconstruction.",
+    "A still image cannot demonstrate the real beacon's paired-flash timing. The translucent wedges communicate nocturnal illumination without claiming an operational flash sequence.",
+    "Technical9:16/9:20/9:22 crop previews were inspected; physical OLED, launcher crops and actual clock/widgets remain unverified. A shorter9:16 cover viewport necessarily removes some near roots and reflections.",
+    "Earlier broad compression approval is preserved unchanged as historical evidence. The later unadjusted 1:1 audit identified fine sky texture loss, which this exact lossless delivery corrects.",
+    "No independent final encoding approval is claimed by this processor-side record.",
+    "Full collection delivery budget remains a projection until the 12-image calibration and actual release-package measurements."
   ],
   "release_gates_pending": [
     "actual Android display quality",
     "launcher/home/lock cropping and clock overlays",
     "collection-wide comparative review"
   ],
-  "remote_verification_status": "pending new individual owner-restoration commit and actual remote binary verification",
-  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
-  "owner_selection": {
-    "explicitly_preferred": true,
-    "exact_identifiers_matched": [
-      "Right-side folded lighthouse with horizontal crimson/red and ivory bands, a faceted tapered tower, and visibly structural triangular creases.",
-      "Red pleated/polygonal roof and finial.",
-      "Warm ivory/golden lantern with a broad translucent paper beam projecting left.",
-      "Expansive quiet navy upper sky.",
-      "Angular folded mangrove leaves and exposed folded prop-root structures.",
-      "Sparse flat golden reflection shapes between layered dark water planes."
-    ],
-    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
-    "new_generation": false,
-    "numeric_score": null
-  },
-  "independent_restoration_record": "review-owner-restoration.json",
-  "selected_focal_point": [
-    0.64,
-    0.48
-  ],
-  "alternate_disposition": "Later independently accepted7d2e24c composition remains in repository history and alternates/recalibrated-7d2e24c; it is not a failed image"
+  "history": "history/index.json",
+  "remote_verification_status": "Lossless replacement pending individual publication and actual remote binary verification; earlier restoration receipt remains historical.",
+  "processing_record_note": "processing.json is the preserved creation-stage record. Its then-pending approval is closed by the exact independent and root reviews referenced here."
 }

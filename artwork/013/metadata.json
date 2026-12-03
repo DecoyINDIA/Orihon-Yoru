@@ -17,7 +17,7 @@
       "origami-first-prompt.txt"
     ]
   },
-  "remote_verification": "pending new owner-restoration receipt; original exact bytes previously verified at source commit",
+  "remote_verification": "Exact lossless encoding independently approved; individual commit and actual fetched remote binary verification pending. Historical artistic approval is unchanged.",
   "master": {
     "file": "master.png",
     "width": 841,
@@ -31,8 +31,8 @@
     "width": 841,
     "height": 1870,
     "mode": "RGB",
-    "bytes": 253722,
-    "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+    "bytes": 1433240,
+    "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
@@ -49,5 +49,16 @@
     "regenerated": false,
     "retained_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
     "focal_metadata": "Updated from(.64,.58) to(.64,.48) after actual9:16/9:20/9:22 comparison; source pixels remain byte-identical"
+  },
+  "delivery_encoding_revision": {
+    "revision": 1,
+    "status": "approved_exact_assets_pending_remote_verification",
+    "scope": "Encoding only. Exact owner-preferred original master, composition, thumbnail and focal point are retained.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_native_master": true,
+    "previous_published_commit": "6b67c7f0a0a46c0045619cc6afa944f508697787",
+    "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "published_receipt": "production/receipts/013-owner-restored.json",
+    "history": "history/encoding-before-lossless/archive-manifest.json"
   }
 }
