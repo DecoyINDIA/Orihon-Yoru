@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+  "android_run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47103195259",
+  "content_run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47103195525",
+  "conclusion": "Both exact-commit workflows passed; actual device execution and artifacts verified.",
+  "jobs": {
+    "build": {
+      "id": 144242004580,
+      "conclusion": "success",
+      "gradle_duration_seconds": 100
+    },
+    "device": {
+      "id": 144243294544,
+      "conclusion": "success"
+    },
+    "content": {
+      "id": 144242005515,
+      "conclusion": "success"
+    }
+  },
+  "verification_counts": {
+    "jvm": {
+      "tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "production_gate": {
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "ci_protocol_and_artifact_fixtures": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "android_device_results": false
+    },
+    "android_device": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "actual_named_events": [
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+          "status_code": 0,
+          "stack": "",
+          "stream": "."
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+          "status_code": 0,
+          "stack": "",
+          "stream": "."
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+          "status_code": 0,
+          "stack": "",
+          "stream": "."
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+          "status_code": 0,
+          "stack": "",
+          "stream": "."
+        }
+      ]
+    }
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 23,
+    "issues": {
+      "OldTargetApi": 1,
+      "GradleDependency": 2,
+      "NewerVersionAvailable": 2,
+      "ObsoleteSdkInt": 1,
+      "UnusedResources": 15,
+      "MonochromeLauncherIcon": 1,
+      "UseKtx": 1
+    }
+  },
+  "binary_verification": {
+    "build_manifest": {
+      "schema_version": 1,
+      "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+      "test_plan": {
+        "schema_version": 1,
+        "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+        "expected_tests": [
+          {
+            "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+            "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+          },
+          {
+            "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+            "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+          },
+          {
+            "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+            "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+          },
+          {
+            "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+            "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "apk/debug/app-debug.apk",
+          "bytes": 14895503,
+          "sha256": "f6e6c5c9d83a335922982c50cf610f7643d9c401133e429cba446abeac0f7bfd"
+        },
+        {
+          "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+          "bytes": 1146036,
+          "sha256": "53dd790b48f67c466be2bfb072361c94f18ea76f9c92041e48df76bfa38744bd"
+        },
+        {
+          "path": "bundle/debug/app-debug.aab",
+          "bytes": 13122247,
+          "sha256": "8874e16b8f685d63e1baf566b2d7eaf985565015814df45cb7d29c5b29d24736"
+        }
+      ]
+    },
+    "same_build_manifest_matches_device_verified_inputs": true,
+    "archive_download_digests_verified": true,
+    "actual_apk_signature": "Android Debug certificate; APK Signature Scheme v2 verified",
+    "actual_apk_16k_zip_alignment": "passed",
+    "debug_aab_bundletool_1_18_3_validation": "passed",
+    "production_signed_release": false
+  },
+  "device": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+    "system_ui_mode": 17,
+    "capture_process_statuses": {
+      "adb_exit_code": 0,
+      "tee_exit_code": 0
+    },
+    "raw_stream_sha256": "cce90b88b8d945ba1f2dce73af8c6e393d42a6f979b4c03e747af75733c836fa",
+    "raw_stream_independently_reparsed": true,
+    "installed_requested_permissions": [
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.SET_WALLPAPER",
+      "android.permission.WAKE_LOCK",
+      "com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "test_plan": "Four named tests from the same-build manifest; no Gradle invocation in the device job."
+  },
+  "actual_behaviors": {
+    "ordinary_work": {
+      "worker": "com.orihon.yoru.platform.RotationWorker",
+      "platform_job_id": 0,
+      "state": "SUCCEEDED",
+      "run_attempt_count": 1,
+      "history_unchanged": true,
+      "wallpaper_ids_unchanged": true,
+      "foreground_execution_permitted": true,
+      "exact_time_or_doze_guarantee": false
+    },
+    "home_wallpaper": {
+      "scene_id": 1,
+      "before_id": 0,
+      "after_id": 2,
+      "persisted_id": 2,
+      "existing_wallpaper_pixels_read": false
+    },
+    "favorites_and_destination": "The actual favorite toggle and disabled-rotation destination persisted after Activity recreation; original preferences restored.",
+    "portrait_ui": "The primary Welcome/Tonight actions were fully visible and the detail artwork retained complete 9:20 bounds. The loaded screens and dialogs stayed dark while Android system theme was light."
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/00-welcome-system-light.png",
+      "bytes": 338702,
+      "sha256": "fe387f242b3d95c051bf77229474b3e13587713823e947d9582efa935799ded4",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/01-tonight-system-light.png",
+      "bytes": 471009,
+      "sha256": "4cc04874e689dacd2c2bffb7568f78df24dfbb460e15014cd3f3117ab1b90cb7",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/02-scene-detail-system-light.png",
+      "bytes": 837414,
+      "sha256": "7d65c3984f8d0779c98271ecfdcaacee2e4c03661fa51d8cabe2158a19f25582",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/03-apply-preview-system-light.png",
+      "bytes": 262345,
+      "sha256": "e7e525a15b01a6b1060628369f5bceee1f213c2c9c650f3c0b6c1f1b38c49b29",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/04-collection-system-light.png",
+      "bytes": 516842,
+      "sha256": "bd457e575bd9a8b618c527809474b8f2d47a24cdf83a1fbaa3bcc1c1d63aed84",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/05-settings-system-light.png",
+      "bytes": 153844,
+      "sha256": "0a29bcbcc0e9811c5090289dc8b1b563125328fe9ddcfbd6bc8b5608b4157885",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/06-privacy-system-light.png",
+      "bytes": 144016,
+      "sha256": "1433266b9e292dc37a82934d4019840e9d3e3d4c55fadca1d0266e8c6b4c1a8e",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "file": "screenshots/07-after-real-wallpaper-apply.png",
+      "bytes": 538673,
+      "sha256": "39fb9aecc7e88b485d2cfe5cae7b0122e2996b1f22c0acc1eb040c06f3e26f45",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "pixel_review": {
+    "reviewer": "release_review",
+    "actual_images_inspected": 8,
+    "observed": [
+      "00 is the rendered Welcome screen with its complete Enter Yoru button.",
+      "01 Tonight has its complete primary action above navigation.",
+      "02 detail displays the full portrait composition with the Apply action visible.",
+      "03 Apply choices and Cancel/Set wallpaper controls are readable in this portrait configuration.",
+      "04 Collection,05 Settings and06 Privacy are legible and dark.",
+      "07 shows Tonight after the accepted HOME application, rather than the previous stale Collection capture."
+    ],
+    "new_confirmed_blocking_visual_defects": [],
+    "independent_ui_reviewer": "catalogue_art",
+    "root_inspection": {
+      "actual_images_inspected": 8,
+      "supporting_records_inspected": [
+        "screenshots/ordinary-worker.json",
+        "screenshots/wallpaper-apply.json"
+      ],
+      "observed": [
+        "Welcome/Tonight primary actions are visible.",
+        "Detail preserves the complete portrait.",
+        "Final capture shows Tonight with scene 001.",
+        "Captured surfaces remain dark."
+      ],
+      "acceptance_scope": "Accepted as evidence for the four existing smoke tests only; no additional artistic or release approval.",
+      "limitations": [
+        "Physical-device and OEM behavior remain unverified.",
+        "Doze and remaining accessibility cases remain open.",
+        "Timing and process memory are diagnostic observations only."
+      ]
+    },
+    "independent_result": "All eight original PNGs and sidecar hashes inspected; no new visual defect found in the captured portrait set. See independent-pixel-review.json; no large-type, landscape, TalkBack or motion claim."
+  },
+  "diagnostic_observations": {
+    "pss_sample_count": 10,
+    "process_pss_kib_min": 138525,
+    "process_pss_kib_max": 154892,
+    "home_ui_to_persist_milliseconds": 2070,
+    "ordinary_work_enqueue_to_completion_milliseconds": 15036,
+    "note": "One instrumented API 36 debug-emulator run, with deliberate 15-second worker delay. Point-in-time memory and elapsed observations are not benchmarks, battery measurements or representative physical-device performance."
+  },
+  "artwork_status_at_tested_commit": {
+    "approved_count": 1,
+    "provisional_count": 2,
+    "packaged_images": 3,
+    "catalogue_identities": 366,
+    "content_mode": "development_studies",
+    "note": "Only 013 is approved in this snapshot. 001/037 remain provisional. The release collection gate remains incomplete."
+  },
+  "release_ready": false,
+  "remaining_verification": [
+    "LOCK and BOTH static wallpaper application on the actual OS.",
+    "Enlarged-type and short landscape-window interaction.",
+    "TalkBack focus, keyboard traversal, disabled-motion behavior and physical-device/OEM behavior.",
+    "Doze, reboot/date/timezone recovery on devices, battery and representative release-performance measurements.",
+    "Complete approved 366-scene collection, production signing and Play publishing gates."
+  ],
+  "artifact_retention": "Original Actions artifacts expire 2026-12-17. Essential raw output, compressed logs, reports and original PNG bytes are preserved alongside this record.",
+  "evidence_sha256": {
+    "TEST-com.orihon.yoru.core.ImagePlacementTest.xml": "ac01e730dae7171ddc8b3d2c18ed004e307ba6e7a5e767b9f2498c6a0c1722a2",
+    "TEST-com.orihon.yoru.core.RotationTest.xml": "6247d1fd01e7c158c17a3b8595634d54191038593fa3834cebeaf3b4bbaaa9cd",
+    "TEST-com.orihon.yoru.core.ScheduleTest.xml": "52eacd3e6d3f67b97e41b147b24e1f2bee7e302d0947e025e889217c998b04c0",
+    "TEST-com.orihon.yoru.data.LeapOwnershipTest.xml": "714cbc83cdc03e7c7c1e4ee563b4f0f4601e9e16c34d50716fe063f43168c7ac",
+    "TEST-com.orihon.yoru.data.RotationStoreTest.xml": "9df9245f4483dbe489064f2bf31d2be96ea5067b1424ddc6c61f5a408fd21347",
+    "TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml": "587a03bafbd86b57fe5c69731c7b50b2708d798b81c1df2a1824bc153b02bfa7",
+    "apk-alignment.txt": "f40c6695e5fde93a914b10f737045ecd05ecbcaf1a0b4f159fabf4c176f06737",
+    "apk-signature.txt": "266b9a4dece3a28241389667a52f046340d85a165ebcb0bcb29dbc0243c730a4",
+    "binary-verification.json": "6a58460baa2af7239220f4ed2979be18c521060bec62ea18667ac10958aa1146",
+    "build-artifact-manifest.json": "062584fe0c0e9ebea2d6712e49343941a1e5b918ef37b98ba7b739a904cf2d7d",
+    "build-review.json": "d2702d95c168564595d0433f631bb67cf457a70a4d34a724f71141591cb3b79f",
+    "build.log.gz": "86f05e2dfa885a6264d28f2a5dc2d6854e5245cc5a6ce23c844b558cc2620f97",
+    "bundletool-validation.txt": "4c325ac9e7cbabb8313344394c5cee6e76ddf974a842865d529ddbac8ca7ed5e",
+    "content-tests.txt": "da1e0dbaeceb9876cc7b7b50c4454d22ad000100aa988b326c97ec27515af949",
+    "content-validation.json": "2560c8c9c4329b75a67e8baf538670633d7517a71d0157e6e883a88626348678",
+    "content.log.gz": "9528a25b8366e9857930f58f2416a4df871af2fc8d228f449c140014e1b35bc9",
+    "device-junit.xml": "9dd225c216d3c29b3c39aec0ff0a0febf3252ea0c591dd54a7bf1b05bd141d93",
+    "device.log.gz": "bf47fde19acf03713633c18b3458e795f5654444061678f58fef7793fba3bf38",
+    "downloads.json": "82222f10a0df87437c405b2ae1b59bc2b3b793e11dc59c829ad49e86338d3505",
+    "harness-tests.txt": "5204b9d2c60e9f74dd1d116d1b51036b000b74c1b1f245bc4d455b87dde94257",
+    "independent-pixel-review.json": "9c9c4f354cb742faa826aafc57000aaec86d8d65c8c986a30eccba9ee5130255",
+    "installed-instrumentation.txt": "ff6bed06adf9915f4b0df1ff869adb53845408d0ea414c79e4bf37709e8cba58",
+    "instrumentation-process-status.json": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd",
+    "instrumentation-result.json": "564b441ed7a966608f0e4f8b88d4fcd35029a473dd4f27ec48536989c072bbc7",
+    "instrumentation.txt": "cce90b88b8d945ba1f2dce73af8c6e393d42a6f979b4c03e747af75733c836fa",
+    "lint-debug.xml": "95ab73ed8cb86af08c0e9f1b88650f55656e98811fc511427f9afdd7a6dc4550",
+    "logcat.txt.gz": "52027254c053d379990146f367cc12d6f222328cc5fd12355e9a7d0ffaf56ed0",
+    "memory-after-tests.txt": "8d358401471b53527318fac9801a19782c2be4781aba810ce80896bd26d27eeb",
+    "package.txt": "34d4aad63ea1910d997a8c523ec55257bde6b043d9802815e3f9aae64fc7b19c",
+    "screenshots/00-welcome-system-light.json": "d4b2a8bdca870cd01388c8145d8edeacb3992d5d4ee82745ec614d50ce27a467",
+    "screenshots/00-welcome-system-light.png": "fe387f242b3d95c051bf77229474b3e13587713823e947d9582efa935799ded4",
+    "screenshots/01-tonight-system-light.json": "a376ff8b57ed82abd3e021e51f7365f6a4bd772bcf26e3642a79eafcd99b7fd3",
+    "screenshots/01-tonight-system-light.png": "4cc04874e689dacd2c2bffb7568f78df24dfbb460e15014cd3f3117ab1b90cb7",
+    "screenshots/02-scene-detail-system-light.json": "17a4238025fe4d48f32bc4f7ac4355e2879f93bb6fbd0b7e5ea94282b4b44a40",
+    "screenshots/02-scene-detail-system-light.png": "7d65c3984f8d0779c98271ecfdcaacee2e4c03661fa51d8cabe2158a19f25582",
+    "screenshots/03-apply-preview-system-light.json": "741612a4b0335e9e04fee867bf8ebce1b9452ba26cc238c2910e5bc53a3aaf61",
+    "screenshots/03-apply-preview-system-light.png": "e7e525a15b01a6b1060628369f5bceee1f213c2c9c650f3c0b6c1f1b38c49b29",
+    "screenshots/04-collection-system-light.json": "1707a4d5262badd04e91dd579c04eae4a571164f15312135aa8677bebf1e1b80",
+    "screenshots/04-collection-system-light.png": "bd457e575bd9a8b618c527809474b8f2d47a24cdf83a1fbaa3bcc1c1d63aed84",
+    "screenshots/05-settings-system-light.json": "eae64271ab591eeae0934fb36e7d6eb197a654867ffd8eb54ce9efab630660f5",
+    "screenshots/05-settings-system-light.png": "0a29bcbcc0e9811c5090289dc8b1b563125328fe9ddcfbd6bc8b5608b4157885",
+    "screenshots/06-privacy-system-light.json": "d6b8ed4f3e6d2db12dd3dad08d95bf031930665137de04773bdb54bec8d37467",
+    "screenshots/06-privacy-system-light.png": "1433266b9e292dc37a82934d4019840e9d3e3d4c55fadca1d0266e8c6b4c1a8e",
+    "screenshots/07-after-real-wallpaper-apply.json": "8d97abe6dba21ec0943458cfcaeb40caf8f0dbbd3148305c98a82e3e04001ef1",
+    "screenshots/07-after-real-wallpaper-apply.png": "39fb9aecc7e88b485d2cfe5cae7b0122e2996b1f22c0acc1eb040c06f3e26f45",
+    "screenshots/ordinary-worker.json": "b7f0e43cabcf3b1fd375ac90a7cf3a7289eb0b08918db62680cf0730d6199c71",
+    "screenshots/wallpaper-apply.json": "1f6a9ef1aeeed5ea7e0d105defbf052b8fb29aff328a7c6b2fb6b2b99036bbb7",
+    "verified-inputs.json": "062584fe0c0e9ebea2d6712e49343941a1e5b918ef37b98ba7b739a904cf2d7d"
+  }
+}

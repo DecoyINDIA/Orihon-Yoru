@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "reviewer": "catalogue_art",
+  "reviewed_at": "2026-12-03",
+  "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+  "scope": "Independent actual-pixel inspection of all eight API36 portrait captures. No app/source edits or new runtime tests were performed by this reviewer.",
+  "screenshots": [
+    {
+      "file": "research/ci/086935d/device/screenshots/00-welcome-system-light.png",
+      "sha256": "fe387f242b3d95c051bf77229474b3e13587713823e947d9582efa935799ded4",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/01-tonight-system-light.png",
+      "sha256": "4cc04874e689dacd2c2bffb7568f78df24dfbb460e15014cd3f3117ab1b90cb7",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/02-scene-detail-system-light.png",
+      "sha256": "7d65c3984f8d0779c98271ecfdcaacee2e4c03661fa51d8cabe2158a19f25582",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/03-apply-preview-system-light.png",
+      "sha256": "e7e525a15b01a6b1060628369f5bceee1f213c2c9c650f3c0b6c1f1b38c49b29",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/04-collection-system-light.png",
+      "sha256": "bd457e575bd9a8b618c527809474b8f2d47a24cdf83a1fbaa3bcc1c1d63aed84",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/05-settings-system-light.png",
+      "sha256": "0a29bcbcc0e9811c5090289dc8b1b563125328fe9ddcfbd6bc8b5608b4157885",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/06-privacy-system-light.png",
+      "sha256": "1433266b9e292dc37a82934d4019840e9d3e3d4c55fadca1d0266e8c6b4c1a8e",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "research/ci/086935d/device/screenshots/07-after-real-wallpaper-apply.png",
+      "sha256": "39fb9aecc7e88b485d2cfe5cae7b0122e2996b1f22c0acc1eb040c06f3e26f45",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "api": 36,
+      "ui_mode": 17,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "confirmed_new_visual_defects": [],
+  "confirmed_improvements": [
+    {
+      "file": "00-welcome-system-light.png",
+      "finding": "The actual boita image is decoded; no Opening loading label remains. The full Enter Yoru button and label fit above the system navigation area with visible bottom clearance. Both heading lines, body copy and rotation control are visible."
+    },
+    {
+      "file": "01-tonight-system-light.png",
+      "finding": "The complete Set wallpaper button and favorite control are visible above bottom navigation. The scene title and category are uncut. The image remains uniformly scaled and complete."
+    },
+    {
+      "file": "02-scene-detail-system-light.png",
+      "finding": "The initial view contains the complete tall portrait, including full foreground boat and lower water, with side margins. Back, Favorite and the sticky Set wallpaper action are visible. This resolves the prior initial view showing only the upper part of the portrait."
+    },
+    {
+      "file": "07-after-real-wallpaper-apply.png",
+      "finding": "The actual capture is Tonight with Tonight visibly selected and Batasia Steam Loop displayed. It no longer captures Collection under a mislabeled post-navigation state."
+    }
+  ],
+  "other_captured_findings": [
+    {
+      "file": "03-apply-preview-system-light.png",
+      "finding": "Title, explanation, Home/Lock/Both and Cancel/Set wallpaper are legible and entirely visible at this captured portrait size. Foreground dialog is dark and clearly separated from the dimmed detail window."
+    },
+    {
+      "file": "04-collection-system-light.png",
+      "finding": "Search, theme selector, Saved filter and favorite controls are visible without text overlap. Gallery content continues below the viewport as scrollable content; that viewport clipping is not treated as a missing-control defect."
+    },
+    {
+      "file": "05-settings-system-light.png",
+      "finding": "Heading, rotation row, explanatory text, three destination choices, timing note and system picker action are readable without overlap in the captured viewport."
+    },
+    {
+      "file": "06-privacy-system-light.png",
+      "finding": "Both privacy paragraphs and Close fit inside a dark dialog with readable separation from the dimmed Settings background."
+    },
+    {
+      "file": "all_eight",
+      "finding": "All visible app surfaces and dialogs are dark under metadata ui_mode17. Status/navigation icons are light and visible. These still captures do not establish absence of transient startup flashes."
+    }
+  ],
+  "limitations": [
+    "No TalkBack, Switch Access, keyboard traversal, focus restoration, enlarged text or landscape behavior can be inferred from these portrait pixels.",
+    "The Apply dialog remains a priority for the planned large-text/short-landscape reachability test because its body/target/error Column does not scroll.",
+    "The visible artwork includes provisional development studies. UI review does not restore their artistic approval or make these production store screenshots.",
+    "This inspection does not independently certify the wallpaper manager call, scheduler, worker or the4/4 instrumentation result; those belong to the run evidence.",
+    "No physical OLED, hardware-device performance or disabled-motion behavior was measured."
+  ],
+  "next_checks_owner": "release_review: focused large-font/landscape instrumentation extension; runtime accessibility remains pending",
+  "source_edits": false
+}

@@ -1,0 +1,173 @@
+{
+  "unit_suites": [
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "suite": "com.orihon.yoru.data.LeapOwnershipTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "suite": "com.orihon.yoru.data.RotationStoreTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "suite": "com.orihon.yoru.core.ImagePlacementTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "suite": "com.orihon.yoru.core.RotationTest",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "suite": "com.orihon.yoru.core.ScheduleTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "unit_totals": {
+    "tests": 70,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint_severities": {
+    "Warning": 23
+  },
+  "lint_issues": {
+    "OldTargetApi": 1,
+    "GradleDependency": 2,
+    "NewerVersionAvailable": 2,
+    "ObsoleteSdkInt": 1,
+    "UnusedResources": 15,
+    "MonochromeLauncherIcon": 1,
+    "UseKtx": 1
+  },
+  "artifacts": [
+    {
+      "file": "debug/apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1146036,
+      "sha256": "53dd790b48f67c466be2bfb072361c94f18ea76f9c92041e48df76bfa38744bd"
+    },
+    {
+      "file": "debug/apk/debug/app-debug.apk",
+      "bytes": 14895503,
+      "sha256": "f6e6c5c9d83a335922982c50cf610f7643d9c401133e429cba446abeac0f7bfd",
+      "catalogue_fields": [
+        "schema_version",
+        "content_mode",
+        "approved_count",
+        "provisional_count",
+        "scenes"
+      ],
+      "content_mode": "development_studies",
+      "approved_count": 1,
+      "provisional_count": 2,
+      "scene_count": 366,
+      "artwork": [
+        {
+          "path": "assets/thumbnails/001.webp",
+          "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8",
+          "bytes": 55312
+        },
+        {
+          "path": "assets/thumbnails/013.webp",
+          "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7",
+          "bytes": 15324
+        },
+        {
+          "path": "assets/thumbnails/037.webp",
+          "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663",
+          "bytes": 36100
+        },
+        {
+          "path": "assets/wallpapers/001.webp",
+          "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "bytes": 318422
+        },
+        {
+          "path": "assets/wallpapers/013.webp",
+          "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af",
+          "bytes": 83900
+        },
+        {
+          "path": "assets/wallpapers/037.webp",
+          "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+          "bytes": 232306
+        }
+      ]
+    },
+    {
+      "file": "debug/bundle/debug/app-debug.aab",
+      "bytes": 13122247,
+      "sha256": "8874e16b8f685d63e1baf566b2d7eaf985565015814df45cb7d29c5b29d24736",
+      "catalogue_fields": [
+        "schema_version",
+        "content_mode",
+        "approved_count",
+        "provisional_count",
+        "scenes"
+      ],
+      "content_mode": "development_studies",
+      "approved_count": 1,
+      "provisional_count": 2,
+      "scene_count": 366,
+      "artwork": [
+        {
+          "path": "base/assets/thumbnails/001.webp",
+          "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8",
+          "bytes": 55312
+        },
+        {
+          "path": "base/assets/thumbnails/013.webp",
+          "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7",
+          "bytes": 15324
+        },
+        {
+          "path": "base/assets/thumbnails/037.webp",
+          "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663",
+          "bytes": 36100
+        },
+        {
+          "path": "base/assets/wallpapers/001.webp",
+          "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "bytes": 318422
+        },
+        {
+          "path": "base/assets/wallpapers/013.webp",
+          "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af",
+          "bytes": 83900
+        },
+        {
+          "path": "base/assets/wallpapers/037.webp",
+          "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a",
+          "bytes": 232306
+        }
+      ]
+    }
+  ]
+}

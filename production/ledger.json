@@ -243,19 +243,24 @@
     {
       "id": "T015",
       "title": "Preserve real hosted device evidence and correct instrumentation selectors/capture synchronization",
-      "status": "compiled_pending_new_device_run",
+      "status": "verified_on_api36_emulator",
       "commit": "0b37007be929e3ea6d94d9dc3d14e2efc6e4ef7f",
       "evidence": [
         "docs/evidence/ci-639f42a.json",
         "docs/evidence/instrumentation-reliability.json"
       ],
       "baseline_device_result": "2 passed,1 selector failure; all8 original captures preserved with limitations",
-      "remote_verification": "Fetched main; all34 actual Git blobs exactly matched task snapshots including original device screenshots"
+      "remote_verification": "Fetched main; all34 actual Git blobs exactly matched task snapshots including original device screenshots",
+      "device_verification": {
+        "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+        "evidence": "docs/evidence/ci-086935d.json",
+        "scope": "Four real device tests and eight actual portrait captures; physical/OEM/Doze and enlarged-type cases remain open"
+      }
     },
     {
       "id": "T016",
       "title": "Remove unused network/foreground service permissions and verify ordinary background work",
-      "status": "local_build_verified_pending_new_device_run",
+      "status": "verified_on_api36_emulator",
       "commit": "7537b0cda5e997c624187a1d2f0a3b125c41c57c",
       "evidence": [
         "docs/evidence/least-privilege.json",
@@ -264,7 +269,12 @@
       "tests_passed": 28,
       "lint_errors": 0,
       "lint_warnings": 22,
-      "remote_verification": "Fetched main and compared all12 exact remote blobs to the selected task snapshots"
+      "remote_verification": "Fetched main and compared all12 exact remote blobs to the selected task snapshots",
+      "device_verification": {
+        "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+        "evidence": "docs/evidence/ci-086935d.json",
+        "scope": "Four real device tests and eight actual portrait captures; physical/OEM/Doze and enlarged-type cases remain open"
+      }
     },
     {
       "id": "T017",
@@ -283,7 +293,7 @@
     {
       "id": "T018",
       "title": "Fit portrait artwork around measured controls and guard initial viewport visibility",
-      "status": "compiled_pending_device_reverification",
+      "status": "verified_on_api36_emulator",
       "commit": "d36a5721523e6a4189d3e1a2cdae01c8f2f69737",
       "evidence": [
         "docs/evidence/ui-responsive-layout.json",
@@ -291,7 +301,12 @@
         "docs/evidence/ui-assertion-compile.json"
       ],
       "verification": "APK/AAB,70 test results and lint0 errors/22 warnings; final visibility assertions separately compiled; new screenshots pending",
-      "remote_verification": "Fetched main; all17 actual blobs matched selected UI task snapshots"
+      "remote_verification": "Fetched main; all17 actual blobs matched selected UI task snapshots",
+      "device_verification": {
+        "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+        "evidence": "docs/evidence/ci-086935d.json",
+        "scope": "Four real device tests and eight actual portrait captures; physical/OEM/Doze and enlarged-type cases remain open"
+      }
     },
     {
       "id": "T019",
@@ -370,15 +385,45 @@
     {
       "id": "T023",
       "title": "Bind real device tests to exact built APKs and enforce complete failure reporting",
-      "status": "independently_verified_pending_hosted_execution",
-      "commit": "self",
+      "status": "verified_hosted_execution",
+      "commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
       "evidence": [
         "docs/evidence/ci-built-artifacts.json",
         "docs/evidence/ci-5b7b5c7.json"
       ],
       "protocol_fixture_tests_passed": 30,
       "pipeline_fault_injection": "Actual driver rejected tee write failure even with a complete transcript",
-      "app_device_results": "No new device result claimed; next hosted run must execute the four expected tests"
+      "app_device_results": "All four named tests passed on API36 using the exact same-build APKs; no device-side Gradle invocation",
+      "remote_verification": "Fetched main; all38 task files matched exact remote bytes",
+      "hosted_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47103195259",
+      "execution_evidence": "docs/evidence/ci-086935d.json"
+    },
+    {
+      "id": "T024",
+      "title": "Verify and preserve exact-build Android device execution and genuine screenshots",
+      "status": "verified_pending_remote_commit",
+      "commit": null,
+      "evidence": [
+        "docs/evidence/ci-086935d.json"
+      ],
+      "tested_commit": "086935d1955a1fac463b7bf6f798def1d242ea21",
+      "jvm_tests_passed": 70,
+      "actual_device_tests_passed": 4,
+      "production_tests_passed": 31,
+      "ci_protocol_fixture_tests_passed": 30,
+      "lint_errors": 0,
+      "lint_warnings": 23,
+      "actual_pngs_inspected": 8,
+      "visual_reviewers": [
+        "release_review",
+        "catalogue_art",
+        "root"
+      ],
+      "limits": [
+        "API36 instrumented debug emulator; no physical-device/OEM/Doze guarantee",
+        "Timing and process memory are diagnostic observations, not release benchmarks",
+        "1 approved and2 provisional artworks packaged; collection and signing remain incomplete"
+      ]
     }
   ],
   "blockers": [
@@ -394,7 +439,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Commit and remotely verify the accepted013 revision, preserve its receipt, then recompose037. Publish the reviewed APK-artifact device-test harness and obtain real four-test Android results.",
+  "next_action": "Finish037 recalibration; verify LOCK/BOTH wallpaper behavior and enlarged-type/landscape controls on the actual emulator. Commit the separately verified similarity-review tool.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
