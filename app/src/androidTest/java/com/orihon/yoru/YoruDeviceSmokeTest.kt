@@ -1,6 +1,9 @@
 package com.orihon.yoru
 
 import android.app.WallpaperManager
+import android.app.job.JobInfo
+import android.app.job.JobScheduler
+import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.Color
@@ -32,13 +35,21 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.test.core.app.takeScreenshot as takeDeviceScreenshot
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.WorkInfo
+import androidx.work.WorkManager
 import com.orihon.yoru.data.WallpaperTarget
 import com.orihon.yoru.data.YoruRepository
 import com.orihon.yoru.data.YoruScene
 import com.orihon.yoru.platform.WallpaperActions
+import com.orihon.yoru.platform.RotationWorker
 import java.io.File
 import java.security.MessageDigest
+import java.util.concurrent.TimeUnit
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
+import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -227,6 +238,92 @@ class YoruDeviceSmokeTest {
                     repository.setRotationEnabled(originalAutoRotation).getOrThrow()
                 }
             }
+        }
+    }
+
+    @Test
+    fun ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions() {
+        assumeTrue("Scheduler mutation requires explicit disposable-device opt-in",
+            InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
+        assumeTrue("Scheduler mutation is restricted to an Android emulator", isEmulator())
+        enterYoru()
+        assertFalse("This scheduler check must not change the device wallpaper", repository.state.value.autoRotation)
+        assertFalse("No outstanding leap-day surface may be cleaned by this test",
+            runBlocking { repository.schedulingRequired() })
+
+        @Suppress("DEPRECATION")
+        val packageInfo = context.packageManager.getPackageInfo(context.packageName,
+            PackageManager.GET_PERMISSIONS or PackageManager.GET_SERVICES)
+        val requestedPermissions = packageInfo.requestedPermissions.orEmpty().toSet()
+        for (permission in listOf("android.permission.FOREGROUND_SERVICE", "android.permission.ACCESS_NETWORK_STATE")) {
+            assertFalse("The installed app must not request $permission", permission in requestedPermissions)
+        }
+        assertFalse("The unused foreground service must not remain in the installed manifest",
+            packageInfo.services.orEmpty().any { it.name == "androidx.work.impl.foreground.SystemForegroundService" })
+        assertTrue("The actual JobScheduler service must remain enabled",
+            packageInfo.services.orEmpty().any {
+                it.name == "androidx.work.impl.background.systemjob.SystemJobService" && it.enabled
+            })
+
+        val manager = WorkManager.getInstance(context)
+        val platformScheduler = requireNotNull(context.getSystemService(JobScheduler::class.java))
+        // This namespace and work-ID extra are verified against the pinned WorkManager
+        // 2.12.0 sources. Inspecting a pending OS job proves enqueue reached JobScheduler;
+        // foreground GreedyScheduler completion alone would not exercise its permission check.
+        val scheduler = if (Build.VERSION.SDK_INT >= 34) {
+            platformScheduler.forNamespace("androidx.work.systemjobscheduler")
+        } else platformScheduler
+        val request = OneTimeWorkRequestBuilder<RotationWorker>()
+            .setInitialDelay(15, TimeUnit.SECONDS)
+            .addTag("yoru.instrumentation.ordinary-worker")
+            .build()
+        val history = File(context.filesDir, "yoru-history.json")
+        val historyBefore = history.readText()
+        val wallpaper = WallpaperManager.getInstance(context)
+        val homeBefore = wallpaper.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+        val lockBefore = wallpaper.getWallpaperId(WallpaperManager.FLAG_LOCK)
+        val started = SystemClock.elapsedRealtime()
+        var observedJob: JobInfo? = null
+
+        try {
+            manager.enqueue(request).result.get(20, TimeUnit.SECONDS)
+            compose.waitUntil(TIMEOUT) {
+                observedJob = scheduler.allPendingJobs.firstOrNull {
+                    it.extras.getString("EXTRA_WORK_SPEC_ID") == request.id.toString()
+                }
+                observedJob != null
+            }
+            val job = requireNotNull(observedJob)
+            assertEquals("androidx.work.impl.background.systemjob.SystemJobService", job.service.className)
+            if (Build.VERSION.SDK_INT >= 28) assertTrue("Ordinary work must not require a network", job.requiredNetwork == null)
+            if (Build.VERSION.SDK_INT >= 31) assertFalse("Ordinary work must not be expedited", job.isExpedited)
+
+            val finished = runBlocking {
+                withTimeout(60_000L) {
+                    manager.getWorkInfoByIdFlow(request.id).first { it?.state?.isFinished == true }
+                }
+            }
+            assertEquals("The production worker must finish without a platform permission failure",
+                WorkInfo.State.SUCCEEDED, requireNotNull(finished).state)
+            assertEquals("Disabled rotation must not consume an annual draw or rewrite history", historyBefore, history.readText())
+            assertEquals(homeBefore, wallpaper.getWallpaperId(WallpaperManager.FLAG_SYSTEM))
+            assertEquals(lockBefore, wallpaper.getWallpaperId(WallpaperManager.FLAG_LOCK))
+            assertFalse("The disabled ordinary worker must leave no pending wallpaper transaction",
+                File(context.filesDir, "yoru-pending-apply.json").exists())
+
+            File(screenshotDirectory(), "ordinary-worker.json").writeText(
+                deviceEvidence().put("worker", RotationWorker::class.java.name)
+                    .put("work_id", request.id.toString()).put("observed_platform_job_id", job.id)
+                    .put("state", finished.state.name).put("run_attempt_count", finished.runAttemptCount)
+                    .put("requested_permissions", JSONArray(requestedPermissions.sorted()))
+                    .put("history_unchanged", true).put("wallpaper_ids_unchanged", true)
+                    .put("observed_enqueue_to_completion_ms", SystemClock.elapsedRealtime() - started)
+                    .put("scope", "OS accepted an unconstrained ordinary job and the real RotationWorker completed; foreground execution is allowed. This is not an exact-time or Doze guarantee.")
+                    .toString(2),
+            )
+        } finally {
+            // Cancel only this disposable test request; do not clear product work/history.
+            manager.cancelWorkById(request.id).result.get(20, TimeUnit.SECONDS)
         }
     }
 

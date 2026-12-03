@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "assessed_at_utc": "2026-12-03T10:58:34.418824+00:00",
+  "scope": "Read-only assessment of current Yoru scheduling behavior against the exact resolved WorkManager 2.12.0 source. No application, build or manifest mutation was performed.",
+  "conclusion": "The current ordinary, local-only, non-expedited worker has no reachable need for WorkManager foreground promotion or network-state tracking. Removing the named unused foreground service and the FOREGROUND_SERVICE and ACCESS_NETWORK_STATE permissions is supported by source analysis. Device scheduling after that manifest change is not yet verified.",
+  "application_evidence": {
+    "path": "app/src/main/java/com/orihon/yoru/platform/RotationScheduler.kt",
+    "sha256": "7c8dee4b2a781980161785085046a0d0f0e9e61a910e13153ab875c0c2a90c6f",
+    "behavior": "OneTimeWorkRequestBuilder<RotationWorker> sets initial delay and backoff only. No Constraints, setExpedited, setForeground or notification API is used. Worker operations apply packaged artwork and private local history.",
+    "minimum_api": 26,
+    "all_production_kotlin_sha256": {
+      "app/src/main/java/com/orihon/yoru/MainActivity.kt": "fa39d379a308997ceb19dffd66d9a5e50eed38305339d1fceee8f96f1764e9af",
+      "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "8a8c272ecbf8bde8ace0e60833f61e33a5a116754ad42d46d11ad528961ea122",
+      "app/src/main/java/com/orihon/yoru/data/CatalogueReader.kt": "ef6f709df38f7e8fb822ffcab7c1f89f48caab1e267eecd38bd53c55a17d18af",
+      "app/src/main/java/com/orihon/yoru/data/LeapOwnership.kt": "233dde1eb1d830e1a146defc4d49d5368fdc4988d020cfa77eb27ce744a8ceb3",
+      "app/src/main/java/com/orihon/yoru/data/RotationStore.kt": "ed810aafcf1b0b1931fbab80b4420c9751063091e3bfe5e1c8362b44239d31c4",
+      "app/src/main/java/com/orihon/yoru/data/WallpaperOwnership.kt": "5c745d3bf9d6116d0af216b62c51b80edd285abb35beb23deb2a5cafb69272d2",
+      "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt": "752f29f5d0c97709210742e9f0b18cfda3c6132243ee93d721e20222fe45e61f",
+      "app/src/main/java/com/orihon/yoru/data/YoruScene.kt": "13f2641d1818a638a6b3743f00b5b5929380e58398c3d6c0b8baf9383b88e003",
+      "app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt": "fcebdcd876f5fc5aed6d86dc36308f0614e77d7c2c169cace1270faabbf7bdaa",
+      "app/src/main/java/com/orihon/yoru/platform/RotationScheduler.kt": "7c8dee4b2a781980161785085046a0d0f0e9e61a910e13153ab875c0c2a90c6f",
+      "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt": "95f3b60e9d146a3c72ea4a031d92c6b07d88e1ed3594b7b2beffe4986d24be46",
+      "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "45c402aac09416ec4306ae38967a3417bed3f211e853008388ff8ce84cd1c45f",
+      "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "9432206bb40a0e7f2832a4548eeb825e68ab98e3e60900b6ecc51a6ed3546777",
+      "app/src/main/java/com/orihon/yoru/ui/Theme.kt": "ff20daf3ae366a2a541224b90fd4c544e2930339bd53cdd1340fe2db08f1e7c6",
+      "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "cbe0f0a4deabd245ef90bbb33d6484a9762beb1458b76654ca9e8e002686d1b6"
+    }
+  },
+  "upstream_artifact": {
+    "coordinates": "androidx.work:work-runtime:2.12.0",
+    "source_url": "https://dl.google.com/dl/android/maven2/androidx/work/work-runtime/2.12.0/work-runtime-2.12.0-sources.jar",
+    "bytes": 294700,
+    "sha256": "aa1897408d15e82d03c388f8e552b13c0d32e976158cc1d33d59a8633a100065",
+    "inspected_binary": "Resolved work-runtime-2.12.0.aar AndroidManifest.xml declares both permissions and SystemForegroundService."
+  },
+  "source_findings": [
+    {
+      "path": "androidx/work/impl/model/WorkSpec.kt",
+      "symbols": [
+        "constraints",
+        "expedited"
+      ],
+      "finding": "Defaults are Constraints.NONE and expedited=false."
+    },
+    {
+      "path": "androidx/work/impl/utils/WorkForeground.kt",
+      "symbols": [
+        "workForeground"
+      ],
+      "finding": "Returns immediately for non-expedited work, and for API31+; older expedited work calls foregroundUpdater."
+    },
+    {
+      "path": "androidx/work/impl/Processor.java",
+      "symbols": [
+        "startForeground",
+        "cleanUpWorkerUnsafe"
+      ],
+      "finding": "Foreground service start occurs on explicit promotion; service cleanup runs only for a previously foreground worker."
+    },
+    {
+      "path": "androidx/work/impl/constraints/WorkConstraintsTracker.kt",
+      "symbols": [
+        "track",
+        "NetworkRequestConstraintController.hasConstraint"
+      ],
+      "finding": "Tracking filters controllers by actual constraints. Null network request plus NOT_REQUIRED has no network constraint."
+    },
+    {
+      "path": "androidx/work/impl/constraints/controllers/ContraintControllers.kt",
+      "symbols": [
+        "BaseConstraintController.isCurrentlyConstrained"
+      ],
+      "finding": "Pre28 controllers short-circuit before reading system state when no corresponding constraint exists."
+    },
+    {
+      "path": "androidx/work/impl/background/greedy/GreedyScheduler.java",
+      "symbols": [
+        "schedule"
+      ],
+      "finding": "Unconstrained work does not enter constraint tracking."
+    },
+    {
+      "path": "androidx/work/impl/background/systemjob/SystemJobInfoConverter.java",
+      "symbols": [
+        "setRequiredNetwork",
+        "convertNetworkType"
+      ],
+      "finding": "NOT_REQUIRED maps to JobInfo.NETWORK_TYPE_NONE, not a connectivity requirement."
+    }
+  ],
+  "platform_evidence": [
+    {
+      "url": "https://developer.android.com/develop/background-work/background-tasks/persistent/how-to/long-running",
+      "finding": "Foreground workers explicitly use setForeground/setForegroundAsync."
+    },
+    {
+      "url": "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started/define-work",
+      "finding": "Expedited work may require foreground service compatibility before Android12; Yoru does not request expedited work."
+    },
+    {
+      "url": "https://developer.android.com/reference/android/app/job/JobInfo.Builder#setRequiredNetworkType(int)",
+      "finding": "ACCESS_NETWORK_STATE is required for a job requiring a network; the default is NETWORK_TYPE_NONE."
+    },
+    {
+      "url": "https://android.googlesource.com/platform/prebuilts/fullsdk/sources/+/refs/heads/main/android-35/android/app/job/JobInfo.java",
+      "finding": "setRequiredNetworkType(NETWORK_TYPE_NONE) sets the required network to null."
+    },
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/fc990b40b47dc6df666f56c1b080a8a1f991a372/apex/jobscheduler/service/java/com/android/server/job/JobSchedulerService.java",
+      "finding": "Network permission enforcement is conditional on job.getRequiredNetwork()!=null."
+    }
+  ],
+  "proposed_manifest_delta_not_applied": {
+    "remove_permissions": [
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.ACCESS_NETWORK_STATE"
+    ],
+    "remove_service": "androidx.work.impl.foreground.SystemForegroundService",
+    "mechanism": "Explicit tools:node=remove manifest-merger entries, not disabling all AndroidX startup or WorkManager.",
+    "retain": [
+      "androidx.work.WorkManagerInitializer",
+      "androidx.work.impl.background.systemjob.SystemJobService",
+      "WorkManager rescheduling and force-stop recovery receivers",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.WAKE_LOCK",
+      "Yoru wallpaper service and rotation receiver"
+    ],
+    "already_absent": "android.permission.INTERNET",
+    "not_assessed_for_removal": "EmojiCompatInitializer and other unrelated dependency components are outside this assessment."
+  },
+  "required_verification_after_change": [
+    "Inspect the merged release/debug manifests to confirm only the intended permissions/service disappeared and WorkManager initialization plus SystemJobService remain.",
+    "Build and lint the changed manifest and ensure no app or dependency path starts foreground or expedited work.",
+    "On isolated API26 or30 and API36 devices/emulators, enqueue and actually execute the ordinary RotationWorker; verify wallpaper application, next-day request creation and no SecurityException.",
+    "Exercise reboot or rescheduling and retry behavior on a representative device; compilation or a pure JVM test alone does not verify platform permission enforcement."
+  ],
+  "future_change_rule": "Restore and re-audit the relevant declarations before adding network constraints, foreground workers, or expedited work on pre31 devices. Recheck this assessment when upgrading WorkManager.",
+  "verification_status": "Source-supported recommendation; no changed-manifest device run and no permission removal yet."
+}

@@ -35,7 +35,7 @@
     {
       "scene_id": "037",
       "attempt": 1,
-      "reason": "1064\u00d71478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
+      "reason": "1064×1478 composition did not meet 9:20 target; a centre crop would cut the foreground hull and sail. Replaced by a newly recomposed portrait.",
       "sha256": "a435d532a3ea85e1c800c30e0850ea9798368537af4a30f321cefce6fe1acb59"
     }
   ],
@@ -224,12 +224,26 @@
       "id": "T015",
       "title": "Preserve real hosted device evidence and correct instrumentation selectors/capture synchronization",
       "status": "compiled_pending_new_device_run",
-      "commit": "self",
+      "commit": "0b37007be929e3ea6d94d9dc3d14e2efc6e4ef7f",
       "evidence": [
         "docs/evidence/ci-639f42a.json",
         "docs/evidence/instrumentation-reliability.json"
       ],
-      "baseline_device_result": "2 passed,1 selector failure; all8 original captures preserved with limitations"
+      "baseline_device_result": "2 passed,1 selector failure; all8 original captures preserved with limitations",
+      "remote_verification": "Fetched main; all34 actual Git blobs exactly matched task snapshots including original device screenshots"
+    },
+    {
+      "id": "T016",
+      "title": "Remove unused network/foreground service permissions and verify ordinary background work",
+      "status": "local_build_verified_pending_new_device_run",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/least-privilege.json",
+        "docs/evidence/workmanager-permissions.json"
+      ],
+      "tests_passed": 28,
+      "lint_errors": 0,
+      "lint_warnings": 22
     }
   ],
   "blockers": [
@@ -240,7 +254,7 @@
     },
     {
       "id": "B003",
-      "description": "Native image output is 841\u00d71870; representative display quality and OLED/crop checks remain unverified",
+      "description": "Native image output is 841×1870; representative display quality and OLED/crop checks remain unverified",
       "scope": "release art quality"
     }
   ],
