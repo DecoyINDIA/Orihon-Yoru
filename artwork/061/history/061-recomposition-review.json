@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:15:29.287312+00:00",
+  "scene_id": "061",
+  "title": "Konark Chariot Wheel",
+  "reviewer": "catalogue_art independent adversarial visual review",
+  "source": {
+    "path": "generated_images/exec-0c069e48-317f-47f0-8bb3-7062e735de8b.png",
+    "bytes": 2114510,
+    "sha256": "cdff1f2012c8518b3a50a814b8dcc292e5d999aee98d4866d5def52e894470c2",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "mode": "RGB"
+  },
+  "prompt": {
+    "path": "research/reviews/061-recomposition-prompt.txt",
+    "bytes": 4406,
+    "sha256": "14fa552f7b64f7dd47950e7568f092420a477aeb02836c376949f1da1c5bf78a"
+  },
+  "verdict": "Accept the native candidate for exact processed-asset review using focal (0.47, 0.52). This is not final wallpaper approval.",
+  "final_artwork_approved": false,
+  "requires_further_generation_from_observed_pixels": false,
+  "decision_basis": [
+    "The work now has a coherent standalone premise: the projecting hub and near layered rim emerge from dark spoke cavities, while the temple base recedes into shadow. The circular form appears immense and still instead of an evenly displayed ornamental medallion.",
+    "Eight broad folded beams and eight lower, thinner intervening ribs remain legible. The folds carry the radial structure; the small hub lotus and restrained rim relief support it instead of replacing it.",
+    "A cool grazing upper-left light catches selected near-rim, hub and beam planes. Shadow and projection broadly agree with that direction. The elephant frieze is now subordinated, with the nearest elephant readable and the others fading into the architecture.",
+    "The broad quiet sky gives the radial subject space and keeps the clock area usable. The composition creates its mood through weight, rhythm and folded depth, without borrowing the lighthouse beam or the boat’s warm-lamp narrative."
+  ],
+  "origami_first_gates": [
+    {
+      "gate": "Focal subject immediately recognizable as folded paper",
+      "result": "pass_for_candidate",
+      "evidence": "Broad spokes have intentional longitudinal ridges, triangular-section faces, folded terminal flaps and thin edge/seam lines. The hub and lotus are faceted paper forms. These cues survive the 360×800 preview."
+    },
+    {
+      "gate": "Folds structurally meaningful rather than decorative",
+      "result": "pass_for_candidate",
+      "evidence": "Beam folds, fine creased ribs, concentric layered rim and projecting stepped hub describe load-bearing radial parts. Texture is not the sole paper cue."
+    },
+    {
+      "gate": "Intentional paper artwork rather than advertisement or realistic render",
+      "result": "pass_for_candidate",
+      "evidence": "The simplified wheel geometry and subordinate folded elephants establish a paper interpretation; no photographic focal subject or theatrical added effects dominate. Some mottled ledge texture remains a stated minor reservation."
+    },
+    {
+      "gate": "Quiet clock area and dark wallpaper usability",
+      "result": "pass_for_candidate_with_crop_limit",
+      "evidence": "The upper quarter is quiet in the native and all three inspected proposed crops. Complete circumference is retained using the proposed focal point, but 9:22 side clearance is tight."
+    }
+  ],
+  "structural_inspection": {
+    "major_spokes_observed": 8,
+    "minor_spokes_observed": 8,
+    "method": "Trace the eight substantial beams clockwise around the hub and separately follow one fine rib in each intervening sector on the actual native image. Confirm the overall rhythm at thumbnail scale.",
+    "joins": "All eight major beams terminate in the inner rim and the stepped hub region; fine ribs occupy the alternating spaces without visible floating ends or extra radial shards. Overlaps and shadows account for the partly covered hub connections.",
+    "circumference": "The native near/left and far/right edges are complete. A separate native-pixel lower-rim detail confirms the lower layered arc remains readable above the plinth ledge; it is not cut by the frame.",
+    "scope_limit": "Visual review of an artistic construction, not a physically buildable origami engineering proof or a precise reconstruction of every historical carving."
+  },
+  "material_and_light_reservations": [
+    {
+      "observation": "The mottled foreground ledge and a few exterior rim segments retain a stone-model association at native size.",
+      "assessment": "Minor, not a rejection: the focal beams, hub, thin ribs and elephant forms remain unmistakably folded paper. Further generation is not required solely to remove every stone reference from an architectural interpretation."
+    },
+    {
+      "observation": "The grazing highlight on the near upper-left rim is quite bright and locally cool.",
+      "assessment": "It remains confined to exposed planes; it does not become a glowing rim around the whole wheel. Check that final encoding preserves the edge without halos or clipped-looking bands."
+    },
+    {
+      "observation": "A substantial quiet sky and a tightly framed lower wheel make this a restrained study of monumentality rather than a multi-event narrative.",
+      "assessment": "This is a deliberate, distinct collection contribution. Adding scene inventory would weaken its current hierarchy."
+    }
+  ],
+  "framing": {
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "native_aspect_ratio": 0.4497326203208556,
+    "target_aspect_ratio": 0.45,
+    "aspect_note": "Native width/height is approximately 9:20 (about 0.06% narrower); no native stretching or source crop was performed.",
+    "proposed_focal_point": [
+      0.47,
+      0.52
+    ],
+    "safe_app_geometry_exists": true,
+    "crop_results": [
+      {
+        "aspect": "9:16",
+        "verdict": "Complete wheel, hub and nearest elephant remain visible; a larger portion of the foreground ledge is retained than with centred vertical placement. Wheel arc remains below the quiet upper quarter.",
+        "visible_source_rectangle": [
+          -0.0,
+          224.84444444444446,
+          841.0,
+          1719.9555555555555
+        ]
+      },
+      {
+        "aspect": "9:20",
+        "verdict": "Essentially the complete native composition; approximately 1.1 native rows are removed by the uniform cover geometry. Quiet sky and full circumference remain.",
+        "visible_source_rectangle": [
+          -0.0,
+          1.111111111111022,
+          841.0,
+          1870.0
+        ]
+      },
+      {
+        "aspect": "9:22",
+        "verdict": "The proposed left-biased focal point retains the complete circumference with approximately 2–3% viewport-width side margins. Centred placement brings the near/left rim to the frame edge and is unsuitable.",
+        "visible_source_rectangle": [
+          12.770000000000062,
+          -0.0,
+          777.7700000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "remaining_limit": "Margins are narrower than the requested generous composition margins. The inspected app cover geometry has a viable complete-wheel framing; arbitrary additional launcher/OEM zoom or scrolling crop is not proven safe.",
+    "recommendation": "Use focal (0.47, 0.52) for subsequent exact-WebP crop review. Do not crop or stretch the master merely to alter these small framing differences. Do not advertise universal crop immunity."
+  },
+  "inspected_evidence": [
+    {
+      "path": "research/reviews/061-recomposition-crops/preview-360x800.png",
+      "bytes": 412500,
+      "sha256": "f1a600668fe50ac430921862f5dff57327eee2c050c978aadcf283e42124b816",
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-recomposition-crops/comparison-9x16.png",
+      "bytes": 1520192,
+      "sha256": "3fbefdd9aea3361149044e58fd893eaee250e57b40658b67a9aee2e08844d973",
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-recomposition-crops/comparison-9x20.png",
+      "bytes": 1798087,
+      "sha256": "901c884199bc6e3d2bdbf6f5142d57f758fdbbc2a40f7fab4aa87bc2e2abf8b4",
+      "dimensions": [
+        1140,
+        1384
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-recomposition-crops/comparison-9x22.png",
+      "bytes": 1969043,
+      "sha256": "26723dfa440fdf6764f33b8e4cf07bc5002ba164e57882faa5684b0678b603a2",
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-recomposition-crops/lower-rim-detail.png",
+      "bytes": 274312,
+      "sha256": "be863316486224ddc8938642aac63669bebb0d508a9a13223b3231f8030ad71e",
+      "dimensions": [
+        610,
+        300
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-recomposition-crops/upper-rim-detail.png",
+      "bytes": 306586,
+      "sha256": "80427f770f1eacdb71f345770caefa92ba0c7b802e312cfd645eb8f5ce09e406",
+      "dimensions": [
+        590,
+        320
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "crop_method": {
+    "path": "research/reviews/061-recomposition-crops/processing.json",
+    "bytes": 6698,
+    "sha256": "6a1cf6df696c5327199de28b22873d9ec4938dd012e8f670c2918f3ef787889e"
+  },
+  "processing_gate_remaining": [
+    "Inspect the actual encoded wallpaper WebP and final thumbnail, not just these PNG previews.",
+    "Repeat the three viewport checks from the exact processed WebP and bind all source/asset hashes and dimensions.",
+    "Check shadow separation, cool rim edge, thin-rib continuity and embossed/folded details for compression degradation."
+  ],
+  "limitations": [
+    "Native 841-pixel width remains below full-HD portrait resolution; this review is not a physical-device sharpness approval.",
+    "No OLED black-crush, OEM wallpaper zoom, launcher icon overlay or actual wallpaper application test was performed for this candidate.",
+    "No numerical quality score or owner approval is claimed.",
+    "This review inspected actual pixels and research derivatives only; it did not generate imagery or change production artwork."
+  ],
+  "production_mutations": false,
+  "image_generation_by_reviewer": false,
+  "no_stretch_no_upscale": true
+}

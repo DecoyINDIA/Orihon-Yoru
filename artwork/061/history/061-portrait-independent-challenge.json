@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:36:35.591467+00:00",
+  "reviewer": "engineering_audit independent actual-pixel review",
+  "scope": "Native portrait composition and material/cultural-read challenge before application processing. Reviewer did not author or generate the composition. Research-only; no production asset or source mutation.",
+  "inputs": {
+    "portrait_candidate": {
+      "path": "generated_images/exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png",
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "bytes": 2276864,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected": true
+    },
+    "open_sheet_study": {
+      "path": "generated_images/exec-905a4f83-6592-4d97-99cf-c05e4443306b.png",
+      "sha256": "1ec8d4288f0801695db516508444dab03cc05a0ea7debaee31490c5b69f8ab63",
+      "bytes": 2225211,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "actual_pixels_inspected": true
+    },
+    "prior_rejected_material_revision": {
+      "path": "generated_images/exec-9fde7866-ce7c-46e3-9905-29015937ec0a.png",
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "bytes": 2088531,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected": true
+    },
+    "owner_preferred 013": {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected": true
+    }
+  },
+  "verdict": "advance_to_processed_asset_review",
+  "final_artwork_approved": false,
+  "native_composition_blockers_found": [],
+  "judgment": "The actual portrait resolves the earlier material and mechanical-presentation objections sufficiently to merit application-derivative review. Its focal wheel reads as an intentional folded-paper architectural artwork with a coherent nocturnal setting. This is not final publication approval or a claim of flawless cultural/technical accuracy.",
+  "resolved_objections": [
+    {
+      "prior_objection": "Solid-looking main wheel with paper identity concentrated in small ornaments.",
+      "observed_resolution": "The major spokes retain open sheet-channel construction,thin turned edges and folded ends across the main subject. The rim shows credible thin layered returns. Their physical construction is visible independently of the paper grain. The folded material is carried by the wheel itself,not only the elephants."
+    },
+    {
+      "prior_objection": "Heavy stone-like plinth.",
+      "observed_resolution": "The foreground support still has visual weight,but its right edge exposes a hollow sheet return and thin folded lips. The receding ledges have similarly legible paper construction. That makes its mass read as formed paper architecture instead of an unexplained solid stone block."
+    },
+    {
+      "prior_objection": "Mechanical socket hub,rivet-ring and assembly-demonstration reading.",
+      "observed_resolution": "The open central socket is replaced by a closed folded lotus boss. The ring\u2019s dots now participate in a finer floral/stem pattern,and repeated folded floral forms frame the wheel. The elephant frieze is integrated below the focal wheel rather than serving as a detached side label. The spoke channels remain structural,but the combined reading is an ornamented architectural wheel rather than mainly an industrial assembly."
+    },
+    {
+      "prior_objection": "Flat frontal study with weak spatial character.",
+      "observed_resolution": "The wall cornice and lower ledges now turn and recede,creating a consistent architectural enclosure. The low viewpoint and lighter foreground ledge connect the wheel to its plinth. It remains a close,quiet monumental composition;that restraint is coherent for this subject rather than requiring a new narrative object."
+    },
+    {
+      "prior_objection": "Wrong native format.",
+      "observed_resolution": "This original is 841\u00d71870,approximately 9:20. It can be evaluated as a portrait without the severe side crop required by the 1122\u00d71402 study. No upscaling was performed for this review."
+    }
+  ],
+  "scene_identity": {
+    "observed": "Eight broad folded channels alternate with eight minor radial members. The wheel is mounted in a stepped architectural plinth with elephant and floral elements. It retains the supplied Konark-wheel scene identity in this artistic interpretation.",
+    "qualification": "This is a visual scene-identity assessment from the supplied brief. It does not certify the exact archaeological ornament,placement or historical accuracy of the real monument."
+  },
+  "artistic_assessment": {
+    "paper_authenticity": "The open folds,thin edges and hollow returns form a consistent construction language across wheel and architecture. Small creases and imperfect edge lines reinforce that construction rather than serving as its only evidence.",
+    "light": "Cold narrow edge highlights at the upper left and lighter foreground paper are coherent with raking nocturnal illumination. The darker channels and receding right wall preserve depth. There is no excessive artificial glow.",
+    "composition": "The wheel is clear and dominant below a quiet dark upper field. The repeating frieze functions as part of a shared architectural register. Perspective gives it enough spatial presence to avoid the isolated engineering-model presentation of the study.",
+    "comparison_with013": "The portrait now shares the preferred 013 reference\u2019s immediate folded construction and legible subject while retaining an appropriately different architecture-led composition,palette and emotional restraint.",
+    "publication_potential": "I would advance this version rather than request another native-composition revision on the basis of the earlier objections. Its material and formal changes are substantive enough to justify that changed judgment."
+  },
+  "remaining_required_review": [
+    "Inspect the actual final processed WebP and thumbnail. Compression and reduction must preserve the thin paper edges,fold hierarchy and dark separation.",
+    "Inspect the actual 9:16 and 9:22 derived cover crops with the intended focal metadata. The left rim is near the tall crop margin;verify complete primary wheel geometry rather than assuming it survives.",
+    "Inspect the processed portrait for clock-area quietness,any clipped elephant/plinth context and unintended texture/compression artifacts.",
+    "Retain the native 841px-width limitation. No representative physical-device sharpness,OLED behavior or final installation-size claim is made by this review."
+  ],
+  "wallpaper_notes": {
+    "upper_quarter": "Visually quiet and dark in the native image.",
+    "native_aspect": 0.4497326203208556,
+    "tall_crop_geometry": "A centred 9:22 view at this native height would retain 765px and discard 38px per side. The visible left rim is close to that boundary;actual processed inspection is required.",
+    "narrower_crop_status": "Not yet tested;no crop panel or thumbnail was generated by this reviewer."
+  },
+  "not_claimed": [
+    "No numeric quality score.",
+    "No final artwork approval before derivative review.",
+    "No unanimous review claim or inference from the generation prompt.",
+    "No app/repository integration or completed wallpaper count change."
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "measured_at_utc": "2026-12-03T15:01:08.837763+00:00",
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "pinned_commit": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
+  "head_at_finish": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
+  "is_shallow": false,
+  "commits_reachable_from_pin": 42,
+  "head_tree": {
+    "files": 412,
+    "path_sum_bytes": 24443170,
+    "unique_blob_count": 397,
+    "unique_blob_uncompressed_bytes": 24344894,
+    "top_level_groups": {
+      ".gitattributes": {
+        "file_count": 1,
+        "tree_bytes": 116
+      },
+      ".github": {
+        "file_count": 2,
+        "tree_bytes": 8788
+      },
+      ".gitignore": {
+        "file_count": 1,
+        "tree_bytes": 134
+      },
+      "AGENTS.md": {
+        "file_count": 1,
+        "tree_bytes": 1499
+      },
+      "README.md": {
+        "file_count": 1,
+        "tree_bytes": 2807
+      },
+      "app": {
+        "file_count": 45,
+        "tree_bytes": 643297
+      },
+      "artwork": {
+        "file_count": 77,
+        "tree_bytes": 13499072
+      },
+      "branding": {
+        "file_count": 17,
+        "tree_bytes": 625528
+      },
+      "build.gradle.kts": {
+        "file_count": 1,
+        "tree_bytes": 214
+      },
+      "catalogue": {
+        "file_count": 2,
+        "tree_bytes": 470695
+      },
+      "core": {
+        "file_count": 7,
+        "tree_bytes": 29554
+      },
+      "docs": {
+        "file_count": 217,
+        "tree_bytes": 8471302
+      },
+      "gradle.properties": {
+        "file_count": 1,
+        "tree_bytes": 129
+      },
+      "gradle": {
+        "file_count": 2,
+        "tree_bytes": 48801
+      },
+      "gradlew": {
+        "file_count": 1,
+        "tree_bytes": 8656
+      },
+      "gradlew.bat": {
+        "file_count": 1,
+        "tree_bytes": 2766
+      },
+      "production": {
+        "file_count": 8,
+        "tree_bytes": 41064
+      },
+      "release": {
+        "file_count": 11,
+        "tree_bytes": 482362
+      },
+      "settings.gradle.kts": {
+        "file_count": 1,
+        "tree_bytes": 293
+      },
+      "tools": {
+        "file_count": 15,
+        "tree_bytes": 106093
+      }
+    },
+    "largest_files": [
+      {
+        "path": "artwork/001/master.png",
+        "type": "blob",
+        "oid": "22b833747a17078bffa33a755fa3f550e96edf62",
+        "bytes": 2212774
+      },
+      {
+        "path": "artwork/013/master.png",
+        "type": "blob",
+        "oid": "6ef1948a1329536ea7a1816dbe35a178f361da7e",
+        "bytes": 2121606
+      },
+      {
+        "path": "artwork/037/source-native.png",
+        "type": "blob",
+        "oid": "b3a562ce6dd3b58315f39cb4c60738b3a26ab5b2",
+        "bytes": 1806621
+      },
+      {
+        "path": "artwork/037/master.png",
+        "type": "blob",
+        "oid": "827211e6b99993784d10d27c0aa0411f5365941a",
+        "bytes": 1417626
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x22.png",
+        "type": "blob",
+        "oid": "e430f351a27dd0383d7ad82b175dec55cb38f689",
+        "bytes": 871594
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x20.png",
+        "type": "blob",
+        "oid": "ac467ae0ad1edd9a2e083bd5a5babcfb1c162807",
+        "bytes": 837910
+      },
+      {
+        "path": "docs/evidence/ci-086935d/screenshots/02-scene-detail-system-light.png",
+        "type": "blob",
+        "oid": "cbce0cf81c26d2ae4a30bf02d67ed4049e68c469",
+        "bytes": 837414
+      },
+      {
+        "path": "docs/evidence/ci-639f42a/screenshots/02-scene-detail-system-light.png",
+        "type": "blob",
+        "oid": "234c80af97854448e0cf74f629e24bd03e488dba",
+        "bytes": 816600
+      },
+      {
+        "path": "artwork/013/evidence/owner-restoration-9x16-focal-comparison.png",
+        "type": "blob",
+        "oid": "75ba0dbf5d842f7c091f086dcbdf0cbcbfd28f76",
+        "bytes": 810448
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x16.png",
+        "type": "blob",
+        "oid": "c755a40c2c131af7160df5848b5dfee063f7d6b9",
+        "bytes": 763462
+      },
+      {
+        "path": "docs/evidence/ci-639f42a/screenshots/04-collection-system-light.png",
+        "type": "blob",
+        "oid": "c0d42202c3043aa23cd5cc332c9330d60db4ea6f",
+        "bytes": 614863
+      },
+      {
+        "path": "docs/evidence/ci-639f42a/screenshots/01-tonight-system-light.png",
+        "type": "blob",
+        "oid": "34cfb3703a1391d94ac51c78e96b8a61e867b391",
+        "bytes": 605509
+      }
+    ]
+  },
+  "reachable_objects_at_pin": {
+    "commit": {
+      "count": 42,
+      "uncompressed_bytes": 11899,
+      "compressed_object_bytes": 8640
+    },
+    "tree": {
+      "count": 331,
+      "uncompressed_bytes": 97817,
+      "compressed_object_bytes": 84951
+    },
+    "blob": {
+      "count": 480,
+      "uncompressed_bytes": 31807667,
+      "compressed_object_bytes": 27837626
+    }
+  },
+  "local_git_directory": {
+    "logical_file_bytes": 28026873,
+    "allocated_bytes": 30826496,
+    "count_objects_verbose": "count: 857\nsize: 29932\nin-pack: 0\npacks: 0\nsize-pack: 0\nprune-packable: 0\ngarbage: 0\nsize-garbage: 0",
+    "note": "Local checkout storage, not GitHub server compressed size; may include objects/refs outside the pinned HEAD."
+  },
+  "canonical_artwork": [
+    {
+      "scene_id": "001",
+      "status": "provisional",
+      "files": [
+        {
+          "path": "artwork/001/master.png",
+          "type": "blob",
+          "oid": "22b833747a17078bffa33a755fa3f550e96edf62",
+          "bytes": 2212774
+        },
+        {
+          "path": "artwork/001/thumbnail.webp",
+          "type": "blob",
+          "oid": "e3293d7b90f09df57ab879d6d0d16aa81085d5d1",
+          "bytes": 55312
+        },
+        {
+          "path": "artwork/001/wallpaper.webp",
+          "type": "blob",
+          "oid": "ca4bf157cc1d274168b7d6a02fc0e2c7646f7e83",
+          "bytes": 318422
+        }
+      ],
+      "all_image_tree_bytes": 2586508,
+      "packaged_webp_bytes": 373734
+    },
+    {
+      "scene_id": "013",
+      "status": "approved",
+      "files": [
+        {
+          "path": "artwork/013/master.png",
+          "type": "blob",
+          "oid": "6ef1948a1329536ea7a1816dbe35a178f361da7e",
+          "bytes": 2121606
+        },
+        {
+          "path": "artwork/013/thumbnail.webp",
+          "type": "blob",
+          "oid": "3a0f373916a0824d186e2a483064de12737ee148",
+          "bytes": 39826
+        },
+        {
+          "path": "artwork/013/wallpaper.webp",
+          "type": "blob",
+          "oid": "f1104ac1e65cbcea640d8662fc4c52f2b49b13fd",
+          "bytes": 253722
+        }
+      ],
+      "all_image_tree_bytes": 2415154,
+      "packaged_webp_bytes": 293548
+    },
+    {
+      "scene_id": "037",
+      "status": "approved",
+      "files": [
+        {
+          "path": "artwork/037/master.png",
+          "type": "blob",
+          "oid": "827211e6b99993784d10d27c0aa0411f5365941a",
+          "bytes": 1417626
+        },
+        {
+          "path": "artwork/037/source-native.png",
+          "type": "blob",
+          "oid": "b3a562ce6dd3b58315f39cb4c60738b3a26ab5b2",
+          "bytes": 1806621
+        },
+        {
+          "path": "artwork/037/thumbnail.webp",
+          "type": "blob",
+          "oid": "a9e14c51072a33e482a7eafa3871c95577c262d1",
+          "bytes": 17560
+        },
+        {
+          "path": "artwork/037/wallpaper.webp",
+          "type": "blob",
+          "oid": "ba40a4b78e1e1d9a371b6ba0be2773a426fa636b",
+          "bytes": 99186
+        }
+      ],
+      "all_image_tree_bytes": 3340993,
+      "packaged_webp_bytes": 116746
+    }
+  ],
+  "artwork_current_tree": {
+    "file_count": 77,
+    "all_file_path_bytes": 13499072,
+    "image_file_count": 20,
+    "image_path_bytes": 13234981,
+    "unique_image_blob_bytes": 13234981,
+    "image_files": [
+      {
+        "path": "artwork/001/master.png",
+        "type": "blob",
+        "oid": "22b833747a17078bffa33a755fa3f550e96edf62",
+        "bytes": 2212774
+      },
+      {
+        "path": "artwork/001/thumbnail.webp",
+        "type": "blob",
+        "oid": "e3293d7b90f09df57ab879d6d0d16aa81085d5d1",
+        "bytes": 55312
+      },
+      {
+        "path": "artwork/001/wallpaper.webp",
+        "type": "blob",
+        "oid": "ca4bf157cc1d274168b7d6a02fc0e2c7646f7e83",
+        "bytes": 318422
+      },
+      {
+        "path": "artwork/013/evidence/composition-studies-preview.webp",
+        "type": "blob",
+        "oid": "9ae6ba6ba7751bc676773ae0a47419d40cca1e55",
+        "bytes": 147866
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x16.png",
+        "type": "blob",
+        "oid": "c755a40c2c131af7160df5848b5dfee063f7d6b9",
+        "bytes": 763462
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x20.png",
+        "type": "blob",
+        "oid": "ac467ae0ad1edd9a2e083bd5a5babcfb1c162807",
+        "bytes": 837910
+      },
+      {
+        "path": "artwork/013/evidence/crop-9x22.png",
+        "type": "blob",
+        "oid": "e430f351a27dd0383d7ad82b175dec55cb38f689",
+        "bytes": 871594
+      },
+      {
+        "path": "artwork/013/evidence/owner-restoration-9x16-focal-comparison.png",
+        "type": "blob",
+        "oid": "75ba0dbf5d842f7c091f086dcbdf0cbcbfd28f76",
+        "bytes": 810448
+      },
+      {
+        "path": "artwork/013/evidence/rejected-recomposition-1-preview.webp",
+        "type": "blob",
+        "oid": "d0e4d3597cd1df36bada10dc0a4dc20093a9430f",
+        "bytes": 44460
+      },
+      {
+        "path": "artwork/013/evidence/rejected-recomposition-2-preview.webp",
+        "type": "blob",
+        "oid": "572e3d8e5819d73c6d9361a98140e54d8a5f50ed",
+        "bytes": 11140
+      },
+      {
+        "path": "artwork/013/master.png",
+        "type": "blob",
+        "oid": "6ef1948a1329536ea7a1816dbe35a178f361da7e",
+        "bytes": 2121606
+      },
+      {
+        "path": "artwork/013/thumbnail.webp",
+        "type": "blob",
+        "oid": "3a0f373916a0824d186e2a483064de12737ee148",
+        "bytes": 39826
+      },
+      {
+        "path": "artwork/013/wallpaper.webp",
+        "type": "blob",
+        "oid": "f1104ac1e65cbcea640d8662fc4c52f2b49b13fd",
+        "bytes": 253722
+      },
+      {
+        "path": "artwork/037/evidence/037-9x16-comparison.png",
+        "type": "blob",
+        "oid": "b5d1f30987445c114fa3ac5caf82fe82f21e4131",
+        "bytes": 492910
+      },
+      {
+        "path": "artwork/037/evidence/037-9x20-comparison.png",
+        "type": "blob",
+        "oid": "189ef567d5006c82b0c8f3a1f32ab5b4097e3abc",
+        "bytes": 324778
+      },
+      {
+        "path": "artwork/037/evidence/037-9x22-comparison.png",
+        "type": "blob",
+        "oid": "ab5c66318fcc85f7847cf414fc7839d910af99c3",
+        "bytes": 587758
+      },
+      {
+        "path": "artwork/037/master.png",
+        "type": "blob",
+        "oid": "827211e6b99993784d10d27c0aa0411f5365941a",
+        "bytes": 1417626
+      },
+      {
+        "path": "artwork/037/source-native.png",
+        "type": "blob",
+        "oid": "b3a562ce6dd3b58315f39cb4c60738b3a26ab5b2",
+        "bytes": 1806621
+      },
+      {
+        "path": "artwork/037/thumbnail.webp",
+        "type": "blob",
+        "oid": "a9e14c51072a33e482a7eafa3871c95577c262d1",
+        "bytes": 17560
+      },
+      {
+        "path": "artwork/037/wallpaper.webp",
+        "type": "blob",
+        "oid": "ba40a4b78e1e1d9a371b6ba0be2773a426fa636b",
+        "bytes": 99186
+      }
+    ]
+  },
+  "artwork_reachable_history": {
+    "unique_image_blob_count": 29,
+    "uncompressed_image_blob_bytes": 19625547,
+    "compressed_image_object_bytes": 18430116,
+    "historical_only_image_blob_count": 9,
+    "historical_only_uncompressed_bytes": 6390566,
+    "limitation": "Classification uses git rev-list object path hints; identical byte objects deduplicate across commits and paths."
+  },
+  "debug_aab": {
+    "path": "app/build/outputs/bundle/debug/app-debug.aab",
+    "sha256": "c63dd371a16a0b8de3381148adb378581314247608865fb515e00340af34f10f",
+    "bytes": 13318692,
+    "base_zip_compressed_bytes": 13274069,
+    "base_entry_uncompressed_bytes": 37227591,
+    "image_asset_bytes": 935688,
+    "image_asset_zip_bytes": 935993,
+    "non_image_base_zip_bytes": 12338076,
+    "all_non_image_aab_bytes_including_zip_overhead": 12382699,
+    "images": [
+      {
+        "name": "base/assets/thumbnails/001.webp",
+        "bytes": 55312,
+        "zip_compressed_bytes": 55332,
+        "sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+      },
+      {
+        "name": "base/assets/thumbnails/013.webp",
+        "bytes": 39826,
+        "zip_compressed_bytes": 39841,
+        "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+      },
+      {
+        "name": "base/assets/thumbnails/037.webp",
+        "bytes": 36100,
+        "zip_compressed_bytes": 36115,
+        "sha256": "36994ae3b7a81337bc1502ef55d88ece969708652008f4bbe672ce940aca8663"
+      },
+      {
+        "name": "base/assets/wallpapers/001.webp",
+        "bytes": 318422,
+        "zip_compressed_bytes": 318522,
+        "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+      },
+      {
+        "name": "base/assets/wallpapers/013.webp",
+        "bytes": 253722,
+        "zip_compressed_bytes": 253802,
+        "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+      },
+      {
+        "name": "base/assets/wallpapers/037.webp",
+        "bytes": 232306,
+        "zip_compressed_bytes": 232381,
+        "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+      }
+    ],
+    "limitations": "Local debug artifact only; not a complete release bundle, not bundletool/Play download size, not installed disk size. Image hashes reveal which art revision is present."
+  },
+  "mutations": "Read-only Git/tree/archive measurement; no Git packing, garbage collection, history rewrite, remote action or production source edit."
+}

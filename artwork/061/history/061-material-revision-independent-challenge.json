@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:26:27.757425+00:00",
+  "reviewer": "engineering_audit independent art challenge",
+  "scope": "Research-only comparison of the actual original candidate,prior061 candidate and exact owner-preferred013 master. Reviewer did not generate this composition. No production artwork,metadata or application source changed.",
+  "inputs": {
+    "candidate": {
+      "path": "generated_images/exec-9fde7866-ce7c-46e3-9905-29015937ec0a.png",
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "bytes": 2088531,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "previous_candidate": {
+      "path": "generated_images/exec-0c069e48-317f-47f0-8bb3-7062e735de8b.png",
+      "sha256": "cdff1f2012c8518b3a50a814b8dcc292e5d999aee98d4866d5def52e894470c2",
+      "bytes": 2114510,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    "owner_preferred_reference": {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  },
+  "prior_review": {
+    "path": "research/reviews/061-independent-art-challenge.json",
+    "sha256": "7b0219986ac905fd017d75aa83c1b90d1d3ff676de033b3fde2c0a9ede0c460e"
+  },
+  "verdict": "revise_before_publication",
+  "approved": false,
+  "judgment": "The revision makes real construction improvements,but it has not decisively shifted the dominant wheel-and-plinth reading from an architectural model to an unmistakable origami sculpture. I would not publish this exact candidate as the final061 under the current owner medium standard.",
+  "observations": [
+    {
+      "area": "Left wheel return",
+      "change": "Improved",
+      "evidence": "The illuminated left depth return now shows numerous thin overlapping/tucked edges and short planar returns instead of the prior broad stacked-block bands. This is the clearest new material evidence and is visible on the actual revised pixels.",
+      "implication": "The rim edge is more credible as formed cardstock;the prompt produced a substantive local improvement."
+    },
+    {
+      "area": "Wall construction",
+      "change": "Improved",
+      "evidence": "The prior projecting masonry-like courses have been simplified into broad recessed planes and narrow vertical returns. The lower elephant bays are less cluttered.",
+      "implication": "The support structure no longer competes through as much masonry detail,and more of it can read as folded sheet construction."
+    },
+    {
+      "area": "Focal wheel",
+      "change": "Insufficiently resolved",
+      "evidence": "The large frontal spokes retain broad solid-looking tapered beam bodies and beveled triangular ends. The concentric rim and stepped hub still present thick continuous masses. Their edge folds/joins are plausible,but the dominant visual impression remains a modeled monumental wheel;the newly folded depth return is a narrow peripheral portion of it.",
+      "implication": "Origami is still clearest in the small elephants and lotus details,while the main subject relies more heavily on surface texture and architectural facets. This is an artistic material-read judgment,not a claim that the depicted object cannot be built from paper."
+    },
+    {
+      "area": "Lower plinth",
+      "change": "Still weak",
+      "evidence": "The broad lower ledge has a deep dark continuous face with stone-like mottled grain and a narrow silver edge. It does not visibly declare a thin folded shell or an intentional paper return as clearly as the revised left wheel edge.",
+      "implication": "Its foreground prominence reinforces the heavy model/stone association even though the small elephant sculptures read as folded paper."
+    },
+    {
+      "area": "Cultural and compositional identity",
+      "change": "Preserved",
+      "evidence": "The alternating eight broad and eight narrow radial elements,the mounted wheel and elephant-relief register remain legible. The close low-angle wheel is coherent and more culturally specific than an isolated generic gear.",
+      "implication": "I am not rejecting this for absence of the supplied Konark identity. This comparison is not archaeological authentication or verification of every motif."
+    },
+    {
+      "area": "Nocturnal lighting",
+      "change": "Acceptable in this review",
+      "evidence": "A cold narrow highlight follows the upper-left return while warm umber frontal planes fall toward shadow at the right. Illumination has a consistent broad direction and no excessive neon/glow.",
+      "implication": "The lighting is not the main blocker. Further surface glow or grain would not resolve the construction-language issue."
+    },
+    {
+      "area": "Spatial and emotional distinction",
+      "change": "Largely unchanged",
+      "evidence": "The close wheel remains dominant against a restrained dark upper field and shallow architectural backing. The revision changes local material edges more than spatial composition or the moment being depicted.",
+      "implication": "Monumental stillness is a valid premise,but this version remains a carefully presented model more than a newly compelling paper-art scene to my eye. This is a curatorial judgment,not an objective defect count."
+    },
+    {
+      "area": "Comparison with preferred013",
+      "change": "Benchmark remains stronger",
+      "evidence": "In013,the folded leaf planes,root strips,roof and diagonal lighthouse panels advertise how paper creates the form at multiple scales. In061,the most unequivocal comparable construction is concentrated in smaller secondary elephants and floral folds.",
+      "implication": "The candidate need not imitate013\u2019s colors or composition,but its main wheel should carry an equally immediate material identity."
+    }
+  ],
+  "wallpaper_usability": {
+    "positive": "The upper quarter remains quiet and dark;the major subject is below it. Native841x1870 is almost9:20 and has not been upscaled for this review.",
+    "edge_risk": "The wheel\u2019s outer left silhouette sits only a small distance from the native edge. With an unprocessed centred9:22 cover crop,the retained width would be1870*9/22=765px,discarding38px from each side. The visible left extremity is close enough to that boundary that a narrow rim loss is a concrete risk requiring the actual derived crop. No such crop has been produced or approved here.",
+    "technical_limits": [
+      "No processed application WebP or thumbnail was supplied or inspected for this revision.",
+      "No9:16/9:22 crop,launcher clock overlay,physical-device sharpness or OLED test was performed.",
+      "Native width841 remains below1080;no high-resolution or upscaling quality claim is made."
+    ]
+  },
+  "revision_priorities": [
+    "Resolve the focal spoke/rim construction as visibly folded sheets or hollow paper channels,with meaningful folds and believable thin returns across the main subject;do not rely on another grain/lighting pass.",
+    "Give the foreground plinth a coherent paper-shell construction that is as legible as the successful thin left rim return.",
+    "Recompose enough native side margin for the full wheel to survive tall-device crops;confirm using actual application derivatives after the artistic construction is resolved.",
+    "Preserve the clearer wall planes,restrained motivated light,quiet upper field and recognizable eight-plus-eight wheel identity rather than discarding the genuine improvements."
+  ],
+  "review_limits": [
+    "No numeric score or predetermined approval was used.",
+    "This review records one independent aesthetic judgment;it does not replace the owner preference or constitute a unanimous art decision.",
+    "No artwork was approved,processed for application delivery,integrated or committed by this review."
+  ],
+  "frozen_source_verification": {
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "f9048c477ac81f16a5f2037b096cfb86b501a97287547cc4f297e5d2faf939eb",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+    "app/build.gradle.kts": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+    "tools/ci/device-test-plan.json": "0b9a5197502f25d038b3727d97a2382caf2ae5bebbddbe1a278e280797a58049"
+  }
+}

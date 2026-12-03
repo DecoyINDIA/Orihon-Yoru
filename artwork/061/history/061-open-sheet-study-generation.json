@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "generated_at_recorded_utc": "2026-12-03T15:29:54.683499+00:00",
+  "scene_id": "061",
+  "purpose": "One fresh same-scene construction study, exploration only.",
+  "generator": "built-in image_gen.imagegen",
+  "generation_mode": "new image, no reference images",
+  "referenced_image_paths_parameter_omitted": true,
+  "num_last_images_parameter_omitted": true,
+  "transparent_background": false,
+  "prompt": {
+    "path": "research/reviews/061-open-sheet-study-prompt.txt",
+    "bytes": 2924,
+    "sha256": "840cfdfea8d2e055dddb9d5ad2d94b4297695abc14e4ff77341f346787aad9d5",
+    "exact_tool_input_sha256": "ac3c959c276799be77013682e6e63a81c45ebdac8e42640ce814d38f0dfcac81",
+    "exact_input_note": "The tool received this UTF-8 prompt with the file’s single terminal newline omitted.",
+    "characters_without_terminal_newline": 2923
+  },
+  "image": {
+    "path": "generated_images/exec-905a4f83-6592-4d97-99cf-c05e4443306b.png",
+    "bytes": 2225211,
+    "sha256": "1ec8d4288f0801695db516508444dab03cc05a0ea7debaee31490c5b69f8ab63",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "mode": "RGB",
+    "image_decodes": true
+  },
+  "requested_aspect_ratio": "9:20",
+  "actual_aspect_ratio": 0.8002853067047075,
+  "matches_requested_portrait_format": false,
+  "creator_observations": {
+    "construction": "The actual output visibly uses open trough-like broad spokes, attachment tabs and a hollow folded hub; a distinct paper assembly was produced. This is observation, not independent approval.",
+    "format": "The actual canvas is much wider than requested. It cannot become a 9:20 full-wheel wallpaper through a simple side crop without losing the complete wheel.",
+    "review_status": "Awaiting root and engineering independent review. No final artistic approval is assigned by the creator."
+  },
+  "production_mutations": false,
+  "processed_or_integrated": false,
+  "next_scene_started": false,
+  "additional_generation_attempts": 0
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:14:52.454080+00:00",
+  "reviewer": "/root/engineering_audit",
+  "independence": "Reviewer did not develop this composition or its prompt. Review used the actual three supplied images and the scene identity; no creator score or expected conclusion was supplied or adopted.",
+  "scope": "Independent artistic challenge of the new061 master against the preferred013 master and rejected061 image. Research only; no art/source changes or image generation.",
+  "inputs": [
+    {
+      "role": "candidate",
+      "path": "/workspace/scratch/96fada439f82/generated_images/exec-0c069e48-317f-47f0-8bb3-7062e735de8b.png",
+      "sha256": "cdff1f2012c8518b3a50a814b8dcc292e5d999aee98d4866d5def52e894470c2",
+      "bytes": 2114510,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "role": "owner_preferred_013",
+      "path": "/workspace/scratch/96fada439f82/orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "role": "previously_rejected_061",
+      "path": "/workspace/scratch/96fada439f82/generated_images/exec-4b15eafc-2455-4e0c-b006-3401743e779c.png",
+      "sha256": "bbe9014c0ade54bf407c2171ca67d053c024c0ebe51366a4e164edc30b358151",
+      "bytes": 2450180,
+      "width": 928,
+      "height": 1695,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "verdict": "revise_before_publication",
+  "approved_for_collection_integration": false,
+  "standalone_publication_supported": false,
+  "judgment": "The candidate is a restrained and competent improvement over the rejected wheel, but its dominant rim/plinth still read primarily as a textured stone or sculpted-cardboard model. The paper construction is not yet as unmistakable or expressive as the preferred013. I would withhold publication rather than accept technical subject correctness as artistic completion.",
+  "scene_identity": {
+    "wheel_and_plinth": "A monumental wheel is visibly mounted against stepped dark architecture; elephant reliefs below and restrained leaf motifs preserve more specific cultural cues than a freestanding generic gear.",
+    "spokes": "Manual inspection resolves eight broad major spokes alternating with eight narrow minor spokes. The radial hierarchy is clear.",
+    "palette": "Umber/brown wheel against charcoal architecture and very dark blue negative space is consistent with the supplied direction.",
+    "light": "A cold upper-left rim highlight and left-facing facets establish a coherent main light direction. I found no decisive floating-contact or contradictory-shadow defect in this view.",
+    "cultural_limit": "This is an image-based identity review against the supplied scene brief, not verification of an archaeological reconstruction. No claim of exact temple ornament fidelity is made."
+  },
+  "what_improved_over_rejected_061": [
+    "The dense rosettes, bead-like rim pattern and large flower hub have been reduced. The structural spoke pattern is much easier to read.",
+    "The larger, oblique wheel and darker right side give the object more scale and depth. The lower ledge supplies a clear foreground plane.",
+    "Negative space is calmer and the lighting is more selective. The upper quarter is unobstructed rather than competing with decorative forms."
+  ],
+  "publication_objections": [
+    {
+      "id": "ART061-MATERIAL",
+      "finding": "The rim is constructed visually from thick, precisely beveled rectangular segments, and the base/architecture reads as solid masonry slabs. Surface grain and fine edge lines do not consistently change that material reading into folded sheets.",
+      "consequence": "At the scale of the whole wallpaper, the first reading remains a realistic architectural wheel with paper-like texture. That is too close to the problem in the rejected study.",
+      "comparison": "In013, tower folds, roof panels, thin leaf planes, angular roots and layered water expose different physical paper constructions throughout the scene."
+    },
+    {
+      "id": "ART061-HERO-CONSTRUCTION",
+      "finding": "The broad spoke faces have plausible folded ridges and pointed terminations, but their repeated extruded-beam profile dominates. Thin return edges, sheet thickness and a convincing method of assembling the circular rim are much less legible than the bevel geometry. The small elephant reliefs communicate folded material more clearly than the hero wheel.",
+      "consequence": "The subject is correct and tidy, but the central object does not yet reward prolonged viewing as an exceptional paper construction. Additional floral appliques would not resolve that structural issue."
+    },
+    {
+      "id": "ART061-SPATIAL-CHARACTER",
+      "finding": "The monumental close framing is stronger than the rejected example, yet the image remains largely one wheel in front of an anonymous dark block wall. The large empty sky and heavy lower ledge provide placement, but little distinctive spatial storytelling beyond a dramatically lit model.",
+      "consequence": "It has credible volume and could function as a wallpaper, but does not yet establish a reason to choose this particular image as a standalone work at the collection standard. Diversity does not require matching013’s landscape; it does require an equally deliberate material/spatial idea."
+    }
+  ],
+  "lighting_assessment": "The light direction is physically plausible and the restraint is welcome. The concentrated silver highlight on the thick outer rim currently reinforces a stone/metal bevel reading. This is a material-expression problem rather than proof that moonlight is impossible or every shadow is wrong.",
+  "wallpaper_usability": {
+    "native_dimensions": "841×1870, approximately the intended9:20 ratio; no upscale was made or claimed.",
+    "quiet_top": "The top quarter is quiet, with generous additional dark space above the wheel. Status/clock placement is promising in the supplied full frame.",
+    "focal_readability": "The wheel is bold and recognizable, but its near-full-width placement leaves little horizontal crop margin. The very dark right-hand reliefs and architectural detail are likely to lose definition at small scale.",
+    "required_processed_review": "A final WebP/thumbnail and actual9:16/9:22 crops were not supplied for this challenge. Full rim preservation, small-preview material legibility and processed compression need separate inspection before any asset approval."
+  },
+  "revision_direction": [
+    "Retain the disciplined eight-plus-eight spoke hierarchy, mounted plinth relationship, restrained ornament and quiet upper area.",
+    "Reconceive the rim and plinth as visibly folded/laminated paper constructions: expose thin layered edges and believable return folds or concertina joins, rather than relying on masonry bevels and a texture pass.",
+    "Give the broad spoke planes an intentional sheet construction whose creases explain their volume. Preserve asymmetric raking light that reveals those folds without a bright synthetic glow.",
+    "Use one clear architectural depth decision—receding folded plinth layers or a revealing side return—to make the space specific. Do not restore the rejected image’s ornamental density or add generic atmospheric decoration."
+  ],
+  "limitations": [
+    "This is a visual professional judgment, not a numerical score or automatic classifier verdict.",
+    "Only the supplied master images were reviewed; no processed candidate thumbnail, cover-crop panel, application screenshot or real-device preview was inspected.",
+    "No missing artwork was generated, no metadata/status was changed and no publication action was taken."
+  ]
+}

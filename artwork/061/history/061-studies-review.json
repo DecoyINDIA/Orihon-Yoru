@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:09:41.078558+00:00",
+  "reviewer": "catalogue_art independent visual review",
+  "scope": "Actual two-panel composition study for scene 061. This is concept selection, not artwork approval or a processed-asset review.",
+  "source": {
+    "path": "generated_images/exec-0744c263-3a1f-4f8b-becc-6789bdc43a03.png",
+    "sha256": "5851bfaa9e1b60c85d25522b182e2e936194d94cbfad558a9bab57bcea28c0f5",
+    "bytes": 2138298,
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "mode": "RGB"
+  },
+  "prompt": {
+    "path": "research/reviews/061-studies-prompt.txt",
+    "sha256": "c9c0808e0ce1f6308a837123ea4f55eec1cf44608882158bd3045d2caa4cb850",
+    "bytes": 4018
+  },
+  "owner_directive_acknowledged": {
+    "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
+    "path": "OWNER-DIRECTIVE-2026-12-03-BATCH-COMMITS.md",
+    "read": true,
+    "effect": "Keep intermediate review local and checkpoint related verified work together. Artistic quality and exact catalogue verification are unchanged."
+  },
+  "verdict": "Develop the left direction through a new full composition; reject both panels as final artwork. A framing-only crop cannot recover the missing rim.",
+  "left_panel": {
+    "direction": "Along the sleeping chariot",
+    "strengths": [
+      "The oblique wheel, projecting stepped hub, recessed gaps behind the spoke beams and receding plinth give the subject physical weight. This is a stronger spatial premise than the earlier frontal decorative wheel.",
+      "A cold highlight on the upper-left layered rim and less illuminated lower spokes creates a useful hierarchy. The heavy foreground ledge can make the viewer feel small beside the monument.",
+      "Broad triangular-section folded spokes and alternating fine creased ribs are credible structural paper forms. The eight-major/eight-minor rhythm is visually readable; ornament no longer dominates every junction."
+    ],
+    "defects_or_weaknesses": [
+      "The near/left circumference runs into and beyond the panel edge. The complete circular structure cannot be judged as retained in a final phone crop.",
+      "A bright architectural diagonal enters near the upper-left edge and crosses the upper quarter. It competes with a clock and pulls attention away from the wheel.",
+      "The wheel is too tightly displayed within this narrow panel. The intended sense of monumental stillness needs a little air and a quieter receding plane, not further magnification.",
+      "Outer rim segments and background wall blocks sometimes read as model stone slabs with paper texture. The focal spokes are convincingly folded, but the surrounding material needs clearer laminated cardstock edges and intentional folds.",
+      "The two elephants are strongly displayed along the base. Their cultural context is useful, but one should be subordinated by recession/shadow so the frieze does not become a separate row of figurines."
+    ]
+  },
+  "right_panel": {
+    "direction": "The shadow between spokes",
+    "strengths": [
+      "The near-frontal view makes the hierarchy of eight major spokes alternating with eight minor ribs particularly easy to follow.",
+      "The upper field is quieter and the wheel-to-plinth attachment is legible. The broad beams and modest hub are more restrained than the rejected ornament-heavy candidate."
+    ],
+    "defects_or_weaknesses": [
+      "The far/right rim is clipped by the outer image edge. Its slightly asymmetric placement provides no safe circumference margin.",
+      "The wheel remains a large evenly presented emblem. The spoke shadows and backing plane do not create the promised compelling shadow interval or a stronger emotional/spatial event.",
+      "The warm-brown wheel is fairly uniformly visible, so the rendering risks reading as a wooden cart-wheel model. Adding darker exposure alone would not resolve the flat display.",
+      "The right stepped architecture and horizontal frieze behave as surrounding inventory. The positive lighthouse and railway references integrate secondary elements into a directional scene more convincingly."
+    ],
+    "decision": "Do not develop this panel merely by correcting its rim margin. It is the weaker concept at present."
+  },
+  "structural_and_cultural_check": {
+    "observed": "Both panels visibly alternate eight substantial folded spoke beams with eight fine ribs around a compact hub, and place the wheel within a stepped temple plinth with a subordinate elephant frieze.",
+    "limit": "This is a visual study check, not a geometry proof or a final count approval. Recount the complete full-frame candidate and inspect all rim/spoke joins after regeneration and processing.",
+    "identity_tradeoff": "Keep the concentric rim, restrained lotus/bead relief and architectural integration. Excess simplification could turn Konark into a generic cart wheel; more decorative badges would repeat the rejected candidate’s weakness.",
+    "research_basis": "research/reviews/061-recalibration-brief.json and research/reviews/061-source-brief.md contain the primary-source identity evidence. No new historical claim is inferred from these generated pixels."
+  },
+  "recommended_full_frame_development": [
+    "Retain the left study’s oblique viewpoint, projecting hub, deep spoke cavities and receding base. Pull the composition back enough to show the entire wheel with generous lateral room; do not make a frontal wheel merely to fit the frame.",
+    "Compose a true 9:20 portrait from the outset. Keep approximately the upper quarter free of bright wall edges, and place the upper wheel arc comfortably below it. Target a complete circumference inside roughly the inner three-quarters to four-fifths of the width, then verify actual 9:16 and 9:22 crops.",
+    "Lower and darken the far wall return so it establishes recession without cutting a bright diagonal through the clock field. Preserve the foreground ledge as a low, partially shadowed plane rather than a second dominant object.",
+    "Keep one cool off-frame light direction. Let it graze a selected rim arc, one hub face and a few beam edges; retain readable warm-umber shadows. Avoid equal illumination of all sixteen radial elements or artificial glow.",
+    "Clarify material construction through folded hollow beams, thin creased subordinate ribs, a folded/laminated annulus and thick cardstock ledges. Remove the impression of beveled stone blocks coated in fibre texture.",
+    "Use only enough subdued lotus/bead relief and low elephant frieze to preserve Konark’s architectural identity. Let one elephant recede or fall partly into shadow. Add no moon disc, fog, flowers, lamp or decorative foreground narrative.",
+    "The intended reason to keep this artwork is the tension between an immense radial form and the still, weighty architecture holding it. Establish that relation with projection, scale and selective light; a safe crop alone is not an artistic solution."
+  ],
+  "format_and_processing": {
+    "full_study_dimensions": [
+      1122,
+      1402
+    ],
+    "panel_observation": "Each visible portrait is approximately 555 by 1396 pixels within the separator/border; this is narrower than 9:20. These approximate panel bounds are descriptive, not a production crop specification.",
+    "final_format_approved": false,
+    "safe_crop_solution": false,
+    "reason": "Both studies already omit part of the wheel circumference. Cropping cannot restore missing geometry, and stretching is prohibited. Root should generate a newly framed full interpretation."
+  },
+  "benchmark_comparison": {
+    "preferred_013": "Retain the clarity and disciplined quiet field of the owner-selected lighthouse without borrowing its beam or warm beacon formula.",
+    "railway": "Aim for the railway reference’s deliberate near/middle/far separation and readable material hierarchy; do not add its scenery or decorative inventory to this architectural study.",
+    "old_061": "The current left study improves on the rejected 061 by giving structural voids and projecting paper beams priority over repeated decorative rosettes, but the scene still needs an integrated full composition."
+  },
+  "limitations": [
+    "No final master, encoded WebP, thumbnail or device crop was supplied for this study review.",
+    "No actual-device/OLED, clock/icon overlay or resolution approval is inferred.",
+    "No owner approval, numerical quality score or final artwork approval is claimed."
+  ],
+  "production_mutations": false,
+  "image_generation_by_reviewer": false
+}

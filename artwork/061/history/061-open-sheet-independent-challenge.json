@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:33:26.460401+00:00",
+  "reviewer": "engineering_audit independent actual-pixel challenge",
+  "scope": "Fresh 061 construction study authored by a different agent. Read-only review of the actual original and comparison with the previously inspected material revision/preferred 013. No generation,application processing,artwork metadata or source mutation.",
+  "inputs": {
+    "open_sheet_study": {
+      "path": "generated_images/exec-905a4f83-6592-4d97-99cf-c05e4443306b.png",
+      "sha256": "1ec8d4288f0801695db516508444dab03cc05a0ea7debaee31490c5b69f8ab63",
+      "bytes": 2225211,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "actual_pixels_inspected": true
+    },
+    "preceding_material_revision": {
+      "path": "generated_images/exec-9fde7866-ce7c-46e3-9905-29015937ec0a.png",
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "bytes": 2088531,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected": true
+    },
+    "owner_preferred 013": {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "bytes": 2121606,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected": true
+    }
+  },
+  "verdict": "retain_as_construction_research_reject_this_image_for_publication",
+  "approved": false,
+  "material_judgment": "This study resolves much of the prior heavy-solid-material objection. The main wheel and plinth now visibly show sheet construction,not merely paper grain applied to a stone model.",
+  "artistic_judgment": "The clearer sheet construction has become a largely frontal mechanical assembly demonstration. The exact image is not yet a compelling final Konark paper artwork,and the culturally distinctive reading is weaker than the preceding mounted-wheel composition.",
+  "findings": [
+    {
+      "id": "OPEN-SHEET-CONSTRUCTION",
+      "status": "substantive_improvement",
+      "actual_observation": "The broad spokes are open U-shaped channels:thin turned flanges,visible interior beds and folded/tucked ends define their structure. The hub reads as a hollow folded octagonal return rather than stacked solid plates.",
+      "implication": "The focal subject itself now presents believable paper thickness and meaningful sheet folds. This directly addresses the prior critique and should not be dismissed as just a texture change."
+    },
+    {
+      "id": "PLINTH-RETURNS",
+      "status": "substantive_improvement",
+      "actual_observation": "The right wall and ledges expose folded thin lips and open rectangular returns. The bottom support has a visible sheet-shell construction at the right edge.",
+      "implication": "The main support no longer depends on the ambiguous massive stone-like front face of ab910. Retain this construction knowledge in a recomposed artwork."
+    },
+    {
+      "id": "EIGHT-PLUS-EIGHT",
+      "status": "visually_preserved",
+      "actual_observation": "Eight broad radial channels alternate with eight narrower radial members. The wheel remains attached to a stepped architectural support,and elephant/lotus cues remain visible.",
+      "implication": "The supplied numeric radial identity is readable in this image. This is not a claim of archaeological accuracy or validation of every real Konark motif."
+    },
+    {
+      "id": "MECHANICAL-READING",
+      "status": "publication_blocker_in_this_review",
+      "actual_observation": "The hollow socket-like central hub,nearly uniform raised round dots around the rim,spoke-end mounting tabs and exposed channels create a strong assembled-machinery visual language. The scene is nearly frontal and presents each structural element with similar clarity.",
+      "implication": "Without the title/context,the primary wheel reads closer to a carefully built mechanical wheel than a distinctive paper interpretation of the supplied Konark scene. The cultural cues are mainly peripheral ornaments and elephant strips. This is an aesthetic/cultural-read judgment,not a literal identification claim."
+    },
+    {
+      "id": "ARTISTIC-CHARACTER",
+      "status": "still_insufficient",
+      "actual_observation": "The wheel is centered prominently on a comparatively flat layered facade. Broad spoke interiors and the ring are similarly legible;the upper dark field is quiet but carries little spatial relation to the assembly.",
+      "implication": "It is useful construction research and careful craft imagery,but its presentation remains diagrammatic/catalogue-like. Greater fold credibility alone does not establish the standalone artistic distinction requested."
+    },
+    {
+      "id": "LIGHT-AND-MATERIAL",
+      "status": "mixed",
+      "actual_observation": "The cool upper-right rim/ledge highlights and fine fibrous edges reinforce paper. The umber front and dark channel recesses remain controlled without excessive glow.",
+      "implication": "Lighting is not a technical failure here. Its even explanatory quality contributes to the construction-study feel rather than a stronger nocturnal moment."
+    },
+    {
+      "id": "COMPARISON-WITH013",
+      "status": "benchmark_distinction",
+      "actual_observation": "The preferred 013 makes its folded material immediately readable while using vegetation,water,beam and receding planes to establish a recognizable place. This 061 study substantially improves material readability but does less to establish a specific place beyond its mounted architectural wheel.",
+      "implication": "Retain the cultural/scene relationship as well as the new paper grammar. Do not copy013\u2019s palette or plant composition."
+    }
+  ],
+  "format_and_delivery": {
+    "native_dimensions": [
+      1122,
+      1402
+    ],
+    "native_aspect_ratio": 0.8002853067047075,
+    "required_creative_aspect_ratio": 0.45,
+    "publication_ready": false,
+    "centre_crop_inference": "A 9:20 cover crop at full native height would retain only 630.9px of the 1122px width. The actual wheel spans substantially more than that,so such a crop would lose its sides. No production crop was generated or approved.",
+    "quiet_area": "The upper quarter is quiet in this supplied study. That alone does not make this aspect ratio suitable for the final wallpaper.",
+    "not_performed": [
+      "No application WebP,thumbnail or final 9:20 composition review.",
+      "No9:16/9:22 processed device crop or clock/icon overlay verification.",
+      "No upscaling,wallpaper integration,metadata approval or commit."
+    ]
+  },
+  "recommended_use": [
+    "Keep the open-sheet thickness,channel returns and exposed plinth shell as concrete construction research.",
+    "Reinterpret the wheel\u2019s focal construction so folds still read immediately without the dominant industrial fastening/socket impression;recover a culturally specific and emotionally intentional presentation.",
+    "Recompose natively for 9:20 with enough margin and spatial depth;do not turn this landscape-width composition into a wallpaper merely by cropping its wheel or adding a large empty extension.",
+    "Preserve the clear 8+8 radial structure,restrained night light and quiet clock area while resolving the artistic reading."
+  ],
+  "limits": [
+    "No numeric score or predetermined approval.",
+    "This is one independent art judgment;the materially improved study is not counted as a finished wallpaper.",
+    "No authenticity claim about the real monument is made from a generated image."
+  ]
+}

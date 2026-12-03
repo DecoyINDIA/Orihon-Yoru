@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:37:40.715227+00:00",
+  "scene_id": "061",
+  "reviewer": "catalogue_art, reviewer with disclosed prior creative involvement",
+  "independence": "I authored the preceding fresh open-sheet construction study and its prompt. Root authored this portrait recomposition. My review is therefore a disclosed creator follow-up, not fully independent artistic approval. Root and engineering must assess the actual result independently.",
+  "scope": "Actual native portrait inspected; exact input bytes and decoded pixels hashed. Crop bounds below are calculated using current app geometry and approximate manually observed subject bounds. No image derivative, crop raster, thumbnail or WebP was produced.",
+  "verdict": "Viable for the next processed-asset review gate. The dominant sheet-assembly objections are visibly resolved enough to continue, with material/composition reservations recorded below. No final approval.",
+  "approved": false,
+  "production_integration_supported_without_further_review": false,
+  "further_generation_required_by_this_reviewer": false,
+  "inputs": [
+    {
+      "path": "generated_images/exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb"
+    },
+    {
+      "path": "generated_images/exec-905a4f83-6592-4d97-99cf-c05e4443306b.png",
+      "bytes": 2225211,
+      "sha256": "1ec8d4288f0801695db516508444dab03cc05a0ea7debaee31490c5b69f8ab63",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "7db27f9364eb8a95fbb8d99db3c88668156eb9cf7db5ba4a97651fb663d8f96f"
+    },
+    {
+      "path": "generated_images/exec-9fde7866-ce7c-46e3-9905-29015937ec0a.png",
+      "bytes": 2088531,
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "f958cb4a1cf48d91f6f1145142b444435c993d23ecff294da9dfcdc4679379d6"
+    },
+    {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "c877e2a0d91ef190257376d62ad5fa8e7b3c1e5284e9a1bcbadde847edf9f398"
+    }
+  ],
+  "root_prompt_record": {
+    "path": "research/reviews/061-open-sheet-portrait-prompt.txt",
+    "bytes": 4288,
+    "sha256": "2ea500b5b4d09ac6a66242c8f29ac686324a43e83cf378851f1e894bfb7ca565"
+  },
+  "substantive_resolution": [
+    {
+      "issue": "Major spokes read as solid wedge extrusions",
+      "actual_resolution": "The broad arms are now visibly open troughs: thin standing side lips bound darker interior floors, and the rims of the channels remain distinct from the surrounding backing. Near-left and lower arms expose their sheet thickness and folded ends. This is a change in construction, not merely surface grain."
+    },
+    {
+      "issue": "Concentric rim has solid masonry bands and unexplained radial cuts",
+      "actual_resolution": "The ring now has thin continuous edge layers and visible folded attachments at broad-spoke seats. The previous conspicuous cuts through the near-left/right bands are absent. Its dominant material reading is layered paper rather than a beveled block tyre."
+    },
+    {
+      "issue": "Open material-study hub weakens the wheel identity",
+      "actual_resolution": "The centre is again a compact closed folded boss with a restrained lotus, and the spoke-to-centre structure remains readable around it."
+    },
+    {
+      "issue": "Material-study elephant band occupies a generic wall behind the wheel",
+      "actual_resolution": "The elephant frieze is now below the complete wheel within the temple plinth. Folded ledges and a visible right-side return connect it to the supporting architecture."
+    },
+    {
+      "issue": "Nearest plinth ledge reads solely as a solid stone slab",
+      "actual_resolution": "The lower-right foreground now exposes a hollow folded side section and thin sheet edge. This visibly explains construction, although the lit top face still carries a strong mottled texture."
+    }
+  ],
+  "remaining_reservations": [
+    {
+      "observation": "Four elephants are presented in a fairly regular, similarly legible row, with repeated motifs between them.",
+      "judgment": "This is less selective and quiet than the intended subordinate frieze. It is a compositional reservation, not a new cultural-accuracy claim or an automatic rejection; the wheel still dominates. Do not amplify this inventory further."
+    },
+    {
+      "observation": "The foreground step is bright and heavily fibrous/mottled compared with the smoother channel interiors.",
+      "judgment": "Its open side prevents the previous unqualified stone-slab reading, but the top face remains the least restrained material treatment. Check that processing does not exaggerate its texture or create bright edge halos."
+    },
+    {
+      "observation": "The image remains a largely radial, near-frontal monumental study despite the right architectural return.",
+      "judgment": "It now has a sufficient material idea: dark interiors and thin paper boundaries create the central rhythm. Its distinct contribution is sculptural stillness, not the lighthouse’s beam narrative. Independent reviewers may still challenge whether that is strong enough."
+    },
+    {
+      "observation": "The native wheel margins are useful but remain modest for very tall devices.",
+      "judgment": "The proposed focal point balances them at 9:22, but arbitrary OEM zoom is not established safe."
+    }
+  ],
+  "cultural_and_structural_continuity": {
+    "major_spokes_observed": 8,
+    "minor_spokes_observed": 8,
+    "count_method": "Trace the eight broad open channels around the native boss and separately identify one fine folded rib in each intervening sector. Channel side edges are not counted as extra radial members.",
+    "joins": "Broad arms have visible folded seats at the rim and converge coherently into the boss region. No floating radial arm or extra spoke is observed. The exact physical buildability of every overlap is not claimed.",
+    "identity": "Complete mounted concentric wheel, eight-plus-eight hierarchy, closed lotus boss, restrained bead/leaf relief and the below-wheel elephant band preserve the supplied Konark architectural identity.",
+    "interpretation_limit": "This is an origami/paper interpretation, not an archaeological reconstruction or a claim that every decorative detail matches the historical wheel."
+  },
+  "lighting_and_quiet_area": {
+    "observation": "Cool light catches selected exposed top/left architecture and paper rims; channel interiors and lower planes remain darker. The light is visibly selective, though the front step is relatively bright.",
+    "native_clock_area": "The first bright architectural diagonal enters around source y≈568, beyond the native upper-quarter boundary at y=467.5. The entire upper quarter remains quiet.",
+    "no_new_light_failure": "No decisive contradictory shadow, glowing centre or metallic focal surface is observed in the native image."
+  },
+  "proposed_framing": {
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "native_aspect_ratio": 0.4497326203208556,
+    "target": "Approximately 9:20; do not stretch the source.",
+    "focal_point": [
+      0.48,
+      0.48
+    ],
+    "subject_bounds_method": "Approximate manual bounds on the displayed native image, not automated segmentation or a pixel-exact outline.",
+    "approximate_wheel_bounds": [
+      45,
+      706,
+      763,
+      1460
+    ],
+    "geometry_reference": {
+      "path": "orihon-yoru/core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+      "bytes": 1691,
+      "sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0"
+    },
+    "calculated_viewports": [
+      {
+        "aspect": "9:16",
+        "target_dimensions": [
+          540,
+          960
+        ],
+        "geometry": {
+          "focal_point": [
+            0.48,
+            0.48
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -96.34244946492265,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            150.04444444444437,
+            841.0,
+            1645.1555555555556
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 150.04444444444437,
+            "right": 0.0,
+            "bottom": 224.84444444444443
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect": "9:20",
+        "target_dimensions": [
+          540,
+          1200
+        ],
+        "geometry": {
+          "focal_point": [
+            0.48,
+            0.48
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            841.0,
+            1868.888888888889
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 1.1111111111110858
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect": "9:22",
+        "target_dimensions": [
+          540,
+          1320
+        ],
+        "geometry": {
+          "focal_point": [
+            0.48,
+            0.48
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -14.950588235294163,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            21.180000000000064,
+            -0.0,
+            786.1800000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 21.180000000000064,
+            "top": 0.0,
+            "right": 54.819999999999936,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "9x16_tradeoff": "Visible source y≈150.04..1645.16 retains the full wheel and below-wheel frieze. The earliest bright wall edge appears near 28% of the viewport, keeping the upper quarter quiet. Much of the large foreground step is cropped; this is the intended tradeoff for retaining clock space and the cultural subject.",
+    "9x20_tradeoff": "Essentially the native composition; the uniform cover calculation removes approximately 1.1 native rows at the bottom.",
+    "9x22_tradeoff": "Visible source x≈21.18..786.18 leaves about 24 native pixels around each wheel side, approximately 3% of viewport width using the approximate subject outline.",
+    "approval_limit": "These are proposed geometry bounds only. Actual crops from the exact encoded WebP, thumbnail inspection and independent artistic review remain required. No crop raster or processed-asset approval is claimed."
+  },
+  "next_gate": [
+    "Root and engineering independent review of the actual portrait.",
+    "If retained, derive final assets and inspect actual processed shadows, thin lips, rim continuity and texture at native/thumbnail size.",
+    "Render and inspect actual 9:16/20/22 crops at the proposed focal point before approving metadata."
+  ],
+  "limitations": [
+    "Native width remains 841 pixels, below full-HD portrait width; no physical-device sharpness or OLED-black-crush approval.",
+    "This reviewer is not independent of the preceding construction concept.",
+    "No numerical score or owner approval is assigned."
+  ],
+  "image_processing_performed": false,
+  "production_mutations": false,
+  "generation_by_reviewer_for_this_portrait": false
+}

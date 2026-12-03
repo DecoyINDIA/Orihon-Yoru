@@ -14,7 +14,8 @@
   },
   "approved_artworks": [
     "013",
-    "037"
+    "037",
+    "061"
   ],
   "rejected_artworks": [
     {
@@ -59,6 +60,24 @@
       "sha256": "8ca615a083d75f623f6462a5a117cbce5991e601a401bdd1614c04dbc785d793",
       "reason": "Historical integration reopened after owner criticism; five similarly displayed boats lacked spatial and emotional distinction. Replaced by independently reviewed departure composition.",
       "historical_records": "artwork/037/alternates/provisional-13dd4cf/README.json"
+    },
+    {
+      "scene_id": "061",
+      "sha256": "bbe9014c0ade54bf407c2171ca67d053c024c0ebe51366a4e164edc30b358151",
+      "reason": "Owner criticized061; native framing/clock area and staged ornament required a full revision.",
+      "historical_records": "artwork/061/history/index.json"
+    },
+    {
+      "scene_id": "061",
+      "sha256": "cdff1f2012c8518b3a50a814b8dcc292e5d999aee98d4866d5def52e894470c2",
+      "reason": "Creator-side review allowed further processing; independent challenge found solid rim/plinth and extruded-spoke geometry. Root upheld rejection.",
+      "historical_records": "artwork/061/history/index.json"
+    },
+    {
+      "scene_id": "061",
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "reason": "Rim/wall improvements were real,but dominant spoke mass and lower plinth remained insufficiently sheet-built.",
+      "historical_records": "artwork/061/history/index.json"
     }
   ],
   "tasks": [
@@ -607,7 +626,44 @@
       "product_change": "Make only the constrained Apply dialog body scrollable; preserve title, actions, target semantics and text scaling.",
       "test_change": "Existence queries tolerate absent roots; apply completion requires a positive navigation anchor and absent dialog in the same snapshot. Capture destination controls after their reachability and selection checks.",
       "scope": "Original six case identities and OS ID/history/journal assertions preserved. Exact publication source excludes incomplete privacy changes.",
-      "limitation": "Local combined build is compilation/lint evidence and contains other pending cache/live/privacy code; actual fixed-device verdict requires the next exact CI run."
+      "limitation": "Local combined build is compilation/lint evidence and contains other pending cache/live/privacy code; actual fixed-device verdict requires the next exact CI run.",
+      "commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+      "remote_verification": "Fetched main; all79 selected files matched exact published bytes, including isolated dialog source;12 original PNGs decoded successfully."
+    },
+    {
+      "id": "T034",
+      "title": "Recompose and independently approve Konark Chariot Wheel",
+      "status": "artistic_and_technical_verification_complete_pending_remote_commit",
+      "evidence": [
+        "artwork/061/review.json",
+        "artwork/061/review-independent.json",
+        "artwork/061/processing.json",
+        "artwork/061/history/index.json"
+      ],
+      "independent_pixel_reviewers": 1,
+      "collaborating_artist_pixel_review": true,
+      "integrator_pixel_review": true,
+      "assets": 3,
+      "application_assets": 2,
+      "approved_catalogue_count": 3,
+      "limitations": [
+        "Native841x1870; no native full-HD or4K claim",
+        "Physical OLED,high-density sharpness and additional OEM crops remain unverified",
+        "Whole-collection calibration remains open;001 is provisional"
+      ]
+    },
+    {
+      "id": "T035",
+      "title": "Measure and bound offline artwork storage before collection scaling",
+      "status": "verified_decision_prepared_for_related_artwork_checkpoint",
+      "evidence": [
+        "docs/ASSET_STORAGE.md",
+        "docs/evidence/asset-storage-review.json",
+        "docs/evidence/asset-storage-measurements.json"
+      ],
+      "measured_commit": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
+      "decision": "Retain regular Git master provenance and offline WebP delivery; avoid routine duplicate native originals/full-size reproducible crop panels; remeasure after calibration/every25approvals/resolution changes. No service,cost or LFS introduced.",
+      "limitation": "Small dark sub-full-HD sample is not a reliable final-install or clone-size forecast; measure final device-specific bundle before release."
     }
   ],
   "blockers": [
@@ -618,12 +674,12 @@
     },
     {
       "id": "B003",
-      "description": "Approved native artwork is below1080-pixel width (013841\u00d71870;037810\u00d71800 crop). Representative display sharpness, OLED and OEM crop checks remain unverified.",
+      "description": "Approved native artwork remains below1080-pixel width (013/061841x1870;037810x1800 crop). Representative display sharpness,OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
     }
   ],
   "release_ready": false,
-  "next_action": "Publish the verified six-case dialog/recreation correction with exact814 failure evidence, then inspect its actual device result; independently review061 material revision. Runtime cache/live seventh-case and offline-policy chunks remain queued.",
+  "next_action": "Publish061 individual artwork and related measured storage decision; verify all remote assets. Preserve successful fd36455 six-case evidence,then publish frozen runtime cache/live/seventh-case chunk and finish offline policy.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -684,10 +740,10 @@
     "001"
   ],
   "calibration": {
-    "state": "Owner-selected original013 and independently approved037 departure composition;061 remains under artistic revision and001 remains provisional",
+    "state": "Owner-preferred013 and independently approved037/061;001 remains provisional",
     "new_scene_production": "Broader scaling waits for061 recalibration and001 comparative audit",
-    "scene061": "unapproved candidate; no framing-only approval permitted",
-    "next_artwork": "Recompose061 from its cultural identity and a stronger artistic premise;037 original/master/WebP/thumbnail are remotely verified",
+    "scene061": "Exact master/WebP/thumbnail independently approved; individual remote verification pending",
+    "next_artwork": "After061 remote bytes are verified, conduct001 comparative audit; no automatic approval or regeneration",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
@@ -752,6 +808,20 @@
       "sha256": "3a30d36258552ddbd6d3ee8efbf4c3561068c49adbbd1cdea629ff11500384fc",
       "disposition": "Left Just released study developed into the final portrait; right A small gathering not selected. Neither study counted as a completed wallpaper.",
       "review": "artwork/037/review-composition-studies.json"
+    },
+    {
+      "scene_id": "061",
+      "sha256": "5851bfaa9e1b60c85d25522b182e2e936194d94cbfad558a9bab57bcea28c0f5",
+      "disposition": "two_panel_study_not_approved",
+      "reason": "Left depth direction selected for development; both studies clipped the rim and remained studies.",
+      "review": "artwork/061/history/index.json"
+    },
+    {
+      "scene_id": "061",
+      "sha256": "1ec8d4288f0801695db516508444dab03cc05a0ea7debaee31490c5b69f8ab63",
+      "disposition": "construction_study_not_approved",
+      "reason": "Open channels solved material,but socket/rivet presentation weakened cultural identity and1122x1402 could not supply a full9:20 wheel.",
+      "review": "artwork/061/history/index.json"
     }
   ],
   "execution_policy": {
@@ -759,7 +829,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Exact814 six-case failure evidence plus responsive Apply dialog and recreation-safe completion-probe corrections",
+    "current_chunk": "Individually approved061 artwork,its complete review history and related measured asset-retention decision",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
   }
 }

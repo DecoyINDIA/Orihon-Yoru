@@ -1,0 +1,400 @@
+{
+  "scene_count": 4,
+  "compared_pair_count": 6,
+  "neighbors_per_scene_per_view": 3,
+  "scenes": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "status": "provisional",
+      "wallpaper": "artwork/001/wallpaper.webp",
+      "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+      "decoded_rgba_sha256": "f7af3d1831082f9bd44c0e164f9721cef35a4acc7906d6ed4921f559049b34cb",
+      "bytes": 318422,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "43f8378540fa7e05",
+      "lower_phash63": "366447d87a3e2e05",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.9922
+          },
+          {
+            "scene_id": "013",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 22.0417
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.9922
+          },
+          {
+            "scene_id": "013",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 22.0417
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "status": "approved",
+      "wallpaper": "artwork/013/wallpaper.webp",
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+      "decoded_rgba_sha256": "ab9f49d9cd2480b0dee32d8ebb843f460fe78e43d6ce47fd7fe8a9ce08d422e2",
+      "bytes": 253722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e4db3a4e65b0b24",
+      "lower_phash63": "4f537a4e5b1b2424",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 34,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 29.2344
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 36,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 22.6797
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 19.1745
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 34,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 29.2344
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 36,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 22.6797
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "status": "approved",
+      "wallpaper": "artwork/037/wallpaper.webp",
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "decoded_rgba_sha256": "f4ae06348a323e96510b4045d8a5548166c1ffcf6cffb56e284bb279e59dba77",
+      "bytes": 99186,
+      "dimensions": [
+        810,
+        1800
+      ],
+      "full_phash63": "1cb1e70c99e36619",
+      "lower_phash63": "61e60e99f3670c19",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "061",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.2266
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.9922
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 34,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 29.2344
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "001",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.9922
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.2266
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 34,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 29.2344
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "status": "approved",
+      "wallpaper": "artwork/061/wallpaper.webp",
+      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+      "decoded_rgba_sha256": "6c2af9c8af5ebd61bda9369422e1e43f3d97e2a2776f010c39aad177361cf220",
+      "bytes": 245606,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7de2019ad8746f11",
+      "lower_phash63": "049e5dfe65670b01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.2266
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 22.0417
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 36,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 22.6797
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.2266
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 22.0417
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 36,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 22.6797
+          }
+        ]
+      }
+    }
+  ],
+  "exact_encoded_groups": [],
+  "exact_decoded_pixel_groups": [],
+  "candidate_pairs": [
+    {
+      "a": "001",
+      "b": "037",
+      "full_hamming": 28,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 28.9922,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:1",
+        "001:lower_three_quarters:1",
+        "037:whole_frame:2",
+        "037:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "037",
+      "b": "061",
+      "full_hamming": 26,
+      "lower_hamming": 26,
+      "lower_rgb_grid_mae": 24.2266,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "037:whole_frame:1",
+        "037:lower_three_quarters:2",
+        "061:whole_frame:1",
+        "061:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "001",
+      "b": "013",
+      "full_hamming": 28,
+      "lower_hamming": 28,
+      "lower_rgb_grid_mae": 19.1745,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:2",
+        "001:lower_three_quarters:2",
+        "013:whole_frame:1",
+        "013:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "001",
+      "b": "061",
+      "full_hamming": 28,
+      "lower_hamming": 28,
+      "lower_rgb_grid_mae": 22.0417,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:3",
+        "001:lower_three_quarters:3",
+        "061:whole_frame:2",
+        "061:lower_three_quarters:2"
+      ]
+    },
+    {
+      "a": "013",
+      "b": "037",
+      "full_hamming": 34,
+      "lower_hamming": 34,
+      "lower_rgb_grid_mae": 29.2344,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "013:whole_frame:2",
+        "013:lower_three_quarters:2",
+        "037:whole_frame:3",
+        "037:lower_three_quarters:3"
+      ]
+    },
+    {
+      "a": "013",
+      "b": "061",
+      "full_hamming": 36,
+      "lower_hamming": 34,
+      "lower_rgb_grid_mae": 22.6797,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "013:whole_frame:3",
+        "013:lower_three_quarters:3",
+        "061:whole_frame:3",
+        "061:lower_three_quarters:3"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-03T15:43:42.540908+00:00",
+  "purpose": "Read-only collection similarity review; no artistic decision is made",
+  "approval_or_rejection": "none",
+  "include_provisional": true,
+  "approved_count": 3,
+  "provisional_count": 1,
+  "excluded_provisional_scene_ids": [],
+  "input_sha256": {
+    "catalogue/catalogue.json": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "artwork/001/metadata.json": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
+    "artwork/001/review.json": "dbc87aa7440d5178b60c060d425972d6c81d263b2a7280fdf4f37b06cc590bdd",
+    "artwork/001/wallpaper.webp": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+    "artwork/013/metadata.json": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+    "artwork/013/review.json": "dc169a486def425b20cd67d59e766178a07e59c14eda27fd02a1e77a8d3c901b",
+    "artwork/013/wallpaper.webp": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+    "artwork/037/metadata.json": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+    "artwork/037/review.json": "4afa926e2e810e9a35124f6be707adb0662d7f1e3cabc8e48fe91db48d611ec4",
+    "artwork/037/wallpaper.webp": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "artwork/061/metadata.json": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+    "artwork/061/review.json": "f1b4ee9380e771d9f5d448494f7e71d81a23e754d861ad034ecae0cf5aa8f0b7",
+    "artwork/061/wallpaper.webp": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+  },
+  "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+  "pillow_version": "13.0.0",
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "limitations": [
+    "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+    "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+    "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+    "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+    "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+    "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review."
+  ],
+  "contact_sheets": []
+}

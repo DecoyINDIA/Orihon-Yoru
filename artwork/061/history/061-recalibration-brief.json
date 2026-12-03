@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "created_at_utc": "2026-12-03T14:56:34.297067+00:00",
+  "author": "catalogue_art independent artistic reviewer",
+  "scope": "Research and conceptual recalibration only. No generation, production mutation or artwork approval.",
+  "authoritative_catalogue": {
+    "path": "docs/MASTER_ARTWORK_CATALOGUE.txt",
+    "sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6",
+    "physical_line": 224,
+    "scene": {
+      "id": "061",
+      "category_id": "11",
+      "category": "Kalinga Stone & Odisha Sanctuaries",
+      "title": "Konark Chariot Wheel",
+      "subject": "Monumental eight-spoked carved stone sundial wheel set into a stepped temple plinth",
+      "composition": "Tight low-angle architectural study in lower two-thirds using concentric scored cardstock medallions; calm moonlit sky above plinth in top quarter",
+      "palette_and_light": "Khondalite umber, soot charcoal; raking silver moonlight carving spoke shadows",
+      "setting": "Real — Konark Sun Temple, Odisha, India",
+      "setting_kind": "real",
+      "source_labels": [
+        "UNESCO"
+      ],
+      "source_line": 217,
+      "leap_day_only": false
+    },
+    "calibration_note": "Tests fine embossed-paper architectural relief under raking silver moonlight, ensuring sculptural grain reads cleanly at phone thumbnail scale."
+  },
+  "prior_source_brief": {
+    "path": "research/reviews/061-source-brief.md",
+    "sha256": "e92379166b9ec5f0e9057f13a7f49570a0ef66ed961105ad692f95ba278c7eb9",
+    "read_in_full": true
+  },
+  "rejected_actual_image": {
+    "path": "generated_images/exec-4b15eafc-2455-4e0c-b006-3401743e779c.png",
+    "sha256": "bbe9014c0ade54bf407c2171ca67d053c024c0ebe51366a4e164edc30b358151",
+    "dimensions": [
+      928,
+      1695
+    ],
+    "actual_pixels_reinspected": true,
+    "status": "Rejected/unapproved; owner identified061 among the disliked artworks.",
+    "specific_critique": [
+      "The 8+8 hierarchy and mounted plinth identity work, but the camera displays the wheel almost frontally with little spatial interval.",
+      "Repeated similarly weighted rosettes, equally legible radial faces and three prominently displayed elephants make the image an inventory of ornament.",
+      "The same dense wrinkled texture across wheel and architecture substitutes for useful material hierarchy.",
+      "The rim is close to the right boundary and the native 928×1695 format fails the portrait target; solving those alone would not address the artistic weakness."
+    ]
+  },
+  "hard_identity_constraints": [
+    "Eight dominant spokes plus eight clearly subordinate alternating spokes; never sixteen equally heavy spokes.",
+    "Main wheel mounted into/projecting from a stepped decorated temple base, with a protruding hub and thick concentric rim; no detached mandala, ship helm or gear.",
+    "Structural origami in rim, spoke beams, hub and main architectural masses; stone-like surface grain must not carry the identity.",
+    "Retain a restrained beaded/lotus rhythm and a low elephant-frieze relationship where visible. Exact motifs vary; do not invent inscriptions or detailed sacred figures.",
+    "Tight low architectural study, khondalite-umber/soot-charcoal family, raking silver moonlight and quiet upper quarter are the catalogue anchors.",
+    "No measured reconstruction, exact wheel-site selection, calibrated moonlit time reading or historical symbolism beyond the cited evidence is claimed."
+  ],
+  "interpretive_freedom": [
+    "Viewpoint, perspective depth, amount of visible plinth, selective light, paper construction technique, ornament simplification and negative-space rhythm.",
+    "Working concept names are internal premises; the catalogue title remains Konark Chariot Wheel.",
+    "A dim partial secondary wheel is optional context, not a second focal display. It must be mounted consistently and should be omitted if it compromises clarity."
+  ],
+  "concepts": [
+    {
+      "rank": 1,
+      "working_name": "Along the sleeping chariot",
+      "decision": "Recommended",
+      "premise": "A close nocturnal encounter with the wheel as part of a massive, receding architectural body: movement is held still in the monument. This is an artistic reading, not an attributed historical belief.",
+      "composition": "Low viewpoint just below the hub, modestly oblique along the plinth. Keep one complete main wheel in the lower two-thirds with breathing room at both sides; use a projecting near ledge as the foreground plane and let the mounted wall/stepped bands recede toward the opposite side. A very dim partial neighboring wheel or interrupted relief rhythm may indicate continuation only if the main 8+8 remains dominant. Keep upper quarter quiet sky; no foreground object crosses the primary rim.",
+      "light_and_material": "Off-frame silver moonlight grazes from one consistent high-side direction. Let an upper rim arc, several raised spoke edges and the hub’s near face catch it; retain dark but readable connections on the other spokes. Uncoated muted-umber and charcoal cardstock, folded spoke beams and a thick layered rim. Cool illumination must not turn the material into silver metal.",
+      "strength": "Depth comes from actual protrusion, occlusion and perspective, replacing the flat ornamental display with a specific viewing position and architectural weight.",
+      "risk": "Excessive obliqueness collapses the subordinate spokes; a bright secondary wheel competes. Keep foreshortening moderate and check both at thumbnail size."
+    },
+    {
+      "rank": 2,
+      "working_name": "The shadow between spokes",
+      "decision": "Meaningfully different backup",
+      "premise": "A restrained, almost graphic encounter between a wheel’s radial order and one directional shadow field.",
+      "composition": "Near-frontal but asymmetrically placed complete wheel, with a substantial dark plinth plane beside it and one near base edge below. The hub and raised spokes project short consistent shadows onto their actual backing; show the full mount and underside relief relationship. Use light and dark relief intervals to break the regular medallion pattern, without a detached wheel or impossible giant projected dial.",
+      "light_and_material": "Colder and sparer than the rejected image: selected uncoated folded faces catch silver light, broad brown faces stay dark. Keep ornament small; do not repeat large petal rosettes at every radial intersection.",
+      "strength": "Best spoke-count readability and a strong quiet print-like silhouette; could complement the more spatial railway benchmark.",
+      "risk": "It can lapse back into a flat decorative emblem. If the actual image lacks physical depth and deliberate asymmetry, reject it rather than accepting a lighting-only repair of the old composition."
+    },
+    {
+      "rank": 3,
+      "working_name": "Before the sun returns",
+      "decision": "Reserve; not the first generation direction",
+      "premise": "An empty forecourt and a smaller mounted wheel suggest the monument waiting for daylight.",
+      "composition": "A wider ground-level view across an unoccupied dark foreground plane toward the stepped base; the wheel is fully visible within larger architecture. This is intentionally more environmental than the other two concepts.",
+      "light_and_material": "Only the last pre-dawn blue interval is compatible: silver moonlight remains the directional key, with faint cool ambient lift. Do not substitute golden sunrise, orange horizon glow or a bright moon disk.",
+      "strength": "Strong silence, scale and absence; a genuinely different distribution of space.",
+      "risk": "It weakens the catalogue’s tight architectural study and may make 8+8/fold craft unreadable at phone size. Use only if an actual study proves that tradeoff worthwhile."
+    }
+  ],
+  "lighting_decision": {
+    "preferred": "Cold raking moonlight, off-frame, with muted umber retained in low-lit paper faces.",
+    "daybreak": "Full daybreak/sunrise is not the catalogue’s light. A last pre-dawn cool ambient lift is an optional interpretation only if moonlight still defines the relief and the image remains nocturnal.",
+    "avoid": [
+      "Warm lamp, ember or amber-window formula",
+      "Glowing hub, halo, metallic edging or a starburst of light",
+      "A visible moon or cloud ornament in the clock area",
+      "Spotlight flattening every spoke and petal equally",
+      "Inconsistent radial shadows that imply multiple lights"
+    ]
+  },
+  "material_direction": [
+    "Use folded box/pleated spokes with meaningful edge thickness and coherent hub/rim connections. Give subordinate spokes lower relief and less visual weight.",
+    "Use a layered folded circular rim with small restrained relief; avoid oversized floral rosettes on every spoke.",
+    "Paper fibers should differ subtly between thick architectural stock and thinner relief, without a uniform crumpled filter.",
+    "Simplify elephant relief into low folded silhouettes that stay beneath the wheel’s hierarchy; do not turn them into a row of equally spotlit toys."
+  ],
+  "benchmark_transfer": {
+    "owner_013": "Preserve the confidence of a complete focal form, quiet space and selective light; do not repeat its warm beam or upright beacon silhouette.",
+    "owner_railway": "Use genuine near/middle/far intervals and a clear viewing position; do not copy moon, blossoms, mist or mountain inventory.",
+    "quality_test": "The image needs a convincing spatial or graphic reason to exist beyond correct 16-part radial construction."
+  },
+  "future_rejection_gates": [
+    "Reject if the actual image is merely the old wheel with dimmer lighting or more blank sky.",
+    "Reject an ambiguous 8+8 hierarchy, disconnected radial folds, metallic hub, realistic stone miniature or decorative origami overlay.",
+    "Reject a rim cropped by the intended 9:22 placement, illegible hub/spoke relationships at thumbnail size, or bright architecture in the upper quarter.",
+    "Reject unmotivated fog, decorative offerings, flowers, inscriptions or glowing elements added to manufacture atmosphere.",
+    "Require actual native/master/WebP/thumbnail and 9:16/20/22 crop review before any final approval."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "publisher": "Centre for Cultural Resources and Training, Government of India",
+      "url": "https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_WCHS2.pdf#page=21",
+      "supports": "Eight major and eight minor spokes; beaded rings, lotus-petal ornament and elephant procession frieze below the wheels.",
+      "access": "Exact primary-source passage freshly retrieved with search; direct PDF opening failed. No PDF page-image inspection claimed.",
+      "corroborating_primary_url": "https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_CH2.pdf#page=54"
+    },
+    {
+      "id": "S2",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/246",
+      "supports": "Twenty-four wheels on north and south sides, about 3m diameter, integrated with decorated plinth; surviving pyramidal audience-hall mass versus lost principal-sanctuary tower.",
+      "access": "Primary page opened and relevant detailed statement read in this review."
+    },
+    {
+      "id": "S3",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/pages/WorldHeritageKonarak",
+      "supports": "Twelve pairs of wheels; sanctum and jagamohana on a common decorated platform; architectural relief and tier relationships.",
+      "access": "Primary page opened and read in this review."
+    },
+    {
+      "id": "S4",
+      "publisher": "Odisha Tourism",
+      "url": "https://odishatourism.gov.in/en/places/konark-sun-temple",
+      "supports": "Temple-chariot/wheel identity and sundial association only; no moonlit timekeeping claim.",
+      "access": "Primary page opened and relevant description read in this review."
+    }
+  ],
+  "benchmark_records": [
+    {
+      "path": "research/013-owner-restoration-review.json",
+      "sha256": "cec9b7fd5b613764cf44fea825cb5724cc67ce257ffc9d1cf2af5e33aca99021"
+    },
+    {
+      "path": "research/railway-reference-review.json",
+      "sha256": "2e51618b621e48a945161024be4ff2fc66c91f9776267a3598142953fd3fbfa6"
+    }
+  ],
+  "approved": false,
+  "production_mutations": false,
+  "image_generation_performed": false
+}

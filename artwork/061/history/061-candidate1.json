@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "scene_title": "Konark Chariot Wheel",
+  "reviewed_at": "2026-12-03",
+  "reviewer": "catalogue_art",
+  "independent_of_generation": true,
+  "candidate": "generated_images/exec-4b15eafc-2455-4e0c-b006-3401743e779c.png",
+  "sha256": "bbe9014c0ade54bf407c2171ca67d053c024c0ebe51366a4e164edc30b358151",
+  "width": 928,
+  "height": 1695,
+  "mode": "RGB",
+  "bytes": 2450180,
+  "full_image_actual_pixels_inspected": true,
+  "thumbnail_actual_pixels_inspected": "research/reviews/061-candidate1-thumbnail.png",
+  "verdict": "requires_portrait_recomposition; not approved",
+  "approved_for_collection_integration": false,
+  "spoke_count": {
+    "major": 8,
+    "minor": 8,
+    "observation": "Eight broad spokes carry folded medallions at the cardinal and diagonal positions. Eight slim radial elements occupy the intermediate gaps. The hierarchy remains recognizable in the actual 360-pixel thumbnail."
+  },
+  "origami_first_gates": [
+    {
+      "gate": "Focal subject immediately recognizable as origami",
+      "verdict": "pass at candidate level",
+      "evidence": "Angular folded spoke beams, folded lotus motifs, modular rim and faceted projecting hub establish the wheel itself as paper construction."
+    },
+    {
+      "gate": "Structurally meaningful folds",
+      "verdict": "pass at candidate level",
+      "evidence": "Creases define the raised spoke volumes, petals, rim segments and hub; the focal construction is not dependent on surface grain alone."
+    },
+    {
+      "gate": "Intentional paper artwork rather than advertisement or realistic render",
+      "verdict": "pass at candidate level",
+      "evidence": "Simplified folded elephant relief and wheel construction share a coherent craft language. Raking cool light exposes planes without artificial glow or metallic spectacle."
+    },
+    {
+      "gate": "Quiet clock area and dark wallpaper usability",
+      "verdict": "revise",
+      "evidence": "Native 928×1695 ratio is not 9:20; the rim nearly touches the right edge and bright stepped architecture enters the upper-left quarter around 20 percent of height. Recomposition needs full circumference side margins and an uninterrupted quiet upper quarter."
+    }
+  ],
+  "identity_findings": [
+    "Mounted wheel and horizontal decorated plinth preserve the architectural-chariot identity.",
+    "The eight-major/eight-minor hierarchy matches the CCRT primary source.",
+    "Beaded/concentric and lotus rhythms, with elephant relief beneath, preserve recognizable decorative relationships while simplifying them into folded paper.",
+    "The wheel is not represented as a detached gear or ship helm; no invented lettering is visible."
+  ],
+  "recomposition_constraints": [
+    "Retain all eight broad and eight thin spokes; do not let decorative petal layers obscure their radial connections.",
+    "Fit the complete wheel circumference with breathing room at both sides.",
+    "Move stepped architecture below the upper quarter rather than shrinking the focal wheel into an oversized blank-sky field.",
+    "Keep the projecting hub, layered rim and elephant/plinth relationship legible.",
+    "Review the final master, wallpaper WebP and actual thumbnail before approval."
+  ],
+  "sources": [
+    "https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_WCHS2.pdf#page=21",
+    "https://whc.unesco.org/en/list/246",
+    "https://asi.nic.in/pages/WorldHeritageKonarak",
+    "https://odishatourism.gov.in/en/places/konark-sun-temple"
+  ],
+  "source_access_note": "CCRT exact primary-source text retrieved through both search engines; direct PDF open unavailable. UNESCO, ASI and Odisha Tourism pages opened. See 061-source-brief.md for scope.",
+  "limitations": [
+    "No final artistic integration approval.",
+    "No Android crop, OLED or clock/widget device review for this artwork.",
+    "Paper motifs are an interpretation rather than a measured reconstruction of a specific surviving wheel."
+  ]
+}

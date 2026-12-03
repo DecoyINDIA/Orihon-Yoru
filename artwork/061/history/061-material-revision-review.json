@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:26:27.875597+00:00",
+  "reviewer": "catalogue_art independent material-revision review",
+  "scene_id": "061",
+  "scope": "Actual native image plus three unresampled native-pixel excerpts, compared with the previously inspected cdff candidate, the owner-preferred 013 actual master, the independent material challenge and the reviewer’s earlier divergent candidate judgment. No final derivative processing or production changes.",
+  "verdict": "Revise the dominant sheet assembly before processed-asset review. The rim/wall changes are real but only partially resolve the publication objections. A composition reset is not required.",
+  "approved": false,
+  "production_integration_supported": false,
+  "inputs": [
+    {
+      "path": "generated_images/exec-9fde7866-ce7c-46e3-9905-29015937ec0a.png",
+      "bytes": 2088531,
+      "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "generated_images/exec-0c069e48-317f-47f0-8bb3-7062e735de8b.png",
+      "bytes": 2114510,
+      "sha256": "cdff1f2012c8518b3a50a814b8dcc292e5d999aee98d4866d5def52e894470c2",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "orihon-yoru/artwork/013/master.png",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-independent-art-challenge.json",
+      "bytes": 7917,
+      "sha256": "7b0219986ac905fd017d75aa83c1b90d1d3ff676de033b3fde2c0a9ede0c460e"
+    },
+    {
+      "path": "research/reviews/061-recomposition-review.json",
+      "bytes": 10238,
+      "sha256": "41c0ce5bac9d59a97cceb5ec53fa286e429a85f12a579da3650f1f0bd4a8bc63"
+    }
+  ],
+  "objection_resolution": [
+    {
+      "objection": "ART061-MATERIAL — rim",
+      "status": "partially_resolved",
+      "actual_change": "The near outer rim now carries many thin overlapping/return-like sheet edges instead of the earlier thick beveled exterior blocks. Several front annular strips also expose thinner pale edges.",
+      "remaining_fault": "The ring still presents as several thick solid concentric bands. Dark radial breaks at approximately 9 and 3 o’clock look like gaps or cuts through the bands; they do not clearly reveal a folded lap or tab that explains the assembly. More edge lines alone are not the desired structural demonstration."
+    },
+    {
+      "objection": "ART061-HERO-CONSTRUCTION — major spokes and hub",
+      "status": "unresolved_at_required_bar",
+      "actual_change": "The principal folds and triangular end faces remain readable; the thin ribs remain separate. There are small seam/edge refinements around the stepped hub.",
+      "remaining_fault": "The eight broad members still dominate as thick, closed wedge extrusions, essentially the earlier construction. I do not see a clearly exposed hollow sheet section, purposeful return flap attachment or a convincing rim-seat overlap that changes that first reading. The folded lotus and elephant forms communicate sheet construction more readily than the main beams."
+    },
+    {
+      "objection": "ART061-MATERIAL — plinth",
+      "status": "partially_resolved",
+      "actual_change": "The background is less divided into beveled masonry blocks. The tall ribs and small tapered piers are flatter, simpler folded planes, and thin layered ledges are visible.",
+      "remaining_fault": "The broad nearest ledge retains a dense mottled slab surface and a thick solid front face. It continues to anchor the scene in a stone-model material reading even though smaller architectural details improved."
+    },
+    {
+      "objection": "ART061-SPATIAL-CHARACTER",
+      "status": "mostly_unchanged",
+      "actual_change": "The wheel, elephant band and ledge retain their prior oblique projection; no unnecessary scenic inventory has been added.",
+      "remaining_fault": "The wall is simpler but not a substantially more revealing side return. The image still depends on the wheel’s near projection and the low diagonal ledge for depth. This can work as a restrained sculptural scene if the hero construction becomes exceptional; it does not justify a fresh landscape or added narrative objects."
+    }
+  ],
+  "structural_and_lighting_check": {
+    "major_spokes_observed": 8,
+    "minor_spokes_observed": 8,
+    "count_method": "Follow the eight large folded wedge members around the actual native hub; one fine rib occupies each intervening sector. Double paper-edge lines are not counted as extra spokes.",
+    "connections": "No decisive floating spoke or extra radial member is visible. The unresolved issue is convincing sheet assembly, not a claim that the spoke count is wrong.",
+    "light": "The cold near upper-left arc and lit left/upper faces remain directionally coherent. No new contradictory-shadow defect is established. The bright narrow rim edge still risks a metal/slab reading because of the mass beneath it.",
+    "cultural_identity": "Mounted concentric wheel, eight-plus-eight hierarchy and subordinate elephant reliefs preserve the supplied Konark identity. No claim of exact archaeological ornament fidelity is made."
+  },
+  "framing": {
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "aspect": "Approximately 9:20; no source resampling was performed.",
+    "native_observation": "Complete circumference is visible. The near edge lies roughly in the low-30-pixel range and the far edge in the mid-750s: about 4% native left clearance and 10% right clearance. Upper arc begins around 36% of frame height; upper quarter remains quiet.",
+    "tall_crop_estimate": "Using the existing 9:22 cover geometry, focalX 0.47 would retain source x≈12.77..777.77, leaving only roughly 2–3% width clearance around the wheel. This is a mathematical/manual-bound estimate, not an inspected final crop.",
+    "required_after_revision": "Inspect actual 9:16/20/22 crops from the next final processed source. Do not assume extra launcher/OEM zoom is covered by the small margin.",
+    "crop_approval": false
+  },
+  "smallest_useful_revision": [
+    "Keep the current eight-plus-eight hierarchy, restrained cold light, full wheel and quiet sky. Avoid another decorative or scene-inventory pass.",
+    "Demonstrate how one or two prominent near-side major spokes are made from thin folded sheets: a visible return seam, a deliberately exposed hollow section or a rim/hub overlap that reads at full image scale. Do not add arbitrary cracks to simulate joinery.",
+    "Make the annulus attachment intelligible through continuous folded bands and a few deliberate laps/returns; resolve the ambiguous dark breaks. Preserve the complete circle and restrained cultural relief.",
+    "Replace the dominant near ledge’s slab impression with a clear folded/laminated cardstock section and a visible side return. Keep its recession and shadow, not its masonry texture."
+  ],
+  "relation_to_prior_review": "The reviewer previously accepted cdff for processing while treating stone-like cues as secondary. That judgment remains recorded. The independent challenge and direct comparison with preferred 013 justify a stricter requirement for observable sheet assembly in the dominant forms. This revision is assessed against those unresolved publication objections; no earlier acceptance is being represented as final approval.",
+  "detail_evidence": [
+    {
+      "path": "research/reviews/061-material-revision-details/rim-and-upper-joins.png",
+      "bytes": 353329,
+      "sha256": "60bfb780180437a6c259a2d349a8acf5bec72204f1ad54939b0b9383a773616b",
+      "dimensions": [
+        625,
+        350
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-material-revision-details/left-rim-and-hub-joins.png",
+      "bytes": 285772,
+      "sha256": "378dc3d1f9bf02ff8ced209fc69c2880e7164453ae08b9c4bba2631acb572d9d",
+      "dimensions": [
+        525,
+        345
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-material-revision-details/lower-join-and-plinth.png",
+      "bytes": 416799,
+      "sha256": "baaf9584e7de3256eb464d7ffed29aa6fad28b19ee0b8e1941c0b120e9be7b23",
+      "dimensions": [
+        620,
+        470
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/061-material-revision-details/details.json",
+      "bytes": 1338,
+      "sha256": "39161467da22a9ddce16845121fd1bde6873034b5394d182c45158bceb2ba3f2"
+    }
+  ],
+  "limitations": [
+    "These are visual judgments of actual pixels, not a physical origami buildability proof.",
+    "No final WebP, thumbnail or device crop was created or approved for this revision. Native excerpts preserve original pixels and are research evidence only.",
+    "Native width remains below full-HD; no physical-device resolution or OLED assessment is claimed.",
+    "No numerical quality score, owner approval or requirement to imitate the lighthouse composition is implied."
+  ],
+  "production_mutations": false,
+  "image_generation_by_reviewer": false
+}

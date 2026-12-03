@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:04:51.966390+00:00",
+  "reviewer": "catalogue_art independent bounded storage review",
+  "decision": "Retain regular-Git PNG provenance and packaged WebP+thumbnail offline delivery through calibration. Current files do not approach a hard Git or Play limit. Do not introduce LFS, backend, on-demand delivery or a service change now. Before scaling the collection, limit new reproducible QA-image duplication and reforecast with a broader calibrated sample.",
+  "measurement_snapshot": {
+    "repository": "DecoyINDIA/Orihon-Yoru",
+    "commit": "4351fa5dd14df58f1f0ddfd5d6bd1d09f1113937",
+    "full_local_history": true,
+    "tracked_tree": {
+      "bytes": 24443170,
+      "MB_decimal": 24.443,
+      "MiB_binary": 23.311
+    },
+    "unique_head_blob_bytes": {
+      "bytes": 24344894,
+      "MB_decimal": 24.345,
+      "MiB_binary": 23.217
+    },
+    "reachable_object_compressed_bytes": {
+      "bytes": 27931217,
+      "MB_decimal": 27.931,
+      "MiB_binary": 26.637
+    },
+    "local_git_logical_bytes": {
+      "bytes": 28026873,
+      "MB_decimal": 28.027,
+      "MiB_binary": 26.729
+    },
+    "local_git_allocated_bytes": {
+      "bytes": 30826496,
+      "MB_decimal": 30.826,
+      "MiB_binary": 29.398
+    },
+    "largest_tracked_file": {
+      "path": "artwork/001/master.png",
+      "type": "blob",
+      "oid": "22b833747a17078bffa33a755fa3f550e96edf62",
+      "bytes": 2212774
+    },
+    "canonical_scenes": [
+      {
+        "id": "001",
+        "status": "provisional",
+        "png_plus_processed_and_native_source_bytes": 2586508,
+        "packaged_webp_pair_bytes": 373734
+      },
+      {
+        "id": "013",
+        "status": "approved",
+        "png_plus_processed_and_native_source_bytes": 2415154,
+        "packaged_webp_pair_bytes": 293548
+      },
+      {
+        "id": "037",
+        "status": "approved",
+        "png_plus_processed_and_native_source_bytes": 3340993,
+        "packaged_webp_pair_bytes": 116746
+      }
+    ]
+  },
+  "implementation_observed": {
+    "regular_git": ".gitattributes declares binary PNG/WebP/JPG and contains no LFS filter.",
+    "packaging": "prepare_app_assets.py copies only verified wallpaper and thumbnail WebPs, with catalogue data and the offline policy; master/native/QA images are not part of the image packaging loop.",
+    "release_gate": "Release still requires all 366 identities currently approved. Debug explicitly opts into provisional studies.",
+    "observed_debug_archive": "The measured local AAB has six image entries, all WebPs and no masters. It still contains the previous 037 WebP, so it is a budget baseline, not a current/release artifact."
+  },
+  "measured_download_model": {
+    "debug_aab_sha256": "c63dd371a16a0b8de3381148adb378581314247608865fb515e00340af34f10f",
+    "debug_aab_bytes": 13318692,
+    "nonimage_aab_budget_bytes": 12382699,
+    "webp_zip_ratio": 1.0003259633553065,
+    "model": "366×processed-pair bytes plus the measured debug non-image AAB budget. Existing WebPs gained essentially no further ZIP reduction. These are archive-budget scenarios, not bundletool/Play-certified download sizes or installed-size estimates.",
+    "scenarios": [
+      {
+        "name": "Approved013+037 mean",
+        "per_scene_bytes": 205147,
+        "basis": "Measured two-image mean; very small and dark/native-resolution-specific sample.",
+        "all366_art_bytes": {
+          "bytes": 75083802,
+          "MB_decimal": 75.084,
+          "MiB_binary": 71.605
+        },
+        "with_measured_debug_nonimage_aab_budget": {
+          "bytes": 87466501,
+          "MB_decimal": 87.467,
+          "MiB_binary": 83.415
+        }
+      },
+      {
+        "name": "All current three-scene mean",
+        "per_scene_bytes": 261342.66666666666,
+        "basis": "Measured three-image mean; includes provisional001 solely as size evidence.",
+        "all366_art_bytes": {
+          "bytes": 95651416,
+          "MB_decimal": 95.651,
+          "MiB_binary": 91.22
+        },
+        "with_measured_debug_nonimage_aab_budget": {
+          "bytes": 108034115,
+          "MB_decimal": 108.034,
+          "MiB_binary": 103.029
+        }
+      },
+      {
+        "name": "Largest current processed pair repeated366 times",
+        "per_scene_bytes": 373734,
+        "basis": "Measured upper sample, not a future upper bound.",
+        "all366_art_bytes": {
+          "bytes": 136786644,
+          "MB_decimal": 136.787,
+          "MiB_binary": 130.45
+        },
+        "with_measured_debug_nonimage_aab_budget": {
+          "bytes": 149169343,
+          "MB_decimal": 149.169,
+          "MiB_binary": 142.259
+        }
+      },
+      {
+        "name": "Higher-detail stress:1MiB wallpaper +96KiB thumbnail",
+        "per_scene_bytes": 1146880,
+        "basis": "Explicit hypothetical byte budget, not a generated/quality-reviewed sample.",
+        "all366_art_bytes": {
+          "bytes": 419758080,
+          "MB_decimal": 419.758,
+          "MiB_binary": 400.312
+        },
+        "with_measured_debug_nonimage_aab_budget": {
+          "bytes": 432140779,
+          "MB_decimal": 432.141,
+          "MiB_binary": 412.122
+        }
+      },
+      {
+        "name": "Higher-resolution stress:2MiB wallpaper +128KiB thumbnail",
+        "per_scene_bytes": 2228224,
+        "basis": "Explicit hypothetical byte budget; exceeds current base-module planning envelope.",
+        "all366_art_bytes": {
+          "bytes": 815529984,
+          "MB_decimal": 815.53,
+          "MiB_binary": 777.75
+        },
+        "with_measured_debug_nonimage_aab_budget": {
+          "bytes": 827912683,
+          "MB_decimal": 827.913,
+          "MiB_binary": 789.559
+        }
+      }
+    ]
+  },
+  "repository_growth_model": {
+    "unit": "Unique image content assumptions in uncompressed Git blob bytes; not promised Git-server pack/clone size.",
+    "current_artwork_tree_image_bytes": 13234981,
+    "current_native_crop_duplication_bytes": 1806621,
+    "current_additional_QA_image_bytes": 4892326,
+    "historical_only_artwork_image_blob_bytes": 6390566,
+    "scenarios": [
+      {
+        "name": "One final PNG master plus both processed WebPs per scene",
+        "image_blob_bytes": {
+          "bytes": 797396148,
+          "MB_decimal": 797.396,
+          "MiB_binary": 760.456
+        },
+        "assumption": "Current three-scene mean; excludes source-native duplicates, QA images, replacements and code."
+      },
+      {
+        "name": "Current native+crop pattern:one of three scenes retains both",
+        "image_blob_bytes": {
+          "bytes": 1017803910,
+          "MB_decimal": 1017.804,
+          "MiB_binary": 970.653
+        },
+        "assumption": "Same one-third crop frequency and source sizes as this measured sample."
+      },
+      {
+        "name": "Every scene needs native+cropped PNG preservation",
+        "image_blob_bytes": {
+          "bytes": 1458619434,
+          "MB_decimal": 1458.619,
+          "MiB_binary": 1391.048
+        },
+        "assumption": "Adds the measured037 native source size to every scene; hypothetical crop frequency100%."
+      },
+      {
+        "name": "Observed current artwork QA images plus historical-only image rate",
+        "image_blob_bytes": {
+          "bytes": 2394316734,
+          "MB_decimal": 2394.317,
+          "MiB_binary": 2283.398
+        },
+        "assumption": "Extrapolates the current small calibration’s QA/revision rate. This is a cautionary scenario, not a prediction of final Git pack size."
+      },
+      {
+        "name": "Larger-master stress:10MiB final master each, without retained revisions",
+        "image_blob_bytes": {
+          "bytes": 3933439576,
+          "MB_decimal": 3933.44,
+          "MiB_binary": 3751.22
+        },
+        "assumption": "Hypothetical larger native masters; source/crop duplication and revisions would be additional."
+      }
+    ],
+    "deduplication": "Identical byte objects across paths/commits are deduplicated by Git. A regenerated or re-encoded PNG is different content; deleting or replacing it in a new commit does not remove the prior reachable object. Existing history must not be rewritten.",
+    "observed_QA_rate_at366": {
+      "bytes": 596863772,
+      "MB_decimal": 596.864,
+      "MiB_binary": 569.214
+    }
+  },
+  "actionable_controls": [
+    {
+      "action": "Continue the current proven offline package and individual-artwork commit boundary. Preserve native source when cropping changes the image, as for 037.",
+      "when": "Now; no storage migration required by present measurements."
+    },
+    {
+      "action": "For future reproducible crop comparisons, prefer committed source hashes, exact crop geometry, renderer/version and signed-off review record, with one compact overview when useful. Avoid routinely committing several near-full PNG comparison panels per scene. Preserve already committed evidence/history.",
+      "when": "Before large-scale production. The observed QA-image pattern alone extrapolates to about 597MB for 366 scenes."
+    },
+    {
+      "action": "Record rejected candidates by identity/hash and rejection findings; do not routinely add every unapproved full-resolution attempt to Git. Previously published versions remain in history.",
+      "when": "Each future review; do not count rejected attempts as completed artwork."
+    },
+    {
+      "action": "Recalculate artwork means/maxima and full-history footprint after the calibration set, every 25 further approved scenes, and whenever native dimensions, encoding or retention strategy changes.",
+      "when": "At the next completed calibration checkpoint; the current sample is only three images."
+    },
+    {
+      "action": "Review any individual image above 10MiB before committing. Treat 50MiB as a regular-Git warning boundary and 100MiB as the documented hard file boundary. No automatic quality reduction or unapproved LFS/service substitution.",
+      "when": "If reached; 10MiB is an internal review threshold, not a GitHub limit."
+    },
+    {
+      "action": "Open a storage/clone-time review when local compressed Git reaches 500MB or projected reachable history approaches 5GB. Keep the under 1GB ideal visible; current duplicate/history scenarios exceed that ideal without yet requiring a migration.",
+      "when": "If reached or materially forecast; 500MB is an internal checkpoint. Do not treat the separate 10GB guidance as a product budget."
+    },
+    {
+      "action": "Review download budget at a 150MB projected package; explicitly assess the user-facing mobile-data notice above 200MB. At 400MB projected/measured compressed base, decide a verified install-time asset-pack approach before further scaling if needed. Preserve offline availability and art quality.",
+      "when": "If reached; 150/400MB are internal planning thresholds, 500MB is the published base limit. No asset-pack change is made by this review."
+    },
+    {
+      "action": "Run bundletool against the completed release AAB and confirm device-specific download/install sizes in Play Console and on representative devices.",
+      "when": "Before release; no complete release bundle or installed-footprint claim is available today."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "G1",
+      "publisher": "GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+      "checked_this_review": true,
+      "facts": [
+        "Regular Git warns above 50MiB and blocks files above 100MiB.",
+        "Repository guidance: ideally below 1GB; below 5GB strongly recommended."
+      ]
+    },
+    {
+      "id": "G2",
+      "publisher": "GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+      "checked_this_review": true,
+      "facts": [
+        "Current repository guidance also lists 10GB on-disk .git as a recommended maximum, not a guaranteed supportability allowance.",
+        "Push limit 2GB; recommended single-object size 1MB and push rate 6 per minute. The file-limit page uses the more precise 100MiB wording."
+      ]
+    },
+    {
+      "id": "P1",
+      "publisher": "Google Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859372",
+      "checked_this_review": true,
+      "facts": [
+        "Limits use compressed download size calculated by Play Console, not raw .aab bytes or installed disk footprint. bundletool offers a close estimate.",
+        "Base module 500MB; individual asset pack 1.5GB; modules plus install-time packs 4GB.",
+        "Downloads above 200MB trigger a non-blocking mobile-data size notice. Legacy APK publishing has a 100MB limit.",
+        "No universal uncompressed installed-size ceiling is established by this page; installed use and free disk require device measurement."
+      ]
+    }
+  ],
+  "important_caveats": [
+    "Only two current artworks are approved; the third is included solely for a wider size sample. Dark low-resolution calibration images may substantially underpredict brighter, more intricate or higher-resolution final artwork.",
+    "Local Git is a complete checkout of the pinned commit, but loose-object bytes differ from GitHub’s server packs, clone transfer and future deltas.",
+    "The source repository was not opened, altered or measured for this task. The inherited-source size mentioned in DECISIONS.md was not used as a fresh measurement.",
+    "No code/dependency/feature overhead growth, installer temporary space, bitmap RAM or device/user-data growth is inferred from these compressed image sizes.",
+    "Current approved native images remain below full-HD portrait width; a later quality-driven resolution increase requires a new storage forecast."
+  ],
+  "evidence": {
+    "measurements": {
+      "path": "research/asset-storage-measurements.json",
+      "sha256": "9f57573eaa9098316d34eac20388b42bd1d35950cc5cb6b407bc2f323b6e6065"
+    },
+    "source_files": [
+      {
+        "path": "docs/DECISIONS.md",
+        "sha256": "a89780d1b144379c7f9b4433f89ef7ab8db3db1f7fe5ac0c29fe4aae3a6122ff"
+      },
+      {
+        "path": "docs/ARCHITECTURE.md",
+        "sha256": "17b6938c2d8258d11bdbd0484af5bed4fef0a72164ee33effa912d35f85d7da7"
+      },
+      {
+        "path": ".gitattributes",
+        "sha256": "8b26c73e8f59dd418bb917984594ab6db5a8d85697512a7f17d202d767c22696"
+      },
+      {
+        "path": "tools/production/prepare_app_assets.py",
+        "sha256": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905"
+      }
+    ],
+    "note": "Tree/history measurements are pinned to the stated commit. Source-file reads use the current working files; the packager includes the separate pending offline-policy change, which does not add master images."
+  },
+  "production_mutations": false,
+  "git_mutations": false,
+  "service_pricing_or_LFS_changes": false,
+  "new_builds_or_network_publication": false
+}
