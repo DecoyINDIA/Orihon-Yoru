@@ -42,12 +42,6 @@
     },
     {
       "scene_id": "013",
-      "attempt": 2,
-      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
-      "reason": "Historical approval reopened by owner; superseded after a stronger spatial and lighting recalibration."
-    },
-    {
-      "scene_id": "013",
       "attempt": 4,
       "sha256": "49210a518068cbad4a83aef0c81520867b4267b9140e910018df76bacd45b840",
       "reason": "Evenly displayed tower and repetitive canopy returned inside a deeper but over-explained landscape."
@@ -380,7 +374,8 @@
         "Whole-collection calibration remains open"
       ],
       "remote_verification": "All26 task blobs and all3 decoded production assets matched exact reviewed bytes",
-      "remote_receipt": "production/receipts/013-recalibrated.json"
+      "remote_receipt": "production/receipts/013-recalibrated.json",
+      "current_disposition": "Verified independently accepted alternate retained in history; owner57afa1f selects original013 instead"
     },
     {
       "id": "T023",
@@ -401,8 +396,8 @@
     {
       "id": "T024",
       "title": "Verify and preserve exact-build Android device execution and genuine screenshots",
-      "status": "verified_pending_remote_commit",
-      "commit": null,
+      "status": "verified",
+      "commit": "499dd237d8970e2706fb15ce6d3952b8a4ce2b2c",
       "evidence": [
         "docs/evidence/ci-086935d.json"
       ],
@@ -423,7 +418,29 @@
         "API36 instrumented debug emulator; no physical-device/OEM/Doze guarantee",
         "Timing and process memory are diagnostic observations, not release benchmarks",
         "1 approved and2 provisional artworks packaged; collection and signing remain incomplete"
-      ]
+      ],
+      "remote_verification": "Fetched main; all50 evidence and ledger blobs matched exact local bytes, including eight original PNGs"
+    },
+    {
+      "id": "T026",
+      "title": "Restore the exact owner-preferred origami lighthouse and correct feedback attribution",
+      "status": "verified_pending_remote_commit",
+      "commit": null,
+      "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+      "evidence": [
+        "artwork/013/review-owner-restoration.json",
+        "artwork/013/review.json",
+        "artwork/013/processing.json"
+      ],
+      "original_asset_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+      "regenerated_assets": 0,
+      "restored_assets": 3,
+      "focal_point": [
+        0.64,
+        0.48
+      ],
+      "alternate_retained_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+      "owner_numerical_score": null
     }
   ],
   "blockers": [
@@ -439,7 +456,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Finish037 recalibration; verify LOCK/BOTH wallpaper behavior and enlarged-type/landscape controls on the actual emulator. Commit the separately verified similarity-review tool.",
+  "next_action": "Commit and verify restored013, then resume037. Publish the frozen similarity, brand-status and six-test tasks individually; wait for six-test device results before the cache task.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -450,7 +467,7 @@
     "authoritative_source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6"
   },
   "owner_directives_acknowledged": {
-    "commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "commit": "a9a5f9788d70efd3cbb54a1e88d561dfb1d5f8e1",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
     "catalogue_commit": "6170608",
     "files": [
@@ -458,8 +475,8 @@
       "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
       "docs/MASTER_ARTWORK_CATALOGUE.txt"
     ],
-    "status": "Owner artistic-excellence directive read in full; all three prior approvals reopened. New-scene scaling paused pending stronger calibration.",
-    "previous_commit": "f54c3b2039456e3722318189a9ab44e9b88c075e"
+    "status": "All three latest owner updates read and adopted. Exact preferred lighthouse restored without regeneration. Actual railway reference retrieved and inspected by root and an independent reviewer. Recovery resumes the verified checkpoint without restarting completed work.",
+    "previous_commit": "4db6455850c5e170207b4232cd4b41a51139784d"
   },
   "artwork_requiring_revision": [
     {
@@ -472,14 +489,15 @@
     },
     {
       "scene_id": "013",
-      "status": "resolved by independently accepted recomposition",
+      "status": "Exact owner-preferred original restored; remote verification pending",
       "findings": [
         "Equal-strength foreground foliage frames an isolated, evenly lit tower; it reads as a neat specimen.",
         "The rigid translucent beam has little interaction with atmosphere or space, and the sky functions mainly as blank fill.",
         "Recompose around an asymmetric receding tidal passage, selective illumination and a clear emotional premise."
       ],
-      "resolution_evidence": "artwork/013/review.json",
-      "commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab"
+      "resolution_evidence": "artwork/013/review-owner-restoration.json",
+      "historical_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+      "owner_correction": "Historical criticism below is reviewer opinion, not the owner feedback. Owner explicitly prefers original013;037 and061 were criticized."
     },
     {
       "scene_id": "037",
@@ -496,10 +514,64 @@
     "037"
   ],
   "calibration": {
-    "state": "one recalibrated artwork accepted; comparative calibration continues",
-    "new_scene_production": "paused while reopened001 and037 are reworked",
+    "state": "Owner-selected original013 is the benchmark;037 and061 remain under artistic revision",
+    "new_scene_production": "paused until037/061 recalibration is convincing;001 audit remains provisional",
     "scene061": "unapproved candidate; no framing-only approval permitted",
-    "next_artwork": "Recompose037 after individual013 commit and actual remote-byte verification",
-    "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison."
+    "next_artwork": "Restore exact original013 and verify the remote bytes, then finish037 recomposition before061",
+    "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
+    "accepted_benchmark": {
+      "scene_id": "013",
+      "selection": "owner explicit preference",
+      "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+    }
+  },
+  "owner_feedback_correction": {
+    "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "criticized_scene_ids": [
+      "037",
+      "061"
+    ],
+    "preferred_scene_id": "013",
+    "preferred_original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "preferred_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+    "exact_match_verified_by": [
+      "root",
+      "catalogue_art"
+    ],
+    "lighthouse_numerical_score": null,
+    "restoration_status": "exact original assets restored and independently reverified; individual commit/remote receipt pending"
+  },
+  "corrected_historical_records": [
+    {
+      "record": {
+        "scene_id": "013",
+        "attempt": 2,
+        "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+        "reason": "Historical approval reopened by owner; superseded after a stronger spatial and lighting recalibration."
+      },
+      "correction": "This withdrawal relied on a misattributed owner rating. Owner clarified that this exact original is preferred; no numerical rating is assigned.",
+      "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a"
+    }
+  ],
+  "additional_owner_benchmark": {
+    "directive_commit": "4db6455850c5e170207b4232cd4b41a51139784d",
+    "title": "Moonlit Paper Railway Viaduct",
+    "reference_image_in_commit": false,
+    "actual_reference_pixels_inspected": true,
+    "usable_evidence": "Actual reference pixels inspected for layered space, foreground occlusion, paper construction, restrained light and narrative scale",
+    "limits": [
+      "Reference is not a production approval",
+      "Relatively realistic locomotive, busy upper clock area and9:16 format require reinterpretation for Yoru"
+    ],
+    "actual_reference_accessible": true,
+    "evidence": "docs/evidence/owner-railway-reference.json",
+    "master_sha256": "775cdc163f9242cdbe7d819b3417ce98292cf7e42c47eb9247ff0478801bc451"
+  },
+  "execution_recovery": {
+    "recorded_on": "2026-12-03",
+    "cause": "Exec runtime replaced while publication was in flight; running cell and stored orchestration values lost",
+    "remote_inspection": "Remote main contains owner commits through a9a5f97; the restoration had not been pushed",
+    "preserved_work": "All local artwork, engineering changes, reviews and task snapshots retained",
+    "correction": "Publication helper and per-step state now checkpoint to scratch files; always inspect external state before retrying"
   }
 }

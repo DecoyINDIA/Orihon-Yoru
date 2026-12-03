@@ -141,5 +141,16 @@
       "strength": "Scale, silence and materially expressive landforms.",
       "risk": "Small focal beacon loses meaningful origami detail and becomes a generic point of light."
     }
-  ]
+  ],
+  "historical_record_notice": "This audit records the earlier5365700 interpretation. Its owner-feedback attribution and013 replacement instruction are superseded by57afa1f; independent historical criticism is retained without being relabelled as owner feedback.",
+  "owner_feedback_correction": {
+    "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "criticized_scenes": [
+      "037",
+      "061"
+    ],
+    "owner_preferred_scene": "013",
+    "owner_preferred_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+    "current_selection": "Restore original013; do not regenerate it because of the prior misattribution"
+  }
 }

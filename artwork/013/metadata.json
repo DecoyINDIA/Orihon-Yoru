@@ -5,72 +5,49 @@
   "status": "approved",
   "date": "2026-12-03",
   "focal_point": [
-    0.5,
-    0.5
+    0.64,
+    0.48
   ],
   "generation": {
     "tool": "built-in image_gen",
-    "attempts": 6,
-    "full_resolution_candidates": 5,
-    "composition_study_calls": 1,
+    "attempts": 2,
     "native_resolution": true,
     "prompt_files": [
       "prompt.txt",
-      "origami-first-prompt.txt",
-      "composition-studies-prompt.txt",
-      "recomposition-1-prompt.txt",
-      "recomposition-2-prompt.txt",
-      "recomposition-3-prompt.txt"
+      "origami-first-prompt.txt"
     ]
   },
-  "remote_verification": "See production/receipts/013-recalibrated.json for the individual asset commit and exact remote-byte verification.",
+  "remote_verification": "pending new owner-restoration receipt; original exact bytes previously verified at source commit",
   "master": {
     "file": "master.png",
     "width": 841,
     "height": 1870,
     "mode": "RGB",
-    "bytes": 1620987,
-    "sha256": "3ed82d74fd9fcf2ad0901dcf0ccfbab37a42d4e66570feeae81e761d015a9145"
+    "bytes": 2121606,
+    "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
   },
   "wallpaper": {
     "file": "wallpaper.webp",
     "width": 841,
     "height": 1870,
     "mode": "RGB",
-    "bytes": 83900,
-    "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af"
+    "bytes": 253722,
+    "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
     "width": 360,
     "height": 800,
     "mode": "RGB",
-    "bytes": 15324,
-    "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7"
+    "bytes": 39826,
+    "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
   },
-  "artistic_reassessment": {
-    "owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-    "historical_approval_preserved": true,
-    "resolved_for_this_artwork": true,
-    "independent_reviewers": [
-      "catalogue_art",
-      "engineering_audit"
-    ],
-    "owner_approval_claimed": false,
-    "scope": "Recalibrated artistic and exact processed-asset integration approval; complete application release remains gated."
-  },
-  "creative_identity": {
-    "viewpoint": "elevated oblique coastal view",
-    "spatial_gesture": "one turning paper channel",
-    "focal_construction": "folded red/ivory cardstock tower with horizontal color bands",
-    "supporting_construction": "selective layered mangrove crowns and prop roots",
-    "light": "small pale Fresnel source and grazing cool edges",
-    "palette": [
-      "mangrove black",
-      "deep indigo",
-      "weathered crimson",
-      "ivory",
-      "restrained silver"
-    ]
+  "revision_selection": {
+    "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "reason": "Exact original origami lighthouse explicitly selected by owner; prior criticism was misattributed",
+    "regenerated": false,
+    "retained_alternate_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+    "focal_metadata": "Updated from(.64,.58) to(.64,.48) after actual9:16/9:20/9:22 comparison; source pixels remain byte-identical"
   }
 }

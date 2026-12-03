@@ -1,3 +1,5 @@
+> **Historical review — owner clarification:** Commit `57afa1f7345e0acebb148f1fde315fbca68e569a` corrects the earlier attribution: the owner criticized037 and061 and explicitly preferred the original origami013 lighthouse (master SHA-256 `774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004`). The013 replacement recommendation below is superseded. The original is restored without regeneration; the later independently accepted composition is retained as an alternate. The specific historical visual criticism remains a reviewer opinion, not owner feedback or a current instruction.
+
 # Artistic calibration reopened
 
 **Owner directive:** `536570043bb4883f177bfc90afb3709a41c2f876`. **Independent reviewer:** `/root/catalogue_art`. **Decision:** scenes 001, 013 and 037 remain provisional. Scene 061 cannot qualify through a framing correction alone. This review gives no numerical score and claims no owner approval.

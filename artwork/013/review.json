@@ -7,57 +7,44 @@
   "verdict": "approve",
   "candidate_verdict": "approve",
   "processed_verdict": "approve",
+  "approval_scope": "Owner-selected exact original plus independent reinspection of the historical master, processed assets and technical crops; no numerical score, physical-device/OLED or release approval",
   "approved_for_collection_integration": true,
-  "approval_scope": "Independent artistic acceptance of the recalibrated composition and the exact processed bytes inspected. This is not owner approval, a perfect-score claim, collection-wide calibration completion, remote verification, or device/release certification.",
-  "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-  "governing_art_direction": [
-    "docs/OWNER_DIRECTIVES.md",
-    "docs/ORIGAMI_FIRST_ART_DIRECTION.md"
-  ],
-  "supersedes": "The provisional review of master 774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004; preserve that record when integrating.",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "supersedes": "alternates/recalibrated-7d2e24c/review-at-commit.json",
   "reviewers": [
     {
-      "id": "catalogue_art",
+      "id": "release_review",
       "role": "independent artistic and processed-file reviewer",
       "independent_of_generation": true,
       "actual_pixels_inspected": true,
       "inspected_files": [
         "master.png",
         "wallpaper.webp",
-        "thumbnail.webp",
-        "evidence/crop-9x16.png",
-        "evidence/crop-9x20.png",
-        "evidence/crop-9x22.png"
+        "thumbnail.webp"
       ]
     },
     {
-      "id": "engineering_audit",
-      "role": "second independent visual and processed-image challenger",
+      "id": "catalogue_art",
+      "role": "independent exact-reference, processed-asset and crop reviewer",
       "independent_of_generation": true,
       "actual_pixels_inspected": true,
-      "record": "review-independent-visual-challenge.json",
       "inspected_files": [
         "master.png",
         "wallpaper.webp",
-        "thumbnail.webp",
-        "evidence/crop-9x16.png",
-        "evidence/crop-9x22.png"
+        "thumbnail.webp"
       ],
-      "comparison_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+      "record": "review-owner-restoration.json"
     },
     {
       "id": "root",
-      "role": "creative lead, integration and final visual review",
+      "role": "restoration integrator and actual-pixel/crop reviewer",
       "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
         "master.png",
         "wallpaper.webp",
-        "thumbnail.webp",
-        "evidence/crop-9x16.png",
-        "evidence/crop-9x22.png"
-      ],
-      "decision": "Accept the independently challenged composition and exact processed assets for the collection; retain stated native-resolution and device qualification limits."
+        "thumbnail.webp"
+      ]
     }
   ],
   "assets": {
@@ -65,183 +52,127 @@
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 1620987,
-      "sha256": "3ed82d74fd9fcf2ad0901dcf0ccfbab37a42d4e66570feeae81e761d015a9145"
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
     "wallpaper.webp": {
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 83900,
-      "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af"
+      "bytes": 253722,
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
     },
     "thumbnail.webp": {
       "width": 360,
       "height": 800,
       "mode": "RGB",
-      "bytes": 15324,
-      "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7"
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
     }
   },
   "origami_first_gates": [
     {
       "gate": "Origami is immediately recognizable in the focal subject",
       "verdict": "pass",
-      "evidence": "The actual master and 360-pixel WebP thumbnail show a folded polygonal tower, diagonal structural planes within horizontal red/ivory bands, a sharply folded roof and projected paper balcony. The architecture itself carries the paper construction."
+      "evidence": "The tower itself now reads as an assembled folded-paper sculpture: sharply faceted tapered walls, diagonal fold planes across the ivory bands, folded crimson panels, projecting paper ledges and a pleated polygonal roof. Those features remain legible in the actual 360-pixel thumbnail."
     },
     {
       "gate": "Folds are structurally meaningful rather than decorative",
       "verdict": "pass",
-      "evidence": "Face changes establish the tower volume and taper; balcony triangles support the lantern and roof folds converge at its apex. The nearest mangrove combines overlapping folded crowns with separate slender prop-root forms. Fine surface grain is secondary to those volume-making edges."
+      "evidence": "Fold planes establish the tower cross-section and taper; folded band edges and balcony supports carry the form. The lantern roof uses converging crease ribs. Paper thickness, dark fold valleys and angular foliage roots support the construction rather than relying on grain alone."
     },
     {
       "gate": "Intentional paper artwork rather than advertisement or realistic render",
       "verdict": "pass",
-      "evidence": "A continuous dark paper channel, folded banks, selectively revealed paper beacon and angular living forms share a restrained sculptural construction. There is no logo, product staging, metallic spectacle or photographic reflective water. Atmospheric light remains subordinate to the folded focal form."
+      "evidence": "The deliberately simplified architectural model, folded mangrove crowns and angular stilt roots share a restrained sculptural language. Pale translucent-paper light wedges remain subordinate to the fold construction; no lens-flare spectacle, metallic realism, branding or advertisement text appears."
     },
     {
       "gate": "Quiet clock area and dark wallpaper usability",
       "verdict": "pass",
-      "evidence": "The native upper quarter is quiet navy paper sky. With centre focal coordinates, the 9:16 spire remains below the quarter boundary; the full lantern and tower survive the 9:22 crop. The brightest area is the small lantern, below the clock area. No text, watermark or mockup is present."
+      "evidence": "The native upper quarter is an uninterrupted dark navy paper field; the tower finial and light beam begin below it. The bright ivory bands occupy a limited off-center region, leaving dark open water and sky around the subject. No unwanted text, watermark or phone mockup is visible."
     }
   ],
-  "artistic_recalibration": {
-    "verdict": "accept_this_recomposed_artwork",
-    "standalone_reason": "A small pale light selectively reveals a folded coastal beacon and the living mangrove edge while a single turning channel carries the eye through an otherwise withheld landscape. The image conveys a long, quiet watch; the darkness has a spatial and narrative role.",
-    "composition": "The beacon sits to the right of one broad channel turn. The near crown and prop roots carry the foreground; a quieter opposing bank and low distant horizon create different depths. The bank does not become a repeated catalogue of equally prominent trees.",
-    "light_and_shadow": "A continuous shadowed right tower face gives the red and ivory planes weight. The lantern establishes the first read, then partial channel edges and leaf planes lead outward. The old evenly displayed tower and rigid translucent triangle no longer govern the scene.",
-    "material_specificity": "Firm, faceted tower card, overlapping pointed crown planes, thin root strips and broad channel sheets differ in construction and edge behavior. The object remains legible as paper at thumbnail scale.",
-    "negative_space": "A subtle cool lift near the low horizon ties the upper field to the tidal setting. The lower dark planes continue the channel gesture; neither area needs decorative stars or extra objects to explain the composition.",
-    "catalogue_identity": "Horizontal red/ivory bands, a pale Fresnel-like lens, a flat coastal horizon and recognizable crown-to-prop-root mangroves retain the supplied False Point scene identity. The tower geometry and tree placement remain an artistic interpretation.",
-    "benchmark_relation": "The revised composition uses a whole-image gesture, selective revelation and material-led space, the useful principles identified in the actual original Orihon and primary physical-paper references. It does not copy their objects or claim equivalent physical construction.",
-    "remaining_criticism": "The exposed water retains a fine, repeated wrinkled texture. Its low contrast is subordinate to the channel shape here, but this surface treatment should not become a default for the collection. Fine root detail can also be lost at very low display brightness; physical-display qualification remains necessary.",
-    "score": null,
-    "owner_approval_claimed": false,
-    "collection_calibration_completed": false
-  },
   "revision_resolution": {
-    "finding_id": "ART013-EXCELLENCE-RECALIBRATION",
-    "resolved_for_this_artwork": true,
-    "evidence": "Three composition studies and two rejected full recompositions preceded this candidate. It retains the selected channel gesture, restores identifiable mangrove crown/root groups without repeating the earlier inventory of trees, shades a substantial tower face, preserves horizontal banding, and returns to the native portrait target."
+    "finding_id": "ART013-ORIGAMI-FIRST",
+    "resolved": true,
+    "evidence": "The rejected smooth cylindrical masonry-like tower has been replaced by visibly folded, faceted architecture. Its body, roof and balcony now provide the required focal-subject paper construction; folded scenery is no longer the sole origami cue."
   },
+  "artistic_findings": [
+    "A banded crimson-and-ivory beacon rises off-center above a flat coastal mangrove setting, preserving the False Point scene identity without adding mountains or an inland cliff.",
+    "The calm sky and sparse warm light are distinct from scene001 train motion and Himalayan terrain; the shared paper edges and muted palette maintain collection cohesion.",
+    "Large foreground folded leaves and angular roots frame the tower and make the tidal setting readable. The water uses layered paper planes and a restrained sequence of pale reflection shapes.",
+    "The cylindrical real lighthouse has been translated into a tapered polygonal paper construction. This is an intentional origami interpretation, not a claim that the actual masonry tower is polygonal."
+  ],
   "processed_inspection": {
-    "master_actual_pixels_inspected": true,
     "wallpaper_native_pixels_inspected": true,
     "thumbnail_actual_pixels_inspected": true,
     "visible_compression_defects_found": false,
-    "observations": "The exact wallpaper WebP preserves the roof, band planes, lantern frame, near prop roots and subtle channel edge. No conspicuous block artifacts, ringing or stepped sky bands were visible. The actual thumbnail retains the lantern-to-tower hierarchy, readable folded crown/root relationship and quiet upper area. The intentionally shadowed side of the tower remains a dark mass rather than artificially lifted detail.",
+    "observations": "The exact wallpaper WebP retains the band folds, roof ribs, mangrove creases and quiet dark sky without conspicuous ringing or stepped colour bands in this inspection. The actual thumbnail preserves the focal tower's folded construction and leaves a readable dark clock area.",
     "wallpaper_dimensions_unchanged": true,
     "wallpaper_format": "WebP",
     "thumbnail_format": "WebP",
-    "native_ratio": 0.4497326203208556,
-    "target_ratio": 0.45,
-    "relative_ratio_error_percent": 0.05941770647653764,
-    "ratio_interpretation": "Native dimensions differ from exact 9:20 by half a source pixel of width. No artwork stretching was performed; the 360 by 800 thumbnail uses uniform scaling and a subpixel centre trim.",
     "mean_absolute_rgb_error_8bit": [
-      0.7911825112706417,
-      0.6635352616887205,
-      0.948767382858451
+      1.1417105940852181,
+      0.9558311661060489,
+      1.2948291758601613
     ],
-    "psnr_db": 46.96297987154219,
-    "metric_interpretation": "Compression metrics only; they are neither artistic scores nor evidence that every physical display is defect-free."
+    "psnr_db": 43.83767095419948,
+    "metric_interpretation": "Calculated PNG-versus-WebP compression comparisons only; not artistic quality scores or evidence of imperceptibility on every display."
   },
-  "crop_review": {
-    "selected_focal_point": [
-      0.5,
-      0.5
-    ],
-    "historical_focal_point": [
-      0.64,
-      0.58
-    ],
-    "panels": [
-      {
-        "aspect": "9:16",
-        "file": "evidence/crop-9x16.png",
-        "sha256": "a85cbc968c2a1bbcd23a8d3b96b2bc1e26ec0710cb716d62cb1cd2e784ad4ce1"
-      },
-      {
-        "aspect": "9:20",
-        "file": "evidence/crop-9x20.png",
-        "sha256": "67e9e50a7968fa4ea333b36bee66212115ac2cb566f52c1b2bb34752cc799b2d"
-      },
-      {
-        "aspect": "9:22",
-        "file": "evidence/crop-9x22.png",
-        "sha256": "c34db2cf5720932c08825cc99dcd48e6d30eb05302d360bd98a645cc0aa6574b"
-      }
-    ],
-    "actual_pixels_inspected": true,
-    "findings": [
-      {
-        "aspect": "9:16",
-        "verdict": "pass_with_centre",
-        "evidence": "Centre retains the full tower, lantern and nearest mangrove roots while leaving the entire upper quarter quiet. The historical lower focal point shifts the spire into that quarter. Centre removes unneeded dark lower foreground rather than part of the subject."
-      },
-      {
-        "aspect": "9:20",
-        "verdict": "pass_with_centre",
-        "evidence": "Both crops are visually equivalent apart from subpixel edge allocation. The complete composition and generous quiet upper field remain intact."
-      },
-      {
-        "aspect": "9:22",
-        "verdict": "pass_with_centre",
-        "evidence": "The centre crop removes 38 native pixels from each side. The complete lantern, roof, tower and nearest root group remain within frame with clear right-edge breathing room. A portion of the outer left bank crosses the frame naturally; more of that bank remains than in the historical focal crop, which removes 76 pixels from the left."
-      }
-    ],
-    "scope": "Deterministic crop previews at 540-pixel width, not actual Android or OLED screenshots. No scene-specific launcher, parallax or widget behavior is certified by these panels."
-  },
+  "limitations": [
+    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
+    "The taper, polygonal tower, simplified windows, balcony and mangrove arrangement are artistic interpretations, not measured architectural or geographical reconstruction.",
+    "A still image cannot demonstrate the real beacon's paired-flash timing. The translucent wedges communicate nocturnal illumination without claiming an operational flash sequence.",
+    "Visual review found no release-blocking material or compression defect at these native sizes. Collection-wide diversity and long-term display suitability require later comparative and device review.",
+    "Technical9:16/9:20/9:22 crop previews were inspected; physical OLED, launcher crops and actual clock/widgets remain unverified. A shorter9:16 cover viewport necessarily removes some near roots and reflections."
+  ],
   "source_checks": [
     {
       "url": "https://www.dgll.nic.in/DGLL-light-house-location/about-kolkata/false-point-lighthouse",
-      "supports": "Previously recorded official False Point identity and coastal Odisha context. This pass retains the existing source attribution and checks the revised image against that scene identity."
+      "supports": "Official identity and coastal Odisha location of False Point Lighthouse"
     },
     {
       "url": "https://lighthouse.nic.in/sites/default/files/2024-10/kalkata3.pdf",
-      "supports": "Previously recorded DGLL description of the red/white circular masonry tower. Folded polygonal geometry, simplified lantern and mangrove arrangement are artistic interpretations, not a measured reconstruction."
+      "supports": "DGLL ledger describes the circular masonry tower with red/white bands, Kendrapara setting and grouped two white flashes; the artwork interprets these features in folded paper"
     }
   ],
   "rejected_attempts": [
     {
-      "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
-      "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
-      "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
-      "verdict": "historical_approval_reopened",
-      "reason": "Owner-directed recalibration: the evenly displayed beacon and repeated framing foliage lacked a compelling hierarchy and emotional space.",
-      "included_in_approved_collection": false
-    },
-    {
-      "master_sha256": "a90d1d76fb41143357e8122ce47839526685802969f194dd14d45065e3edeb09",
-      "verdict": "composition_studies_only",
-      "reason": "The right-hand study supplied the strongest channel gesture; all studies had inaccurate diagonal or spiral color banding. No study received collection approval.",
-      "included_in_approved_collection": false
-    },
-    {
-      "master_sha256": "49210a518068cbad4a83aef0c81520867b4267b9140e910018df76bacd45b840",
-      "verdict": "revise",
-      "reason": "The evenly displayed tower returned inside a busier landscape of repeated equally sharp trees and bends.",
-      "included_in_approved_collection": false
-    },
-    {
-      "master_sha256": "08e194883c79eaf8d0ebb18960912f4288e74c97c500417711483cbb891d5f3c",
-      "verdict": "revise",
-      "reason": "The shaded tower and channel were stronger, but recognizable mangrove crowns and roots disappeared and the 887 by 1774 output failed the portrait target.",
-      "included_in_approved_collection": false
+      "master_sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e",
+      "wallpaper_sha256": "23d621287697d3d01c01031e8fa612481b92ddd45a4d8dca25beea1b37647ccb",
+      "thumbnail_sha256": "45dac3cecd49ed968d827b504479c56774b00bb869f1b4e84fc985038bd2dda6",
+      "verdict": "approval_withdrawn_after_origami_first_review",
+      "included_in_application": false,
+      "reason": "Earlier focal tower resembled a smooth painted masonry miniature with surface texture, despite folded scenery. It failed the stricter origami-first focal-subject and structural-fold gates.",
+      "historical_approval": "review-before-origami-first.json",
+      "reassessment": "review-origami-first.json"
     }
   ],
-  "limitations": [
-    "Master and wallpaper are natively 841 by 1870 pixels, below 1080-pixel width. Do not advertise native full-HD, 1440p or 4K resolution.",
-    "Physical Android/OLED rendering, black crush, launcher/parallax crops, status bar, clock and widget overlays have not been inspected for this revised artwork.",
-    "The dark root and shadow detail needs actual-display qualification. Desktop image inspection and downscaled crop panels do not replace it.",
-    "The generated paper construction is an artistic representation; visual plausibility is not proof that an exact physical fold pattern can be manufactured.",
-    "The tower taper, polygonal section, simplified windows, lens and mangrove arrangement are not measured architectural or geographical reconstruction. A still image does not certify the real beacon flash timing.",
-    "This independent acceptance does not establish collection-wide calibration or diversity and does not imply owner approval. Other reopened scenes remain subject to their own review."
-  ],
   "release_gates_pending": [
-    "actual Android display quality for this revised asset",
-    "launcher/home/lock behavior and clock/widget overlays",
-    "collection-wide calibration and diversity review",
-    "complete approved catalogue and release gates"
+    "actual Android display quality",
+    "launcher/home/lock cropping and clock overlays",
+    "collection-wide comparative review"
   ],
-  "remote_verification_status": "Recorded separately after publication in production/receipts/013-recalibrated.json; this visual review itself makes no remote-verification claim."
+  "remote_verification_status": "pending new individual owner-restoration commit and actual remote binary verification",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "owner_selection": {
+    "explicitly_preferred": true,
+    "exact_identifiers_matched": [
+      "Right-side folded lighthouse with horizontal crimson/red and ivory bands, a faceted tapered tower, and visibly structural triangular creases.",
+      "Red pleated/polygonal roof and finial.",
+      "Warm ivory/golden lantern with a broad translucent paper beam projecting left.",
+      "Expansive quiet navy upper sky.",
+      "Angular folded mangrove leaves and exposed folded prop-root structures.",
+      "Sparse flat golden reflection shapes between layered dark water planes."
+    ],
+    "original_commit": "a791105c42012053e1a12701a2561ffbaac0a749",
+    "new_generation": false,
+    "numeric_score": null
+  },
+  "independent_restoration_record": "review-owner-restoration.json",
+  "selected_focal_point": [
+    0.64,
+    0.48
+  ],
+  "alternate_disposition": "Later independently accepted7d2e24c composition remains in repository history and alternates/recalibrated-7d2e24c; it is not a failed image"
 }
