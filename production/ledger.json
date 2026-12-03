@@ -340,8 +340,8 @@
     {
       "id": "T022",
       "title": "Recompose and independently approve False Point Delta Beacon",
-      "status": "approved_pending_remote_verification",
-      "commit": "self",
+      "status": "verified",
+      "commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
       "evidence": [
         "artwork/013/review.json",
         "artwork/013/review-independent-visual-challenge.json",
@@ -354,7 +354,9 @@
         "Native841x1870; not native full-HD/4K",
         "Physical OLED and launcher qualification pending",
         "Whole-collection calibration remains open"
-      ]
+      ],
+      "remote_verification": "All26 task blobs and all3 decoded production assets matched exact reviewed bytes",
+      "remote_receipt": "production/receipts/013-recalibrated.json"
     }
   ],
   "blockers": [
@@ -410,7 +412,7 @@
         "Recompose around an asymmetric receding tidal passage, selective illumination and a clear emotional premise."
       ],
       "resolution_evidence": "artwork/013/review.json",
-      "commit": "self"
+      "commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab"
     },
     {
       "scene_id": "037",

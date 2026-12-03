@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "scene_id": "013",
+  "artwork_commit": "7d2e24c77d78fec2b8ae01e531ab1008731befab",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "verified_at_utc": "2026-12-03T12:08:56.699055+00:00",
+  "verification": "Fetched actual destination Git objects and compared all26 task files byte-for-byte; decoded the three remote production assets and matched reviewed SHA-256, lengths, dimensions and mode. Regular Git blobs, no LFS pointer assumption.",
+  "task_files_verified": 26,
+  "assets": [
+    {
+      "kind": "master",
+      "path": "artwork/013/master.png",
+      "git_blob": "5b69fd2dc95ddbfcd579c38edc0a427db9e03801",
+      "sha256": "3ed82d74fd9fcf2ad0901dcf0ccfbab37a42d4e66570feeae81e761d015a9145",
+      "bytes": 1620987,
+      "decoded_dimensions": [
+        841,
+        1870
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/7d2e24c77d78fec2b8ae01e531ab1008731befab/artwork/013/master.png"
+    },
+    {
+      "kind": "wallpaper",
+      "path": "artwork/013/wallpaper.webp",
+      "git_blob": "c9616bf17822028e139363bc74474dc3e3a096c3",
+      "sha256": "108b632cb8b83c93665051217198370e96701d77ab6c94dda5227c2bbe2fb9af",
+      "bytes": 83900,
+      "decoded_dimensions": [
+        841,
+        1870
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/7d2e24c77d78fec2b8ae01e531ab1008731befab/artwork/013/wallpaper.webp"
+    },
+    {
+      "kind": "thumbnail",
+      "path": "artwork/013/thumbnail.webp",
+      "git_blob": "e3a2152ae29e28f4c3563c56dce1e68ff2a35d99",
+      "sha256": "d4adb34288eb06404abd7da22a5497c52081ec3b6df752912c4fb5f3e4143ce7",
+      "bytes": 15324,
+      "decoded_dimensions": [
+        360,
+        800
+      ],
+      "verified": true,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/7d2e24c77d78fec2b8ae01e531ab1008731befab/artwork/013/thumbnail.webp"
+    }
+  ],
+  "prior_asset_receipt": "production/receipts/013.json",
+  "approved_artwork_count_after_revision": 1,
+  "provisional_scene_ids": [
+    "001",
+    "037"
+  ],
+  "scope": "Remote storage verification plus existing independent artwork review; no device, OLED or production-release claim."
+}
