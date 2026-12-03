@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:27:28.678541+00:00",
+  "reviewer": "/root/engineering_audit",
+  "verdict": "no_blocking_claims_or_snapshot_finding",
+  "scope": "Read-only review of the five selected declaration/evidence files and their recorded HTTP observations; current official policy/source documentation was opened separately. No Console mutation, application change or new device run.",
+  "reviewed_manifest": {
+    "path": "research/public-policy-task-files.json",
+    "sha256": "9bdbd1815a427845be600268b6e5c4187b4736e56798481edefd40c4624175d6"
+  },
+  "files": [
+    {
+      "path": "release/PLAY_DECLARATIONS.md",
+      "bytes": 10583,
+      "sha256": "f740b4540b5b0eb3ace7a1c5e62057eb642c323b20f4e60a0699be769ed68493"
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url.json",
+      "bytes": 5493,
+      "sha256": "6aba027fcb4da589287f081321d6c350dccfe065115efd54c1b25093e69eb928"
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/anonymous-http-verification.json",
+      "bytes": 1786,
+      "sha256": "b0bd2b49611c65f68d6bb46eba63e491a1155df9e9297bd4a343fdb2fe90a868"
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/published-canonical-policy.md",
+      "bytes": 4373,
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7"
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/rendered-policy-article.txt",
+      "bytes": 4283,
+      "sha256": "19217570fe10a98f42c8730be9d4e12c6b9fe2bc0e1ec8d36072217d8cdbfb7c"
+    }
+  ],
+  "checks": {
+    "selected_files": 5,
+    "byte_or_hash_mismatches": 0,
+    "published_raw_equals_current_canonical": true,
+    "canonical_bytes": 4373,
+    "rendered_article_matches_supported_markdown_text_after_whitespace_normalization": true
+  },
+  "findings": [
+    "The declaration selects a concrete rendered HTTPS policy URL and accurately describes recorded anonymous delivery and source-byte verification.",
+    "The exact raw policy and preserved rendered article match the canonical policy; current app identity and public support-tracker mechanism remain present.",
+    "The wording distinguishes observed delivery/article controls from the inference that the URL is a suitable prepared candidate. It does not claim worldwide reachability, final Play acceptance or an entered Console field.",
+    "The requirement for a standard non-editable webpage is accurately stated. GitHub documents forks/pull requests for edits to another repository, which supports distinguishing public reading from anonymous mutation of the governing policy.",
+    "The new declaration is subsequent to the historical UI/privacy build. Those prior source/artifact records need not be rewritten or relabeled.",
+    "No publisher email, legal identity, new hosting dependency or ordinary user-approval requirement was invented."
+  ],
+  "primary_sources_opened": [
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859455",
+      "retrieval_ref": "turn456366356view0",
+      "supports": "The prepared policy needs a public standard webpage without login/geographical restrictions, and Console entry is a separate action."
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10144311",
+      "retrieval_ref": "turn550168911view0",
+      "supports": "Policy text/link belongs in the app and the designated Console field; identity, inquiry mechanism and retention/deletion disclosures are required."
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files",
+      "retrieval_ref": "turn456366356view2",
+      "supports": "Proposed changes to another repository use a fork/pull request rather than anonymous direct editing."
+    }
+  ],
+  "limits": [
+    "This review did not repeat the anonymous urllib network experiment or inspect every geographic/mobile browser combination.",
+    "A rendered GitHub policy page remains an acceptance candidate, not a guarantee of Google Play approval.",
+    "Actual signed-release review, publisher-controlled Console fields and current device UI assertions remain separate evidence boundaries.",
+    "Only this research review record was written; no product, declaration, evidence candidate, workflow, brand or ledger file was mutated."
+  ]
+}

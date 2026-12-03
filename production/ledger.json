@@ -717,7 +717,8 @@
       "exact_jvm_tests_passed": 78,
       "lint_errors": 0,
       "lint_warnings": 23,
-      "actual_configuration_restored": true
+      "actual_configuration_restored": true,
+      "outcome_evidence_commit": "4017193fb57a49346b621410bd1f4b6de9fd5894"
     },
     {
       "id": "T037",
@@ -745,12 +746,13 @@
       ],
       "commit": "1b89019183198867e88d408debd5f91466fc61d3",
       "remote_verification": "All21 selected task files and3 decoded remote image assets matched exact reviewed bytes",
-      "remote_receipt": "production/receipts/001-lighting-revision.json"
+      "remote_receipt": "production/receipts/001-lighting-revision.json",
+      "remote_receipt_commit": "4017193fb57a49346b621410bd1f4b6de9fd5894"
     },
     {
       "id": "T038",
       "title": "Provide full offline privacy policy and restore current wallpaper-success feedback",
-      "status": "verified_locally_pending_exact_device_run",
+      "status": "published_verified_pending_exact_device_run",
       "evidence": [
         "docs/evidence/product-ui-privacy.json",
         "docs/evidence/product-ui-privacy/independent-checkpoint-review.json",
@@ -768,7 +770,68 @@
       "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
       "implementation": "Read exact packaged policy in native dark selectable text;track semantic latest success event across recreation and replace stale queued wallpaper feedback;preserve underlying OS/persistence assertions.",
       "local_artifact_qualification": "Local APK/AAB built before001 replacement contain3 approved artworks and1 old001 provisional study;their exact bytes are preserved,not relabelled as the new published head.",
-      "remaining_verification": "Execute expanded policy reachability and exact destination-feedback assertions on the next published API36 run;verify public policy URL availability and Play Console entry separately."
+      "remaining_verification": "Execute expanded policy reachability and exact destination-feedback assertions on the next published API36 run;verify public policy URL availability and Play Console entry separately.",
+      "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+      "remote_verification": "All137 selected files and16 decoded PNGs match exact remote bytes",
+      "remote_receipt": "production/receipts/ui-privacy-checkpoint.json"
+    },
+    {
+      "id": "T039",
+      "title": "Refresh promotional artwork with approved Batasia revision",
+      "status": "verified_locally_pending_remote_commit",
+      "evidence": [
+        "docs/evidence/brand-feature-refresh.json",
+        "docs/evidence/brand-feature-refresh/independent-scope-review.json"
+      ],
+      "artwork_source_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+      "feature_dimensions": [
+        1024,
+        500
+      ],
+      "actual_small_preview_dimensions": [
+        512,
+        250
+      ],
+      "unchanged_other_generated_brand_assets": 12,
+      "deterministic_reproduction": true,
+      "actual_root_pixel_review": true,
+      "scope": "Promotional PNG/SVG and current brand records;app sources,launcher icons and renderer unchanged. Original review/status retained as history.",
+      "limitation": "Promotional integration approval is not Google Play publication or completed12-scene calibration."
+    },
+    {
+      "id": "T040",
+      "title": "Verify public canonical privacy-policy page and prepare Console URL",
+      "status": "verified_locally_pending_remote_commit",
+      "evidence": [
+        "docs/evidence/public-privacy-policy-url.json",
+        "docs/evidence/public-privacy-policy-url/independent-claims-review.json"
+      ],
+      "prepared_policy_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+      "verified_source_commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+      "anonymous_html_http_status": 200,
+      "rendered_text_matches_canonical": true,
+      "canonical_bytes": 4373,
+      "canonical_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "scope": "Existing public HTML page plus exact commit-pinned raw bytes;no added hosting service,account,settings change or contact message.",
+      "limitations": [
+        "Actual Play Console entry and Google review acceptance unverified.",
+        "One execution environment does not prove worldwide availability or all mobile browser presentations."
+      ]
+    },
+    {
+      "id": "T041",
+      "title": "Document working artistic signature from four approved calibration scenes",
+      "status": "verified_locally_pending_remote_commit",
+      "evidence": [
+        "docs/ARTISTIC_SIGNATURE.md",
+        "docs/evidence/calibration-four-artworks.json",
+        "docs/evidence/artistic-signature-scope-review.json"
+      ],
+      "approved_calibration_count": 4,
+      "planned_calibration_count": 12,
+      "independent_scope_review": true,
+      "relative_links_verified": 6,
+      "scope": "Working direction grounded in actual approved construction/light/crop choices;organic and atmospheric calibration remains open."
     }
   ],
   "blockers": [
@@ -789,7 +852,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Verify remote UI/privacy checkpoint and run its expanded seven-case API36 scope. Continue scene259 candidate and independent artwork review. Refresh promotional graphics that still contain superseded001 imagery in a separate related brand checkpoint.",
+  "next_action": "Preserve exact4017193 expanded seven-case device outcome. Complete259 material and processed-asset review,then publish its individual artwork commit and verify remote bytes before the next scene.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -940,7 +1003,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Native offline privacy policy and current wallpaper-success feedback,with preserved exact runtime87 seven-case outcome and001 actual-byte receipt",
+    "current_chunk": "Refresh promotional assets,verify the existing public policy URL,and document the working four-artwork signature;retain UI/privacy remote receipt",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
   }
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "brand_integration_review_retained_promotion_provisional",
+  "status": "brand_and_promotional_integration_reviewed_release_pending",
   "review_date": "2026-12-03",
   "reviewed_assets": [
     {
       "path": "branding/feature-layout.svg",
-      "bytes": 558050,
-      "sha256": "2e9a60c21441a6c68d75a1a923dc513d047eb1ed1722ae56b929eccba1637fe1"
+      "bytes": 456050,
+      "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392"
     },
     {
       "path": "branding/logo-horizontal-dark.svg",
@@ -80,8 +80,8 @@
     },
     {
       "path": "release/google-play/graphics/feature-1024x500.png",
-      "bytes": 437587,
-      "sha256": "e61236dcf911e3cd10f54463cd0bd36ce430e26b6e908f1748b8836f0d8c4371",
+      "bytes": 364203,
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
       "width": 1024,
       "height": 500,
       "mode": "RGB"
@@ -106,15 +106,15 @@
     }
   ],
   "limitations": [
-    "The scene001 feature PNG and embedded-art SVG are provisional development assets pending001 recalibration, derivative refresh and independent final promotional review. Historical brand approval does not authorize store publication.",
-    "Device launcher masks, adaptive motion, native splash and real store presentation have not been verified by this brand review.",
+    "The approved-source feature derivatives are reviewed for promotional integration; the366-artwork collection and12-scene calibration are incomplete.",
+    "Actual store presentation and final project release gates remain unverified; no store publication has occurred.",
+    "Device launcher masks, adaptive motion, native splash and About pixels were not verified by this brand review.",
     "Illustrative mask previews are deterministic renderings, not Android screenshots.",
     "Trademark clearance has not been performed.",
-    "No external publication has occurred.",
     "Promotional artwork derives from native841x1870 source; no higher native-resolution claim is made."
   ],
   "review_status_updated": "2026-12-03",
-  "review_scope": "The original logo, wordmark and icon integration review remains valid for unchanged asset bytes. Scene001 promotional derivatives are provisional development assets; no current store-publication approval is granted.",
+  "review_scope": "The unchanged logo, wordmark and icon family retain their integration review. The two refreshed scene001 feature derivatives have current technical and actual-pixel review, including independent root review of the final PNG and reduction. Release and actual store-context verification remain incomplete.",
   "brand_identity_integration_status": "approved_for_integration",
   "historical_review": {
     "file": "branding/review-before-artistic-recalibration.json",
@@ -172,25 +172,133 @@
     "repeat_generation_identical": true
   },
   "promotional_publication": {
-    "status": "provisional_development_asset",
+    "status": "approved_for_promotional_integration_pending_release",
     "publication_allowed": false,
     "source_scene_id": "001",
-    "source_artwork_status": "provisional",
-    "source_master_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
-    "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-    "reason": "Scene001 artistic approval is reopened. Recalibrate and approve the artwork, refresh its promotional derivatives, then independently review the final graphic.",
+    "source_artwork_status": "approved",
+    "source_master_sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+    "governing_owner_commit": null,
+    "reason": "Exact refreshed derivatives passed source-bound technical and actual-pixel review; final project release gates and actual store-context verification remain. No external publication is approved by this record.",
     "affected_artifacts": [
       "branding/feature-layout.svg",
       "release/google-play/graphics/feature-1024x500.png"
     ]
   },
   "status_update": {
-    "type": "documentation_and_metadata_correction",
-    "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "type": "approved_source_promotional_derivative_refresh",
     "source_metadata": "artwork/001/metadata.json",
-    "source_metadata_sha256": "15c89d59896ac69e8932c632f72057df7905c68318c07d1474aa7d92e808ffc8",
-    "graphics_regenerated": false,
-    "new_pixel_review_claimed": false,
-    "asset_hashes_unchanged": true
+    "source_metadata_sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+    "graphics_regenerated": true,
+    "renderer_changed": false,
+    "artwork_changed": false,
+    "non_feature_artifacts_changed": false,
+    "new_pixel_review_claimed": true,
+    "approved_artwork_count_at_review": 4,
+    "planned_calibration_count": 12,
+    "calibration_complete": false
+  },
+  "asset_review_scope": {
+    "unchanged_artifacts": 12,
+    "unchanged_asset_visual_approval": "Historical icon/wordmark review retained only for byte-identical assets. Current technical comparison verifies identity.",
+    "changed_artifacts": [
+      {
+        "path": "branding/feature-layout.svg",
+        "bytes": 456050,
+        "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392"
+      },
+      {
+        "path": "release/google-play/graphics/feature-1024x500.png",
+        "bytes": 364203,
+        "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
+        "width": 1024,
+        "height": 500,
+        "mode": "RGB"
+      }
+    ],
+    "changed_asset_review": "Current derivative and independent root pixel reviews below."
+  },
+  "current_promotional_review": {
+    "source": {
+      "scene_id": "001",
+      "status": "approved",
+      "source_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+      "master": {
+        "path": "artwork/001/master.png",
+        "bytes": 1862935,
+        "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+      },
+      "metadata": {
+        "path": "artwork/001/metadata.json",
+        "bytes": 1869,
+        "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731"
+      }
+    },
+    "reviewers": [
+      {
+        "id": "engineering_audit",
+        "role": "current promotional derivation and actual-pixel inspection; did not author the existing brand layout",
+        "inspected": [
+          {
+            "path": "release/google-play/graphics/feature-1024x500.png",
+            "bytes": 364203,
+            "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
+            "width": 1024,
+            "height": 500,
+            "mode": "RGB"
+          },
+          {
+            "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+            "bytes": 102241,
+            "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+          },
+          {
+            "path": "docs/evidence/brand-feature-refresh/feature-svg-1024x500.png",
+            "bytes": 403660,
+            "sha256": "2a8de20826ecf419f65e7b3dc2f0e796ff57adf952b23748b1772a768743395c"
+          }
+        ],
+        "verdict": "approved_for_promotional_integration",
+        "findings": [
+          "The complete folded train and both near-side drivers remain visible with the coaches inside the right edge.",
+          "The golden headlamp pool follows the curved track without competing with the product name.",
+          "The same fold-book mark, outlined wordmark and two-line tagline remain readable at1024x500 and512x250.",
+          "The crop intentionally omits the upper quiet wallpaper field and part of the outer loop; the full portrait wallpaper is unchanged.",
+          "The actual SVG render retains the same hierarchy and framing."
+        ],
+        "limitations": [
+          "The marketing derivative is not an app screenshot or a device-wallpaper crop test.",
+          "No physical OLED, OEM, launcher, native splash, About, trademark or store-context verification is conferred."
+        ]
+      },
+      {
+        "id": "root",
+        "role": "independent actual-pixel challenge of the refreshed promotional graphic",
+        "inspected": [
+          {
+            "path": "release/google-play/graphics/feature-1024x500.png",
+            "bytes": 364203,
+            "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f"
+          },
+          {
+            "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+            "bytes": 102241,
+            "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+          }
+        ],
+        "verdict": "approved_for_promotional_integration",
+        "finding": "Readable wordmark/tagline, distinct fold-book mark, complete folded train and both drivers, coherent light-to-track gesture and adequate side clearance. No fake screenshot, completion or4K claim.",
+        "authorization_scope": "Exact prepared graphic integration only; no external store publication."
+      }
+    ],
+    "technical_evidence": {
+      "path": "docs/evidence/brand-feature-refresh/technical-verification.json",
+      "bytes": 6447,
+      "sha256": "98d8540ce765ce41f246a8badee875d51d935e9270f18b83ea0bfb3c24a2f831"
+    }
+  },
+  "prior_promotion_status_record": {
+    "path": "docs/evidence/brand-feature-refresh/previous-current-review.json",
+    "bytes": 7341,
+    "sha256": "d2b12582e168e69318d81bd181559557fbda0247124769598b96a568a6379126"
   }
 }

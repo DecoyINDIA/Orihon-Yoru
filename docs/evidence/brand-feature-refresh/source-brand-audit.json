@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:15:25.820745+00:00",
+  "repository_head_at_record": "1b89019183198867e88d408debd5f91466fc61d3",
+  "device_capture_commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "reviewer": "/root/catalogue_art",
+  "prior_involvement": "Reviewer authored this vector brand family and parts of the UI. This is a separate read-only reassessment, not a claim of independence from brand creation.",
+  "verdict": "Retain the existing symbol, wordmark, palette and quiet layouts. Required next brand work is refreshing obsolete scene001 promotional derivatives and evidence, not a broad rebrand.",
+  "production_mutations": false,
+  "image_generation": false,
+  "actual_pixel_assets": [
+    {
+      "path": "branding/previews/icon-48.png",
+      "bytes": 1015,
+      "sha256": "cb69edada847f1bf582bfa080a4c461f46469484c66c88f518960fa19bb8c06c",
+      "width": 48,
+      "height": 48,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "branding/previews/icon-96.png",
+      "bytes": 1962,
+      "sha256": "568393ae86c00f5b5a2b6f9f565a396459f2a67e50c419794ed25264eecf9e8f",
+      "width": 96,
+      "height": 96,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "branding/previews/adaptive-circle-108.png",
+      "bytes": 5317,
+      "sha256": "73c221d583e59eff2d181889d337ba66fc41137e978dacfe261331fbd0c1ff8f",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "branding/previews/adaptive-rounded-square-108.png",
+      "bytes": 3638,
+      "sha256": "13eb15ba71411acddd71aa4fb14246e7938040e34036be6cc19b3dfc51d1892a",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "branding/previews/monochrome-108.png",
+      "bytes": 1042,
+      "sha256": "970fad3a75c77e60fa495dece3a2e44277b3627a0c9b1b4ff614b3d3e140cbb5",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/brand-audit/logo-horizontal-dark-240.png",
+      "bytes": 4777,
+      "sha256": "190b8c8ae24119db34e33bf6b0c4b97664f1fd8af9c663e2ff9b87fd6178f034",
+      "width": 240,
+      "height": 75,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/brand-audit/logo-horizontal-dark-600.png",
+      "bytes": 13102,
+      "sha256": "d652816049e79f337865cb1aeb83f00eb56314894f13897ca71580cffca84650",
+      "width": 600,
+      "height": 186,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/brand-audit/wordmark-360.png",
+      "bytes": 9727,
+      "sha256": "1533525597c4441ed378dc98e3e6063abf50d5bcf0d5066f229cc1a591d6b79f",
+      "width": 360,
+      "height": 119,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "release/google-play/graphics/icon-512.png",
+      "bytes": 7761,
+      "sha256": "8b3f9603437945612ee4148a94d72a789b66a770c5f05ade87bb3a0ff1907568",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "bytes": 437587,
+      "sha256": "e61236dcf911e3cd10f54463cd0bd36ce430e26b6e908f1748b8836f0d8c4371",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "rendering": {
+    "tool": "Inkscape CLI, existing SVG to PNG only",
+    "svg_geometry_modified": false,
+    "outputs": "research/brand-audit/",
+    "background": "#0D1018",
+    "note": "240/600px horizontal lockups and 360px wordmark are deterministic renders of unchanged vectors, not Android screenshots."
+  },
+  "device_pixel_review": {
+    "path": "research/ui-device-visual-review-87e0698.json",
+    "bytes": 19642,
+    "sha256": "33f11da30b155c6ce134c9e71155ac5bca84145c13da1fd9782f71e3d2106eea"
+  },
+  "source_files": [
+    {
+      "path": "app/src/main/res/drawable/ic_yoru_mark.xml",
+      "bytes": 574,
+      "sha256": "414725d9a8431292615bf68100b4e0ec77cf540287a6006c5874895065e2b4a7"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_yoru_mono.xml",
+      "bytes": 336,
+      "sha256": "eab1e4f6f6e2e3a9763d0c63cdf0b716f67dc9a4b5ef7643e7b8c24ce4ffbfad"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 214,
+      "sha256": "cc251bbded98c3d2341b4fca5f8ad9ddbafaa9565cf46d9642b672ecda804dc2"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "bytes": 275,
+      "sha256": "3e73b5f707c130ca25515651d2b784ebca92fca93ddb89b6537d2051fbe91ce4"
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "bytes": 858,
+      "sha256": "8fde91886f4c343274a42c76f91fe36338603e40a6e1268e205322fc994621b1"
+    },
+    {
+      "path": "app/src/main/res/values-v27/styles.xml",
+      "bytes": 169,
+      "sha256": "74b8df11fa795ab751c906713e56a9bd1e793a2140b733dc28d76b93a48181cd"
+    },
+    {
+      "path": "app/src/main/res/values-v29/styles.xml",
+      "bytes": 228,
+      "sha256": "3e59e8492a96fdfd313b37e29ba317feece2eec9e021d80de655cab3abfd9400"
+    },
+    {
+      "path": "app/src/main/res/values-v31/styles.xml",
+      "bytes": 372,
+      "sha256": "2e12dcefada208337ed0100700b5b9e1010e70d79bcef378ad2f9f88f1394ae7"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "bytes": 261,
+      "sha256": "6521721ef3cb8714be6bf1460f8048044f8af8b7c6f7d86091a5b26b77684522"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "bytes": 8356,
+      "sha256": "ccff43f459d883da635dbe6522d34c99f78f2a75a98db56f262a3af88e1025de"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "bytes": 45724,
+      "sha256": "c90b4898553b479680c3161e87c47a1ecd6476257725d662708b7fd1fe141497"
+    },
+    {
+      "path": "branding/logo-horizontal-dark.svg",
+      "bytes": 8212,
+      "sha256": "401c2db1ef9208a9fb32adb3ac883bc7091bc6a36630b83082f6d9f2e8957ae4"
+    },
+    {
+      "path": "branding/wordmark.svg",
+      "bytes": 7861,
+      "sha256": "bf20924f1c7caa955f495dc181156be5e0d57d71ddbeeb53dd0ab28919eaf502"
+    },
+    {
+      "path": "branding/build_assets.py",
+      "bytes": 12502,
+      "sha256": "7d789a56665a40f1e905e942257c163afdfedb2102d74f85d7ea480d9df07c43"
+    },
+    {
+      "path": "branding/asset-manifest.json",
+      "bytes": 4310,
+      "sha256": "a49f31a4fd485c23f1872ee703ab8e2782c8d0ce02ab0c8879985ff55005912b"
+    },
+    {
+      "path": "branding/review.json",
+      "bytes": 7341,
+      "sha256": "d2b12582e168e69318d81bd181559557fbda0247124769598b96a568a6379126"
+    },
+    {
+      "path": "docs/BRAND.md",
+      "bytes": 13548,
+      "sha256": "440da8f16ce5aa4ed00ff99fa5254715c770765a7a96129cd4d24c223bacd953"
+    }
+  ],
+  "observations": [
+    {
+      "id": "BRAND-RETAIN",
+      "kind": "retain",
+      "evidence": "Actual 48px and 96px square previews retain three distinct cream/lilac/lamplight planes with clear dark fold divisions. The 108px illustrative adaptive masks and monochrome mark keep the same family. The 240px outlined horizontal lockup is readable; Fraunces regular/italic pairing is distinctive without extra symbols.",
+      "implication": "No demonstrated reason to redraw the icon, add texture, add a moon, change the palette or introduce decorative animation."
+    },
+    {
+      "id": "BRAND-ART-CONTINUITY",
+      "kind": "retain",
+      "evidence": "Paper Edge, Mist and Lamplight relate to ivory tower paper, cool mountain/architectural light and the small warm lights of the approved artwork. Actual 87 captures keep calm dark surroundings and place artwork above interface decoration.",
+      "implication": "Keep the same material-neutral UI around diverse scene palettes; do not theme every screen from each wallpaper."
+    },
+    {
+      "id": "BRAND-STALE-PROMOTION",
+      "kind": "required_derivative_refresh",
+      "evidence": "The actual feature graphic still shows the older evenly lit 001 with large pale steam/foreground foliage. Its manifest and embedded-art SVG refer to master 1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e. Current approved 001 is 50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2 at the recorded repository head.",
+      "implication": "Preserve the old promotional review as history; regenerate feature PNG/SVG and manifest from approved 001, update current BRAND/review status and alt-text if needed, then independently inspect the final actual graphic. Artwork approval does not itself grant store publication."
+    },
+    {
+      "id": "BRAND-WORDMARK-CONTINUITY",
+      "kind": "optional_refinement_not_a_defect",
+      "evidence": "Welcome/Tonight currently use a small Instrument Sans product-name label, while the prepared mark uses Fraunces regular Orihon and italic Yoru. The existing UI is legible and restrained, but the exported wordmark identity is absent from those captured headings.",
+      "implication": "If a small native brand refinement is desired, introduce one accessible text-based Orihon/Yoru wordmark for Welcome and About only, using existing fonts and measured height. Preserve full CTA visibility and keep daily screens artwork-first. Do not add multiple logos or rasterized text."
+    },
+    {
+      "id": "BRAND-ATTRIBUTION",
+      "kind": "source_verified_pixels_unseen",
+      "evidence": "Current source retains powered by solver in Settings and the publisher link https://github.com/DecoyINDIA. About currently contains the exhibition description and version in a scrollable dark dialog.",
+      "implication": "Retain the exact publisher convention and link. No claim that About or the publisher row was visually captured in this run."
+    },
+    {
+      "id": "BRAND-NATIVE-VALIDATION",
+      "kind": "unverified_runtime_scope",
+      "evidence": "Source uses Night for the base/window/system bars and API 31 splash, with the existing native fold vector. None of the 16 supplied 87 screenshots captures the native launcher, splash transition or About dialog. Existing icon masks are explicitly illustrative and do not reproduce every native launcher viewport or animation.",
+      "implication": "Capture those native surfaces before declaring them verified. Do not resize the launcher symbol based only on a full-canvas raster preview or add a splash delay for screenshots."
+    }
+  ],
+  "minimal_next_chunk": {
+    "required": [
+      "Refresh feature-layout.svg, feature-1024x500.png and branding manifest from exact approved 001 via the existing deterministic script; retain the original icon geometry, wordmark and layout unless the new actual crop reveals a concrete problem.",
+      "Update present-tense source-art status in docs/BRAND.md and branding/review.json while preserving original review evidence. Keep promotional publication blocked until independent graphic review and release gates.",
+      "Inspect the refreshed 1024×500 graphic and small thumbnail, confirm every intended focal element/wordmark is intact, and bind exact hashes."
+    ],
+    "verification_addition": [
+      "Obtain actual launcher/themed-icon, native cold-start splash and About captures on the existing disposable device workflow after the current UI/privacy chunk; preserve dark-system/light-system context and do not manufacture a screenshot."
+    ],
+    "optional_after_evidence": "A small shared native Welcome/About wordmark may improve continuity. It is not required to fix a demonstrated accessibility defect and should not displace artwork or regress the measured CTA layout.",
+    "avoid": [
+      "No new logo concept, AI-generated icon, extra animation, theme option, new dependency or promotional 366-available claim.",
+      "No changes to approved wallpaper pixels for a marketing crop.",
+      "No branding task should mark calibration complete; only 4 approved scenes currently exist."
+    ]
+  },
+  "primary_platform_sources": [
+    {
+      "url": "https://developer.android.com/develop/ui/compose/system/icon_design_adaptive",
+      "checked": "2026-12-03",
+      "used_for": "Adaptive layer, monochrome and size/mask guidance; launcher behavior depends on system/OEM.",
+      "source_scope": "Guidance does not prove this app's actual launcher rendering."
+    },
+    {
+      "url": "https://developer.android.com/develop/ui/views/launch/splash-screen",
+      "checked": "2026-12-03",
+      "used_for": "System-owned splash lifecycle, opaque background and vector icon sizing.",
+      "source_scope": "No startup timing or visual transition is established without device capture."
+    }
+  ],
+  "limitations": [
+    "No production code, vector or image asset was modified.",
+    "The brand author conducted this audit; root should independently challenge any proposed visual refinement.",
+    "No trademark clearance, store review or external publication was performed.",
+    "No new accessibility, performance, full-policy UI, OEM or physical-display approval is inferred from the 87 screenshots.",
+    "Scene 001 became approved during this audit; current promotional files remain an older historical derivative until refreshed."
+  ]
+}

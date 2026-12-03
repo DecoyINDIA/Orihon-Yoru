@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "release_review",
+  "scope": "Bounded source/hash/status and historical-preservation review; no new art verdict, Android build, renderer run or external publication.",
+  "task_manifest_sha256": "d4739fe0ec41edbad731fbab6fb8186fa33b0e6e715ee6881c7ef73bb58c5b94",
+  "summary_sha256": "1d29f254f45a76ee7f45dbadb748f60ee04cb3968d351b121f18804f93f69525",
+  "selected_files_verified": 11,
+  "mismatches": [],
+  "verified": [
+    "Approved001 master and metadata exactly match published1b890191 source.",
+    "Final PNG decodes at1024x500 RGB without alpha.",
+    "All12 other generated artifacts exactly match the published baseline.",
+    "Renderer and existing native icon source remain unchanged.",
+    "SVG geometry/attributes match the baseline after replacing only embedded image payloads.",
+    "Left520x500 typography/symbol pixel region is unchanged.",
+    "Historical original review and prior-current review are preserved byte-for-byte.",
+    "All41 frozen UI/privacy selected paths still match their manifest.",
+    "Approval is for promotional integration only;12-scene calibration,366-scene completion, physical/store context and Play acceptance are not claimed."
+  ],
+  "unresolved_blocking_findings": [],
+  "limitations": [
+    "Root and engineering performed the recorded actual-pixel art review; this review does not substitute a new artistic approval.",
+    "The repeat-render result is retained from the technical record and was not rerun by this reviewer."
+  ]
+}

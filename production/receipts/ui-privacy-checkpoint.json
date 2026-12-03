@@ -1,0 +1,980 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+  "parent": "1b89019183198867e88d408debd5f91466fc61d3",
+  "verification_date": "2026-12-03",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity;actual PNG bytes decoded",
+  "file_count": 137,
+  "files": [
+    {
+      "path": ".github/workflows/android.yml",
+      "sha256": "ed4f4bdcacda433ddedce35aeff0230251fc07ba41f03d3b25fc15278abe6606",
+      "git_sha": "fb79c8e6a6c86e9498846e5a11f346977557aed6",
+      "bytes": 6807
+    },
+    {
+      "path": ".github/workflows/content.yml",
+      "sha256": "7e7755c08e372bd566ca6e94939124611ebe3b38023b92a614c31121abddebb4",
+      "git_sha": "4d4c3396d8dbdb6ab0ed9751e14fc780e25d80f3",
+      "bytes": 2125
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "1986d1b6299a774b25c4bdefdda5e2abd044d463909b22b03edbe73f627f1787",
+      "git_sha": "6694247ec0c3f4cf51f1140c0241bf05d29b9ca8",
+      "bytes": 5715
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "sha256": "e9bc5ead266862ada3bfa991847d77b11ddbfdf8ba26dbee0278a422bb6219fc",
+      "git_sha": "20d5c7f03317455d4218449a343b371a6beb20cb",
+      "bytes": 55436
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt",
+      "sha256": "28e23f17dc46df164844ebc3dc48b42ee5251e4bd578228ee9f483a166162582",
+      "git_sha": "0936ce0f9ceddb32d6533643f761b6cd4bc64116",
+      "bytes": 3513
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "sha256": "c90b4898553b479680c3161e87c47a1ecd6476257725d662708b7fd1fe141497",
+      "git_sha": "72c3fbd8e5d30314d4f62e9483017c37965ba20e",
+      "bytes": 45724
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "ccff43f459d883da635dbe6522d34c99f78f2a75a98db56f262a3af88e1025de",
+      "git_sha": "df4ac2d77f1f97d19f6db4e0b6f06faa63c84d10",
+      "bytes": 8356
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "sha256": "09d1d05c45d5405f72f25030675ac11bae265002dce7835e5dcf1078febb723c",
+      "git_sha": "940fab91154881600ae4729dd4aceb41ed63284b",
+      "bytes": 8896
+    },
+    {
+      "path": "docs/evidence/ci-87e0698.json",
+      "sha256": "cf0a1a7214d3890a2c7cd34433ed366164e599fa4f0c9848da74778dc6e03b51",
+      "git_sha": "39cae1949a6030ce1d95457ece21f1188d0c0ffa",
+      "bytes": 37078
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/aab-signature.txt",
+      "sha256": "b5bce6089e1d25bd7306959e5ae7537dbb0204e7751f2d801a16ed3b03312499",
+      "git_sha": "0a1023d66b3e70179f74f8868cf2c2ac160487d0",
+      "bytes": 98941
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/aab-validation.txt",
+      "sha256": "347691c13cee00b1534023dc0f87f9c64669d42b95c4d4c2e5fe6c6432019644",
+      "git_sha": "44a28cfd9ac6772d4ffd819ee591a4e11c48f246",
+      "bytes": 8862
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/apk-alignment.txt",
+      "sha256": "2895fc8b21f994478aa227fdb6a753ad60a6ee9e7de8a412727c2b214bc14de2",
+      "git_sha": "2eee084d77370dfc6081db71b7208c5187873f95",
+      "bytes": 10373
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/apk-signature.txt",
+      "sha256": "7b4dd1988175433a96634b39aede121de09df407793abd8c9ecd93809b220f81",
+      "git_sha": "715ab35bc3682040e1473c4c165fedaf5e94f37a",
+      "bytes": 1079
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/artifact-verification.json",
+      "sha256": "ec9cfd0fc10fe20a29d847a44b5cc2259e02d27056ecbcab1b786905e85905c3",
+      "git_sha": "e93f22fc51f2d57c4d562af74d3a19e91192007c",
+      "bytes": 1802
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/binary-checks.json",
+      "sha256": "ca3d59890b0d81ae0ff2493a7d13a294e04cb8458a09b568cfeb82e89e65a385",
+      "git_sha": "7baf73fd7efc612e3708967763da5d45ff43a446",
+      "bytes": 1816
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/build-job.log.gz",
+      "sha256": "db1763cbd9f606b0d7fe2acd4a64362cf6264a15e05adc93495bbe40f650e78c",
+      "git_sha": "c6930defd26397a4796496a721a74e04a28b07fb",
+      "bytes": 108345
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/debug-artifact.json",
+      "sha256": "f2ce2c9cc46748b156aaf85061f9dd0de5401d6f214d330d4c27b1a281fe069f",
+      "git_sha": "40bfd25322bfed9a8afac07244bcce2251964c25",
+      "bytes": 919
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/device-artifact.json",
+      "sha256": "896b59dac3353e3cee3fdfb446713235074c7302e9ac57a05e57e85c9f60ea6b",
+      "git_sha": "5d7e58bcb405bad72fdd9015b6ff152dadf07725",
+      "bytes": 913
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/device-job.log.gz",
+      "sha256": "67d8b2fc7fb604fd0de1d1f31d3cf3756ef7b9e7cfa5c2fa866ef9444a05479d",
+      "git_sha": "dc7210f663804d20441aee8b82f8675b85de2b2b",
+      "bytes": 16262
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/device-junit.xml",
+      "sha256": "753225314982c1002e141a92f48e075a81c1f11dff58b99f65f3befb1116139b",
+      "git_sha": "04f54acc3918ec11743dedfbbbd5ec8c8ecb3efb",
+      "bytes": 996
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/harness-tests.txt",
+      "sha256": "78116cf29415bceab1d9f750337a220919da8f1d77709126b4cb588be35ff64e",
+      "git_sha": "a8a258842f66b713851c100dc170e02172d76e12",
+      "bytes": 4947
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/independent-device-parser.json",
+      "sha256": "387bee0418848c443064885c757b06e55e72c87213d312f0430d1a46bdd2f826",
+      "git_sha": "c41ec95a210c301a91b4c605c8ac5c69f8258ed9",
+      "bytes": 1793
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/independent-visual-review.json",
+      "sha256": "33f11da30b155c6ce134c9e71155ac5bca84145c13da1fd9782f71e3d2106eea",
+      "git_sha": "c049d58e855099f6f1eff2cf3d57db99506967d2",
+      "bytes": 19642
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/installed-instrumentation.txt",
+      "sha256": "ff6bed06adf9915f4b0df1ff869adb53845408d0ea414c79e4bf37709e8cba58",
+      "git_sha": "dc7926534602b89b6a8ae931df016204e144066b",
+      "bytes": 114
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/instrumentation-process-status.json",
+      "sha256": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd",
+      "git_sha": "54b41e4f79afbf59269dd13a111a1a53d58c2f11",
+      "bytes": 41
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/instrumentation-result.json",
+      "sha256": "387bee0418848c443064885c757b06e55e72c87213d312f0430d1a46bdd2f826",
+      "git_sha": "c41ec95a210c301a91b4c605c8ac5c69f8258ed9",
+      "bytes": 1793
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/instrumentation.txt",
+      "sha256": "19e77d1ed4de341a67f65a44110ec155a85b2a9509c8d75ece6d62e1c049ff99",
+      "git_sha": "5eb113bf75221b600257effe9d2ada676d167480",
+      "bytes": 4735
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm-lint-verification.json",
+      "sha256": "d702b3d5ebb5ccf7dff811e8293d41e6d804e62c96cd9052dc88c8db84f9fd9c",
+      "git_sha": "ce0d8e3496409c8584bd5af508e857abcc4b1122",
+      "bytes": 2050
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "sha256": "30fc20a381d5020c427b3eb5e42b24908c05881e74d9ac0954d076ef7d11cb75",
+      "git_sha": "b262d5ea564de5191cedc4409aa616f673f609f2",
+      "bytes": 1358
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "sha256": "5af9e30b9991be89ff8acf82e277854865b355650b89111ac8e98c84fba9d754",
+      "git_sha": "a4a4b327da0fc79232745852bc845a18adf895be",
+      "bytes": 4391
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "sha256": "48e12fc60bef0cc7ec4c60cf694172f983ebb76740d3c74fd702db035326b7fa",
+      "git_sha": "ba782b445ce297f9741a65854f29cd1cc018e9ec",
+      "bytes": 1106
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "sha256": "fc716506fc20b1019319340783a887a07d125144fe039f7adf5a11725473a764",
+      "git_sha": "c4a5bf54fe9ce3b7762c33f57471bba7cdde11d0",
+      "bytes": 1830
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "sha256": "09e7a4f7752e3841552c3222f64707b6b7e4fd3c92e09fd73477ccb443563718",
+      "git_sha": "6101cde26bd1d0725c6565975c3e7414bfb31528",
+      "bytes": 2216
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "sha256": "16ae4c33412c4cfdd3f4f80869b7e07918da688be40111ae5ddaaeee796535e5",
+      "git_sha": "048ca1c602f6e1f7a68086b9efe8dda38be261bc",
+      "bytes": 958
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+      "sha256": "6a72c9d8ef75c924274b8615a510807aabbb15915c2cd82d57685b58b133b43d",
+      "git_sha": "b639cc652b8a79b886b33d21c337229ccd77acbf",
+      "bytes": 807
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/jvm/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "sha256": "7e8910d5a408aa5274439f970ef852caf1e0301af9a09f3acae48853a6cb7960",
+      "git_sha": "f7687e115984e9ab20f3f750bc8e9f463f251abc",
+      "bytes": 996
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/lint-results-debug.txt",
+      "sha256": "bf57fa3650d5b2c26fad8afb9ff2405155c491ed57374e7524ce6d267a89bbb8",
+      "git_sha": "0b243cb60cf842acce25211578b725971a181e55",
+      "bytes": 12403
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/lint-results-debug.xml",
+      "sha256": "dac00e12373baa358a485b4c1326210a197b61a61febfeb5ae4d081908b324c4",
+      "git_sha": "4dcd081ca455b29316c45cec682ad0502dd5c38a",
+      "bytes": 24717
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/log-observations.json",
+      "sha256": "0aa1613693ace14ebae64ad5f96df1ba9f0edc659980ab54e0a8fc3c1973ee46",
+      "git_sha": "6ff4303a17c8d08bbe8115b9c2abc35196657938",
+      "bytes": 602
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/logcat.txt.gz",
+      "sha256": "ec1d9b9465a5a6190880b28fbe6ea8f09c974cf72b70978fa299556f18b3e79d",
+      "git_sha": "20780bf05c84e9d3e692805c60cd502c44b6a0a0",
+      "bytes": 615937
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/memory-after-tests.txt",
+      "sha256": "8d358401471b53527318fac9801a19782c2be4781aba810ce80896bd26d27eeb",
+      "git_sha": "ddf1d18cf5715b0956f2f1a0611dc3b7288432da",
+      "bytes": 44
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/package.txt",
+      "sha256": "1cfb43313b1af3c3816240b73b97caf2e1eda72ab003ade6c19e26245f431237",
+      "git_sha": "930b6d94a320d15610c53938cf721031d61aa2bd",
+      "bytes": 9325
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/packaged-assets-verification.json",
+      "sha256": "eded9688d37cdf491a7ff6a51b059aaf38af7eafa20aa939f57354514aaae737",
+      "git_sha": "3f70373f06d17b542a545411d80a782b729b8085",
+      "bytes": 1439
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/policy-input-baseline.json",
+      "sha256": "a79b20b2b738970096f075aeb2fec26d8d1736ecaa315a76ae5f945d53093ade",
+      "git_sha": "1b1c2d4edf5922a3857f093adbfe37d45e55d167",
+      "bytes": 513
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/production-validation.json",
+      "sha256": "bde991767c8a17021e481cf9a6686feea99131739300abee5c6aa2320d61ab93",
+      "git_sha": "a90a49dec67146d631a96167250e5bd00363ae69",
+      "bytes": 1201
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshot-verification.json",
+      "sha256": "8e8c0f1dae4dab1897cf59bb4b8d26205c5177811dc182dff0febadd52ca31bf",
+      "git_sha": "acc990b7c6505ad65cc0f00757605af1cc263bac",
+      "bytes": 3454
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/00-welcome-system-light.json",
+      "sha256": "9a4674d9906d024ef4787a7badbbf645e8eb3127669e2daa5e1db5690878477b",
+      "git_sha": "5059a1d834540633b587f9dc6731a479b1fd677d",
+      "bytes": 707
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/00-welcome-system-light.png",
+      "sha256": "884b1978eaecbbcd19dbbe4a2d04a358340d063806241592a1feeda69d515220",
+      "git_sha": "b44a9fff8f60ade297158a07e858d61e127415c4",
+      "bytes": 274606
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/01-tonight-system-light.json",
+      "sha256": "159d73c206c1f2d55a97c9222f2d79abb7ce418019e9f11d4fafd31ed8e04f51",
+      "git_sha": "2eb6491fbd572bcafe88a5f95fe01c0d6234621e",
+      "bytes": 856
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/01-tonight-system-light.png",
+      "sha256": "010b5dc778cdf55d4b0c9e972ae74ff547332291e8f2bf786f03da846a29be21",
+      "git_sha": "2875588c6734e1024413598e90c724ec703866a3",
+      "bytes": 347125
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/02-scene-detail-system-light.json",
+      "sha256": "b1375ce4af5167d62a42fbe77b282dc52f904be9e7f1a4171d3ca9cf19e6d26d",
+      "git_sha": "87aa18d5999a05fa8a14baa8e807771159172764",
+      "bytes": 861
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/02-scene-detail-system-light.png",
+      "sha256": "84cff9c57492f84cf027a83bf90c4cca52ec2bf129db2033b1fde029deaf0d16",
+      "git_sha": "144d7463bd1f889f8b2670623c65639fd3da0260",
+      "bytes": 547414
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/03-apply-preview-system-light.json",
+      "sha256": "a5b57bac6300e8e745c83873ef3a4d8833cb8588955c83a782d9a2faaadff716",
+      "git_sha": "c578d3bca98889ecbaed87c8bba732dbcf8ce279",
+      "bytes": 862
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/03-apply-preview-system-light.png",
+      "sha256": "406f6e155a6e50f8aceec24ef68e012fa9d1dead6f9d6b5dde522a4ef957741f",
+      "git_sha": "5fe6c40d107ba26297a5ecf046126fca5a593c0c",
+      "bytes": 188834
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/04-collection-system-light.json",
+      "sha256": "490e92914e24a7c96b50fa384ea473d5b81e17077265fc8f4d60f2db7e225d73",
+      "git_sha": "6b153cf426e234d93da2e1741f42065f5ca8ebb4",
+      "bytes": 859
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/04-collection-system-light.png",
+      "sha256": "eb6702a4c94725af21920d57be632f4e715ed0389b41a08c746feb23a85a59a9",
+      "git_sha": "efdc8108e8c919c58e3345ca522a84ae30375621",
+      "bytes": 616881
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/05-settings-system-light.json",
+      "sha256": "6141cc8907bd7abf7aaef32a169c468942dad69e94d7507587569e2e44fa35a7",
+      "git_sha": "e189875e69c13ebf9f6a55fed745e296326cd85a",
+      "bytes": 857
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/05-settings-system-light.png",
+      "sha256": "d9dae2f2199785e65f788b85b1845691f92e326a155cac67007e89c8c39e5b44",
+      "git_sha": "a265480eab59f5935a213e39a6490c6ad1b3d6b9",
+      "bytes": 154230
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/06-privacy-system-light.json",
+      "sha256": "a4767acf44684787368b826178f0abd19d85513c13cf736d037f693a2c4c58c9",
+      "git_sha": "d37307727f09ce47b8feb3febe074356689bdfc4",
+      "bytes": 856
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/06-privacy-system-light.png",
+      "sha256": "aaf24eb837ae58a02b78e5770f392cb0391e8f886c85a0cb540c0ad07a32406b",
+      "git_sha": "b649409794d995388b04eae2ec001108ced08250",
+      "bytes": 144390
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/07-after-real-wallpaper-apply.json",
+      "sha256": "d070ccc7fdfd4830c482b7a6bff29127125425d4c5c87949835ae5e39c4bef11",
+      "git_sha": "e0917a52830b7beecdf84da666d2c1547ebdf313",
+      "bytes": 862
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/07-after-real-wallpaper-apply.png",
+      "sha256": "c83e7d84715cfc3ef68dc6b122bc02256b34b5df5c40f4528a61d2d74ad12ff7",
+      "git_sha": "00ca1dcf06122d8840fed17862a7ad2b9642445d",
+      "bytes": 537862
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/08-after-lock-apply.json",
+      "sha256": "2e5139496eda9305f64d0dd3ec36c8d3f8a0920980993322e5067235cc7b2d4e",
+      "git_sha": "62de112b6ed9c1a9aa7009eb69675dbf1dc70ad4",
+      "bytes": 852
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/08-after-lock-apply.png",
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31",
+      "git_sha": "4dcfe847d3774395a3f5f037db376f85643f2ee8",
+      "bytes": 541714
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/09-after-both-apply.json",
+      "sha256": "5126d7d824118a5e1f8203f39675744bb2fef9d29c47a05541306ed2fb7dd2a3",
+      "git_sha": "4b5627a4fa712e91b0e8af5a8c15864da4b52888",
+      "bytes": 852
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/09-after-both-apply.png",
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31",
+      "git_sha": "4dcfe847d3774395a3f5f037db376f85643f2ee8",
+      "bytes": 541714
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/10-tonight-large-type-landscape.json",
+      "sha256": "fb40d1275bb0e9a41df816903c9c3385e6c77661fa548676fb6466d74fb94b63",
+      "git_sha": "47e301d656121c14dcd9bea3ad8063d3b25a2b2e",
+      "bytes": 864
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/10-tonight-large-type-landscape.png",
+      "sha256": "1c506e1f751e59ba86953d3e7579cf5d44747f2d17299c838816a7d2ee9fd421",
+      "git_sha": "2b140b910bcc45ce3026ab3f98a143210d04b07d",
+      "bytes": 163549
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/11-detail-large-type-landscape.json",
+      "sha256": "9a37f0886061d2098a9aa89776801821b40126cee7e25f494defb30cf33ad726",
+      "git_sha": "f9510da24ae59afaad97b79fa27dc158db3d51ba",
+      "bytes": 863
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/11-detail-large-type-landscape.png",
+      "sha256": "cd9665641d26cd3cd604d614af3dc7e038e8d5e6e52b328a50bd13ba42943103",
+      "git_sha": "db6a90494ae53a37251d9e287573cc1ae87c53d0",
+      "bytes": 237828
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12-apply-large-type-landscape.json",
+      "sha256": "680a029552b56c5ad02af323084631956ee1457f90461f0b67f41c2ca324c476",
+      "git_sha": "a947b81597091c1181e6f1c15c83ca107f256257",
+      "bytes": 862
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12-apply-large-type-landscape.png",
+      "sha256": "acd387c4b79abe597e18cec5fd41844d712aaa759da903b7e492f19d8e9a8e69",
+      "git_sha": "f98211d36132f6dac2e47c7d1bdde38097ac6198",
+      "bytes": 84846
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12b-apply-destinations-large-type-landscape.json",
+      "sha256": "232f5e626fae85d26852dcdbc20725559109beea3397d9ad915ea39d45ab749b",
+      "git_sha": "0c4cf835211efb46ade9293197ff01a1f74c1378",
+      "bytes": 876
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "sha256": "12b5b3887f7c88a0028914b7e4e56dff2818ca125259fdd721703b39c245d0e1",
+      "git_sha": "a5cbb45eab1121410e890accc22fbbb92e420780",
+      "bytes": 75229
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/13-collection-large-type-landscape.json",
+      "sha256": "00c813a2f1f1a2bb7c38694d19468a5f20494b130f4fe538eabbe3d0b504e7be",
+      "git_sha": "65bc700aae91d2187c745cfeffe2960ff386d74a",
+      "bytes": 867
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/13-collection-large-type-landscape.png",
+      "sha256": "57db78318da89b10b7cc58951acff4919cbb3f756824b69bb0390b0aa5b4d1e3",
+      "git_sha": "c8d78fb4ee8d4f33d52308f11424b9d4bda029c1",
+      "bytes": 93030
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/14-settings-large-type-landscape.json",
+      "sha256": "24e406dda1f53d1b83e0a4ec6db3d81c523e9dc0b38de7caf7763a11e9944e3b",
+      "git_sha": "6096909b84b77b0c526e1bbcc634f34f5f0cbcf8",
+      "bytes": 865
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/14-settings-large-type-landscape.png",
+      "sha256": "6ca054a4ba021c712738c5ceb56e0d96258e67c59cba6ca31b740036b0352a90",
+      "git_sha": "6c23c350215e5928029d21e66db47129b92eaa1c",
+      "bytes": 120714
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/configuration-restoration.json",
+      "sha256": "e3b3711d4759ed9bc96f0b9f1f42aae903462c7af66c2938d1d550e7daf101e3",
+      "git_sha": "09e25be180820a00ee0a497119a5ff15829a62b1",
+      "bytes": 1223
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/large-type-progress.json",
+      "sha256": "d979e8008a895d69c807fc18ec47a51059c099283d48042473a21d47d2d0c4fa",
+      "git_sha": "fd208f0e75871d4d2c3a51009f884202f57606f2",
+      "bytes": 7232
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/memory-lifecycle.json",
+      "sha256": "6df2452359edcec63f0e071c27d0d55d4d1f28efc18d2bbdac7e24df77b2460e",
+      "git_sha": "b47006f913bd37687709efa5a47d46ad4ea60684",
+      "bytes": 3935
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/ordinary-worker.json",
+      "sha256": "68a0b594073a35cb53090a475dabe6d91de48ae83ca03e4802192476274b96f0",
+      "git_sha": "99ccc3b33bada4ae4e3956bb1245dd759f6fbefa",
+      "bytes": 1275
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/wallpaper-apply.json",
+      "sha256": "965d03acc4b700097365bda6edff7b81d568d57dc6d32adc146ef9c612f6ae81",
+      "git_sha": "8719cfccd1e80e076d37bd22ef298eafebb69d44",
+      "bytes": 861
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/wallpaper-destinations.json",
+      "sha256": "de1cf4dad7027dba8328e18491f8c6a9ae2e40b047133692b09924a059ee6f59",
+      "git_sha": "d17a38a69f985c3913b230eddfa05bf3e9a85872",
+      "bytes": 1226
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source-snapshot.json",
+      "sha256": "191af6270016854ca1f10b8fb618fa9e4e75b84f0976ce8e1d0d80fb1af7fcb5",
+      "git_sha": "a356bae6541c7337532a2aac7d2f1e5c8e6523b3",
+      "bytes": 3352
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/.github/workflows/android.yml",
+      "sha256": "69dd5a05e1f79a33a1812226dd8a5d6489f61ea01b9bf9661f92fdab71b17ad1",
+      "git_sha": "2c33a94c8008da99d929711f867349456aa43e47",
+      "bytes": 6735
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/.github/workflows/content.yml",
+      "sha256": "4089d64c8394646c11e8a9a7414870add3ba39ba5700f45bc05c2ef7518aba1d",
+      "git_sha": "60d946fe221ec01bd148a1bdab052e7a3420bfff",
+      "bytes": 2053
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/build.gradle.kts",
+      "sha256": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+      "git_sha": "e3c463817e62eac64ec67c55235bf8aa47a6172c",
+      "bytes": 5589
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+      "sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+      "git_sha": "d72f4046ab1ac54de543be4bf930d5ebceb4d1e7",
+      "bytes": 13391
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt",
+      "sha256": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+      "git_sha": "8fdc8ee4fc2f0836e6eca4e1cb354ce369e86670",
+      "bytes": 9900
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+      "git_sha": "065a73223bb18e076f91b5a88391f8c11f97ecab",
+      "bytes": 48752
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/main/java/com/orihon/yoru/YoruApplication.kt",
+      "sha256": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+      "git_sha": "96d1531ef5d0f7f2ff7536728c03840d069fff46",
+      "bytes": 898
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt",
+      "sha256": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+      "git_sha": "372981a327dd7ba5e3e81183f7761dfbeaa4b48d",
+      "bytes": 6820
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt",
+      "sha256": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+      "git_sha": "64c8895b5e63d508fd0af89ebca8903b4c1493c8",
+      "bytes": 1484
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt",
+      "sha256": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+      "git_sha": "67cf1344e830ef06a6e4b481246e59e5ec5603bb",
+      "bytes": 3564
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e",
+      "git_sha": "6ef894257c2ff90449a6584d54f38034f9acbeee",
+      "bytes": 44219
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/tools/ci/device-test-plan.json",
+      "sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "git_sha": "bc1f7352e7bd43653f5dfd7991f3aa6a32fa5cc2",
+      "bytes": 1109
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/source/tools/production/prepare_app_assets.py",
+      "sha256": "f8fdab07714733dc9116a6606789ea00b40dd7eda9cfc41628760e4953089597",
+      "git_sha": "edabfe3e74f328b39293be76fea9e41eacf2a3b6",
+      "bytes": 6141
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/test-plan.json",
+      "sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "git_sha": "bc1f7352e7bd43653f5dfd7991f3aa6a32fa5cc2",
+      "bytes": 1109
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/verification-artifact.json",
+      "sha256": "abdd760e6627d3c0b9b8fb04598f2d809ad2532f7c29bf4ae866ea5f879e2960",
+      "git_sha": "3589510f7340fc5f4cd775ebfdf5854449eee55c",
+      "bytes": 915
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/verified-inputs.json",
+      "sha256": "ec9cfd0fc10fe20a29d847a44b5cc2259e02d27056ecbcab1b786905e85905c3",
+      "git_sha": "e93f22fc51f2d57c4d562af74d3a19e91192007c",
+      "bytes": 1802
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/workflow-metadata.json",
+      "sha256": "df0e4b535ad0e5078281fb8947ab7f90059d8d314549725559501a965f3db54f",
+      "git_sha": "123c32ca626fcd2e4bbfe9b63692bcbfbb0f47fe",
+      "bytes": 10533
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy.json",
+      "sha256": "93414d2aa259e0b1681be5241aaf6eac60f32f7e1a1b320a6e16650950a33207",
+      "git_sha": "a1134e967d3643f2e11dfa249ce2a913aa73f38c",
+      "bytes": 1564
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/apk-permissions.txt",
+      "sha256": "d758e7d9bd5052ddb8134dab71c32ee365ca7cef08c57199078d376e596747aa",
+      "git_sha": "179618f3ce18aaf0ed493563289d53e6adebb5ae",
+      "bytes": 369
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/artifacts.json",
+      "sha256": "16a0f59da6b58a3f8258ee028611495d7ebe3a84ff3550edb1d6f93ce631f326",
+      "git_sha": "e86dbce0e27d67997aa5dfbf1b3979dc4569f3ba",
+      "bytes": 3809
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/build-inputs.json",
+      "sha256": "01e1a7a9fabaa3f26a64a9e2163e76b8a50ff5050b0af3d93b0ac4a175076d69",
+      "git_sha": "6e4c916302047329b1ea5b83f425c5c1c0a1d328",
+      "bytes": 17993
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/build-result.json",
+      "sha256": "4114af3a08be8c3aaff435b003fecb86ef61b4b49cdef51a5881fddf79643152",
+      "git_sha": "00455ef3ddc1fa9ae0154cb8aa34c5ac2c48a3b3",
+      "bytes": 736
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/build.txt",
+      "sha256": "9768ce6a1b917206b2460ab8d6329c6c1f8c2d5fbd6cdfb912b35d76c0f98fba",
+      "git_sha": "83c2b660e411dacf1bfebb7fe784b13b2db71c0c",
+      "bytes": 6767
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/lint-debug.xml",
+      "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249",
+      "git_sha": "4ba110a7b383afb5c74f39a793c121c3f9362454",
+      "bytes": 23664
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/packaging.json",
+      "sha256": "c1da9de496027b286189d13a8b06d20721983847fb4faf0b15b9592ae45061d4",
+      "git_sha": "e21b801ad3df344179ff2af83b1484a356594acd",
+      "bytes": 1356
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/pre-integration-checkpoint.json",
+      "sha256": "9de93b237acf803fa69c9681775dd2f8b93bcc0f6c0ae77690c4c15f4e32ca39",
+      "git_sha": "3e255d7782a3389a8c70441cdb7e2b2251d4e019",
+      "bytes": 11103
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/production-tests.txt",
+      "sha256": "99ae2fdb04fac2b4c331b33f484fd6a2160402bc6d8e059b185e6463f9252593",
+      "git_sha": "0978911137e21f28c0c0c92804715a97210493d0",
+      "bytes": 7237
+    },
+    {
+      "path": "docs/evidence/offline-privacy-policy/ui-source-review.json",
+      "sha256": "41c025e11bf2c114c6cc90f6608e9e84aff8167b35107f3660e997b35f5e36d2",
+      "git_sha": "e365f992123aed60983e49a8bba801f74b0856d5",
+      "bytes": 3102
+    },
+    {
+      "path": "docs/evidence/privacy-workflow-inputs.json",
+      "sha256": "240be9ebce5bd656aa1b05cc5941817b7024c918f54dd4b76d27b4a8fc3fbf14",
+      "git_sha": "21e06e9075206274464ea95f84aa25ea1dd13d27",
+      "bytes": 1470
+    },
+    {
+      "path": "docs/evidence/privacy-workflow-inputs/actionlint.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "docs/evidence/privacy-workflow-inputs/exact-filter.patch",
+      "sha256": "ebfd555c11e72cb65f884b63139c02acdee647e8b81b235aa563f05a4d8ea4b7",
+      "git_sha": "917945b336f3835a30466f6c162fbe307f1db25c",
+      "bytes": 1117
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy.json",
+      "sha256": "3bf516f3ed3c7addafb33c78c9933f1e366d6c9d56aef7cfa89798bb9e585c89",
+      "git_sha": "0144a1bf61ddd0525af117b2d655590a0a3ca01d",
+      "bytes": 15699
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/apk-permissions.txt",
+      "sha256": "d758e7d9bd5052ddb8134dab71c32ee365ca7cef08c57199078d376e596747aa",
+      "git_sha": "179618f3ce18aaf0ed493563289d53e6adebb5ae",
+      "bytes": 369
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/artifacts.json",
+      "sha256": "4d60dcb3206d3c6b40bb638e5b6361ebbabcc471f0457ee15e63a7af4e9db241",
+      "git_sha": "939ac70c4a85f8e3524aa97540d51aac6e39d90a",
+      "bytes": 4843
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/build-inputs.json",
+      "sha256": "507238c8eabb4feba176ec65264cddcd0e13ef5aa8396af46e8031ce34b1a66b",
+      "git_sha": "70971f3da946d9a184b1ea1428f5c123551a1865",
+      "bytes": 29713
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/build-result.json",
+      "sha256": "254d0f743040c2a1491aa6165d2033dfbbda6600da8629e1709b0feb41c301a6",
+      "git_sha": "9d3b03f5983c75ae7b23d05be0310e8ee7c77275",
+      "bytes": 1448
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/build.txt",
+      "sha256": "eb2d2ec0b0273c834fb4b6a8da4e3e0a2ed730cdc0bafe031ed86dfb206f7360",
+      "git_sha": "c27549164527d2b1718f36999b2524250aae4af8",
+      "bytes": 7085
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/feedback-baseline-diagnosis.json",
+      "sha256": "7bc92e070ea5e5692b2bc0451f1ac7344091a325e2afeeedbe8381b051561596",
+      "git_sha": "955c3011049ebdb28591e84ec4503d8255b75240",
+      "bytes": 4976
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/feedback-source-review.json",
+      "sha256": "3f26704f1a83eb71d3a8684d87c28493bd2214869220d02e927fdb4fbd5656a7",
+      "git_sha": "f86f7142b6b5a0018946e5a7d893d30eea65dc0e",
+      "bytes": 1620
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/feedback-test-review.json",
+      "sha256": "b5b14aca4c9aaf73fa0008c55a136fc8e0824a65689ccae7d2c884885435f1b4",
+      "git_sha": "ea45218c7a8781372fee74e87cf3373bf46b906e",
+      "bytes": 2022
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/host-tests.txt",
+      "sha256": "4a5c9373823b9a258870d768ca4ba0e8a5586cfeb6ac17c77c4d5b642200d080",
+      "git_sha": "1cbc6a94abd2ba7b17609c6f7f862be522f1fa11",
+      "bytes": 4947
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/independent-checkpoint-review.json",
+      "sha256": "2e42e0111df9ca6a5776fe722f93132ae21c90316bc71fe3e4756fb140747236",
+      "git_sha": "05d2df63cacbee3ab98ef7ea71160f1b530a1e40",
+      "bytes": 2108
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/lint-debug.xml",
+      "sha256": "2cb72aaaced9d8bf1946576158e412f3c61498dba7a4bb55f1f5088528bdf503",
+      "git_sha": "fad8197fb31b1fa6108a9f8d8d8f4362f6b65cc9",
+      "bytes": 23664
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/privacy-coverage-review.json",
+      "sha256": "667fd436476ec7f71318500f1a15269fec8cbe369ecc29e117b030cbae659478",
+      "git_sha": "e6193951198ac831d9f96988c3ff09b025194606",
+      "bytes": 2173
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/production-tests.txt",
+      "sha256": "3bfa41f09077000587c40b270e9e2858fec7168c83d6cac45be9e9465a43225b",
+      "git_sha": "a0bc917957d1e4f9a246ab255525305f0f9b7cb2",
+      "bytes": 7237
+    },
+    {
+      "path": "docs/evidence/product-ui-privacy/verify-policy-inputs.init.gradle",
+      "sha256": "11df76c3b7409c936d35b6cbda010def4a3af8d7ab9efb13a694bbb7db82cb99",
+      "git_sha": "65b2174d70ed94b3a4003956a4dff28d8b912a8c",
+      "bytes": 1269
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "3f2abb5c378f48854de63baf9a66a430a79672af542e74c919d7aa32693b68f5",
+      "git_sha": "a8157716dc24e0bf33652bd71f0ec69dd9f94924",
+      "bytes": 45978
+    },
+    {
+      "path": "production/receipts/001-lighting-revision.json",
+      "sha256": "dc42e6d481ea9e46a33eac85d261188d71789fd091a825134ba380a47b5460b7",
+      "git_sha": "155e48de7260d470eff5a79695c30534542ba21b",
+      "bytes": 6051
+    },
+    {
+      "path": "release/PLAY_DECLARATIONS.md",
+      "sha256": "5b0b63bf8774e779c9597e9732c994dc87ca058979851522de71000aa7a21a6a",
+      "git_sha": "2a688fe0b1e41428dcf71424fd8298c6d9a0e3ee",
+      "bytes": 9636
+    },
+    {
+      "path": "release/PRIVACY_POLICY.md",
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "git_sha": "bb46927702635014b0a92ad8e096bb33c8aa21ee",
+      "bytes": 4373
+    },
+    {
+      "path": "tools/production/prepare_app_assets.py",
+      "sha256": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905",
+      "git_sha": "6aad2cb31940d76d2e7e87fc168c91a6067328eb",
+      "bytes": 6910
+    },
+    {
+      "path": "tools/production/test_production.py",
+      "sha256": "fb51e409c24ae02890f8eaf5a80b8f94f04ccb1644d91374333c890c1cf5cdc3",
+      "git_sha": "62b4dd9de73f7d37704db2096b47cfeb461b549a",
+      "bytes": 20129
+    }
+  ],
+  "decoded_images": [
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/00-welcome-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "884b1978eaecbbcd19dbbe4a2d04a358340d063806241592a1feeda69d515220"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/01-tonight-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "010b5dc778cdf55d4b0c9e972ae74ff547332291e8f2bf786f03da846a29be21"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/02-scene-detail-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "84cff9c57492f84cf027a83bf90c4cca52ec2bf129db2033b1fde029deaf0d16"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/03-apply-preview-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "406f6e155a6e50f8aceec24ef68e012fa9d1dead6f9d6b5dde522a4ef957741f"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/04-collection-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "eb6702a4c94725af21920d57be632f4e715ed0389b41a08c746feb23a85a59a9"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/05-settings-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "d9dae2f2199785e65f788b85b1845691f92e326a155cac67007e89c8c39e5b44"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/06-privacy-system-light.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "aaf24eb837ae58a02b78e5770f392cb0391e8f886c85a0cb540c0ad07a32406b"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/07-after-real-wallpaper-apply.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "c83e7d84715cfc3ef68dc6b122bc02256b34b5df5c40f4528a61d2d74ad12ff7"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/08-after-lock-apply.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/09-after-both-apply.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/10-tonight-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "1c506e1f751e59ba86953d3e7579cf5d44747f2d17299c838816a7d2ee9fd421"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/11-detail-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "cd9665641d26cd3cd604d614af3dc7e038e8d5e6e52b328a50bd13ba42943103"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12-apply-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "acd387c4b79abe597e18cec5fd41844d712aaa759da903b7e492f19d8e9a8e69"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "12b5b3887f7c88a0028914b7e4e56dff2818ca125259fdd721703b39c245d0e1"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/13-collection-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "57db78318da89b10b7cc58951acff4919cbb3f756824b69bb0390b0aa5b4d1e3"
+    },
+    {
+      "path": "docs/evidence/ci-87e0698/screenshots/14-settings-large-type-landscape.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "sha256": "6ca054a4ba021c712738c5ceb56e0d96258e67c59cba6ca31b740036b0352a90"
+    }
+  ]
+}

@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
   "artwork_source": "artwork/001/master.png",
-  "artwork_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
+  "artwork_sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+  "promotional_publication": {
+    "status": "prepared_requires_review",
+    "publication_allowed": false,
+    "source_scene_id": "001",
+    "source_artwork_status": "approved",
+    "source_master_sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+    "governing_owner_commit": null,
+    "reason": "Prepared derivatives require independent promotional review and project release gates; source artwork approval does not approve store publication.",
+    "affected_artifacts": [
+      "branding/feature-layout.svg",
+      "release/google-play/graphics/feature-1024x500.png"
+    ]
+  },
   "native_artwork_dimensions": [
     841,
     1870
@@ -15,8 +28,8 @@
   "artifacts": [
     {
       "path": "branding/feature-layout.svg",
-      "bytes": 558050,
-      "sha256": "2e9a60c21441a6c68d75a1a923dc513d047eb1ed1722ae56b929eccba1637fe1"
+      "bytes": 456050,
+      "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392"
     },
     {
       "path": "branding/logo-horizontal-dark.svg",
@@ -90,8 +103,8 @@
     },
     {
       "path": "release/google-play/graphics/feature-1024x500.png",
-      "bytes": 437587,
-      "sha256": "e61236dcf911e3cd10f54463cd0bd36ce430e26b6e908f1748b8836f0d8c4371",
+      "bytes": 364203,
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
       "width": 1024,
       "height": 500,
       "mode": "RGB"
@@ -108,18 +121,5 @@
   "device_mask_validation": "not performed; 48px and 96px files are deterministic size previews, not device screenshots",
   "illustrative_mask_previews": "circle and rounded square; native foreground survives both. OEM adaptive motion and actual launcher rendering remain unverified.",
   "trademark_clearance": "not performed",
-  "external_publication": "not performed",
-  "promotional_publication": {
-    "status": "provisional_development_asset",
-    "publication_allowed": false,
-    "source_scene_id": "001",
-    "source_artwork_status": "provisional",
-    "source_master_sha256": "1345b80581534aca9c25dab0b9dc88c5d6abda7c4248383a252a7462bf18c00e",
-    "governing_owner_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-    "reason": "Scene001 artistic approval is reopened. Recalibrate and approve the artwork, refresh its promotional derivatives, then independently review the final graphic.",
-    "affected_artifacts": [
-      "branding/feature-layout.svg",
-      "release/google-play/graphics/feature-1024x500.png"
-    ]
-  }
+  "external_publication": "not performed"
 }

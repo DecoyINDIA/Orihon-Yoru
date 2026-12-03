@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "status": "public_html_candidate_verified_console_entry_and_play_acceptance_pending",
+  "prepared_policy_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+  "canonical_source": "release/PRIVACY_POLICY.md",
+  "source_commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+  "canonical_bytes": 4373,
+  "canonical_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "observed_checks": [
+    {
+      "name": "rendered_main_after401",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+      "final_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "checked_at_utc": "2026-12-03T16:23:39.994074+00:00",
+      "authorization_or_cookies_sent": false,
+      "default_tls_verification": true,
+      "bytes": 198724,
+      "sha256": "90a4080885eb7c69f2f374820b98502bff97594ca4dd17ed54bf6d35ad506206",
+      "rendered_article_count": 1,
+      "visible_policy_matches_current_canonical": true,
+      "article_edit_controls": [],
+      "article_text_sha256": "19217570fe10a98f42c8730be9d4e12c6b9fe2bc0e1ec8d36072217d8cdbfb7c"
+    },
+    {
+      "name": "raw_401",
+      "url": "https://raw.githubusercontent.com/DecoyINDIA/Orihon-Yoru/4017193fb57a49346b621410bd1f4b6de9fd5894/release/PRIVACY_POLICY.md",
+      "final_url": "https://raw.githubusercontent.com/DecoyINDIA/Orihon-Yoru/4017193fb57a49346b621410bd1f4b6de9fd5894/release/PRIVACY_POLICY.md",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "content_disposition": null,
+      "checked_at_utc": "2026-12-03T16:23:39.995031+00:00",
+      "authorization_or_cookies_sent": false,
+      "default_tls_verification": true,
+      "bytes": 4373,
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "byte_exact_published_canonical": true
+    }
+  ],
+  "method": "Anonymous urllib HTTPS GET using default certificate/hostname verification and no Authorization/Cookie headers; actual HTML article data parsed and compared after ordinary Markdown rendering and whitespace normalization. Exact raw bytes independently verified at the published commit. No browser session, account, external message or settings mutation.",
+  "choice_rationale": "Use the existing rendered HTML page as the prepared Console URL. It serves the canonical policy without a login wall or editable article controls. The raw text endpoint is integrity evidence. A separate Pages service or publisher hosting decision is not needed for this candidate.",
+  "observations_vs_inference": {
+    "observed": [
+      "HTTP 200, HTML content type and no download disposition at the main URL.",
+      "The actual rendered policy article matches the published canonical content.",
+      "The actual article has no editable controls.",
+      "Commit-pinned raw content exactly matches the canonical 4373 bytes."
+    ],
+    "inferred": "These observations make the existing rendered page a reasonable candidate under the published standard-webpage criteria. They do not establish Google Play acceptance or every regional/browser condition."
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859455",
+      "checked_on": "2026-12-03",
+      "supports": "Public standard non-editable webpage, valid HTTPS delivery, no login/geographical restriction, actual Console URL entry."
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10144311",
+      "checked_on": "2026-12-03",
+      "supports": "In-app policy text/link, app identification, data-handling and retention/deletion disclosure, developer information and contact/inquiry mechanism."
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files",
+      "checked_on": "2026-12-03",
+      "supports": "Changes to another user repository are proposed through a fork/pull request; public reading is distinct from anonymous editing of the governing source."
+    }
+  ],
+  "limitations": [
+    "The checks were made from one execution environment; worldwide access and all mobile browser presentations are not established.",
+    "The URL has not been entered in Play Console and no Google Play acceptance is claimed.",
+    "The rendered GitHub page includes repository navigation and depends on GitHub availability; no dedicated hosting service was enabled.",
+    "The existing public tracker is the disclosed contact mechanism. No publisher email or legal identity was invented.",
+    "This record does not claim a new device run. The full-policy and exact-feedback assertions belong to the separate 4017193 Android run."
+  ],
+  "declaration_update": {
+    "path": "release/PLAY_DECLARATIONS.md",
+    "previous_sha256": "5b0b63bf8774e779c9597e9732c994dc87ca058979851522de71000aa7a21a6a",
+    "current_sha256": "f740b4540b5b0eb3ace7a1c5e62057eb642c323b20f4e60a0699be769ed68493"
+  },
+  "evidence_sha256": {
+    "anonymous-http-verification.json": "b0bd2b49611c65f68d6bb46eba63e491a1155df9e9297bd4a343fdb2fe90a868",
+    "published-canonical-policy.md": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "rendered-policy-article.txt": "19217570fe10a98f42c8730be9d4e12c6b9fe2bc0e1ec8d36072217d8cdbfb7c"
+  }
+}

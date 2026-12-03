@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "task": "Refresh prepared feature graphic to approved scene001",
+  "verified_at_utc": "2026-12-03T16:21:04.423061+00:00",
+  "status": "verified_and_independently_reviewed_for_integration_pending_root_commit",
+  "reason": "Previous promotional PNG and embedded-art SVG retained superseded scene001. Reuse the existing renderer and exact layout with the current approved master.",
+  "source": {
+    "scene_id": "001",
+    "status": "approved",
+    "source_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "master": {
+      "path": "artwork/001/master.png",
+      "bytes": 1862935,
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+    },
+    "metadata": {
+      "path": "artwork/001/metadata.json",
+      "bytes": 1869,
+      "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731"
+    }
+  },
+  "current_approved_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061"
+  ],
+  "calibration": {
+    "approved_count": 4,
+    "planned_count": 12,
+    "complete": false,
+    "full_catalogue_count": 366
+  },
+  "changed_artifacts": [
+    {
+      "path": "branding/feature-layout.svg",
+      "bytes": 456050,
+      "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392"
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "bytes": 364203,
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB"
+    }
+  ],
+  "retained": {
+    "renderer": {
+      "path": "branding/build_assets.py",
+      "bytes": 12502,
+      "sha256": "7d789a56665a40f1e905e942257c163afdfedb2102d74f85d7ea480d9df07c43"
+    },
+    "other_generated_artifacts_count": 12,
+    "native_app_sources_and_icons_unchanged": true,
+    "original_historical_review": {
+      "path": "branding/review-before-artistic-recalibration.json",
+      "bytes": 5202,
+      "sha256": "c0bead942d1c15d74f13e4715f163167c56501a4f40a8ef058b01ad4fa1ec4a6"
+    },
+    "prior_current_review": {
+      "path": "docs/evidence/brand-feature-refresh/previous-current-review.json",
+      "bytes": 7341,
+      "sha256": "d2b12582e168e69318d81bd181559557fbda0247124769598b96a568a6379126"
+    }
+  },
+  "verification": {
+    "technical": {
+      "path": "docs/evidence/brand-feature-refresh/technical-verification.json",
+      "bytes": 6447,
+      "sha256": "98d8540ce765ce41f246a8badee875d51d935e9270f18b83ea0bfb3c24a2f831"
+    },
+    "review": {
+      "path": "branding/review.json",
+      "bytes": 12201,
+      "sha256": "b34acf13d1fd106d03e895d6cb8a1ade0610d776a9d35b1590e7f7e087fbf0d9"
+    },
+    "source_audit": {
+      "path": "docs/evidence/brand-feature-refresh/source-brand-audit.json",
+      "bytes": 13283,
+      "sha256": "3711455c46ff43f28fca9a9f12129ccea442605cadf1883b66f3c36d7509bbf0"
+    },
+    "repeat_generation_identical": true,
+    "embedded_svg_crop_matches_approved_source": true,
+    "svg_non_image_geometry_unchanged": true,
+    "png_1024x500_rgb_no_alpha": true,
+    "current_ui_privacy_41_file_scope_unchanged": true,
+    "android_build_required_for_this_content_only_task": false
+  },
+  "pixel_review": {
+    "preparer": {
+      "id": "engineering_audit",
+      "role": "current promotional derivation and actual-pixel inspection; did not author the existing brand layout",
+      "inspected": [
+        {
+          "path": "release/google-play/graphics/feature-1024x500.png",
+          "bytes": 364203,
+          "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
+          "width": 1024,
+          "height": 500,
+          "mode": "RGB"
+        },
+        {
+          "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+          "bytes": 102241,
+          "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+        },
+        {
+          "path": "docs/evidence/brand-feature-refresh/feature-svg-1024x500.png",
+          "bytes": 403660,
+          "sha256": "2a8de20826ecf419f65e7b3dc2f0e796ff57adf952b23748b1772a768743395c"
+        }
+      ],
+      "verdict": "approved_for_promotional_integration",
+      "findings": [
+        "The complete folded train and both near-side drivers remain visible with the coaches inside the right edge.",
+        "The golden headlamp pool follows the curved track without competing with the product name.",
+        "The same fold-book mark, outlined wordmark and two-line tagline remain readable at1024x500 and512x250.",
+        "The crop intentionally omits the upper quiet wallpaper field and part of the outer loop; the full portrait wallpaper is unchanged.",
+        "The actual SVG render retains the same hierarchy and framing."
+      ],
+      "limitations": [
+        "The marketing derivative is not an app screenshot or a device-wallpaper crop test.",
+        "No physical OLED, OEM, launcher, native splash, About, trademark or store-context verification is conferred."
+      ]
+    },
+    "independent": {
+      "id": "root",
+      "role": "independent actual-pixel challenge of the refreshed promotional graphic",
+      "inspected": [
+        {
+          "path": "release/google-play/graphics/feature-1024x500.png",
+          "bytes": 364203,
+          "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f"
+        },
+        {
+          "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+          "bytes": 102241,
+          "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+        }
+      ],
+      "verdict": "approved_for_promotional_integration",
+      "finding": "Readable wordmark/tagline, distinct fold-book mark, complete folded train and both drivers, coherent light-to-track gesture and adequate side clearance. No fake screenshot, completion or4K claim.",
+      "authorization_scope": "Exact prepared graphic integration only; no external store publication."
+    }
+  },
+  "publication": {
+    "external_publication": false,
+    "allowed_for_promotional_integration": true,
+    "store_release_ready": false,
+    "remaining": "Project release gates, actual store context and final store requirements remain; artwork and calibration completion are not established by this graphic."
+  },
+  "limitations": [
+    "No new image generation or artwork modification.",
+    "The renderer temporarily supersamples to antialias the layout; source resolution remains841x1870.",
+    "No app screenshot, native launcher/splash/About, physical OLED, OEM, trademark or Play acceptance claim.",
+    "No app/core/dependency/build source, icon, workflow, ledger or frozen UI/privacy file changed."
+  ],
+  "files_changed": [
+    "branding/asset-manifest.json",
+    "branding/feature-layout.svg",
+    "branding/review.json",
+    "docs/BRAND.md",
+    "release/google-play/graphics/feature-1024x500.png"
+  ]
+}

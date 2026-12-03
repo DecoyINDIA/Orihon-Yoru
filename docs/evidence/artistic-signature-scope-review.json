@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:28:19.317013+00:00",
+  "reviewer": "/root/engineering_audit",
+  "verdict": "no_factual_or_scope_correction_required",
+  "sources": [
+    {
+      "path": "docs/ARTISTIC_SIGNATURE.md",
+      "sha256": "14f72f1fc5dd361c4ccb8bbf7a767cb2e589613f8dc3d7c39be93d527e1535ad"
+    },
+    {
+      "path": "docs/evidence/calibration-four-artworks.json",
+      "sha256": "73dd3bde7d7c564f394a3286feeca6a7d93818698533206676940221fd438847"
+    }
+  ],
+  "relative_links_checked": 6,
+  "broken_or_outside_repository_links": 0,
+  "asset_hashes_checked": 12,
+  "metadata_hashes_checked": 4,
+  "approved_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061"
+  ],
+  "observations": [
+    "Working direction is explicitly four of twelve calibration scenes, with the larger collection incomplete.",
+    "Owner preference is confined to the restored013 artwork; it is not recast as a general rejection of other media.",
+    "Curved wet-folded sheets remain permitted; construction must remain readable rather than imposing uniform angular facets.",
+    "The exact processed/crop review boundary and physical-display, launcher and native-resolution qualifications remain explicit.",
+    "All linked reviews exist and all copied source/asset bindings still match current approved files."
+  ],
+  "limitations": [
+    "This is a factual/scope/link review; it does not confer new artwork or device approval.",
+    "The reviewer authored the historical four-artwork checkpoint, so review of that copied note is an identity/consistency check rather than an independent new visual judgment."
+  ],
+  "mutations": "Only this research review record was written."
+}

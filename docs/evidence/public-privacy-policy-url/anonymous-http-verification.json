@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+  "canonical_policy_bytes": 4373,
+  "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "checks": [
+    {
+      "name": "rendered_main_after401",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+      "final_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/main/release/PRIVACY_POLICY.md",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_disposition": null,
+      "checked_at_utc": "2026-12-03T16:23:39.994074+00:00",
+      "authorization_or_cookies_sent": false,
+      "default_tls_verification": true,
+      "bytes": 198724,
+      "sha256": "90a4080885eb7c69f2f374820b98502bff97594ca4dd17ed54bf6d35ad506206",
+      "rendered_article_count": 1,
+      "visible_policy_matches_current_canonical": true,
+      "article_edit_controls": [],
+      "article_text_sha256": "19217570fe10a98f42c8730be9d4e12c6b9fe2bc0e1ec8d36072217d8cdbfb7c"
+    },
+    {
+      "name": "raw_401",
+      "url": "https://raw.githubusercontent.com/DecoyINDIA/Orihon-Yoru/4017193fb57a49346b621410bd1f4b6de9fd5894/release/PRIVACY_POLICY.md",
+      "final_url": "https://raw.githubusercontent.com/DecoyINDIA/Orihon-Yoru/4017193fb57a49346b621410bd1f4b6de9fd5894/release/PRIVACY_POLICY.md",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "content_disposition": null,
+      "checked_at_utc": "2026-12-03T16:23:39.995031+00:00",
+      "authorization_or_cookies_sent": false,
+      "default_tls_verification": true,
+      "bytes": 4373,
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "byte_exact_published_canonical": true
+    }
+  ]
+}

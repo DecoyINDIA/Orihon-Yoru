@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "engineering_audit",
+  "status": "four_artwork_checkpoint_of_twelve_planned_calibration_scenes",
+  "calibration_complete": false,
+  "planned_calibration_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "067",
+    "109",
+    "200",
+    "217",
+    "247",
+    "259",
+    "314",
+    "366"
+  ],
+  "approved_checkpoint_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061"
+  ],
+  "remaining_calibration_count": 8,
+  "basis": "Actual native views of current001/013/037/061, independent001/061 processed-asset reviews and exact current metadata/asset-hash checks. This is a visual-direction checkpoint, not a new numeric ranking or wholesale collection approval.",
+  "asset_bindings": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "metadata_sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "focal_point": [
+        0.55,
+        0.5
+      ],
+      "assets": {
+        "master": {
+          "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+          "width": 841,
+          "height": 1870
+        },
+        "wallpaper": {
+          "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+          "width": 841,
+          "height": 1870
+        },
+        "thumbnail": {
+          "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+          "width": 360,
+          "height": 800
+        }
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "metadata_sha256": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+      "focal_point": [
+        0.64,
+        0.48
+      ],
+      "assets": {
+        "master": {
+          "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+          "width": 841,
+          "height": 1870
+        },
+        "wallpaper": {
+          "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "width": 841,
+          "height": 1870
+        },
+        "thumbnail": {
+          "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+          "width": 360,
+          "height": 800
+        }
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "metadata_sha256": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+      "focal_point": [
+        0.535,
+        0.48
+      ],
+      "assets": {
+        "master": {
+          "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+          "width": 810,
+          "height": 1800
+        },
+        "wallpaper": {
+          "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "width": 810,
+          "height": 1800
+        },
+        "thumbnail": {
+          "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+          "width": 360,
+          "height": 800
+        }
+      }
+    },
+    {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "metadata_sha256": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+      "focal_point": [
+        0.48,
+        0.48
+      ],
+      "assets": {
+        "master": {
+          "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+          "width": 841,
+          "height": 1870
+        },
+        "wallpaper": {
+          "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "width": 841,
+          "height": 1870
+        },
+        "thumbnail": {
+          "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+          "width": 360,
+          "height": 800
+        }
+      }
+    }
+  ],
+  "scene_decisions": [
+    {
+      "scene_id": "001",
+      "contribution": "A moving landscape organized by the train, an illuminated next bend and receding mountain folds. The light unifies the route instead of illuminating every scenic object equally.",
+      "retain": "Two near-side drivers, paper-built locomotive, contextual Batasia loop/monument and subordinate steam.",
+      "watch": "Repeated terraces and theatrical amber spread should not become defaults for later landscapes."
+    },
+    {
+      "scene_id": "013",
+      "contribution": "The owner-preferred upright beacon, folded red/cream tower, mangrove canopy and reflective channel establish a clear relationship between subject and setting.",
+      "retain": "Recognizable material geometry and the deliberately constructed translucent beam; preserve this exact owner-selected artwork.",
+      "watch": "Do not copy its specimen-like vertical layout or repeated canopy arrangement into unrelated scenes."
+    },
+    {
+      "scene_id": "037",
+      "contribution": "A close ritual boat, sparse receding companions and a lamp interacting with folded sail/hull create an intimate moment and real scale relationships.",
+      "retain": "One dominant vessel with secondary activity genuinely in the distance; local amber light reveals paper thickness and folds.",
+      "watch": "Avoid turning other scenes into evenly spaced displays of independently glowing objects."
+    },
+    {
+      "scene_id": "061",
+      "contribution": "An architectural close view uses raking cold light, hollow folded channels, a lotus centre and an elephant frieze to make construction and cultural identity inseparable.",
+      "retain": "Structural sheet edges and open sections rather than a solid object with a paper texture applied.",
+      "watch": "Round mechanical subjects need identity-bearing ornament/context; texture and radial geometry alone can read as a generic gear."
+    }
+  ],
+  "collection_decisions": [
+    "Use paper construction as the common language: creases, sheet returns, seams, edge thickness and form must agree. A rough surface texture alone is insufficient.",
+    "Give each scene one clear light and narrative hierarchy. Darkness may suppress secondary objects while retaining enough contour and local contrast to understand the craftsmanship.",
+    "Maintain composition variety: these four already offer an S-shaped route, a vertical landmark, an intimate diagonal vessel and a cropped architectural encounter. Do not turn their shared quiet top into identical subject placement.",
+    "Treat the upper-quarter quiet area and crop tolerance as per-scene framing decisions. The four accepted focal points differ; no global centre or downward-offset rule is justified.",
+    "Keep current approved work as comparison references, with explicit owner preference for013 preserved. New scenes must earn their own identity rather than reproduce a calibration composition.",
+    "The small set is increasingly coherent but cannot establish diversity or artistic consistency across366 scenes. Finish the planned calibration and use similarity reports only to direct actual human-style visual comparison."
+  ],
+  "next_assigned_calibration_scene": {
+    "scene_id": "259",
+    "title": "Queen of the Night Bloom",
+    "purpose": "Test organic wet-folded, curved translucent paper and cool diffuse light, extending beyond the four strongly geometric constructions.",
+    "review_targets": [
+      "A coherent single flower built from convincing curved sheets, with intentional layering rather than a generic glowing white flower.",
+      "Retained petal detail and depth under soft cool light; no need to copy the previous amber-lamp formula.",
+      "Quiet upper area and complete focal form in native, thumbnail and9:16/20/22 checks."
+    ],
+    "generation_status_by_this_reviewer": "None; creator assignment and any future independent challenge remain separate."
+  },
+  "shared_release_qualifications": [
+    "Current native assets remain below1080-pixel portrait width. These approvals do not establish physical-device sharpness or native4K detail.",
+    "Physical-OLED black crush and additional manufacturer/launcher crops remain unverified.",
+    "No new artwork generation, asset changes, approval changes or production-document edits were performed for this note."
+  ]
+}

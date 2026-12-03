@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-03T16:20:04.437296+00:00",
+  "scope": "Existing promotional renderer, approved scene001 source and two feature derivatives only; no app, icon, wallpaper or renderer source change.",
+  "renderer_unchanged": true,
+  "source_inputs": [
+    {
+      "path": "branding/build_assets.py",
+      "bytes": 12502,
+      "sha256": "7d789a56665a40f1e905e942257c163afdfedb2102d74f85d7ea480d9df07c43"
+    },
+    {
+      "path": "branding/requirements.txt",
+      "bytes": 33,
+      "sha256": "2e97d6c43568df17608a4707fc8ed257aa02d398b76ba53fd46a3b4b10111bf7"
+    },
+    {
+      "path": "artwork/001/master.png",
+      "bytes": 1862935,
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+    },
+    {
+      "path": "artwork/001/metadata.json",
+      "bytes": 1869,
+      "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_yoru_mark.xml",
+      "bytes": 574,
+      "sha256": "414725d9a8431292615bf68100b4e0ec77cf540287a6006c5874895065e2b4a7"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_yoru_mono.xml",
+      "bytes": 336,
+      "sha256": "eab1e4f6f6e2e3a9763d0c63cdf0b716f67dc9a4b5ef7643e7b8c24ce4ffbfad"
+    },
+    {
+      "path": "app/src/main/res/font/fraunces_light.ttf",
+      "bytes": 72468,
+      "sha256": "2b72d0fb713f6f6a2fe3864c0d0cf4ad21e0a5f084f62c570b9b6ad31a76c82a"
+    },
+    {
+      "path": "app/src/main/res/font/fraunces_light_italic.ttf",
+      "bytes": 88616,
+      "sha256": "367c78ba89cb25a9f447a36a9f106115e28fd8e96daf55b50a15fb0143990f65"
+    },
+    {
+      "path": "app/src/main/res/font/instrument_sans.ttf",
+      "bytes": 194336,
+      "sha256": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1"
+    }
+  ],
+  "environment": {
+    "Pillow": "13.0.0",
+    "fontTools": "4.61.1",
+    "Inkscape": "1.4 (e7c3feb100, 2024-10-09)"
+  },
+  "original_artwork_unchanged": true,
+  "native_artwork_dimensions": [
+    841,
+    1870
+  ],
+  "aspect_preserving_crop": {
+    "centering": [
+      0.5,
+      0.66
+    ],
+    "source_box": [
+      0,
+      681.3513944223107,
+      841,
+      1519.0007968127488
+    ],
+    "final_art_region": [
+      502,
+      500
+    ],
+    "note": "Temporary 2x rendering provides antialiasing; this is a marketing crop of native841x1870 artwork, not a higher native-resolution image."
+  },
+  "png": {
+    "dimensions": [
+      1024,
+      500
+    ],
+    "mode": "RGB",
+    "png_color_type": 2,
+    "alpha": false
+  },
+  "svg": {
+    "xml_parses": true,
+    "live_text_nodes": false,
+    "external_resources": false,
+    "embedded_crop_pixels_match_current_master": true,
+    "non_image_geometry_matches_previous_svg": true,
+    "render_command": "inkscape branding/feature-layout.svg --export-type=png --export-filename=feature-svg-1024x500.png",
+    "render_exit_code": 0,
+    "render_warning_scope": "Inkscape emitted PangoFT2FontMap/GtkRecentManager wrapper-init warnings; completed output decoded at1024x500 and was visually inspected. Lettering is outlined with no live font dependency."
+  },
+  "repeat_staging_generation_identical": true,
+  "changed_artifacts": [
+    {
+      "path": "branding/feature-layout.svg",
+      "bytes": 456050,
+      "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392"
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "bytes": 364203,
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f"
+    }
+  ],
+  "unchanged_artifacts": [
+    {
+      "path": "branding/logo-horizontal-dark.svg",
+      "bytes": 8212,
+      "sha256": "401c2db1ef9208a9fb32adb3ac883bc7091bc6a36630b83082f6d9f2e8957ae4"
+    },
+    {
+      "path": "branding/logo-horizontal-transparent.svg",
+      "bytes": 8165,
+      "sha256": "a4968ac5d40aed43df70a275862ea83ee147742b152aa5b0ea1e931e28260067"
+    },
+    {
+      "path": "branding/mark-monochrome.svg",
+      "bytes": 185,
+      "sha256": "e39bd88b1ed79d594a79979bfac39ca5491eb1a47b28817a16d9ec2025bdeb3e"
+    },
+    {
+      "path": "branding/mark-on-dark.svg",
+      "bytes": 370,
+      "sha256": "e7b779bd3bcf0061e536f382478a04a5425065fd5c966a563c5b537017dd630a"
+    },
+    {
+      "path": "branding/mark.svg",
+      "bytes": 323,
+      "sha256": "555eae32a317fc08a79dea899bba6839b1ab41e813b582aad9d3b1e2aa78c44d"
+    },
+    {
+      "path": "branding/previews/adaptive-circle-108.png",
+      "bytes": 5317,
+      "sha256": "73c221d583e59eff2d181889d337ba66fc41137e978dacfe261331fbd0c1ff8f"
+    },
+    {
+      "path": "branding/previews/adaptive-rounded-square-108.png",
+      "bytes": 3638,
+      "sha256": "13eb15ba71411acddd71aa4fb14246e7938040e34036be6cc19b3dfc51d1892a"
+    },
+    {
+      "path": "branding/previews/icon-48.png",
+      "bytes": 1015,
+      "sha256": "cb69edada847f1bf582bfa080a4c461f46469484c66c88f518960fa19bb8c06c"
+    },
+    {
+      "path": "branding/previews/icon-96.png",
+      "bytes": 1962,
+      "sha256": "568393ae86c00f5b5a2b6f9f565a396459f2a67e50c419794ed25264eecf9e8f"
+    },
+    {
+      "path": "branding/previews/monochrome-108.png",
+      "bytes": 1042,
+      "sha256": "970fad3a75c77e60fa495dece3a2e44277b3627a0c9b1b4ff614b3d3e140cbb5"
+    },
+    {
+      "path": "branding/wordmark.svg",
+      "bytes": 7861,
+      "sha256": "bf20924f1c7caa955f495dc181156be5e0d57d71ddbeeb53dd0ab28919eaf502"
+    },
+    {
+      "path": "release/google-play/graphics/icon-512.png",
+      "bytes": 7761,
+      "sha256": "8b3f9603437945612ee4148a94d72a789b66a770c5f05ade87bb3a0ff1907568"
+    }
+  ],
+  "left_typography_and_symbol_pixels_unchanged_through_x520": true,
+  "historical_original_review": {
+    "path": "branding/review-before-artistic-recalibration.json",
+    "bytes": 5202,
+    "sha256": "c0bead942d1c15d74f13e4715f163167c56501a4f40a8ef058b01ad4fa1ec4a6"
+  },
+  "inspection_previews": [
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+      "bytes": 102241,
+      "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-svg-1024x500.png",
+      "bytes": 403660,
+      "sha256": "2a8de20826ecf419f65e7b3dc2f0e796ff57adf952b23748b1772a768743395c"
+    }
+  ],
+  "publication": "Graphics prepared and reviewed for integration; final store-context and project release gates remain. No external publication performed."
+}
