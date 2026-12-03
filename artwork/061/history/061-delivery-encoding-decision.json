@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "task_id": "T052",
+  "recorded_at_utc": "2026-12-03T18:10:58.088053+00:00",
+  "scope": "Delivery encoding only; no generation, recolour, resize or composition change.",
+  "root_authorized_action": "Preserve approved native master, thumbnail, focal point and all original reviews/history; prepare lossless bytes and a separate independent final gate.",
+  "defect_source": {
+    "research_path": "research/approved-encoding-review/independent-findings.json",
+    "sha256": "4b24234ecdba5881826e5161e0bd2a4c24fe239e3dd5117c5df356852276a058",
+    "reviewer": "/root/engineering_audit",
+    "scene061_finding_copied_verbatim": {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "source_hashes": {
+        "master": {
+          "path": "artwork/061/master.png",
+          "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+          "bytes": 2276864
+        },
+        "wallpaper": {
+          "path": "artwork/061/wallpaper.webp",
+          "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "bytes": 245606
+        }
+      },
+      "inspected_panel_hashes": [
+        {
+          "path": "research/approved-encoding-review/061-upper-left.png",
+          "sha256": "ff04b721802436325032a5f0f7c427dce39be5e382d3336900247cfa2be7b5fb"
+        },
+        {
+          "path": "research/approved-encoding-review/061-upper-centre.png",
+          "sha256": "ae932fe606256c0267627dd2e0261399681f3e889b53564a18ddd61f8016a841"
+        },
+        {
+          "path": "research/approved-encoding-review/061-fine-fold.png",
+          "sha256": "5f6255a0897fb0df1846dd3d608097a029e3b8ec150637b0f8fcf21b0b30fd3c"
+        }
+      ],
+      "encoding_review_required": true,
+      "upper_field": "Fine fibres and small paper marks in the native dark field are visibly lost, while larger crease lines remain in the current delivery. The selective loss makes the background coarser, especially in the upper-left region.",
+      "fine_fold": "Spoke channels, lotus boss layers and thin edges remain clear. Small material marks soften, but the primary structural construction survives.",
+      "next_action": "Evaluate a higher-fidelity encoding for this exact master, with the dark material field included in the final gate rather than assessing only the bright wheel edges."
+    }
+  },
+  "prior_remote_receipt": {
+    "repository_path": "production/receipts/061.json",
+    "sha256": "0666ceea82f29c54c0b9051ddb75b31008f4027df4bc366611f49595af26e115"
+  },
+  "historical_archive": {
+    "path": "history/encoding-q94/archive-manifest.json",
+    "sha256": "613cdc5dd5868dd9ae4be74a0c80213538adf51c2d4cb95631398152e4e93c47"
+  },
+  "replacement": {
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1498624,
+    "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+  },
+  "preserved": {
+    "master": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "thumbnail": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    },
+    "focal_point": [
+      0.48,
+      0.48
+    ]
+  },
+  "encoding": {
+    "format": "WebP",
+    "lossless": true,
+    "method": 6,
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
+  },
+  "pixel_identity": {
+    "comparison": "Decoded replacement RGB bytes against the entire approved RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+    "meaning": "Exact decoded RGB identity; not an artistic score or physical display qualification."
+  },
+  "size_tradeoff": {
+    "scope": "Delivery encoding only. Exact native master, wheel/plinth composition, illumination, thumbnail and focal point remain unchanged.",
+    "previous_published_artwork_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "previous_wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "reason": "A later unadjusted 1:1 audit found fine dark-field fibres and small material marks lost while larger creases remained in Q94 delivery. Lossless preserves the exact native paper field without changing structural geometry or illumination.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "master_thumbnail_composition_and_focal_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "independent_final_verdict": "pending",
+  "independent_attribution": "The original engineering_audit reviewer authored no prompt or artwork. The catalogue reviewer authored the preceding study; that distinction is retained in original and current records.",
+  "owner_feedback_correction": "The owner criticism concerned earlier scenes 037 and 061. This encoding task does not create a new owner rejection or claim owner approval of the accepted 061 composition."
+}

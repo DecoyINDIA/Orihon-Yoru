@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "scene_title": "Konark Chariot Wheel",
+  "reviewed_at": "2026-12-03",
+  "review_revision": 1,
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact master,application WebP and thumbnail with focal(.48,.48),including actual9:16/20/22 crop review; not complete product or physical-device release approval",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "reviewers": [
+    {
+      "id": "engineering_audit",
+      "role": "Independent actual native,WebP,thumbnail and crop review; authored none of this artwork",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-independent.json",
+      "record_sha256": "f608fbfeb9f0160ee38c3781d7fce894cd3985e000d41be92167fc18af7d6bc4"
+    },
+    {
+      "id": "root",
+      "role": "Creative direction,portrait prompt,asset processing and actual processed review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root.json",
+      "record_sha256": "2fd148f57290b495512c9a0ccbfb57d003c23e24fe5b100a03b04cd64a5ac9aa"
+    },
+    {
+      "id": "catalogue_art",
+      "role": "Preceding open-sheet study author and subsequent actual composition/crop review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-collaborating-artist.json",
+      "record_sha256": "c1726e92c17abad43e5a28fbc9c5425cfc40877e029ac5a9ec065b6bde0dd86c"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 245606,
+      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    }
+  },
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Open folded channels,thin turned lips and paper ring edges establish the focal wheel as origamic architecture at native and thumbnail scale."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Creases create channel volume,spoke-to-rim attachments,layered lotus boss and hollow stepped-plinth returns."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "The wheel and architectural support share one sheet-built language; material recognition does not rely on paper grain added to solid masonry."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "Upper quarter remains quiet in actual9:16/20/22 previews; all preserve the complete wheel and primary elephant frieze at focal(.48,.48)."
+    }
+  },
+  "artistic_reason_for_approval": "A monumental temple-chariot is interpreted through light folded sheets. Cold raking edges reveal open radial folds and layered architecture. The closed lotus boss and integrated elephant register give cultural continuity; the low oblique cornice and receding hollow step make a coherent nocturnal space. This is distinct from the rejected solid-looking candidates and mechanical open-hub study.",
+  "framing": {
+    "focal_point": [
+      0.48,
+      0.48
+    ],
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "complete_primary_wheel_and_frieze_retained": true,
+    "technical_previews_only": true,
+    "tall_crop_rim_margin": "Approximately3percent; extra OEM launcher cropping remains unverified",
+    "short_crop_tradeoff": "9:16 crops secondary lower foreground steps while retaining the focal subject and its architectural register"
+  },
+  "compression_measurements": {
+    "mean_absolute_rgb_error_8bit": [
+      1.2482453407262808,
+      1.127537881437301,
+      1.3551005614655331
+    ],
+    "psnr_db": 43.607496179824864,
+    "meaning": "Compression diagnostics only, not an artistic score or proof of imperceptibility"
+  },
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping, system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device/OLED shadow,display-sharpness,TalkBack or additional OEM crop result is claimed by this artwork review.",
+    "The ornaments are an origami interpretation,not a measured reconstruction or functional moonlight sundial.",
+    "The formal elephant row and bright paper step remain recorded artistic reservations,judged subordinate in actual processed views.",
+    "No numerical score or owner approval of this revision is claimed."
+  ],
+  "cultural_research": "source-research.md",
+  "history": "history/index.json",
+  "remote_verification_status": "Pending individual artwork commit and actual remote-byte receipt"
+}

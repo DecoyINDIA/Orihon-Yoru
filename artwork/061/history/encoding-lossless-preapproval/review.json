@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "scene_title": "Konark Chariot Wheel",
+  "reviewed_at": "2026-12-03T18:10:58.088053+00:00",
+  "review_revision": 2,
+  "verdict": "pending_independent_encoding_review",
+  "candidate_verdict": "historical_artistic_approval_retained",
+  "processed_verdict": "pending_exact_lossless_independent_review",
+  "approved_for_collection_integration": false,
+  "approval_scope": "Original native composition and historical artistic acceptance remain unchanged. Replacement lossless delivery is provisional for a separate independent exact-image/crop gate; no new artwork or owner approval is claimed.",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "reviewers": [
+    {
+      "id": "catalogue_art",
+      "role": "Preceding study author and current encoding processor; actual inspection is non-independent of delivery processing",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "history/061-lossless-processed-creator-review.json",
+      "record_sha256": "82f393495a9b15ee6bc9e733a96a3714fbcd3a32e055b85384ab9d1e44d675cc"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    }
+  },
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Open folded channels,thin turned lips and paper ring edges establish the focal wheel as origamic architecture at native and thumbnail scale."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Creases create channel volume,spoke-to-rim attachments,layered lotus boss and hollow stepped-plinth returns."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "The wheel and architectural support share one sheet-built language; material recognition does not rely on paper grain added to solid masonry."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "Upper quarter remains quiet in actual9:16/20/22 previews; all preserve the complete wheel and primary elephant frieze at focal(.48,.48)."
+    }
+  },
+  "artistic_reason_for_approval": "A monumental temple-chariot is interpreted through light folded sheets. Cold raking edges reveal open radial folds and layered architecture. The closed lotus boss and integrated elephant register give cultural continuity; the low oblique cornice and receding hollow step make a coherent nocturnal space. This is distinct from the rejected solid-looking candidates and mechanical open-hub study.",
+  "framing": {
+    "focal_point": [
+      0.48,
+      0.48
+    ],
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "complete_primary_wheel_and_frieze_retained": true,
+    "technical_previews_only": true,
+    "tall_crop_rim_margin": "Approximately3percent; extra OEM launcher cropping remains unverified",
+    "short_crop_tradeoff": "9:16 crops secondary lower foreground steps while retaining the focal subject and its architectural register",
+    "metadata_unchanged": true,
+    "new_exact_crops": "history/lossless-crop-evidence.json"
+  },
+  "compression_measurements": {
+    "comparison": "Decoded replacement RGB bytes against the entire approved RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+    "meaning": "Exact decoded RGB identity; not an artistic score or physical display qualification."
+  },
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping, system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device/OLED shadow,display-sharpness,TalkBack or additional OEM crop result is claimed by this artwork review.",
+    "The ornaments are an origami interpretation,not a measured reconstruction or functional moonlight sundial.",
+    "The formal elephant row and bright paper step remain recorded artistic reservations,judged subordinate in actual processed views.",
+    "No numerical score or owner approval of this revision is claimed.",
+    "This processor-side check does not grant independent final approval of the replacement encoding.",
+    "Earlier broad compression approval remains unchanged as historical evidence. Later targeted 1:1 review identified subtle material-field loss that the broader review missed.",
+    "The retained thumbnail is an overview asset and does not preserve all native paper fibres.",
+    "Full 366-image delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  ],
+  "cultural_research": "source-research.md",
+  "history": "history/index.json",
+  "remote_verification_status": "Lossless replacement pending individual commit and remote exact-byte verification; prior artwork publication remains historical.",
+  "encoding_revision": 1,
+  "historical_artistic_approval": {
+    "published_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "review": "history/encoding-q94/review.json",
+    "independent_review": "history/encoding-q94/review-independent.json",
+    "root_review": "history/encoding-q94/review-root.json",
+    "collaborating_artist_review": "history/encoding-q94/review-collaborating-artist.json",
+    "preserved_byte_for_byte": true,
+    "new_owner_rejection_claimed": false
+  },
+  "current_inspection_scope": "Origami/framing and artistic observations concern the unchanged approved artwork. New delivery inspection is processor-side only until the final independent encoding record is integrated.",
+  "encoding_change": {
+    "scope": "Delivery encoding only. Exact native master, wheel/plinth composition, illumination, thumbnail and focal point remain unchanged.",
+    "previous_published_artwork_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "previous_wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "reason": "A later unadjusted 1:1 audit found fine dark-field fibres and small material marks lost while larger creases remained in Q94 delivery. Lossless preserves the exact native paper field without changing structural geometry or illumination.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "master_thumbnail_composition_and_focal_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "owner_feedback_correction": "The owner criticism concerned earlier scenes 037 and 061. This encoding task does not create a new owner rejection or claim owner approval of the accepted 061 composition."
+}

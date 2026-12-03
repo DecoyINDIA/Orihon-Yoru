@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "title": "Konark Chariot Wheel",
+  "status": "approved",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.48,
+    0.48
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "known_generation_calls": 6,
+    "current_recalibration_generation_calls": 5,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_is_exact_original_bytes": true,
+    "master_resized_or_upscaled": false,
+    "final_prompt_file": "prompts/061-open-sheet-portrait-prompt.txt",
+    "note": "One historical candidate; one two-composition study; two rejected portrait/material revisions; one fresh open-sheet study; one final portrait. Studies are not completed wallpapers."
+  },
+  "remote_verification": "Pending individual commit and actual binary receipt",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 2276864,
+    "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 245606,
+    "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 43576,
+    "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+  },
+  "revision_selection": {
+    "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "owner_approval_claimed": false,
+    "reason": "Resolve solid-looking hero geometry,mechanical presentation and incompatible framing with open folded architecture and a closed lotus boss",
+    "historical_records": "history/index.json"
+  }
+}

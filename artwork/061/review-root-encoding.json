@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "reviewer": "/root",
+  "reviewed_at": "2026-12-03T23:45:00.051856+05:30",
+  "role": "Integrator and actual-pixel challenger; independent specialist review is retained unchanged.",
+  "decision": "approve_exact_lossless_encoding_revision",
+  "approved_for_collection_integration": true,
+  "scope": "Encoding only; no new artwork, generation, recolour, resize, composition, focal or thumbnail change.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    }
+  },
+  "focal_point": [
+    0.48,
+    0.48
+  ],
+  "actual_pixels_inspected": [
+    {
+      "path": "orihon-yoru/artwork/061/wallpaper.webp",
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    {
+      "path": "orihon-yoru/artwork/061/thumbnail.webp",
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/upper-left-encoding-comparison.png",
+      "sha256": "297c9024b562168ec3c7a599912b47c5a2104a28dda84a4e99ae90d7a59d5b47"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/upper-centre-encoding-comparison.png",
+      "sha256": "f2ac9a57f71929ef949efadcf44abcd1d3aa06d9f4a46d46c450c1bd84a75a01"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/spoke-boss-folds-encoding-comparison.png",
+      "sha256": "58587ff664a57698c5c692c4daa05610b63369e6c05a3858c099a46dbd888f27"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/comparison-9x16.png",
+      "sha256": "365f281c0b663eb97b458ed15e3e3ff30189c4afe629ed85528db6e2894516e5"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/comparison-9x20.png",
+      "sha256": "595ff771a962db8a16ceafb91c52ada8878d3ca296f65c342f7220dfc32d2fca"
+    },
+    {
+      "path": "research/reviews/061-lossless-processed/comparison-9x22.png",
+      "sha256": "f1a577cc4198cab4adfdb9241b6a7df772730934dcea3912c32dcd32508df3de"
+    }
+  ],
+  "findings": [
+    "The unadjusted upper-left and upper-centre comparisons show the fine branching paper fibres retained by native and lossless images. The old Q94 version loses small fibres and softens the spaces between the larger creases. The replacement retains the native tonal values and quiet upper field.",
+    "The detail triplet preserves thin folded spoke returns, the layered lotus boss and small irregularities in the paper edges. The full image retains the complete rim, architectural returns, elephant frieze and existing raking illumination.",
+    "The unchanged thumbnail keeps the wheel, folded channel spokes and lotus hierarchy readable. Its fine surface texture remains softer than the native image, as documented for an overview asset.",
+    "All three crop panels preserve the complete wheel. The shorter 9:16 crop reduces the foreground step; the 9:22 crop narrows the side context and rim clearance. These are existing focal-placement tradeoffs, with the upper quarter remaining quiet.",
+    "This correction changes delivery encoding only. It does not add source detail or revise the original cultural interpretation, composition, illumination or artistic reservations."
+  ],
+  "checks": {
+    "decoded_wallpaper_rgb_equals_native": true,
+    "frozen_task_files_rehashed": 19,
+    "preserved_inputs_rehashed": 5,
+    "processing_record_preserved_unchanged": true
+  },
+  "independent_review": {
+    "path": "review-independent-encoding.json",
+    "sha256": "21b2c2709eebd4126a42e9ce5a3c9d8dc0f617f6ee6e7e8ee668486865cf3db4",
+    "technical_path": "evidence/lossless-encoding-independent-technical.json",
+    "technical_sha256": "77ba03a5f925c44417db296d0b7b40b800acd72666407910d791c356c02b78df"
+  },
+  "size_increase_bytes": 1253018,
+  "approval_history": "Eight archived records preserve their actual published origins, and 29 other pre-existing files remain unchanged. All prior history-index values and the original independent, integrator and collaborating-artist reviews are retained. processing.json preserves its creation-stage pending approval, closed by these exact independent and root reviews.",
+  "limits": [
+    "No additional native detail, physical-display sharpness, OEM crop, clock overlay or OLED measurement is claimed.",
+    "The retained thumbnail is a lossy overview image.",
+    "Full collection download/install budget remains under calibration.",
+    "No new owner approval or whole-product release approval is claimed."
+  ]
+}

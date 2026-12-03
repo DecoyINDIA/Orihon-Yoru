@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T15:39:31.784938+00:00",
+  "scene_id": "061",
+  "reviewer": "catalogue_art — disclosed creator follow-up",
+  "independence": "I authored the preceding open-sheet study. Root authored this portrait and processed the supplied files. This record is not fully independent artistic review; engineering/root provide the separate independent gate.",
+  "verdict": "The exact processed assets and proposed focal crops pass this creator follow-up review, with the stated reservations and device limits. No remaining defect observed here requires regeneration or re-encoding.",
+  "processed_review_pass": true,
+  "supports_integration_from_this_review_scope": true,
+  "independent_approval_supplied_by_this_record": false,
+  "owner_approval_claimed": false,
+  "assets": {
+    "master.png": {
+      "path": "research/reviews/061-processed/master.png",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb"
+    },
+    "wallpaper.webp": {
+      "path": "research/reviews/061-processed/wallpaper.webp",
+      "bytes": 245606,
+      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "e448a7a4386212a9b7740f218b65fbfadb6fc09f8bc122922fd845edca6f6d3d"
+    },
+    "thumbnail.webp": {
+      "path": "research/reviews/061-processed/thumbnail.webp",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "b3a232400a3cd647310e4eaec908260f822232f0e8542294e3fd9afae94aaa6b"
+    }
+  },
+  "source_generation": {
+    "path": "generated_images/exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png",
+    "bytes": 2276864,
+    "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "mode": "RGB",
+    "decoded_pixel_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb"
+  },
+  "master_byte_identical_to_source": true,
+  "processing_record": {
+    "path": "research/reviews/061-processed/processing.json",
+    "bytes": 7767,
+    "sha256": "14e7e9e2f0277b7a9be611a1be47d5be556f63aa7bf47442a1ae272d7eb5d83c"
+  },
+  "actual_pixels_inspected": [
+    "Native original portrait, byte-identical to supplied master",
+    "Exact wallpaper.webp at native dimensions",
+    "Exact thumbnail.webp at 360×800",
+    "All three supplied processed-source crop comparison panels"
+  ],
+  "origami_first_gates": [
+    {
+      "gate": "Focal origami recognition",
+      "result": "pass",
+      "evidence": "Thin lips, darker open channel interiors, folded spoke seats, layered rim and lotus boss remain legible in the WebP and the 360×800 thumbnail. The main subject now communicates folded-sheet assembly without depending solely on texture."
+    },
+    {
+      "gate": "Structural folds",
+      "result": "pass",
+      "evidence": "Eight broad channel arms alternate with eight fine folded ribs; their rim and hub relationships survive encoding. No floating arm, missing radial member or newly broken thin edge is observed."
+    },
+    {
+      "gate": "Intentional paper artwork",
+      "result": "pass_with_recorded_reservations",
+      "evidence": "The open sheet channels and exposed hollow plinth return establish paper construction. The architectural frieze supports the cultural identity. The bright textured front step remains less restrained than the hero but does not return the whole image to the earlier solid-stone reading."
+    },
+    {
+      "gate": "Dark wallpaper and quiet clock area",
+      "result": "pass_for_inspected_crops",
+      "evidence": "All three focal crops retain the complete wheel and quiet upper quarter. The (0.48,0.48) placement gives more top clearance than centre at 9:16 and better-balanced wheel margins at 9:22."
+    }
+  ],
+  "cultural_and_composition_findings": {
+    "radial_count": {
+      "major": 8,
+      "minor": 8,
+      "method": "Separate visual tracing on the native processed image; thumbnail confirms distinct broad-versus-fine rhythm, rather than serving as the sole exact-count proof."
+    },
+    "identity": "The complete mounted wheel, concentric relief, closed lotus boss, stepped support and below-wheel elephant frieze retain the supplied Konark identity. Decorative details are interpreted paper relief, not a claim of an exact historical reconstruction.",
+    "elephant_row": "The four elephants remain fairly equally displayed at native size. At actual thumbnail size they form a narrow, lower-contrast architectural band rather than four competing focal subjects. This is a retained compositional reservation, not an observed release-blocking defect in these assets.",
+    "foreground_step": "The top face remains conspicuously bright and fibrous/mottled. Its thin boundary and exposed hollow right return survive at small scale, making its paper construction understandable. It does not obscure the wheel; the 9:16 crop removes much of this bright foreground. Further texture or brightening would weaken it.",
+    "standalone_reason": "The open dark interiors against thin illuminated sheet boundaries create a deliberate radial rhythm, grounded by the architectural return and stillness. This is a distinct paper-sculpture premise rather than a reuse of the lighthouse/boat light narrative."
+  },
+  "compression_visual_findings": {
+    "wallpaper": "No material new blocking, contour halos, gross sky banding, lost thin-rib continuity or collapsed channel shadows is visible in the inspected native WebP. Fine grain is modestly simplified relative to PNG.",
+    "thumbnail": "Major channel lips, fine alternating ribs, layered circumference and closed boss remain readable. Fine paper fibres and tiny relief details diminish, as expected at 360×800; no false added detail is claimed.",
+    "scope": "These are visual observations on the available display. They do not prove pixel equivalence, universal imperceptibility, OLED behavior or physical-device sharpness.",
+    "reported_diagnostics": "The supplied processing record reports RGB mean absolute errors about 1.13–1.36 and PSNR 43.6075 dB. These were read as diagnostics, not recomputed here or used as an art score."
+  },
+  "crop_evidence": [
+    {
+      "path": "research/reviews/061-processed/comparison-9x16.png",
+      "bytes": 1479529,
+      "sha256": "c7617703715dfa96ce8c80fba5fdd2fe730cfd1d08ca73dfc9fefff71c1431cc",
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "1a5cafe2e831c7348e53a3d1b1ac40a8f1c0e77883bc08e6fc54fa493f689c86",
+      "aspect_ratio": "9:16",
+      "focal_point": [
+        0.48,
+        0.48
+      ],
+      "visible_source_rectangle": [
+        -0.0,
+        150.04444444444437,
+        841.0,
+        1645.1555555555556
+      ]
+    },
+    {
+      "path": "research/reviews/061-processed/comparison-9x20.png",
+      "bytes": 1713415,
+      "sha256": "a68fae5a39db103bba1637e06d40e5eb228599a8eac659537182f676f95cd719",
+      "dimensions": [
+        1140,
+        1384
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "8b17e01711c734b050614566756be213e8b936eaa0000f0444a240f093d2f345",
+      "aspect_ratio": "9:20",
+      "focal_point": [
+        0.48,
+        0.48
+      ],
+      "visible_source_rectangle": [
+        -0.0,
+        -0.0,
+        841.0,
+        1868.888888888889
+      ]
+    },
+    {
+      "path": "research/reviews/061-processed/comparison-9x22.png",
+      "bytes": 1812965,
+      "sha256": "61456dbfa35f636aad511bd008ab404d49e290e98c27fee3f417427ea95916d5",
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "mode": "RGB",
+      "decoded_pixel_sha256": "0c226d5043e5ec14438b0330168430f502d0ee709fb16df60937888e839c6ba7",
+      "aspect_ratio": "9:22",
+      "focal_point": [
+        0.48,
+        0.48
+      ],
+      "visible_source_rectangle": [
+        21.180000000000064,
+        -0.0,
+        786.1800000000001,
+        1869.9999999999998
+      ]
+    }
+  ],
+  "crop_verdicts": [
+    {
+      "aspect": "9:16",
+      "verdict": "pass_for_current_geometry",
+      "observed": "The complete wheel and elephant frieze remain inside the viewport. The upper-left bright wall edge is below the quarter mark with a small useful gap. Much of the foreground step is intentionally omitted. Centre placement brings the bright diagonal much closer to the quarter boundary."
+    },
+    {
+      "aspect": "9:20",
+      "verdict": "pass_for_current_geometry",
+      "observed": "The complete composition is effectively retained; the recorded crop removes approximately 1.1 native rows at the bottom. No meaningful subject loss or stretching is visible."
+    },
+    {
+      "aspect": "9:22",
+      "verdict": "pass_with_tight_margin",
+      "observed": "The full circumference survives with roughly 3% width clearance at both sides. The (0.48,0.48) placement is visibly better balanced than centre. The right return is cropped further, but the main wheel and supporting band remain readable."
+    }
+  ],
+  "technical_integrity": {
+    "all_three_asset_hashes_bytes_dimensions_match_processing_record": true,
+    "all_three_panel_hashes_match_processing_record": true,
+    "master_is_unchanged_original": true,
+    "wallpaper_same_dimensions_as_master": true,
+    "thumbnail_exact_9x20": true,
+    "no_stretch_or_upscale_in_recorded_processing": true,
+    "technical_panels_are_device_screenshots": false
+  },
+  "limitations": [
+    "I created the preceding construction concept; this is not the required independent gate.",
+    "Native 841×1870 remains below full-HD portrait width. No upscale quality is claimed.",
+    "Roughly 3% side margins at 9:22 do not establish safety under arbitrary extra launcher/OEM zoom or parallax.",
+    "No actual phone/OLED black-crush, clock/icon overlay, wallpaper application or device sharpness test was performed for this artwork.",
+    "No numerical quality score, perfection or owner approval is claimed."
+  ],
+  "production_mutations": false,
+  "image_generation_or_processing_by_reviewer_in_this_review": false
+}

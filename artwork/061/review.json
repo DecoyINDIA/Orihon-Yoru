@@ -2,19 +2,32 @@
   "schema_version": 1,
   "scene_id": "061",
   "scene_title": "Konark Chariot Wheel",
-  "reviewed_at": "2026-12-03",
-  "review_revision": 1,
-  "verdict": "approve",
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
+  "reviewed_at": "2026-12-03T18:10:58.088053+00:00",
+  "review_revision": 2,
+  "verdict": "approved",
+  "candidate_verdict": "historical_artistic_approval_retained",
+  "processed_verdict": "approved_exact_lossless_assets",
   "approved_for_collection_integration": true,
-  "approval_scope": "Exact master,application WebP and thumbnail with focal(.48,.48),including actual9:16/20/22 crop review; not complete product or physical-device release approval",
+  "approval_scope": "Independent exact delivery review and integrator pixel review approve this lossless replacement. Historical artistic selection, native master, thumbnail and focal point remain unchanged.",
   "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
   "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
   "reviewers": [
     {
+      "id": "catalogue_art",
+      "role": "Preceding study author and current encoding processor; actual inspection is non-independent of delivery processing",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "history/061-lossless-processed-creator-review.json",
+      "record_sha256": "82f393495a9b15ee6bc9e733a96a3714fbcd3a32e055b85384ab9d1e44d675cc"
+    },
+    {
       "id": "engineering_audit",
-      "role": "Independent actual native,WebP,thumbnail and crop review; authored none of this artwork",
+      "role": "Independent exact encoding and crop review",
       "independent_of_generation": true,
       "actual_pixels_inspected": true,
       "inspected_files": [
@@ -22,34 +35,20 @@
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-independent.json",
-      "record_sha256": "f608fbfeb9f0160ee38c3781d7fce894cd3985e000d41be92167fc18af7d6bc4"
+      "record": "review-independent-encoding.json",
+      "record_sha256": "21b2c2709eebd4126a42e9ce5a3c9d8dc0f617f6ee6e7e8ee668486865cf3db4"
     },
     {
       "id": "root",
-      "role": "Creative direction,portrait prompt,asset processing and actual processed review",
+      "role": "Integrator actual-file, 1:1 comparison and final-crop review",
       "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
-        "master.png",
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-root.json",
-      "record_sha256": "2fd148f57290b495512c9a0ccbfb57d003c23e24fe5b100a03b04cd64a5ac9aa"
-    },
-    {
-      "id": "catalogue_art",
-      "role": "Preceding open-sheet study author and subsequent actual composition/crop review",
-      "independent_of_generation": false,
-      "actual_pixels_inspected": true,
-      "inspected_files": [
-        "master.png",
-        "wallpaper.webp",
-        "thumbnail.webp"
-      ],
-      "record": "review-collaborating-artist.json",
-      "record_sha256": "c1726e92c17abad43e5a28fbc9c5425cfc40877e029ac5a9ec065b6bde0dd86c"
+      "record": "review-root-encoding.json",
+      "record_sha256": "6043ff59b35c0f9efe1231a3c6491ba416b06f39a24472b7b5ffab565da4d09c"
     }
   ],
   "assets": {
@@ -64,8 +63,8 @@
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 245606,
-      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -107,16 +106,16 @@
     "complete_primary_wheel_and_frieze_retained": true,
     "technical_previews_only": true,
     "tall_crop_rim_margin": "Approximately3percent; extra OEM launcher cropping remains unverified",
-    "short_crop_tradeoff": "9:16 crops secondary lower foreground steps while retaining the focal subject and its architectural register"
+    "short_crop_tradeoff": "9:16 crops secondary lower foreground steps while retaining the focal subject and its architectural register",
+    "metadata_unchanged": true,
+    "new_exact_crops": "history/lossless-crop-evidence.json"
   },
   "compression_measurements": {
-    "mean_absolute_rgb_error_8bit": [
-      1.2482453407262808,
-      1.127537881437301,
-      1.3551005614655331
-    ],
-    "psnr_db": 43.607496179824864,
-    "meaning": "Compression diagnostics only, not an artistic score or proof of imperceptibility"
+    "comparison": "Decoded replacement RGB bytes against the entire approved RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+    "meaning": "Exact decoded RGB identity; not an artistic score or physical display qualification."
   },
   "limitations": [
     "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
@@ -125,9 +124,39 @@
     "No physical-device/OLED shadow,display-sharpness,TalkBack or additional OEM crop result is claimed by this artwork review.",
     "The ornaments are an origami interpretation,not a measured reconstruction or functional moonlight sundial.",
     "The formal elephant row and bright paper step remain recorded artistic reservations,judged subordinate in actual processed views.",
-    "No numerical score or owner approval of this revision is claimed."
+    "No numerical score or owner approval of this revision is claimed.",
+    "The processor review is non-independent; separate exact independent and integrator approvals are retained in the records referenced here.",
+    "Earlier broad compression approval remains unchanged as historical evidence. Later targeted 1:1 review identified subtle material-field loss that the broader review missed.",
+    "The retained thumbnail is an overview asset and does not preserve all native paper fibres.",
+    "Full 366-image delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
   ],
   "cultural_research": "source-research.md",
   "history": "history/index.json",
-  "remote_verification_status": "Pending individual artwork commit and actual remote-byte receipt"
+  "remote_verification_status": "Lossless replacement pending individual commit and remote exact-byte verification; prior artwork publication remains historical.",
+  "encoding_revision": 1,
+  "historical_artistic_approval": {
+    "published_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "review": "history/encoding-q94/review.json",
+    "independent_review": "history/encoding-q94/review-independent.json",
+    "root_review": "history/encoding-q94/review-root.json",
+    "collaborating_artist_review": "history/encoding-q94/review-collaborating-artist.json",
+    "preserved_byte_for_byte": true,
+    "new_owner_rejection_claimed": false
+  },
+  "current_inspection_scope": "Creator, independent reviewer and root inspected the exact replacement, retained thumbnail, three unadjusted native/lossy/lossless comparisons and all three aspect panels.",
+  "encoding_change": {
+    "scope": "Delivery encoding only. Exact native master, wheel/plinth composition, illumination, thumbnail and focal point remain unchanged.",
+    "previous_published_artwork_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "previous_wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "reason": "A later unadjusted 1:1 audit found fine dark-field fibres and small material marks lost while larger creases remained in Q94 delivery. Lossless preserves the exact native paper field without changing structural geometry or illumination.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "master_thumbnail_composition_and_focal_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "owner_feedback_correction": "The owner criticism concerned earlier scenes 037 and 061. This encoding task does not create a new owner rejection or claim owner approval of the accepted 061 composition.",
+  "processing_record_note": "processing.json is the preserved creation-stage record. Its then-pending approval is closed by the exact independent and root reviews referenced here."
 }

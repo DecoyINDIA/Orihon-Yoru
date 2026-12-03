@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "scene_id": "061",
-  "approval": "approved_for_exact_processed_assets",
+  "encoding_revision": 1,
+  "approval": "pending_exact_lossless_independent_review",
   "source_generation_file": "exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png",
   "source_sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
   "master_is_original_generation_bytes": true,
@@ -10,9 +11,12 @@
   "libwebp_version": "1.6.0",
   "wallpaper_encoding": {
     "format": "WebP",
-    "quality": 94,
+    "lossless": true,
     "method": 6,
-    "resize": false
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
   },
   "thumbnail_encoding": {
     "dimensions": [
@@ -30,7 +34,11 @@
     "quality": 92,
     "method": 6,
     "stretch": false,
-    "upscale": false
+    "upscale": false,
+    "retained_existing_bytes": true,
+    "new_encoding_performed": false,
+    "historical_recipe_source": "history/encoding-q94/processing.json",
+    "recipe_note": "The documented historical recipe is retained; current preservation is verified directly against published bytes."
   },
   "focal_point": [
     0.48,
@@ -48,8 +56,8 @@
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 245606,
-      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -59,20 +67,21 @@
       "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
     }
   },
-  "compression_measurements": {
-    "mean_absolute_rgb_error_8bit": [
-      1.2482453407262808,
-      1.127537881437301,
-      1.3551005614655331
-    ],
-    "psnr_db": 43.607496179824864,
-    "meaning": "Compression diagnostics only, not an artistic score or proof of imperceptibility"
+  "compression_verification": {
+    "comparison": "Decoded replacement RGB bytes against the entire approved RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+    "meaning": "Exact decoded RGB identity; not an artistic score or physical display qualification."
   },
   "crop_previews": {
     "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
     "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
     "renderer_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
-    "renderer": "Pillow inverse-affine bicubic; current app cover geometry, not exact Android Canvas filtering",
+    "renderer": "Pillow inverse-affine BICUBIC; same app cover geometry, not bit-identical Android Canvas filtering",
+    "source_sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+    "research_directory": "research/reviews/061-lossless-processed",
+    "png_encoding": "Pillow default PNG encoding; optimize not passed",
     "actual_device_screenshots": false,
     "comparisons": [
       {
@@ -82,7 +91,7 @@
           960
         ],
         "file": "comparison-9x16.png",
-        "sha256": "c7617703715dfa96ce8c80fba5fdd2fe730cfd1d08ca73dfc9fefff71c1431cc",
+        "sha256": "365f281c0b663eb97b458ed15e3e3ff30189c4afe629ed85528db6e2894516e5",
         "variants": {
           "current": {
             "focal_point": [
@@ -145,7 +154,7 @@
           1200
         ],
         "file": "comparison-9x20.png",
-        "sha256": "a68fae5a39db103bba1637e06d40e5eb228599a8eac659537182f676f95cd719",
+        "sha256": "595ff771a962db8a16ceafb91c52ada8878d3ca296f65c342f7220dfc32d2fca",
         "variants": {
           "current": {
             "focal_point": [
@@ -208,7 +217,7 @@
           1320
         ],
         "file": "comparison-9x22.png",
-        "sha256": "61456dbfa35f636aad511bd008ab404d49e290e98c27fee3f417427ea95916d5",
+        "sha256": "f1a577cc4198cab4adfdb9241b6a7df772730934dcea3912c32dcd32508df3de",
         "variants": {
           "current": {
             "focal_point": [
@@ -264,15 +273,27 @@
           }
         }
       }
-    ],
-    "png_retention": "Panels were actually inspected; hashes,geometry and renderer are retained. Reproduce using tools/production/preview_crops.py061. Full-size reproducible panels are not duplicated in Git."
+    ]
   },
+  "encoding_change": {
+    "scope": "Delivery encoding only. Exact native master, wheel/plinth composition, illumination, thumbnail and focal point remain unchanged.",
+    "previous_published_artwork_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "previous_wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "reason": "A later unadjusted 1:1 audit found fine dark-field fibres and small material marks lost while larger creases remained in Q94 delivery. Lossless preserves the exact native paper field without changing structural geometry or illumination.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "master_thumbnail_composition_and_focal_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "historical_processing_record": "history/encoding-q94/processing.json",
+  "original_independent_attribution": "engineering_audit authored no prompt or artwork; catalogue_art authored the preceding open-sheet construction study. Current catalogue_art encoding checks are non-independent of processing.",
+  "master_metadata_keys": [],
   "limits": [
-    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
-    "Technical crop images do not simulate extra OEM launcher cropping, system clocks or OLED black crush.",
-    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20."
-  ],
-  "raw_pre_review_record": "evidence/processing-before-review.json",
-  "independent_review": "review-independent.json",
-  "independent_review_sha256": "f608fbfeb9f0160ee38c3781d7fce894cd3985e000d41be92167fc18af7d6bc4"
+    "Native master remains 841x1870, below full-HD portrait width; no upscale or added detail is claimed.",
+    "Technical crop previews do not simulate physical OLED shadow rendering, extra OEM zoom, clock/widgets or exact Android filtering.",
+    "The unchanged thumbnail is an overview image and does not retain all fine native texture."
+  ]
 }

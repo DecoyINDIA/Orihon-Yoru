@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "task_id": "T052",
+  "reviewer": "catalogue_art",
+  "reviewed_at_utc": "2026-12-03T18:10:58.088053+00:00",
+  "role": "Author of the preceding open-sheet study, collaborator in artistic review, and processor of this encoding correction. This record is not independent of generation history or delivery processing.",
+  "independent_of_generation": false,
+  "independent_of_delivery_processing": false,
+  "actual_pixels_inspected": true,
+  "decision": "submit_exact_lossless_replacement_for_independent_review",
+  "approved_for_collection_integration": false,
+  "scope": "Encoding-only correction of the exact approved native artwork. No generation, recomposition, recolour, resize or focal change.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    }
+  },
+  "processing_record": {
+    "repository_path": "artwork/061/processing.json",
+    "sha256": "813412d97a2b68d508364456d0c19b8a51b9a46d751fb2c225dcb26e521d8171"
+  },
+  "archive_manifest": {
+    "repository_path": "artwork/061/history/encoding-q94/archive-manifest.json",
+    "sha256": "613cdc5dd5868dd9ae4be74a0c80213538adf51c2d4cb95631398152e4e93c47"
+  },
+  "focal_point": [
+    0.48,
+    0.48
+  ],
+  "inspected_files": [
+    "artwork/061/master.png",
+    "artwork/061/wallpaper.webp",
+    "artwork/061/thumbnail.webp",
+    "research/reviews/061-lossless-processed/comparison-9x16.png",
+    "research/reviews/061-lossless-processed/comparison-9x20.png",
+    "research/reviews/061-lossless-processed/comparison-9x22.png",
+    "research/reviews/061-lossless-processed/upper-left-encoding-comparison.png",
+    "research/reviews/061-lossless-processed/upper-centre-encoding-comparison.png",
+    "research/reviews/061-lossless-processed/spoke-boss-folds-encoding-comparison.png"
+  ],
+  "comparison_hashes": [
+    {
+      "file": "comparison-9x16.png",
+      "sha256": "365f281c0b663eb97b458ed15e3e3ff30189c4afe629ed85528db6e2894516e5"
+    },
+    {
+      "file": "comparison-9x20.png",
+      "sha256": "595ff771a962db8a16ceafb91c52ada8878d3ca296f65c342f7220dfc32d2fca"
+    },
+    {
+      "file": "comparison-9x22.png",
+      "sha256": "f1a577cc4198cab4adfdb9241b6a7df772730934dcea3912c32dcd32508df3de"
+    }
+  ],
+  "detail_panels": [
+    {
+      "file": "upper-left-encoding-comparison.png",
+      "source_rectangle": [
+        0,
+        20,
+        400,
+        420
+      ],
+      "sha256": "297c9024b562168ec3c7a599912b47c5a2104a28dda84a4e99ae90d7a59d5b47",
+      "one_source_pixel_per_panel_pixel": true
+    },
+    {
+      "file": "upper-centre-encoding-comparison.png",
+      "source_rectangle": [
+        300,
+        80,
+        700,
+        480
+      ],
+      "sha256": "f2ac9a57f71929ef949efadcf44abcd1d3aa06d9f4a46d46c450c1bd84a75a01",
+      "one_source_pixel_per_panel_pixel": true
+    },
+    {
+      "file": "spoke-boss-folds-encoding-comparison.png",
+      "source_rectangle": [
+        250,
+        900,
+        650,
+        1300
+      ],
+      "sha256": "58587ff664a57698c5c692c4daa05610b63369e6c05a3858c099a46dbd888f27",
+      "one_source_pixel_per_panel_pixel": true
+    }
+  ],
+  "observations": [
+    "At unadjusted 1:1, native and lossless fields retain the same small fibres and paper marks. Q94 retains many larger crease lines while suppressing the smaller variation, making the upper-left and upper-centre regions visibly less nuanced. Entire decoded RGB equality confirms that the replacement restores the original data without colour or exposure adjustment.",
+    "The actual spoke/boss comparison keeps the same open folded channels, thin returned edges, layered lotus boss and shadow relationships. No structural revision or new geometric claim is made. The full view preserves the original cold illumination, rim and receding plinth.",
+    "At retained focal (.48,.48), all three crop panels keep the complete wheel. The 9:16 viewport trims the secondary foreground step while retaining the frieze; 9:22 retains narrow but visible rim margins. The quiet top remains the same approved material field, not newly darkened.",
+    "The exact retained thumbnail keeps the open-spoke and lotus hierarchy readable. Its fine field is softer than native at overview size; no new thumbnail is generated or asserted pixel-identical to the master."
+  ],
+  "technical_verification": {
+    "comparison": "Decoded replacement RGB bytes against the entire approved RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+    "meaning": "Exact decoded RGB identity; not an artistic score or physical display qualification."
+  },
+  "size_tradeoff": {
+    "scope": "Delivery encoding only. Exact native master, wheel/plinth composition, illumination, thumbnail and focal point remain unchanged.",
+    "previous_published_artwork_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "previous_wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "reason": "A later unadjusted 1:1 audit found fine dark-field fibres and small material marks lost while larger creases remained in Q94 delivery. Lossless preserves the exact native paper field without changing structural geometry or illumination.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "master_thumbnail_composition_and_focal_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "historical_scope": "Original artistic acceptance, rejected studies, reviewer disagreement and resolution are preserved unchanged. The current correction does not reopen the composition or imply owner approval.",
+  "independent_attribution": "The original engineering_audit reviewer authored no prompt or artwork. The catalogue reviewer authored the preceding study; that distinction is retained in original and current records.",
+  "owner_feedback_correction": "The owner criticism concerned earlier scenes 037 and 061. This encoding task does not create a new owner rejection or claim owner approval of the accepted 061 composition.",
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping, system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device/OLED shadow,display-sharpness,TalkBack or additional OEM crop result is claimed by this artwork review.",
+    "The ornaments are an origami interpretation,not a measured reconstruction or functional moonlight sundial.",
+    "The formal elephant row and bright paper step remain recorded artistic reservations,judged subordinate in actual processed views.",
+    "No numerical score or owner approval of this revision is claimed.",
+    "This processor-side check does not grant independent final approval of the replacement encoding.",
+    "Earlier broad compression approval remains unchanged as historical evidence. Later targeted 1:1 review identified subtle material-field loss that the broader review missed.",
+    "The retained thumbnail is an overview asset and does not preserve all native paper fibres.",
+    "Full 366-image delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  ]
+}

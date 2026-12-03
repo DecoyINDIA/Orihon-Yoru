@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "task_id": "T052",
+  "verified_at_utc": "2026-12-03T18:14:01.760955+00:00",
+  "scope": "Read-only exact checks of frozen lossless encoding correction; no generated or production image was changed by reviewer.",
+  "frozen_manifest": {
+    "path": "research/reviews/061-lossless-task-freeze.json",
+    "bytes": 5205,
+    "sha256": "28b35ffeb4d998892247ec91404dee0066416e7600adf777f9fa31a92a073072"
+  },
+  "frozen_product_files_checked": 19,
+  "frozen_preserved_inputs_checked": 5,
+  "inputs": {
+    "master.png": {
+      "path": "orihon-yoru/artwork/061/master.png",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "path": "orihon-yoru/artwork/061/wallpaper.webp",
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    "thumbnail.webp": {
+      "path": "orihon-yoru/artwork/061/thumbnail.webp",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    },
+    "metadata.json": {
+      "path": "orihon-yoru/artwork/061/metadata.json",
+      "bytes": 2439,
+      "sha256": "5558a67fe4192ce3901f37abe0e43194e0db1901564ac64f2af5e2f0bfc60c44"
+    },
+    "processing.json": {
+      "path": "orihon-yoru/artwork/061/processing.json",
+      "bytes": 10049,
+      "sha256": "813412d97a2b68d508364456d0c19b8a51b9a46d751fb2c225dcb26e521d8171"
+    },
+    "review.json": {
+      "path": "orihon-yoru/artwork/061/review.json",
+      "bytes": 7832,
+      "sha256": "7db5e91f99d203639a96c2542f471e6d372d2b878156d58d3ebafeaea602ee5a"
+    }
+  },
+  "generation_source": {
+    "path": "generated_images/exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png",
+    "bytes": 2276864,
+    "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+  },
+  "master_equals_original_generation_bytes": true,
+  "master_dimensions": [
+    841,
+    1870
+  ],
+  "thumbnail_dimensions": [
+    360,
+    800
+  ],
+  "decoded_rgb_equal_entire_master": true,
+  "decoded_rgb_sha256": "8eb4def4eef1b0a927b8f124ef198fb676092a82326bbbf84b345bad94ef3beb",
+  "lossless_wallpaper_byte_reproduced": true,
+  "retained_thumbnail_bytes_reproduced_using_documented_historical_recipe": true,
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "format": "WEBP",
+    "wallpaper": {
+      "lossless": true,
+      "method": 6,
+      "quality": "omitted"
+    },
+    "thumbnail": {
+      "resize": [
+        360,
+        800
+      ],
+      "resampling": "LANCZOS",
+      "uniform_cover_box": [
+        -0.0,
+        -0.0,
+        841.0,
+        1868.888888888889
+      ],
+      "quality": 92,
+      "method": 6
+    }
+  },
+  "git_provenance": [
+    {
+      "path": "artwork/061/master.png",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/061/thumbnail.webp",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/061/review-independent.json",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/061/review-root.json",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/061/review-collaborating-artist.json",
+      "commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+      "byte_identical": true
+    }
+  ],
+  "prior_wallpaper": {
+    "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "bytes": 245606,
+    "equals_published_commit": true
+  },
+  "archive": {
+    "manifest": {
+      "path": "orihon-yoru/artwork/061/history/encoding-q94/archive-manifest.json",
+      "bytes": 11154,
+      "sha256": "613cdc5dd5868dd9ae4be74a0c80213538adf51c2d4cb95631398152e4e93c47"
+    },
+    "records_verified_against_declared_local_git_origin": 8,
+    "other_preexisting_scene_files_byte_unchanged": 29,
+    "unchanged_paths": [
+      "artwork/061/evidence/packaging.json",
+      "artwork/061/evidence/processing-before-review.json",
+      "artwork/061/evidence/production-validation.json",
+      "artwork/061/evidence/similarity-review.json",
+      "artwork/061/evidence/similarity.json",
+      "artwork/061/history/061-candidate1.json",
+      "artwork/061/history/061-construction-spec.md",
+      "artwork/061/history/061-independent-art-challenge.json",
+      "artwork/061/history/061-material-revision-independent-challenge.json",
+      "artwork/061/history/061-material-revision-review.json",
+      "artwork/061/history/061-open-sheet-independent-challenge.json",
+      "artwork/061/history/061-open-sheet-portrait-review.json",
+      "artwork/061/history/061-open-sheet-study-generation.json",
+      "artwork/061/history/061-portrait-independent-challenge.json",
+      "artwork/061/history/061-recalibration-brief.json",
+      "artwork/061/history/061-recalibration-brief.md",
+      "artwork/061/history/061-recomposition-review.json",
+      "artwork/061/history/061-studies-review.json",
+      "artwork/061/master.png",
+      "artwork/061/prompts/061-material-revision-prompt.txt",
+      "artwork/061/prompts/061-open-sheet-portrait-prompt.txt",
+      "artwork/061/prompts/061-open-sheet-study-prompt.txt",
+      "artwork/061/prompts/061-recomposition-prompt.txt",
+      "artwork/061/prompts/061-studies-prompt.txt",
+      "artwork/061/review-collaborating-artist.json",
+      "artwork/061/review-independent.json",
+      "artwork/061/review-root.json",
+      "artwork/061/source-research.md",
+      "artwork/061/thumbnail.webp"
+    ],
+    "all_previous_history_index_values_preserved": true
+  },
+  "focal_point_unchanged": [
+    0.48,
+    0.48
+  ],
+  "crop_panels": [
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/comparison-9x16.png",
+        "bytes": 1682837,
+        "sha256": "365f281c0b663eb97b458ed15e3e3ff30189c4afe629ed85528db6e2894516e5"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        -0.0,
+        150.04444444444437,
+        841.0,
+        1645.1555555555556
+      ]
+    },
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/comparison-9x20.png",
+        "bytes": 2004648,
+        "sha256": "595ff771a962db8a16ceafb91c52ada8878d3ca296f65c342f7220dfc32d2fca"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        -0.0,
+        -0.0,
+        841.0,
+        1868.888888888889
+      ]
+    },
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/comparison-9x22.png",
+        "bytes": 2154112,
+        "sha256": "f1a577cc4198cab4adfdb9241b6a7df772730934dcea3912c32dcd32508df3de"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        21.180000000000064,
+        -0.0,
+        786.1800000000001,
+        1869.9999999999998
+      ]
+    }
+  ],
+  "one_to_one_panels": [
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/upper-left-encoding-comparison.png",
+        "bytes": 290770,
+        "sha256": "297c9024b562168ec3c7a599912b47c5a2104a28dda84a4e99ae90d7a59d5b47"
+      },
+      "source_rectangle": [
+        0,
+        20,
+        400,
+        420
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    },
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/upper-centre-encoding-comparison.png",
+        "bytes": 240286,
+        "sha256": "f2ac9a57f71929ef949efadcf44abcd1d3aa06d9f4a46d46c450c1bd84a75a01"
+      },
+      "source_rectangle": [
+        300,
+        80,
+        700,
+        480
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    },
+    {
+      "file": {
+        "path": "research/reviews/061-lossless-processed/spoke-boss-folds-encoding-comparison.png",
+        "bytes": 485953,
+        "sha256": "58587ff664a57698c5c692c4daa05610b63369e6c05a3858c099a46dbd888f27"
+      },
+      "source_rectangle": [
+        250,
+        900,
+        650,
+        1300
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    }
+  ],
+  "validation": {
+    "exit_code": 0,
+    "result": {
+      "schema_version": 1,
+      "catalogue_scenes": 366,
+      "categories": 61,
+      "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+      "approved_count": 5,
+      "provisional_count": 1,
+      "release_check": false,
+      "errors": [],
+      "approved_scene_ids": [
+        "001",
+        "013",
+        "037",
+        "067",
+        "259"
+      ],
+      "provisional_scene_ids": [
+        "061"
+      ],
+      "verified_records": {
+        "001": {
+          "metadata_sha256": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+          "review_sha256": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25"
+        },
+        "013": {
+          "metadata_sha256": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+          "review_sha256": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab"
+        },
+        "037": {
+          "metadata_sha256": "b1306d112dd939e2a5f1c0cbdb66cd3a74b8a5f9523016dc13e082507205b43c",
+          "review_sha256": "6cc11a3c6f7a612adc665c03f630815c868eeecb85c4269704e20f96b404df55"
+        },
+        "061": {
+          "metadata_sha256": "5558a67fe4192ce3901f37abe0e43194e0db1901564ac64f2af5e2f0bfc60c44",
+          "review_sha256": "7db5e91f99d203639a96c2542f471e6d372d2b878156d58d3ebafeaea602ee5a"
+        },
+        "067": {
+          "metadata_sha256": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+          "review_sha256": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c"
+        },
+        "259": {
+          "metadata_sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+          "review_sha256": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Local Git and original-generation byte comparisons are not new remote verification.",
+    "Actual Pillow crops match application cover geometry, not exact Android Canvas filtering.",
+    "No physical display, additional OEM zoom, OS decoding or complete-collection download-size measurement is asserted."
+  ]
+}

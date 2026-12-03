@@ -1161,7 +1161,7 @@
     {
       "id": "T051",
       "title": "Preserve Bindu Sagar paper and water texture through lossless delivery",
-      "status": "verified_pending_individual_remote_publication",
+      "status": "verified",
       "scene_id": "037",
       "evidence": [
         "artwork/037/review.json",
@@ -1173,6 +1173,31 @@
       "new_wallpaper_sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
       "wallpaper_bytes": 1128882,
       "increase_bytes": 1029696,
+      "native_pixels_preserved": true,
+      "master_thumbnail_focal_unchanged": true,
+      "generation_calls_added": 0,
+      "approved_scene_count_unchanged": 6,
+      "historical_approval_records_preserved": true,
+      "physical_device_validation_claimed": false,
+      "commit": "3a5d7b55e5b8ddefa83e55e0cf43063d0dd456fe",
+      "remote_verification": "All28 selected files match actual fetched remote bytes; replacement wallpaper decoded.",
+      "remote_receipt": "production/receipts/037-lossless-encoding.json"
+    },
+    {
+      "id": "T052",
+      "title": "Restore Konark paper fibres through exact lossless delivery",
+      "status": "verified_pending_individual_remote_publication",
+      "scene_id": "061",
+      "evidence": [
+        "artwork/061/review.json",
+        "artwork/061/review-independent-encoding.json",
+        "artwork/061/review-root-encoding.json",
+        "artwork/061/evidence/lossless-encoding-validation.json",
+        "artwork/061/evidence/lossless-encoding-packaging.json"
+      ],
+      "new_wallpaper_sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "wallpaper_bytes": 1498624,
+      "increase_bytes": 1253018,
       "native_pixels_preserved": true,
       "master_thumbnail_focal_unchanged": true,
       "generation_calls_added": 0,
@@ -1209,7 +1234,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Individually publish and remotely verify037 lossless delivery, then begin061 encoding correction. Complete independent verification of the environment-only boot/input ordering experiment while preserving94e6 failure evidence. Pending401 screenshot permission remains separate.",
+  "next_action": "Individually publish and remotely verify061 lossless delivery, then resume the remaining calibration scenes starting with109. Complete independent verification and publication of the environment-only boot/input ordering experiment with94e6 failure evidence preserved. Pending401 screenshot permission remains separate.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1270,9 +1295,9 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Six scene identities approved and remotely verified.001/013/067 lossless delivery verified;037/061 encoding revisions remain open. Full12-scene calibration remains incomplete.",
+    "state": "Six scene identities approved and remotely verified.001/013/037/067 lossless delivery verified;061 encoding revision remains open. Full12-scene calibration is incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
-    "scene061": "Approved exact processed assets committed and actual remote bytes verified",
+    "scene061": "Exact lossless encoding independently approved; individual publication pending. Original native selection, thumbnail and focal point are unchanged.",
     "next_artwork": "013 encoding-only revision, then037 and061; preserve all native compositions. Resume109,200,217,247,314,366 after individual remote boundaries.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
@@ -1284,7 +1309,7 @@
     "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
     "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified.",
     "scene013": "Owner-preferred original preserved; exact lossless delivery committed atc55708f and remotely verified.",
-    "scene037": "Exact lossless encoding independently approved; individual publication pending. Original native selection, thumbnail and focal point are unchanged."
+    "scene037": "Exact lossless encoding individually committed and remotely verified at3a5d7b55; source crop, master, thumbnail and focal point unchanged."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",

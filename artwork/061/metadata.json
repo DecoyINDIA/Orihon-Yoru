@@ -22,7 +22,7 @@
     "final_prompt_file": "prompts/061-open-sheet-portrait-prompt.txt",
     "note": "One historical candidate; one two-composition study; two rejected portrait/material revisions; one fresh open-sheet study; one final portrait. Studies are not completed wallpapers."
   },
-  "remote_verification": "Pending individual commit and actual binary receipt",
+  "remote_verification": "Exact lossless encoding independently approved; individual commit and actual fetched remote binary verification pending. Historical artistic approval is unchanged.",
   "master": {
     "file": "master.png",
     "width": 841,
@@ -36,8 +36,8 @@
     "width": 841,
     "height": 1870,
     "mode": "RGB",
-    "bytes": 245606,
-    "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+    "bytes": 1498624,
+    "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
@@ -52,5 +52,15 @@
     "owner_approval_claimed": false,
     "reason": "Resolve solid-looking hero geometry,mechanical presentation and incompatible framing with open folded architecture and a closed lotus boss",
     "historical_records": "history/index.json"
+  },
+  "delivery_encoding_revision": {
+    "revision": 1,
+    "status": "approved_exact_assets_pending_remote_verification",
+    "scope": "Encoding only; approved native master, thumbnail, composition, illumination and focal point are unchanged.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_approved_master": true,
+    "previous_published_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "published_receipt": "production/receipts/061.json",
+    "history": "history/encoding-q94/archive-manifest.json"
   }
 }

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "scene_title": "Konark Chariot Wheel",
+  "reviewer": "root",
+  "independent_of_generation": false,
+  "role": "Creative direction, portrait-prompt author and final processed-file reviewer",
+  "actual_pixels_inspected": true,
+  "inspected_files": [
+    "master.png",
+    "wallpaper.webp",
+    "thumbnail.webp",
+    "comparison-9x16.png",
+    "comparison-9x20.png",
+    "comparison-9x22.png"
+  ],
+  "asset_hashes": {
+    "master.png": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+    "wallpaper.webp": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+    "thumbnail.webp": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+  },
+  "processing_sha256": "14e7e9e2f0277b7a9be611a1be47d5be556f63aa7bf47442a1ae272d7eb5d83c",
+  "artistic_verdict": "approve_exact_processed_candidate",
+  "collection_integration_requires_independent_review": true,
+  "judgment": "The wheel is now an architectural paper construction rather than a solid model with textured faces. Open major-spoke channels, thin rims and the hollow right-hand plinth return make the medium legible. The closed lotus boss and integrated elephant/foliate frieze restore the Konark identity lost in the open-hub study. The oblique cornice, monumental wheel and shallow step lead the eye through one coherent space. Cold edge light against quiet indigo gives the formal composition a nocturnal character without decorative glow.",
+  "gate_observations": {
+    "material": "Eight broad open folded channels alternate with eight narrow folded ribs. Thin lips, tucked ends, layered ring edges and hollow returns carry the material reading at full and thumbnail sizes.",
+    "structure": "Major spokes visibly reach both rim and boss; rings form coherent concentric bands. The solid-looking earlier wedge mass and empty mechanical socket are absent.",
+    "scene_identity": "The mounted ornamented wheel, central folded lotus and elephant procession below retain the supplied Konark chariot-wheel identity. This is an artistic interpretation, not a measured archaeological reconstruction.",
+    "light": "Cold upper-left cornice/rim highlights and darker channel interiors establish relief. The bright lower step shows paper texture but stays below the primary wheel and does not read as an emitting surface.",
+    "composition": "The wheel dominates the lower field, with layered architectural returns giving depth. Formal repeated elephants are subordinate elements of a shared frieze. The upper quarter remains quiet.",
+    "processing": "Actual WebP preserves edge separations, lotus folds and near-black sky texture without an evident added block pattern. Thumbnail retains the major/minor-spoke hierarchy, folded lips and recognizable frieze; fine motif detail naturally reduces."
+  },
+  "framing": {
+    "focal_point": [
+      0.48,
+      0.48
+    ],
+    "actual_aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "whole_wheel_and_frieze_preserved": true,
+    "notes": [
+      "At9:16 the(.48,.48) placement leaves more quiet space above the bright cornice than centre framing; the whole wheel and elephant register remain visible. Part of the optional foreground step is cropped.",
+      "At9:22 the selected x=.48 retains both rim edges with only a few percent margin. Centre framing is less balanced at the near-left edge. Extra OEM crops remain an unverified risk.",
+      "9:20 differs by at most1.1native vertical pixels from the original; no stretch or upscale."
+    ],
+    "previews_are_android_screenshots": false
+  },
+  "reservations": [
+    "The repeated elephant register and bright textured step remain more formal than the narrative037 scene; here they support the monumental architectural subject rather than functioning as unrelated decoration.",
+    "Narrow tall-device rim margins require representative launcher checks; the current mathematical crop does preserve the complete subject."
+  ],
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping, system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device/OLED shadow and high-density sharpness result, owner approval or numerical score is claimed."
+  ],
+  "historical_resolution": [
+    "cdff1f and ab910 candidates remain rejected; their structural objections were not voted away.",
+    "The1ec8d material study was useful but rejected as a finished wallpaper for mechanical presentation and incompatible aspect.",
+    "The final portrait retains its successful sheet construction while resolving the mechanical hub and architectural context."
+  ]
+}

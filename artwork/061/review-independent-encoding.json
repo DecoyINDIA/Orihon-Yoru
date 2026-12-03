@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "scene_id": "061",
+  "task_id": "T052",
+  "title": "Konark Chariot Wheel",
+  "reviewed_at_utc": "2026-12-03T18:14:33.272538+00:00",
+  "reviewer": "engineering_audit — independent of image generation and encoding preparation",
+  "decision": "approve_exact_lossless_encoding_revision_for_integration",
+  "approved": true,
+  "scope": "Current delivery encoding only. The approved native image, composition, historical artistic decision, thumbnail and focal metadata remain unchanged. Root owns integration of the new approval and individual remote verification.",
+  "assets": {
+    "master.png": {
+      "path": "orihon-yoru/artwork/061/master.png",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7"
+    },
+    "wallpaper.webp": {
+      "path": "orihon-yoru/artwork/061/wallpaper.webp",
+      "bytes": 1498624,
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+    },
+    "thumbnail.webp": {
+      "path": "orihon-yoru/artwork/061/thumbnail.webp",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    }
+  },
+  "focal_point": [
+    0.48,
+    0.48
+  ],
+  "metadata_at_review": {
+    "path": "orihon-yoru/artwork/061/metadata.json",
+    "bytes": 2439,
+    "sha256": "5558a67fe4192ce3901f37abe0e43194e0db1901564ac64f2af5e2f0bfc60c44"
+  },
+  "processing_at_review": {
+    "path": "orihon-yoru/artwork/061/processing.json",
+    "bytes": 10049,
+    "sha256": "813412d97a2b68d508364456d0c19b8a51b9a46d751fb2c225dcb26e521d8171"
+  },
+  "processor_review_before_independent_gate": {
+    "path": "orihon-yoru/artwork/061/review.json",
+    "bytes": 7832,
+    "sha256": "7db5e91f99d203639a96c2542f471e6d372d2b878156d58d3ebafeaea602ee5a"
+  },
+  "freeze_manifest": {
+    "path": "research/reviews/061-lossless-task-freeze.json",
+    "bytes": 5205,
+    "sha256": "28b35ffeb4d998892247ec91404dee0066416e7600adf777f9fa31a92a073072"
+  },
+  "technical_record": {
+    "path": "research/reviews/061-lossless-independent-technical.json",
+    "bytes": 10672,
+    "sha256": "77ba03a5f925c44417db296d0b7b40b800acd72666407910d791c356c02b78df"
+  },
+  "actual_visual_inspection": {
+    "full_final_wallpaper": true,
+    "retained_thumbnail": true,
+    "three_unadjusted_1_to_1_triplets": [
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/upper-left-encoding-comparison.png",
+          "bytes": 290770,
+          "sha256": "297c9024b562168ec3c7a599912b47c5a2104a28dda84a4e99ae90d7a59d5b47"
+        },
+        "source_rectangle": [
+          0,
+          20,
+          400,
+          420
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/upper-centre-encoding-comparison.png",
+          "bytes": 240286,
+          "sha256": "f2ac9a57f71929ef949efadcf44abcd1d3aa06d9f4a46d46c450c1bd84a75a01"
+        },
+        "source_rectangle": [
+          300,
+          80,
+          700,
+          480
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/spoke-boss-folds-encoding-comparison.png",
+          "bytes": 485953,
+          "sha256": "58587ff664a57698c5c692c4daa05610b63369e6c05a3858c099a46dbd888f27"
+        },
+        "source_rectangle": [
+          250,
+          900,
+          650,
+          1300
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      }
+    ],
+    "all_three_final_crop_panels": [
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/comparison-9x16.png",
+          "bytes": 1682837,
+          "sha256": "365f281c0b663eb97b458ed15e3e3ff30189c4afe629ed85528db6e2894516e5"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          150.04444444444437,
+          841.0,
+          1645.1555555555556
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/comparison-9x20.png",
+          "bytes": 2004648,
+          "sha256": "595ff771a962db8a16ceafb91c52ada8878d3ca296f65c342f7220dfc32d2fca"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/061-lossless-processed/comparison-9x22.png",
+          "bytes": 2154112,
+          "sha256": "f1a577cc4198cab4adfdb9241b6a7df772730934dcea3912c32dcd32508df3de"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          21.180000000000064,
+          -0.0,
+          786.1800000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "method": "Opened each actual file. Independently verified the three 400-pixel detail regions against native, published Q94 and final WebP pixels with no resampling or tonal adjustment; independently reproduced all three final crop PNGs."
+  },
+  "findings": [
+    {
+      "area": "Upper dark paper field",
+      "observation": "The upper-left native/lossless columns preserve fine branching paper fibres between the larger faint creases. The Q94 column keeps only some larger lines and smooths the intervening variation. The upper-centre pair shows the same difference at lower contrast. Lossless restores the exact native texture without lifting exposure, adding sharpening or changing the quiet hierarchy.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Wheel structure and ornament",
+      "observation": "The spoke/boss triplet retains the folded channel edges, small paper edge irregularities, layered lotus boss and fine surface variation. The full image preserves the existing major/minor spoke arrangement, complete rim, applied lotus/vine details, folded architectural returns and elephant frieze. Whole-image RGB equality proves this encoding does not alter construction, symbolism, composition or illumination.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Thumbnail",
+      "observation": "The unchanged 360 by 800 thumbnail keeps the complete wheel and recognizable lotus/frieze hierarchy. The hollow spoke planes and ledge returns remain readable. Fine field texture is softer at this size, and it remains an overview rather than a native-detail substitute. The documented historical uniform cover/LANCZOS/Q92 recipe reproduced its exact bytes.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:16 crop",
+      "observation": "The complete wheel and elephant row remain visible beneath the quiet upper quarter. The lower foreground step is reduced by the shorter viewport, as in the approved framing; no rim, boss or spoke is newly clipped.",
+      "visible_native_rectangle": [
+        -0.0,
+        150.04444444444437,
+        841.0,
+        1645.1555555555556
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:20 crop",
+      "observation": "The original composition is effectively complete, with about 1.1 native bottom rows omitted by exact cover geometry. Upper darkness, raking silver light, full wheel, frieze and foreground step remain intact.",
+      "visible_native_rectangle": [
+        -0.0,
+        -0.0,
+        841.0,
+        1868.888888888889
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:22 crop",
+      "observation": "The crop retains the complete rim and its applied ornaments, the central lotus, elephant row and folded step. Side context narrows, with limited clearance around the large wheel; those existing margins are unchanged by the replacement encoding and are not a claim about extra OEM zoom.",
+      "visible_native_rectangle": [
+        21.180000000000064,
+        -0.0,
+        786.1800000000001,
+        1869.9999999999998
+      ],
+      "blocking_issue_remaining": false
+    }
+  ],
+  "verification": {
+    "master_equals_original_generation_file": true,
+    "decoded_wallpaper_pixels_equal_entire_master": true,
+    "lossless_wallpaper_byte_reproduced": true,
+    "retained_thumbnail_byte_reproduced": true,
+    "all_three_crop_pngs_byte_reproduced": true,
+    "all_three_detail_triplets_verified_unadjusted": true,
+    "frozen_product_files_verified": 19,
+    "frozen_preserved_inputs_verified": 5,
+    "archived_records_equal_declared_git_origins": 8,
+    "other_preexisting_scene_files_unchanged": 29,
+    "all_previous_history_index_values_preserved": true,
+    "source_master_thumbnail_review_baseline_commit": "e2f6d09e252cf36a0025be56fab8557aae37b4ff",
+    "focal_point_unchanged": [
+      0.48,
+      0.48
+    ],
+    "production_validation_exit": 0,
+    "production_validation_errors": [],
+    "temporary_preapproval_state": "5 approved, 061 provisional, awaiting the new encoding gate. This does not rewrite the historical art approval."
+  },
+  "historical_records": {
+    "archive_manifest": {
+      "path": "orihon-yoru/artwork/061/history/encoding-q94/archive-manifest.json",
+      "bytes": 11154,
+      "sha256": "613cdc5dd5868dd9ae4be74a0c80213538adf51c2d4cb95631398152e4e93c47"
+    },
+    "original_independent_review_unchanged": {
+      "path": "orihon-yoru/artwork/061/review-independent.json",
+      "bytes": 7844,
+      "sha256": "f608fbfeb9f0160ee38c3781d7fce894cd3985e000d41be92167fc18af7d6bc4"
+    },
+    "original_integrator_review_unchanged": {
+      "path": "orihon-yoru/artwork/061/review-root.json",
+      "bytes": 4823,
+      "sha256": "2fd148f57290b495512c9a0ccbfb57d003c23e24fe5b100a03b04cd64a5ac9aa"
+    },
+    "original_collaborating_artist_review_unchanged": {
+      "path": "orihon-yoru/artwork/061/review-collaborating-artist.json",
+      "bytes": 10427,
+      "sha256": "c1726e92c17abad43e5a28fbc9c5425cfc40877e029ac5a9ec065b6bde0dd86c"
+    },
+    "interpretation": "The earlier Q94 delivery and its original reviews remain unchanged in Git and the archive. This later fine-field inspection supersedes only that encoding. Earlier study rejections, actual reviewer roles and the original distinction between collaborating and independent review are preserved."
+  },
+  "measured_storage_change": {
+    "previous_wallpaper_bytes": 245606,
+    "replacement_wallpaper_bytes": 1498624,
+    "increase_bytes": 1253018,
+    "interpretation": "A measured correction to a visible per-asset encoding defect. Complete-collection delivery sizing remains separate; no universal format requirement follows."
+  },
+  "remaining_limits": [
+    "Native master and wallpaper remain 841 by 1870 pixels. No upscale, full-HD, 1440p or 4K detail claim.",
+    "The accepted artwork remains a paper interpretation with stylized ornament, elephant row and folded architecture, not an archaeological reconstruction. Encoding equality adds no new cultural-authenticity claim.",
+    "Technical crops use the app placement geometry through Pillow. Physical OLED rendering, extra launcher/OEM zoom, actual clock/widgets and exact Android Canvas filtering remain unverified.",
+    "No new Android decode-time, memory or final 366-asset package measurement was performed for this revision.",
+    "This review compares local Git objects and retained source bytes; it does not claim fresh remote publication verification."
+  ],
+  "required_changes": [],
+  "production_files_modified_by_reviewer": false
+}
