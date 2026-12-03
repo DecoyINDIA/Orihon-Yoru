@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "approval": "Candidate approved for processing; exact processed review pending",
+  "source_generation_file": "exec-dc04025d-de15-40b6-8ebc-b06dbd498843.png",
+  "source_sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+  "master_is_original_generation_bytes": true,
+  "master_cropped_or_resized": false,
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "wallpaper_encoding": {
+    "format": "WebP",
+    "quality": 94,
+    "method": 6,
+    "resize": false
+  },
+  "thumbnail_encoding": {
+    "dimensions": [
+      360,
+      800
+    ],
+    "resampling": "LANCZOS",
+    "uniform_cover_box": [
+      -0.0,
+      0.5555555555554667,
+      841.0,
+      1869.4444444444443
+    ],
+    "format": "WebP",
+    "quality": 92,
+    "method": 6,
+    "stretch": false,
+    "upscale": false
+  },
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1628289,
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 97192,
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 21610,
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+    }
+  },
+  "compression_measurements": {
+    "mean_absolute_rgb_error_8bit": [
+      0.7215614210228465,
+      0.6960532088740804,
+      0.9654218621834205
+    ],
+    "psnr_db": 46.56279674245147,
+    "meaning": "Compression diagnostics only, not an artistic score or proof of imperceptibility"
+  },
+  "crop_previews": {
+    "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "renderer_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+    "renderer": "Pillow inverse-affine bicubic; current app cover geometry, not exact Android Canvas filtering",
+    "actual_device_screenshots": false,
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "comparison-9x16.png",
+        "sha256": "f2bc3736db2c119f7d5078e1b6145a2545e825b33a41eae9dade7509647c5c28",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.52,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "comparison-9x20.png",
+        "sha256": "3f0dd5d3272530bf27715ebf919c453c7248d078c6fcdf071e37a5f7c30f31d7",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.52,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "comparison-9x22.png",
+        "sha256": "988b2dad6c626210c2cf148e81c9429c70c79122e11bef20bdbfe920f358c464",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.52,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -38.69647058823534,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              54.820000000000064,
+              -0.0,
+              819.82,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 54.820000000000064,
+              "top": 0.0,
+              "right": 21.17999999999995,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ]
+  },
+  "limits": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20."
+  ]
+}

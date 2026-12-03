@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "title": "Queen of the Night Bloom",
+  "status": "approved",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "known_generation_calls": 3,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_is_exact_original_bytes": true,
+    "master_resized_or_upscaled": false,
+    "final_prompt_file": "prompts/259-construction-revision-prompt.txt",
+    "note": "One original generation and two edits. First two candidates rejected; third independently approved at native and final processed stages."
+  },
+  "remote_verification": "Pending individual commit and actual binary receipt",
+  "provenance": "history/index.json",
+  "source_research": "source-research/botanical-brief.md",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1628289,
+    "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 97192,
+    "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 21610,
+    "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+  }
+}

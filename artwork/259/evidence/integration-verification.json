@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "verified_on": "2026-12-03",
+  "production_tests": {
+    "command": "python -m unittest discover -s tools/production -p 'test_*.py'",
+    "passed": 46,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 3.691
+  },
+  "exact_asset_validation": "production-validation.json",
+  "packaging": "packaging.json",
+  "similarity": {
+    "report": "similarity.json",
+    "report_sha256": "0e8d2b40e4c337b51a7e70a527608a9a352164a120a99ebab89792ccb14a0916",
+    "scenes": 5,
+    "pairs": 10,
+    "exact_encoded_duplicates": [],
+    "exact_decoded_duplicates": [],
+    "actual_contact_sheets_inspected_by_root": [
+      {
+        "file": "neighbors-001.png",
+        "sha256": "db00d694f2e46ccc29a606f9d5b2c3368761ef69b86a7ddf89ddcd388394e995"
+      },
+      {
+        "file": "neighbors-002.png",
+        "sha256": "f1d8949a782d7a61a9569d90a5f127728f891660106caaeefc35acac58f5be19"
+      },
+      {
+        "file": "neighbors-003.png",
+        "sha256": "00b6a6c22e72fa7b35102f0f62b08a1b0912c7ae09800e3ab7326b58747356b1"
+      }
+    ],
+    "human_finding": "The five scenes have distinct focal subjects, silhouettes, construction and spatial relationships. Scene259 adds a cool intimate curved botanical gesture; it is not a superficial variation of the architectural, railway or ritual scenes. Dark negative space is intentional collection continuity.",
+    "limits": "Perceptual metrics nominate comparisons; no automatic artistic approval, plagiarism search or final366-scene uniqueness claim."
+  },
+  "approved_artwork_count_after_integration": 5,
+  "planned_calibration_count": 12,
+  "remote_verification": "Pending individual artwork commit and fetched actual binary verification."
+}

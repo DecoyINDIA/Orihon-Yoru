@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "title": "Queen of the Night Bloom",
+  "recorded_at_utc": "2026-12-03T16:22:57.400812+00:00",
+  "creator": "/root/catalogue_art",
+  "status": "revision_required_not_approved",
+  "independent_review": false,
+  "tool": {
+    "name": "built-in image_gen.imagegen",
+    "mode": "new_generation",
+    "referenced_image_paths": "omitted",
+    "num_last_images_to_include": "omitted",
+    "transparent_background": false
+  },
+  "prompt_file": {
+    "path": "research/reviews/259-first-interpretation-prompt.txt",
+    "bytes": 4040,
+    "sha256": "d6b648a5b2a644d6c5bb6d4787dd95c8fc08a7fd37520decfdafdda05b56ca83"
+  },
+  "exact_tool_prompt_encoding": "UTF-8 text of prompt file with its single terminal LF omitted",
+  "exact_tool_prompt_sha256": "3ebd81a7fb61c89784555242cb683499721ad3cb888c94d7addaf31969ff4d1d",
+  "candidate": {
+    "path": "generated_images/exec-c12e9617-9306-4111-b9b9-aa255636428a.png",
+    "bytes": 1886162,
+    "sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "inspected_research_derivatives": [
+    {
+      "path": "research/reviews/259-first-inspection/proportional-preview.png",
+      "bytes": 332905,
+      "sha256": "c7cdbf3d46a03e96fba79e80f66a169d2e4805a9358058c9c55b8fb964aa7762",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/259-first-inspection/tube-stem-detail.png",
+      "bytes": 285058,
+      "sha256": "00be26ba9cb01fc7964e2930318edcfa398a9734be9c411a73e832cf9039c6ba",
+      "width": 411,
+      "height": 570,
+      "mode": "RGB"
+    }
+  ],
+  "actual_pixel_findings": [
+    "The deep three-quarter petal cup, many stamens with branched stigma, narrow outer segments, arching tube and its attachment at the scalloped cactus-stem margin are visibly present.",
+    "Several outer-sepal tips meet or cross the native left/right boundaries. There is no safe 9:22 framing that retains the entire flower; this is a concrete required revision.",
+    "Translucent sheet edges and soft folds are visible, but the prominent vein-like fibre pattern risks reading as biological leaf venation. Selective folds and overlap shadows should carry more of the paper identity.",
+    "The upper quarter is quiet and the white material retains visible detail; no glowing centre, lamp, moon or new decorative inventory appears."
+  ],
+  "next_action": "Edit this same candidate to reduce the blossom and tube uniformly, restore complete tip margins, and quiet vein-like texture while retaining the wet-folded cup and botanical connection.",
+  "limits": [
+    "Creator inspection only; no final approval or production integration.",
+    "Actual native 841×1870; requested higher resolution was not returned. No upscale or image-stretch claim.",
+    "No processed WebP, device display or complete crop approval yet."
+  ]
+}

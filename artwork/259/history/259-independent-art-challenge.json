@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:26:25.914015+00:00",
+  "reviewer": "/root/engineering_audit",
+  "creator": "/root/catalogue_art",
+  "independence": "Reviewer did not develop the composition, write its prompts or generate/refine this candidate. Creator approval was not used as evidence.",
+  "scene_id": "259",
+  "scene_title": "Queen of the Night Bloom",
+  "scope": "Native candidate and research previews/crops only. No final processed WebP, production thumbnail or production approval.",
+  "verdict": "revision_required_before_final_processing",
+  "summary": "Retain the botanical gesture, restrained light and resolved flower margins. The focal bloom is too close to a translucent biological flower/model at thumbnail size to pass the explicit origami-first recognition gate. Some genuine basal folds are visible, but they do not yet define the dominant material reading.",
+  "candidate": {
+    "path": "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png",
+    "bytes": 1654481,
+    "sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "actual_pixels_inspected": true
+  },
+  "inspected_previews": [
+    {
+      "path": "research/reviews/259-second-inspection/proportional-preview.png",
+      "bytes": 286249,
+      "sha256": "15a87e397daffb7ef2e4ee24f0e43be9057a3bf8aca396647718fe9e4d36ac0d",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/petal-fold-detail.png",
+      "bytes": 257321,
+      "sha256": "b59c5a57b502772de042446fe75ca1645f3cd25bff712c1297a3d5728fe8621b",
+      "width": 445,
+      "height": 415,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/tube-stem-detail.png",
+      "bytes": 142029,
+      "sha256": "531c4eef9cb299b334b4d3f078185ef2c18aa717ade60671f75ba16a0f8a7678",
+      "width": 332,
+      "height": 410,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/crop-9x16.png",
+      "bytes": 268879,
+      "sha256": "850cd95fbb62d0b23c120f52bff90e18d3529ee6ffd09560dd0d88bc6fb2e437",
+      "width": 360,
+      "height": 640,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/crop-9x20.png",
+      "bytes": 320617,
+      "sha256": "5feedb272379cad35682b8bad3f05b3420b3e7e0c180ef1c02a933cca6302a87",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/crop-9x22.png",
+      "bytes": 356880,
+      "sha256": "a93a57db9a8cfb6ee8901ad0aef2e7e49f39e044f2e054a28b577914504f18c8",
+      "width": 360,
+      "height": 880,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "technical_checks": {
+    "candidate_hash_and_dimensions_verified": true,
+    "preview_and_crop_hashes_verified": true,
+    "crop_geometry_independently_recomputed": true,
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "no_preview_upscale": true,
+    "crop_evidence": {
+      "path": "research/reviews/259-second-inspection/crop-evidence.json",
+      "bytes": 3917,
+      "sha256": "7ad9d13a582c6c0bf4d490e204cf7867f8babaa13adfd642a17044cf0cd584d2"
+    }
+  },
+  "artistic_findings": [
+    {
+      "id": "259-MATERIAL",
+      "severity": "blocks_artistic_acceptance",
+      "observation": "At 360px width the broad petals read as natural cupped tissue with a branching vein network. Fine anatomical stamens and a smooth central style reinforce that botanical-model reading; the embossed stem surface adds another naturalistic cue.",
+      "qualification": "The lower foreground petals have visible basal folds and the arching tube has layered/wrapped planes. These are real construction cues, so the finding is insufficient dominance, not an assertion that no folds exist.",
+      "required_change": "Make a few major petal units visibly depend on folded bases, turned sheet edges and controlled curved planes. Reduce branching venation and translate stamens/style into deliberately simplified paper elements that remain legible when reduced."
+    },
+    {
+      "id": "259-COMPOSITION",
+      "severity": "retain",
+      "observation": "The flower leans out from the lower-right stem with a coherent cupped volume. The radial outer strips and curved tube make a readable asymmetric gesture. The upper field is quiet, and the off-white/pale-gold subject does not glow from within.",
+      "qualification": "A botanical specimen on black is a familiar composition. Its publication distinction must come from exceptional paper construction; the current texture/anatomy treatment does not yet provide enough of that distinction."
+    },
+    {
+      "id": "259-LIGHT",
+      "severity": "retain",
+      "observation": "Soft cool edge light reveals translucent overlap without a neon halo or blown white centre. The restrained pale-gold stamens offer a small warm contrast.",
+      "required_change": "Preserve the lighting restraint while letting coherent sheet edges and overlap shadows carry material identity."
+    },
+    {
+      "id": "259-FRAMING",
+      "severity": "passes_research_framing_with_reservation",
+      "observation": "The complete focal flower and its petal tips survive all three inspected crops. The 9:16 crop retains a quiet upper quarter; 9:22 leaves narrow but useful margins around the flower. The green stem intentionally exits the lower frame.",
+      "reservation": "At 9:22 the upper-right green stem tip meets the right boundary and may lose a few native pixels. This does not cut the focal flower, but should be rechecked after any material revision."
+    }
+  ],
+  "botanical_validation": {
+    "verdict": "credible_interpretation_no_blocking_identity_error_found",
+    "observed_candidate_features": [
+      "Broad inner white segments within much narrower outer segments.",
+      "A long arching tube, multiple stamens and a divided stigma.",
+      "A flattened green, wavy-edged stem rather than ordinary paired leaves on a branch."
+    ],
+    "scope": "These cues support the catalogue identity; this is a stylized paper-art judgment, not a botanical identification certificate or exact anatomical diagram.",
+    "primary_sources_checked": [
+      {
+        "url": "https://powo.science.kew.org/taxon/132938-1",
+        "checked_on": "2026-12-03",
+        "supports": "Kew accepts Epiphyllum oxypetalum within Cactaceae.",
+        "retrieval_ref": "turn204238432view2"
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+        "checked_on": "2026-12-03",
+        "supports": "Flattened green stem segments with uneven edges and large white night flowers; reference photographs differentiate slender outer segments, broad inner segments and a divided stigma.",
+        "retrieval_ref": "turn204238432view0"
+      },
+      {
+        "url": "https://bcmapp.dev.i3.uconn.edu/plants/info/200201585",
+        "checked_on": "2026-12-03",
+        "supports": "The conservatory description distinguishes an arching floral tube, narrow outer segments and broader pale inner segments.",
+        "retrieval_ref": "turn204238432view1"
+      }
+    ],
+    "research_photographs_inspected": [
+      {
+        "path": "research/botanical-259/flower-and-bud.jpg",
+        "bytes": 371856,
+        "sha256": "3d3d3edd1efe93e853618b30de61c9791f2137e54d9f4453875eeb70d08131c6",
+        "width": 768,
+        "height": 1024,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/botanical-259/flat-stem.jpg",
+        "bytes": 351012,
+        "sha256": "94a6f6b639696d9f1df66da0433f3995b89a43d7f8ee3152d80d3057f7b56593",
+        "width": 768,
+        "height": 1024,
+        "mode": "RGB",
+        "actual_pixels_inspected": true
+      }
+    ],
+    "reference_attribution": "Source URLs and CC attribution remain in research/botanical-259/retrieval.json. No reference photograph was copied into the product."
+  },
+  "governing_direction": {
+    "path": "orihon-yoru/docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+    "bytes": 2973,
+    "sha256": "fabfc567c0d94c61c28e986053c5163a630e01e3a51b9ce91d2dc12dbbe059cc"
+  },
+  "interpretation_of_gate": "Curved wet-folding is allowed and should remain. This rejection does not require a generic faceted or angular flower; it requires constructed paper to be the immediate focal-subject identity at both native and thumbnail size.",
+  "next_actions": [
+    "Revise this same scene without changing the resolved overall gesture and margins.",
+    "Simplify the naturalistic surface network, stamen forms and green stem treatment while strengthening a few structurally readable folded petal bases/edges.",
+    "Inspect the revised native candidate and small preview independently before final asset processing."
+  ],
+  "limitations": [
+    "No numeric art score or automatic threshold confers the decision.",
+    "No final WebP/compression, physical OLED, launcher/OEM or native-resolution upgrade claim.",
+    "No generation, production-art edit, approval, ledger mutation, code change or device-run interference."
+  ]
+}

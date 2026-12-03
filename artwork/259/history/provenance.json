@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "title": "Queen of the Night Bloom",
+  "recorded_at_utc": "2026-12-03T16:33:21.960005+00:00",
+  "path_base": "/workspace/scratch/96fada439f82",
+  "status": "native_approved_to_processing_final_gate_and_remote_verification_owned_by_root",
+  "manifest_retain_as": "artwork/259/history/provenance.json",
+  "authorship": "All three prompts and generations were created by /root/catalogue_art using built-in image_gen.imagegen; no external reference photograph was passed to the generator. Creator records are preserved byte-for-byte, including their then-current provisional status.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "creator": "/root/catalogue_art",
+      "mode": "new_generation",
+      "native": {
+        "path": "generated_images/exec-c12e9617-9306-4111-b9b9-aa255636428a.png",
+        "sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+        "bytes": 1886162,
+        "dimensions": [
+          841,
+          1870
+        ]
+      },
+      "edit_target_sha256": null,
+      "prompt_record_path": "research/reviews/259-first-interpretation-prompt.txt",
+      "exact_tool_prompt_sha256": "3ebd81a7fb61c89784555242cb683499721ad3cb888c94d7addaf31969ff4d1d",
+      "creator_record_path": "research/reviews/259-first-generation.json",
+      "decision": "revision_required",
+      "rejection_reasons": [
+        "Creator rejected complete-frame usability: outer-sepal tips touch/cross native left and right edges, so no 9:22 crop can retain the full flower.",
+        "Prominent vein-like texture needs material revision; do not count framing alone as art approval."
+      ],
+      "review_authority": "creator",
+      "retention": "Retain identity/hash/rejection records and prompt; rejected full-resolution image is not proposed for routine Git addition."
+    },
+    {
+      "attempt": 2,
+      "creator": "/root/catalogue_art",
+      "mode": "edit",
+      "native": {
+        "path": "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png",
+        "sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+        "bytes": 1654481,
+        "dimensions": [
+          841,
+          1870
+        ]
+      },
+      "edit_target_sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+      "prompt_record_path": "research/reviews/259-framing-material-revision-prompt.txt",
+      "exact_tool_prompt_sha256": "8f1875cfdd8a5e899a98e44a62f7b77c995c3562ce390d063b4aeb19b64e25bf",
+      "creator_record_path": "research/reviews/259-second-generation.json",
+      "decision": "revision_required",
+      "rejection_reasons": [
+        "Root and engineering independently rejected the focal material reading before final processing: broad petals, natural-looking filaments and branching surface marks read too much as a living flower/model on black at thumbnail size.",
+        "Retain the botanical gesture, cool light and corrected margins; rebuild folded bases, turned edges, curved planes and paper stamens/stem."
+      ],
+      "review_authority": "root and /root/engineering_audit",
+      "retention": "Retain identity/hash/rejection records and prompt; rejected full-resolution image is not proposed for routine Git addition."
+    },
+    {
+      "attempt": 3,
+      "creator": "/root/catalogue_art",
+      "mode": "edit",
+      "native": {
+        "path": "generated_images/exec-dc04025d-de15-40b6-8ebc-b06dbd498843.png",
+        "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+        "bytes": 1628289,
+        "dimensions": [
+          841,
+          1870
+        ]
+      },
+      "edit_target_sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+      "prompt_record_path": "research/reviews/259-construction-revision-prompt.txt",
+      "exact_tool_prompt_sha256": "7bc471cfa40d543f32968e4240ed7c073f94359432904a6d678528f6c0b60d93",
+      "creator_record_path": "research/reviews/259-third-generation.json",
+      "decision": "independently_approved_to_final_processing",
+      "rejection_reasons": [],
+      "review_authority": "root and /root/engineering_audit",
+      "retention": "Copy original bytes as artwork/259/master.png only after final gate; do not duplicate the same master under history."
+    }
+  ],
+  "retain_files_unchanged": [
+    {
+      "path": "research/reviews/259-first-generation.json",
+      "sha256": "e618c0840c90128ac3e803cd4e6eb2d954dbcbd765ea3403b66a7f62ff56306d",
+      "bytes": 2931,
+      "retain_as": "artwork/259/history/first-generation.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-second-generation.json",
+      "sha256": "364e9af7f9336ff456c92a50a27bc53cadc9860bef7ad208cb2169f6f4f51214",
+      "bytes": 14333,
+      "retain_as": "artwork/259/history/second-generation.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-third-generation.json",
+      "sha256": "908595fffbf996db4c676445c0a715cdd9ab9ccd24c547c4f8e0b92e249d775b",
+      "bytes": 8638,
+      "retain_as": "artwork/259/history/third-generation.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-third-creator-review.md",
+      "sha256": "0a8dd5988f2d415f5a919c544fd98aeba4816ac5265bb79602444e78643c9193",
+      "bytes": 2074,
+      "retain_as": "artwork/259/history/third-creator-review.md",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-first-interpretation-prompt.txt",
+      "sha256": "d6b648a5b2a644d6c5bb6d4787dd95c8fc08a7fd37520decfdafdda05b56ca83",
+      "bytes": 4040,
+      "retain_as": "artwork/259/prompts/259-first-interpretation-prompt.txt",
+      "kind": "exact_prompt_file",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-framing-material-revision-prompt.txt",
+      "sha256": "b82a729e2fb892dbfa15b5ffb25335dbde7801a806de21b5350f115617ae00e7",
+      "bytes": 2467,
+      "retain_as": "artwork/259/prompts/259-framing-material-revision-prompt.txt",
+      "kind": "exact_prompt_file",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-construction-revision-prompt.txt",
+      "sha256": "430d4d368adebaf3568e135ec375fec281fe7b71598d45a0ac3e5f4f0611152f",
+      "bytes": 3907,
+      "retain_as": "artwork/259/prompts/259-construction-revision-prompt.txt",
+      "kind": "exact_prompt_file",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-independent-art-challenge.json",
+      "sha256": "a3b03e7c40952607095abf2bfe125b33b19bb18bae9f4636ba7de3dcf2854922",
+      "bytes": 9357,
+      "retain_as": "artwork/259/history/259-independent-art-challenge.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-third-independent-art-challenge.json",
+      "sha256": "487bdb1a23be6dfb45532d4aecf7a9f045bba47e227195f2f3be75aafa659826",
+      "bytes": 7875,
+      "retain_as": "artwork/259/history/259-third-independent-art-challenge.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-independent-challenge-resolution.json",
+      "sha256": "12256f6f2cb153393a4e8b3a334a743c165b1c9477b3c19a7ad4c524981a4d16",
+      "bytes": 1433,
+      "retain_as": "artwork/259/history/259-independent-challenge-resolution.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-processed-creator-review.json",
+      "sha256": "1a5fb158426893e0891a453976250c5d24a97311c06d2a06a5bf190c57289e96",
+      "bytes": 3419,
+      "retain_as": "artwork/259/history/259-processed-creator-review.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-second-inspection/crop-evidence.json",
+      "sha256": "7ad9d13a582c6c0bf4d490e204cf7867f8babaa13adfd642a17044cf0cd584d2",
+      "bytes": 3917,
+      "retain_as": "artwork/259/history/second-crop-evidence.json",
+      "kind": "reproducible_crop_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/crop-evidence.json",
+      "sha256": "52f7f1217e96ba5931089c73b81e3c6de074013b01a81aa27fa1d4dcff206adc",
+      "bytes": 3019,
+      "retain_as": "artwork/259/history/third-crop-evidence.json",
+      "kind": "reproducible_crop_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-source-brief.md",
+      "sha256": "6163bd162bddcfd662931d5a7d85c9b5e584baf5317cd41822e6e9889960c0b9",
+      "bytes": 4055,
+      "retain_as": "artwork/259/source-research/botanical-brief.md",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/reviews/259-botanical-reference-provenance.json",
+      "sha256": "6822d9bda2cd0dc8bbf97f0b5621909087849e5a0b47fab54f02b57e52cd34d1",
+      "bytes": 2958,
+      "retain_as": "artwork/259/source-research/botanical-reference-provenance.json",
+      "kind": "text_record",
+      "copy_bytes_unchanged": true
+    },
+    {
+      "path": "research/botanical-259/retrieval.json",
+      "sha256": "dbf95f8c72b3cf685b8ad1ec145904be5d547b8f601e0a7b192b24361eb075b8",
+      "bytes": 1201,
+      "retain_as": "artwork/259/source-research/original-photo-retrieval.json",
+      "kind": "original_download_record",
+      "copy_bytes_unchanged": true
+    }
+  ],
+  "primary_botanical_sources": [
+    {
+      "publisher": "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "url": "https://powo.science.kew.org/taxon/132938-1",
+      "use": "Accepted species name and Cactaceae identity."
+    },
+    {
+      "publisher": "NC State Extension Plant Toolbox",
+      "url": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "use": "Flat modified cactus stems, long marginal floral tube, white nightflower and actual morphology photographs."
+    },
+    {
+      "publisher": "University of Connecticut Botanical Conservatory",
+      "url": "https://bcmapp.dev.i3.uconn.edu/plants/info/200201585",
+      "use": "Corroborating description of narrow outer segments, broad white inner segments and arching floral tube; not sole evidence for exact anatomy."
+    },
+    {
+      "publisher": "Singapore NParks Flora & Fauna Web",
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/9/1988",
+      "use": "Flattened stem wings, scalloped margins and night-opening white flower."
+    }
+  ],
+  "reference_photographs": [
+    {
+      "path": "research/botanical-259/flower-and-bud.jpg",
+      "sha256": "3d3d3edd1efe93e853618b30de61c9791f2137e54d9f4453875eeb70d08131c6",
+      "bytes": 371856,
+      "dimensions": [
+        768,
+        1024
+      ],
+      "source_image_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_u4kcCgEjc9fP.jpg",
+      "credit_page": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "author_as_credited": "MAK, Wing Kuen.",
+      "license_as_attributed_by_source_page": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "actual_pixels_inspected": true,
+      "passed_to_imagegen": false,
+      "retention": "Research photograph only; do not copy into product or repository artwork."
+    },
+    {
+      "path": "research/botanical-259/flower-tube-bud.jpg",
+      "sha256": "8f1221e7e8158bd08df9f667b37eb3be1b5453b68026115bb62c5aad53c1f842",
+      "bytes": 179374,
+      "dimensions": [
+        800,
+        600
+      ],
+      "source_image_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_0A57YvE7WsrV.jpg",
+      "credit_page": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "author_as_credited": "Guy Lebègue",
+      "license_as_attributed_by_source_page": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "actual_pixels_inspected": true,
+      "passed_to_imagegen": false,
+      "retention": "Research photograph only; do not copy into product or repository artwork."
+    },
+    {
+      "path": "research/botanical-259/flat-stem.jpg",
+      "sha256": "94a6f6b639696d9f1df66da0433f3995b89a43d7f8ee3152d80d3057f7b56593",
+      "bytes": 351012,
+      "dimensions": [
+        768,
+        1024
+      ],
+      "source_image_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_q3nZ7Q1vsEG4.jfif",
+      "credit_page": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "author_as_credited": "Jchen46",
+      "license_as_attributed_by_source_page": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "actual_pixels_inspected": true,
+      "passed_to_imagegen": false,
+      "retention": "Research photograph only; do not copy into product or repository artwork."
+    }
+  ],
+  "final_derivatives": {
+    "processing_record": {
+      "path": "research/reviews/259-processed/processing.json",
+      "sha256": "dfbc6f9354ce8ad9ff26070b1c4a8670cf808fe1df7d12cc04e5f11d89f776e4",
+      "bytes": 7840
+    },
+    "assets": [
+      {
+        "path": "research/reviews/259-processed/master.png",
+        "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+        "bytes": 1628289,
+        "dimensions": [
+          841,
+          1870
+        ]
+      },
+      {
+        "path": "research/reviews/259-processed/wallpaper.webp",
+        "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+        "bytes": 97192,
+        "dimensions": [
+          841,
+          1870
+        ]
+      },
+      {
+        "path": "research/reviews/259-processed/thumbnail.webp",
+        "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+        "bytes": 21610,
+        "dimensions": [
+          360,
+          800
+        ]
+      }
+    ],
+    "creator_side_review": {
+      "path": "research/reviews/259-processed-creator-review.json",
+      "sha256": "1a5fb158426893e0891a453976250c5d24a97311c06d2a06a5bf190c57289e96",
+      "bytes": 3419
+    },
+    "independent_final_gate": "Pending root/engineering records; this manifest does not assert final publication."
+  },
+  "retention_boundaries": [
+    "Do not copy the three downloaded botanical photographs into artwork, app assets or promotional material. Preserve their URLs, credits, licences, hashes and observed research role in the text record.",
+    "To limit routine Git growth, preserve rejected native-image identity/hashes and review reasons without adding every unapproved full-resolution attempt. The original generated files remain at the recorded research paths; this manifest does not assert permanent binary storage there.",
+    "Keep original creator/reviewer records unchanged; proposed destination mappings resolve old workspace paths without rewriting historical evidence.",
+    "Research detail/crop PNGs are reproducible from the identified native and recorded geometry. Preserve geometry/hash records; no recommendation to duplicate all large PNG panels in Git.",
+    "No production file, ledger, commit, remote publication or new scene generation was performed for this task."
+  ]
+}

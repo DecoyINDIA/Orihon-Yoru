@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "title": "Queen of the Night Bloom",
+  "recorded_at_utc": "2026-12-03T16:29:11.538784+00:00",
+  "status": "candidate_only_submitted_for_independent_rereview",
+  "approved_for_collection_integration": false,
+  "creator": "/root/catalogue_art",
+  "reviewer_independence": "This agent authored and generated all three attempts. This record is a creator inspection; root and engineering supply independent challenge and final decisions.",
+  "authorization": "Root authorized one substantive same-scene construction revision after root and engineering rejected the previous material reading. No further generation or final processing is authorized before re-review.",
+  "tool": {
+    "name": "built-in image_gen.imagegen",
+    "mode": "edit",
+    "referenced_image_paths": [
+      "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png"
+    ],
+    "transparent_background": false,
+    "num_last_images_to_include": "omitted"
+  },
+  "prompt_file": {
+    "path": "research/reviews/259-construction-revision-prompt.txt",
+    "bytes": 3907,
+    "sha256": "430d4d368adebaf3568e135ec375fec281fe7b71598d45a0ac3e5f4f0611152f"
+  },
+  "exact_tool_prompt_encoding": "UTF-8 text of prompt file with its single terminal LF omitted",
+  "exact_tool_prompt_sha256": "7bc471cfa40d543f32968e4240ed7c073f94359432904a6d678528f6c0b60d93",
+  "candidate": {
+    "path": "generated_images/exec-dc04025d-de15-40b6-8ebc-b06dbd498843.png",
+    "bytes": 1628289,
+    "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "record": {
+        "path": "research/reviews/259-first-generation.json",
+        "bytes": 2931,
+        "sha256": "e618c0840c90128ac3e803cd4e6eb2d954dbcbd765ea3403b66a7f62ff56306d"
+      },
+      "candidate_sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+      "status": "revision_required",
+      "reason": "Outer petals touch/cross native edges; whole flower cannot survive a 9:22 crop. Vein-led surface also needs material challenge."
+    },
+    {
+      "attempt": 2,
+      "record": {
+        "path": "research/reviews/259-second-generation.json",
+        "bytes": 14333,
+        "sha256": "364e9af7f9336ff456c92a50a27bc53cadc9860bef7ad208cb2169f6f4f51214"
+      },
+      "candidate_sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+      "status": "independently_rejected_for_final_processing",
+      "reason": "Root and engineering found that vein-like surface, broad cup and filaments can read as a real plant photographed on black. Framing alone does not pass the origami-first thumbnail gate."
+    }
+  ],
+  "rejection_and_revision_instruction": {
+    "path": "research/reviews/259-independent-challenge-resolution.json",
+    "bytes": 1433,
+    "sha256": "12256f6f2cb153393a4e8b3a334a743c165b1c9477b3c19a7ad4c524981a4d16"
+  },
+  "source_brief": {
+    "path": "research/reviews/259-source-brief.md",
+    "bytes": 4055,
+    "sha256": "6163bd162bddcfd662931d5a7d85c9b5e584baf5317cd41822e6e9889960c0b9"
+  },
+  "actual_pixel_inspection": {
+    "native_candidate_viewed": true,
+    "research_derivatives_viewed": [
+      {
+        "path": "research/reviews/259-third-inspection/proportional-preview.png",
+        "bytes": 289188,
+        "sha256": "87c632f9ee3e6fd9b95b497632bb3afacb2c1ff7f507e7a145562d95e108355c",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-third-inspection/petal-fold-detail.png",
+        "bytes": 271167,
+        "sha256": "c1fefa8a2197ca753716cd10d514dd41687323f8545b772c6b73e7a41eced532",
+        "width": 445,
+        "height": 430,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-third-inspection/tube-stem-detail.png",
+        "bytes": 151447,
+        "sha256": "823a501be3fcb1ac296f4c90ffc691c8129ec9461780fe2b0bf48fade231a19e",
+        "width": 332,
+        "height": 410,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-third-inspection/crop-9x16.png",
+        "bytes": 262522,
+        "sha256": "f11134d5b25ba071f3989d7f2b29c428ef1d645194b5b059d5407b6bc119dd3e",
+        "width": 360,
+        "height": 640,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-third-inspection/crop-9x20.png",
+        "bytes": 312637,
+        "sha256": "e2d227f96f91e2e9866c6d9f9a29a398254004087c3cb96e6d6d653e5dc4425c",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-third-inspection/crop-9x22.png",
+        "bytes": 349442,
+        "sha256": "8cf86578835f80091353dbb091f2a7f8751422a987926b06c85263e76e2c1046",
+        "width": 360,
+        "height": 880,
+        "mode": "RGB"
+      }
+    ],
+    "observed_construction_changes": [
+      "Two near-front petal units now gather into narrow triangular folded bases. Their doubled/returned edges cast visible narrow shadows and connect to the flower throat.",
+      "The large inner petals have actual changes of plane and curled lips. Broad flowing areas remain between the folds, keeping a cupped organic silhouette rather than an entirely faceted rosette.",
+      "The anther tips are small flat golden lozenges. The central style and stigma are simplified angular paper strips rather than the earlier organic-looking tips.",
+      "The green phylloclade has a raised central fold and broad crease planes. Its edges remain scalloped, and the long pleated tube still joins a marginal notch.",
+      "These structural changes remain readable in the actual 360px-wide proportional preview; their visibility does not depend on zooming to the surface pattern."
+    ],
+    "botanical_continuity": "The image preserves one white oblique bloom, broad inner petals and much narrower recurved outer segments, many pale-gold stamens, a branched stigma, a long floral tube and a flattened scalloped cactus stem. It is an artistic paper interpretation, not an exact scientific specimen or petal-count diagram.",
+    "remaining_reservations": [
+      "Fine branching/vein-like marks remain on some surfaces despite the explicit removal request. They are quieter than the new folds, but independent reviewers must decide whether the structure now carries the material identity without them.",
+      "The revised inner cup is more angular. Reviewers should reject it if the organic wet-folded character has been replaced by a generic folded flower; the long outer sepals and supporting cactus connection are retained to preserve this scene identity.",
+      "Filaments remain slender and some are nearly cylindrical at native scale, while their lozenge tips and folded central style are clear. They should be judged in the complete sculptural assembly, not assumed to match every prompt detail.",
+      "The 9:22 framing at focal (0.52,0.50) preserves the full blossom and upper stem tip but leaves a modest margin at the leftmost petal. Arbitrary launcher zoom remains unverified."
+    ],
+    "creator_assessment": "This revision makes the folding a visible structural event rather than merely a texture cue, while preserving the quiet opening gesture. It is the strongest candidate so far and is submitted for independent re-review. This record does not approve production integration."
+  },
+  "framing": {
+    "proposed_focal": [
+      0.52,
+      0.5
+    ],
+    "crop_report": {
+      "path": "research/reviews/259-third-inspection/crop-evidence.json",
+      "bytes": 3019,
+      "sha256": "52f7f1217e96ba5931089c73b81e3c6de074013b01a81aa27fa1d4dcff206adc"
+    },
+    "observed": "The complete blossom survives 9:16, 9:20 and 9:22 technical previews; the upper quarter remains quiet. The folded stem intentionally continues through the bottom edge. No stretching or source-image crop has been applied.",
+    "renderer_limit": "Pillow bicubic filtering with current Android cover-placement geometry, not an actual Android/OEM wallpaper capture."
+  },
+  "scope_limits": [
+    "Native 841×1870 RGB, below native full-HD portrait; no upscale or fabricated detail.",
+    "No application-ready WebP/thumbnail has been made or approved for this revision. Research previews are not final assets.",
+    "No physical-device, OLED low-brightness or compression verdict is implied.",
+    "No production artwork, metadata, ledger, commit or remote publication has been changed by this agent.",
+    "No owner approval, perfect rating or independent reviewer participation beyond the actual requested reviews is claimed."
+  ]
+}

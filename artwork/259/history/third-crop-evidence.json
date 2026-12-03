@@ -1,0 +1,111 @@
+{
+  "source": "generated_images/exec-dc04025d-de15-40b6-8ebc-b06dbd498843.png",
+  "source_sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+  "source_dimensions": [
+    841,
+    1870
+  ],
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "geometry_module": "orihon-yoru/tools/production/preview_crops.py",
+  "geometry_module_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+  "core_geometry_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+  "method": "Existing Python port of Android cover placement, Pillow bicubic filtering. Technical previews, not Android/OEM screenshots; no upscale.",
+  "crops": [
+    {
+      "aspect": "9:16",
+      "path": "research/reviews/259-third-inspection/crop-9x16.png",
+      "sha256": "f11134d5b25ba071f3989d7f2b29c428ef1d645194b5b059d5407b6bc119dd3e",
+      "width": 360,
+      "height": 640,
+      "focal_point": [
+        0.52,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.4280618311533888,
+        "left": 0.0,
+        "top": -80.23781212841851,
+        "width": 360.0,
+        "height": 800.475624256837
+      },
+      "visible_source_rectangle": [
+        -0.0,
+        187.44444444444437,
+        841.0,
+        1682.5555555555554
+      ],
+      "native_pixels_clipped": {
+        "left": 0.0,
+        "top": 187.44444444444437,
+        "right": 0.0,
+        "bottom": 187.44444444444457
+      },
+      "upscaled": false
+    },
+    {
+      "aspect": "9:20",
+      "path": "research/reviews/259-third-inspection/crop-9x20.png",
+      "sha256": "e2d227f96f91e2e9866c6d9f9a29a398254004087c3cb96e6d6d653e5dc4425c",
+      "width": 360,
+      "height": 800,
+      "focal_point": [
+        0.52,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.4280618311533888,
+        "left": 0.0,
+        "top": -0.2378121284185113,
+        "width": 360.0,
+        "height": 800.475624256837
+      },
+      "visible_source_rectangle": [
+        -0.0,
+        0.5555555555554667,
+        841.0,
+        1869.4444444444443
+      ],
+      "native_pixels_clipped": {
+        "left": 0.0,
+        "top": 0.5555555555554667,
+        "right": 0.0,
+        "bottom": 0.5555555555556566
+      },
+      "upscaled": false
+    },
+    {
+      "aspect": "9:22",
+      "path": "research/reviews/259-third-inspection/crop-9x22.png",
+      "sha256": "8cf86578835f80091353dbb091f2a7f8751422a987926b06c85263e76e2c1046",
+      "width": 360,
+      "height": 880,
+      "focal_point": [
+        0.52,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.47058823529411764,
+        "left": -25.797647058823543,
+        "top": 0.0,
+        "width": 395.7647058823529,
+        "height": 880.0
+      },
+      "visible_source_rectangle": [
+        54.82000000000003,
+        -0.0,
+        819.82,
+        1870.0
+      ],
+      "native_pixels_clipped": {
+        "left": 54.82000000000003,
+        "top": 0.0,
+        "right": 21.17999999999995,
+        "bottom": 0.0
+      },
+      "upscaled": false
+    }
+  ]
+}

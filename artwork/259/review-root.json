@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "reviewer": "root",
+  "independent_of_generation": false,
+  "role": "Creative direction, rejection follow-up, asset processing and integrator pixel review",
+  "reviewed_at_utc": "2026-12-03T16:36:13.272931+00:00",
+  "verdict": "approve_exact_processed_assets",
+  "actual_pixels_inspected": true,
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1628289,
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 97192,
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 21610,
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+    }
+  },
+  "inspected_views": [
+    "Native generation and proportional native preview",
+    "Final wallpaper.webp",
+    "Final thumbnail.webp",
+    "Exact comparison-9x16.png",
+    "Exact comparison-9x20.png",
+    "Exact comparison-9x22.png"
+  ],
+  "inspection_note": "The earlier multi-image tool response was truncated; the final WebP, thumbnail and each of the three comparison panels were subsequently reopened in individual/small calls before this approval.",
+  "observations": [
+    "The oblique white cup opens above an arching floral tube attached to the margin of a folded, wavy-edge cactus stem. The stem is not presented as an ordinary botanical leaf.",
+    "Gathered and tucked petal bases, returned pale edges and broad curved plane changes provide visible construction; pale-gold lozenge anthers keep the centre in the same paper language.",
+    "Soft cool illumination separates overlapping ivory sheets without a luminous outline or a saturated artificial glow. The top quarter stays quiet in all three processed crops.",
+    "The final WebP and thumbnail retain the structural reading. The 9:16 crop removes secondary lower stem, while the 9:22 crop preserves every focal petal tip with a modest left margin.",
+    "The image adds organic, cool, intimate scale to the architectural and ritual calibration group. It has a distinct subject, gesture and silhouette from the four existing approvals."
+  ],
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device OLED, additional OEM launcher crop or display-sharpness result is claimed by this artwork review.",
+    "The 9:22 left petal clearance is narrow but complete at the selected focal point; additional launcher zoom is not simulated.",
+    "Fine vein-like marks and some rounded filaments remain visible, but gathered bases, returned edges, folded anthers and stem planes now dominate the material reading.",
+    "This is a researched paper interpretation of Epiphyllum oxypetalum, not a measured botanical reconstruction.",
+    "No numerical score, owner approval or whole-product release approval is claimed."
+  ],
+  "prior_rejections": "Attempt1 clipped outer petals; attempt2 fixed framing but retained an overly naturalistic material reading. Both remain rejected and are documented without rewriting their original reviews.",
+  "remote_verification": "Pending individual artwork publication and exact fetched-byte receipt"
+}

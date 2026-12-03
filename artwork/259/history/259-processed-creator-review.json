@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "reviewed_at_utc": "2026-12-03T16:33:21.911575+00:00",
+  "reviewer": "/root/catalogue_art",
+  "independence": "None: reviewer authored all three scene generations. This is a creator-side derivative check, supplementary to root and engineering final gates.",
+  "verdict": "no_new_creator_side_processing_objection",
+  "production_approval": false,
+  "assets": [
+    {
+      "path": "research/reviews/259-processed/master.png",
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+      "bytes": 1628289,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    {
+      "path": "research/reviews/259-processed/wallpaper.webp",
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "bytes": 97192,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    {
+      "path": "research/reviews/259-processed/thumbnail.webp",
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+      "bytes": 21610,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  ],
+  "processing_record": {
+    "path": "research/reviews/259-processed/processing.json",
+    "sha256": "dfbc6f9354ce8ad9ff26070b1c4a8670cf808fe1df7d12cc04e5f11d89f776e4",
+    "bytes": 7840
+  },
+  "source_master_byte_equality_verified": true,
+  "hashes_dimensions_bytes_verified_against_processing_record": true,
+  "actual_pixels_viewed": [
+    "wallpaper.webp",
+    "thumbnail.webp",
+    "comparison-9x16.png",
+    "comparison-9x20.png",
+    "comparison-9x22.png"
+  ],
+  "crop_panels": [
+    {
+      "path": "research/reviews/259-processed/comparison-9x16.png",
+      "sha256": "f2bc3736db2c119f7d5078e1b6145a2545e825b33a41eae9dade7509647c5c28",
+      "bytes": 440139,
+      "dimensions": [
+        1140,
+        1144
+      ]
+    },
+    {
+      "path": "research/reviews/259-processed/comparison-9x20.png",
+      "sha256": "3f0dd5d3272530bf27715ebf919c453c7248d078c6fcdf071e37a5f7c30f31d7",
+      "bytes": 502001,
+      "dimensions": [
+        1140,
+        1384
+      ]
+    },
+    {
+      "path": "research/reviews/259-processed/comparison-9x22.png",
+      "sha256": "988b2dad6c626210c2cf148e81c9429c70c79122e11bef20bdbfe920f358c464",
+      "bytes": 941773,
+      "dimensions": [
+        1140,
+        1504
+      ]
+    }
+  ],
+  "findings": [
+    "Near-front gathered petal bases, thin turned edges, lozenge anther tips and the folded green stem remain readable in the actual WebP and 360×800 thumbnail.",
+    "No visible new blocking compression damage, clipped white field or distracting upper-background banding was found in these inspected pixels. This is a visual observation, not a mathematical proof of imperceptibility.",
+    "The actual processed 9:16/20/22 panels retain the complete flower and quiet upper quarter at focal (0.52,0.50). The 9:22 left petal margin is modest; the upper stem tip is retained better than with centre framing."
+  ],
+  "retained_limits": [
+    "Fine vein-like markings remain from generation; this check does not withdraw the documented artistic reservation.",
+    "Native master and WebP are 841×1870, below native full-HD portrait. No upscale.",
+    "No physical display, arbitrary launcher/OEM zoom, OLED low-brightness or app screenshot claim.",
+    "This record cannot substitute for the independent final approval or remote asset verification."
+  ]
+}

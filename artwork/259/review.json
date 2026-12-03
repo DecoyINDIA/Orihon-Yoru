@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "scene_title": "Queen of the Night Bloom",
+  "reviewed_at": "2026-12-03",
+  "review_revision": 1,
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact original master, application WebP and thumbnail at focal (.52,.50), including actual 9:16/20/22 crop review; not physical-device or whole-product release approval",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "reviewers": [
+    {
+      "id": "engineering_audit",
+      "role": "Independent actual native and final processed image/crop challenge; authored no259 artwork",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-independent.json",
+      "record_sha256": "ecc3e58dc17d48c51db9ea55c90c93a423462b4b113b684f9ef607e634a12dfc"
+    },
+    {
+      "id": "root",
+      "role": "Direction, processing and integrator review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root.json",
+      "record_sha256": "58a991251b06ad4d6a1416ca1f5c554f5eb4ba5a3b7ad18f1ed6e1e7eca540ee"
+    },
+    {
+      "id": "catalogue_art",
+      "role": "Creator and processed image review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "history/259-processed-creator-review.json",
+      "record_sha256": "1a5fb158426893e0891a453976250c5d24a97311c06d2a06a5bf190c57289e96"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1628289,
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 97192,
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 21610,
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+    }
+  },
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Gathered petal bases, returned thin edges, folded anthers and the broad folded cactus stem read as paper construction at native and thumbnail scales."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Tucks collect overlapping curved sheets into a cup; curved folds and returns hold the inner petals, tube and flattened stem geometry."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "An asymmetrical paper flower opens from its stem under restrained cool light. The material remains readable without relying solely on fine surface markings."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "Quiet upper quarter and complete focal petal tips in all three exact processed cover crops."
+    }
+  },
+  "artistic_reason_for_approval": "Curved paper construction conveys the brief opening of a night cactus flower. The gathered cup and long arching tube establish one continuous gesture; soft cool light exposes the overlaps while the dark field preserves silence. It expands the calibration beyond built monuments and warm-lit scenes.",
+  "framing": {
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "complete_focal_petals_retained": true,
+    "technical_previews_only": true,
+    "short_crop_tradeoff": "Secondary lower cactus stem is cropped; flower and attachment remain.",
+    "tall_crop_tradeoff": "Narrow complete left petal margin; right stem has more clearance than centred crop."
+  },
+  "compression_measurements": {
+    "mean_absolute_rgb_error_8bit": [
+      0.7215614210228465,
+      0.6960532088740804,
+      0.9654218621834205
+    ],
+    "psnr_db": 46.56279674245147,
+    "meaning": "Compression diagnostics only, not an artistic score or proof of imperceptibility"
+  },
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+    "No physical-device OLED, additional OEM launcher crop or display-sharpness result is claimed by this artwork review.",
+    "The 9:22 left petal clearance is narrow but complete at the selected focal point; additional launcher zoom is not simulated.",
+    "Fine vein-like marks and some rounded filaments remain visible, but gathered bases, returned edges, folded anthers and stem planes now dominate the material reading.",
+    "This is a researched paper interpretation of Epiphyllum oxypetalum, not a measured botanical reconstruction.",
+    "No numerical score, owner approval or whole-product release approval is claimed."
+  ],
+  "cultural_research": "source-research/botanical-brief.md",
+  "history": "history/index.json",
+  "historical_status_note": "Original creator/provenance/processing records retain their then-current pending statuses. This later exact-asset review resolves the final local artistic gate; no historical rejection has been overwritten.",
+  "remote_verification_status": "Pending individual artwork commit and actual remote-byte receipt"
+}

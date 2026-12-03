@@ -16,7 +16,8 @@
     "001",
     "013",
     "037",
-    "061"
+    "061",
+    "259"
   ],
   "rejected_artworks": [
     {
@@ -79,6 +80,20 @@
       "sha256": "ab91059f15a22505e5a082705f1c72fd78fc0b6d0be87010ad59fb8b29400d1e",
       "reason": "Rim/wall improvements were real,but dominant spoke mass and lower plinth remained insufficiently sheet-built.",
       "historical_records": "artwork/061/history/index.json"
+    },
+    {
+      "scene_id": "259",
+      "attempt": 1,
+      "sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+      "reason": "Creator rejected clipped outer petals and vein-dominant material reading; no complete9:22 framing was possible.",
+      "historical_records": "artwork/259/history/index.json"
+    },
+    {
+      "scene_id": "259",
+      "attempt": 2,
+      "sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+      "reason": "Root upheld independent rejection: corrected framing retained an overly naturalistic flower/model reading; folded bases, edges, stamens and stem required revision.",
+      "historical_records": "artwork/259/history/index.json"
     }
   ],
   "tasks": [
@@ -710,7 +725,7 @@
         "scope": "Exact cache ownership observations on API36 debug emulator;PSS/decode samples retained as diagnostics,not physical-device/release benchmarks"
       },
       "commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
-      "remote_verification": "All132 selected task/evidence files matched fetched remote Git blobs;16 original PNGs decoded. Exact seven-case execution remains pending.",
+      "remote_verification": "All132 task files matched fetched remote blobs; exact seven-case API36 outcome subsequently preserved in4017193.",
       "actual_device_passes": 7,
       "actual_device_failures": 0,
       "outcome_evidence": "docs/evidence/ci-87e0698.json",
@@ -752,7 +767,7 @@
     {
       "id": "T038",
       "title": "Provide full offline privacy policy and restore current wallpaper-success feedback",
-      "status": "published_verified_pending_exact_device_run",
+      "status": "assertions_passed_visual_verification_blocked",
       "evidence": [
         "docs/evidence/product-ui-privacy.json",
         "docs/evidence/product-ui-privacy/independent-checkpoint-review.json",
@@ -765,20 +780,28 @@
       "local_build_seconds": 92.608,
       "stable_local_build_inputs": 192,
       "expected_device_cases": 7,
-      "new_device_assertions_executed": false,
+      "new_device_assertions_executed": true,
       "canonical_policy_bytes": 4373,
       "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
       "implementation": "Read exact packaged policy in native dark selectable text;track semantic latest success event across recreation and replace stale queued wallpaper feedback;preserve underlying OS/persistence assertions.",
       "local_artifact_qualification": "Local APK/AAB built before001 replacement contain3 approved artworks and1 old001 provisional study;their exact bytes are preserved,not relabelled as the new published head.",
-      "remaining_verification": "Execute expanded policy reachability and exact destination-feedback assertions on the next published API36 run;verify public policy URL availability and Play Console entry separately.",
+      "remaining_verification": "A Quickstep ANR predating Yoru installation obstructed all19 actual screenshots. Raw policy/feedback/OS-ID assertions passed, but clean visual acceptance requires an emulator health gate and an uncontaminated run. Exact evidence is being preserved separately.",
       "commit": "4017193fb57a49346b621410bd1f4b6de9fd5894",
       "remote_verification": "All137 selected files and16 decoded PNGs match exact remote bytes",
-      "remote_receipt": "production/receipts/ui-privacy-checkpoint.json"
+      "remote_receipt": "production/receipts/ui-privacy-checkpoint.json",
+      "actual_device_assertion_passes": 7,
+      "actual_device_assertion_failures": 0,
+      "exact_jvm_tests_passed": 78,
+      "exact_ci_lint_errors": 0,
+      "exact_ci_lint_warnings": 23,
+      "exact_device_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47149944620",
+      "clean_device_captures": 0,
+      "contaminated_device_captures": 19
     },
     {
       "id": "T039",
       "title": "Refresh promotional artwork with approved Batasia revision",
-      "status": "verified_locally_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "docs/evidence/brand-feature-refresh.json",
         "docs/evidence/brand-feature-refresh/independent-scope-review.json"
@@ -796,12 +819,15 @@
       "deterministic_reproduction": true,
       "actual_root_pixel_review": true,
       "scope": "Promotional PNG/SVG and current brand records;app sources,launcher icons and renderer unchanged. Original review/status retained as history.",
-      "limitation": "Promotional integration approval is not Google Play publication or completed12-scene calibration."
+      "limitation": "Promotional integration approval is not Google Play publication or completed12-scene calibration.",
+      "commit": "5fb833da0fc9be82f70b5abe4ce17d0e5ccdfc8d",
+      "remote_verification": "All23 selected checkpoint files match actual fetched remote blobs;3PNG images decoded",
+      "remote_receipt": "production/receipts/brand-policy-checkpoint.json"
     },
     {
       "id": "T040",
       "title": "Verify public canonical privacy-policy page and prepare Console URL",
-      "status": "verified_locally_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "docs/evidence/public-privacy-policy-url.json",
         "docs/evidence/public-privacy-policy-url/independent-claims-review.json"
@@ -816,12 +842,15 @@
       "limitations": [
         "Actual Play Console entry and Google review acceptance unverified.",
         "One execution environment does not prove worldwide availability or all mobile browser presentations."
-      ]
+      ],
+      "commit": "5fb833da0fc9be82f70b5abe4ce17d0e5ccdfc8d",
+      "remote_verification": "All23 selected checkpoint files match actual fetched remote blobs;3PNG images decoded",
+      "remote_receipt": "production/receipts/brand-policy-checkpoint.json"
     },
     {
       "id": "T041",
       "title": "Document working artistic signature from four approved calibration scenes",
-      "status": "verified_locally_pending_remote_commit",
+      "status": "verified",
       "evidence": [
         "docs/ARTISTIC_SIGNATURE.md",
         "docs/evidence/calibration-four-artworks.json",
@@ -831,7 +860,43 @@
       "planned_calibration_count": 12,
       "independent_scope_review": true,
       "relative_links_verified": 6,
-      "scope": "Working direction grounded in actual approved construction/light/crop choices;organic and atmospheric calibration remains open."
+      "scope": "Working direction grounded in actual approved construction/light/crop choices;organic and atmospheric calibration remains open.",
+      "commit": "5fb833da0fc9be82f70b5abe4ce17d0e5ccdfc8d",
+      "remote_verification": "All23 selected checkpoint files match actual fetched remote blobs;3PNG images decoded",
+      "remote_receipt": "production/receipts/brand-policy-checkpoint.json"
+    },
+    {
+      "id": "T042",
+      "title": "Approve Queen of the Night Bloom and integrate exact processed assets",
+      "status": "verified_locally_pending_individual_remote_commit",
+      "evidence": [
+        "artwork/259/review.json",
+        "artwork/259/review-independent.json",
+        "artwork/259/processing.json",
+        "artwork/259/evidence/integration-verification.json",
+        "artwork/259/history/index.json"
+      ],
+      "known_generation_calls": 3,
+      "rejected_candidates": 2,
+      "independent_pixel_reviewers": 1,
+      "integrator_pixel_review": true,
+      "assets": 3,
+      "application_assets": 2,
+      "approved_catalogue_count": 5,
+      "planned_calibration_count": 12,
+      "production_tests_passed": 46,
+      "packaging_exact_bytes_verified": true,
+      "similarity_pairs_compared": 10,
+      "limitations": [
+        "Native841x1870 is below full-HD portrait width; no upscale detail is claimed.",
+        "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+        "Master generation is approximately9:20 within one source pixel; thumbnail is exact9:20.",
+        "No physical-device OLED, additional OEM launcher crop or display-sharpness result is claimed by this artwork review.",
+        "The 9:22 left petal clearance is narrow but complete at the selected focal point; additional launcher zoom is not simulated.",
+        "Fine vein-like marks and some rounded filaments remain visible, but gathered bases, returned edges, folded anthers and stem planes now dominate the material reading.",
+        "This is a researched paper interpretation of Epiphyllum oxypetalum, not a measured botanical reconstruction.",
+        "No numerical score, owner approval or whole-product release approval is claimed."
+      ]
     }
   ],
   "blockers": [
@@ -842,17 +907,22 @@
     },
     {
       "id": "B003",
-      "description": "Approved native artwork remains below1080-pixel width (001/013/061841x1870;037810x1800 crop). Representative display sharpness,OLED and OEM crop checks remain unverified.",
+      "description": "Approved native artwork remains below1080-pixel width (001/013/061/259841x1870;037810x1800 crop). Representative display sharpness,OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
     },
     {
       "id": "B004",
-      "description": "Pre-fix runtime87 captures reproduce stale LOCK caption after BOTH and missing HOME caption after Activity recreation. Reviewed saveable semantic feedback correction is locally built;exact destination-message device verification remains pending.",
-      "scope": "UI result feedback;OS IDs/ownership are verified correct in baseline"
+      "description": "Exact401 seven-case instrumentation positively observed correct HOME/LOCK/BOTH success text and restored LOCK after recreation, but all19 screenshots were obstructed by a pre-install Quickstep ANR. Clean visual verification remains pending.",
+      "scope": "Clean visual acceptance of corrected result feedback and full policy; underlying assertions passed"
+    },
+    {
+      "id": "B005",
+      "description": "Exact401 hosted emulator reported a launcher ANR before Yoru installation; it persisted over all19 captures. Preserve contaminated evidence and require healthy emulator/run before clean visual acceptance.",
+      "scope": "device verification environment and screenshot acceptance"
     }
   ],
   "release_ready": false,
-  "next_action": "Preserve exact4017193 expanded seven-case device outcome. Complete259 material and processed-asset review,then publish its individual artwork commit and verify remote bytes before the next scene.",
+  "next_action": "Publish259 individually and verify actual remote assets before the next artwork. Preserve exact401 assertion-pass/visual-blocked outcome and implement the narrow emulator health gate before a clean rerun.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -913,17 +983,18 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Four of12 planned calibration artworks approved and remotely verified:001,013,037,061",
+    "state": "Five of12 planned calibration artworks locally approved:001,013,037,061,259;259 individual remote publication pending.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "259 Queen of the Night Bloom: broaden calibration to wet-folded botanical construction",
+    "next_artwork": "Complete259 remote-byte verification before selecting or producing the next planned calibration scene.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
       "selection": "owner explicit preference",
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
-    "scene001": "Individually committed and exact remote binary bytes verified"
+    "scene001": "Individually committed and exact remote binary bytes verified",
+    "scene259": "Independent exact processed review and integration verification complete; individual remote publication pending."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",

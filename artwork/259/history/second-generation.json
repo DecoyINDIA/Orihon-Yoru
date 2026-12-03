@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "title": "Queen of the Night Bloom",
+  "recorded_at_utc": "2026-12-03T16:25:36.942096+00:00",
+  "status": "candidate_only_material_challenge_pending",
+  "approved_for_collection_integration": false,
+  "creator": "/root/catalogue_art",
+  "reviewer_independence": "This agent authored and generated both attempts. These are creator observations, not independent approval. Root has separately raised a material-construction concern; engineering independent review is pending.",
+  "authorization": "Root authorized generation/refinement of this single scene after remote verification of scene 001; no other scene has been generated and no production artwork or ledger changed.",
+  "tool": {
+    "name": "built-in image_gen.imagegen",
+    "mode": "edit",
+    "referenced_image_paths": [
+      "generated_images/exec-c12e9617-9306-4111-b9b9-aa255636428a.png"
+    ],
+    "transparent_background": false,
+    "num_last_images_to_include": "omitted"
+  },
+  "prompt_file": {
+    "path": "research/reviews/259-framing-material-revision-prompt.txt",
+    "bytes": 2467,
+    "sha256": "b82a729e2fb892dbfa15b5ffb25335dbde7801a806de21b5350f115617ae00e7"
+  },
+  "exact_tool_prompt_encoding": "UTF-8 text of prompt file with its single terminal LF omitted",
+  "exact_tool_prompt_sha256": "8f1875cfdd8a5e899a98e44a62f7b77c995c3562ce390d063b4aeb19b64e25bf",
+  "candidate": {
+    "path": "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png",
+    "bytes": 1654481,
+    "sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "previous_attempt": {
+    "candidate": {
+      "path": "generated_images/exec-c12e9617-9306-4111-b9b9-aa255636428a.png",
+      "bytes": 1886162,
+      "sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    "record": {
+      "path": "research/reviews/259-first-generation.json",
+      "bytes": 2931,
+      "sha256": "e618c0840c90128ac3e803cd4e6eb2d954dbcbd765ea3403b66a7f62ff56306d"
+    },
+    "status": "revision_required_not_approved",
+    "reasons": [
+      "Several outer-sepal tips meet or cross native side edges, preventing a complete 9:22 crop.",
+      "Prominent vein-like surface texture risks carrying material identity instead of the folded assembly."
+    ]
+  },
+  "catalogue": {
+    "authoritative_source": "orihon-yoru/docs/MASTER_ARTWORK_CATALOGUE.txt",
+    "source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6",
+    "scene_id": "259",
+    "category_id": "44",
+    "source_brief": {
+      "path": "research/reviews/259-source-brief.md",
+      "bytes": 4055,
+      "sha256": "6163bd162bddcfd662931d5a7d85c9b5e584baf5317cd41822e6e9889960c0b9"
+    }
+  },
+  "botanical_research": {
+    "primary_source_urls": [
+      "https://powo.science.kew.org/taxon/132938-1",
+      "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "https://bcmapp.dev.i3.uconn.edu/plants/info/200201585",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/9/1988"
+    ],
+    "reference_photos": [
+      {
+        "name": "flower-and-bud.jpg",
+        "source_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_u4kcCgEjc9fP.jpg",
+        "path": "research/botanical-259/flower-and-bud.jpg",
+        "bytes": 371856,
+        "sha256": "3d3d3edd1efe93e853618b30de61c9791f2137e54d9f4453875eeb70d08131c6",
+        "dimensions": [
+          768,
+          1024
+        ],
+        "author": "MAK, Wing Kuen.",
+        "license": "CC BY-SA 3.0",
+        "actual_pixels_inspected": true,
+        "research_only": true
+      },
+      {
+        "name": "flower-tube-bud.jpg",
+        "source_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_0A57YvE7WsrV.jpg",
+        "path": "research/botanical-259/flower-tube-bud.jpg",
+        "bytes": 179374,
+        "sha256": "8f1221e7e8158bd08df9f667b37eb3be1b5453b68026115bb62c5aad53c1f842",
+        "dimensions": [
+          800,
+          600
+        ],
+        "author": "Guy Lebègue",
+        "license": "CC BY-SA 3.0",
+        "actual_pixels_inspected": true,
+        "research_only": true
+      },
+      {
+        "name": "flat-stem.jpg",
+        "source_url": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Epiphyllum_oxypetalu_q3nZ7Q1vsEG4.jfif",
+        "path": "research/botanical-259/flat-stem.jpg",
+        "bytes": 351012,
+        "sha256": "94a6f6b639696d9f1df66da0433f3995b89a43d7f8ee3152d80d3057f7b56593",
+        "dimensions": [
+          768,
+          1024
+        ],
+        "author": "Jchen46",
+        "license": "CC BY-SA 4.0",
+        "actual_pixels_inspected": true,
+        "research_only": true
+      }
+    ],
+    "photos_passed_to_imagegen": false,
+    "interpretation": "Original paper composition informed by morphology; no botanical source photograph is copied into the product or used as an image-generation reference."
+  },
+  "actual_pixel_inspection": {
+    "native_candidate_viewed": true,
+    "research_derivatives_viewed": [
+      {
+        "path": "research/reviews/259-second-inspection/proportional-preview.png",
+        "bytes": 286249,
+        "sha256": "15a87e397daffb7ef2e4ee24f0e43be9057a3bf8aca396647718fe9e4d36ac0d",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/petal-fold-detail.png",
+        "bytes": 257321,
+        "sha256": "b59c5a57b502772de042446fe75ca1645f3cd25bff712c1297a3d5728fe8621b",
+        "width": 445,
+        "height": 415,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/tube-stem-detail.png",
+        "bytes": 142029,
+        "sha256": "531c4eef9cb299b334b4d3f078185ef2c18aa717ade60671f75ba16a0f8a7678",
+        "width": 332,
+        "height": 410,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/crop-9x16.png",
+        "bytes": 268879,
+        "sha256": "850cd95fbb62d0b23c120f52bff90e18d3529ee6ffd09560dd0d88bc6fb2e437",
+        "width": 360,
+        "height": 640,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/crop-9x20.png",
+        "bytes": 320617,
+        "sha256": "5feedb272379cad35682b8bad3f05b3420b3e7e0c180ef1c02a933cca6302a87",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/crop-9x22.png",
+        "bytes": 356880,
+        "sha256": "a93a57db9a8cfb6ee8901ad0aef2e7e49f39e044f2e054a28b577914504f18c8",
+        "width": 360,
+        "height": 880,
+        "mode": "RGB"
+      },
+      {
+        "path": "research/reviews/259-second-inspection/crop-9x22-focal052.png",
+        "bytes": 356735,
+        "sha256": "45b268e79c43c5425d4f4a9b338c2aa7cdd027e3b6d498762675d32dae40e97c",
+        "width": 360,
+        "height": 880,
+        "mode": "RGB"
+      }
+    ],
+    "observed_improvements": [
+      "The complete blossom and all outer-sepal tips now fit within the native frame with visible side margins.",
+      "The long curved, visibly pleated tube joins a notch at the edge of a flattened, scalloped green cactus stem. Broad inner petals, narrow outer segments, many stamens and a branched stigma remain distinct.",
+      "The surface pattern is less intense and overlapping thin petal edges and cupped folds are visible. White planes retain tonal detail; the centre has reflected pale gold rather than a lamp-like glow.",
+      "At thumbnail scale the flower remains a coherent oblique open cup, with the curved tube as its supporting gesture and an unoccupied dark upper field."
+    ],
+    "remaining_material_objection": "A branching vein-like pattern is still prominent on broad petals and the green stem. The petal cup and slender filaments can still read as a living flower photographed on black. Visible gathered/tucked bases and meaningful curved creases need to establish construction; surface pattern alone does not meet the origami-first gate. Root independently raised the same concern. No prompt feature is counted as observed unless it is present in the pixels.",
+    "creator_assessment": "The framing correction and species morphology are viable; overall construction remains under independent challenge. Do not integrate or approve this exact candidate solely because its crop geometry is safe."
+  },
+  "framing": {
+    "recommended_focal_if_artistic_gate_resolves": [
+      0.52,
+      0.5
+    ],
+    "crop_report": {
+      "path": "research/reviews/259-second-inspection/crop-evidence.json",
+      "bytes": 3917,
+      "sha256": "7ad9d13a582c6c0bf4d490e204cf7867f8babaa13adfd642a17044cf0cd584d2"
+    },
+    "observed": "The complete bloom survives all three aspect ratios. Central 9:22 framing trims the tiny upper-right tip of the secondary cactus stem; focal (0.52,0.50) preserves that tip and all flower tips. The lower stem intentionally continues beyond the bottom boundary. The upper quarter remains quiet at 9:16 as well as the taller ratios.",
+    "geometry": {
+      "source": "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png",
+      "source_sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+      "source_dimensions": [
+        841,
+        1870
+      ],
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "geometry_module": "orihon-yoru/tools/production/preview_crops.py",
+      "geometry_module_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+      "core_geometry_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+      "method": "Existing Python port of Android cover placement, Pillow bicubic raster filtering; no upscale, no Android or launcher claim",
+      "crops": [
+        {
+          "aspect": "9:16",
+          "path": "research/reviews/259-second-inspection/crop-9x16.png",
+          "sha256": "850cd95fbb62d0b23c120f52bff90e18d3529ee6ffd09560dd0d88bc6fb2e437",
+          "width": 360,
+          "height": 640,
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.4280618311533888,
+            "left": 0.0,
+            "top": -80.23781212841851,
+            "width": 360.0,
+            "height": 800.475624256837
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.44444444444437,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.44444444444437,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        {
+          "aspect": "9:20",
+          "path": "research/reviews/259-second-inspection/crop-9x20.png",
+          "sha256": "5feedb272379cad35682b8bad3f05b3420b3e7e0c180ef1c02a933cca6302a87",
+          "width": 360,
+          "height": 800,
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.4280618311533888,
+            "left": 0.0,
+            "top": -0.2378121284185113,
+            "width": 360.0,
+            "height": 800.475624256837
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.5555555555554667,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.5555555555554667,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        {
+          "aspect": "9:22",
+          "path": "research/reviews/259-second-inspection/crop-9x22.png",
+          "sha256": "a93a57db9a8cfb6ee8901ad0aef2e7e49f39e044f2e054a28b577914504f18c8",
+          "width": 360,
+          "height": 880,
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.47058823529411764,
+            "left": -17.882352941176464,
+            "top": 0.0,
+            "width": 395.7647058823529,
+            "height": 880.0
+          },
+          "visible_source_rectangle": [
+            37.999999999999986,
+            -0.0,
+            803.0,
+            1870.0
+          ],
+          "native_pixels_clipped": {
+            "left": 37.999999999999986,
+            "top": 0.0,
+            "right": 38.0,
+            "bottom": 0.0
+          },
+          "upscaled": false
+        }
+      ],
+      "additional_focal_check": {
+        "aspect": "9:22",
+        "path": "research/reviews/259-second-inspection/crop-9x22-focal052.png",
+        "sha256": "45b268e79c43c5425d4f4a9b338c2aa7cdd027e3b6d498762675d32dae40e97c",
+        "width": 360,
+        "height": 880,
+        "focal_point": [
+          0.52,
+          0.5
+        ],
+        "placement": {
+          "scale": 0.47058823529411764,
+          "left": -25.797647058823543,
+          "top": 0.0,
+          "width": 395.7647058823529,
+          "height": 880.0
+        },
+        "visible_source_rectangle": [
+          54.82000000000003,
+          -0.0,
+          819.82,
+          1870.0
+        ],
+        "native_pixels_clipped": {
+          "left": 54.82000000000003,
+          "top": 0.0,
+          "right": 21.17999999999995,
+          "bottom": 0.0
+        },
+        "upscaled": false
+      },
+      "reason": "The central 9:22 crop trims the very tip of the secondary upper-right cactus stem; a small rightward focal adjustment should preserve it without cutting the flower."
+    },
+    "limits": "Technical Pillow previews use the current cover-placement geometry but are not Android/OEM screenshots or proof against arbitrary launcher zoom."
+  },
+  "scope_limits": [
+    "Native output is 841×1870, below native full-HD portrait; no upscale, stretching or fabricated resolution.",
+    "No application-ready WebP or thumbnail has been approved or integrated. All derivatives here are research previews.",
+    "No physical display, OLED low-brightness shadow or final compression review yet.",
+    "No self-final-approval or owner approval. No further generation until root resolves the independent construction challenge."
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:29:45.225249+00:00",
+  "reviewer": "/root/engineering_audit",
+  "creator": "/root/catalogue_art",
+  "independence": "Reviewer did not author or generate this candidate. This is a fresh actual-pixel challenge against the specific material failure of the preceding candidate; creator assertions alone did not establish resolution.",
+  "scene_id": "259",
+  "scene_title": "Queen of the Night Bloom",
+  "verdict": "approved_to_final_asset_processing",
+  "approval_boundary": "Only this exact native candidate may advance to application-ready processing. Exact WebP, thumbnail, compression and crop review still precede production acceptance or publication.",
+  "candidate": {
+    "path": "generated_images/exec-dc04025d-de15-40b6-8ebc-b06dbd498843.png",
+    "bytes": 1628289,
+    "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "actual_pixels_inspected": true
+  },
+  "prior_rejected_candidate_review": {
+    "path": "research/reviews/259-independent-art-challenge.json",
+    "bytes": 9357,
+    "sha256": "a3b03e7c40952607095abf2bfe125b33b19bb18bae9f4636ba7de3dcf2854922"
+  },
+  "inspected_previews": [
+    {
+      "path": "research/reviews/259-third-inspection/proportional-preview.png",
+      "bytes": 289188,
+      "sha256": "87c632f9ee3e6fd9b95b497632bb3afacb2c1ff7f507e7a145562d95e108355c",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/petal-fold-detail.png",
+      "bytes": 271167,
+      "sha256": "c1fefa8a2197ca753716cd10d514dd41687323f8545b772c6b73e7a41eced532",
+      "width": 445,
+      "height": 430,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/tube-stem-detail.png",
+      "bytes": 151447,
+      "sha256": "823a501be3fcb1ac296f4c90ffc691c8129ec9461780fe2b0bf48fade231a19e",
+      "width": 332,
+      "height": 410,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/crop-9x16.png",
+      "bytes": 262522,
+      "sha256": "f11134d5b25ba071f3989d7f2b29c428ef1d645194b5b059d5407b6bc119dd3e",
+      "width": 360,
+      "height": 640,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/crop-9x20.png",
+      "bytes": 312637,
+      "sha256": "e2d227f96f91e2e9866c6d9f9a29a398254004087c3cb96e6d6d653e5dc4425c",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-third-inspection/crop-9x22.png",
+      "bytes": 349442,
+      "sha256": "8cf86578835f80091353dbb091f2a7f8751422a987926b06c85263e76e2c1046",
+      "width": 360,
+      "height": 880,
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "technical_checks": {
+    "hash_dimensions_and_rgb_mode_verified": true,
+    "crop_geometry_independently_recomputed": true,
+    "no_preview_upscale": true,
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "crop_evidence": {
+      "path": "research/reviews/259-third-inspection/crop-evidence.json",
+      "bytes": 3019,
+      "sha256": "52f7f1217e96ba5931089c73b81e3c6de074013b01a81aa27fa1d4dcff206adc"
+    }
+  },
+  "material_resolution": [
+    {
+      "area": "Front petal bases",
+      "observed_change": "Gathered triangular tucks visibly hold the cupped foreground units. Their crease direction contributes to the form instead of decorating a naturally rounded petal.",
+      "thumbnail_result": "The gathered bases and adjacent shadow changes remain legible at 360px width."
+    },
+    {
+      "area": "Broad petals",
+      "observed_change": "Turned sheet rims and connected curved planes define the front and right petal units. Softer inner surfaces remain, preserving the organic bloom.",
+      "thumbnail_result": "Large sheet edges and plane changes now dominate before the fine vein-like marks."
+    },
+    {
+      "area": "Stamens and style",
+      "observed_change": "Small angular paper lozenges replace the more anatomically smooth anther ends; the pale centre remains slender and simplified.",
+      "thumbnail_result": "The pale-gold construction reads as part of the folded subject rather than natural pollen pasted onto it."
+    },
+    {
+      "area": "Tube and flattened stem",
+      "observed_change": "Wrapped tube facets connect to a folded green sheet with a central ridge and intentional cross-plane changes.",
+      "thumbnail_result": "The supporting structure now shares the focal flower’s paper language."
+    }
+  ],
+  "artistic_assessment": {
+    "construction": "The immediate reading now passes the origami-first material gate at both native and actual proportional small size. This judgment depends on shape, bases, rims and overlap shadows, not a claim that the remaining surface pattern is literal handmade paper.",
+    "botanical_identity": "The broad inner segments, narrow curved outer segments, arching floral tube, divided stigma and flattened uneven-edged green stem retain a credible Epiphyllum interpretation. No new blocking identity error is visible relative to the primary-source comparison in the preceding review.",
+    "night_character": "The upper dark field remains quiet; off-white layers and cool edge light create depth without a glowing centre. Pale-gold anthers remain restrained.",
+    "collection_contribution": "An intimate organic construction and cool diffuse illumination extend the four-scene calibration beyond architecture, landscape and small amber lights. This does not complete calibration or establish 366-scene diversity.",
+    "standalone_judgment": "The revised bloom is an intentional paper sculpture with sufficient material clarity and compositional restraint to warrant final processing."
+  },
+  "framing": {
+    "9:16": "The complete flower remains visible with quiet space above it; the lower stem exits the frame as part of the intended anchoring gesture.",
+    "9:20": "The native portrait gesture and generous quiet top remain intact.",
+    "9:22": "At focal(.52,.50) every focal flower tip survives. Left-side petal margins are narrow, while the green stem tip is better retained than in the prior centre-framed candidate.",
+    "must_recheck_after_processing": "Inspect the leftmost petals and narrow outer strips, stem junction, quiet upper quarter and transmitted overlap detail in actual final WebP/thumbnail crops."
+  },
+  "nonblocking_reservations": [
+    "Vein-like surface marks persist. Do not amplify them or use them as the sole material treatment in later organic scenes.",
+    "The black-field botanical presentation is deliberately restrained; its distinctive contribution rests on the revised paper construction.",
+    "The 9:22 side clearance is limited and additional OEM/launcher zoom remains unverified."
+  ],
+  "next_actions": [
+    "Process this exact source without stretching or inventing higher native detail.",
+    "Bind the application WebP, thumbnail and crop panels to their exact source/settings/hashes.",
+    "Obtain fresh independent exact-asset review before changing production approval or publishing."
+  ],
+  "limitations": [
+    "Research previews are resampled PNGs, not the final compressed application assets.",
+    "No physical-OLED, manufacturer wallpaper, device screenshot or high-resolution display claim.",
+    "No numeric score, automatic approval threshold, generation, production edit, commit or device-run interference."
+  ],
+  "governing_direction": {
+    "path": "orihon-yoru/docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+    "bytes": 2973,
+    "sha256": "fabfc567c0d94c61c28e986053c5163a630e01e3a51b9ce91d2dc12dbbe059cc"
+  }
+}

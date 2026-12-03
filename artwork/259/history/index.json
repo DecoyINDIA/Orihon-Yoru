@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "scene_id": "259",
+  "selected_attempt": 3,
+  "known_generation_calls": 3,
+  "approved_master_sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+  "original_provenance_record": "provenance.json",
+  "original_provenance_sha256": "e83c6a095422be45b57b7a60459c8c27a671f7b05a718ec1190d2d4f52fc26cb",
+  "record_mapping": [
+    {
+      "original_path": "research/reviews/259-first-generation.json",
+      "repository_path": "artwork/259/history/first-generation.json",
+      "sha256": "e618c0840c90128ac3e803cd4e6eb2d954dbcbd765ea3403b66a7f62ff56306d"
+    },
+    {
+      "original_path": "research/reviews/259-second-generation.json",
+      "repository_path": "artwork/259/history/second-generation.json",
+      "sha256": "364e9af7f9336ff456c92a50a27bc53cadc9860bef7ad208cb2169f6f4f51214"
+    },
+    {
+      "original_path": "research/reviews/259-third-generation.json",
+      "repository_path": "artwork/259/history/third-generation.json",
+      "sha256": "908595fffbf996db4c676445c0a715cdd9ab9ccd24c547c4f8e0b92e249d775b"
+    },
+    {
+      "original_path": "research/reviews/259-third-creator-review.md",
+      "repository_path": "artwork/259/history/third-creator-review.md",
+      "sha256": "0a8dd5988f2d415f5a919c544fd98aeba4816ac5265bb79602444e78643c9193"
+    },
+    {
+      "original_path": "research/reviews/259-first-interpretation-prompt.txt",
+      "repository_path": "artwork/259/prompts/259-first-interpretation-prompt.txt",
+      "sha256": "d6b648a5b2a644d6c5bb6d4787dd95c8fc08a7fd37520decfdafdda05b56ca83"
+    },
+    {
+      "original_path": "research/reviews/259-framing-material-revision-prompt.txt",
+      "repository_path": "artwork/259/prompts/259-framing-material-revision-prompt.txt",
+      "sha256": "b82a729e2fb892dbfa15b5ffb25335dbde7801a806de21b5350f115617ae00e7"
+    },
+    {
+      "original_path": "research/reviews/259-construction-revision-prompt.txt",
+      "repository_path": "artwork/259/prompts/259-construction-revision-prompt.txt",
+      "sha256": "430d4d368adebaf3568e135ec375fec281fe7b71598d45a0ac3e5f4f0611152f"
+    },
+    {
+      "original_path": "research/reviews/259-independent-art-challenge.json",
+      "repository_path": "artwork/259/history/259-independent-art-challenge.json",
+      "sha256": "a3b03e7c40952607095abf2bfe125b33b19bb18bae9f4636ba7de3dcf2854922"
+    },
+    {
+      "original_path": "research/reviews/259-third-independent-art-challenge.json",
+      "repository_path": "artwork/259/history/259-third-independent-art-challenge.json",
+      "sha256": "487bdb1a23be6dfb45532d4aecf7a9f045bba47e227195f2f3be75aafa659826"
+    },
+    {
+      "original_path": "research/reviews/259-independent-challenge-resolution.json",
+      "repository_path": "artwork/259/history/259-independent-challenge-resolution.json",
+      "sha256": "12256f6f2cb153393a4e8b3a334a743c165b1c9477b3c19a7ad4c524981a4d16"
+    },
+    {
+      "original_path": "research/reviews/259-processed-creator-review.json",
+      "repository_path": "artwork/259/history/259-processed-creator-review.json",
+      "sha256": "1a5fb158426893e0891a453976250c5d24a97311c06d2a06a5bf190c57289e96"
+    },
+    {
+      "original_path": "research/reviews/259-second-inspection/crop-evidence.json",
+      "repository_path": "artwork/259/history/second-crop-evidence.json",
+      "sha256": "7ad9d13a582c6c0bf4d490e204cf7867f8babaa13adfd642a17044cf0cd584d2"
+    },
+    {
+      "original_path": "research/reviews/259-third-inspection/crop-evidence.json",
+      "repository_path": "artwork/259/history/third-crop-evidence.json",
+      "sha256": "52f7f1217e96ba5931089c73b81e3c6de074013b01a81aa27fa1d4dcff206adc"
+    },
+    {
+      "original_path": "research/reviews/259-source-brief.md",
+      "repository_path": "artwork/259/source-research/botanical-brief.md",
+      "sha256": "6163bd162bddcfd662931d5a7d85c9b5e584baf5317cd41822e6e9889960c0b9"
+    },
+    {
+      "original_path": "research/reviews/259-botanical-reference-provenance.json",
+      "repository_path": "artwork/259/source-research/botanical-reference-provenance.json",
+      "sha256": "6822d9bda2cd0dc8bbf97f0b5621909087849e5a0b47fab54f02b57e52cd34d1"
+    },
+    {
+      "original_path": "research/botanical-259/retrieval.json",
+      "repository_path": "artwork/259/source-research/original-photo-retrieval.json",
+      "sha256": "dbf95f8c72b3cf685b8ad1ec145904be5d547b8f601e0a7b192b24361eb075b8"
+    }
+  ],
+  "rejections": [
+    {
+      "attempt": 1,
+      "master_sha256": "84755e9132350ecbd6c563b477599b978e1a6ffb15676a3013fcd5192dca34a3",
+      "reasons": [
+        "Creator rejected complete-frame usability: outer-sepal tips touch/cross native left and right edges, so no 9:22 crop can retain the full flower.",
+        "Prominent vein-like texture needs material revision; do not count framing alone as art approval."
+      ]
+    },
+    {
+      "attempt": 2,
+      "master_sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+      "reasons": [
+        "Root and engineering independently rejected the focal material reading before final processing: broad petals, natural-looking filaments and branching surface marks read too much as a living flower/model on black at thumbnail size.",
+        "Retain the botanical gesture, cool light and corrected margins; rebuild folded bases, turned edges, curved planes and paper stamens/stem."
+      ]
+    }
+  ],
+  "selection": "Third attempt passed independent native and final processed gates. Current decisions live in ../review.json; original pending-status records remain unchanged.",
+  "retention": "Rejected native binaries and reproducible crop panels are not duplicated into routine Git storage; exact identities, prompts, geometry and actual review records remain. Botanical photographs are research-only and are not product assets."
+}

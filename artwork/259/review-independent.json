@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:31:57.588077+00:00",
+  "reviewer": "/root/engineering_audit",
+  "creator": "/root/catalogue_art",
+  "scene_id": "259",
+  "scene_title": "Queen of the Night Bloom",
+  "verdict": "approved_for_integration",
+  "approval_scope": "Only the exact master, application WebP and thumbnail below at focal(.52,.50). This is final processed-art review, not remote publication verification or application release approval.",
+  "reviewer_involvement": "Independently challenged the earlier native candidate and supplied material critique; did not author the generation prompts or generate/edit the image. Current decision is based on actual final asset pixels and exact-byte checks.",
+  "assets": [
+    {
+      "path": "research/reviews/259-processed/master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1628289,
+      "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+      "frames": 1,
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-processed/wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 97192,
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "frames": 1,
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/259-processed/thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 21610,
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+      "frames": 1,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "processing_record": {
+    "path": "research/reviews/259-processed/processing.json",
+    "bytes": 7840,
+    "sha256": "dfbc6f9354ce8ad9ff26070b1c4a8670cf808fe1df7d12cc04e5f11d89f776e4"
+  },
+  "inspected_comparison_panels": [
+    {
+      "path": "research/reviews/259-processed/comparison-9x16.png",
+      "bytes": 440139,
+      "sha256": "f2bc3736db2c119f7d5078e1b6145a2545e825b33a41eae9dade7509647c5c28",
+      "width": 1140,
+      "height": 1144,
+      "actual_pixels_inspected": true,
+      "both_viewports_match_decoded_final_webp": true
+    },
+    {
+      "path": "research/reviews/259-processed/comparison-9x20.png",
+      "bytes": 502001,
+      "sha256": "3f0dd5d3272530bf27715ebf919c453c7248d078c6fcdf071e37a5f7c30f31d7",
+      "width": 1140,
+      "height": 1384,
+      "actual_pixels_inspected": true,
+      "both_viewports_match_decoded_final_webp": true
+    },
+    {
+      "path": "research/reviews/259-processed/comparison-9x22.png",
+      "bytes": 941773,
+      "sha256": "988b2dad6c626210c2cf148e81c9429c70c79122e11bef20bdbfe920f358c464",
+      "width": 1140,
+      "height": 1504,
+      "actual_pixels_inspected": true,
+      "both_viewports_match_decoded_final_webp": true
+    }
+  ],
+  "verification": {
+    "original_generation_bytes_preserved": true,
+    "all_asset_dimensions_modes_frames_sizes_and_hashes_match": true,
+    "wallpaper_encoding_reproduces_exact_bytes": true,
+    "thumbnail_encoding_reproduces_exact_bytes": true,
+    "wallpaper_quality": 94,
+    "thumbnail_quality": 92,
+    "encoder_method": 6,
+    "libwebp_version": "1.6.0",
+    "aspect_preserving_thumbnail_box": [
+      -0.0,
+      0.5555555555554667,
+      841.0,
+      1869.4444444444443
+    ],
+    "thumbnail_upscaled": false,
+    "preview_geometry_independently_recomputed": true,
+    "both_viewports_in_all_three_panels_match_actual_decoded_webp": true,
+    "crop_geometry_source": {
+      "path": "orihon-yoru/core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+      "bytes": 1691,
+      "sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0"
+    },
+    "crop_renderer_source": {
+      "path": "orihon-yoru/tools/production/preview_crops.py",
+      "bytes": 11942,
+      "sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be"
+    },
+    "compression_metrics_used_as_artistic_approval": false
+  },
+  "artistic_findings": [
+    {
+      "area": "Material after encoding",
+      "finding": "The gathered front petal bases, returned rims and broad curved planes retain their depth and separation in the native WebP. At 360px the thumbnail still reads as intentionally folded paper before its fine surface marks.",
+      "verdict": "pass"
+    },
+    {
+      "area": "Fine construction and centre",
+      "finding": "The pale-gold lozenge anthers, divided central form, wrapped tube and folded green stem remain distinct. No blocking edge ringing, block pattern or material-smearing artifact was observed at the inspected native and thumbnail sizes.",
+      "verdict": "pass"
+    },
+    {
+      "area": "Lighting and identity",
+      "finding": "The pale layered bloom retains cool selective illumination and a darker throat; it does not acquire an artificial luminous centre after compression. The organic Epiphyllum silhouette remains as assessed against primary botanical sources in the earlier native review.",
+      "verdict": "pass"
+    },
+    {
+      "area": "9:16 and 9:20",
+      "finding": "Every focal flower tip remains inside the frame. Both retain a quiet upper quarter; the intentional lower stem exit anchors the composition. Metadata and centre variants are geometrically identical at these ratios because horizontal cover translation clamps to zero.",
+      "verdict": "pass"
+    },
+    {
+      "area": "9:22",
+      "finding": "The chosen (.52,.50) crop retains all focal petal tips and the upper-right green stem tip. It trades some left black margin for additional right stem clearance relative to centre (.50,.50). The leftmost petals are close to the boundary but visibly complete in the actual processed panel.",
+      "verdict": "pass_with_recorded_margin_limit"
+    }
+  ],
+  "nonblocking_reservations": [
+    "Fine vein-like marks remain on the paper, but large structural folds dominate at thumbnail size. Do not treat the marks alone as a future material template.",
+    "The 9:22 left-side margin is narrow. Extra OEM/launcher zoom is not simulated or approved.",
+    "Current 841x1870 native dimensions remain below 1080-pixel portrait width; no new detail or high-resolution claim comes from compression or thumbnail generation."
+  ],
+  "prior_reviews": [
+    {
+      "path": "research/reviews/259-independent-art-challenge.json",
+      "bytes": 9357,
+      "sha256": "a3b03e7c40952607095abf2bfe125b33b19bb18bae9f4636ba7de3dcf2854922"
+    },
+    {
+      "path": "research/reviews/259-third-independent-art-challenge.json",
+      "bytes": 7875,
+      "sha256": "487bdb1a23be6dfb45532d4aecf7a9f045bba47e227195f2f3be75aafa659826"
+    }
+  ],
+  "limitations": [
+    "Technical panels use the app’s placement math with Pillow filtering; they are not Android screenshots or exact Android Canvas pixel comparisons.",
+    "No physical OLED/black-crush, actual clock/widgets, OEM launcher cropping or display sharpness verification was performed.",
+    "Approval applies to these exact bytes; replacement encodes or framing changes require their own checks.",
+    "Only this research review record was written. No production asset, metadata, ledger, app, commit, generation or device-run change."
+  ]
+}

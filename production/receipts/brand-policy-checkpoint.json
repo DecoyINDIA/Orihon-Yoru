@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "5fb833da0fc9be82f70b5abe4ce17d0e5ccdfc8d",
+  "parent": "4017193fb57a49346b621410bd1f4b6de9fd5894",
+  "verified_at_utc": "2026-12-03T16:34:34.989800+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 23,
+  "decoded_images": [
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+      "dimensions": [
+        512,
+        250
+      ],
+      "mode": "RGB",
+      "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec"
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-svg-1024x500.png",
+      "dimensions": [
+        1024,
+        500
+      ],
+      "mode": "RGBA",
+      "sha256": "2a8de20826ecf419f65e7b3dc2f0e796ff57adf952b23748b1772a768743395c"
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "dimensions": [
+        1024,
+        500
+      ],
+      "mode": "RGB",
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f"
+    }
+  ],
+  "files": [
+    {
+      "path": "branding/asset-manifest.json",
+      "sha256": "d4c89415f0d346c305407199e0a01ecd6a70b2571706ca8a3cf1de9e8206c4a8",
+      "git_sha": "03838620aa6526008b9f59de1fc558737fde4428",
+      "bytes": 4252
+    },
+    {
+      "path": "branding/feature-layout.svg",
+      "sha256": "6bf112af62fa248b480daff9219549b8022bf06b14827b864ba33af3d7ffe392",
+      "git_sha": "cc0c524b67221a7843084d76f821b8f456542f10",
+      "bytes": 456050
+    },
+    {
+      "path": "branding/review.json",
+      "sha256": "b34acf13d1fd106d03e895d6cb8a1ade0610d776a9d35b1590e7f7e087fbf0d9",
+      "git_sha": "783525b19f25dc6c5e07b763eb454de4cde95d5d",
+      "bytes": 12201
+    },
+    {
+      "path": "docs/ARTISTIC_SIGNATURE.md",
+      "sha256": "14f72f1fc5dd361c4ccb8bbf7a767cb2e589613f8dc3d7c39be93d527e1535ad",
+      "git_sha": "a3a574fb030ba3a10ffafca8d48d214b617bf1b5",
+      "bytes": 4407
+    },
+    {
+      "path": "docs/BRAND.md",
+      "sha256": "71b0e0c41997f7dfddff9248cb132a02c1a004ebc34155f3cd585ba9029baa4c",
+      "git_sha": "242d53a1443d7e8bbfe5f9d5f2e0980958c636bd",
+      "bytes": 14566
+    },
+    {
+      "path": "docs/evidence/artistic-signature-scope-review.json",
+      "sha256": "5d96d1092b7e14c397760620bf33a5ce2e1efbe445dcf3dc0c228adacb71ecee",
+      "git_sha": "bdddba97add7754c11648b9a51b15de2919b82db",
+      "bytes": 1693
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh.json",
+      "sha256": "1d29f254f45a76ee7f45dbadb748f60ee04cb3968d351b121f18804f93f69525",
+      "git_sha": "df22b37581471c273ee8a23480e835a2888242a9",
+      "bytes": 6876
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-small-512x250.png",
+      "sha256": "9d21d3bee3467bb943bb41e89a79d198ed44c31cbe4ed19e0de701932cb6d3ec",
+      "git_sha": "a29b9fb5682acffbd6e5a4dd3ac58905c9326099",
+      "bytes": 102241
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/feature-svg-1024x500.png",
+      "sha256": "2a8de20826ecf419f65e7b3dc2f0e796ff57adf952b23748b1772a768743395c",
+      "git_sha": "50ff0524f7fabd7bcbab7d018b6ddf6c0bf9689e",
+      "bytes": 403660
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/independent-scope-review.json",
+      "sha256": "bf8f5e037b041e52fd483f3305a73d180fb16ebd380d7baa3a8f89aa3efc80ab",
+      "git_sha": "51ce6b9d9068dee27c9df6479d45721202a714e6",
+      "bytes": 1548
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/previous-current-review.json",
+      "sha256": "d2b12582e168e69318d81bd181559557fbda0247124769598b96a568a6379126",
+      "git_sha": "ec8aa1635620569d2f5882bd18933d85a6cfbb36",
+      "bytes": 7341
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/source-brand-audit.json",
+      "sha256": "3711455c46ff43f28fca9a9f12129ccea442605cadf1883b66f3c36d7509bbf0",
+      "git_sha": "6c5ef21568db9685c57bb9bb51a46fc455ef3933",
+      "bytes": 13283
+    },
+    {
+      "path": "docs/evidence/brand-feature-refresh/technical-verification.json",
+      "sha256": "98d8540ce765ce41f246a8badee875d51d935e9270f18b83ea0bfb3c24a2f831",
+      "git_sha": "b5e89f12f6a94a1b9f28bf81201c477ce1696ba6",
+      "bytes": 6447
+    },
+    {
+      "path": "docs/evidence/calibration-four-artworks.json",
+      "sha256": "73dd3bde7d7c564f394a3286feeca6a7d93818698533206676940221fd438847",
+      "git_sha": "4c0560c7f759ce9fbbaa10d1b95965c65109ea60",
+      "bytes": 8172
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url.json",
+      "sha256": "6aba027fcb4da589287f081321d6c350dccfe065115efd54c1b25093e69eb928",
+      "git_sha": "08c5a20556095a4b4a84d57aa6f89087a250cc80",
+      "bytes": 5493
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/anonymous-http-verification.json",
+      "sha256": "b0bd2b49611c65f68d6bb46eba63e491a1155df9e9297bd4a343fdb2fe90a868",
+      "git_sha": "408bacfb22324ef5e65ea72342f95ae497ac0f81",
+      "bytes": 1786
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/independent-claims-review.json",
+      "sha256": "74d4f635688fff6f99010425faf07891fe8f21a695a61b217b685e451f8d2f1f",
+      "git_sha": "e7cec6ae4e8892455de5c821aa1caf379e27aa33",
+      "bytes": 4355
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/published-canonical-policy.md",
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "git_sha": "bb46927702635014b0a92ad8e096bb33c8aa21ee",
+      "bytes": 4373
+    },
+    {
+      "path": "docs/evidence/public-privacy-policy-url/rendered-policy-article.txt",
+      "sha256": "19217570fe10a98f42c8730be9d4e12c6b9fe2bc0e1ec8d36072217d8cdbfb7c",
+      "git_sha": "225ac3711006a86479690575a02d8319a2af10ed",
+      "bytes": 4283
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "097f181d1ded2d35a35e7c45c258cccac81b6e80af5a88214e453568f752fe9e",
+      "git_sha": "029c6313ed85e295b5830246247fe8aaf9d17a8b",
+      "bytes": 49040
+    },
+    {
+      "path": "production/receipts/ui-privacy-checkpoint.json",
+      "sha256": "07100128bf734ec2b7b464d2b4163e1b2a0671cd8aec325604842f4cb7466927",
+      "git_sha": "480248d9c3f3bbb56872730470506825f7a1bbbf",
+      "bytes": 39330
+    },
+    {
+      "path": "release/PLAY_DECLARATIONS.md",
+      "sha256": "f740b4540b5b0eb3ace7a1c5e62057eb642c323b20f4e60a0699be769ed68493",
+      "git_sha": "0e93f2c0eca929a08001aa3497a45b23a9a1fa3b",
+      "bytes": 10583
+    },
+    {
+      "path": "release/google-play/graphics/feature-1024x500.png",
+      "sha256": "fad322bbca8fab348d707af06033002db2de7d3319a4c59b801e6fa88bc8199f",
+      "git_sha": "1b5f654fc2b4bf8f485bc8f627e004ec154a57ed",
+      "bytes": 364203
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

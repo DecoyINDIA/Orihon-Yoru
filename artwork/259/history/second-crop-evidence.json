@@ -1,0 +1,143 @@
+{
+  "source": "generated_images/exec-a7ccd587-73da-4f37-a6f7-03f576ff7eba.png",
+  "source_sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
+  "source_dimensions": [
+    841,
+    1870
+  ],
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "geometry_module": "orihon-yoru/tools/production/preview_crops.py",
+  "geometry_module_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+  "core_geometry_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+  "method": "Existing Python port of Android cover placement, Pillow bicubic raster filtering; no upscale, no Android or launcher claim",
+  "crops": [
+    {
+      "aspect": "9:16",
+      "path": "research/reviews/259-second-inspection/crop-9x16.png",
+      "sha256": "850cd95fbb62d0b23c120f52bff90e18d3529ee6ffd09560dd0d88bc6fb2e437",
+      "width": 360,
+      "height": 640,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.4280618311533888,
+        "left": 0.0,
+        "top": -80.23781212841851,
+        "width": 360.0,
+        "height": 800.475624256837
+      },
+      "visible_source_rectangle": [
+        -0.0,
+        187.44444444444437,
+        841.0,
+        1682.5555555555554
+      ],
+      "native_pixels_clipped": {
+        "left": 0.0,
+        "top": 187.44444444444437,
+        "right": 0.0,
+        "bottom": 187.44444444444457
+      },
+      "upscaled": false
+    },
+    {
+      "aspect": "9:20",
+      "path": "research/reviews/259-second-inspection/crop-9x20.png",
+      "sha256": "5feedb272379cad35682b8bad3f05b3420b3e7e0c180ef1c02a933cca6302a87",
+      "width": 360,
+      "height": 800,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.4280618311533888,
+        "left": 0.0,
+        "top": -0.2378121284185113,
+        "width": 360.0,
+        "height": 800.475624256837
+      },
+      "visible_source_rectangle": [
+        -0.0,
+        0.5555555555554667,
+        841.0,
+        1869.4444444444443
+      ],
+      "native_pixels_clipped": {
+        "left": 0.0,
+        "top": 0.5555555555554667,
+        "right": 0.0,
+        "bottom": 0.5555555555556566
+      },
+      "upscaled": false
+    },
+    {
+      "aspect": "9:22",
+      "path": "research/reviews/259-second-inspection/crop-9x22.png",
+      "sha256": "a93a57db9a8cfb6ee8901ad0aef2e7e49f39e044f2e054a28b577914504f18c8",
+      "width": 360,
+      "height": 880,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "placement": {
+        "scale": 0.47058823529411764,
+        "left": -17.882352941176464,
+        "top": 0.0,
+        "width": 395.7647058823529,
+        "height": 880.0
+      },
+      "visible_source_rectangle": [
+        37.999999999999986,
+        -0.0,
+        803.0,
+        1870.0
+      ],
+      "native_pixels_clipped": {
+        "left": 37.999999999999986,
+        "top": 0.0,
+        "right": 38.0,
+        "bottom": 0.0
+      },
+      "upscaled": false
+    }
+  ],
+  "additional_focal_check": {
+    "aspect": "9:22",
+    "path": "research/reviews/259-second-inspection/crop-9x22-focal052.png",
+    "sha256": "45b268e79c43c5425d4f4a9b338c2aa7cdd027e3b6d498762675d32dae40e97c",
+    "width": 360,
+    "height": 880,
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "placement": {
+      "scale": 0.47058823529411764,
+      "left": -25.797647058823543,
+      "top": 0.0,
+      "width": 395.7647058823529,
+      "height": 880.0
+    },
+    "visible_source_rectangle": [
+      54.82000000000003,
+      -0.0,
+      819.82,
+      1870.0
+    ],
+    "native_pixels_clipped": {
+      "left": 54.82000000000003,
+      "top": 0.0,
+      "right": 21.17999999999995,
+      "bottom": 0.0
+    },
+    "upscaled": false
+  },
+  "reason": "The central 9:22 crop trims the very tip of the secondary upper-right cactus stem; a small rightward focal adjustment should preserve it without cutting the flower."
+}
