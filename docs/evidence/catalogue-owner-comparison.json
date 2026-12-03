@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-12-03",
+  "authoritative_source": "docs/MASTER_ARTWORK_CATALOGUE.txt",
+  "authoritative_source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6",
+  "prior_source": "catalogue/source-catalogue.txt",
+  "prior_source_sha256": "496ba1d74acb46616ca85bae20dafb49f4e2462ce5f35c049f882de10340b788",
+  "full_research_body_identical_after_newline_normalization": true,
+  "new_preface_line_count": 7,
+  "all_scene_ids": 366,
+  "all_scene_ids_unique": true,
+  "all_scene_ids_sequential": true,
+  "category_count": 61,
+  "six_scenes_each": true,
+  "regular_scene_count": 365,
+  "leap_day_ids": [
+    "366"
+  ],
+  "scene001_unchanged": true,
+  "parser_format_change_required": false,
+  "product_and_art_direction_changes": [
+    "The repository ownerfile is authoritative for the supplied catalogue.",
+    "Origami is the primary medium; darkness is atmosphere and lighting secondary.",
+    "Reject photographic or advertising-style focal subjects without visible folded-paper construction.",
+    "Record owner directive commit acknowledgement and check newer directives before each next task.",
+    "The original research claims remain explicitly unverified until independently checked."
+  ],
+  "provenance_actions": [
+    "Preserve docs/MASTER_ARTWORK_CATALOGUE.txt and docs/OWNER_DIRECTIVES.md unchanged.",
+    "Record owner directive commit and authoritative source SHA256 in production ledger.",
+    "If reimporting from ownerfile, replace hardcoded old Library provenance with repository path/commit; do not claim the new ownerfile is the old Library blob.",
+    "Every scene source_line becomes prior source_line+7 in the ownerfile; field content does not change.",
+    "Retain the original supplied Library source as traceable historical provenance.",
+    "Fix existing importer to retain following-line source labels for imagined scenes as well as real scenes; five labels were omitted from the original import."
+  ],
+  "normalization_notes": "Original CRLF became LF and the terminal newline was removed; all original lines and characters within lines are unchanged.",
+  "imported_manifest_missing_source_labels": [
+    {
+      "id": "133",
+      "field": "source_labels",
+      "new": [
+        "FutureLearn"
+      ],
+      "manifest": []
+    },
+    {
+      "id": "171",
+      "field": "source_labels",
+      "new": [
+        "Vektorkraft"
+      ],
+      "manifest": []
+    },
+    {
+      "id": "325",
+      "field": "source_labels",
+      "new": [
+        "Origamic Architecture"
+      ],
+      "manifest": []
+    },
+    {
+      "id": "336",
+      "field": "source_labels",
+      "new": [
+        "UMBC Artist Books"
+      ],
+      "manifest": []
+    },
+    {
+      "id": "337",
+      "field": "source_labels",
+      "new": [
+        "Vektorkraft"
+      ],
+      "manifest": []
+    }
+  ],
+  "scene_identity_or_description_changes": [],
+  "corrected_importer": "tools/production/import_catalogue.py",
+  "corrected_manifest_preserving_original_source_provenance": "catalogue/catalogue.json",
+  "following_line_labels_restored": true
+}

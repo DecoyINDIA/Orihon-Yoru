@@ -25,7 +25,7 @@
     {
       "scene_id": "001",
       "attempt": 2,
-      "reason": "Superseded by ownerorigamifirstgate: focal train read as realistic miniature",
+      "reason": "Superseded by owner origami-first gate: focal train read as a realistic miniature.",
       "sha256": "aceccec47c3d1822771d6d2f07dd96938bd18530857a55d6fa03dc295680c5bd"
     },
     {
@@ -70,13 +70,14 @@
     {
       "id": "T004",
       "title": "Verify one image through generation, review, packaging and remote Git bytes",
-      "status": "replacement_verified_locally",
+      "status": "verified",
       "evidence": [
         "artwork/001/review.json",
-        "artwork/001/metadata.json"
+        "artwork/001/metadata.json",
+        "production/receipts/001-origami-first.json"
       ],
-      "remote_verification": "Neworigamifirstreplacement awaiting remote binary receipt; original pipeline proof retained in production/receipts/001.json",
-      "commit": "self"
+      "remote_verification": "All three actual remote binary objects match reviewed SHA-256 and byte length",
+      "commit": "55d1433e9c6fff9e78f7860b7b9de7e91a3fb7c6"
     },
     {
       "id": "T005",
@@ -107,6 +108,16 @@
       "id": "T009",
       "title": "Build, device, performance, security and release verification",
       "status": "pending"
+    },
+    {
+      "id": "T010",
+      "title": "Reconcile authoritative owner catalogue and retain five omitted source labels",
+      "status": "verified_locally",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/catalogue-owner-comparison.json"
+      ],
+      "tests_passed": 10
     }
   ],
   "blockers": [
@@ -122,13 +133,15 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Establish independent Android foundation and prove the first individual image through generation, review and remote binary verification.",
+  "next_action": "Revise scene013 as structurally folded origami, independently review final assets, commit individually and verify remote bytes; complete final Android recovery tests and builds in parallel.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
     "regular_count": 365,
     "leap_scene_id": "366",
-    "source_sha256": "496ba1d74acb46616ca85bae20dafb49f4e2462ce5f35c049f882de10340b788"
+    "source_sha256": "496ba1d74acb46616ca85bae20dafb49f4e2462ce5f35c049f882de10340b788",
+    "authoritative_source": "docs/MASTER_ARTWORK_CATALOGUE.txt",
+    "authoritative_source_sha256": "4df6fe25c123ef32691492018503d30e8710c9439f7c3bec0fe27de077680bd6"
   },
   "owner_directives_acknowledged": {
     "commit": "f54c3b2039456e3722318189a9ab44e9b88c075e",
@@ -139,12 +152,12 @@
       "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
       "docs/MASTER_ARTWORK_CATALOGUE.txt"
     ],
-    "status": "Full owner catalogue read and all366scene rows compared unchanged; origami-first gate applied to001replacement and013rejection"
+    "status": "Full owner catalogue read by catalogue reviewer; all 366 rows compared unchanged. Origami-first gate applied to scene001 replacement and scene013 rejection."
   },
   "artwork_requiring_revision": [
     {
       "scene_id": "013",
-      "status": "focal tower failed origami-first gate; held until replacement001remoteconfirmed"
+      "status": "Focal tower failed origami-first gate; scene001 replacement is remotely verified, so scene013 revision may proceed."
     }
   ]
 }

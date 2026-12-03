@@ -31,7 +31,7 @@ def parse(source: Path) -> dict:
             raise ValueError(f"Line {index + 1}: malformed category {category!r}")
         if citation.strip() and citation.strip() != "—":
             labels = [citation.strip()]
-        elif setting.startswith("Real — "):
+        elif not citation.strip():
             labels = []
             for next_line in lines[index + 1:]:
                 if not next_line.strip() or ROW.match(next_line):
