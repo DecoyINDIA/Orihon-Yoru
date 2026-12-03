@@ -2,32 +2,19 @@
   "schema_version": 1,
   "scene_id": "001",
   "scene_title": "Batasia Steam Loop",
-  "reviewed_at": "2026-12-03",
-  "review_revision": 1,
-  "verdict": "approve",
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
+  "reviewed_at": "2026-12-03T17:41:41.362908+00:00",
+  "review_revision": 2,
+  "verdict": "approved",
+  "candidate_verdict": "historical_artistic_approval_retained",
+  "processed_verdict": "approved_exact_lossless_assets",
   "approved_for_collection_integration": true,
-  "approval_scope": "Exact native master, application WebP and thumbnail at focal(.55,.50), including actual9:16/20/22 review; not complete-product or physical-device release approval",
+  "approval_scope": "Exact lossless delivery is independently approved and accepted by the integrator. Native artwork, original artistic approval, focal point and thumbnail are unchanged.",
   "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
   "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
   "reviewers": [
     {
-      "id": "engineering_audit",
-      "role": "Independent native and processed pixel review; authored no prompt or artwork generation",
-      "independent_of_generation": true,
-      "actual_pixels_inspected": true,
-      "inspected_files": [
-        "master.png",
-        "wallpaper.webp",
-        "thumbnail.webp"
-      ],
-      "record": "review-independent.json",
-      "record_sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d"
-    },
-    {
-      "id": "root",
-      "role": "Direction, processing and final pixel review",
+      "id": "catalogue_art",
+      "role": "Creator and processor; inspected exact replacement wallpaper, unchanged master/thumbnail and all three crops",
       "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
@@ -35,8 +22,33 @@
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-root.json",
-      "record_sha256": "c2360e0f0cb80265b39a92d43d528d781db0e748a3a0a73b6dc8ed319c9f2d66"
+      "record": "history/001-lossless-processed-creator-review.json",
+      "record_sha256": "37a1581a8811f75c78b0bf11de7f0b777318e84da730e75fd9b613ec0716005c"
+    },
+    {
+      "id": "engineering_audit",
+      "role": "Independent exact encoding and crop review",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-independent-encoding.json",
+      "record_sha256": "90540be1c1a85371f5f9057ad26715627528e40da7a1102754c18d3c9f2b5a72"
+    },
+    {
+      "id": "root",
+      "role": "Integrator actual-file, comparison and final-crop review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root-encoding.json",
+      "record_sha256": "ad5c4524ca419ceccebea8406d48026ea2530e1bc55e4cdb24e992ab804036d5"
     }
   ],
   "assets": {
@@ -51,8 +63,8 @@
       "width": 841,
       "height": 1870,
       "mode": "RGB",
-      "bytes": 157306,
-      "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034"
+      "bytes": 1277614,
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -96,13 +108,11 @@
     "tall_crop_tradeoff": "Peripheral left curve/fence clipped to preserve the rightmost coaches; extra launcher zoom remains unverified"
   },
   "compression_measurements": {
-    "mean_absolute_rgb_error_8bit": [
-      1.1071038425098718,
-      0.8449032537023025,
-      1.2773340878887498
-    ],
-    "psnr_db": 43.550195544642946,
-    "meaning": "Compression diagnostics only,not an artistic score or proof of imperceptibility"
+    "comparison": "Decoded replacement RGB bytes against the entire original RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "f90a401c08715a63ba4debbbb9d69a38c03908df58a5edf616f68bd18fdce960",
+    "meaning": "Exact pixel identity of decoded RGB data; no artistic-quality, Android display, ICC transform or device-sharpness conclusion follows from this check."
   },
   "limitations": [
     "Native841x1870 is below full-HD portrait width;no upscale detail is claimed.",
@@ -111,10 +121,38 @@
     "Physical display sharpness, OLED shadow visibility, additional OEM launcher crops and system clock overlays remain unverified.",
     "Regular terrace geometry remains an artistic reservation; selective illumination reduces its competing weight.",
     "The strong headlamp pool is a deliberate paper-art interpretation, not a certified physical lighting simulation.",
-    "No owner approval or numerical quality score is claimed for this revision."
+    "No owner approval or numerical quality score is claimed for this revision.",
+    "This inspection uses file pixels and technical crop simulations; it does not verify physical OLED black crush, manufacturer-specific launcher zoom or full-resolution device presentation.",
+    "Full 366-image download/install budget remains a projection; the 12-image calibration and actual release package measurements are incomplete."
   ],
   "owner_feedback_correction": "The owner 5/10 criticism applied to037/061, not001 or013. Original013 remains owner-preferred. This001 revision follows our comparative review; it is not described as owner-approved.",
   "cultural_research": "history/001-comparative-audit.md",
   "history": "history/index.json",
-  "remote_verification_status": "Pending individual artwork commit and actual remote-byte receipt"
+  "remote_verification_status": "Lossless replacement pending individual commit and actual binary verification; prior publication retained in archived provenance.",
+  "encoding_revision": 2,
+  "historical_artistic_approval": {
+    "published_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "review": "history/encoding-q94/review.json",
+    "independent_review": "history/encoding-q94/review-independent.json",
+    "root_review": "history/encoding-q94/review-root.json",
+    "preserved_byte_for_byte": true,
+    "new_owner_rejection_claimed": false
+  },
+  "current_inspection_scope": "Creator, independent reviewer and integrator inspected the exact final file, thumbnail, 1:1 native/Q94/lossless comparisons and all three aspect panels.",
+  "encoding_change": {
+    "scope": "Delivery encoding only; approved native artwork, composition, focal point and thumbnail are unchanged.",
+    "previous_published_artwork_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "previous_wallpaper_sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+    "previous_wallpaper_bytes": 157306,
+    "replacement_wallpaper_bytes": 1277614,
+    "increase_bytes": 1120308,
+    "reason": "A later unadjusted 1:1 audit observed coarser faint plateaus replacing fine native sky variation in the published Q94 delivery image. The original artistic approval is retained; exact lossless delivery removes the encoding difference.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "thumbnail_unchanged": true,
+    "master_unchanged": true,
+    "focal_point_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "This is a measured per-asset correction. Full 366-image delivery budget remains provisional until the 12-image calibration and actual packaged-download measurements."
+  },
+  "processing_record_note": "processing.json remains the byte-preserved creation-stage record; its pending approval is closed by the exact independent and root reviews recorded here."
 }

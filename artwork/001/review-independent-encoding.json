@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "title": "Batasia Steam Loop",
+  "reviewed_utc": "2026-12-03T17:44:41.919799+00:00",
+  "reviewer": "/root/engineering_audit",
+  "independent_of_art_creation_and_processing": true,
+  "decision": "approve_exact_lossless_encoding_revision_for_integration",
+  "approved": true,
+  "scope": "Delivery encoding only for the already approved native scene001. No regenerated artwork, changed composition, new scene, altered focal placement or thumbnail replacement is approved or introduced by this record.",
+  "assets": {
+    "master": {
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+      "bytes": 1862935
+    },
+    "wallpaper": {
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "bytes": 1277614
+    },
+    "thumbnail": {
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+      "bytes": 30338
+    }
+  },
+  "master_and_wallpaper_dimensions": [
+    841,
+    1870
+  ],
+  "thumbnail_dimensions": [
+    360,
+    800
+  ],
+  "focal_point": [
+    0.55,
+    0.5
+  ],
+  "actual_pixel_review": {
+    "full_replacement_wallpaper_and_retained_thumbnail_inspected": true,
+    "native_comparison_regions_inspected": [
+      "upper-left",
+      "upper-centre",
+      "train-folds"
+    ],
+    "three_native_q94_lossless_comparison_panels": [
+      {
+        "path": "research/reviews/001-lossless-processed/upper-left-encoding-comparison.png",
+        "sha256": "b032edf616fbb6ad61d064e08f56ca22463ddeda06a8b81e7451b1b06c564e23",
+        "source_rectangle": [
+          0,
+          20,
+          400,
+          420
+        ],
+        "all_three_regions_exact_source_pixels": true,
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/001-lossless-processed/upper-centre-encoding-comparison.png",
+        "sha256": "0fa8e882b98f62ed34599ee7e6dc3895a19717ced8963b734d6ab68de3ee6229",
+        "source_rectangle": [
+          300,
+          80,
+          700,
+          480
+        ],
+        "all_three_regions_exact_source_pixels": true,
+        "actual_pixels_inspected": true
+      },
+      {
+        "path": "research/reviews/001-lossless-processed/train-folds-encoding-comparison.png",
+        "sha256": "c175c25b106b2c143400b990270e14747f74ec00f5b3527c8e8ce893f9782d2a",
+        "source_rectangle": [
+          300,
+          1100,
+          700,
+          1500
+        ],
+        "all_three_regions_exact_source_pixels": true,
+        "actual_pixels_inspected": true
+      }
+    ],
+    "three_final_aspect_panels": [
+      {
+        "path": "research/reviews/001-lossless-processed/comparison-9x16.png",
+        "sha256": "f865e7cfb594d44709e95fce4105d6a76a6fe76c0b564db98c84935827056d22",
+        "aspect": "9:16",
+        "actual_pixels_inspected": true,
+        "geometry_independently_recomputed": true,
+        "all_pixels_reproduced": true,
+        "complete_png_bytes_reproduced": true,
+        "matching_png_options": [
+          {
+            "optimize": false
+          }
+        ]
+      },
+      {
+        "path": "research/reviews/001-lossless-processed/comparison-9x20.png",
+        "sha256": "2f1281f04efebff4840fe36906b76e30e76fcfb4e880351c922661387ab342cc",
+        "aspect": "9:20",
+        "actual_pixels_inspected": true,
+        "geometry_independently_recomputed": true,
+        "all_pixels_reproduced": true,
+        "complete_png_bytes_reproduced": true,
+        "matching_png_options": [
+          {
+            "optimize": false
+          }
+        ]
+      },
+      {
+        "path": "research/reviews/001-lossless-processed/comparison-9x22.png",
+        "sha256": "7301b962d595aeab1c60d1d626db41743ba0fdbdfa5b01a2a57ca275e84c24f2",
+        "aspect": "9:22",
+        "actual_pixels_inspected": true,
+        "geometry_independently_recomputed": true,
+        "all_pixels_reproduced": true,
+        "complete_png_bytes_reproduced": true,
+        "matching_png_options": [
+          {
+            "optimize": false
+          }
+        ]
+      }
+    ]
+  },
+  "findings": [
+    {
+      "area": "Quiet upper field",
+      "finding": "The exact replacement restores the native fine blue variation. The unadjusted native/Q94/lossless comparisons show the earlier coarse plateaus in Q94 and their absence from the lossless replacement. Whole-image equality verifies that the correction preserves the native pixels rather than adding texture."
+    },
+    {
+      "area": "Main folded subject and light",
+      "finding": "The faceted locomotive, both near-side drivers, folded roof and coach forms, translucent steam and golden headlamp pool remain as approved. Fine construction details and the illumination hierarchy have not been recoloured or recomposed."
+    },
+    {
+      "area": "Thumbnail",
+      "finding": "The original360x800 Q92 thumbnail is byte-identical to the published version and was inspected again. It remains accepted as a lossy overview image; the lossless full-resolution fidelity claim does not apply to it."
+    },
+    {
+      "area": "9:16 crop",
+      "finding": "Current and centre variants coincide after horizontal clamping. The locomotive and both drivers remain intact, with a quiet upper field; the lower continuation of the loop is partly cropped as before."
+    },
+    {
+      "area": "9:20 crop",
+      "finding": "Essentially the full portrait remains, with approximately0.56 native pixels clipped from both the top and bottom. The composition and deliberate upper negative space are unchanged."
+    },
+    {
+      "area": "9:22 crop",
+      "finding": "The established(.55,.50) focal point shifts the visible source to x76..841. Peripheral left tree/fence/rail-curve context is trimmed to retain the rightmost coaches. The locomotive, headlamp and both visible drivers remain intact. No new crop regression is identified."
+    }
+  ],
+  "technical_verification": {
+    "path": "research/reviews/001-lossless-independent-technical.json",
+    "sha256": "dc7ed9172e00e6371824670c4197225419a546cc7c3764720c672196697ddd59",
+    "all_decoded_wallpaper_rgb_pixels_equal_master": true,
+    "wallpaper_and_thumbnail_bytes_reproduced": true,
+    "all_three_complete_crop_pngs_bytes_reproduced": true,
+    "all_three_comparison_regions_verified_as_exact_unadjusted_source_crops": true,
+    "uniform_geometry_matches_current_core": true,
+    "master_thumbnail_and_focal_match_published_approved_inputs": true
+  },
+  "historical_approval_preservation": {
+    "published_artwork_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "six_archived_records_byte_compared_with_local_published_git_blobs": true,
+    "original_top_level_root_and_independent_review_bytes_unchanged_at_inspection": true,
+    "original_research_review": "research/reviews/001-processed-independent-review.json",
+    "original_research_review_sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d",
+    "archive_manifest": "artwork/001/history/encoding-q94/archive-manifest.json",
+    "archive_manifest_sha256": "6050ebde655fac9fa948ecd1708e2d40633f19b98bcde0497e142bd3b675d3e0",
+    "interpretation": "Original artistic approval is retained. The earlier lossy delivery decision is historical and superseded by this exact encoding review. No new owner approval or owner rejection is claimed."
+  },
+  "frozen_input_snapshot": {
+    "creator_manifest": "research/reviews/001-lossless-task-freeze.json",
+    "creator_manifest_sha256": "ee7844f446bfe014fed86dacbe351159f5f5096a4c7be676591c8489a0844fee",
+    "all_16_selected_files_rehashed": true,
+    "mismatches": 0,
+    "metadata_sha256": "0d09a7687a4d4281283729372fd3bb4e454a327727729e985dc537ba57a9dae3",
+    "processing_sha256": "9b433208fea52f6b05c66c574f7e7b6d4b61aa00730d11abb8557169270ead0a",
+    "provisional_review_sha256": "3a2f6d4086d21af3adaa61207ab5a5cff515f19dabfa0bbf51d09894b4d26991",
+    "root_status_update_pending": true
+  },
+  "size_tradeoff": {
+    "prior_q94_bytes": 157306,
+    "replacement_lossless_bytes": 1277614,
+    "increase_bytes": 1120308,
+    "reason": "This measured increase fixes the directly observed dark-field encoding loss for this scene. It does not establish a collection-wide format rule or verify the eventual366-image install/download budget."
+  },
+  "validation_at_review": {
+    "exit_code": 0,
+    "errors": [],
+    "approved_count_before_status_update": 5,
+    "provisional_scene_ids": [
+      "001"
+    ],
+    "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "interpretation": "The temporary provisional delivery status is not a new artistic rejection or an additional scene."
+  },
+  "remaining_nonblocking_art_reservations": [
+    "Regular repeated terrace geometry remains as in the previously approved artwork.",
+    "The golden headlamp pool is an artistic paper-lighting interpretation, not a certified physical-light simulation."
+  ],
+  "limits": [
+    "Native841x1870 remains unchanged; no extra detail, stretching or upscaling is claimed.",
+    "Technical crop panels do not simulate extra OEM launcher zoom, physical OLED black handling, system icons or exact Android filtering.",
+    "The local published Git comparison confirms byte provenance but is not a fresh remote fetch.",
+    "Remote publication, actual asset availability and packaging verification belong to the subsequent root commit cycle.",
+    "No production assets, approval records, ledger, brand files, catalogue or Git history were changed by this reviewer."
+  ],
+  "blocking_findings": []
+}

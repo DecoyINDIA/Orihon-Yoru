@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "94e6f0f8c13bb0b7c0927fb6fcc48439572ba9f8",
+  "parent": "d3d7875ef8633d96236d8997623649e54973359b",
+  "verified_at_utc": "2026-12-03T17:43:58.960232+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 35,
+  "decoded_images": [
+    {
+      "path": "docs/evidence/ci-e369ae0/preflight.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "mode": "RGBA",
+      "sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/evidence/ci-e369ae0.json",
+      "sha256": "7f247482ed13abb434bbe74bbffe8fbacbef1a1dcf7473df87eb2c559430c1cb",
+      "git_sha": "d68b84eeede4dc684359d473ac63365a5746961d",
+      "bytes": 19627
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/actions-metadata.json",
+      "sha256": "45ff902249c8b8153e32eee04313762bddc923787864a6ad3d5ac2bebaf0777c",
+      "git_sha": "f5fc5703f695e3fa904e072d86584a5b8826378d",
+      "bytes": 9079
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/artifact-verification.json",
+      "sha256": "dbf562804ff69a1768bc73dca90ace8cd73381f2060bb2052dc0aba7e3f298fb",
+      "git_sha": "0d6db536de24afae14c96ad15093fcc6c529463e",
+      "bytes": 1802
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/binary-verification-summary.json",
+      "sha256": "b5c4dc448441f134e9461ac203960ddeb3ddbfa016b4f3ef9d157ea8c0b93b76",
+      "git_sha": "6a11b5c6b0f84c4d783aa04368770fc111f0704d",
+      "bytes": 6672
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/device-outcome.json",
+      "sha256": "7a7257923054d1a1e5fc37f90e79f8d59ab2cf31dd942b4839001eb7ce95f86e",
+      "git_sha": "e93b15050578f749f3913a8c465d26964e7cb572",
+      "bytes": 136
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/harness-tests.txt",
+      "sha256": "8beb37e93cdf2b176e4ce6b63c3c57951116e16b0ebe9f52f7cf3c574554645e",
+      "git_sha": "0888d3b7cee271d14e7fe33690c5faa3c3f902c8",
+      "bytes": 8218
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/health-result-summary.json",
+      "sha256": "4836f29d0b6fead59d6cb209a86222908efdba1df6da472256f1ba42d36f7551",
+      "git_sha": "0849d9d519cc91075dbe3c06566747abb560293e",
+      "bytes": 2146
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "sha256": "97ef2fe58ed3c2df6f8cad1168271d00f5930b3e344e1f464b37a51987f8088c",
+      "git_sha": "31e67957b1d06b5c0fe2a864227d5877aea76eea",
+      "bytes": 1353
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "sha256": "cb67a9af2c2b8cf797d237cc9d4fc26be12d3c6eb0380d655a6cafbad99339a5",
+      "git_sha": "a9b2967ff8db3b9b7815b8cbaaebea00653aa36d",
+      "bytes": 4387
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "sha256": "9d4b54fdfec8e9c423f063c52f24a0e5ae7232d58c486508ea48b6b1cd9d835f",
+      "git_sha": "a432324394e80040eb22500ee475060c9678dcc5",
+      "bytes": 1103
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "sha256": "3d8f850b2aa0f368753a30e9771d6a19c3113a489a0d7b46a81299cd28f90e81",
+      "git_sha": "e84da1b201db0821d4687f8e6e21ce3600f65c71",
+      "bytes": 1825
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "sha256": "b86ac968cce96abb7394bdb807f0ec4cedb8b9c043fee6b081e12817c59a38bf",
+      "git_sha": "908ba10ca707814cfc4e4c8d1a6fe501e4944e2a",
+      "bytes": 2213
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "sha256": "23a984626c12e81374993c2f7ad6fbae322d0cddb9ad7d7e6180f5393d5dacf4",
+      "git_sha": "8359feb4465e624a66bdf37b172830d25aacab2c",
+      "bytes": 960
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+      "sha256": "a9c29af0c1fd974af1e8ad6ac2fb47e4fe71f5d6ba62ae5c7f40ba90d96b15ea",
+      "git_sha": "e8521b2e5255673755e5274c802409a6921a67e0",
+      "bytes": 805
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/jvm/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "sha256": "11af93835b1570370302079c8124356de2f6580c9b2caaee3cbf613aa0817976",
+      "git_sha": "e374e92f3df8aab9e93dda51cb57236ba1bdf156",
+      "bytes": 994
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/preflight-image-identification.json",
+      "sha256": "672d7bbf8842ffd82522d160e81f842a291d22c23488916d563b30ad9e94111d",
+      "git_sha": "73b2b48a6897fb7bf08f23d6ab82fa58806ca5c3",
+      "bytes": 1701
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/preflight.png",
+      "sha256": "f87ae4dabed72022043ad424126a48f396d2c39891307ee3ffac5621826fe726",
+      "git_sha": "143fd0f7a30f90cb936c237358026a416106c29f",
+      "bytes": 796052
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/production-validation.json",
+      "sha256": "63ab3370bd19b0aca3b8398043afee14d28c1291a6ef569537ba359623a34e83",
+      "git_sha": "db0a82995bf79d7488686cbcc3e08028c2fabcf0",
+      "bytes": 1413
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/raw-diagnostic-retention.json",
+      "sha256": "ad58ca8c394d95d9d606ac31ae755cfb643bd2994a92d6cb68ad021c89e4e548",
+      "git_sha": "b62e781f5b1cb852956357794b765238531fe99e",
+      "bytes": 2124
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0/source-hashes.json",
+      "sha256": "91c4d2ac18df93ef73ce2cdc557f7ab1ac8161ec830118dae80e2f0b42fe692e",
+      "git_sha": "452483b665ea4aa3a3dc34b21033ee488b21e7c6",
+      "bytes": 1796
+    },
+    {
+      "path": "tools/ci/device_health.py",
+      "sha256": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+      "git_sha": "94bae092caa219a4624574ff48d126207ba2fdad",
+      "bytes": 18052
+    },
+    {
+      "path": "tools/ci/test_device_health.py",
+      "sha256": "bc4e69ae7d98fd06be8b47df8545cdf20df7aa02041541cde35e3a4c09ef68d6",
+      "git_sha": "cbaee297c07ab9bfd81352ee07e7ede987437ff0",
+      "bytes": 25186
+    },
+    {
+      "path": "docs/DEVICE_HEALTH.md",
+      "sha256": "13917a6cb02d9d874aa3d941cd6846e622cd3485558d944f289c4bd18614e88e",
+      "git_sha": "49e81828bfb98fa60546e779d517819fa1861b60",
+      "bytes": 6051
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness.json",
+      "sha256": "a5d276ca929714e42eedec9dd3d64c7f8a86b90d1c5672d204c4b02fea544c61",
+      "git_sha": "c335a6229ca95c69ae40c18a08899a9caa65ff7a",
+      "bytes": 5453
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/host-test-result.json",
+      "sha256": "2b8bfde17630e3eecbe112bec4a8469b3754aed278d9159d56e39dfc8d67c3f8",
+      "git_sha": "8f3585abc2cb927b595b3abef0027ba77b983dfa",
+      "bytes": 991
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/host-tests.txt",
+      "sha256": "b35bf8c3cb7db114c10e123b58b02fc332a2f38ef1c64c4d52d27964c351f0c3",
+      "git_sha": "671ca576f14db192c906edd06ba6b593c699ad4e",
+      "bytes": 9939
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/independent-probes.json",
+      "sha256": "2646f0d2e4e0967fed022489611d581f55de0be5de5e97d720a007c8a5be1d5e",
+      "git_sha": "3ba0365235800221da579f73243a824936d1437a",
+      "bytes": 2400
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/independent-review.json",
+      "sha256": "16504c022e8789a9cedf11cd84ba9cdbbb892fcfa863e25e8f92e3052b77eab1",
+      "git_sha": "a891daa71929013486f1233252b4081fa33433fe",
+      "bytes": 7361
+    },
+    {
+      "path": "docs/evidence/ci-e369ae0-publication-scan.json",
+      "sha256": "a18498e4d0cf146684bb7d42c7d3aa67b1916a5e35666b4b68f2b9ede71e6534",
+      "git_sha": "3a31f177ca37a3eccfa859a56aebea32be2d9a79",
+      "bytes": 655
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/root-host-result.json",
+      "sha256": "3d3da36b64602f95b8910c2ed246761df63812830548315378c4734ed2895a42",
+      "git_sha": "a698002da7ceb5a31733e7e1368f24568c51b84b",
+      "bytes": 802
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/root-host-tests.txt",
+      "sha256": "f2844f87439dfecf09f6059ef82a266c3dd00407fd1cf088f40893d8bf320999",
+      "git_sha": "7ddce901a190eeb6d5946ba1950dc4b1f697434a",
+      "bytes": 9939
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/archive-confirmation-addendum.json",
+      "sha256": "5974111c3aa078bc92de1d2390e82e49049cf1263472378f0ccde04c28f06e87",
+      "git_sha": "18fd7751588c746cecaa402592cf3a49fdc59988",
+      "bytes": 2620
+    },
+    {
+      "path": "docs/evidence/device-startup-readiness/root-review.json",
+      "sha256": "bec374861514204f93903c9a287a1d2c4389d6fb9767a5d592139a463c9455da",
+      "git_sha": "f83205f89ef4bfba3992d96ac95336edae74d1b0",
+      "bytes": 4141
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "378b634758b316b04736cd5a0073922459748a271d5656f32a6d01ce6bbfe812",
+      "git_sha": "dc2e0cf0de750a051b3c7abad6db293e10c62e93",
+      "bytes": 65811
+    },
+    {
+      "path": "production/receipts/067-rani-ki-vav.json",
+      "sha256": "8a0d93492faacd1247ed320daf176672ab8047a0936745656c351cd29ff26fff",
+      "git_sha": "cc92e207dba1f639e5deb4fcc2f71d0b44d3d161",
+      "bytes": 15148
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

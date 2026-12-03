@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "scene_title": "Batasia Steam Loop",
+  "reviewed_at": "2026-12-03",
+  "review_revision": 1,
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, application WebP and thumbnail at focal(.55,.50), including actual9:16/20/22 review; not complete-product or physical-device release approval",
+  "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "reviewers": [
+    {
+      "id": "engineering_audit",
+      "role": "Independent native and processed pixel review; authored no prompt or artwork generation",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-independent.json",
+      "record_sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d"
+    },
+    {
+      "id": "root",
+      "role": "Direction, processing and final pixel review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png",
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root.json",
+      "record_sha256": "c2360e0f0cb80265b39a92d43d528d781db0e748a3a0a73b6dc8ed319c9f2d66"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1862935,
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 157306,
+      "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    }
+  },
+  "origami_first_gates": {
+    "focal_subject_immediately_recognizable_as_origami": {
+      "pass": true,
+      "evidence": "Faceted blue boiler, pleated drivers and folded cab/coaches remain legible at thumbnail scale."
+    },
+    "folds_structurally_meaningful": {
+      "pass": true,
+      "evidence": "Creases build locomotive volume, roof planes, articulated wheels, translucent steam and accordion slopes."
+    },
+    "intentional_paper_art_not_advertisement_or_realistic_render": {
+      "pass": true,
+      "evidence": "A simplified folded train is integrated with sheet-built terrain; selective lamp light reveals construction instead of replacing it with spectacle."
+    },
+    "quiet_clock_area_and_dark_wallpaper_usability": {
+      "pass": true,
+      "evidence": "Actual9:16/20/22 panels retain quiet sky and the complete train at focal(.55,.50)."
+    }
+  },
+  "artistic_reason_for_approval": "A small train approaches the next turn. Warm light follows a short stretch of rail and folded hillside, while the memorial, house, steam and distant mountains recede. The scene gives Yoru a journey and a pine-charcoal palette without copying the lighthouse, boat or stone-wheel compositions.",
+  "framing": {
+    "focal_point": [
+      0.55,
+      0.5
+    ],
+    "aspects_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "complete_train_and_visible_coaches_retained": true,
+    "technical_previews_only": true,
+    "tall_crop_tradeoff": "Peripheral left curve/fence clipped to preserve the rightmost coaches; extra launcher zoom remains unverified"
+  },
+  "compression_measurements": {
+    "mean_absolute_rgb_error_8bit": [
+      1.1071038425098718,
+      0.8449032537023025,
+      1.2773340878887498
+    ],
+    "psnr_db": 43.550195544642946,
+    "meaning": "Compression diagnostics only,not an artistic score or proof of imperceptibility"
+  },
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width;no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel;thumbnail is exact9:20.",
+    "Physical display sharpness, OLED shadow visibility, additional OEM launcher crops and system clock overlays remain unverified.",
+    "Regular terrace geometry remains an artistic reservation; selective illumination reduces its competing weight.",
+    "The strong headlamp pool is a deliberate paper-art interpretation, not a certified physical lighting simulation.",
+    "No owner approval or numerical quality score is claimed for this revision."
+  ],
+  "owner_feedback_correction": "The owner 5/10 criticism applied to037/061, not001 or013. Original013 remains owner-preferred. This001 revision follows our comparative review; it is not described as owner-approved.",
+  "cultural_research": "history/001-comparative-audit.md",
+  "history": "history/index.json",
+  "remote_verification_status": "Pending individual artwork commit and actual remote-byte receipt"
+}

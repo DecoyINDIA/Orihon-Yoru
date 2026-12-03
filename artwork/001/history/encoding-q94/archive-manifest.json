@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "archived_at_utc": "2026-12-03T17:39:35.284777+00:00",
+  "purpose": "Preserve the published lighting/artistic approval and Q94 delivery records byte-for-byte before an encoding-only replacement. This does not reject or replace the approved native artwork.",
+  "published_artwork_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+  "published_provenance_check": "All archived records and all three then-current image assets were byte-compared with their local Git blobs at the published artwork commit. Root previously confirmed that commit and actual remote assets; this operation does not claim a new remote fetch.",
+  "records": [
+    {
+      "original_repository_path": "artwork/001/metadata.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/metadata.json",
+      "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "bytes": 1869,
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "original_repository_path": "artwork/001/processing.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/processing.json",
+      "sha256": "87d67e866f7248c0f442abf774aad9d32cf90e18fcf39e08eb33bbcce7176f12",
+      "bytes": 7801,
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "original_repository_path": "artwork/001/review.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/review.json",
+      "sha256": "c27feea00d07b11b6db60e79ba2433c838669f7a25b852f8f9be3958f1442fcc",
+      "bytes": 5168,
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "original_repository_path": "artwork/001/review-independent.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/review-independent.json",
+      "sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d",
+      "bytes": 4801,
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "original_repository_path": "artwork/001/review-root.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/review-root.json",
+      "sha256": "c2360e0f0cb80265b39a92d43d528d781db0e748a3a0a73b6dc8ed319c9f2d66",
+      "bytes": 3370,
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "original_repository_path": "artwork/001/history/index.json",
+      "archived_repository_path": "artwork/001/history/encoding-q94/index-before-encoding-decision.json",
+      "sha256": "54f203dc7bf0de5b042ead4b6a3c7512bbd04ac9ff68524cefd74be419b51f54",
+      "bytes": 1903,
+      "byte_identical_to_published_commit": true
+    }
+  ],
+  "old_wallpaper": {
+    "repository_path": "artwork/001/wallpaper.webp",
+    "git_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "research_copy": "research/reviews/001-lossless-processed/wallpaper-q94-published.webp",
+    "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+    "bytes": 157306
+  },
+  "unmodified_historical_records": [
+    "artwork/001/evidence/validation.json",
+    "artwork/001/evidence/packaging.json",
+    "artwork/001/evidence/similarity.json",
+    "artwork/001/evidence/collection-comparison.json",
+    "artwork/001/history/001-lighting-hierarchy-revision-generation.json",
+    "artwork/001/history/001-lighting-independent-challenge.json"
+  ],
+  "no_archived_record_contents_changed": true,
+  "historical_path_note": "Historical records retain their original paths, wording and hashes. The mapping above identifies the byte-preserved copies; old compression findings remain historical observations and are not asserted for this new encoding."
+}

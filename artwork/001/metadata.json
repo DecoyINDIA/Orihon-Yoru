@@ -26,7 +26,7 @@
     ],
     "note": "Three historical generations and one lighting/hierarchy edit; the final image is a substantive revision of the provisional origami-first candidate."
   },
-  "remote_verification": "Pending individual commit and actual binary receipt",
+  "remote_verification": "Exact lossless delivery approved; individual commit and fetched remote binary verification pending. Previous artistic publication is preserved in history/encoding-q94.",
   "master": {
     "file": "master.png",
     "width": 841,
@@ -40,8 +40,8 @@
     "width": 841,
     "height": 1870,
     "mode": "RGB",
-    "bytes": 157306,
-    "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034"
+    "bytes": 1277614,
+    "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
@@ -56,5 +56,15 @@
     "owner_approval_claimed": false,
     "reason": "Independent comparative challenge found competing secondary subjects. Refined light, steam, foliage and focal placement establish a clearer journey while preserving Batasia and folded construction.",
     "historical_records": "history/index.json"
+  },
+  "delivery_encoding_revision": {
+    "revision": 2,
+    "status": "approved_exact_assets_pending_remote_verification",
+    "scope": "Encoding only; native composition, focal point, thumbnail and artistic selection are unchanged.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_native_master": true,
+    "previous_published_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "published_receipt": "production/receipts/001-lighting-revision.json",
+    "history": "history/encoding-q94/archive-manifest.json"
   }
 }

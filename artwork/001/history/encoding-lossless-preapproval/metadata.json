@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "title": "Batasia Steam Loop",
+  "status": "provisional",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.55,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "known_generation_calls": 4,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_is_exact_original_bytes": true,
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt",
+      "revision-prompt.txt",
+      "origami-first-prompt.txt",
+      "lighting-hierarchy-revision-prompt.txt"
+    ],
+    "note": "Three historical generations and one lighting/hierarchy edit; the final image is a substantive revision of the provisional origami-first candidate."
+  },
+  "remote_verification": "Replacement lossless delivery pending exact independent review, individual commit and actual remote binary verification; prior approved artwork publication is preserved in history/encoding-q94.",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1862935,
+    "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1277614,
+    "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 30338,
+    "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+  },
+  "revision_selection": {
+    "owner_directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
+    "owner_approval_claimed": false,
+    "reason": "Independent comparative challenge found competing secondary subjects. Refined light, steam, foliage and focal placement establish a clearer journey while preserving Batasia and folded construction.",
+    "historical_records": "history/index.json"
+  },
+  "delivery_encoding_revision": {
+    "revision": 2,
+    "status": "pending_exact_independent_review",
+    "scope": "Encoding only; native composition, focal point, thumbnail and artistic selection are unchanged.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_native_master": true,
+    "previous_published_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "published_receipt": "production/receipts/001-lighting-revision.json",
+    "history": "history/encoding-q94/archive-manifest.json"
+  }
+}

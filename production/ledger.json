@@ -1040,7 +1040,7 @@
     {
       "id": "T046",
       "title": "Wait for bounded emulator startup readiness while preserving strict health rejection",
-      "status": "verified_source_pending_remote_publication_and_exact_commit_device_run",
+      "status": "source_verified_pending_exact_commit_device_outcome",
       "evidence": [
         "docs/evidence/device-startup-readiness.json",
         "docs/evidence/device-startup-readiness/root-review.json",
@@ -1070,12 +1070,38 @@
       ],
       "preceding_run_device_cases_executed": 0,
       "preceding_run_source_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
-      "new_device_run_status": "Not yet executed; requires this source publication.",
+      "new_device_run_status": "Published; exact-source CI outcome pending.",
       "private_e369_device_archive_sha256": "cd573a6011aa8dee71384f7b8e0367d1f46ce767ec33d1087fab113633f884e2",
       "limits": [
         "Host tests do not establish a successful emulator run.",
         "No launcher root cause, physical-device performance or production release approval claimed."
-      ]
+      ],
+      "commit": "94e6f0f8c13bb0b7c0927fb6fcc48439572ba9f8",
+      "remote_verification": "All35 selected files match fetched remote bytes; original preflight PNG decoded.",
+      "remote_receipt": "production/receipts/startup-readiness.json"
+    },
+    {
+      "id": "T047",
+      "title": "Preserve native Batasia sky texture with exact lossless delivery",
+      "status": "verified_pending_individual_remote_publication",
+      "scene_id": "001",
+      "evidence": [
+        "artwork/001/review.json",
+        "artwork/001/review-independent-encoding.json",
+        "artwork/001/review-root-encoding.json",
+        "artwork/001/evidence/lossless-encoding-validation.json",
+        "artwork/001/evidence/lossless-encoding-packaging.json",
+        "artwork/001/history/encoding-q94/archive-manifest.json"
+      ],
+      "new_wallpaper_sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "wallpaper_bytes": 1277614,
+      "increase_bytes": 1120308,
+      "native_pixels_preserved": true,
+      "master_thumbnail_focal_unchanged": true,
+      "generation_calls_added": 0,
+      "approved_scene_count_unchanged": 6,
+      "historical_approval_records_preserved": true,
+      "physical_device_validation_claimed": false
     }
   ],
   "blockers": [
@@ -1106,7 +1132,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Publish and remotely verify the bounded readiness correction, then preserve its exact-source Android run. Complete001 lossless delivery review and individual publication before starting013,037 and061 encoding revisions. Await explicit permission for401 diagnostic captures without blocking unrelated work.",
+  "next_action": "Individually publish and remotely verify001 lossless delivery, then begin013 encoding-only revision. Preserve exact94e6f0f CI outcome; do not transmit pending401 diagnostic captures without explicit permission.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1167,7 +1193,7 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Six scene identities are independently approved and individually remotely verified:001,013,037,061,067,259. Targeted delivery-encoding revisions are open for001/013/037/061; full12-scene calibration remains incomplete.",
+    "state": "Six scene identities approved;001 lossless revision pending remote verification,013/037/061 encoding reviews remain open. Full12-scene calibration remains incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
     "next_artwork": "Complete encoding-only revisions001,013,037,061 individually; preserve all native compositions, including owner-preferred013. Then continue109,200,217,247,314,366 calibration scenes.",
@@ -1177,7 +1203,7 @@
       "selection": "owner explicit preference",
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
-    "scene001": "Individually committed and exact remote binary bytes verified",
+    "scene001": "Exact lossless encoding independently approved; individual publication pending. Native artwork and thumbnail remain unchanged.",
     "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
     "scene067": "Individually committed atd3d7875 and all57 files/3 actual images remotely verified."
   },

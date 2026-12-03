@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "reviewer": "/root",
+  "reviewed_at": "2026-12-03T23:17:16.516252+05:30",
+  "role": "Integrator and actual-pixel challenger; separate independent review is retained unchanged.",
+  "decision": "approve_exact_lossless_encoding_revision",
+  "approved_for_collection_integration": true,
+  "scope": "Encoding only. No additional artwork, generation, recolour, resize, focal or thumbnail change.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1862935,
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1277614,
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    }
+  },
+  "focal_point": [
+    0.55,
+    0.5
+  ],
+  "actual_pixels_inspected": [
+    {
+      "path": "orihon-yoru/artwork/001/wallpaper.webp",
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+    },
+    {
+      "path": "orihon-yoru/artwork/001/thumbnail.webp",
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/upper-left-encoding-comparison.png",
+      "sha256": "b032edf616fbb6ad61d064e08f56ca22463ddeda06a8b81e7451b1b06c564e23"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/upper-centre-encoding-comparison.png",
+      "sha256": "0fa8e882b98f62ed34599ee7e6dc3895a19717ced8963b734d6ab68de3ee6229"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/train-folds-encoding-comparison.png",
+      "sha256": "c175c25b106b2c143400b990270e14747f74ec00f5b3527c8e8ce893f9782d2a"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x16.png",
+      "sha256": "f865e7cfb594d44709e95fce4105d6a76a6fe76c0b564db98c84935827056d22"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x20.png",
+      "sha256": "2f1281f04efebff4840fe36906b76e30e76fcfb4e880351c922661387ab342cc"
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x22.png",
+      "sha256": "7301b962d595aeab1c60d1d626db41743ba0fdbdfa5b01a2a57ca275e84c24f2"
+    }
+  ],
+  "findings": [
+    "The native and lossless upper-field comparison regions show the same subtle fine blue variation. The old Q94 regions visibly smooth that variation into broader patches.",
+    "The train detail retains the faceted boiler, pleated wheels, folded roof edges and headlamp pool. Whole-image decoded RGB equality confirms no new texture or construction has been introduced.",
+    "The unchanged thumbnail retains the folded-train and illuminated-curve hierarchy. It remains a lossy overview, not a native-fidelity asset.",
+    "All three current focal crops retain the locomotive, both drivers and visible coaches. The 9:16 view trims lower loop continuation; the 9:22 view trims peripheral left scenery and curve to retain the right coach. These are the existing framing tradeoffs.",
+    "Quiet upper negative space remains. Technical panels do not establish actual clock, launcher, OLED or physical-display performance."
+  ],
+  "checks": {
+    "all_decoded_wallpaper_rgb_pixels_equal_native": true,
+    "frozen_task_files_rehashed": 16,
+    "preserved_master_thumbnail_and_original_root_independent_reviews_rehashed": true,
+    "processing_record_preserved_unchanged": true
+  },
+  "independent_review": {
+    "path": "review-independent-encoding.json",
+    "sha256": "90540be1c1a85371f5f9057ad26715627528e40da7a1102754c18d3c9f2b5a72",
+    "technical_path": "evidence/lossless-encoding-independent-technical.json",
+    "technical_sha256": "dc7ed9172e00e6371824670c4197225419a546cc7c3764720c672196697ddd59"
+  },
+  "size_increase_bytes": 1120308,
+  "approval_history": "Six original records are archived unchanged against published1b890191. The processing approval field records its preapproval creation state; this exact review and review.json close the encoding gate.",
+  "limits": [
+    "Native841x1870 adds no new detail; full-HD sharpness remains unverified.",
+    "No physical-device/OEM crop/OLED conclusion or owner approval is claimed.",
+    "Full collection download/install budget is still under calibration."
+  ]
+}

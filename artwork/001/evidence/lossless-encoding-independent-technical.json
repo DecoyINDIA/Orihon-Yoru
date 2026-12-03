@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "verified_utc": "2026-12-03T17:43:44.193818+00:00",
+  "scope": "Encoding-only exact-file gate, no production writes",
+  "published_artwork_commit_used_for_local_git_blob_comparison": "1b89019183198867e88d408debd5f91466fc61d3",
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "checks": {
+    "master_bytes_equal_published_approved_master": true,
+    "thumbnail_bytes_equal_published_approved_thumbnail": true,
+    "focal_point_unchanged": true,
+    "wallpaper_decoded_rgb_pixel_identical_to_master": true,
+    "lossless_wallpaper_exact_bytes_reproduced": true,
+    "retained_thumbnail_exact_bytes_reproduced": true,
+    "all_six_original_approval_records_archived_exactly": true,
+    "additional_historical_evidence_unchanged": true,
+    "original_top_level_root_and_independent_reviews_unchanged": true,
+    "original_research_independent_review_unchanged": true,
+    "metadata_dimensions_and_hashes_match_exact_assets": true,
+    "current_core_geometry_reference_matches_processing": true,
+    "current_renderer_reference_matches_processing": true,
+    "all_three_crop_panels_pixel_and_byte_reproduced": true,
+    "three_detail_comparisons_contain_exact_unadjusted_source_pixels": true,
+    "all_inputs_unchanged_during_review": true
+  },
+  "inputs": {
+    "master.png": {
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+      "bytes": 1862935
+    },
+    "wallpaper.webp": {
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "bytes": 1277614
+    },
+    "thumbnail.webp": {
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+      "bytes": 30338
+    },
+    "metadata.json": {
+      "sha256": "0d09a7687a4d4281283729372fd3bb4e454a327727729e985dc537ba57a9dae3",
+      "bytes": 2524
+    },
+    "processing.json": {
+      "sha256": "9b433208fea52f6b05c66c574f7e7b6d4b61aa00730d11abb8557169270ead0a",
+      "bytes": 9517
+    },
+    "review.json": {
+      "sha256": "3a2f6d4086d21af3adaa61207ab5a5cff515f19dabfa0bbf51d09894b4d26991",
+      "bytes": 7388
+    }
+  },
+  "archived_records": [
+    {
+      "path": "artwork/001/history/encoding-q94/metadata.json",
+      "sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/processing.json",
+      "sha256": "87d67e866f7248c0f442abf774aad9d32cf90e18fcf39e08eb33bbcce7176f12",
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review.json",
+      "sha256": "c27feea00d07b11b6db60e79ba2433c838669f7a25b852f8f9be3958f1442fcc",
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review-independent.json",
+      "sha256": "1497501dfaeefb2fc9175faefe97ed96cf378e8b689f234c82f687fcf8ad4e6d",
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/review-root.json",
+      "sha256": "c2360e0f0cb80265b39a92d43d528d781db0e748a3a0a73b6dc8ed319c9f2d66",
+      "byte_identical_to_published_commit": true
+    },
+    {
+      "path": "artwork/001/history/encoding-q94/index-before-encoding-decision.json",
+      "sha256": "54f203dc7bf0de5b042ead4b6a3c7512bbd04ac9ff68524cefd74be419b51f54",
+      "byte_identical_to_published_commit": true
+    }
+  ],
+  "crop_panels": [
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x16.png",
+      "sha256": "f865e7cfb594d44709e95fce4105d6a76a6fe76c0b564db98c84935827056d22",
+      "aspect": "9:16",
+      "actual_pixels_inspected": true,
+      "geometry_independently_recomputed": true,
+      "all_pixels_reproduced": true,
+      "complete_png_bytes_reproduced": true,
+      "matching_png_options": [
+        {
+          "optimize": false
+        }
+      ]
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x20.png",
+      "sha256": "2f1281f04efebff4840fe36906b76e30e76fcfb4e880351c922661387ab342cc",
+      "aspect": "9:20",
+      "actual_pixels_inspected": true,
+      "geometry_independently_recomputed": true,
+      "all_pixels_reproduced": true,
+      "complete_png_bytes_reproduced": true,
+      "matching_png_options": [
+        {
+          "optimize": false
+        }
+      ]
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/comparison-9x22.png",
+      "sha256": "7301b962d595aeab1c60d1d626db41743ba0fdbdfa5b01a2a57ca275e84c24f2",
+      "aspect": "9:22",
+      "actual_pixels_inspected": true,
+      "geometry_independently_recomputed": true,
+      "all_pixels_reproduced": true,
+      "complete_png_bytes_reproduced": true,
+      "matching_png_options": [
+        {
+          "optimize": false
+        }
+      ]
+    }
+  ],
+  "detail_panels": [
+    {
+      "path": "research/reviews/001-lossless-processed/upper-left-encoding-comparison.png",
+      "sha256": "b032edf616fbb6ad61d064e08f56ca22463ddeda06a8b81e7451b1b06c564e23",
+      "source_rectangle": [
+        0,
+        20,
+        400,
+        420
+      ],
+      "all_three_regions_exact_source_pixels": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/upper-centre-encoding-comparison.png",
+      "sha256": "0fa8e882b98f62ed34599ee7e6dc3895a19717ced8963b734d6ab68de3ee6229",
+      "source_rectangle": [
+        300,
+        80,
+        700,
+        480
+      ],
+      "all_three_regions_exact_source_pixels": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/001-lossless-processed/train-folds-encoding-comparison.png",
+      "sha256": "c175c25b106b2c143400b990270e14747f74ec00f5b3527c8e8ce893f9782d2a",
+      "source_rectangle": [
+        300,
+        1100,
+        700,
+        1500
+      ],
+      "all_three_regions_exact_source_pixels": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "size_tradeoff": {
+    "old_q94_bytes": 157306,
+    "new_lossless_bytes": 1277614,
+    "increase_bytes": 1120308
+  },
+  "limitations": [
+    "Local Git blob comparison is not a new remote fetch.",
+    "No physical display, Android/OEM crop or package-delivery verification is claimed."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "scene_id": "001",
+  "reviewer": "catalogue_art",
+  "reviewed_at_utc": "2026-12-03T17:41:41.362908+00:00",
+  "role": "Author of the preceding lighting revision and processor of this encoding replacement; this is a creator-side check, not independent approval.",
+  "independent_of_generation": false,
+  "actual_pixels_inspected": true,
+  "decision": "submit_exact_lossless_replacement_for_independent_review",
+  "approved_for_collection_integration": false,
+  "scope": "Encoding-only correction of already approved artwork; no regeneration, recolour, resize, focal change or new artwork count.",
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1862935,
+      "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1277614,
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    }
+  },
+  "processing_record": {
+    "repository_path": "artwork/001/processing.json",
+    "sha256": "9b433208fea52f6b05c66c574f7e7b6d4b61aa00730d11abb8557169270ead0a"
+  },
+  "archive_manifest": {
+    "repository_path": "artwork/001/history/encoding-q94/archive-manifest.json",
+    "sha256": "6050ebde655fac9fa948ecd1708e2d40633f19b98bcde0497e142bd3b675d3e0"
+  },
+  "focal_point": [
+    0.55,
+    0.5
+  ],
+  "inspected_files": [
+    "artwork/001/master.png",
+    "artwork/001/wallpaper.webp",
+    "artwork/001/thumbnail.webp",
+    "research/reviews/001-lossless-processed/comparison-9x16.png",
+    "research/reviews/001-lossless-processed/comparison-9x20.png",
+    "research/reviews/001-lossless-processed/comparison-9x22.png",
+    "research/reviews/001-lossless-processed/upper-left-encoding-comparison.png",
+    "research/reviews/001-lossless-processed/upper-centre-encoding-comparison.png",
+    "research/reviews/001-lossless-processed/train-folds-encoding-comparison.png"
+  ],
+  "comparison_hashes": [
+    {
+      "file": "comparison-9x16.png",
+      "sha256": "f865e7cfb594d44709e95fce4105d6a76a6fe76c0b564db98c84935827056d22"
+    },
+    {
+      "file": "comparison-9x20.png",
+      "sha256": "2f1281f04efebff4840fe36906b76e30e76fcfb4e880351c922661387ab342cc"
+    },
+    {
+      "file": "comparison-9x22.png",
+      "sha256": "7301b962d595aeab1c60d1d626db41743ba0fdbdfa5b01a2a57ca275e84c24f2"
+    }
+  ],
+  "detail_panels": [
+    {
+      "file": "upper-left-encoding-comparison.png",
+      "source_rectangle": [
+        0,
+        20,
+        400,
+        420
+      ],
+      "sha256": "b032edf616fbb6ad61d064e08f56ca22463ddeda06a8b81e7451b1b06c564e23",
+      "one_source_pixel_per_panel_pixel": true
+    },
+    {
+      "file": "upper-centre-encoding-comparison.png",
+      "source_rectangle": [
+        300,
+        80,
+        700,
+        480
+      ],
+      "sha256": "0fa8e882b98f62ed34599ee7e6dc3895a19717ced8963b734d6ab68de3ee6229",
+      "one_source_pixel_per_panel_pixel": true
+    },
+    {
+      "file": "train-folds-encoding-comparison.png",
+      "source_rectangle": [
+        300,
+        1100,
+        700,
+        1500
+      ],
+      "sha256": "c175c25b106b2c143400b990270e14747f74ec00f5b3527c8e8ce893f9782d2a",
+      "one_source_pixel_per_panel_pixel": true
+    }
+  ],
+  "observations": [
+    "At unadjusted 1:1, both native and replacement show the same subtle blue sky variation. The published Q94 middle panel suppresses much of that fine variation and contains faint larger patches. The full decoded image is also mechanically pixel-identical, so the correction does not depend on a perceptual score.",
+    "The faceted locomotive front, coupled wheels, rail highlights, paper roof planes and translucent steam remain the approved construction. The encoding replacement introduces no new composition or illumination.",
+    "The 9:16 and 9:20 comparisons retain the complete train, visible coaches and quiet upper quarter. At 9:22, the retained (.55,.50) focal point sacrifices peripheral left curve/fence to preserve the right coaches. This is the previous approved framing decision, not a new one.",
+    "The unchanged 360x800 thumbnail still reads as a folded train and its next illuminated turn. Fine sky variation is softer at overview size; it is not claimed to preserve all native detail. No new thumbnail is produced."
+  ],
+  "technical_verification": {
+    "comparison": "Decoded replacement RGB bytes against the entire original RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "f90a401c08715a63ba4debbbb9d69a38c03908df58a5edf616f68bd18fdce960",
+    "meaning": "Exact pixel identity of decoded RGB data; no artistic-quality, Android display, ICC transform or device-sharpness conclusion follows from this check."
+  },
+  "size_tradeoff": {
+    "scope": "Delivery encoding only; approved native artwork, composition, focal point and thumbnail are unchanged.",
+    "previous_published_artwork_commit": "1b89019183198867e88d408debd5f91466fc61d3",
+    "previous_wallpaper_sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034",
+    "previous_wallpaper_bytes": 157306,
+    "replacement_wallpaper_bytes": 1277614,
+    "increase_bytes": 1120308,
+    "reason": "A later unadjusted 1:1 audit observed coarser faint plateaus replacing fine native sky variation in the published Q94 delivery image. The original artistic approval is retained; exact lossless delivery removes the encoding difference.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "thumbnail_unchanged": true,
+    "master_unchanged": true,
+    "focal_point_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "This is a measured per-asset correction. Full 366-image delivery budget remains provisional until the 12-image calibration and actual packaged-download measurements."
+  },
+  "historical_scope": "The original native and artistic lighting approval remains valid historical evidence. Its earlier broad compression observation is retained unchanged; later 1:1 inspection identified a subtle field defect that it missed.",
+  "owner_feedback_correction": "The owner 5/10 criticism applied to037/061, not001 or013. Original013 remains owner-preferred. This001 revision follows our comparative review; it is not described as owner-approved.",
+  "limitations": [
+    "Native841x1870 is below full-HD portrait width;no upscale detail is claimed.",
+    "Technical crop images do not simulate extra OEM launcher cropping,system clocks or OLED black crush.",
+    "Master generation is approximately9:20 within one source pixel;thumbnail is exact9:20.",
+    "Physical display sharpness, OLED shadow visibility, additional OEM launcher crops and system clock overlays remain unverified.",
+    "Regular terrace geometry remains an artistic reservation; selective illumination reduces its competing weight.",
+    "The strong headlamp pool is a deliberate paper-art interpretation, not a certified physical lighting simulation.",
+    "No owner approval or numerical quality score is claimed for this revision.",
+    "This creator record does not grant independent approval of the replacement delivery bytes.",
+    "This inspection uses file pixels and technical crop simulations; it does not verify physical OLED black crush, manufacturer-specific launcher zoom or full-resolution device presentation.",
+    "Full 366-image download/install budget remains a projection; the 12-image calibration and actual release package measurements are incomplete."
+  ]
+}
