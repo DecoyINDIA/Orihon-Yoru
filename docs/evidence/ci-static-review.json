@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-03",
+  "reviewer": "release_review",
+  "scope": "Static CI and instrumentation-source review; no remote workflow or Android device pass is asserted.",
+  "files": {
+    ".github/workflows/android.yml": {
+      "sha256": "77a4e2c0b3f10509f4c9d42ba84420bb18609a3cf6fbd4f081fffbdf1c057f79",
+      "bytes": 8004
+    },
+    ".github/workflows/content.yml": {
+      "sha256": "20a7297a6c22ae83b6e8c09f0198408fbe9a9083bd3eee34446914bbc3d894cd",
+      "bytes": 2033
+    },
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": {
+      "sha256": "84dfbc3b229e84fb86bad955b4cbdc8ba4e421d76ba804ba1a5294871130d1a4",
+      "bytes": 20662
+    }
+  },
+  "actionlint": {
+    "version": "1.7.12",
+    "binary_path": "/workspace/scratch/96fada439f82/toolchain/actionlint/actionlint",
+    "upstream_archive_url": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz",
+    "upstream_archive_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
+    "archive_hash_verified": true,
+    "exit_code": 0,
+    "shellcheck_enabled": false,
+    "output": ""
+  },
+  "yaml_parse": "pass",
+  "shell_syntax": {
+    "result": "pass",
+    "run_steps_checked": 11
+  },
+  "action_metadata": {
+    "result": "pass",
+    "uses_steps_checked": 17,
+    "verified_inputs": true,
+    "full_commit_pins": true,
+    "runtimes": "node24",
+    "pins": [
+      {
+        "repository": "actions/checkout",
+        "tag": "v7.0.1",
+        "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "published_at": "2026-07-20T15:10:05Z",
+        "prerelease": false,
+        "runtime": [
+          "node24\r"
+        ],
+        "source": "https://api.github.com/repos/actions/checkout/git/ref/tags/v7.0.1",
+        "release_url": "https://github.com/actions/checkout/releases/tag/v7.0.1",
+        "metadata_url": "https://raw.githubusercontent.com/actions/checkout/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml"
+      },
+      {
+        "repository": "actions/setup-java",
+        "tag": "v6.3.0",
+        "commit": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+        "published_at": "2026-11-14T04:53:09Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/actions/setup-java/git/ref/tags/v6.3.0",
+        "release_url": "https://github.com/actions/setup-java/releases/tag/v6.3.0",
+        "metadata_url": "https://raw.githubusercontent.com/actions/setup-java/d1374f8ac74474200d16ef8ecee22c7ae7a51880/action.yml"
+      },
+      {
+        "repository": "actions/setup-python",
+        "tag": "v7.1.0",
+        "commit": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+        "published_at": "2026-10-22T02:56:04Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/actions/setup-python/git/ref/tags/v7.1.0",
+        "release_url": "https://github.com/actions/setup-python/releases/tag/v7.1.0",
+        "metadata_url": "https://raw.githubusercontent.com/actions/setup-python/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/action.yml"
+      },
+      {
+        "repository": "actions/upload-artifact",
+        "tag": "v7.0.2",
+        "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+        "published_at": "2026-10-07T10:08:14Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/actions/upload-artifact/git/ref/tags/v7.0.2",
+        "release_url": "https://github.com/actions/upload-artifact/releases/tag/v7.0.2",
+        "metadata_url": "https://raw.githubusercontent.com/actions/upload-artifact/cf430e030ddbb5b0abf93d22962f4752f3646cd9/action.yml"
+      },
+      {
+        "repository": "gradle/actions",
+        "tag": "v6.4.1",
+        "commit": "8da46b539cd8fe6ab27ca75128919a18d757604c",
+        "published_at": "2026-10-28T12:34:50Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/gradle/actions/git/ref/tags/v6.4.1",
+        "release_url": "https://github.com/gradle/actions/releases/tag/v6.4.1",
+        "metadata_url": "https://raw.githubusercontent.com/gradle/actions/8da46b539cd8fe6ab27ca75128919a18d757604c/setup-gradle/action.yml"
+      },
+      {
+        "repository": "ReactiveCircus/android-emulator-runner",
+        "tag": "v2.38.0",
+        "commit": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+        "published_at": "2026-07-05T05:08:18Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/ReactiveCircus/android-emulator-runner/git/ref/tags/v2.38.0",
+        "release_url": "https://github.com/ReactiveCircus/android-emulator-runner/releases/tag/v2.38.0",
+        "metadata_url": "https://raw.githubusercontent.com/ReactiveCircus/android-emulator-runner/a421e43855164a8197daf9d8d40fe71c6996bb0d/action.yml"
+      },
+      {
+        "repository": "android-actions/setup-android",
+        "tag": "v4.0.4",
+        "commit": "be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd",
+        "published_at": "2026-09-17T18:45:06Z",
+        "prerelease": false,
+        "runtime": [
+          "node24"
+        ],
+        "source": "https://api.github.com/repos/android-actions/setup-android/git/ref/tags/v4.0.4",
+        "release_url": "https://github.com/android-actions/setup-android/releases/tag/v4.0.4",
+        "metadata_url": "https://raw.githubusercontent.com/android-actions/setup-android/be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd/action.yml"
+      }
+    ]
+  },
+  "permissions": "contents: read only",
+  "device_design": {
+    "api": 36,
+    "architecture": "x86_64",
+    "profile": "pixel_2",
+    "system_mode": "light",
+    "actual_wallpaper_mutation": "Requires yoruIsolatedDevice=true and emulator identity",
+    "screenshots": "UiAutomation.takeScreenshot to target external files/screenshots",
+    "screenshots_retained_for_pull": "android.injected.androidTest.leaveApksInstalledAfterRun=true",
+    "missing_required_screenshot": "Fails successful test job if Settings screenshot artifact is absent"
+  },
+  "limitations": [
+    "Actions have not yet run for the CI commit.",
+    "Local emulator did not boot within the bounded attempt; no local screenshots or device pass.",
+    "Instrumentation source compilation was verified separately; compilation is not device execution.",
+    "No production signing material or Play Console publishing access was used."
+  ]
+}

@@ -1,0 +1,374 @@
+package com.orihon.yoru
+
+import android.app.WallpaperManager
+import android.content.res.Configuration
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.os.Build
+import android.os.Debug
+import android.os.SystemClock
+import android.view.inputmethod.InputMethodManager
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsEnabled
+import androidx.compose.ui.test.assertIsOff
+import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextClearance
+import androidx.compose.ui.test.performTextReplacement
+import androidx.core.view.WindowInsetsControllerCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.orihon.yoru.data.WallpaperTarget
+import com.orihon.yoru.data.YoruRepository
+import com.orihon.yoru.data.YoruScene
+import com.orihon.yoru.platform.WallpaperActions
+import java.io.File
+import java.security.MessageDigest
+import kotlinx.coroutines.runBlocking
+import org.json.JSONObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeFalse
+import org.junit.Assume.assumeTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+/**
+ * Exercises the installed app and its packaged, approved artwork. No scene/image fixtures.
+ *
+ * The CI device must start in system light mode (`adb shell cmd uimode night no`).
+ * Screenshots are real display captures in target external files/screenshots, accompanied
+ * by hashes and device metadata. The mutation test additionally requires an emulator and
+ * `-e yoruIsolatedDevice true`; it intentionally replaces that disposable device's wallpaper.
+ */
+@RunWith(AndroidJUnit4::class)
+class YoruDeviceSmokeTest {
+    @get:Rule
+    val compose = createAndroidComposeRule<MainActivity>()
+
+    private val instrumentation get() = InstrumentationRegistry.getInstrumentation()
+    private val context get() = instrumentation.targetContext
+    private val repository: YoruRepository
+        get() = (context.applicationContext as YoruApplication).repository
+
+    @Test
+    fun realScreensAndApplyPreviewRemainDarkUnderLightSystem() {
+        enterYoru(captureWelcome = true)
+        assertFixedDarkThemeInLightSystem()
+        val scene = currentVisibleScene()
+
+        compose.onNodeWithTag("nav_tonight").assertIsSelected()
+        compose.onNodeWithTag("tonight_artwork").assertIsDisplayed()
+        awaitArtwork(scene)
+        capture("01-tonight-system-light")
+
+        compose.onNodeWithTag("tonight_apply").performScrollTo().assertIsEnabled()
+        compose.onNodeWithTag("tonight_artwork").performScrollTo().performClick()
+        compose.onNodeWithTag("scene_detail").assertIsDisplayed()
+        compose.onNodeWithTag("detail_apply").assertIsDisplayed().assertIsEnabled()
+        awaitArtwork(scene)
+        capture("02-scene-detail-system-light")
+
+        compose.onNodeWithTag("detail_apply").performClick()
+        compose.onNodeWithText(text(R.string.apply_title)).assertIsDisplayed()
+        listOf(R.string.target_home_description, R.string.target_lock_description, R.string.target_both_description)
+            .forEach { compose.onNodeWithContentDescription(text(it)).assertIsDisplayed().assertIsEnabled() }
+        compose.onNodeWithTag("apply_confirm").assertIsEnabled()
+        capture("03-apply-preview-system-light")
+        compose.onNodeWithText(text(R.string.cancel)).performClick()
+        compose.onNodeWithContentDescription(text(R.string.back)).performClick()
+
+        compose.onNodeWithTag("nav_collection").performClick().assertIsSelected()
+        compose.onNodeWithText(text(R.string.collection_heading)).assertIsDisplayed()
+        val first = firstRegularScene()
+        compose.onNodeWithTag("scene_${first.id}").assertIsDisplayed()
+        awaitArtwork(first)
+        capture("04-collection-system-light")
+
+        compose.onNodeWithTag("collection_search").performTextReplacement(first.title)
+        compose.onNodeWithTag("scene_${first.id}").assertIsDisplayed()
+        compose.onNodeWithTag("collection_search").performTextReplacement("__yoru_instrumentation_no_match__")
+        compose.onNodeWithText(text(R.string.no_matches_title)).assertIsDisplayed()
+        compose.onNodeWithTag("collection_search").performTextClearance()
+        compose.onNodeWithTag("scene_${first.id}").assertIsDisplayed()
+
+        compose.onNodeWithTag("nav_settings").performClick().assertIsSelected()
+        hideKeyboard()
+        compose.onNodeWithText(text(R.string.settings_heading)).assertIsDisplayed()
+        compose.onNodeWithTag("rotation_switch").assertIsDisplayed().assertIsEnabled()
+        capture("05-settings-system-light")
+        compose.onNodeWithText(text(R.string.open_wallpaper_picker)).performScrollTo().assertIsEnabled()
+        compose.onNodeWithText(text(R.string.privacy_title)).performScrollTo().performClick()
+        compose.onNodeWithText(text(R.string.privacy_body)).assertIsDisplayed()
+        capture("06-privacy-system-light")
+        compose.onNodeWithText(text(R.string.close)).performClick()
+        assertFixedDarkThemeInLightSystem()
+    }
+
+    @Test
+    fun savedArtworkAndDestinationSurviveActivityRecreation() {
+        enterYoru()
+        // Changing an active daily destination may apply a wallpaper. The non-mutating
+        // preference test therefore leaves an existing active rotation untouched.
+        assumeFalse("Run this preference test with daily rotation disabled", repository.state.value.autoRotation)
+        val scene = firstRegularScene()
+        val originalFavorite = scene.id in repository.state.value.favorites
+        val originalTarget = repository.state.value.target
+        val chosenTarget = if (originalTarget == WallpaperTarget.HOME) WallpaperTarget.LOCK else WallpaperTarget.HOME
+
+        try {
+            openScene(scene)
+            compose.onNodeWithContentDescription(favoriteLabel(scene, originalFavorite)).performClick()
+            compose.waitUntil(TIMEOUT) { (scene.id in repository.state.value.favorites) != originalFavorite }
+            compose.onNodeWithContentDescription(favoriteLabel(scene, !originalFavorite)).assertIsEnabled()
+            compose.onNodeWithContentDescription(text(R.string.back)).performClick()
+
+            compose.onNodeWithTag("nav_settings").performClick()
+            compose.onNodeWithContentDescription(targetDescription(chosenTarget)).performScrollTo().performClick()
+            compose.waitUntil(TIMEOUT) { repository.state.value.target == chosenTarget }
+            compose.onNodeWithContentDescription(targetDescription(chosenTarget)).assertIsSelected()
+
+            compose.activityRule.scenario.recreate()
+            awaitTag("nav_settings")
+            compose.onNodeWithTag("nav_settings").assertIsSelected()
+            compose.onNodeWithContentDescription(targetDescription(chosenTarget)).assertIsSelected()
+            compose.onNodeWithTag("rotation_switch").assertIsOff()
+            assertFalse("Onboarding must stay completed after recreation", hasTag("welcome_enter"))
+
+            openScene(scene)
+            compose.onNodeWithContentDescription(favoriteLabel(scene, !originalFavorite)).assertIsEnabled()
+        } finally {
+            // Restore preferences through production APIs even if a UI assertion fails.
+            runBlocking {
+                if ((scene.id in repository.state.value.favorites) != originalFavorite) {
+                    repository.toggleFavorite(scene.id).getOrThrow()
+                }
+                if (repository.state.value.target != originalTarget) repository.setTarget(originalTarget).getOrThrow()
+            }
+        }
+    }
+
+    @Test
+    fun acceptedWallpaperApplyCommitsTheActualPlatformId() {
+        assumeTrue("Wallpaper mutation requires explicit disposable-device opt-in",
+            InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
+        assumeTrue("Wallpaper mutation is restricted to an Android emulator", isEmulator())
+        enterYoru()
+        val manager = WallpaperManager.getInstance(context)
+        assertTrue("The isolated emulator must support wallpapers", manager.isWallpaperSupported)
+        assertTrue("The isolated emulator must allow wallpaper changes", manager.isSetWallpaperAllowed)
+        val originalTarget = repository.state.value.target
+        val originalAutoRotation = repository.state.value.autoRotation
+        val scene = firstRegularScene()
+
+        try {
+            if (originalAutoRotation) runBlocking { repository.setRotationEnabled(false).getOrThrow() }
+            openScene(scene)
+            compose.onNodeWithTag("detail_apply").performClick()
+            compose.onNodeWithContentDescription(text(R.string.target_home_description)).performClick().assertIsSelected()
+            val beforeId = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+            val started = SystemClock.elapsedRealtime()
+            compose.onNodeWithTag("apply_confirm").performClick()
+            compose.waitUntil(APPLY_TIMEOUT) {
+                val state = repository.state.value
+                state.currentIsManual && state.currentScene?.id == scene.id && !hasTag("apply_confirm") &&
+                    manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM).let { it > 0 && it != beforeId }
+            }
+            val elapsed = SystemClock.elapsedRealtime() - started
+            val afterId = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+            assertNotEquals("Android must assign the accepted image a new ID", beforeId, afterId)
+            assertTrue(afterId > 0)
+            assertTrue(WallpaperActions.stillOwns(context, mapOf("home" to afterId)))
+            assertFalse(WallpaperActions.stillOwns(context, mapOf("home" to beforeId)))
+
+            // Compare the app's durable ownership record with OS metadata; never read
+            // the device's pre-existing wallpaper pixels or request storage access.
+            val envelope = JSONObject(File(context.filesDir, "yoru-history.json").readText())
+            val saved = JSONObject(envelope.getString("payload"))
+            assertEquals(scene.id, saved.getInt("last_applied"))
+            assertEquals("HOME", saved.getString("last_target"))
+            assertEquals(afterId, saved.getJSONObject("wallpaper_ids").getInt("home"))
+            assertFalse("A confirmed apply must clear its journal",
+                File(context.filesDir, "yoru-pending-apply.json").exists())
+
+            compose.onNodeWithTag("nav_tonight").performClick()
+            awaitArtwork(scene)
+            capture("07-after-real-wallpaper-apply")
+            File(screenshotDirectory(), "wallpaper-apply.json").writeText(
+                deviceEvidence().put("scene_id", scene.id).put("surface", "HOME")
+                    .put("before_wallpaper_id", beforeId).put("after_wallpaper_id", afterId)
+                    .put("persisted_wallpaper_id", saved.getJSONObject("wallpaper_ids").getInt("home"))
+                    .put("observed_apply_elapsed_ms", elapsed)
+                    .put("measurement_note", "Single emulator UI-to-persist observation, not a benchmark")
+                    .put("existing_wallpaper_pixels_read", false).toString(2),
+            )
+        } finally {
+            runBlocking {
+                if (repository.state.value.target != originalTarget) repository.setTarget(originalTarget).getOrThrow()
+                if (repository.state.value.autoRotation != originalAutoRotation) {
+                    repository.setRotationEnabled(originalAutoRotation).getOrThrow()
+                }
+            }
+        }
+    }
+
+    private fun enterYoru(captureWelcome: Boolean = true) {
+        compose.waitUntil(TIMEOUT) { !repository.state.value.loading }
+        assertFalse("The installed catalogue and durable state must load", repository.state.value.stateCorrupt)
+        compose.waitUntil(TIMEOUT) { hasTag("welcome_enter") || hasTag("nav_tonight") }
+        if (hasTag("welcome_enter")) {
+            // The onboarding default must not silently enable automatic wallpaper changes.
+            compose.onNodeWithContentDescription(text(R.string.welcome_rotation)).assertIsOff()
+            if (captureWelcome) {
+                currentVisibleScene().let(::awaitArtwork)
+                capture("00-welcome-system-light")
+            }
+            compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
+        }
+        awaitTag("nav_tonight")
+        compose.onNodeWithTag("nav_tonight").performClick()
+        compose.waitUntil(TIMEOUT) { repository.state.value.welcomed }
+        assertTrue("Device smoke tests require at least one actual approved artwork",
+            repository.state.value.scenes.any { it.available && !it.leapDayOnly })
+    }
+
+    private fun openScene(scene: YoruScene) {
+        compose.onNodeWithTag("nav_collection").performClick()
+        compose.onNodeWithTag("scene_${scene.id}").assertIsDisplayed().performClick()
+        compose.onNodeWithTag("scene_detail").assertIsDisplayed()
+        awaitArtwork(scene)
+    }
+
+    private fun currentVisibleScene(): YoruScene = repository.state.value.currentScene?.takeIf { it.available }
+        ?: firstRegularScene()
+
+    private fun firstRegularScene(): YoruScene = requireNotNull(
+        repository.state.value.scenes.firstOrNull { it.available && !it.leapDayOnly },
+    ) { "No real regular artwork was packaged" }
+
+    private fun awaitArtwork(scene: YoruScene) {
+        compose.waitUntil(TIMEOUT) {
+            compose.onAllNodesWithContentDescription(scene.title, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() &&
+                compose.onAllNodesWithText(text(R.string.artwork_loading), useUnmergedTree = true).fetchSemanticsNodes().isEmpty()
+        }
+        assertTrue("Displayed artwork must decode successfully",
+            compose.onAllNodesWithText(text(R.string.artwork_load_error), useUnmergedTree = true).fetchSemanticsNodes().isEmpty())
+    }
+
+    private fun assertFixedDarkThemeInLightSystem() {
+        compose.runOnIdle {
+            val activity = compose.activity
+            assertEquals("CI must force system light mode before launching the app",
+                Configuration.UI_MODE_NIGHT_NO, activity.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK)
+            assertEquals(NIGHT, activity.getColor(R.color.yoru_background))
+            for (mode in listOf(Configuration.UI_MODE_NIGHT_NO, Configuration.UI_MODE_NIGHT_YES)) {
+                val configuration = Configuration(activity.resources.configuration).apply {
+                    uiMode = (uiMode and Configuration.UI_MODE_NIGHT_MASK.inv()) or mode
+                }
+                assertEquals("Resource palette must remain dark in both configurations", NIGHT,
+                    activity.createConfigurationContext(configuration).getColor(R.color.yoru_background))
+            }
+            val attributes = activity.obtainStyledAttributes(intArrayOf(android.R.attr.colorBackground,
+                android.R.attr.windowLightStatusBar, android.R.attr.windowLightNavigationBar))
+            try {
+                assertEquals(NIGHT, attributes.getColor(0, Color.WHITE))
+                assertFalse(attributes.getBoolean(1, true))
+                assertFalse(attributes.getBoolean(2, true))
+            } finally { attributes.recycle() }
+            val controller = WindowInsetsControllerCompat(activity.window, activity.window.decorView)
+            assertFalse(controller.isAppearanceLightStatusBars)
+            assertFalse(controller.isAppearanceLightNavigationBars)
+        }
+    }
+
+    private fun hideKeyboard() {
+        compose.runOnIdle {
+            val activity = compose.activity
+            activity.getSystemService(InputMethodManager::class.java)
+                .hideSoftInputFromWindow(activity.window.decorView.windowToken, 0)
+            activity.currentFocus?.clearFocus()
+        }
+        compose.waitUntil(TIMEOUT) {
+            compose.runOnIdle {
+                ViewCompat.getRootWindowInsets(compose.activity.window.decorView)
+                    ?.isVisible(WindowInsetsCompat.Type.ime()) != true
+            }
+        }
+    }
+
+    private fun capture(name: String) {
+        compose.waitForIdle()
+        instrumentation.waitForIdleSync()
+        val bitmap = requireNotNull(instrumentation.uiAutomation.takeScreenshot()) { "Android returned no display capture" }
+        try {
+            assertTrue("Display capture must have real device dimensions", bitmap.width >= 320 && bitmap.height >= 320)
+            // App content has a quiet outer gutter. Sample both edges away from status/nav
+            // bars, artwork and text to detect a real white surface under system light mode.
+            var total = 0
+            var dark = 0
+            for (x in listOf((bitmap.width * .01).toInt(), (bitmap.width * .99).toInt())) {
+                for (y in bitmap.height / 5 until bitmap.height * 4 / 5 step 8) {
+                    total++
+                    if (Color.luminance(bitmap.getPixel(x, y)) < .18f) dark++
+                }
+            }
+            val file = File(screenshotDirectory(), "$name.png")
+            file.outputStream().use { assertTrue(bitmap.compress(Bitmap.CompressFormat.PNG, 100, it)) }
+            File(screenshotDirectory(), "$name.json").writeText(
+                deviceEvidence().put("file", file.name).put("width", bitmap.width).put("height", bitmap.height)
+                    .put("sha256", sha256(file)).put("capture", "UiAutomation.takeScreenshot")
+                    .put("dark_edge_samples", dark).put("total_edge_samples", total).toString(2),
+            )
+            assertTrue("Actual app surface must remain dark ($dark/$total edge samples)", dark >= total * .9)
+        } finally { bitmap.recycle() }
+    }
+
+    private fun screenshotDirectory(): File = File(requireNotNull(context.getExternalFilesDir(null)), "screenshots")
+        .also { check(it.isDirectory || it.mkdirs()) { "Unable to create screenshot output directory" } }
+
+    private fun deviceEvidence() = JSONObject().put("api", Build.VERSION.SDK_INT)
+        .put("model", Build.MODEL).put("fingerprint", Build.FINGERPRINT)
+        .put("application_id", context.packageName).put("version", BuildConfig.VERSION_NAME)
+        .put("ui_mode", compose.activity.resources.configuration.uiMode)
+        .put("process_pss_kib", Debug.getPss())
+        .put("managed_heap_used_bytes", Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory())
+        .put("native_heap_allocated_bytes", Debug.getNativeHeapAllocatedSize())
+        .put("memory_measurement_note", "Point-in-time instrumented emulator process; not a release performance profile")
+
+    private fun sha256(file: File): String = MessageDigest.getInstance("SHA-256").digest(file.readBytes())
+        .joinToString("") { "%02x".format(it) }
+
+    private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
+    private fun awaitTag(tag: String) = compose.waitUntil(TIMEOUT) { hasTag(tag) }
+    private fun text(id: Int): String = context.getString(id)
+    private fun favoriteLabel(scene: YoruScene, saved: Boolean): String =
+        context.getString(if (saved) R.string.unsave_artwork else R.string.save_artwork, scene.title)
+    private fun targetDescription(target: WallpaperTarget): String = text(when (target) {
+        WallpaperTarget.HOME -> R.string.target_home_description
+        WallpaperTarget.LOCK -> R.string.target_lock_description
+        WallpaperTarget.BOTH -> R.string.target_both_description
+    })
+
+    private fun isEmulator(): Boolean = Build.FINGERPRINT.startsWith("generic") ||
+        Build.FINGERPRINT.contains("emulator", ignoreCase = true) || Build.MODEL.contains("Emulator", ignoreCase = true) ||
+        Build.PRODUCT.startsWith("sdk")
+
+    private companion object {
+        const val TIMEOUT = 20_000L
+        const val APPLY_TIMEOUT = 45_000L
+        val NIGHT = 0xFF0D1018.toInt()
+    }
+}

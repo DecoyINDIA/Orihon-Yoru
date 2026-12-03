@@ -1,0 +1,198 @@
+name: Android development verification
+
+"on":
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'core/**'
+      - 'gradle/**'
+      - 'gradlew'
+      - 'gradlew.bat'
+      - '*.gradle.kts'
+      - 'gradle.properties'
+      - 'tools/production/**'
+      - '.github/workflows/android.yml'
+  pull_request:
+    paths:
+      - 'app/**'
+      - 'core/**'
+      - 'gradle/**'
+      - 'gradlew'
+      - 'gradlew.bat'
+      - '*.gradle.kts'
+      - 'gradle.properties'
+      - 'tools/production/**'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+# Immutable action commits verified against upstream releases on 2026-12-03.
+# These releases use Node 24; GitHub removed the Node 20 runtime in September 2026.
+# Artwork-only commits run content.yml; the full collection is required by release tasks.
+jobs:
+  build:
+    name: Tests, lint and debug artifacts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          cmdline-tools-version: '15859902'
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: false
+      - name: Install pinned Android SDK
+        run: sdkmanager 'platforms;android-37.1' 'build-tools;36.0.0'
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          validate-wrappers: true
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+          dependency-graph: disabled
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/production/requirements.txt
+      - name: Install pinned artwork tooling
+        run: python -m pip install --requirement tools/production/requirements.txt
+      - name: Verify available production assets
+        run: python tools/production/validate_production.py --report build/reports/production/validation.json
+      - name: Test, lint and build development APK, AAB and test APK
+        run: >-
+          ./gradlew :core:test :app:testDebugUnitTest :app:lintDebug
+          :app:assembleDebug :app:bundleDebug :app:assembleDebugAndroidTest
+          --stacktrace --no-daemon --max-workers=2
+      - name: Upload verification reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verification-${{ github.sha }}
+          path: |
+            core/build/reports/
+            core/build/test-results/
+            app/build/reports/
+            app/build/test-results/
+            build/reports/production/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload debug artifacts, not production releases
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: orihon-yoru-debug-${{ github.sha }}
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/androidTest/debug/*.apk
+            app/build/outputs/bundle/debug/*.aab
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  device:
+    name: API 36 emulator smoke and screenshots
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          cmdline-tools-version: '15859902'
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: false
+      - name: Install pinned Android SDK
+        run: sdkmanager 'platforms;android-37.1' 'build-tools;36.0.0'
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          validate-wrappers: true
+          cache-read-only: true
+          dependency-graph: disabled
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/production/requirements.txt
+      - name: Install pinned artwork tooling
+        run: python -m pip install --requirement tools/production/requirements.txt
+      - name: Enable KVM on the disposable hosted runner
+        run: |
+          test -e /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm
+          test -w /dev/kvm
+      - name: Prepare device test driver and failure evidence collection
+        run: |
+          cat > "$RUNNER_TEMP/yoru-device-tests.sh" <<'SCRIPT'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          yoru_evidence="$PWD/build/device-evidence"
+          mkdir -p "$yoru_evidence"
+          collect_evidence() {
+            yoru_test_status=$?
+            set +e
+            adb pull /sdcard/Android/data/com.orihon.yoru.debug/files/screenshots "$yoru_evidence/screenshots"
+            adb logcat -d -v threadtime > "$yoru_evidence/logcat.txt"
+            adb shell dumpsys meminfo com.orihon.yoru.debug > "$yoru_evidence/memory-after-tests.txt"
+            adb shell dumpsys package com.orihon.yoru.debug > "$yoru_evidence/package.txt"
+            if [ "$yoru_test_status" -eq 0 ] && [ ! -f "$yoru_evidence/screenshots/05-settings-system-light.png" ]; then
+              printf '%s\n' 'Tests ended without the required captured screenshot artifact.' >&2
+              yoru_test_status=1
+            fi
+            exit "$yoru_test_status"
+          }
+          trap collect_evidence EXIT
+          adb shell cmd uimode night no
+          adb shell settings put system accelerometer_rotation 0
+          adb shell settings put system user_rotation 0
+          ./gradlew :app:connectedDebugAndroidTest \
+            -Pandroid.testInstrumentationRunnerArguments.yoruIsolatedDevice=true \
+            -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true \
+            --stacktrace --no-daemon --max-workers=2
+          SCRIPT
+      - name: Run actual Android tests in a light-system emulator
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: 36
+          target: default
+          arch: x86_64
+          # Native 9:16 display produces real screenshots in Play's phone format.
+          profile: pixel_2
+          cores: 2
+          ram-size: 2048M
+          heap-size: 256M
+          emulator-boot-timeout: 600
+          disable-linux-hw-accel: false
+          disable-animations: true
+          disable-spellchecker: true
+          enable-hw-keyboard: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
+          script: bash "$RUNNER_TEMP/yoru-device-tests.sh"
+      - name: Upload actual device results and captured screenshots
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: device-api36-${{ github.sha }}
+          path: |
+            app/build/reports/androidTests/
+            app/build/outputs/androidTest-results/
+            build/device-evidence/
+          if-no-files-found: warn
+          retention-days: 14

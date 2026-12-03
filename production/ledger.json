@@ -94,7 +94,7 @@
       "id": "T006",
       "title": "Dark-only application, wallpaper application and resilient scheduling",
       "status": "verified_debug_implementation",
-      "commit": "self",
+      "commit": "6fc0c4fe8c94f24ca7f16b1b448bb1a7bf9ae32d",
       "evidence": [
         "docs/evidence/android-tests.json",
         "docs/evidence/ui-static-review.json"
@@ -106,7 +106,8 @@
         "Device execution, screenshots, performance and accessibility execution pending",
         "Recorded local APK/AAB contain scene001 only; later art integration requires another build",
         "Production collection and signing gates remain open"
-      ]
+      ],
+      "remote_verification": "Fetched matching main and verified application repository/UI/evidence blobs"
     },
     {
       "id": "T007",
@@ -149,6 +150,18 @@
         "Trademark clearance not performed"
       ],
       "remote_verification": "All 14 exported assets retrieved from remote Git objects and SHA-256/byte lengths matched"
+    },
+    {
+      "id": "T012",
+      "title": "Hosted content checks and isolated Android smoke/screenshot CI",
+      "status": "statically_verified",
+      "commit": "self",
+      "evidence": [
+        ".github/workflows/android.yml",
+        ".github/workflows/content.yml",
+        "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt"
+      ],
+      "device_execution": "pending first hosted run"
     }
   ],
   "blockers": [
