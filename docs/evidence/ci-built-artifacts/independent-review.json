@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T12:04:28.609339+00:00",
+  "reviewer": "independent engineering_audit agent",
+  "decision": "No remaining blocking finding in the reviewed artifact handoff, runner protocol and workflow changes; proceed to actual hosted-device validation.",
+  "scope": "Independent code review and protocol/artifact fixture execution. No Android device run, app compilation, or production-art approval is claimed.",
+  "source_sha256": {
+    "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/run_device_tests.sh": "1000a3431fc508ff2a894b01d3b8f6b9f6dd32eb0c3ca39505de40cb1422187e",
+    "tools/ci/device-test-plan.json": "696af27c5201c657e58f505f8f9fd1fcebc12168a55b74a5c1c28f903ba87d24",
+    "tools/ci/test_device_harness.py": "fd8b60dd16b54739d0861991221159bc3aba40dc2810bcb4f59228fa7c1d7103",
+    ".github/workflows/android.yml": "69dd5a05e1f79a33a1812226dd8a5d6489f61ea01b9bf9661f92fdab71b17ad1",
+    ".github/workflows/content.yml": "4089d64c8394646c11e8a9a7414870add3ba39ba5700f45bc05c2ef7518aba1d"
+  },
+  "source_snapshot_unchanged_during_tests": true,
+  "findings": [
+    {
+      "id": "CI-PIPELINE-EXIT",
+      "finding": "The unittest output pipeline originally ran under GitHub implicit bash -e, so successful tee could mask a failing Python suite.",
+      "reproduction": {
+        "bash_e_false_pipe_tee_exit": 0,
+        "explicit_bash_pipefail_exit": 1
+      },
+      "resolution": "Explicit shell: bash now declares GitHub fail-on-pipeline behavior for the Android harness and existing content test steps.",
+      "status": "resolved and independently verified",
+      "primary_source": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idstepsshell"
+    },
+    {
+      "id": "CI-PROTOCOL-PHASE",
+      "finding": "The original parser accepted final completion before tests, final results before test events, and trailing crash text after a successful final code.",
+      "resolution": "Result phase and terminal finality now reject later statuses, later results and nonblank trailing output. Four committed regressions cover the ordering boundaries.",
+      "status": "resolved and independently verified",
+      "independent_rechecks": {
+        "early_final_code": "rejected",
+        "early_result_summary": "rejected",
+        "trailing_crash_text": "rejected"
+      }
+    }
+  ],
+  "verification": {
+    "fixture_tests": {
+      "count": 30,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "log": "research/ci-harness-independent-review/fixture-tests.txt",
+      "log_sha256": "9e0bb51b25ae388f4e8421d7ad32816b28466c2dcdf21c804c2fc727122c2cce",
+      "qualification": "Protocol and file-identity fixtures, not Android product test results."
+    },
+    "shell_syntax_exit_code": 0,
+    "artifact_binding": "Exact fixed APK/AAB paths, nonempty files, no symlink/escape, complete commit SHA, byte counts/SHA256 and complete committed test plan are compared before installation. The download step targets the current workflow run by default.",
+    "runner_protocol": "Inspected actual AndroidJUnitRunner1.7.0 InstrumentationResultPrinter.java from the exact source JAR. Reporter identity, start/pass/failure/ignore/assumption codes, per-test counts/identities and JUnit TextListener summary agree with the parser.",
+    "runner_source_jar_sha256": "22d99db01579e249e415802fb7926dfbb04bf8b89d5ea62cba1459ccb0ff0628",
+    "pinned_download_action": {
+      "url": "https://raw.githubusercontent.com/actions/download-artifact/9000827ccba6bdab643e8b6fd33ac0654aef8333/action.yml",
+      "http_status": 200,
+      "sha256": "e98559b7a31ba31be4709f20d22102dc2737fa630f69a339eb89981151e505fe",
+      "observed": "Node24; default current repository/workflow run; digest-mismatch error is supported and is the default."
+    }
+  },
+  "limitations": [
+    "No new device execution occurred in this review.",
+    "Hosted API36 run remains necessary to demonstrate actual installation, runner completion, screenshots and ordinary WorkManager behavior.",
+    "The artifact manifest binds workflow outputs; it is not a production release signature or Android package-attestation mechanism."
+  ]
+}

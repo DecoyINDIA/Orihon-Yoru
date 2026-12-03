@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/ci",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "harness-tests.txt"
+    },
+    {
+      "command": [
+        "/workspace/scratch/96fada439f82/toolchain/actionlint/actionlint",
+        "-shellcheck=",
+        ".github/workflows/android.yml",
+        ".github/workflows/content.yml"
+      ],
+      "exit_code": 0,
+      "output": "actionlint.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "tools/ci/run_device_tests.sh"
+      ],
+      "exit_code": 0,
+      "output": "device-shell-syntax.txt"
+    }
+  ],
+  "inline_shell_steps": [
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Install pinned Android SDK",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Install pinned artwork tooling",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Verify available production assets",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Verify device protocol and artifact guards",
+      "exit_code": 0,
+      "explicit_bash": true
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Test, lint and build development APK, AAB and test APK",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "build",
+      "name": "Bind debug artifacts and device test plan to this commit",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/android.yml",
+      "job": "device",
+      "name": "Enable KVM on the disposable hosted runner",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/content.yml",
+      "job": "content",
+      "name": "Install pinned artwork tooling",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/content.yml",
+      "job": "content",
+      "name": "Verify catalogue and every approved asset",
+      "exit_code": 0
+    },
+    {
+      "workflow": ".github/workflows/content.yml",
+      "job": "content",
+      "name": "Test production gates and rejection cases",
+      "exit_code": 0,
+      "explicit_bash": true
+    }
+  ],
+  "inline_shell_step_count": 10,
+  "producer_failure_propagation": {
+    "command_template": "bash --noprofile --norc -e -o pipefail",
+    "failed_producer_exit_code": 7,
+    "pipeline_exit_code": 7,
+    "tee_exit_expected": 0
+  },
+  "shellcheck": "not run; actionlint optional ShellCheck integration disabled explicitly"
+}

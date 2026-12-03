@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "task": "Execute exact built APKs and fail closed on device-test outcomes",
+  "implementation_status": "implemented; independently reviewed and locally verified; remote execution pending after publication",
+  "prior_failure_evidence": "docs/evidence/ci-5b7b5c7.json",
+  "observed_problem": "The 5b7b5c7 build produced verified APKs, but the second Gradle invocation on the device runner failed on three Maven Central HTTP 429 responses before instrumentation ran.",
+  "changes": [
+    "The build job writes a manifest binding the exact APK, test APK, debug AAB and expected test identities to the complete Git commit SHA.",
+    "The device job downloads the named artifact from the same workflow run, requires artifact-service digest agreement, and independently checks each file size and SHA-256 plus commit and test-plan equality.",
+    "The emulator installs the existing APKs and invokes AndroidJUnitRunner directly. No Gradle, Maven plugin resolution, artwork processing or APK rebuilding occurs in the device job.",
+    "The raw instrumentation stream, actual terminal test events, protocol errors and genuine screenshots are retained. Completion requires precisely the four named tests with no failures, ignored cases or assumptions, a matching JUnit summary and one final successful instrumentation code.",
+    "Explicit bash on both unittest-to-tee workflow steps propagates a failed producer through tee.",
+    "The driver snapshots and persists both adb and tee exit statuses immediately after capture. It rejects a tee write failure before parsing, including when the raw file happens to contain a complete passing transcript."
+  ],
+  "verification": {
+    "protocol_and_artifact_fixture_tests": 30,
+    "fixture_failures": 0,
+    "fixture_errors": 0,
+    "fixture_skips": 0,
+    "fixtures_are_android_results": false,
+    "actionlint": {
+      "version": "1.7.12",
+      "exit_code": 0,
+      "workflows": [
+        "android.yml",
+        "content.yml"
+      ],
+      "shellcheck": "not run; optional integration explicitly disabled"
+    },
+    "bash_syntax": {
+      "device_driver_exit_code": 0,
+      "inline_workflow_steps": 10,
+      "all_exit_codes": 0
+    },
+    "failed_producer_pipeline": {
+      "python_exit_code": 7,
+      "bash_pipeline_exit_code": 7,
+      "result": "failure propagated"
+    },
+    "actual_existing_artifact_hash_exercise": "Passed on temporary copies of the real downloaded 5b7b5c7 APK, test APK and AAB. The historical remote artifact did not contain the newly introduced manifest; no old artifact was rewritten.",
+    "remote_device_execution": "pending after publication",
+    "application_source_changes": false,
+    "instrumentation_test_source_changes": false,
+    "actual_driver_fault_injection": {
+      "device_execution": false,
+      "scope": "Isolated temporary command doubles and dummy artifact bytes; real GNU tee and the exact production shell driver.",
+      "control_exit": 0,
+      "capture_failure_exit": 1,
+      "capture_failure_process_statuses": {
+        "adb_exit_code": 0,
+        "tee_exit_code": 1
+      },
+      "parser_success_emitted_on_capture_failure": false
+    }
+  },
+  "independent_review": {
+    "reviewer": "engineering_audit",
+    "status": "completed; both concrete findings resolved; no remaining blocking finding in this scoped review",
+    "resolved_findings": [
+      {
+        "finding": "An unspecified GitHub Linux shell could hide unittest failure behind tee.",
+        "resolution": "Added shell: bash only to the two unittest-to-tee steps; tested failed producer propagation with the documented explicit-bash template."
+      },
+      {
+        "finding": "A malformed transcript could place the final code or result before tests, or contain a crash line after the terminal code, and still pass.",
+        "resolution": "Added result-phase and terminal-finality guards, with four regression fixtures; all 30 fixtures pass."
+      },
+      {
+        "finding": "The original driver captured only adb status and could ignore a failed tee write even with a complete raw transcript.",
+        "resolution": "Persist both pipeline statuses and fail on tee error before parsing. Independent actual-driver control and /dev/full fault injection confirmed exit 0 for statuses 0/0 and exit 1 for statuses 0/1; no success report was emitted on capture failure."
+      }
+    ],
+    "verified": [
+      "Independently ran all 30 fixtures successfully.",
+      "Independently injected early final-code, early result-summary and post-final crash text; all were rejected.",
+      "Checked both pipeline shell declarations and bash syntax.",
+      "Independently fetched the exact pinned download action and runner 1.7.0 source JAR; protocol and action capabilities match."
+    ],
+    "record": "ci-built-artifacts/independent-review.json",
+    "additional_driver_record": "ci-built-artifacts/driver-pipeline-review.json"
+  },
+  "primary_sources": [
+    {
+      "url": "https://api.github.com/repos/actions/download-artifact/git/ref/tags/v8.0.2",
+      "verified_commit": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+      "evidence": "download-artifact-tag.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/actions/download-artifact/9000827ccba6bdab643e8b6fd33ac0654aef8333/action.yml",
+      "observed": "Node 24 action; named same-run download and digest-mismatch:error are supported.",
+      "sha256": "e98559b7a31ba31be4709f20d22102dc2737fa630f69a339eb89981151e505fe"
+    },
+    {
+      "url": "https://developer.android.com/training/testing/instrumented-tests/androidx-test-libraries/runner",
+      "use": "Official direct adb shell am instrument execution of AndroidJUnitRunner."
+    },
+    {
+      "url": "https://dl.google.com/dl/android/maven2/androidx/test/runner/1.7.0/runner-1.7.0-sources.jar",
+      "sha256": "22d99db01579e249e415802fb7926dfbb04bf8b89d5ea62cba1459ccb0ff0628",
+      "inspected": "InstrumentationResultPrinter.java: status identities, counts, start/pass/error/failure/ignored/assumption codes, multiline stack and final JUnit output."
+    },
+    {
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idstepsshell",
+      "use": "Explicit shell:bash adds pipefail; the unspecified Linux shell does not."
+    }
+  ],
+  "source_sha256": {
+    ".github/workflows/android.yml": "69dd5a05e1f79a33a1812226dd8a5d6489f61ea01b9bf9661f92fdab71b17ad1",
+    ".github/workflows/content.yml": "4089d64c8394646c11e8a9a7414870add3ba39ba5700f45bc05c2ef7518aba1d",
+    "tools/ci/device-test-plan.json": "696af27c5201c657e58f505f8f9fd1fcebc12168a55b74a5c1c28f903ba87d24",
+    "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924",
+    "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+    "tools/ci/run_device_tests.sh": "35894213574c73f08a1a574315f9a6a8be6f5333da9d9ad11ae91cc00c896431",
+    "tools/ci/test_device_harness.py": "fd8b60dd16b54739d0861991221159bc3aba40dc2810bcb4f59228fa7c1d7103"
+  },
+  "evidence_sha256": {
+    "actionlint.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual-artifact-local-verification.json": "3aa0884bc74b861893425e48c6998ace4affe6f0c58d329aa92d3a00a40eab9f",
+    "device-shell-syntax.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "download-artifact-tag.json": "996032c6490e4f0b40bd7462f974c1ea355f50129811f917b5b38be65f172237",
+    "driver-pipeline/control-process-status.json": "28e3bb5c5f4e29da82025cf8c0704e5acb74da22a6e3e6d0d95655abe0a4c359",
+    "driver-pipeline/control-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "driver-pipeline/tee_stdout_write_failure-process-status.json": "2f2d601352da7a0db55126f568790c8f2c7071ec024d677af09fd5e81504e1a5",
+    "driver-pipeline/tee_stdout_write_failure-stderr.txt": "302d50f70ac559b6f5c65f6e5aca3d87ecccb3be25595aec6a044afd76537b71",
+    "driver-pipeline-review.json": "b989ba74d04915f72103b532455fed38d441cd13986227dda7cf83980c45fff0",
+    "harness-tests.txt": "d039d756b246fe65280198649312847bbe2c61b3329c3367cdcf6328c77d6106",
+    "independent-review.json": "44decbca1063af704d7b46d33da1c9730c89373dd2b3f31ddf20f087a9a33073",
+    "independent-tests.txt": "9e0bb51b25ae388f4e8421d7ad32816b28466c2dcdf21c804c2fc727122c2cce",
+    "static-validation.json": "31a031ccdc53395e85a42951b083b71ae68e18f9f0561b40300a37af92fd8e58"
+  },
+  "limitations": [
+    "The 30 Python fixtures validate CI parsing and artifact guards; they are not Android device-test results.",
+    "No new screenshot, ordinary-worker completion, accessibility result or device performance measurement is claimed before the new CI run executes.",
+    "The existing suite covers four specific smoke cases; physical-device, LOCK/BOTH and enlarged-type/short-window verification remain separate work."
+  ]
+}

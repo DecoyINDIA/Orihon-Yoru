@@ -1,0 +1,14 @@
+2026-12-03T11:49:29.7412058Z Emulator booted.
+2026-12-03T11:49:30.2761912Z INFO         | Boot completed in 35150 ms
+2026-12-03T11:49:42.3582169Z Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom]
+2026-12-03T11:49:42.3583877Z Failed to get resource: GET. [HTTP 429: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom)]
+2026-12-03T11:49:42.6378813Z Failed to get resource: GET. [HTTP 429: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom)]
+2026-12-03T11:49:44.6381486Z Failed to get resource: GET. [HTTP 429: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom)]
+2026-12-03T11:49:44.6393634Z Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.4.21', apply: false]
+2026-12-03T11:49:44.7423599Z FAILURE: Build failed with an exception.
+2026-12-03T11:49:44.7489919Z Plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.4.21', apply: false] was not found in any of the following sources:
+2026-12-03T11:49:44.7492949Z - Plugin Repositories (could not resolve plugin artifact 'org.jetbrains.kotlin.jvm:org.jetbrains.kotlin.jvm.gradle.plugin:2.4.21')
+2026-12-03T11:49:44.7499762Z org.gradle.api.plugins.UnknownPluginException: Plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.4.21', apply: false] was not found in any of the following sources:
+2026-12-03T11:49:44.7502697Z - Plugin Repositories (could not resolve plugin artifact 'org.jetbrains.kotlin.jvm:org.jetbrains.kotlin.jvm.gradle.plugin:2.4.21')
+2026-12-03T11:49:44.7868779Z BUILD FAILED in 13s
+2026-12-03T11:49:44.8867862Z adb: error: failed to stat remote object '/sdcard/Android/data/com.orihon.yoru.debug/files/screenshots': No such file or directory

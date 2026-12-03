@@ -319,7 +319,16 @@
         "docs/evidence/ci-resolution-diagnostic.json"
       ],
       "verification": "actionlint passes and11 shell syntax checks pass; versions unchanged; cached absence remains a hypothesis",
-      "remote_verification": "Fetched main; all7 exact diagnostic task blobs matched"
+      "remote_verification": "Fetched main; all7 exact diagnostic task blobs matched",
+      "execution": {
+        "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
+        "build": "passed",
+        "jvm_tests": 70,
+        "lint_errors": 0,
+        "lint_warnings": 23,
+        "device": "blocked before instrumentation by three Maven HTTP429 responses during redundant Gradle configuration",
+        "evidence": "docs/evidence/ci-5b7b5c7.json"
+      }
     },
     {
       "id": "T021",
@@ -357,6 +366,19 @@
       ],
       "remote_verification": "All26 task blobs and all3 decoded production assets matched exact reviewed bytes",
       "remote_receipt": "production/receipts/013-recalibrated.json"
+    },
+    {
+      "id": "T023",
+      "title": "Bind real device tests to exact built APKs and enforce complete failure reporting",
+      "status": "independently_verified_pending_hosted_execution",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/ci-built-artifacts.json",
+        "docs/evidence/ci-5b7b5c7.json"
+      ],
+      "protocol_fixture_tests_passed": 30,
+      "pipeline_fault_injection": "Actual driver rejected tee write failure even with a complete transcript",
+      "app_device_results": "No new device result claimed; next hosted run must execute the four expected tests"
     }
   ],
   "blockers": [

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
+  "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47098763578",
+  "run_id": 47098763578,
+  "build_job": {
+    "id": 144226819243,
+    "conclusion": "success",
+    "gradle_duration_seconds": 151,
+    "unit_test_totals": {
+      "tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": {
+      "source": "verification/app/build/reports/lint-results-debug.xml",
+      "severities": {
+        "Warning": 23
+      },
+      "issues": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 2,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 15,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      }
+    },
+    "artifacts": [
+      {
+        "file": "debug/apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1146036,
+        "sha256": "fdda3d6a26b10aaac27c7e8f93cbef612e124efb97885c52778dccb419e9df8b"
+      },
+      {
+        "file": "debug/apk/debug/app-debug.apk",
+        "bytes": 15084230,
+        "sha256": "1619713e798d489b9ad82fec984ecafe7840fa2e7154edbb24ee8399ef42f479",
+        "content_mode": "development_studies",
+        "approved_count": 0,
+        "provisional_count": 3,
+        "catalogue_scenes": 366,
+        "packaged_artwork": [
+          {
+            "id": 1,
+            "status": "provisional",
+            "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+          },
+          {
+            "id": 13,
+            "status": "provisional",
+            "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+          },
+          {
+            "id": 37,
+            "status": "provisional",
+            "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+          }
+        ]
+      },
+      {
+        "file": "debug/bundle/debug/app-debug.aab",
+        "bytes": 13310598,
+        "sha256": "42be225634178c354870d9c17165a80dca7e14c793a2f9af0bdb68c7ec5dd0c0",
+        "content_mode": "development_studies",
+        "approved_count": 0,
+        "provisional_count": 3,
+        "catalogue_scenes": 366,
+        "packaged_artwork": [
+          {
+            "id": 1,
+            "status": "provisional",
+            "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+          },
+          {
+            "id": 13,
+            "status": "provisional",
+            "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+          },
+          {
+            "id": 37,
+            "status": "provisional",
+            "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+          }
+        ]
+      }
+    ],
+    "apk_signature": "Verified Android Debug certificate, APK Signature Scheme v2",
+    "apk_16k_zip_alignment": "verified",
+    "bundletool_1_18_3_validation": "passed; does not establish production signing or Play acceptance"
+  },
+  "device_job": {
+    "id": 144228743508,
+    "conclusion": "failure",
+    "emulator": "API 36 x86_64 default image; boot succeeded",
+    "instrumentation_executed": false,
+    "device_tests_executed": 0,
+    "new_screenshots": 0,
+    "ordinary_worker_result": "not executed",
+    "failure": "Maven Central returned HTTP 429 during the device job's redundant Gradle plugin-resolution stage. No app test ran.",
+    "blocked_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom",
+    "observed_rejections": 3,
+    "gradle_duration_seconds_before_failure": 13,
+    "artifact_contents": [
+      "logcat.txt",
+      "memory-after-tests.txt",
+      "package.txt"
+    ]
+  },
+  "dependency_resolution_assessment": {
+    "observed_build": "After explicit refresh, Gradle downloaded the Kotlin marker POM from Maven Central, resolved the plugin and completed the build. It saved a new Gradle home cache.",
+    "normal_lookups": "The Google repository miss and missing marker JAR were followed by successful POM-only marker resolution. They were not the build failure.",
+    "observed_device": "Three HTTP 429 responses establish the immediate failure in this run; no compatible-version assumption or test failure is needed to explain it.",
+    "historical_limit": "A retained missing-module cache entry remains a plausible explanation for earlier terse failures, but those old logs do not establish the original HTTP response.",
+    "selected_correction": "The separately implemented CI task will install and run the exact APK/test APK already produced by the build job, removing device-side Gradle and Maven resolution. No unchanged retry was attempted."
+  },
+  "artwork_status": {
+    "approved_count": 0,
+    "provisional_count": 3,
+    "provisional_scene_ids": [
+      "001",
+      "013",
+      "037"
+    ],
+    "content_mode": "development_studies",
+    "catalogue_identities": 366,
+    "note": "Both actual debug APK and AAB contain these exact provisional studies; this is not artistic approval."
+  },
+  "downloads": [
+    {
+      "kind": "debug",
+      "id": 15715576549,
+      "sha256": "b7389b3e50e763324d9f6e7355a1e5769b168336714548d0b3c5732a970a7e9f",
+      "bytes": 29541354,
+      "directory": "/workspace/scratch/96fada439f82/research/ci/5b7b5c7/debug"
+    },
+    {
+      "kind": "verification",
+      "id": 15713703768,
+      "sha256": "38b69953672df5855cd668e6921095f30c25e57f7d876b3c84a50170e82159cb",
+      "bytes": 72592,
+      "directory": "/workspace/scratch/96fada439f82/research/ci/5b7b5c7/verification"
+    },
+    {
+      "kind": "device",
+      "id": 15714068547,
+      "sha256": "f9b114c0a426e795ba606e02ddc8320530d9377ad72563a759fe7b5a3e357e7b",
+      "bytes": 489190,
+      "directory": "/workspace/scratch/96fada439f82/research/ci/5b7b5c7/device"
+    }
+  ],
+  "full_log_sha256": {
+    "build.log": "6bbdce69439a6c4e9561e28585c1960c3917c68f321f77207a8b8d2e004f65b3",
+    "device.log": "c9006abc8f55774caa60be0f9d80d18af7349ff0489b4117ec648aada8e03a74"
+  },
+  "evidence_sha256": {
+    "TEST-com.orihon.yoru.core.ImagePlacementTest.xml": "002b05e1dd887cead686a7dd96da5bb6f06df9a7fa17c5b15b743970e0d0bc5f",
+    "TEST-com.orihon.yoru.core.RotationTest.xml": "a7edfd5797bd3140eec9ad5b227a2ef1cb1c6f5dc02c2654357ef63f2099ce00",
+    "TEST-com.orihon.yoru.core.ScheduleTest.xml": "473c280c88d58b48e040b8e5adc07da50b4c11e80a38428d3da82e05157a30d6",
+    "TEST-com.orihon.yoru.data.LeapOwnershipTest.xml": "33195c55f32b923f763ec6a6a786028218ac2f3b0141b02d9a72dcc4217a46be",
+    "TEST-com.orihon.yoru.data.RotationStoreTest.xml": "0dccd1173925fed9e09d06b73d17059e9f7f9e308d74152c942b4d0be442d183",
+    "TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml": "361c89eee5559e7861687c72c3d6f8c0b1242398a0201d624d90da110aefadf9",
+    "apk-alignment.txt": "2e5e0290205636a562a2eba7b72eede91c00a5b6d1c2ee40e8be53c44f645f36",
+    "apk-signature.txt": "620317255f0354757f49771d22a4c9a9578ed0963c0fa0648f1a4b78497bbbf7",
+    "artifact-downloads.json": "7f80f3529d3242f2cc6ffdb1ea1164e1a7e5c45ac14d1c5e5f12c6da3e7a6073",
+    "build-resolution.log": "0da436f0260b5001a6244f3792133def708a227ff5ca4fa95de1ec2e8c48bcbe",
+    "build-review.json": "1025f9b1b3ed4bbac5e1d5ceb70a57a24941facfe5a7e47fb74803ecbd40503e",
+    "bundletool-validation.txt": "6a9255e90dc5ea378363edb80c46b9d1480a71da5d7e5e47b6b964d1373f0927",
+    "device-resolution.log": "67f28aaa966ccf2022227a6eb8e5d8622cb4333be28dd1475ffc21d9d689c117",
+    "lint-debug.xml": "95ab73ed8cb86af08c0e9f1b88650f55656e98811fc511427f9afdd7a6dc4550",
+    "production-validation.json": "9e1fa4c517a81125c9e23fae926ad04ad53812cb50420565f5688cd3de57367b"
+  },
+  "release_ready": false,
+  "limitations": [
+    "The corrected UI, ordinary WorkManager job and favorite-persistence test have no new device result from this run.",
+    "No new performance, accessibility, wallpaper LOCK/BOTH or physical-device measurement is claimed.",
+    "All available artwork remains provisional and the release collection gate still requires 366 approved scenes.",
+    "The public Actions artifacts expire on 2026-12-17; essential reports and diagnostics are copied into this directory."
+  ]
+}

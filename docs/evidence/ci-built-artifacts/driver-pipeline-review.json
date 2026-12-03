@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-03T12:09:03.536242+00:00",
+  "scope": "Actual run_device_tests.sh execution with isolated fake adb, dummy artifact bytes and protocol fixtures. Real GNU tee writes to /dev/full in the fault case. No Android device was invoked; no product test result or screenshot is claimed.",
+  "driver_sha256": "35894213574c73f08a1a574315f9a6a8be6f5333da9d9ad11ae91cc00c896431",
+  "driver_unchanged_during_runs": true,
+  "results": {
+    "control": {
+      "driver_exit_code": 0,
+      "process_status": {
+        "adb_exit_code": 0,
+        "tee_exit_code": 0
+      },
+      "raw_transcript_complete": true,
+      "parser_report_created": true,
+      "fixture_parser_passed": true,
+      "stderr": ""
+    },
+    "tee_stdout_write_failure": {
+      "driver_exit_code": 1,
+      "process_status": {
+        "adb_exit_code": 0,
+        "tee_exit_code": 1
+      },
+      "raw_transcript_complete": true,
+      "parser_report_created": false,
+      "fixture_parser_passed": null,
+      "stderr": "tee: 'standard output': No space left on device\nUnable to preserve the complete instrumentation output: tee exited with status 1."
+    }
+  },
+  "conclusion": "A tee write failure now records its own nonzero status and causes driver failure before any passing protocol report can be emitted, even when the captured raw transcript is complete."
+}

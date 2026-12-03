@@ -1,0 +1,134 @@
+{
+  "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
+  "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47098763578",
+  "suites": [
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "suite": "com.orihon.yoru.data.LeapOwnershipTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "suite": "com.orihon.yoru.data.RotationStoreTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "suite": "com.orihon.yoru.core.ImagePlacementTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "suite": "com.orihon.yoru.core.RotationTest",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "verification/core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "suite": "com.orihon.yoru.core.ScheduleTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "unit_test_totals": {
+    "tests": 70,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "source": "verification/app/build/reports/lint-results-debug.xml",
+    "severities": {
+      "Warning": 23
+    },
+    "issues": {
+      "OldTargetApi": 1,
+      "GradleDependency": 2,
+      "NewerVersionAvailable": 2,
+      "ObsoleteSdkInt": 1,
+      "UnusedResources": 15,
+      "MonochromeLauncherIcon": 1,
+      "UseKtx": 1
+    }
+  },
+  "artifacts": [
+    {
+      "file": "debug/apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1146036,
+      "sha256": "fdda3d6a26b10aaac27c7e8f93cbef612e124efb97885c52778dccb419e9df8b"
+    },
+    {
+      "file": "debug/apk/debug/app-debug.apk",
+      "bytes": 15084230,
+      "sha256": "1619713e798d489b9ad82fec984ecafe7840fa2e7154edbb24ee8399ef42f479",
+      "content_mode": "development_studies",
+      "approved_count": 0,
+      "provisional_count": 3,
+      "catalogue_scenes": 366,
+      "packaged_artwork": [
+        {
+          "id": 1,
+          "status": "provisional",
+          "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "status": "provisional",
+          "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "status": "provisional",
+          "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+        }
+      ]
+    },
+    {
+      "file": "debug/bundle/debug/app-debug.aab",
+      "bytes": 13310598,
+      "sha256": "42be225634178c354870d9c17165a80dca7e14c793a2f9af0bdb68c7ec5dd0c0",
+      "content_mode": "development_studies",
+      "approved_count": 0,
+      "provisional_count": 3,
+      "catalogue_scenes": 366,
+      "packaged_artwork": [
+        {
+          "id": 1,
+          "status": "provisional",
+          "sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "status": "provisional",
+          "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "status": "provisional",
+          "sha256": "00a6ae3fff470c89a460ddef031c87c2203ba506a4f59c8aacc5727615b0b34a"
+        }
+      ]
+    }
+  ]
+}

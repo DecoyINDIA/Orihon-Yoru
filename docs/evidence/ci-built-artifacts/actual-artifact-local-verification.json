@@ -1,0 +1,46 @@
+{
+  "scope": "Local create/verify exercise on temporary copies of actual downloaded 5b7b5c7 artifacts; the old remote artifact did not contain this new manifest.",
+  "manifest": {
+    "schema_version": 1,
+    "commit": "5b7b5c7f239e270ee27fde48ba1cec974ae6c496",
+    "test_plan": {
+      "schema_version": 1,
+      "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+      "expected_tests": [
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+        },
+        {
+          "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+          "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+        }
+      ]
+    },
+    "files": [
+      {
+        "path": "apk/debug/app-debug.apk",
+        "bytes": 15084230,
+        "sha256": "1619713e798d489b9ad82fec984ecafe7840fa2e7154edbb24ee8399ef42f479"
+      },
+      {
+        "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1146036,
+        "sha256": "fdda3d6a26b10aaac27c7e8f93cbef612e124efb97885c52778dccb419e9df8b"
+      },
+      {
+        "path": "bundle/debug/app-debug.aab",
+        "bytes": 13310598,
+        "sha256": "42be225634178c354870d9c17165a80dca7e14c793a2f9af0bdb68c7ec5dd0c0"
+      }
+    ]
+  }
+}
