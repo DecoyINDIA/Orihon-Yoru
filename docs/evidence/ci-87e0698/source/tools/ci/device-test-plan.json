@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+  "expected_tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+    }
+  ]
+}

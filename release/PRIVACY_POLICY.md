@@ -40,4 +40,4 @@ A static wallpaper already copied into Android's wallpaper system may remain aft
 
 This policy will be updated if Yoru's data practices change. The updated date identifies the version of the policy.
 
-For questions about Yoru or this policy, use the publisher contact details on its Google Play listing, or the [Orihon Yoru support tracker](https://github.com/DecoyINDIA/Orihon-Yoru/issues). Use the public tracker only for information you are comfortable making public.
+For questions about Yoru or this policy, use the [Orihon Yoru support tracker](https://github.com/DecoyINDIA/Orihon-Yoru/issues). Use the public tracker only for information you are comfortable making public.

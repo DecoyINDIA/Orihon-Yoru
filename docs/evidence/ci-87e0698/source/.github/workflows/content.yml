@@ -1,0 +1,59 @@
+name: Catalogue and artwork verification
+
+"on":
+  push:
+    branches: [main]
+    paths:
+      - 'artwork/**'
+      - 'catalogue/**'
+      - 'tools/production/**'
+      - 'docs/MASTER_ARTWORK_CATALOGUE.txt'
+      - 'docs/ORIGAMI_FIRST_ART_DIRECTION.md'
+      - '.github/workflows/content.yml'
+  pull_request:
+    paths:
+      - 'artwork/**'
+      - 'catalogue/**'
+      - 'tools/production/**'
+      - 'docs/MASTER_ARTWORK_CATALOGUE.txt'
+      - 'docs/ORIGAMI_FIRST_ART_DIRECTION.md'
+      - '.github/workflows/content.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Preserve each artwork commit's individual verification run.
+concurrency:
+  group: content-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  content:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/production/requirements.txt
+      - name: Install pinned artwork tooling
+        run: python -m pip install --requirement tools/production/requirements.txt
+      - name: Verify catalogue and every approved asset
+        # Development validation permits unfinished scenes. Release validation does not.
+        run: python tools/production/validate_production.py --report build/reports/production/validation.json
+      - name: Test production gates and rejection cases
+        shell: bash
+        run: python -m unittest discover -s tools/production -p 'test_*.py' -v 2>&1 | tee build/reports/production/unittest.txt
+      - name: Upload content verification evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: content-${{ github.sha }}
+          path: build/reports/production/
+          if-no-files-found: warn
+          retention-days: 14

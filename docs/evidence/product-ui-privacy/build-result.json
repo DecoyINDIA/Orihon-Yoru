@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+    "-I",
+    "/workspace/scratch/96fada439f82/research/offline-policy-verification/verify-policy-inputs.init.gradle",
+    "--no-configuration-cache",
+    "verifyPolicyPackagingInputs",
+    ":app:lintDebug",
+    ":app:assembleDebug",
+    ":app:bundleDebug",
+    ":app:assembleDebugAndroidTest",
+    "--console=plain"
+  ],
+  "base_commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "finished_head": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "started_utc": "2026-12-03T16:04:02.483702+00:00",
+  "finished_utc": "2026-12-03T16:05:35.091551+00:00",
+  "elapsed_seconds": 92.608,
+  "exit_code": 0,
+  "source_count": 192,
+  "source_inputs_unchanged": true,
+  "changed_inputs": [],
+  "init_script_sha256": "11df76c3b7409c936d35b6cbda010def4a3af8d7ab9efb13a694bbb7db82cb99",
+  "qualification": "Local combined UI/privacy checkpoint including the previously committed runtime source. No Android device execution or new JVM unit-test execution is claimed.",
+  "gradle_policy_input_evidence": {
+    "policy": "release/PRIVACY_POLICY.md",
+    "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "bytes": 4373,
+    "tasks": [
+      {
+        "task": ":app:prepareDebugArt",
+        "policy_declared_as_input": true
+      },
+      {
+        "task": ":app:prepareReleaseArt",
+        "policy_declared_as_input": true
+      }
+    ]
+  }
+}

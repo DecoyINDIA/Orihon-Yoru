@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "test_plan": {
+    "schema_version": 1,
+    "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+    "expected_tests": [
+      {
+        "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+        "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 15227703,
+      "sha256": "7e2c0d6420905736b837461a5556fe24a1ef6d6e6a01071a67331780c95d2898"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1177728,
+      "sha256": "005a6dc898f5cab28964035404b36dbcf123535958c9460d78e63521bd00f031"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 13457200,
+      "sha256": "4794a93f5f7c0b28ee9130219cef0c00fb0dde06e8d5b2455b3635a48434a085"
+    }
+  ]
+}

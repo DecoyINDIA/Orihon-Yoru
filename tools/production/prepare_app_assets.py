@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package approved art, with an explicit debug-only opt-in for verified studies."""
+"""Package verified artwork and the canonical offline privacy policy."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -23,6 +23,10 @@ def prepare_assets(output: Path, root: Path = ROOT, *, include_provisional: bool
             '--include-provisional is allowed only for the debug study directory')
     require(not release or output == release_output, '--release requires the release assets directory')
     release = release or output == release_output
+    policy_file = root / 'release/PRIVACY_POLICY.md'
+    policy_bytes = policy_file.read_bytes()
+    require(bool(policy_bytes.decode('utf-8').strip()), 'Privacy policy must contain readable UTF-8 text')
+    policy_sha256 = hashlib.sha256(policy_bytes).hexdigest()
     report = validate(root, release=release)
     if report['errors']:
         raise ValueError('\n'.join(report['errors']))
@@ -40,6 +44,9 @@ def prepare_assets(output: Path, root: Path = ROOT, *, include_provisional: bool
     try:
         (staging / 'wallpapers').mkdir()
         (staging / 'thumbnails').mkdir()
+        # Keep one authored policy. Android reads these exact bytes offline;
+        # presentation formatting is applied by the native text view.
+        (staging / 'privacy-policy.md').write_bytes(policy_bytes)
         entries = []
         for scene in source['scenes']:
             sid = scene['id']
@@ -78,6 +85,8 @@ def prepare_assets(output: Path, root: Path = ROOT, *, include_provisional: bool
                 require(sha256(root / 'artwork' / sid / filename) == report['verified_records'][sid][key],
                         f'{sid} {filename} changed while packaging')
         require(sha256(catalogue_file) == report['catalogue_sha256'], 'Catalogue changed while packaging')
+        require(sha256(policy_file) == policy_sha256, 'Privacy policy changed while packaging')
+        require(sha256(staging / 'privacy-policy.md') == policy_sha256, 'Packaged privacy policy bytes differ')
         # Replace only after the complete candidate directory was copied and verified.
         # A default approved-only run also removes previously opted-in study files.
         if output.exists():
@@ -86,7 +95,8 @@ def prepare_assets(output: Path, root: Path = ROOT, *, include_provisional: bool
     finally:
         shutil.rmtree(staging, ignore_errors=True)
     return {'content_mode': mode, 'packaged_count': len(included), 'approved_count': len(approved),
-            'provisional_count': len(provisional), 'catalogue_scenes': len(entries), 'output': str(output)}
+            'provisional_count': len(provisional), 'catalogue_scenes': len(entries), 'output': str(output),
+            'privacy_policy_sha256': policy_sha256, 'privacy_policy_bytes': len(policy_bytes)}
 
 
 def main() -> None:

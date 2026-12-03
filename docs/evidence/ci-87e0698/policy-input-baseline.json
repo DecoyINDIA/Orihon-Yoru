@@ -1,0 +1,11 @@
+{
+  "canonical_policy_input_declared_in_gradle": false,
+  "canonical_policy_path_in_android_workflow": false,
+  "canonical_policy_path_in_content_workflow": false,
+  "policy_copied_by_packager": false,
+  "artifact_policy_assets": {
+    "apk": [],
+    "aab": []
+  },
+  "interpretation": "This runtime commit predates the full offline-policy integration. It contains the existing in-app privacy summary; the canonical policy is neither a declared packaging/workflow input nor an installed asset in this APK/AAB."
+}

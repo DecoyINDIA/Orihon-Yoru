@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "expected_count": 7,
+  "started_count": 7,
+  "completed_count": 7,
+  "passed_count": 7,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "adb_exit_code": 0,
+  "final_codes": [
+    -1
+  ],
+  "passed": true,
+  "errors": [],
+  "protocol_errors": [],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "19e77d1ed4de341a67f65a44110ec155a85b2a9509c8d75ece6d62e1c049ff99"
+}

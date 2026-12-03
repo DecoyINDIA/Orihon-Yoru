@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "status": "verified_local_integration_pending_exact_published_device_run",
+  "scope": "Full offline privacy policy using one canonical source. Current complete verification is recorded with the related wallpaper-feedback checkpoint.",
+  "current_evidence": "docs/evidence/product-ui-privacy.json",
+  "historical_pre_integration_evidence": "docs/evidence/offline-privacy-policy/pre-integration-checkpoint.json",
+  "canonical_policy": {
+    "source": "release/PRIVACY_POLICY.md",
+    "asset": "privacy-policy.md",
+    "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "bytes": 4373
+  },
+  "resolved_integration_findings": [
+    "Both prepareDebugArt and prepareReleaseArt declare the canonical policy input; actual configured task inputs were inspected.",
+    "Both Android and content workflows include the exact policy path in push and pull_request filters; actionlint passed."
+  ],
+  "verified_artifacts": "Exact4373 canonical bytes match both actual local debug APK and AAB. Detailed artifact/source hashes are in product-ui-privacy/artifacts.json.",
+  "device_status": "New native policy load/large-type scrolling/support-semantics assertions are compiled in the unchanged seven-case plan; no new policy-view device pass is claimed.",
+  "external_status": "Public policy URL availability/suitability and actual Play Console entry/publication remain to be verified. The existing public support tracker is retained; no contact email or legal identity has been invented."
+}

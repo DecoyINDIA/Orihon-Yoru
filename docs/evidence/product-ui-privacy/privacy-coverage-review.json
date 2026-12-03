@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "reviewer": "release_review",
+  "recorded_on": "2026-12-03",
+  "scope": "Independent read of the research-only full-policy device coverage and Gradle input patches.",
+  "test_candidate_sha256": "5c0e2e21faff41bb6fd0b61c3f24154ced59376e0279f7cd93b81ec1ebd1ca1a",
+  "test_patch_sha256": "0ca21dbef02e8c52bda6428d4c8f6b61b9ce429cce0f711cc72954f86f041171",
+  "gradle_patch_sha256": "4097eb845e473f4a5425e48b9f6fa96af2b951317c083f4222a0f40f2e3d6d25",
+  "findings": [
+    "The candidate extends existing portrait and large-type cases without adding a test identity. All five expected section headings match the canonical policy and the native renderer's heading parsing.",
+    "A positive policy-content tag gates checks of installed bytes, full-document heading presence and the canonical existing support URL. Hashes are recorded from the actual APK asset, not a test fixture.",
+    "Large-type checks scroll actual retention/contact headings and the final support control through the existing bounded scroll helper; they do not demand that a long paragraph fit in the viewport at once.",
+    "The final support control is asserted visible, enabled, clickable and Role.Button, while the external tracker is deliberately not opened.",
+    "Both debug and release asset-preparation tasks add the exact canonical policy file as an input. This addresses the observed missing-input risk without changing variant asset isolation."
+  ],
+  "unresolved_blocking_findings": [],
+  "verification_limits": [
+    "Source review only; actual loading, scrolling, screenshot, error-state and device accessibility behavior remain unverified until compilation and a published device run.",
+    "The exact policy hash still needs comparison with the canonical source in the future build/device evidence chain.",
+    "This does not establish TalkBack navigation, external support availability, public policy hosting or final Play compliance."
+  ],
+  "project_test_source_unchanged_sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+  "project_gradle_source_unchanged_sha256": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440"
+}

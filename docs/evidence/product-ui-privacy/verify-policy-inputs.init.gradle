@@ -1,0 +1,26 @@
+import groovy.json.JsonOutput
+import java.security.MessageDigest
+
+// Research-only, read-only inspection of configured Gradle asset-task inputs.
+// Run with --no-configuration-cache after integrating the reviewed input patch.
+gradle.projectsEvaluated {
+    def root = gradle.rootProject
+    root.tasks.register("verifyPolicyPackagingInputs") {
+        doLast {
+            def policy = root.file("release/PRIVACY_POLICY.md").canonicalFile
+            def app = root.project(":app")
+            def inspected = ["prepareDebugArt", "prepareReleaseArt"].collect { name ->
+                def task = app.tasks.getByName(name)
+                def files = task.inputs.files.files.collect { it.canonicalFile }
+                if (!files.contains(policy)) {
+                    throw new GradleException("${task.path} omits the canonical privacy policy input")
+                }
+                [task: task.path, policy_declared_as_input: true]
+            }
+            def hash = MessageDigest.getInstance("SHA-256").digest(policy.bytes).encodeHex().toString()
+            println("YORU_POLICY_INPUT_EVIDENCE=" + JsonOutput.toJson([
+                policy: "release/PRIVACY_POLICY.md", sha256: hash, bytes: policy.length(), tasks: inspected
+            ]))
+        }
+    }
+}

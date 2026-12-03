@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "engineering_audit",
+  "scope": "Research-only revised exact-feedback device candidate",
+  "candidate": {
+    "path": "research/wallpaper-feedback-test/YoruDeviceSmokeTest.kt",
+    "sha256": "09ec9e033e99e484ee724a3694eee03c61cb8570fff6455e6605425c28b1fd09",
+    "bytes": 50835
+  },
+  "patch": {
+    "path": "research/wallpaper-feedback-test/matching-feedback.patch",
+    "sha256": "dd8ea017d1b655aa94714fc0bfe3d6cbc26d5d6744b5c33e083b5fda6272aca8",
+    "bytes": 3329
+  },
+  "findings": [
+    "Exact HOME/LOCK/BOTH status is positively required before its corresponding capture; empty roots or a missing older message cannot pass.",
+    "Controlled recreation moved from HOME to positively observed LOCK feedback. HOME remains on its real asynchronous system-overlay path; LOCK restoration is separately required before capture 08.",
+    "OS IDs, persisted history and ownership, transaction journal checks and all existing six methods are retained.",
+    "The combined policy/feedback candidate merges with zero patch fuzz and retains the unchanged seven-case plan; all 32 host fixtures pass in the research mirror."
+  ],
+  "unresolved_blocking_source_findings": [],
+  "limits": [
+    "No compilation or device result is claimed by this source review.",
+    "A transient message can expire during slow UI/test work; exact runtime timing remains an actual device check.",
+    "Eventual exact feedback is not a latency measurement and does not by itself prove interruption of an older queue item."
+  ],
+  "combined_candidate": {
+    "path": "research/product-ui-privacy-candidate/app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+    "sha256": "e9bc5ead266862ada3bfa991847d77b11ddbfdf8ba26dbee0278a422bb6219fc",
+    "bytes": 55436
+  },
+  "host_fixture_log": {
+    "path": "research/product-ui-privacy-candidate/host-fixtures.txt",
+    "sha256": "85254582918452117432093f8096767f7054bd528b57698681c86f34ff929567",
+    "bytes": 4947
+  }
+}

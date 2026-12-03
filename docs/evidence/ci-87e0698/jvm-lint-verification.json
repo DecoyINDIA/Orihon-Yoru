@@ -1,0 +1,81 @@
+{
+  "suites": [
+    {
+      "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    },
+    {
+      "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "stderr_nonempty": false
+    }
+  ],
+  "totals": {
+    "tests": 78,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "stderr_nonempty_suites": 0,
+  "lint": {
+    "path": "app/build/reports/lint-results-debug.xml",
+    "counts": {
+      "Warning": 23
+    }
+  }
+}

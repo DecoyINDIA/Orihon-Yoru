@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "release_review",
+  "summary_sha256": "3bf516f3ed3c7addafb33c78c9933f1e366d6c9d56aef7cfa89798bb9e585c89",
+  "task_manifest_sha256": "8b4afe330feec88c2708c3cc7501f82107766219242c469347cb04ddafe18a34",
+  "manifest_files_rehashed": 40,
+  "manifest_mismatches": [],
+  "actual_local_artifact_checks": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "ab43d9f19d6efedf90149af1bc8da41299bcf6fba90e81c0233699a25c49af90",
+      "bytes": 15396994,
+      "zip_integrity": true,
+      "policy_checked": true
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "98ca08f7f8dacf6f551fe585724aec3b05031d6ff345179caddbdb2761384222",
+      "bytes": 13468882,
+      "zip_integrity": true,
+      "policy_checked": true
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "bb89aa095b3db26fc30c27722cc29d382fd91baeb6d771e2eb43cabdb34d64e7",
+      "bytes": 1205773,
+      "zip_integrity": true,
+      "policy_checked": false
+    }
+  ],
+  "observations": [
+    "The seven existing method identities remain unchanged. The compiled added assertions are explicitly pending a published device execution.",
+    "The 46 production/similarity and 32 host fixture results, lint 0 errors/22 warnings and canonical 4373-byte policy match the actual raw reports/artifacts.",
+    "Both APK and AAB contain exact canonical policy bytes and all four recorded wallpaper/thumbnail pairs. Their old001 provisional content is explicitly distinguished from a later artwork replacement.",
+    "The record makes no new JVM-test run claim and does not attribute the protected87 runtime result to the pending UI/privacy source.",
+    "Workflow path-filter and semantic-feedback review hashes bind the reviewed local sources."
+  ],
+  "unresolved_blocking_findings": [],
+  "limits": [
+    "This is a bounded independent scope/artifact/evidence review, not an additional Gradle invocation, device run, public policy hosting check or Play approval."
+  ]
+}

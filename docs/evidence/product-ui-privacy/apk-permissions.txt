@@ -1,0 +1,6 @@
+package: com.orihon.yoru.debug
+uses-permission: name='android.permission.SET_WALLPAPER'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.WAKE_LOCK'
+permission: com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

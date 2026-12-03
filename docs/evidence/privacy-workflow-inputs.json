@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "purpose": "A change to the canonical bundled privacy policy triggers both Android and content verification on push and pull request.",
+  "change_scope": {
+    "files": [
+      ".github/workflows/android.yml",
+      ".github/workflows/content.yml"
+    ],
+    "exact_added_path": "release/PRIVACY_POLICY.md",
+    "added_filter_lines": 4,
+    "commands_actions_permissions_versions_changed": false
+  },
+  "workflow_sha256": {
+    ".github/workflows/android.yml": "ed4f4bdcacda433ddedce35aeff0230251fc07ba41f03d3b25fc15278abe6606",
+    ".github/workflows/content.yml": "7e7755c08e372bd566ca6e94939124611ebe3b38023b92a614c31121abddebb4"
+  },
+  "validation": {
+    "command": [
+      "/workspace/scratch/96fada439f82/toolchain/actionlint/actionlint",
+      ".github/workflows/android.yml",
+      ".github/workflows/content.yml"
+    ],
+    "exit_code": 0,
+    "output": "No diagnostics",
+    "output_file": "privacy-workflow-inputs/actionlint.txt",
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "patch_sha256": "ebfd555c11e72cb65f884b63139c02acdee647e8b81b235aa563f05a4d8ea4b7",
+  "verification_scope": "Static validation of the actual locally applied workflow files. A future policy-only GitHub event has not been executed by this record. The exact protected runtime run remains bound to 87e0698a2b3b4badb598486afcfbdfc42d9f008c and does not contain these changes."
+}

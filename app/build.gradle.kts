@@ -62,6 +62,7 @@ val prepareDebugArt = tasks.register<Exec>("prepareDebugArt") {
     commandLine("python3", "tools/production/prepare_app_assets.py", "--include-provisional", "--output",
         layout.buildDirectory.dir("generated/yoruAssets/debug").get().asFile)
     inputs.file(rootProject.file("catalogue/catalogue.json"))
+    inputs.file(rootProject.file("release/PRIVACY_POLICY.md"))
     inputs.dir(rootProject.file("artwork"))
     inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
     outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/debug"))
@@ -76,6 +77,7 @@ val prepareReleaseArt = tasks.register<Exec>("prepareReleaseArt") {
     commandLine("python3", "tools/production/prepare_app_assets.py", "--release", "--output",
         layout.buildDirectory.dir("generated/yoruAssets/release").get().asFile)
     inputs.file(rootProject.file("catalogue/catalogue.json"))
+    inputs.file(rootProject.file("release/PRIVACY_POLICY.md"))
     inputs.dir(rootProject.file("artwork"))
     inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
     outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/release"))

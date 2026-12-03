@@ -70,7 +70,7 @@ private enum class Destination(@StringRes val label: Int, val glyph: Glyph) {
     Collection(R.string.collection, Glyph.Collection),
     Settings(R.string.settings, Glyph.Settings),
 }
-private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices }
+private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices, PrivacyPolicy }
 private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down }
 
 @Composable
@@ -88,6 +88,25 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
     var information by rememberSaveable { mutableStateOf<Information?>(null) }
     var overlayError by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
+    var wallpaperFeedback by rememberSaveable { mutableStateOf<WallpaperTarget?>(null) }
+    var wallpaperFeedbackSequence by rememberSaveable { mutableLongStateOf(0L) }
+    val feedbackTarget = wallpaperFeedback
+    val feedbackSequence = wallpaperFeedbackSequence
+    LaunchedEffect(feedbackSequence, feedbackTarget) {
+        if (feedbackTarget != null) {
+            // A newer event cancels the older displayed/queued wallpaper status.
+            // Only normal completion of this same event clears its saved feedback.
+            val message = when (feedbackTarget) {
+                WallpaperTarget.HOME -> R.string.wallpaper_set_home
+                WallpaperTarget.LOCK -> R.string.wallpaper_set_lock
+                WallpaperTarget.BOTH -> R.string.wallpaper_set_both
+            }
+            snackbar.showSnackbar(resources.getString(message))
+            if (wallpaperFeedbackSequence == feedbackSequence && wallpaperFeedback == feedbackTarget) {
+                wallpaperFeedback = null
+            }
+        }
+    }
 
     fun showFailure(@StringRes message: Int) {
         val text = resources.getString(message)
@@ -247,13 +266,9 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                 }, success = {
                     applyId = null
                     detailId = null
-                    scope.launch {
-                        snackbar.showSnackbar(resources.getString(when (target) {
-                            WallpaperTarget.HOME -> R.string.wallpaper_set_home
-                            WallpaperTarget.LOCK -> R.string.wallpaper_set_lock
-                            WallpaperTarget.BOTH -> R.string.wallpaper_set_both
-                        }))
-                    }
+                    wallpaperFeedback = target
+                    // Repeated applies to the same destination are distinct events.
+                    wallpaperFeedbackSequence++
                 }, failure = { applyError = true })
             },
         )
@@ -662,6 +677,7 @@ private fun InformationDialog(
         Information.Fraunces -> R.string.fraunces_license
         Information.Instrument -> R.string.instrument_license
         Information.SoftwareNotices -> R.string.software_notices
+        Information.PrivacyPolicy -> R.string.privacy_policy_title
     }
     val resources = LocalResources.current
     val noticeResource = when (page) {
@@ -680,18 +696,29 @@ private fun InformationDialog(
             }
         } else null
     }
+    val scrollState = key(page) { rememberScrollState() }
     AlertDialog(
         onDismissRequest = onClose,
         title = { Text(stringResource(title), style = MaterialTheme.typography.headlineSmall) },
         text = {
-            Column(Modifier.heightIn(max = 480.dp).verticalScroll(rememberScrollState())) {
+            Column(Modifier.heightIn(max = 480.dp).verticalScroll(scrollState)) {
                 when (page) {
                     Information.About -> {
                         Text(stringResource(R.string.about_body))
                         Spacer(Modifier.height(18.dp))
                         Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodySmall)
                     }
-                    Information.Privacy -> Text(stringResource(R.string.privacy_body))
+                    Information.Privacy -> {
+                        Text(stringResource(R.string.privacy_body))
+                        Spacer(Modifier.height(12.dp))
+                        TextButton(onClick = { onInformation(Information.PrivacyPolicy) },
+                            modifier = Modifier.heightIn(min = 48.dp).testTag("privacy_policy_open")) {
+                            Text(stringResource(R.string.privacy_policy_open))
+                        }
+                    }
+                    Information.PrivacyPolicy -> PrivacyPolicyContent(
+                        onSupport = { onOpenLink(R.string.support_url) },
+                    )
                     Information.Licenses -> {
                         Text(stringResource(R.string.licenses_body))
                         Spacer(Modifier.height(12.dp))

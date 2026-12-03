@@ -1,0 +1,12 @@
+{
+  "scope": "Literal/regular-expression scan of the retrieved finite logcat stream; absence is not a proof that all failure modes are absent.",
+  "matches": {
+    "FATAL EXCEPTION": 0,
+    "ANR in com.orihon.yoru": 0,
+    "Application Not Responding": 0
+  },
+  "logcat_uncompressed_bytes": 4482642,
+  "logcat_uncompressed_sha256": "8058bea736ab3006e1390e1e756c9b1bf48c0e6aa5f82104f884a435d4d0ebec",
+  "post_test_memory_output": "No process found for: com.orihon.yoru.debug\n",
+  "post_test_memory_limit": "The process was already absent; no post-test PSS measurement is inferred from this command."
+}

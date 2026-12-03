@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T15:05:18.641379+00:00",
+  "status": "incomplete_pending_incremental_build_and_CI_inputs",
+  "scope": "Full offline privacy access through Settings, canonical policy packaging and exact local debug artifact checks. This record is a pre-integration checkpoint, not permission to publish the incomplete task or a production release verdict.",
+  "implementation": {
+    "entry": "Settings > Privacy > Read the full privacy policy",
+    "canonical_source": "release/PRIVACY_POLICY.md",
+    "generated_asset": "privacy-policy.md",
+    "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "policy_bytes": 4373,
+    "single_full_policy_source": true,
+    "ui": "Native dark AlertDialog, bounded vertical scroll, selectable heading/paragraph text and visible support URL; heading semantics, load/error live region and persistent Close action.",
+    "contact": "Existing public support tracker and fixed external-link handler retained. Removed a reference to contact details on an unverified Play listing; no new email, legal entity or policy URL invented.",
+    "network": "Reading is an Assets IO operation. No WebView, network permission, backend or dependency added.",
+    "packager": "Both asset variants write the exact canonical UTF-8 bytes and verify the original and staged hashes before output replacement. Missing, empty, invalid UTF-8 or mid-copy revision fails without replacing prior output."
+  },
+  "verification": {
+    "production_tests": {
+      "command": "python3 -m unittest discover -s tools/production -p 'test_*.py' -v",
+      "tests": 46,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration_seconds": 5.269,
+      "evidence": "docs/evidence/offline-privacy-policy/production-tests.txt",
+      "new_cases": [
+        "Canonical policy bytes retained even when no artworks are available",
+        "Missing, empty or invalid UTF-8 policy preserves previous output",
+        "Concurrent policy revision cannot publish a mixed snapshot"
+      ],
+      "existing_release_fixture_extended": "The complete synthetic366-artwork fixture also checks exact release policy bytes. This is packaging validation, not real artwork approval."
+    },
+    "android_build": {
+      "command": ":app:lintDebug :app:assembleDebug :app:bundleDebug :app:assembleDebugAndroidTest --console=plain",
+      "exit_code": 0,
+      "elapsed_seconds": 82.779,
+      "started_at_utc": "2026-12-03T15:01:28.524981+00:00",
+      "finished_at_utc": "2026-12-03T15:02:51.304253+00:00",
+      "source_input_count": 149,
+      "source_hashes_unchanged": true,
+      "evidence": "docs/evidence/offline-privacy-policy/build-result.json",
+      "scope": "Combined local working tree also contained frozen cache/live changes and the test-only13dd timeout correction. This is not an artifact from one published checkpoint, and no device execution is inferred."
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "warnings_by_id": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 1,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 15,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      },
+      "report": "app/build/reports/lint-results-debug.xml",
+      "sha256": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249"
+    },
+    "artifact_policy_bytes": "Exact4373-byte canonical policy match in both actual debug APK and debug AAB; sources, artifact hashes and bundled scene hashes recorded in artifacts.json.",
+    "permissions": "aapt2 confirms the actual debug APK still omits INTERNET, ACCESS_NETWORK_STATE and FOREGROUND_SERVICE.",
+    "independent_UI_review": {
+      "reviewer": "/root/catalogue_art",
+      "record": "docs/evidence/offline-privacy-policy/ui-source-review.json",
+      "result": "No required source change found in the bounded native text/scroll/link/error review. No device/accessibility verdict."
+    },
+    "independent_packager_review": {
+      "reviewer": "/root/release_review",
+      "result": "Snapshot/copy checks and failure-preservation fixtures found sound. Two build/CI input omissions identified and remain pending below."
+    },
+    "android_unit_tests": "Not rerun by this UI/packaging-only targeted build. No new calendar or runtime-test pass claim.",
+    "device_execution": "Not executed for the new policy view. Large-font/landscape, text-selection handles, TalkBack and nested-error focus remain unverified."
+  },
+  "pending_required_integration": [
+    {
+      "id": "PRIVACY-BUILD-001",
+      "file": "app/build.gradle.kts",
+      "change": "Add inputs.file(rootProject.file(\"release/PRIVACY_POLICY.md\")) once inside prepareDebugArt and once inside prepareReleaseArt.",
+      "reason": "Without these declarations, a subsequent policy-only edit may leave asset preparation UP-TO-DATE and package stale policy bytes.",
+      "status": "Waiting for the protected runtime-lifecycle checkpoint to preserve its build-file snapshot, as directed by root. Do not publish this privacy task without the declarations.",
+      "verification_after_change": "Inspect actual configured task inputs and rerun the affected asset/build path with exact policy byte comparison."
+    },
+    {
+      "id": "PRIVACY-CI-001",
+      "files": [
+        ".github/workflows/android.yml",
+        ".github/workflows/content.yml"
+      ],
+      "change": "Add exact release/PRIVACY_POLICY.md path to push and pull_request filters in both workflows.",
+      "reason": "Policy-only changes must trigger application packaging and production-tool verification.",
+      "status": "Deferred matching integration; release reviewer/root owns workflow edits."
+    }
+  ],
+  "external_release_requirements": [
+    "Final publisher contact email/details remain unverified; the existing public tracker remains the current inquiry mechanism.",
+    "An active public, non-geofenced, non-editable non-PDF policy webpage and its Play Console URL still need publication/verification.",
+    "Final signed release artifact, merged release manifest and full collection remain subject to their separate gates."
+  ],
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "cfb89ac1737225e87fcee7981093113d322d65bad5fb0625761081257f03c195",
+      "bytes": 15151188,
+      "variant": "debug",
+      "production_signed": false,
+      "policy_entry": "assets/privacy-policy.md",
+      "policy_bytes": 4373,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "canonical_policy_exact_match": true,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "bundled_artwork": [
+        {
+          "id": 1,
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "dfe62f94f7481bab253359c048da91f9941e13b7dcf701069bb0382b5f874b15",
+      "bytes": 13177395,
+      "variant": "debug",
+      "production_signed": false,
+      "policy_entry": "base/assets/privacy-policy.md",
+      "policy_bytes": 4373,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "canonical_policy_exact_match": true,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "bundled_artwork": [
+        {
+          "id": 1,
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f"
+        },
+        {
+          "id": 13,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+        },
+        {
+          "id": 37,
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "ebf60ed1ea3065ed2d1b89af87bddd208590754d422dd29744209be4e7cdeada",
+      "bytes": 1201721,
+      "variant": "androidTest/debug",
+      "executed": false,
+      "scope": "Contains both the corrected six-test class and the separately pending cache-measurement class from the combined local working tree. Not a CI device-input artifact for the six-test commit."
+    }
+  ],
+  "source_sha256": {
+    "tools/production/prepare_app_assets.py": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905",
+    "tools/production/test_production.py": "fb51e409c24ae02890f8eaf5a80b8f94f04ccb1644d91374333c890c1cf5cdc3",
+    "release/PRIVACY_POLICY.md": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "release/PLAY_DECLARATIONS.md": "c9e04132b83093edcdd4c5ba380b638a68c00187167adb87826022db4a547771",
+    "docs/BUILDING.md": "75649119bbeb1b1d79e1d341215adaa7d2e168b36e51eaa19056ab880c8da21e",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "47e3af039ca0519ce3562b141c25b83cf76f30ddad8492797e67ac4ebb8a7ade",
+    "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt": "28e23f17dc46df164844ebc3dc48b42ee5251e4bd578228ee9f483a166162582",
+    "app/src/main/res/values/strings.xml": "ccff43f459d883da635dbe6522d34c99f78f2a75a98db56f262a3af88e1025de"
+  },
+  "frozen_app_build_sha256": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+  "evidence_sha256": {
+    "docs/evidence/offline-privacy-policy/apk-permissions.txt": "d758e7d9bd5052ddb8134dab71c32ee365ca7cef08c57199078d376e596747aa",
+    "docs/evidence/offline-privacy-policy/artifacts.json": "16a0f59da6b58a3f8258ee028611495d7ebe3a84ff3550edb1d6f93ce631f326",
+    "docs/evidence/offline-privacy-policy/build-inputs.json": "01e1a7a9fabaa3f26a64a9e2163e76b8a50ff5050b0af3d93b0ac4a175076d69",
+    "docs/evidence/offline-privacy-policy/build-result.json": "4114af3a08be8c3aaff435b003fecb86ef61b4b49cdef51a5881fddf79643152",
+    "docs/evidence/offline-privacy-policy/build.txt": "9768ce6a1b917206b2460ab8d6329c6c1f8c2d5fbd6cdfb912b35d76c0f98fba",
+    "docs/evidence/offline-privacy-policy/lint-debug.xml": "87004dea55fc3026523d6aaf60e8a3c0b30b2deaa1121ef738ea732ff2a52249",
+    "docs/evidence/offline-privacy-policy/packaging.json": "c1da9de496027b286189d13a8b06d20721983847fb4faf0b15b9592ae45061d4",
+    "docs/evidence/offline-privacy-policy/production-tests.txt": "99ae2fdb04fac2b4c331b33f484fd6a2160402bc6d8e059b185e6463f9252593",
+    "docs/evidence/offline-privacy-policy/ui-source-review.json": "41c025e11bf2c114c6cc90f6608e9e84aff8167b35107f3660e997b35f5e36d2"
+  }
+}

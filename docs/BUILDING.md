@@ -62,9 +62,19 @@ The Python packager excludes provisional studies unless that flag is supplied.
 Release assets use a separate `app/build/generated/yoruAssets/release`
 directory, which always requires all 366 artworks to be approved. A release
 build cannot inherit the debug asset directory. Do not edit either generated
-directory. Only processed WebPs, thumbnails and catalogue metadata are shipped;
+directory. Processed WebPs, thumbnails and catalogue metadata are shipped;
 masters remain outside the application. Missing artwork has no runtime image
 path and is not replaced with a placeholder.
+
+Both variant asset tasks also package the exact UTF-8 bytes of
+`release/PRIVACY_POLICY.md` as `assets/privacy-policy.md`. That document is the
+single authored policy source; edit it rather than a generated asset. Packaging
+rejects a missing, empty or invalid UTF-8 policy and a policy changed during
+asset preparation. Both Gradle asset tasks declare the canonical file as an input,
+and both Android/content workflows watch policy-only changes.
+Settings → Privacy → Read the full privacy policy displays
+the packaged text offline using native, selectable, scrollable text. This does
+not publish a public policy webpage or submit a Play Console declaration.
 
 | Output | Location |
 | --- | --- |
@@ -153,6 +163,13 @@ UI changes and revised instrumentation. It preserves 28 rerun application tests,
 hashes. Those binaries predate the explicit provisional-content gate and later
 UI clipping assertions; they are historical engineering evidence, not artistic
 or release approval.
+
+[product-ui-privacy.json](evidence/product-ui-privacy.json) records the later
+local policy/feedback integration: exact canonical policy bytes in APK/AAB,
+configured Gradle inputs, 46 production/similarity fixtures, 32 host fixtures,
+zero lint errors and the compiled seven-case instrumentation scope. Its four
+bundled images include the then-provisional scene 001; new policy/feedback
+device checks are not inferred from that local build.
 
 Rebuild from an exact commit with the pinned toolchain and preserve its new
 reports and hashes. Byte-for-byte reproducibility across different machines has

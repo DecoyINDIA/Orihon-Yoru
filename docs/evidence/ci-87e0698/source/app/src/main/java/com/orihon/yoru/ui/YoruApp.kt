@@ -1,0 +1,793 @@
+package com.orihon.yoru.ui
+
+import android.content.Intent
+import androidx.activity.compose.BackHandler
+import androidx.annotation.StringRes
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.core.net.toUri
+import com.orihon.yoru.BuildConfig
+import com.orihon.yoru.R
+import com.orihon.yoru.data.AppState
+import com.orihon.yoru.data.WallpaperTarget
+import com.orihon.yoru.data.YoruRepository
+import com.orihon.yoru.data.YoruScene
+import com.orihon.yoru.platform.WallpaperActions
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+private enum class Destination(@StringRes val label: Int, val glyph: Glyph) {
+    Tonight(R.string.tonight, Glyph.Fold),
+    Collection(R.string.collection, Glyph.Collection),
+    Settings(R.string.settings, Glyph.Settings),
+}
+private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices }
+private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down }
+
+@Composable
+fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate = LocalDate.now()) {
+    val state by repository.state.collectAsStateWithLifecycle()
+    val context = LocalContext.current
+    val resources = LocalResources.current
+    val scope = rememberCoroutineScope()
+    val snackbar = remember { SnackbarHostState() }
+    var destination by rememberSaveable { mutableStateOf(Destination.Tonight) }
+    var detailId by rememberSaveable { mutableStateOf<Int?>(null) }
+    var applyId by rememberSaveable { mutableStateOf<Int?>(null) }
+    var applyDaily by rememberSaveable { mutableStateOf(false) }
+    var applyError by remember { mutableStateOf(false) }
+    var information by rememberSaveable { mutableStateOf<Information?>(null) }
+    var overlayError by remember { mutableStateOf<String?>(null) }
+    var busy by remember { mutableStateOf(false) }
+
+    fun showFailure(@StringRes message: Int) {
+        val text = resources.getString(message)
+        if (detailId != null || information != null) overlayError = text
+        else scope.launch { snackbar.showSnackbar(text) }
+    }
+
+    fun operation(action: suspend () -> Result<Unit>, success: (() -> Unit)? = null, failure: (() -> Unit)? = null) {
+        if (busy) return
+        scope.launch {
+            busy = true
+            try {
+                val result = action()
+                if (result.isSuccess) success?.invoke()
+                else if (failure != null) failure()
+                else showFailure(R.string.operation_failed)
+            } finally {
+                busy = false
+            }
+        }
+    }
+
+    fun openLink(@StringRes resource: Int) {
+        val opened = runCatching {
+            context.startActivity(Intent(Intent.ACTION_VIEW, resources.getString(resource).toUri()))
+        }.isSuccess
+        if (!opened) showFailure(R.string.external_link_unavailable)
+    }
+
+    LaunchedEffect(today, state.scenes) {
+        if (!isLeapDay(today)) {
+            if (state.scenes.any { it.id == detailId && it.leapDayOnly }) detailId = null
+            if (state.scenes.any { it.id == applyId && it.leapDayOnly }) applyId = null
+        }
+    }
+
+    val visibleScenes = state.scenes.filter { it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    val current = state.currentScene?.takeIf { it.available && (!it.leapDayOnly || isLeapDay(today)) }
+        ?: visibleScenes.firstOrNull()
+
+    Surface(Modifier.fillMaxSize(), color = Night) {
+        if (state.loading) {
+            Box(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.Center) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                    Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.headlineLarge)
+                    LinearProgressIndicator(Modifier.width(120.dp), color = Lamplight, trackColor = PaperShadow)
+                    Text(stringResource(R.string.loading_collection), style = MaterialTheme.typography.bodySmall, color = QuietText)
+                }
+            }
+        } else if (!state.welcomed && !state.stateCorrupt) {
+            Box(Modifier.fillMaxSize()) {
+                Welcome(current, busy) { rotate ->
+                    operation(action = {
+                        val welcomed = repository.markWelcomed()
+                        if (welcomed.isSuccess && rotate) repository.setRotationEnabled(true) else welcomed
+                    })
+                }
+                SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter).safeDrawingPadding())
+            }
+        } else {
+            Scaffold(
+                containerColor = Night,
+                contentColor = PaperEdge,
+                snackbarHost = { SnackbarHost(snackbar) },
+                bottomBar = {
+                    NavigationBar(containerColor = Night, tonalElevation = 0.dp) {
+                        Destination.entries.forEach { item ->
+                            NavigationBarItem(
+                                modifier = Modifier.testTag("nav_${item.name.lowercase()}"),
+                                selected = destination == item,
+                                onClick = { destination = item },
+                                icon = { LineIcon(item.glyph) },
+                                label = { Text(stringResource(item.label)) },
+                                colors = NavigationBarItemDefaults.colors(
+                                    selectedIconColor = Lamplight, selectedTextColor = PaperEdge,
+                                    unselectedIconColor = QuietText, unselectedTextColor = QuietText,
+                                    indicatorColor = PaperShadow,
+                                ),
+                            )
+                        }
+                    }
+                },
+            ) { padding ->
+                Column(Modifier.fillMaxSize().padding(padding)) {
+                    if (state.stateCorrupt) {
+                        RecoveryNotice { information = Information.Support }
+                    } else if (state.lastError != null) {
+                        Text(state.lastError.orEmpty(),
+                            Modifier.fillMaxWidth().background(PaperShadow).padding(horizontal = 24.dp, vertical = 12.dp),
+                            color = Lamplight, style = MaterialTheme.typography.bodySmall)
+                    }
+                    Crossfade(
+                        targetState = destination,
+                        animationSpec = tween(if (motionEnabled) 150 else 0),
+                        label = "destination",
+                        modifier = Modifier.weight(1f),
+                    ) { screen ->
+                        when (screen) {
+                            Destination.Tonight -> Tonight(
+                                scene = current, state = state, busy = busy, today = today,
+                                onPreview = { detailId = it },
+                                onFavorite = { operation({ repository.toggleFavorite(it) }) },
+                                onApply = {
+                                    applyError = false
+                                    applyId = it
+                                    applyDaily = !state.stateCorrupt && state.currentScene?.id == it && !state.currentIsManual
+                                },
+                                onSettings = { destination = Destination.Settings },
+                            )
+                            Destination.Collection -> Collection(
+                                scenes = visibleScenes, favorites = state.favorites,
+                                onPreview = { detailId = it },
+                                onFavorite = { operation({ repository.toggleFavorite(it) }) },
+                                canFavorite = !busy && !state.stateCorrupt,
+                            )
+                            Destination.Settings -> Settings(
+                                state = state, busy = busy,
+                                onRotation = { operation({ repository.setRotationEnabled(it) }) },
+                                onTarget = { operation({ repository.setTarget(it) }) },
+                                onLivePicker = {
+                                    val opened = runCatching { context.startActivity(WallpaperActions.livePickerIntent(context)) }.isSuccess
+                                    if (!opened) showFailure(R.string.picker_unavailable)
+                                },
+                                onInformation = { information = it },
+                                onPublisher = { openLink(R.string.publisher_url) },
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    val detail = state.scenes.firstOrNull { it.id == detailId && it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    if (detail != null) {
+        SceneDetail(
+            scene = detail, favorite = detail.id in state.favorites,
+            canFavorite = !busy && !state.stateCorrupt,
+            canApply = !busy && (!detail.leapDayOnly || isLeapDay(today)),
+            onClose = { detailId = null },
+            onFavorite = { operation({ repository.toggleFavorite(detail.id) }) },
+            onApply = { applyError = false; applyId = detail.id; applyDaily = false },
+        )
+    }
+    val toApply = state.scenes.firstOrNull { it.id == applyId && it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    if (toApply != null) {
+        ApplyDialog(
+            daily = applyDaily, initialTarget = state.target, busy = busy, failed = applyError,
+            onDismiss = { if (!busy) applyId = null },
+            onApply = { target ->
+                applyError = false
+                operation(action = {
+                    if (applyDaily) {
+                        val targetResult = if (target != state.target) repository.setTarget(target) else Result.success(Unit)
+                        if (targetResult.isSuccess) repository.applyToday() else targetResult
+                    } else repository.applyScene(toApply.id, target)
+                }, success = {
+                    applyId = null
+                    detailId = null
+                    scope.launch {
+                        snackbar.showSnackbar(resources.getString(when (target) {
+                            WallpaperTarget.HOME -> R.string.wallpaper_set_home
+                            WallpaperTarget.LOCK -> R.string.wallpaper_set_lock
+                            WallpaperTarget.BOTH -> R.string.wallpaper_set_both
+                        }))
+                    }
+                }, failure = { applyError = true })
+            },
+        )
+    }
+    information?.let { page ->
+        InformationDialog(page, onClose = { information = null }, onInformation = { information = it }, onOpenLink = ::openLink)
+    }
+    overlayError?.let { message ->
+        AlertDialog(
+            onDismissRequest = { overlayError = null },
+            title = { Text(stringResource(R.string.action_error_title), style = MaterialTheme.typography.headlineSmall) },
+            text = { Text(message) },
+            confirmButton = {
+                TextButton(onClick = { overlayError = null }, modifier = Modifier.heightIn(min = 48.dp)) {
+                    Text(stringResource(R.string.close))
+                }
+            },
+            containerColor = PaperShadow,
+        )
+    }
+}
+
+@Composable
+private fun Welcome(scene: YoruScene?, busy: Boolean, onEnter: (Boolean) -> Unit) {
+    var rotate by rememberSaveable { mutableStateOf(false) }
+    ResponsiveArtworkColumn(
+        modifier = Modifier.fillMaxSize().safeDrawingPadding(),
+        contentPadding = PaddingValues(horizontal = 28.dp, vertical = 24.dp),
+        maximumArtworkHeight = 300.dp,
+        hasArtwork = scene != null,
+        header = {
+            Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.labelLarge, color = Mist)
+            Spacer(Modifier.height(22.dp))
+        },
+        artwork = {
+            scene?.let { ArtworkImage(it, Modifier.fillMaxSize().clip(RoundedCornerShape(3.dp))) }
+        },
+        footer = {
+            if (scene != null) Spacer(Modifier.height(24.dp))
+            Text(stringResource(R.string.welcome_heading), style = MaterialTheme.typography.headlineLarge,
+                textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+            Spacer(Modifier.height(12.dp))
+            Text(stringResource(R.string.welcome_body), color = QuietText,
+                style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(20.dp))
+            Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.welcome_rotation), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                val rotationLabel = stringResource(R.string.welcome_rotation)
+                Switch(checked = rotate, onCheckedChange = { rotate = it }, enabled = !busy && scene != null,
+                    modifier = Modifier.semantics { contentDescription = rotationLabel })
+            }
+            Text(stringResource(R.string.welcome_later), style = MaterialTheme.typography.bodySmall, color = QuietText)
+            Spacer(Modifier.height(20.dp))
+            Button(onClick = { onEnter(rotate) }, enabled = !busy,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter"), shape = RoundedCornerShape(6.dp)) {
+                Text(stringResource(R.string.welcome_enter))
+            }
+        },
+    )
+}
+
+@Composable
+private fun Tonight(
+    scene: YoruScene?, state: AppState, busy: Boolean, today: LocalDate,
+    onPreview: (Int) -> Unit, onFavorite: (Int) -> Unit, onApply: (Int) -> Unit, onSettings: () -> Unit,
+) {
+    ResponsiveArtworkColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 24.dp, vertical = 18.dp),
+        maximumArtworkHeight = 600.dp,
+        hasArtwork = scene != null,
+        header = {
+            Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.titleSmall, color = Mist)
+            Spacer(Modifier.height(8.dp))
+            Text(today.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)),
+                style = MaterialTheme.typography.bodySmall, color = QuietText)
+            Spacer(Modifier.height(20.dp))
+        },
+        artwork = {
+            if (scene != null) {
+                val previewLabel = stringResource(R.string.open_artwork, scene.title)
+                ArtworkImage(scene, Modifier.fillMaxSize().testTag("tonight_artwork")
+                    .clip(RoundedCornerShape(3.dp))
+                    .border(1.dp, PaperEdge.copy(alpha = .09f), RoundedCornerShape(3.dp))
+                    .clickable(role = Role.Button, onClickLabel = previewLabel) { onPreview(scene.id) })
+            }
+        },
+        footer = {
+            if (scene != null) {
+                Spacer(Modifier.height(20.dp))
+                Text(scene.title, style = MaterialTheme.typography.headlineMedium,
+                    textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+                Spacer(Modifier.height(5.dp))
+                Text(scene.category, style = MaterialTheme.typography.bodySmall, color = QuietText,
+                    textAlign = TextAlign.Center)
+                Spacer(Modifier.height(18.dp))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    Button(onClick = { onApply(scene.id) }, enabled = !busy,
+                        modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply"), shape = RoundedCornerShape(6.dp)) {
+                        Text(stringResource(R.string.set_wallpaper))
+                    }
+                    FavoriteButton(scene, scene.id in state.favorites, !busy && !state.stateCorrupt,
+                        onClick = { onFavorite(scene.id) })
+                }
+            } else {
+                EmptyRoom(R.string.no_artwork_title, R.string.no_artwork_body)
+            }
+        },
+        trailing = {
+            if (scene != null) {
+                TextButton(onClick = onSettings, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                    Text(stringResource(if (state.autoRotation) R.string.daily_on else R.string.daily_off),
+                        color = Mist, style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.width(8.dp))
+                    LineIcon(Glyph.Arrow, modifier = Modifier.size(16.dp), color = Mist)
+                }
+            }
+            if (BuildConfig.DEBUG) {
+                Text(stringResource(R.string.debug_production_count, state.scenes.count { it.available }),
+                    style = MaterialTheme.typography.bodySmall, color = QuietText, textAlign = TextAlign.Center)
+            }
+        },
+    )
+}
+
+@Composable
+private fun Collection(
+    scenes: List<YoruScene>, favorites: Set<Int>, onPreview: (Int) -> Unit,
+    onFavorite: (Int) -> Unit, canFavorite: Boolean,
+) {
+    var query by rememberSaveable { mutableStateOf("") }
+    var savedOnly by rememberSaveable { mutableStateOf(false) }
+    var categoryId by rememberSaveable { mutableStateOf<Int?>(null) }
+    var menuOpen by remember { mutableStateOf(false) }
+    val categories = scenes.distinctBy { it.categoryId }.sortedBy { it.categoryId }
+    val selectedCategory = categories.firstOrNull { it.categoryId == categoryId }
+    val filtered = scenes.filter { scene ->
+        (!savedOnly || scene.id in favorites) && (selectedCategory == null || scene.categoryId == selectedCategory.categoryId) &&
+            (query.isBlank() || listOf(scene.title, scene.category, scene.subject, scene.setting).any { it.contains(query.trim(), ignoreCase = true) })
+    }
+    LazyVerticalGrid(
+        columns = GridCells.Adaptive(138.dp),
+        modifier = Modifier.fillMaxSize().padding(horizontal = 24.dp),
+        horizontalArrangement = Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(24.dp),
+        contentPadding = PaddingValues(top = 20.dp, bottom = 24.dp),
+    ) {
+        item(key = "collection_controls", span = { GridItemSpan(maxLineSpan) }) {
+            Column {
+                Text(stringResource(R.string.collection_heading), style = MaterialTheme.typography.headlineLarge,
+                    modifier = Modifier.semantics { heading() })
+                Spacer(Modifier.height(4.dp))
+                Text(pluralStringResource(R.plurals.artwork_count, scenes.size, scenes.size),
+                    color = QuietText, style = MaterialTheme.typography.bodySmall)
+                Spacer(Modifier.height(20.dp))
+                OutlinedTextField(
+                    value = query, onValueChange = { query = it },
+                    label = { Text(stringResource(R.string.search_artworks)) },
+                    leadingIcon = { LineIcon(Glyph.Search) },
+                    trailingIcon = if (query.isNotEmpty()) ({
+                        IconButton(onClick = { query = "" }) {
+                            LineIcon(Glyph.Close, description = stringResource(R.string.clear_search))
+                        }
+                    }) else null,
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("collection_search"), shape = RoundedCornerShape(6.dp),
+                )
+                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Box(Modifier.weight(1f)) {
+                        TextButton(onClick = { menuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                            Text(selectedCategory?.category ?: stringResource(R.string.all_themes),
+                                Modifier.weight(1f), textAlign = TextAlign.Start, color = QuietText,
+                                maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            LineIcon(Glyph.Down, modifier = Modifier.size(18.dp), color = QuietText)
+                        }
+                        DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false },
+                            modifier = Modifier.heightIn(max = 360.dp)) {
+                            DropdownMenuItem(text = { Text(stringResource(R.string.all_themes)) },
+                                onClick = { categoryId = null; menuOpen = false })
+                            categories.forEach { category ->
+                                DropdownMenuItem(text = { Text(category.category) },
+                                    onClick = { categoryId = category.categoryId; menuOpen = false })
+                            }
+                        }
+                    }
+                    FilterChip(selected = savedOnly, onClick = { savedOnly = !savedOnly },
+                        label = { Text(stringResource(R.string.saved_only)) },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                        leadingIcon = { LineIcon(Glyph.Bookmark, modifier = Modifier.size(16.dp), filled = savedOnly) })
+                }
+            }
+        }
+        if (filtered.isEmpty()) {
+            item(key = "collection_empty", span = { GridItemSpan(maxLineSpan) }) {
+                Box(Modifier.fillMaxWidth().heightIn(min = 240.dp), contentAlignment = Alignment.Center) {
+                    if (savedOnly && query.isBlank() && selectedCategory == null) {
+                        EmptyRoom(R.string.no_favorites_title, R.string.no_favorites_body)
+                    } else EmptyRoom(R.string.no_matches_title, R.string.no_matches_body)
+                }
+            }
+        } else {
+            items(filtered, key = { it.id }) { scene ->
+                val previewLabel = stringResource(R.string.open_artwork, scene.title)
+                Column {
+                    Box {
+                        ArtworkImage(scene, Modifier.fillMaxWidth().aspectRatio(9f / 20f).testTag("scene_${scene.id}")
+                            .clip(RoundedCornerShape(3.dp))
+                            .clickable(role = Role.Button, onClickLabel = previewLabel) { onPreview(scene.id) }, thumbnail = true)
+                        Box(Modifier.align(Alignment.TopEnd).padding(3.dp)
+                            .clip(RoundedCornerShape(24.dp)).background(Night.copy(alpha = .72f))) {
+                            FavoriteButton(scene, scene.id in favorites, canFavorite, onClick = { onFavorite(scene.id) })
+                        }
+                    }
+                    Spacer(Modifier.height(10.dp))
+                    Text(scene.title, style = MaterialTheme.typography.titleSmall, maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.fillMaxWidth().clickable(role = Role.Button,
+                            onClickLabel = previewLabel) { onPreview(scene.id) }.heightIn(min = 48.dp))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Settings(
+    state: AppState, busy: Boolean, onRotation: (Boolean) -> Unit, onTarget: (WallpaperTarget) -> Unit,
+    onLivePicker: () -> Unit, onInformation: (Information) -> Unit, onPublisher: () -> Unit,
+) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp)) {
+        Text(stringResource(R.string.settings_heading), style = MaterialTheme.typography.headlineLarge,
+            modifier = Modifier.semantics { heading() })
+        Spacer(Modifier.height(28.dp))
+        SectionLabel(R.string.daily_section)
+        Spacer(Modifier.height(10.dp))
+        Row(Modifier.fillMaxWidth().heightIn(min = 64.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.daily_rotation), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+            val rotationLabel = stringResource(R.string.daily_rotation)
+            Switch(checked = state.autoRotation, onCheckedChange = onRotation, enabled = !busy && !state.stateCorrupt,
+                modifier = Modifier.testTag("rotation_switch").semantics { contentDescription = rotationLabel })
+        }
+        Text(stringResource(R.string.daily_rotation_body), color = QuietText, style = MaterialTheme.typography.bodyMedium)
+        Spacer(Modifier.height(16.dp))
+        Text(stringResource(R.string.daily_target), style = MaterialTheme.typography.labelLarge)
+        Spacer(Modifier.height(10.dp))
+        TargetChoices(state.target, enabled = !busy && !state.stateCorrupt, onSelect = onTarget)
+        Spacer(Modifier.height(16.dp))
+        Text(stringResource(R.string.daily_timing), color = QuietText, style = MaterialTheme.typography.bodySmall)
+        Spacer(Modifier.height(26.dp))
+        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+        Spacer(Modifier.height(24.dp))
+        Text(stringResource(R.string.live_wallpaper), style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(7.dp))
+        Text(stringResource(R.string.live_wallpaper_body), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+        Spacer(Modifier.height(14.dp))
+        OutlinedButton(onClick = onLivePicker, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp),
+            shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.open_wallpaper_picker)) }
+        Spacer(Modifier.height(8.dp))
+        Text(stringResource(R.string.system_picker_note), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        Spacer(Modifier.height(30.dp))
+        SectionLabel(R.string.about_section)
+        Spacer(Modifier.height(10.dp))
+        Information.entries.take(4).forEach { page ->
+            val title = when (page) {
+                Information.About -> R.string.about_title
+                Information.Privacy -> R.string.privacy_title
+                Information.Licenses -> R.string.licenses_title
+                else -> R.string.support_title
+            }
+            Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable(role = Role.Button) { onInformation(page) },
+                verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(title), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                LineIcon(Glyph.Arrow, color = QuietText, modifier = Modifier.size(18.dp))
+            }
+        }
+        Spacer(Modifier.height(24.dp))
+        Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), color = QuietText,
+            style = MaterialTheme.typography.bodySmall)
+        val publisherDescription = stringResource(R.string.publisher_link_description)
+        TextButton(onClick = onPublisher, modifier = Modifier.heightIn(min = 48.dp)
+            .semantics { contentDescription = publisherDescription }) {
+            Text(stringResource(R.string.publisher_credit), style = MaterialTheme.typography.bodySmall, color = Mist)
+        }
+        Spacer(Modifier.height(8.dp))
+    }
+}
+
+@Composable
+private fun SceneDetail(
+    scene: YoruScene, favorite: Boolean, canFavorite: Boolean, canApply: Boolean,
+    onClose: () -> Unit, onFavorite: () -> Unit, onApply: () -> Unit,
+) {
+    Dialog(onDismissRequest = onClose, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+        BackHandler(onBack = onClose)
+        Surface(Modifier.fillMaxSize().testTag("scene_detail"), color = Night) {
+            Column(Modifier.fillMaxSize().safeDrawingPadding()) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(onClick = onClose) { LineIcon(Glyph.Back, description = stringResource(R.string.back)) }
+                    Text(stringResource(R.string.scene_number, scene.id), modifier = Modifier.weight(1f),
+                        style = MaterialTheme.typography.labelSmall, color = QuietText, textAlign = TextAlign.Center)
+                    FavoriteButton(scene, favorite, canFavorite, onFavorite)
+                }
+                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp)) {
+                    // The complete composition is visible first; its caption and
+                    // provenance follow below in the same scrollable reading area.
+                    val portraitHeight = minOf(maxHeight, minOf(maxWidth, 540.dp) * 20f / 9f)
+                    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
+                        horizontalAlignment = Alignment.CenterHorizontally) {
+                        ArtworkImage(scene, Modifier.height(portraitHeight).aspectRatio(9f / 20f).testTag("scene_detail_artwork"))
+                        Spacer(Modifier.height(24.dp))
+                        Text(scene.title, style = MaterialTheme.typography.headlineLarge,
+                            modifier = Modifier.fillMaxWidth().semantics { heading() })
+                        Spacer(Modifier.height(8.dp))
+                        Text(scene.category, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = Mist)
+                        Spacer(Modifier.height(20.dp))
+                        Text(scene.subject, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge)
+                        Spacer(Modifier.height(12.dp))
+                        Text(scene.setting, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+                        Spacer(Modifier.height(28.dp))
+                    }
+                }
+                Button(onClick = onApply, enabled = canApply,
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply"),
+                    shape = RoundedCornerShape(6.dp)) {
+                    Text(stringResource(if (scene.leapDayOnly && !isLeapDay(LocalDate.now())) R.string.leap_day_only else R.string.set_wallpaper))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ApplyDialog(
+    daily: Boolean, initialTarget: WallpaperTarget, busy: Boolean, failed: Boolean,
+    onDismiss: () -> Unit, onApply: (WallpaperTarget) -> Unit,
+) {
+    var target by rememberSaveable { mutableStateOf(initialTarget) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.apply_title), style = MaterialTheme.typography.headlineSmall) },
+        text = {
+            // The dialog constrains this body; destinations and errors must remain reachable.
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text(stringResource(if (daily) R.string.apply_daily_body else R.string.apply_manual_body))
+                Spacer(Modifier.height(20.dp))
+                TargetChoices(target, !busy) { target = it }
+                if (failed) {
+                    Spacer(Modifier.height(16.dp))
+                    Text(stringResource(R.string.apply_failed), color = MaterialTheme.colorScheme.error,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = { onApply(target) }, enabled = !busy, modifier = Modifier.heightIn(min = 48.dp).testTag("apply_confirm")) {
+                Text(stringResource(if (busy) R.string.setting_wallpaper else R.string.set_wallpaper))
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss, enabled = !busy, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+        },
+        containerColor = PaperShadow,
+    )
+}
+
+@Composable
+private fun TargetChoices(target: WallpaperTarget, enabled: Boolean, onSelect: (WallpaperTarget) -> Unit) {
+    Row(Modifier.fillMaxWidth().selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        WallpaperTarget.entries.forEach { choice ->
+            val selected = choice == target
+            val label = when (choice) {
+                WallpaperTarget.HOME -> R.string.target_home
+                WallpaperTarget.LOCK -> R.string.target_lock
+                WallpaperTarget.BOTH -> R.string.target_both
+            }
+            val description = stringResource(when (choice) {
+                WallpaperTarget.HOME -> R.string.target_home_description
+                WallpaperTarget.LOCK -> R.string.target_lock_description
+                WallpaperTarget.BOTH -> R.string.target_both_description
+            })
+            Box(Modifier.weight(1f).heightIn(min = 48.dp).clip(RoundedCornerShape(6.dp))
+                .background(if (selected) Color(0xFF30291F) else PaperShadow)
+                .border(1.dp, if (selected) Lamplight else MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(6.dp))
+                .selectable(selected = selected, enabled = enabled, role = Role.RadioButton, onClick = { onSelect(choice) })
+                .semantics { contentDescription = description }, contentAlignment = Alignment.Center) {
+                Text(stringResource(label), modifier = Modifier.padding(vertical = 12.dp, horizontal = 4.dp),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = if (!enabled) QuietText else if (selected) Lamplight else PaperEdge)
+            }
+        }
+    }
+}
+
+@Composable
+private fun InformationDialog(
+    page: Information, onClose: () -> Unit, onInformation: (Information) -> Unit, onOpenLink: (Int) -> Unit,
+) {
+    val title = when (page) {
+        Information.About -> R.string.about_title
+        Information.Privacy -> R.string.privacy_title
+        Information.Licenses -> R.string.licenses_title
+        Information.Support -> R.string.support_title
+        Information.Fraunces -> R.string.fraunces_license
+        Information.Instrument -> R.string.instrument_license
+        Information.SoftwareNotices -> R.string.software_notices
+    }
+    val resources = LocalResources.current
+    val noticeResource = when (page) {
+        Information.Fraunces -> R.raw.fraunces_ofl
+        Information.Instrument -> R.raw.instrument_sans_ofl
+        Information.SoftwareNotices -> R.raw.third_party_notices
+        else -> null
+    }
+    val license by produceState<String?>(null, page, resources) {
+        value = if (noticeResource != null) {
+            withContext(Dispatchers.IO) {
+                runCatching {
+                    resources.openRawResource(noticeResource)
+                        .bufferedReader().use { it.readText() }
+                }.getOrElse { resources.getString(R.string.license_load_error) }
+            }
+        } else null
+    }
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Text(stringResource(title), style = MaterialTheme.typography.headlineSmall) },
+        text = {
+            Column(Modifier.heightIn(max = 480.dp).verticalScroll(rememberScrollState())) {
+                when (page) {
+                    Information.About -> {
+                        Text(stringResource(R.string.about_body))
+                        Spacer(Modifier.height(18.dp))
+                        Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodySmall)
+                    }
+                    Information.Privacy -> Text(stringResource(R.string.privacy_body))
+                    Information.Licenses -> {
+                        Text(stringResource(R.string.licenses_body))
+                        Spacer(Modifier.height(12.dp))
+                        TextButton(onClick = { onInformation(Information.Fraunces) }) { Text(stringResource(R.string.fraunces_license)) }
+                        TextButton(onClick = { onInformation(Information.Instrument) }) { Text(stringResource(R.string.instrument_license)) }
+                        TextButton(onClick = { onInformation(Information.SoftwareNotices) },
+                            modifier = Modifier.heightIn(min = 48.dp).testTag("software_notices_open")) {
+                            Text(stringResource(R.string.software_notices))
+                        }
+                        TextButton(onClick = { onOpenLink(R.string.source_url) }) { Text(stringResource(R.string.source_code)) }
+                    }
+                    Information.Support -> {
+                        Text(stringResource(R.string.support_body))
+                        Spacer(Modifier.height(12.dp))
+                        TextButton(onClick = { onOpenLink(R.string.support_url) }) { Text(stringResource(R.string.open_support)) }
+                    }
+                    else -> SelectionContainer { Text(license ?: stringResource(R.string.artwork_loading), style = MaterialTheme.typography.bodySmall) }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onClose, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.close)) } },
+        containerColor = PaperShadow,
+    )
+}
+
+@Composable
+private fun FavoriteButton(scene: YoruScene, favorite: Boolean, enabled: Boolean, onClick: () -> Unit) {
+    IconButton(onClick = onClick, enabled = enabled, modifier = Modifier.size(48.dp)) {
+        LineIcon(Glyph.Bookmark, filled = favorite,
+            color = if (!enabled) QuietText.copy(alpha = .55f) else if (favorite) Lamplight else PaperEdge,
+            description = stringResource(if (favorite) R.string.unsave_artwork else R.string.save_artwork, scene.title))
+    }
+}
+
+@Composable
+private fun RecoveryNotice(onSupport: () -> Unit) {
+    Column(Modifier.fillMaxWidth().background(PaperShadow).padding(horizontal = 24.dp, vertical = 12.dp)) {
+        Text(stringResource(R.string.state_recovery_title), style = MaterialTheme.typography.titleSmall, color = Lamplight)
+        Spacer(Modifier.height(4.dp))
+        Text(stringResource(R.string.state_recovery_body), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        TextButton(onClick = onSupport, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.support_title)) }
+    }
+}
+
+@Composable
+private fun EmptyRoom(@StringRes title: Int, @StringRes body: Int) {
+    Column(Modifier.fillMaxWidth().padding(vertical = 40.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        LineIcon(Glyph.Fold, modifier = Modifier.size(34.dp), color = Mist)
+        Spacer(Modifier.height(20.dp))
+        Text(stringResource(title), style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center)
+        Spacer(Modifier.height(10.dp))
+        Text(stringResource(body), style = MaterialTheme.typography.bodyMedium, color = QuietText, textAlign = TextAlign.Center)
+    }
+}
+
+@Composable
+private fun SectionLabel(@StringRes title: Int) {
+    Text(stringResource(title), style = MaterialTheme.typography.labelSmall, color = Mist,
+        modifier = Modifier.semantics { heading() })
+}
+
+private fun isLeapDay(date: LocalDate): Boolean = date.monthValue == 2 && date.dayOfMonth == 29
+
+@Composable
+private fun LineIcon(
+    glyph: Glyph, modifier: Modifier = Modifier, color: Color = LocalContentColor.current,
+    description: String? = null, filled: Boolean = false,
+) {
+    Canvas(modifier.size(22.dp).then(if (description != null) Modifier.semantics { contentDescription = description } else Modifier)) {
+        val scale = size.minDimension / 24f
+        fun point(x: Float, y: Float) = Offset(x * scale, y * scale)
+        fun line(x1: Float, y1: Float, x2: Float, y2: Float) = drawLine(color, point(x1, y1), point(x2, y2), 1.6f * scale, StrokeCap.Round)
+        fun outline(path: Path) = drawPath(path, color, style = Stroke(1.6f * scale, cap = StrokeCap.Round))
+        when (glyph) {
+            Glyph.Fold -> {
+                val p = Path().apply { moveTo(3*scale,5*scale); lineTo(10*scale,8*scale); lineTo(17*scale,5*scale); lineTo(21*scale,7*scale); lineTo(21*scale,20*scale); lineTo(17*scale,18*scale); lineTo(10*scale,21*scale); lineTo(3*scale,18*scale); close() }
+                outline(p); line(10f,8f,10f,21f); line(17f,5f,17f,18f)
+            }
+            Glyph.Collection -> for (x in listOf(3f,14f)) for (y in listOf(3f,14f)) {
+                drawRoundRect(color, point(x,y), Size(7*scale,7*scale), CornerRadius(scale), style = Stroke(1.5f*scale))
+            }
+            Glyph.Settings -> {
+                for ((y, knob) in listOf(5f to 9f,12f to 16f,19f to 7f)) {
+                    line(3f,y,knob-2f,y); line(knob+2f,y,21f,y)
+                    drawCircle(color, 2f*scale, point(knob,y), style = Stroke(1.5f*scale))
+                }
+            }
+            Glyph.Bookmark -> {
+                val p = Path().apply { moveTo(6*scale,3*scale); lineTo(18*scale,3*scale); lineTo(18*scale,21*scale); lineTo(12*scale,17*scale); lineTo(6*scale,21*scale); close() }
+                if (filled) drawPath(p,color) else outline(p)
+            }
+            Glyph.Back -> { line(16f,4f,8f,12f); line(8f,12f,16f,20f) }
+            Glyph.Close -> { line(6f,6f,18f,18f); line(6f,18f,18f,6f) }
+            Glyph.Arrow -> { line(5f,12f,19f,12f); line(14f,7f,19f,12f); line(14f,17f,19f,12f) }
+            Glyph.Search -> { drawCircle(color,6.2f*scale,point(10f,10f),style=Stroke(1.6f*scale)); line(15f,15f,21f,21f) }
+            Glyph.Down -> { line(5f,9f,12f,16f); line(12f,16f,19f,9f) }
+        }
+    }
+}

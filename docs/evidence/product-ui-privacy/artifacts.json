@@ -1,0 +1,116 @@
+{
+  "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "canonical_policy_bytes": 4373,
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "ab43d9f19d6efedf90149af1bc8da41299bcf6fba90e81c0233699a25c49af90",
+      "bytes": 15396994,
+      "kind": "APK",
+      "variant": "debug",
+      "production_signed": false,
+      "zip_integrity_pass": true,
+      "policy_entry": "assets/privacy-policy.md",
+      "canonical_policy_exact_match": true,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "policy_bytes": 4373,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "approved_count": 3,
+      "provisional_count": 1,
+      "bundled_artwork": [
+        {
+          "scene_id": "001",
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        },
+        {
+          "scene_id": "013",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+        },
+        {
+          "scene_id": "037",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "thumbnail_sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+        },
+        {
+          "scene_id": "061",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "thumbnail_sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "98ca08f7f8dacf6f551fe585724aec3b05031d6ff345179caddbdb2761384222",
+      "bytes": 13468882,
+      "kind": "AAB",
+      "variant": "debug",
+      "production_signed": false,
+      "zip_integrity_pass": true,
+      "policy_entry": "base/assets/privacy-policy.md",
+      "canonical_policy_exact_match": true,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "policy_bytes": 4373,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "approved_count": 3,
+      "provisional_count": 1,
+      "bundled_artwork": [
+        {
+          "scene_id": "001",
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        },
+        {
+          "scene_id": "013",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+        },
+        {
+          "scene_id": "037",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "thumbnail_sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+        },
+        {
+          "scene_id": "061",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "thumbnail_sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "bb89aa095b3db26fc30c27722cc29d382fd91baeb6d771e2eb43cabdb34d64e7",
+      "bytes": 1205773,
+      "kind": "instrumentation APK",
+      "variant": "androidTest/debug",
+      "seven_case_plan_sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "new_policy_feedback_cases_executed": false
+    }
+  ],
+  "lint": {
+    "errors": 0,
+    "warnings": 22,
+    "warning_ids": {
+      "GradleDependency": 2,
+      "MonochromeLauncherIcon": 1,
+      "NewerVersionAvailable": 1,
+      "ObsoleteSdkInt": 1,
+      "OldTargetApi": 1,
+      "UnusedResources": 15,
+      "UseKtx": 1
+    },
+    "new_warning_ids_or_counts_since_prior_local_policy_checkpoint": false
+  },
+  "permission_status": "Actual APK permission dump contains only SET_WALLPAPER, RECEIVE_BOOT_COMPLETED, WAKE_LOCK and the signature-protected app compatibility permission; no new network, media, foreground-service, notification or exact-alarm permission."
+}

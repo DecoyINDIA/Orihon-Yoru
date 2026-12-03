@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-12-03T14:57:24.606470+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "tools/production/prepare_app_assets.py",
+    "--include-provisional",
+    "--output",
+    "app/build/generated/yoruAssets/debug"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"content_mode\": \"development_studies\",\n  \"packaged_count\": 3,\n  \"approved_count\": 2,\n  \"provisional_count\": 1,\n  \"catalogue_scenes\": 366,\n  \"output\": \"/workspace/scratch/96fada439f82/orihon-yoru/app/build/generated/yoruAssets/debug\",\n  \"privacy_policy_sha256\": \"3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7\",\n  \"privacy_policy_bytes\": 4373\n}\n",
+  "stderr": "",
+  "parsed": {
+    "content_mode": "development_studies",
+    "packaged_count": 3,
+    "approved_count": 2,
+    "provisional_count": 1,
+    "catalogue_scenes": 366,
+    "output": "/workspace/scratch/96fada439f82/orihon-yoru/app/build/generated/yoruAssets/debug",
+    "privacy_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "privacy_policy_bytes": 4373
+  },
+  "source_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "packaged_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "bytes": 4373,
+  "exact_bytes": true
+}

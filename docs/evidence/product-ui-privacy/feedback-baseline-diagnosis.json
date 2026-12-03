@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "author": "engineering_audit",
+  "status": "research_only_reviewed_candidate_not_applied",
+  "observed_commit": "fd36455888bfa4d994b2be3b1f47fbd3393f0efc",
+  "observations": [
+    "Actual LOCK and BOTH app screenshots are byte-identical and display the LOCK success caption.",
+    "Actual OS/persisted records independently show LOCK and subsequent BOTH application succeeded; this is a feedback defect, not a wallpaper-application failure.",
+    "The HOME capture contains no success caption. The actual trace shows wallpaper completion, resource-overlay change and Activity destruction/recreation before capture. It does not establish whether a message appeared earlier."
+  ],
+  "actual_platform_records": {
+    "LOCK": {
+      "home_before": 2,
+      "home_after": 2,
+      "lock_before": 0,
+      "lock_after": 3,
+      "persisted": {
+        "home": 2,
+        "lock": 3
+      }
+    },
+    "BOTH": {
+      "home_before": 2,
+      "home_after": 4,
+      "lock_before": 3,
+      "lock_after": -1,
+      "persisted": {
+        "home": 4,
+        "lock": -1
+      }
+    }
+  },
+  "evidence": [
+    {
+      "path": "research/ci/fd36455/device/screenshots/07-after-real-wallpaper-apply.png",
+      "sha256": "7aaa55f13f52abd73fedfb20a2a3a532dfd4a314c6e60123e1b4894520f838b9",
+      "bytes": 537665
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/08-after-lock-apply.png",
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "bytes": 541497
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/09-after-both-apply.png",
+      "sha256": "92bfe7ae971cd7b0b09725de1ac1f6199e91130be0fe0ff4010607698ace5f45",
+      "bytes": 541497
+    },
+    {
+      "path": "research/ci/fd36455/device/screenshots/wallpaper-destinations.json",
+      "sha256": "db60e11259337b5e039e4cd753cfd83bf38d4f90dd5b6ae6a0f118d82ffd9d17",
+      "bytes": 1227
+    },
+    {
+      "path": "research/ci/fd36455/home-apply-lifecycle.log",
+      "sha256": "072692835d8b3bbae4a3fe902ce6462f44d9c5359a23bca5275d2d83386e21dd",
+      "bytes": 3932
+    }
+  ],
+  "source_diagnosis": "Every completed wallpaper apply launches an independent showSnackbar coroutine. Material3 queues a later call behind the displayed item. The remembered host and composition-scoped calls also disappear with the old Activity composition.",
+  "selected_change": "Keep one saveable wallpaper-success resource ID with an event sequence. A keyed effect cancels the older status and displays the latest; normal completion clears only the same event. Identical repeated text still increments its sequence. Existing transactions and errors stay unchanged.",
+  "recreation_boundary": "Only an event already delivered into saveable UI state is restored. A callback cancelled before it reaches that state is not recovered by this change. Actual HOME timing remains a device verification requirement.",
+  "primary_references": [
+    {
+      "url": "https://developer.android.com/reference/kotlin/androidx/compose/material3/SnackbarHostState",
+      "inspected_lines": "5849-5850,5963-5965",
+      "claim": "The host displays one snackbar; another call is queued. Cancelling that caller removes its displayed or queued snackbar."
+    },
+    {
+      "url": "https://developer.android.com/develop/ui/compose/side-effects",
+      "inspected_lines": "169-171,188-190",
+      "claim": "Changing LaunchedEffect keys cancels the old coroutine. A composition-scoped coroutine is cancelled when its composition leaves."
+    },
+    {
+      "url": "https://developer.android.com/develop/ui/compose/state-saving",
+      "inspected_lines": "168-195",
+      "claim": "rememberSaveable can retain supported small UI state across Activity recreation."
+    }
+  ],
+  "candidate": {
+    "path": "research/latest-wallpaper-feedback/YoruApp.kt",
+    "sha256": "7cbd80fae1a4de8bc5bfc1495dfc2225d7f80e18c3baba2067bc0c9cdccfa1d9",
+    "bytes": 45015
+  },
+  "combined_pending_privacy_candidate": {
+    "path": "research/latest-wallpaper-feedback/YoruApp.with-pending-privacy.kt",
+    "sha256": "e963176b417388bca13759ea8fe429b82aceaf803fcc199e8c9e3cb5d718a065",
+    "bytes": 45715
+  },
+  "patch": {
+    "path": "research/latest-wallpaper-feedback/latest-wallpaper-feedback.patch",
+    "sha256": "f93d4ef3f231402e0cf4494e4274783ead9fdad7586eea7c6dbe7fc46a62ec9e",
+    "bytes": 2271
+  },
+  "independent_review": {
+    "path": "research/latest-wallpaper-feedback/independent-review.json",
+    "sha256": "4dc088cc15b51e12abd01567d7acaeb214defa396c0749f3eac3c85b57aab98e",
+    "bytes": 2488
+  },
+  "validation_limits": [
+    "No candidate compilation or corrected device execution yet.",
+    "Matching-message device waits will establish visible target-specific feedback and controlled saved-active-message restoration; they do not measure immediate replacement latency.",
+    "No assertion about final release performance or other manufacturers."
+  ]
+}

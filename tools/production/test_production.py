@@ -33,6 +33,8 @@ class ArtGateTest(unittest.TestCase):
         self.temporary = tempfile.TemporaryDirectory()
         self.root = Path(self.temporary.name)
         shutil.copytree(ROOT / 'catalogue', self.root / 'catalogue')
+        (self.root / 'release').mkdir()
+        shutil.copyfile(ROOT / 'release/PRIVACY_POLICY.md', self.root / 'release/PRIVACY_POLICY.md')
         (self.root / 'artwork').mkdir()
         shutil.copytree(ROOT / 'artwork/001', self.root / 'artwork/001')
         # These decisions exist only inside a temporary unit-test fixture. They
@@ -189,6 +191,48 @@ class ArtGateTest(unittest.TestCase):
         self.assertFalse((self.debug_output / 'wallpapers/001.webp').exists())
         self.assertFalse(list((self.debug_output / 'thumbnails').iterdir()))
 
+    def test_policy_packages_the_canonical_bytes_without_artwork(self):
+        self.make_provisional()
+        expected = (self.root / 'release/PRIVACY_POLICY.md').read_bytes()
+        result = prepare_assets(self.debug_output, self.root)
+        self.assertEqual(result['packaged_count'], 0)
+        self.assertEqual((self.debug_output / 'privacy-policy.md').read_bytes(), expected)
+        self.assertEqual(result['privacy_policy_sha256'], sha256(self.root / 'release/PRIVACY_POLICY.md'))
+        self.assertEqual(result['privacy_policy_bytes'], len(expected))
+
+    def test_missing_or_unreadable_policy_preserves_previous_output(self):
+        self.debug_output.mkdir(parents=True)
+        sentinel = self.debug_output / 'previous-output.txt'
+        sentinel.write_text('previous verified output')
+        policy = self.root / 'release/PRIVACY_POLICY.md'
+        policy.unlink()
+        with self.assertRaises(FileNotFoundError):
+            prepare_assets(self.debug_output, self.root)
+        for value in (b' \n\t', b'\xff\xfe'):
+            policy.write_bytes(value)
+            with self.assertRaises(ValueError):
+                prepare_assets(self.debug_output, self.root)
+        self.assertEqual(sentinel.read_text(), 'previous verified output')
+        self.assertFalse((self.debug_output / 'privacy-policy.md').exists())
+
+    def test_policy_revision_during_copy_cannot_publish_a_mixed_snapshot(self):
+        self.debug_output.mkdir(parents=True)
+        sentinel = self.debug_output / 'previous-output.txt'
+        sentinel.write_text('previous verified output')
+        policy = self.root / 'release/PRIVACY_POLICY.md'
+        original_copy = shutil.copyfile
+
+        def copy_then_revise_policy(source, destination):
+            result = original_copy(source, destination)
+            policy.write_text('Revised during packaging')
+            return result
+
+        with patch('prepare_app_assets.shutil.copyfile', side_effect=copy_then_revise_policy):
+            with self.assertRaisesRegex(ValueError, 'Privacy policy changed while packaging'):
+                prepare_assets(self.debug_output, self.root)
+        self.assertEqual(sentinel.read_text(), 'previous verified output')
+        self.assertFalse((self.debug_output / 'privacy-policy.md').exists())
+
     def test_packaging_rejects_artwork_metadata_revised_after_validation(self):
         validated = validate(self.root)
         path = self.root / 'artwork/001/wallpaper.webp'
@@ -295,6 +339,8 @@ class ArtGateTest(unittest.TestCase):
         self.assertEqual((result['approved_count'], result['provisional_count']), (366, 0))
         self.assertEqual(result['content_mode'], 'release')
         self.assertEqual(len(list((self.release_output / 'wallpapers').iterdir())), 366)
+        self.assertEqual((self.release_output / 'privacy-policy.md').read_bytes(),
+                         (self.root / 'release/PRIVACY_POLICY.md').read_bytes())
 
     def test_366_total_images_do_not_pass_if_one_is_provisional(self):
         self.synthetic_complete_collection()

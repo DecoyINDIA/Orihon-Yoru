@@ -14,10 +14,12 @@ import android.os.ParcelFileDescriptor
 import android.os.SystemClock
 import android.provider.Settings
 import android.view.inputmethod.InputMethodManager
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.assertHasClickAction
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsOff
@@ -142,6 +144,14 @@ class YoruDeviceSmokeTest {
         compose.onNodeWithText(text(R.string.privacy_title)).performScrollTo().performClick()
         compose.onNodeWithText(text(R.string.privacy_body)).assertIsDisplayed()
         capture("06-privacy-system-light")
+        compose.onNodeWithTag("privacy_policy_open").performScrollTo().assertIsDisplayed().performClick()
+        val policy = assertFullPrivacyPolicyLoaded()
+        compose.onNodeWithText("Orihon Yoru Privacy Policy", useUnmergedTree = true).assertIsDisplayed()
+        capture("06b-full-privacy-policy-system-light")
+        File(screenshotDirectory(), "privacy-policy-portrait.json").writeText(
+            deviceEvidence().put("policy", policy).put("full_policy_loaded", true)
+                .put("title_visible", true).put("external_service_opened", false).toString(2),
+        )
         compose.onNodeWithText(text(R.string.close)).performClick()
         assertFixedDarkThemeInLightSystem()
     }
@@ -235,6 +245,7 @@ class YoruDeviceSmokeTest {
             compose.onNodeWithTag("nav_tonight").performClick().assertIsSelected()
             compose.onNodeWithTag("tonight_artwork").assertIsDisplayed()
             awaitArtwork(scene)
+            awaitSuccessFeedback(WallpaperTarget.HOME, "after_apply")
             capture("07-after-real-wallpaper-apply")
             File(screenshotDirectory(), "wallpaper-apply.json").writeText(
                 deviceEvidence().put("scene_id", scene.id).put("surface", "HOME")
@@ -412,6 +423,17 @@ class YoruDeviceSmokeTest {
                 )
                 compose.onNodeWithTag("nav_tonight").performClick().assertIsSelected()
                 awaitArtwork(scene)
+                awaitSuccessFeedback(target,
+                    if (target == WallpaperTarget.LOCK) "before_explicit_recreation" else "after_apply")
+                if (target == WallpaperTarget.LOCK) {
+                    // Observe a real message before testing its saved-state restoration.
+                    // Keep this controlled recreation separate from HOME's OS overlay update.
+                    compose.activityRule.scenario.recreate()
+                    awaitTag("nav_tonight")
+                    compose.onNodeWithTag("nav_tonight").assertIsSelected()
+                    awaitArtwork(scene)
+                    awaitSuccessFeedback(target, "after_explicit_recreation")
+                }
                 capture(if (target == WallpaperTarget.LOCK) "08-after-lock-apply" else "09-after-both-apply")
             }
         } finally {
@@ -508,6 +530,38 @@ class YoruDeviceSmokeTest {
                 choice.assertIsEnabled()
             }
             captureLayout("14-settings-large-type-landscape")
+
+            scrollIntoView(compose.onNodeWithText(text(R.string.privacy_title)), "Privacy settings entry").performClick()
+            awaitTag("privacy_policy_open")
+            val openPolicy = compose.onNodeWithTag("privacy_policy_open")
+            requireReachable(openPolicy, "Full privacy policy entry")
+            openPolicy.assertIsEnabled().performClick()
+            val policy = assertFullPrivacyPolicyLoaded()
+            val retention = compose.onNodeWithText("Retention and deletion", useUnmergedTree = true)
+            scrollIntoView(retention, "Policy retention heading")
+            assertFullyVisible(retention, "Policy retention heading")
+            captureLayout("15-policy-retention-large-type-landscape")
+            val contact = compose.onNodeWithText("Changes and contact", useUnmergedTree = true)
+            scrollIntoView(contact, "Policy contact heading")
+            assertFullyVisible(contact, "Policy contact heading")
+            val support = compose.onNodeWithTag("privacy_policy_support")
+            requireReachable(support, "Policy support button")
+            support.assertIsEnabled().assertHasClickAction()
+            assertEquals("Support must retain accessible button semantics", Role.Button,
+                support.fetchSemanticsNode().config.getOrNull(SemanticsProperties.Role))
+            val closePolicy = compose.onNodeWithText(text(R.string.close))
+            requireReachable(closePolicy, "Policy Close action")
+            captureLayout("16-policy-final-controls-large-type-landscape")
+            File(screenshotDirectory(), "privacy-policy-large-type.json").writeText(
+                deviceEvidence().put("policy", policy)
+                    .put("final_section_headings_reached", JSONArray(listOf("Retention and deletion", "Changes and contact")))
+                    .put("support_button_visible_enabled_clickable", true)
+                    .put("external_service_opened", false)
+                    .put("scope", "Actual native policy loading, final-section scrolling and button semantics; no external contact or TalkBack claim.")
+                    .toString(2),
+            )
+            // Verify reachability and semantics without opening the external tracker.
+            closePolicy.performClick()
             completed = true
             probe.phase("layout_assertions_completed")
         } catch (failure: Throwable) {
@@ -704,6 +758,30 @@ class YoruDeviceSmokeTest {
         throw AssertionError("$label did not become fully visible within 12 scroll actions")
     }
 
+    private fun assertFullPrivacyPolicyLoaded(): JSONObject {
+        awaitTag("privacy_policy_content")
+        val bytes = context.assets.open("privacy-policy.md").use { it.readBytes() }
+        val policy = bytes.toString(Charsets.UTF_8)
+        val title = "Orihon Yoru Privacy Policy"
+        val sections = listOf("Information used on your device", "Android capabilities",
+            "External links and purchases", "Retention and deletion", "Changes and contact")
+        assertTrue("The installed document must be the complete Yoru policy", policy.startsWith("# $title\n"))
+        compose.onNodeWithText(title, useUnmergedTree = true).assertExists()
+        for (heading in sections) {
+            assertTrue("The installed policy must contain $heading", "\n## $heading\n" in policy)
+            compose.onNodeWithText(heading, useUnmergedTree = true).assertExists()
+        }
+        val supportUrl = text(R.string.support_url)
+        assertTrue("The canonical contact mechanism must match the existing support destination",
+            "($supportUrl)" in policy)
+        compose.onNodeWithText(supportUrl, substring = true, useUnmergedTree = true).assertExists()
+        assertTrue("Full policy loading must succeed",
+            compose.onAllNodesWithText(text(R.string.privacy_policy_load_error)).fetchSemanticsNodes().isEmpty())
+        return JSONObject().put("asset", "privacy-policy.md").put("bytes", bytes.size)
+            .put("sha256", MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) })
+            .put("section_headings", JSONArray(sections)).put("support_url", supportUrl)
+    }
+
     private fun captureLayout(name: String) {
         requireNotNull(layoutProbe).phase("capture:$name:start")
         capture(name)
@@ -802,6 +880,28 @@ class YoruDeviceSmokeTest {
 
     private fun sha256(file: File): String = MessageDigest.getInstance("SHA-256").digest(file.readBytes())
         .joinToString("") { "%02x".format(it) }
+
+    private fun awaitSuccessFeedback(target: WallpaperTarget, phase: String) {
+        val expected = text(when (target) {
+            WallpaperTarget.HOME -> R.string.wallpaper_set_home
+            WallpaperTarget.LOCK -> R.string.wallpaper_set_lock
+            WallpaperTarget.BOTH -> R.string.wallpaper_set_both
+        })
+        compose.waitUntil(TIMEOUT) {
+            compose.onAllNodesWithText(expected)
+                .fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()
+        }
+        compose.onNodeWithText(expected).assertIsDisplayed()
+        val file = File(screenshotDirectory(), "wallpaper-feedback.json")
+        val report = if (file.isFile) JSONObject(file.readText()) else deviceEvidence()
+            .put("observations", JSONArray())
+            .put("scope", "Exact success text was positively displayed before capture or explicit recreation. " +
+                "This does not measure replacement latency or prove that a prior queued message was interrupted immediately.")
+        report.getJSONArray("observations").put(JSONObject().put("surface", target.name)
+            .put("phase", phase).put("matched_displayed_text", expected)
+            .put("observed_elapsed_realtime_ms", SystemClock.elapsedRealtime()))
+        file.writeText(report.toString(2))
+    }
 
     private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag)
         .fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()

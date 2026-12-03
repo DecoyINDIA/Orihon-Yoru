@@ -688,7 +688,7 @@
     {
       "id": "T036",
       "title": "Bound UI bitmap ownership and live callbacks;add matching real memory measurement case",
-      "status": "verified_locally_pending_exact_seven_case_device_run",
+      "status": "verified_on_api36_emulator",
       "evidence": [
         "docs/evidence/runtime-lifecycle-checkpoint.json",
         "docs/evidence/ui-cache-lifecycle.json",
@@ -698,18 +698,31 @@
       "historical_jvm_tests_passed": 78,
       "host_fixture_tests_passed": 32,
       "expected_device_cases": 7,
-      "seventh_memory_case_executed": false,
+      "seventh_memory_case_executed": true,
       "production_source_independent_review": true,
       "source_scope": "Release UI cache on process stop,refuse late cache admission,clear stopped Compose state without recycling shared images,and coalesce stale live-frame callbacks. No privacy changes.",
       "local_build_qualification": "Historical75/78-test and supplemental38.216s instrumentation builds retain exact original inputs/artifact hashes. They are not a new exact-head APK. The next CI build will include the newly committed061 asset.",
-      "actual_performance_measurements_for_new_cache": "pending",
+      "actual_performance_measurements_for_new_cache": {
+        "cache_before_stop_bytes": 8136000,
+        "cache_after_stop_bytes": 0,
+        "cache_after_late_decode_bytes": 0,
+        "cache_after_resume_bytes": 2304000,
+        "scope": "Exact cache ownership observations on API36 debug emulator;PSS/decode samples retained as diagnostics,not physical-device/release benchmarks"
+      },
       "commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
-      "remote_verification": "All132 selected task/evidence files matched fetched remote Git blobs;16 original PNGs decoded. Exact seven-case execution remains pending."
+      "remote_verification": "All132 selected task/evidence files matched fetched remote Git blobs;16 original PNGs decoded. Exact seven-case execution remains pending.",
+      "actual_device_passes": 7,
+      "actual_device_failures": 0,
+      "outcome_evidence": "docs/evidence/ci-87e0698.json",
+      "exact_jvm_tests_passed": 78,
+      "lint_errors": 0,
+      "lint_warnings": 23,
+      "actual_configuration_restored": true
     },
     {
       "id": "T037",
       "title": "Refine Batasia night lighting and approve exact processed wallpaper",
-      "status": "verified_locally_pending_individual_remote_commit",
+      "status": "verified",
       "evidence": [
         "artwork/001/review.json",
         "artwork/001/review-independent.json",
@@ -729,7 +742,33 @@
         "Regular terrace geometry remains an artistic reservation; selective illumination reduces its competing weight.",
         "The strong headlamp pool is a deliberate paper-art interpretation, not a certified physical lighting simulation.",
         "No owner approval or numerical quality score is claimed for this revision."
-      ]
+      ],
+      "commit": "1b89019183198867e88d408debd5f91466fc61d3",
+      "remote_verification": "All21 selected task files and3 decoded remote image assets matched exact reviewed bytes",
+      "remote_receipt": "production/receipts/001-lighting-revision.json"
+    },
+    {
+      "id": "T038",
+      "title": "Provide full offline privacy policy and restore current wallpaper-success feedback",
+      "status": "verified_locally_pending_exact_device_run",
+      "evidence": [
+        "docs/evidence/product-ui-privacy.json",
+        "docs/evidence/product-ui-privacy/independent-checkpoint-review.json",
+        "docs/evidence/privacy-workflow-inputs.json"
+      ],
+      "production_fixture_tests_passed": 46,
+      "host_fixture_tests_passed": 32,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "local_build_seconds": 92.608,
+      "stable_local_build_inputs": 192,
+      "expected_device_cases": 7,
+      "new_device_assertions_executed": false,
+      "canonical_policy_bytes": 4373,
+      "canonical_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "implementation": "Read exact packaged policy in native dark selectable text;track semantic latest success event across recreation and replace stale queued wallpaper feedback;preserve underlying OS/persistence assertions.",
+      "local_artifact_qualification": "Local APK/AAB built before001 replacement contain3 approved artworks and1 old001 provisional study;their exact bytes are preserved,not relabelled as the new published head.",
+      "remaining_verification": "Execute expanded policy reachability and exact destination-feedback assertions on the next published API36 run;verify public policy URL availability and Play Console entry separately."
     }
   ],
   "blockers": [
@@ -745,12 +784,12 @@
     },
     {
       "id": "B004",
-      "description": "Transient success feedback can queue a stale LOCK caption after BOTH application and disappear across normal Activity recreation. Wallpaper OS IDs/ownership are correct. Source/test correction is being prepared.",
-      "scope": "UI result feedback;documented in actualfd36455 captures"
+      "description": "Pre-fix runtime87 captures reproduce stale LOCK caption after BOTH and missing HOME caption after Activity recreation. Reviewed saveable semantic feedback correction is locally built;exact destination-message device verification remains pending.",
+      "scope": "UI result feedback;OS IDs/ownership are verified correct in baseline"
     }
   ],
   "release_ready": false,
-  "next_action": "Publish and verify individual001 revision. Preserve actual87e0698 seven-case success and memory observations with the verified offline-policy/feedback checkpoint, then run expanded exact device checks.",
+  "next_action": "Verify remote UI/privacy checkpoint and run its expanded seven-case API36 scope. Continue scene259 candidate and independent artwork review. Refresh promotional graphics that still contain superseded001 imagery in a separate related brand checkpoint.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -776,12 +815,13 @@
   "artwork_requiring_revision": [
     {
       "scene_id": "001",
-      "status": "Resolved locally: independently approved lighting/hierarchy revision; pending remote verification",
+      "status": "Resolved: independently approved lighting/hierarchy revision remotely verified",
       "findings": [
         "The folded train and terrain pass the material gate, but overall artistic distinction must be reassessed against the elevated standalone-artwork standard.",
         "Night atmosphere and the visually staged scenic arrangement need independent comparative challenge; the previous integration approval is not a final artistic approval."
       ],
-      "resolution_evidence": "artwork/001/review.json"
+      "resolution_evidence": "artwork/001/review.json",
+      "commit": "1b89019183198867e88d408debd5f91466fc61d3"
     },
     {
       "scene_id": "013",
@@ -810,17 +850,17 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Four individually reviewed calibration artworks:001,013,037,061;001 remote verification pending",
-    "new_scene_production": "Resume broader catalogue production after001 exact remote assets are verified",
+    "state": "Four of12 planned calibration artworks approved and remotely verified:001,013,037,061",
+    "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "Select next distinct scene after001 remote byte verification; preserve individual approval boundary",
+    "next_artwork": "259 Queen of the Night Bloom: broaden calibration to wet-folded botanical construction",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
       "selection": "owner explicit preference",
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
-    "scene001": "Exact native and processed assets independently approved; individual commit and remote verification pending"
+    "scene001": "Individually committed and exact remote binary bytes verified"
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
@@ -900,7 +940,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Individual001 artwork revision, with exact review history and asset verification; related UI/privacy changes remain a separate checkpoint",
+    "current_chunk": "Native offline privacy policy and current wallpaper-success feedback,with preserved exact runtime87 seven-case outcome and001 actual-byte receipt",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push"
   }
 }

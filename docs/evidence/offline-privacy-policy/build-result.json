@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+    ":app:lintDebug",
+    ":app:assembleDebug",
+    ":app:bundleDebug",
+    ":app:assembleDebugAndroidTest",
+    "--console=plain"
+  ],
+  "started_at_utc": "2026-12-03T15:01:28.524981+00:00",
+  "finished_at_utc": "2026-12-03T15:02:51.304253+00:00",
+  "elapsed_seconds": 82.779,
+  "exit_code": 0,
+  "source_inputs": 149,
+  "source_hashes_unchanged": true,
+  "changed_inputs": [],
+  "log": "/workspace/scratch/96fada439f82/research/offline-policy-android-build.log",
+  "log_sha256": "9768ce6a1b917206b2460ab8d6329c6c1f8c2d5fbd6cdfb912b35d76c0f98fba",
+  "input_snapshot": "/workspace/scratch/96fada439f82/research/offline-policy-build-inputs.json"
+}

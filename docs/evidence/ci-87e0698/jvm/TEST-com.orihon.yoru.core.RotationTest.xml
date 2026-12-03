@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.core.RotationTest" tests="29" skipped="0" failures="0" errors="0" timestamp="2026-12-03T15:59:12.310Z" hostname="ip-10-0-133-179" time="0.393">
+  <properties/>
+  <testcase name="complete ordinary leap and century calendars never repeat a scene" classname="com.orihon.yoru.core.RotationTest" time="0.364"/>
+  <testcase name="missing leap scene never substitutes a new regular draw" classname="com.orihon.yoru.core.RotationTest" time="0.002"/>
+  <testcase name="failed applies can retry an identical candidate without mutation" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="December to January starts a new annual ledger and permits repeats" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="exhaustion cannot retain an expired leap scene" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="empty future ledger recovers after a clock correction" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="year rollback cannot restart a used future deck" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="same local date survives process reconstruction and ignores a changed seed" classname="com.orihon.yoru.core.RotationTest" time="0.004"/>
+  <testcase name="empty content never consumes a scene" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="missing leap scene on first install stays empty" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="selected asset disappearing does not consume a second scene on the same day" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="all regular scenes used is exhausted even when leap scene is not used" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="missed dates do not consume unseen scenes" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="date rollback within year cannot consume a scene or reset the seed" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="out of range available IDs are rejected" classname="com.orihon.yoru.core.RotationTest" time="0.007"/>
+  <testcase name="leap day inserts scene 366 without consuming the next regular scene" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="new available content is merged without replaying used scenes" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="a missing March first regular scene never holds the leap wallpaper" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="seed and year produce deterministic independent annual orders" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="clock rollback from a leap day never displays leap art on February 28" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="leap art alone is unavailable on every ordinary date" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="saved seed ordering stays compatible across compiler and runtime upgrades" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="forward jumps of several years create the actual current year ledger" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="first midyear install starts a regular deck without backfilling history" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="first install on leap day selects the exclusive scene" classname="com.orihon.yoru.core.RotationTest" time="0.002"/>
+  <testcase name="invalid persisted states are rejected rather than silently resetting history" classname="com.orihon.yoru.core.RotationTest" time="0.003"/>
+  <testcase name="permutations contain every regular identity once and never the leap scene" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="regular exhaustion does not prevent the exclusive leap day" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="caller owned available and used sets are not mutated" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

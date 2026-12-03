@@ -12,6 +12,7 @@ name: Android development verification
       - '*.gradle.kts'
       - 'gradle.properties'
       - 'tools/production/**'
+      - 'release/PRIVACY_POLICY.md'
       - 'tools/ci/**'
       - '.github/workflows/android.yml'
   pull_request:
@@ -24,6 +25,7 @@ name: Android development verification
       - '*.gradle.kts'
       - 'gradle.properties'
       - 'tools/production/**'
+      - 'release/PRIVACY_POLICY.md'
       - 'tools/ci/**'
       - '.github/workflows/android.yml'
   workflow_dispatch:

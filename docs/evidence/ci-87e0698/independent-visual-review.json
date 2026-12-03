@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T16:12:31.806791+00:00",
+  "commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "reviewer": "/root/catalogue_art",
+  "reviewer_scope": "Separate actual-pixel review of the CI operator/test author output. Reviewer previously authored parts of the UI and brand; this does not claim independence from all UI implementation.",
+  "verdict": "No newly observed blocking visual defect in these 16 captured frames; preserve the known stale LOCK feedback in the duplicated 08/09 capture.",
+  "source_edits": false,
+  "device": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17,
+    "normal_portrait": {
+      "pixels": [
+        1080,
+        1920
+      ],
+      "dp": [
+        411,
+        731
+      ],
+      "font_scale": 1
+    },
+    "large_text_landscape": {
+      "pixels": [
+        1920,
+        1080
+      ],
+      "dp": [
+        731,
+        411
+      ],
+      "font_scale": 2
+    }
+  },
+  "screenshots": [
+    {
+      "path": "research/ci/87e0698/device/screenshots/00-welcome-system-light.png",
+      "bytes": 274606,
+      "sha256": "884b1978eaecbbcd19dbbe4a2d04a358340d063806241592a1feeda69d515220",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/00-welcome-system-light.json",
+        "bytes": 707,
+        "sha256": "9a4674d9906d024ef4787a7badbbf645e8eb3127669e2daa5e1db5690878477b"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/01-tonight-system-light.png",
+      "bytes": 347125,
+      "sha256": "010b5dc778cdf55d4b0c9e972ae74ff547332291e8f2bf786f03da846a29be21",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/01-tonight-system-light.json",
+        "bytes": 856,
+        "sha256": "159d73c206c1f2d55a97c9222f2d79abb7ce418019e9f11d4fafd31ed8e04f51"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/02-scene-detail-system-light.png",
+      "bytes": 547414,
+      "sha256": "84cff9c57492f84cf027a83bf90c4cca52ec2bf129db2033b1fde029deaf0d16",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/02-scene-detail-system-light.json",
+        "bytes": 861,
+        "sha256": "b1375ce4af5167d62a42fbe77b282dc52f904be9e7f1a4171d3ca9cf19e6d26d"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/03-apply-preview-system-light.png",
+      "bytes": 188834,
+      "sha256": "406f6e155a6e50f8aceec24ef68e012fa9d1dead6f9d6b5dde522a4ef957741f",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/03-apply-preview-system-light.json",
+        "bytes": 862,
+        "sha256": "a5b57bac6300e8e745c83873ef3a4d8833cb8588955c83a782d9a2faaadff716"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/04-collection-system-light.png",
+      "bytes": 616881,
+      "sha256": "eb6702a4c94725af21920d57be632f4e715ed0389b41a08c746feb23a85a59a9",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/04-collection-system-light.json",
+        "bytes": 859,
+        "sha256": "490e92914e24a7c96b50fa384ea473d5b81e17077265fc8f4d60f2db7e225d73"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/05-settings-system-light.png",
+      "bytes": 154230,
+      "sha256": "d9dae2f2199785e65f788b85b1845691f92e326a155cac67007e89c8c39e5b44",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/05-settings-system-light.json",
+        "bytes": 857,
+        "sha256": "6141cc8907bd7abf7aaef32a169c468942dad69e94d7507587569e2e44fa35a7"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/06-privacy-system-light.png",
+      "bytes": 144390,
+      "sha256": "aaf24eb837ae58a02b78e5770f392cb0391e8f886c85a0cb540c0ad07a32406b",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/06-privacy-system-light.json",
+        "bytes": 856,
+        "sha256": "a4767acf44684787368b826178f0abd19d85513c13cf736d037f693a2c4c58c9"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/07-after-real-wallpaper-apply.png",
+      "bytes": 537862,
+      "sha256": "c83e7d84715cfc3ef68dc6b122bc02256b34b5df5c40f4528a61d2d74ad12ff7",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/07-after-real-wallpaper-apply.json",
+        "bytes": 862,
+        "sha256": "d070ccc7fdfd4830c482b7a6bff29127125425d4c5c87949835ae5e39c4bef11"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/08-after-lock-apply.png",
+      "bytes": 541714,
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/08-after-lock-apply.json",
+        "bytes": 852,
+        "sha256": "2e5139496eda9305f64d0dd3ec36c8d3f8a0920980993322e5067235cc7b2d4e"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/09-after-both-apply.png",
+      "bytes": 541714,
+      "sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31",
+      "width": 1080,
+      "height": 1920,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/09-after-both-apply.json",
+        "bytes": 852,
+        "sha256": "5126d7d824118a5e1f8203f39675744bb2fef9d29c47a05541306ed2fb7dd2a3"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 1,
+      "orientation": 1,
+      "screen_width_dp": 411,
+      "screen_height_dp": 731
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/10-tonight-large-type-landscape.png",
+      "bytes": 163549,
+      "sha256": "1c506e1f751e59ba86953d3e7579cf5d44747f2d17299c838816a7d2ee9fd421",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/10-tonight-large-type-landscape.json",
+        "bytes": 864,
+        "sha256": "fb40d1275bb0e9a41df816903c9c3385e6c77661fa548676fb6466d74fb94b63"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/11-detail-large-type-landscape.png",
+      "bytes": 237828,
+      "sha256": "cd9665641d26cd3cd604d614af3dc7e038e8d5e6e52b328a50bd13ba42943103",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/11-detail-large-type-landscape.json",
+        "bytes": 863,
+        "sha256": "9a37f0886061d2098a9aa89776801821b40126cee7e25f494defb30cf33ad726"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/12-apply-large-type-landscape.png",
+      "bytes": 84846,
+      "sha256": "acd387c4b79abe597e18cec5fd41844d712aaa759da903b7e492f19d8e9a8e69",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/12-apply-large-type-landscape.json",
+        "bytes": 862,
+        "sha256": "680a029552b56c5ad02af323084631956ee1457f90461f0b67f41c2ca324c476"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "bytes": 75229,
+      "sha256": "12b5b3887f7c88a0028914b7e4e56dff2818ca125259fdd721703b39c245d0e1",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/12b-apply-destinations-large-type-landscape.json",
+        "bytes": 876,
+        "sha256": "232f5e626fae85d26852dcdbc20725559109beea3397d9ad915ea39d45ab749b"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/13-collection-large-type-landscape.png",
+      "bytes": 93030,
+      "sha256": "57db78318da89b10b7cc58951acff4919cbb3f756824b69bb0390b0aa5b4d1e3",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/13-collection-large-type-landscape.json",
+        "bytes": 867,
+        "sha256": "00c813a2f1f1a2bb7c38694d19468a5f20494b130f4fe538eabbe3d0b504e7be"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    },
+    {
+      "path": "research/ci/87e0698/device/screenshots/14-settings-large-type-landscape.png",
+      "bytes": 120714,
+      "sha256": "6ca054a4ba021c712738c5ceb56e0d96258e67c59cba6ca31b740036b0352a90",
+      "width": 1920,
+      "height": 1080,
+      "sidecar": {
+        "path": "research/ci/87e0698/device/screenshots/14-settings-large-type-landscape.json",
+        "bytes": 865,
+        "sha256": "24e406dda1f53d1b83e0a4ec6db3d81c523e9dc0b38de7caf7763a11e9944e3b"
+      },
+      "hash_and_dimensions_match_sidecar": true,
+      "actual_pixels_inspected": true,
+      "font_scale": 2,
+      "orientation": 2,
+      "screen_width_dp": 731,
+      "screen_height_dp": 411
+    }
+  ],
+  "observations": [
+    {
+      "files": [
+        "00-welcome-system-light.png"
+      ],
+      "finding": "The newly captured Welcome frame contains the decoded full scene 037 portrait, complete two-line heading/body, daily rotation switch and full Enter Yoru button. It is not an Opening/loading frame.",
+      "scope": "Capture sidecar identifies ArtworkMemorySmokeTest before onboarding; this visual review makes no memory-performance claim."
+    },
+    {
+      "files": [
+        "01-tonight-system-light.png",
+        "02-scene-detail-system-light.png"
+      ],
+      "finding": "Tonight shows the complete scene 037 portrait, title/category, set action and favorite control above navigation. Detail shows the complete portrait and sticky set action. No visible clipping of those actions or the principal artwork was found."
+    },
+    {
+      "files": [
+        "03-apply-preview-system-light.png"
+      ],
+      "finding": "Dark manual-apply dialog shows its explanation, Home/Lock/Both and both actions clearly in portrait."
+    },
+    {
+      "files": [
+        "04-collection-system-light.png"
+      ],
+      "finding": "Collection shows a count of 4, search/category/Saved controls and the visible 001/013 tiles. The lower portions and captions of those tall tiles extend beyond this captured viewport. No 061 tile is visible in this frame.",
+      "scope": "The count is installed development content, not four approved artworks. Separate packaging evidence records approved 013/037/061 plus provisional 001."
+    },
+    {
+      "files": [
+        "05-settings-system-light.png",
+        "06-privacy-system-light.png"
+      ],
+      "finding": "The captured settings controls and existing privacy-summary dialog are dark and legible. This privacy frame shows the original summary and Close action only.",
+      "scope": "No claim that the newly added full offline policy, About, notices or support destination was visually tested."
+    },
+    {
+      "files": [
+        "07-after-real-wallpaper-apply.png"
+      ],
+      "finding": "The frame is Tonight displaying manually chosen 001 with full portrait, caption and set/favorite controls. No success snackbar is visible in 07.",
+      "scope": "HOME success comes from the raw successful case and platform/persisted ID evidence, not from a visible HOME caption."
+    },
+    {
+      "files": [
+        "08-after-lock-apply.png",
+        "09-after-both-apply.png"
+      ],
+      "finding": "Both files contain identical pixels and show the same Lock-screen wallpaper set snackbar over Tonight. 09 is a stale-feedback capture, not visual confirmation of BOTH.",
+      "scope": "This is the known pre-feedback-fix issue. Do not infer a BOTH platform failure: the separate passed case and OS/persisted IDs support that operation."
+    },
+    {
+      "files": [
+        "10-tonight-large-type-landscape.png",
+        "11-detail-large-type-landscape.png"
+      ],
+      "finding": "At recorded font scale 2.0 and 731×411dp landscape, the scrolled Tonight frame shows its caption and complete set/favorite/navigation controls. Some upper content is outside this scrolled frame. Detail preserves the full portrait and its sticky set action."
+    },
+    {
+      "files": [
+        "12-apply-large-type-landscape.png",
+        "12b-apply-destinations-large-type-landscape.png"
+      ],
+      "finding": "The initial Apply body continues beyond the visible explanation. In the actual scrolled 12b frame, Home, Lock and Both are all visible, Both is selected, and Set wallpaper and Cancel remain fully visible. This is direct pixel evidence for the repaired scrollable-body reachability at this configuration."
+    },
+    {
+      "files": [
+        "13-collection-large-type-landscape.png"
+      ],
+      "finding": "The Collection heading/count, search, selected category text, Saved and navigation are visible at 200% font scale. No artwork tile is visible in this captured frame.",
+      "scope": "Do not claim large-font gallery-tile interaction or 061 rendering from this image."
+    },
+    {
+      "files": [
+        "14-settings-large-type-landscape.png"
+      ],
+      "finding": "The scrolled settings frame shows the rotation toggle/text, complete Home/Lock/Both destination controls and navigation. A preceding heading is partly outside the top of the scrolled viewport, as expected.",
+      "scope": "Uncaptured lower settings and dialog states are not covered."
+    }
+  ],
+  "supporting_records": {
+    "instrumentation_result": {
+      "path": "research/ci/87e0698/device/instrumentation-result.json",
+      "bytes": 1793,
+      "sha256": "387bee0418848c443064885c757b06e55e72c87213d312f0430d1a46bdd2f826"
+    },
+    "observed_raw_test_result": {
+      "started": 7,
+      "completed": 7,
+      "passed": 7,
+      "failed": 0,
+      "source_is_runner_record_not_this_review": true
+    },
+    "home_apply_record": {
+      "path": "research/ci/87e0698/device/screenshots/wallpaper-apply.json",
+      "bytes": 861,
+      "sha256": "965d03acc4b700097365bda6edff7b81d568d57dc6d32adc146ef9c612f6ae81"
+    },
+    "home_ids": {
+      "before": 0,
+      "after": 2,
+      "persisted": 2
+    },
+    "lock_both_record": {
+      "path": "research/ci/87e0698/device/screenshots/wallpaper-destinations.json",
+      "bytes": 1226,
+      "sha256": "de1cf4dad7027dba8328e18491f8c6a9ae2e40b047133692b09924a059ee6f59"
+    },
+    "lock_both_ids": [
+      {
+        "surface": "LOCK",
+        "scene_id": 1,
+        "home_before": 2,
+        "home_after": 2,
+        "lock_before": 0,
+        "lock_after": 3,
+        "persisted_ownership": {
+          "home": 2,
+          "lock": 3
+        }
+      },
+      {
+        "surface": "BOTH",
+        "scene_id": 1,
+        "home_before": 2,
+        "home_after": 4,
+        "lock_before": 3,
+        "lock_after": -1,
+        "persisted_ownership": {
+          "home": 4,
+          "lock": -1
+        }
+      }
+    ],
+    "configuration_restoration": {
+      "path": "research/ci/87e0698/device/screenshots/configuration-restoration.json",
+      "bytes": 1223,
+      "sha256": "e3b3711d4759ed9bc96f0b9f1f42aae903462c7af66c2938d1d550e7daf101e3"
+    },
+    "packaging_record": {
+      "path": "research/ci/87e0698/packaged-assets-verification.json",
+      "bytes": 1439,
+      "sha256": "eded9688d37cdf491a7ff6a51b059aaf38af7eafa20aa939f57354514aaae737"
+    },
+    "packaging_scope": {
+      "approved_count": 3,
+      "provisional_count": 1,
+      "content_mode": "development_studies",
+      "scene061_bytes_recorded": true,
+      "scene061_tile_visible_in_reviewed_frames": false
+    }
+  },
+  "known_capture_issue": {
+    "files": [
+      "08-after-lock-apply.png",
+      "09-after-both-apply.png"
+    ],
+    "identical_sha256": "84bbb24bd6f0868be772216019fcdf32962dba7427ec78488c6a7580ca077b31",
+    "observed_message": "Lock-screen wallpaper set.",
+    "interpretation": "Both-operation success is supported by its passed case and platform/persisted IDs only. This duplicate is not suitable as a BOTH success promotional screenshot.",
+    "reported_to_release_reviewer": true
+  },
+  "limits": [
+    "All claims concern the actual captured debug emulator frames and recorded configurations.",
+    "No TalkBack, keyboard focus, motion preference, OEM behavior, physical display, battery or performance verdict follows from these pixels.",
+    "Point-in-time memory fields in sidecars were not interpreted as performance measurements by this visual review.",
+    "No full offline privacy-policy, software-notices, About, native splash or actual launcher screen is present in these 16 PNGs.",
+    "No artwork approval or collection-completion claim is granted by a successful UI capture.",
+    "No new source changes, generation, app interaction or CI execution was performed by this reviewer."
+  ]
+}

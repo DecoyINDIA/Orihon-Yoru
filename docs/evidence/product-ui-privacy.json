@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "status": "verified_local_integration_pending_exact_published_device_run",
+  "scope": "Full offline policy access and latest completed-wallpaper feedback, with canonical asset inputs and matching device assertions. No production-release claim.",
+  "base_runtime_commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "implementation": {
+    "privacy": {
+      "canonical_source": "release/PRIVACY_POLICY.md",
+      "asset": "privacy-policy.md",
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "bytes": 4373,
+      "entry": "Settings > Privacy > Read the full privacy policy",
+      "presentation": "Native permanently dark dialog, selectable headings/paragraphs and visible support URL; bounded scrolling with persistent Close action. No WebView, new dependency, backend or network permission.",
+      "support": "Existing fixed public GitHub issue-tracker URL and external-link failure handling retained. No email or legal identity invented.",
+      "packaging": "One canonical UTF-8 source; staging copies exact bytes and rejects invalid, empty, missing or changed policy inputs. Both Gradle asset tasks explicitly include the file; both workflow push/PR filters include its exact path."
+    },
+    "feedback": {
+      "observed_problem": "The actualfd36455 LOCK and BOTH app captures displayed the same stale LOCK status despite correct distinct OS/persisted wallpaper IDs. HOME also had a normal overlay-triggered Activity recreation before its capture.",
+      "change": "One saveable semantic WallpaperTarget enum plus sequence identifies the active wallpaper-success event. Current resources resolve its message. A changed effect key cancels the previous displayed/queued success; only normal completion of the same event clears saved state.",
+      "preserved": "Wallpaper selection/application/persistence transactions, busy state and error handling are unchanged.",
+      "limits": "Only feedback already delivered into saved UI state is restored. A callback cancelled before delivery is outside that restoration guarantee; actual HOME timing is covered by the pending positive-feedback device check."
+    }
+  },
+  "verification": {
+    "build": {
+      "command": [
+        "/workspace/scratch/96fada439f82/research/toolchain/run-gradle.sh",
+        "-I",
+        "/workspace/scratch/96fada439f82/research/offline-policy-verification/verify-policy-inputs.init.gradle",
+        "--no-configuration-cache",
+        "verifyPolicyPackagingInputs",
+        ":app:lintDebug",
+        ":app:assembleDebug",
+        ":app:bundleDebug",
+        ":app:assembleDebugAndroidTest",
+        "--console=plain"
+      ],
+      "base_commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+      "finished_head": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+      "started_utc": "2026-12-03T16:04:02.483702+00:00",
+      "finished_utc": "2026-12-03T16:05:35.091551+00:00",
+      "elapsed_seconds": 92.608,
+      "exit_code": 0,
+      "source_count": 192,
+      "source_inputs_unchanged": true,
+      "changed_inputs": [],
+      "init_script_sha256": "11df76c3b7409c936d35b6cbda010def4a3af8d7ab9efb13a694bbb7db82cb99",
+      "qualification": "Local combined UI/privacy checkpoint including the previously committed runtime source. No Android device execution or new JVM unit-test execution is claimed.",
+      "gradle_policy_input_evidence": {
+        "policy": "release/PRIVACY_POLICY.md",
+        "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+        "bytes": 4373,
+        "tasks": [
+          {
+            "task": ":app:prepareDebugArt",
+            "policy_declared_as_input": true
+          },
+          {
+            "task": ":app:prepareReleaseArt",
+            "policy_declared_as_input": true
+          }
+        ]
+      },
+      "evidence": "docs/evidence/product-ui-privacy/build-result.json",
+      "log": "docs/evidence/product-ui-privacy/build.txt"
+    },
+    "production_and_similarity_fixtures": {
+      "passed": 46,
+      "failures": 0,
+      "elapsed_seconds": 4.577,
+      "evidence": "docs/evidence/product-ui-privacy/production-tests.txt"
+    },
+    "host_protocol_and_artifact_fixtures": {
+      "passed": 32,
+      "failures": 0,
+      "elapsed_seconds": 0.1,
+      "evidence": "docs/evidence/product-ui-privacy/host-tests.txt",
+      "scope": "Includes enumeration of the actual two Kotlin test classes against all seven unchanged expected identities."
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "warning_ids": {
+        "GradleDependency": 2,
+        "MonochromeLauncherIcon": 1,
+        "NewerVersionAvailable": 1,
+        "ObsoleteSdkInt": 1,
+        "OldTargetApi": 1,
+        "UnusedResources": 15,
+        "UseKtx": 1
+      },
+      "new_warning_ids_or_counts_since_prior_local_policy_checkpoint": false,
+      "evidence": "docs/evidence/product-ui-privacy/lint-debug.xml",
+      "assessment": "All warning IDs and counts match the prior local policy checkpoint. Existing dependency, target/API, unused-resource and launcher-icon advisories remain; this change introduces no additional lint finding."
+    },
+    "artifact_integrity": {
+      "exact_policy_bytes_in_apk_and_aab": true,
+      "wallpaper_and_thumbnail_hashes_match_build_input_snapshot": true,
+      "all_zip_entries_read_without_crc_failure": true,
+      "bundled_approved_artworks": 3,
+      "bundled_provisional_artworks": 1,
+      "qualification": "This exact local build contains the previous001 study, plus approved013/037/061. A later001 replacement must not inherit this binary identity."
+    },
+    "permissions": {
+      "evidence": "docs/evidence/product-ui-privacy/apk-permissions.txt",
+      "finding": "Actual APK permission dump contains only SET_WALLPAPER, RECEIVE_BOOT_COMPLETED, WAKE_LOCK and the signature-protected app compatibility permission; no new network, media, foreground-service, notification or exact-alarm permission."
+    },
+    "workflow_validation": {
+      "evidence": "docs/evidence/privacy-workflow-inputs.json",
+      "actionlint_exit_code": 0,
+      "actual_added_filter_lines": 4
+    },
+    "independent_reviews": [
+      "docs/evidence/product-ui-privacy/feedback-source-review.json",
+      "docs/evidence/product-ui-privacy/feedback-test-review.json",
+      "docs/evidence/product-ui-privacy/privacy-coverage-review.json",
+      "docs/evidence/offline-privacy-policy/ui-source-review.json"
+    ],
+    "app_and_core_jvm_tests": "Not rerun for this UI/packaging-only checkpoint. The runtime commit has separate exact test evidence; no new78-test execution is claimed here.",
+    "new_device_assertions_executed": false
+  },
+  "device_scope": {
+    "expected_cases": 7,
+    "plan_sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+    "new_test_identity_added": false,
+    "privacy_assertions": [
+      "Load the full canonical policy through existing portrait Privacy flow; require complete headings and actual installed-asset hash.",
+      "At actual200-percent font/landscape, scroll to Retention and deletion, Changes and contact and final enabled/clickable support control with Role.Button semantics; keep Close reachable.",
+      "Capture the actual dark full-policy and final-section/control frames. Do not open or contact the external service."
+    ],
+    "feedback_assertions": [
+      "Require positively displayed exact HOME/LOCK/BOTH message before respective capture.",
+      "Observe LOCK feedback, explicitly recreate Activity, then require the restored LOCK message before capture08.",
+      "Retain all existing OS ID, persisted ownership/history and journal assertions."
+    ],
+    "qualifications": [
+      "These new assertions are compiled, not executed by this local record.",
+      "Exact-message waits do not measure immediate replacement latency.",
+      "Text selection handles, TalkBack navigation, external support availability and physical-device behavior are not established."
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "ab43d9f19d6efedf90149af1bc8da41299bcf6fba90e81c0233699a25c49af90",
+      "bytes": 15396994,
+      "kind": "APK",
+      "variant": "debug",
+      "production_signed": false,
+      "zip_integrity_pass": true,
+      "policy_entry": "assets/privacy-policy.md",
+      "canonical_policy_exact_match": true,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "policy_bytes": 4373,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "approved_count": 3,
+      "provisional_count": 1,
+      "bundled_artwork": [
+        {
+          "scene_id": "001",
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        },
+        {
+          "scene_id": "013",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+        },
+        {
+          "scene_id": "037",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "thumbnail_sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+        },
+        {
+          "scene_id": "061",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "thumbnail_sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/bundle/debug/app-debug.aab",
+      "sha256": "98ca08f7f8dacf6f551fe585724aec3b05031d6ff345179caddbdb2761384222",
+      "bytes": 13468882,
+      "kind": "AAB",
+      "variant": "debug",
+      "production_signed": false,
+      "zip_integrity_pass": true,
+      "policy_entry": "base/assets/privacy-policy.md",
+      "canonical_policy_exact_match": true,
+      "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+      "policy_bytes": 4373,
+      "catalogue_entries": 366,
+      "content_mode": "development_studies",
+      "approved_count": 3,
+      "provisional_count": 1,
+      "bundled_artwork": [
+        {
+          "scene_id": "001",
+          "artwork_status": "provisional",
+          "wallpaper_sha256": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+          "thumbnail_sha256": "560e1b64ba564cf6cb2cd1d16a258493d414dbd6c5abd451f975b5aee09d6fd8"
+        },
+        {
+          "scene_id": "013",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485",
+          "thumbnail_sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+        },
+        {
+          "scene_id": "037",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "thumbnail_sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+        },
+        {
+          "scene_id": "061",
+          "artwork_status": "approved",
+          "wallpaper_sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda",
+          "thumbnail_sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+        }
+      ]
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "bb89aa095b3db26fc30c27722cc29d382fd91baeb6d771e2eb43cabdb34d64e7",
+      "bytes": 1205773,
+      "kind": "instrumentation APK",
+      "variant": "androidTest/debug",
+      "seven_case_plan_sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "new_policy_feedback_cases_executed": false
+    }
+  ],
+  "pending_required_source_integration": [],
+  "remaining_release_dependencies": [
+    "Availability and suitability of an active public policy URL and its actual Play Console entry/publication remain unverified; existing public repository resources can be assessed.",
+    "Final release signing, complete366-artwork collection and final release/device qualification remain separate gates."
+  ],
+  "historical_policy_checkpoint": "docs/evidence/offline-privacy-policy/pre-integration-checkpoint.json",
+  "source_sha256": {
+    "app/build.gradle.kts": "1986d1b6299a774b25c4bdefdda5e2abd044d463909b22b03edbe73f627f1787",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "e9bc5ead266862ada3bfa991847d77b11ddbfdf8ba26dbee0278a422bb6219fc",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "c90b4898553b479680c3161e87c47a1ecd6476257725d662708b7fd1fe141497",
+    "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt": "28e23f17dc46df164844ebc3dc48b42ee5251e4bd578228ee9f483a166162582",
+    "app/src/main/res/values/strings.xml": "ccff43f459d883da635dbe6522d34c99f78f2a75a98db56f262a3af88e1025de",
+    "tools/production/prepare_app_assets.py": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905",
+    "tools/production/test_production.py": "fb51e409c24ae02890f8eaf5a80b8f94f04ccb1644d91374333c890c1cf5cdc3",
+    "release/PRIVACY_POLICY.md": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "release/PLAY_DECLARATIONS.md": "5b0b63bf8774e779c9597e9732c994dc87ca058979851522de71000aa7a21a6a",
+    "docs/BUILDING.md": "09d1d05c45d5405f72f25030675ac11bae265002dce7835e5dcf1078febb723c",
+    ".github/workflows/android.yml": "ed4f4bdcacda433ddedce35aeff0230251fc07ba41f03d3b25fc15278abe6606",
+    ".github/workflows/content.yml": "7e7755c08e372bd566ca6e94939124611ebe3b38023b92a614c31121abddebb4"
+  },
+  "evidence_sha256": {
+    "docs/evidence/product-ui-privacy/apk-permissions.txt": "d758e7d9bd5052ddb8134dab71c32ee365ca7cef08c57199078d376e596747aa",
+    "docs/evidence/product-ui-privacy/artifacts.json": "4d60dcb3206d3c6b40bb638e5b6361ebbabcc471f0457ee15e63a7af4e9db241",
+    "docs/evidence/product-ui-privacy/build-inputs.json": "507238c8eabb4feba176ec65264cddcd0e13ef5aa8396af46e8031ce34b1a66b",
+    "docs/evidence/product-ui-privacy/build-result.json": "254d0f743040c2a1491aa6165d2033dfbbda6600da8629e1709b0feb41c301a6",
+    "docs/evidence/product-ui-privacy/build.txt": "eb2d2ec0b0273c834fb4b6a8da4e3e0a2ed730cdc0bafe031ed86dfb206f7360",
+    "docs/evidence/product-ui-privacy/feedback-baseline-diagnosis.json": "7bc92e070ea5e5692b2bc0451f1ac7344091a325e2afeeedbe8381b051561596",
+    "docs/evidence/product-ui-privacy/feedback-source-review.json": "3f26704f1a83eb71d3a8684d87c28493bd2214869220d02e927fdb4fbd5656a7",
+    "docs/evidence/product-ui-privacy/feedback-test-review.json": "b5b14aca4c9aaf73fa0008c55a136fc8e0824a65689ccae7d2c884885435f1b4",
+    "docs/evidence/product-ui-privacy/host-tests.txt": "4a5c9373823b9a258870d768ca4ba0e8a5586cfeb6ac17c77c4d5b642200d080",
+    "docs/evidence/product-ui-privacy/lint-debug.xml": "2cb72aaaced9d8bf1946576158e412f3c61498dba7a4bb55f1f5088528bdf503",
+    "docs/evidence/product-ui-privacy/privacy-coverage-review.json": "667fd436476ec7f71318500f1a15269fec8cbe369ecc29e117b030cbae659478",
+    "docs/evidence/product-ui-privacy/production-tests.txt": "3bfa41f09077000587c40b270e9e2858fec7168c83d6cac45be9e9465a43225b",
+    "docs/evidence/product-ui-privacy/verify-policy-inputs.init.gradle": "11df76c3b7409c936d35b6cbda010def4a3af8d7ab9efb13a694bbb7db82cb99"
+  }
+}

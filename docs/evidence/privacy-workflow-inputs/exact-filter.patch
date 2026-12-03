@@ -1,0 +1,36 @@
+--- a/.github/workflows/android.yml
++++ b/.github/workflows/android.yml
+@@ -12,6 +12,7 @@
+       - '*.gradle.kts'
+       - 'gradle.properties'
+       - 'tools/production/**'
++      - 'release/PRIVACY_POLICY.md'
+       - 'tools/ci/**'
+       - '.github/workflows/android.yml'
+   pull_request:
+@@ -24,6 +25,7 @@
+       - '*.gradle.kts'
+       - 'gradle.properties'
+       - 'tools/production/**'
++      - 'release/PRIVACY_POLICY.md'
+       - 'tools/ci/**'
+       - '.github/workflows/android.yml'
+   workflow_dispatch:
+--- a/.github/workflows/content.yml
++++ b/.github/workflows/content.yml
+@@ -7,6 +7,7 @@
+       - 'artwork/**'
+       - 'catalogue/**'
+       - 'tools/production/**'
++      - 'release/PRIVACY_POLICY.md'
+       - 'docs/MASTER_ARTWORK_CATALOGUE.txt'
+       - 'docs/ORIGAMI_FIRST_ART_DIRECTION.md'
+       - '.github/workflows/content.yml'
+@@ -15,6 +16,7 @@
+       - 'artwork/**'
+       - 'catalogue/**'
+       - 'tools/production/**'
++      - 'release/PRIVACY_POLICY.md'
+       - 'docs/MASTER_ARTWORK_CATALOGUE.txt'
+       - 'docs/ORIGAMI_FIRST_ART_DIRECTION.md'
+       - '.github/workflows/content.yml'

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-03",
+  "reviewer": "release_review",
+  "scope": "Narrow independent source review of the semantic wallpaper-feedback target delta before the coordinated build.",
+  "current_combined_yoru_app_sha256": "c90b4898553b479680c3161e87c47a1ecd6476257725d662708b7fd1fe141497",
+  "delta_patch_sha256": "d84ee510d30c818f4923e2f11fceb907b1a5e6807ff09d30b602bcf709abd478",
+  "findings": [
+    "Saved feedback now holds the semantic WallpaperTarget enum rather than a build-specific R.string integer. The displayed text resolves through the current resources inside the effect.",
+    "The enum follows the existing saveable destination/information pattern. The event sequence still distinguishes repeated identical targets.",
+    "A changed target or sequence cancels the previous wallpaper feedback effect. Only normal completion of the same current event clears saved state; cancellation does not erase a newer event.",
+    "The delta retains the source-reviewed cancellation, UI-state restoration and explicit callback-lifetime limits. Wallpaper transactions and error handling are unchanged by this delta."
+  ],
+  "unresolved_blocking_findings": [],
+  "verification_limits": [
+    "This review is source-only; affected compilation and actual exact-message/recreation device execution remain pending.",
+    "The current combined file includes the separate offline-policy UI, whose integration is being verified in the same planned UI checkpoint.",
+    "The active87e0698 seven-case run uses immutable prior source and must be preserved before this checkpoint is published."
+  ]
+}

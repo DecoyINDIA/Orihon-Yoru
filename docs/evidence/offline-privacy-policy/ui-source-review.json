@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-03T14:58:32.407912+00:00",
+  "reviewer": "catalogue_art independent source reviewer",
+  "scope": "Bounded read-only review of the new offline policy composable and its existing InformationDialog/link/error integration. No runtime, accessibility-device or legal-compliance verdict.",
+  "inputs": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt",
+      "sha256": "28e23f17dc46df164844ebc3dc48b42ee5251e4bd578228ee9f483a166162582"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "sha256": "47e3af039ca0519ce3562b141c25b83cf76f30ddad8492797e67ac4ebb8a7ade"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "ccff43f459d883da635dbe6522d34c99f78f2a75a98db56f262a3af88e1025de"
+    },
+    {
+      "path": "release/PRIVACY_POLICY.md",
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7"
+    }
+  ],
+  "finding": "No concrete source defect requiring a change found in this scope.",
+  "observations": [
+    "The canonical policy currently contains headings, paragraphs and one HTTPS Markdown support link, matching the deliberately narrow renderer. Its body is presented as native Text without maxLines or ellipsis.",
+    "The policy asset is read explicitly as UTF-8 on Dispatchers.IO. The UI introduces no WebView or network fetch for reading the policy.",
+    "The existing AlertDialog text Column is bounded to at most 480dp and vertically scrollable. The new policy content lives within it. A key per Information page resets the remembered scroll state when changing pages.",
+    "SelectionContainer wraps all policy blocks. Headings receive heading semantics. The support Markdown link is expanded to a visible label and URL, so copying does not depend on an external link handler.",
+    "The 48dp-minimum support button delegates to the existing fixed support resource and ACTION_VIEW handler. A missing handler uses the existing dark overlay error dialog; the full policy is not discarded.",
+    "Loading and read-failure strings use a polite live region. The parent Close action remains present during either state.",
+    "The Privacy summary remains intact with a 48dp-minimum Read the full privacy policy action. PrivacyPolicy is appended to the enum, preserving the first four Settings information pages."
+  ],
+  "canonical_shape": {
+    "heading_levels": [
+      1,
+      2
+    ],
+    "https_markdown_links": 1
+  },
+  "explicitly_unverified": [
+    "Compilation/lint and byte-identical APK/AAB packaging are owned by engineering’s verification, not certified by this source review.",
+    "Actual 200% font and short-landscape reachability/scrolling remain pending a completed device run.",
+    "Text-selection handles, copy behavior, TalkBack heading navigation and nested error-dialog focus have not been exercised on a device.",
+    "The policy’s legal completeness and public URL/Play account requirements are outside this UI review."
+  ],
+  "source_changes_made": false,
+  "tests_added_or_run": false
+}

@@ -1,0 +1,84 @@
+{
+  "commit": "87e0698a2b3b4badb598486afcfbdfc42d9f008c",
+  "method": "Exact local Git objects for the remotely verified commit; no working-tree content substituted.",
+  "files": [
+    {
+      "path": "tools/ci/device-test-plan.json",
+      "bytes": 1109,
+      "sha256": "d522710de29bd26028103594219fd148f65edee9c9e17f0ad6802647a7cc42e7",
+      "git_blob": "bc1f7352e7bd43653f5dfd7991f3aa6a32fa5cc2"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+      "bytes": 13391,
+      "sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+      "git_blob": "d72f4046ab1ac54de543be4bf930d5ebceb4d1e7"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "bytes": 48752,
+      "sha256": "0c0706a665db817c60e72e4d982242d0044cbe62a8f5d19ee1fa17c644a4f000",
+      "git_blob": "065a73223bb18e076f91b5a88391f8c11f97ecab"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/LayoutTestProbe.kt",
+      "bytes": 9900,
+      "sha256": "749f737b40786bef1af7b80ef0352c356934b13116dba8ba08657c5e58ad8c57",
+      "git_blob": "8fdc8ee4fc2f0836e6eca4e1cb354ce369e86670"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/YoruApplication.kt",
+      "bytes": 898,
+      "sha256": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+      "git_blob": "96d1531ef5d0f7f2ff7536728c03840d069fff46"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt",
+      "bytes": 1484,
+      "sha256": "032cb849a4ef65659bba4eaa5f742bcd1f089ac52f8f5e6b756eb3ab427cca72",
+      "git_blob": "64c8895b5e63d508fd0af89ebca8903b4c1493c8"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt",
+      "bytes": 3564,
+      "sha256": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+      "git_blob": "67cf1344e830ef06a6e4b481246e59e5ec5603bb"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "bytes": 44219,
+      "sha256": "093928c477e708462363cc0b021adc70c10bcabf0507c54d64f83c558feb3b7e",
+      "git_blob": "6ef894257c2ff90449a6584d54f38034f9acbeee"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt",
+      "bytes": 6820,
+      "sha256": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+      "git_blob": "372981a327dd7ba5e3e81183f7761dfbeaa4b48d"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "bytes": 5589,
+      "sha256": "3d3728ad4be35f62571712bd1ff47cbe7125b674483a98df329c503f51d85440",
+      "git_blob": "e3c463817e62eac64ec67c55235bf8aa47a6172c"
+    },
+    {
+      "path": "tools/production/prepare_app_assets.py",
+      "bytes": 6141,
+      "sha256": "f8fdab07714733dc9116a6606789ea00b40dd7eda9cfc41628760e4953089597",
+      "git_blob": "edabfe3e74f328b39293be76fea9e41eacf2a3b6"
+    },
+    {
+      "path": ".github/workflows/android.yml",
+      "bytes": 6735,
+      "sha256": "69dd5a05e1f79a33a1812226dd8a5d6489f61ea01b9bf9661f92fdab71b17ad1",
+      "git_blob": "2c33a94c8008da99d929711f867349456aa43e47"
+    },
+    {
+      "path": ".github/workflows/content.yml",
+      "bytes": 2053,
+      "sha256": "4089d64c8394646c11e8a9a7414870add3ba39ba5700f45bc05c2ef7518aba1d",
+      "git_blob": "60d946fe221ec01bd148a1bdab052e7a3420bfff"
+    }
+  ]
+}
