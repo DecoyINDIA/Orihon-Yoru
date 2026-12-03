@@ -24,7 +24,7 @@
     ],
     "note": "One two-composition study call and one final portrait call followed the two historical attempts. The selected portrait was safely cropped to exact9:20 without synthesizing or stretching pixels."
   },
-  "remote_verification": "Pending individual recalibration commit and actual remote binary receipt",
+  "remote_verification": "Exact lossless encoding independently approved; individual commit and actual fetched remote binary verification pending. Historical artistic approval is unchanged.",
   "native_source": {
     "file": "source-native.png",
     "width": 817,
@@ -46,8 +46,8 @@
     "width": 810,
     "height": 1800,
     "mode": "RGB",
-    "bytes": 99186,
-    "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+    "bytes": 1128882,
+    "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
   },
   "thumbnail": {
     "file": "thumbnail.webp",
@@ -63,5 +63,22 @@
     "reason": "Replace separately displayed boats with a specific moment of release, coherent folded structure, selective light and spatial hierarchy",
     "owner_approval_claimed": false,
     "historical_records": "alternates/provisional-13dd4cf/README.json"
+  },
+  "delivery_encoding_revision": {
+    "revision": 1,
+    "status": "approved_exact_assets_pending_remote_verification",
+    "scope": "Encoding only; exact source, cropped master, thumbnail, composition and focal point retained.",
+    "format": "lossless WebP",
+    "decoded_rgb_equals_approved_master": true,
+    "approved_master_equals_native_crop": true,
+    "source_crop_box": [
+      3,
+      64,
+      813,
+      1864
+    ],
+    "previous_published_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "published_receipt": "production/receipts/037-recalibrated.json",
+    "history": "history/encoding-q94/archive-manifest.json"
   }
 }

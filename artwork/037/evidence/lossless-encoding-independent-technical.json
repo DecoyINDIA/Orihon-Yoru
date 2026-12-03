@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "verified_at_utc": "2026-12-03T18:03:11.282136+00:00",
+  "scope": "Read-only technical verification of frozen lossless encoding revision, with no new production crop or encoding written by reviewer.",
+  "frozen_manifest": {
+    "path": "research/reviews/037-lossless-task-freeze.json",
+    "bytes": 4887,
+    "sha256": "1c727fa44d438fd414e39c47251e0f3b94aa70c0644ea64a43fc343f4c5f735a"
+  },
+  "frozen_product_files_checked": 17,
+  "frozen_preserved_inputs_checked": 5,
+  "inputs": {
+    "source-native.png": {
+      "path": "orihon-yoru/artwork/037/source-native.png",
+      "bytes": 1806621,
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+    },
+    "master.png": {
+      "path": "orihon-yoru/artwork/037/master.png",
+      "bytes": 1417626,
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
+    },
+    "wallpaper.webp": {
+      "path": "orihon-yoru/artwork/037/wallpaper.webp",
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+    },
+    "thumbnail.webp": {
+      "path": "orihon-yoru/artwork/037/thumbnail.webp",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    },
+    "metadata.json": {
+      "path": "orihon-yoru/artwork/037/metadata.json",
+      "bytes": 2850,
+      "sha256": "4aac5ad089d70dfad173b9a5549c9ac0372e9aa2bac6eb103164d09130e965f0"
+    },
+    "processing.json": {
+      "path": "orihon-yoru/artwork/037/processing.json",
+      "bytes": 10319,
+      "sha256": "5e85425dd68293b84421f27758fba1835ac203918416e70469f32d8b9df2ef5b"
+    },
+    "review.json": {
+      "path": "orihon-yoru/artwork/037/review.json",
+      "bytes": 8987,
+      "sha256": "1f5769856ba1d6feb75a694f4a0668a8a0e0c2aca403bbd4e272920b875533ef"
+    }
+  },
+  "native_source_dimensions": [
+    817,
+    1926
+  ],
+  "master_dimensions": [
+    810,
+    1800
+  ],
+  "source_crop_exclusive_box": [
+    3,
+    64,
+    813,
+    1864
+  ],
+  "cropped_source_pixels_equal_entire_master": true,
+  "thumbnail_dimensions": [
+    360,
+    800
+  ],
+  "decoded_rgb_equal_entire_master": true,
+  "decoded_rgb_sha256": "35d318d4240907132f9bfeed87369da80a60ed3cf867bb2a894871c34adfe2d0",
+  "lossless_wallpaper_byte_reproduced": true,
+  "retained_thumbnail_bytes_reproduced_using_documented_historical_recipe": true,
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "format": "WEBP",
+    "wallpaper": {
+      "lossless": true,
+      "method": 6,
+      "quality": "omitted"
+    },
+    "thumbnail": {
+      "resize": [
+        360,
+        800
+      ],
+      "resampling": "LANCZOS",
+      "quality": 92,
+      "method": 6
+    }
+  },
+  "git_provenance": [
+    {
+      "path": "artwork/037/source-native.png",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/037/master.png",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/037/thumbnail.webp",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/037/review-processed.json",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "byte_identical": true
+    },
+    {
+      "path": "artwork/037/review-root.json",
+      "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "byte_identical": true
+    }
+  ],
+  "prior_wallpaper": {
+    "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "bytes": 99186,
+    "equals_published_commit": true
+  },
+  "archive": {
+    "manifest": {
+      "path": "orihon-yoru/artwork/037/history/encoding-q94/archive-manifest.json",
+      "bytes": 8799,
+      "sha256": "f98b38f1dea30e4029a121abe6fd1d51687982bf37e60262a7ed331b4aa14c0a"
+    },
+    "records_verified_against_declared_local_git_origin": 6,
+    "other_preexisting_scene_files_byte_unchanged": 23,
+    "unchanged_paths": [
+      "artwork/037/alternates/provisional-13dd4cf/README.json",
+      "artwork/037/alternates/provisional-13dd4cf/metadata-at-main.json",
+      "artwork/037/alternates/provisional-13dd4cf/review-at-main.json",
+      "artwork/037/calibration-studies-prompt.txt",
+      "artwork/037/creative-brief.json",
+      "artwork/037/evidence/037-9x16-comparison.png",
+      "artwork/037/evidence/037-9x20-comparison.png",
+      "artwork/037/evidence/037-9x22-comparison.png",
+      "artwork/037/evidence/packaging-validation.json",
+      "artwork/037/evidence/processing-before-review.json",
+      "artwork/037/evidence/production-validation.json",
+      "artwork/037/master.png",
+      "artwork/037/portrait-prompt.txt",
+      "artwork/037/prompt.txt",
+      "artwork/037/recomposition-prompt.txt",
+      "artwork/037/review-attempt1.json",
+      "artwork/037/review-before-excellence-directive.json",
+      "artwork/037/review-composition-studies.json",
+      "artwork/037/review-composition.json",
+      "artwork/037/review-processed.json",
+      "artwork/037/review-root.json",
+      "artwork/037/source-native.png",
+      "artwork/037/thumbnail.webp"
+    ]
+  },
+  "focal_point_unchanged": [
+    0.535,
+    0.48
+  ],
+  "panel_label_precision": "Labels format .535 to .54; actual geometry independently recomputed with .535, not .54.",
+  "crop_panels": [
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/comparison-9x16.png",
+        "bytes": 1296170,
+        "sha256": "34f03a9acc5d55c97df65f74be7f813730bfd6e07fba29c8455d6d6b95908382"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        -0.0,
+        144.0,
+        810.0,
+        1584.0
+      ]
+    },
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/comparison-9x20.png",
+        "bytes": 838215,
+        "sha256": "02b16ad03793b2858cc550d915ad3168a40bcbac07fd3b730d6aec549a03784e"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        -0.0,
+        -0.0,
+        810.0,
+        1800.0
+      ]
+    },
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/comparison-9x22.png",
+        "bytes": 1702727,
+        "sha256": "f141d8860075785e94d58270d882e2288d5aa6789f010d4a5bcc85216e56b99a"
+      },
+      "geometry_recomputed_equal": true,
+      "entire_panel_png_byte_reproduced": true,
+      "native_upscaled": false,
+      "current_visible_source_rectangle": [
+        65.16818181818185,
+        -0.0,
+        801.5318181818183,
+        1800.0000000000002
+      ]
+    }
+  ],
+  "one_to_one_panels": [
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/upper-left-encoding-comparison.png",
+        "bytes": 211107,
+        "sha256": "ce26c69c97b9eb8e84346c5ebf4b1f44a45249e44547281936467b1c42bfac4f"
+      },
+      "source_rectangle": [
+        0,
+        20,
+        400,
+        420
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    },
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/upper-centre-encoding-comparison.png",
+        "bytes": 209946,
+        "sha256": "6212cf0ef99b08446ea4551efc072f728c9dedf5bc912d9b14bc1b8c25eba805"
+      },
+      "source_rectangle": [
+        300,
+        80,
+        700,
+        480
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    },
+    {
+      "file": {
+        "path": "research/reviews/037-lossless-processed/sail-diya-folds-encoding-comparison.png",
+        "bytes": 453692,
+        "sha256": "1fccecfbd594daecd01616391ac10ad09583cbc7efeec1dc6c5f3a9c00935e8f"
+      },
+      "source_rectangle": [
+        250,
+        950,
+        650,
+        1350
+      ],
+      "unadjusted_one_to_one_source_pixels_verified": true
+    }
+  ],
+  "validation": {
+    "exit_code": 0,
+    "result": {
+      "schema_version": 1,
+      "catalogue_scenes": 366,
+      "categories": 61,
+      "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+      "approved_count": 5,
+      "provisional_count": 1,
+      "release_check": false,
+      "errors": [],
+      "approved_scene_ids": [
+        "001",
+        "013",
+        "061",
+        "067",
+        "259"
+      ],
+      "provisional_scene_ids": [
+        "037"
+      ],
+      "verified_records": {
+        "001": {
+          "metadata_sha256": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+          "review_sha256": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25"
+        },
+        "013": {
+          "metadata_sha256": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+          "review_sha256": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab"
+        },
+        "037": {
+          "metadata_sha256": "4aac5ad089d70dfad173b9a5549c9ac0372e9aa2bac6eb103164d09130e965f0",
+          "review_sha256": "1f5769856ba1d6feb75a694f4a0668a8a0e0c2aca403bbd4e272920b875533ef"
+        },
+        "061": {
+          "metadata_sha256": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+          "review_sha256": "f1b4ee9380e771d9f5d448494f7e71d81a23e754d861ad034ecae0cf5aa8f0b7"
+        },
+        "067": {
+          "metadata_sha256": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+          "review_sha256": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c"
+        },
+        "259": {
+          "metadata_sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+          "review_sha256": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Local Git comparison is not fresh remote verification.",
+    "Actual Pillow crops match application cover geometry, not exact Android Canvas filtering.",
+    "No physical display, additional OEM zoom, OS decoding or full-collection delivery-size measurement is asserted."
+  ]
+}

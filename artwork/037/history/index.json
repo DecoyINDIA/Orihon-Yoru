@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "artistic_publication_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+  "artistic_selection": "Approved departure-from-shore composition; exact source and cropped master unchanged.",
+  "delivery_encoding_revision": {
+    "revision": 1,
+    "current_state": "approved_exact_lossless_assets_pending_remote_verification",
+    "archive_manifest": "encoding-q94/archive-manifest.json",
+    "native_source_unchanged_sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+    "master_unchanged_sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+    "thumbnail_unchanged_sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+    "focal_point": [
+      0.535,
+      0.48
+    ],
+    "source_crop_box": [
+      3,
+      64,
+      813,
+      1864
+    ],
+    "old_wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "replacement_wallpaper_sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+    "creator_record": "037-lossless-processed-creator-review.json",
+    "creator_record_sha256": "49a93a126dcddefcf75e5d1535eef05bbd4dea85b561d24c864f8393115ae487",
+    "generation_calls_added": 0,
+    "independent_review": "../review-independent-encoding.json",
+    "independent_review_sha256": "b0e1e3f638a9369a5577ee79a4c3fcd6290a17a060f1f4a728944d690108190b",
+    "root_review": "../review-root-encoding.json",
+    "root_review_sha256": "cbed7c94f12c85864f805c7e0f53f4167f29395ebac551997a433e22444403d7"
+  },
+  "older_artwork_history": "alternates/provisional-13dd4cf/README.json",
+  "owner_feedback": {
+    "criticized_previous_037": true,
+    "corrected_criticized_scenes": [
+      "037",
+      "061"
+    ],
+    "new_artwork_owner_approval_claimed": false,
+    "new_artwork_numeric_score": null
+  },
+  "historical_record_notice": "Earlier root/independent art review and study/evidence files remain byte-identical at existing paths. New delivery review records use distinct names; targeted compression findings do not rewrite historical artistic decisions."
+}

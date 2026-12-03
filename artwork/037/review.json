@@ -2,20 +2,20 @@
   "schema_version": 1,
   "scene_id": "037",
   "scene_title": "Bindu Sagar Boitas",
-  "reviewed_at": "2026-12-03",
-  "review_revision": 3,
-  "verdict": "approve",
-  "candidate_verdict": "approve",
-  "processed_verdict": "approve",
+  "reviewed_at": "2026-12-03T18:01:24.039266+00:00",
+  "review_revision": 4,
+  "verdict": "approved",
+  "candidate_verdict": "historical_artistic_approval_retained",
+  "processed_verdict": "approved_exact_lossless_assets",
   "approved_for_collection_integration": true,
-  "approval_scope": "Exact independently inspected source/master/WebP/thumbnail and technical crop previews; no owner score, physical-device or production-release claim",
+  "approval_scope": "Independent exact delivery review and integrator pixel review approve this lossless replacement. Historical artistic selection, native master, thumbnail and focal point remain unchanged.",
   "governing_owner_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
   "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
   "reviewers": [
     {
       "id": "catalogue_art",
-      "role": "independent artistic, processed-file and crop reviewer",
-      "independent_of_generation": true,
+      "role": "Encoding processor and prior art/crop reviewer; current inspection is non-independent of delivery processing",
+      "independent_of_generation": false,
       "actual_pixels_inspected": true,
       "inspected_files": [
         "source-native.png",
@@ -23,21 +23,33 @@
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-processed.json",
-      "record_sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb"
+      "record": "history/037-lossless-processed-creator-review.json",
+      "record_sha256": "49a93a126dcddefcf75e5d1535eef05bbd4dea85b561d24c864f8393115ae487"
     },
     {
-      "id": "root",
-      "role": "creative director and integrator; actual processed-file and crop reviewer",
-      "independent_of_generation": false,
+      "id": "engineering_audit",
+      "role": "Independent exact encoding and crop review",
+      "independent_of_generation": true,
       "actual_pixels_inspected": true,
       "inspected_files": [
         "master.png",
         "wallpaper.webp",
         "thumbnail.webp"
       ],
-      "record": "review-root.json",
-      "record_sha256": "49e8d205dc69753c8e49d85aaeeed30fa467db58bd34a24bfae1ee48d322ac99"
+      "record": "review-independent-encoding.json",
+      "record_sha256": "b0e1e3f638a9369a5577ee79a4c3fcd6290a17a060f1f4a728944d690108190b"
+    },
+    {
+      "id": "root",
+      "role": "Integrator actual-file, 1:1 comparison and final-crop review",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "review-root-encoding.json",
+      "record_sha256": "cbed7c94f12c85864f805c7e0f53f4167f29395ebac551997a433e22444403d7"
     }
   ],
   "assets": {
@@ -59,8 +71,8 @@
       "width": 810,
       "height": 1800,
       "mode": "RGB",
-      "bytes": 99186,
-      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -89,14 +101,32 @@
     }
   },
   "artistic_reason_for_approval": "The sheltered flame and oblique fragile hull establish a small departure from the weighty near step. The gap, displaced local ripples and unequal distant offerings make the quiet water purposeful. Partial concealment of the offering and the dark broad sail face give the work an intimate hierarchy, distinct from the prior broadside procession and the two owner benchmarks.",
-  "processed_inspection": [
-    "The black wick remains separate from the bright flame and angular bowl at native size; the lamp does not become a crystal, candle or generic glow patch.",
-    "The shaded sail retains fine fibers and its large planar fold. Compression does not merge its outer edge with the water or flatten the lit return face.",
-    "Exterior hull planes and the folded rim remain readable in shadow; the dark betel-like leaf stays subordinate but visible.",
-    "The quiet sky remains softly textured without a visible new banding or block pattern in the inspected display. The dim far shore is still distinguishable.",
-    "At360×800 the principal fold structure, flame, silhouette and step-to-water separation remain clear. The tiny wick is understandably less distinct than at native scale.",
-    "All three exact-processed-source crop panels preserve the intended subject. At9:22 the selected x=.535 framing gives noticeably more far-prow clearance than centre framing; both hull ends remain inside the viewport."
-  ],
+  "processed_inspection": {
+    "decoded_final_equals_master": {
+      "comparison": "Decoded replacement RGB bytes against the entire approved cropped RGB master",
+      "all_decoded_rgb_pixels_equal": true,
+      "different_channel_bytes": 0,
+      "decoded_rgb_sha256": "35d318d4240907132f9bfeed87369da80a60ed3cf867bb2a894871c34adfe2d0",
+      "meaning": "Exact decoded RGB equality; not an artistic score or a physical-display qualification."
+    },
+    "master_equals_exact_native_crop": true,
+    "native_source_dimensions": [
+      817,
+      1926
+    ],
+    "master_dimensions": [
+      810,
+      1800
+    ],
+    "source_crop_box": [
+      3,
+      64,
+      813,
+      1864
+    ],
+    "crop_convention": "left, top, exclusive right, exclusive bottom",
+    "new_resizing_recolour_or_generation": false
+  },
   "framing": {
     "focal_point": [
       0.535,
@@ -108,23 +138,27 @@
       "9:22"
     ],
     "all_complete_hull_retained": true,
-    "technical_previews_only": true
+    "technical_previews_only": true,
+    "metadata_unchanged": true,
+    "new_exact_crops": "history/lossless-crop-evidence.json",
+    "label_precision_note": "Panel typography rounds focal values to two decimals (.54, .48); the actual placements and JSON records use exact (.535, .48)."
   },
   "compression_measurements": {
-    "mean_absolute_rgb_error_8bit": [
-      1.0236893004115226,
-      0.9084218106995885,
-      1.160664609053498
-    ],
-    "psnr_db": 44.729610321578086,
-    "meaning": "Compression diagnostic only, not an artistic score or proof of imperceptibility"
+    "comparison": "Decoded replacement RGB bytes against the entire approved cropped RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "35d318d4240907132f9bfeed87369da80a60ed3cf867bb2a894871c34adfe2d0",
+    "meaning": "Exact decoded RGB equality; not an artistic score or a physical-display qualification."
   },
   "limitations": [
     "The810×1800 master and wallpaper remain below full-HD portrait width. No higher-resolution native detail or upscale quality is claimed.",
     "Physical Android/OLED shadow rendering, brightness-dependent black crush and high-density-screen sharpness have not been tested for this artwork.",
     "The crop comparisons apply current core coverPlacement geometry with Pillow resampling. They are not Android screenshots and do not cover additional OEM launcher crops or every clock/widget arrangement.",
     "The two ripple strips remain stylized graphic paper arcs; they are small and subordinate. The distant shrine is an interpretive silhouette, not a verified reconstruction of a particular building.",
-    "No numerical art score or owner approval is assigned. The individual repository commit and remote actual-byte verification remain root’s next execution boundary."
+    "The exact replacement delivery is provisional pending a separate independent encoding review and individual remote publication.",
+    "Earlier artistic/processed approvals remain unchanged as historical records; their broad compression inspection missed the subtle field loss later observed in the targeted 1:1 audit.",
+    "The retained thumbnail is an overview asset with softer fine texture, not a full-fidelity copy of every native detail.",
+    "The complete collection delivery budget remains provisional until the 12-image calibration and actual package measurements."
   ],
   "cultural_research": "creative-brief.json",
   "historical_review": "alternates/provisional-13dd4cf/review-at-main.json",
@@ -137,5 +171,30 @@
     "new_artwork_owner_approval_claimed": false,
     "new_artwork_numeric_score": null
   },
-  "remote_verification_status": "Pending individual commit and actual remote byte verification; see the subsequent production receipt"
+  "remote_verification_status": "Replacement lossless delivery pending individual publication and actual remote byte verification; original artwork receipt remains historical.",
+  "encoding_revision": 1,
+  "historical_artistic_approval": {
+    "published_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "review": "history/encoding-q94/review.json",
+    "independent_review": "history/encoding-q94/review-processed.json",
+    "root_review": "history/encoding-q94/review-root.json",
+    "preserved_byte_for_byte": true,
+    "new_owner_rejection_claimed": false
+  },
+  "current_inspection_scope": "Creator, independent reviewer and root inspected the exact replacement, retained thumbnail, three unadjusted native/lossy/lossless comparisons and all three aspect panels.",
+  "encoding_change": {
+    "scope": "Delivery encoding only. The approved source, master crop, composition, diya, thumbnail and focal metadata remain unchanged.",
+    "previous_published_artwork_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "previous_wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "previous_wallpaper_bytes": 99186,
+    "replacement_wallpaper_bytes": 1128882,
+    "increase_bytes": 1029696,
+    "reason": "A later unadjusted 1:1 audit found fine native dark-paper variation broadly mottled and flattened by published Q94 delivery. Lossless preserves the exact approved pixels without changing the boat/light composition.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "native_source_master_thumbnail_focal_and_crop_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "history": "history/index.json",
+  "processing_record_note": "processing.json is the preserved creation-stage record. Its then-pending approval is closed by the exact independent and root reviews referenced here."
 }

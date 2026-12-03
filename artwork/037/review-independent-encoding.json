@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "title": "Bindu Sagar Boitas",
+  "reviewed_at_utc": "2026-12-03T18:03:35.198115+00:00",
+  "reviewer": "engineering_audit — independent of image generation and revision processing",
+  "decision": "approve_exact_lossless_encoding_revision_for_integration",
+  "approved": true,
+  "scope": "Encoding-only correction of the previously approved master crop. Source generation, composition, cultural interpretation, crop, thumbnail and focal metadata remain unchanged; original art reviews are retained as historical records. Root owns final approval integration and remote verification.",
+  "assets": {
+    "source-native.png": {
+      "path": "orihon-yoru/artwork/037/source-native.png",
+      "bytes": 1806621,
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+    },
+    "master.png": {
+      "path": "orihon-yoru/artwork/037/master.png",
+      "bytes": 1417626,
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
+    },
+    "wallpaper.webp": {
+      "path": "orihon-yoru/artwork/037/wallpaper.webp",
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+    },
+    "thumbnail.webp": {
+      "path": "orihon-yoru/artwork/037/thumbnail.webp",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    }
+  },
+  "source_crop_exclusive_box": [
+    3,
+    64,
+    813,
+    1864
+  ],
+  "focal_point": [
+    0.535,
+    0.48
+  ],
+  "metadata_at_review": {
+    "path": "orihon-yoru/artwork/037/metadata.json",
+    "bytes": 2850,
+    "sha256": "4aac5ad089d70dfad173b9a5549c9ac0372e9aa2bac6eb103164d09130e965f0"
+  },
+  "processing_at_review": {
+    "path": "orihon-yoru/artwork/037/processing.json",
+    "bytes": 10319,
+    "sha256": "5e85425dd68293b84421f27758fba1835ac203918416e70469f32d8b9df2ef5b"
+  },
+  "processor_review_before_independent_gate": {
+    "path": "orihon-yoru/artwork/037/review.json",
+    "bytes": 8987,
+    "sha256": "1f5769856ba1d6feb75a694f4a0668a8a0e0c2aca403bbd4e272920b875533ef"
+  },
+  "freeze_manifest": {
+    "path": "research/reviews/037-lossless-task-freeze.json",
+    "bytes": 4887,
+    "sha256": "1c727fa44d438fd414e39c47251e0f3b94aa70c0644ea64a43fc343f4c5f735a"
+  },
+  "technical_record": {
+    "path": "research/reviews/037-lossless-independent-technical.json",
+    "bytes": 10181,
+    "sha256": "612ba77e78cb66ca5ef06338dcb74f1167910268acc71b20c0f4e40d7e9a9d90"
+  },
+  "actual_visual_inspection": {
+    "full_final_wallpaper": true,
+    "retained_360_by_800_thumbnail": true,
+    "three_unadjusted_1_to_1_triplets": [
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/upper-left-encoding-comparison.png",
+          "bytes": 211107,
+          "sha256": "ce26c69c97b9eb8e84346c5ebf4b1f44a45249e44547281936467b1c42bfac4f"
+        },
+        "source_rectangle": [
+          0,
+          20,
+          400,
+          420
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/upper-centre-encoding-comparison.png",
+          "bytes": 209946,
+          "sha256": "6212cf0ef99b08446ea4551efc072f728c9dedf5bc912d9b14bc1b8c25eba805"
+        },
+        "source_rectangle": [
+          300,
+          80,
+          700,
+          480
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      },
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/sail-diya-folds-encoding-comparison.png",
+          "bytes": 453692,
+          "sha256": "1fccecfbd594daecd01616391ac10ad09583cbc7efeec1dc6c5f3a9c00935e8f"
+        },
+        "source_rectangle": [
+          250,
+          950,
+          650,
+          1350
+        ],
+        "unadjusted_one_to_one_source_pixels_verified": true
+      }
+    ],
+    "all_three_final_crop_panels": [
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/comparison-9x16.png",
+          "bytes": 1296170,
+          "sha256": "34f03a9acc5d55c97df65f74be7f813730bfd6e07fba29c8455d6d6b95908382"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          144.0,
+          810.0,
+          1584.0
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/comparison-9x20.png",
+          "bytes": 838215,
+          "sha256": "02b16ad03793b2858cc550d915ad3168a40bcbac07fd3b730d6aec549a03784e"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          810.0,
+          1800.0
+        ]
+      },
+      {
+        "file": {
+          "path": "research/reviews/037-lossless-processed/comparison-9x22.png",
+          "bytes": 1702727,
+          "sha256": "f141d8860075785e94d58270d882e2288d5aa6789f010d4a5bcc85216e56b99a"
+        },
+        "geometry_recomputed_equal": true,
+        "entire_panel_png_byte_reproduced": true,
+        "native_upscaled": false,
+        "current_visible_source_rectangle": [
+          65.16818181818185,
+          -0.0,
+          801.5318181818183,
+          1800.0000000000002
+        ]
+      }
+    ],
+    "method": "Opened the actual WebP and PNG files. Source pixels within each triplet were independently checked at one source pixel per panel pixel with no tonal adjustment, and the crop panels were byte-reproduced from the final wallpaper."
+  },
+  "visual_findings": [
+    {
+      "area": "Quiet upper field",
+      "observation": "Both upper-left and upper-centre triplets show native fine dark-paper variation retained by the lossless image. The published Q94 column loses that variation and substitutes broader, smoother mottling. The replacement corrects the observed defect without raising the black level or inventing texture.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Sail, hull and offering",
+      "observation": "The 1:1 sail/diya comparison preserves paper fibres and creases, the thin turned sail edge, hull planes, sheltered flame, marigold and green leaf. The full image keeps the foreground boat, distant offerings, low shrine silhouette and quiet water. Whole-image RGB equality establishes that no material geometry, lighting or cultural-content change was introduced by this encoding.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "Thumbnail",
+      "observation": "The unchanged thumbnail retains the principal folded boat, warm sheltered flame, small distant offerings and quiet top. Fine dark paper is softer than the native image, as expected for this lossy overview; no new loss of subject hierarchy or clipping is observed. Its documented historical LANCZOS/Q92/method6 recipe reproduced the exact retained bytes.",
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:16 crop",
+      "observation": "The complete main hull and sail remain visible, including the front fold, flame and reflection. The low shrine stays below the quiet upper quarter; some foreground ghat steps and open water are omitted. This is the unchanged existing framing tradeoff.",
+      "visible_native_rectangle": [
+        -0.0,
+        144.0,
+        810.0,
+        1584.0
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:20 crop",
+      "observation": "The exact 810 by 1800 master matches the viewport ratio, preserving the complete approved frame with no native edge crop or stretch.",
+      "visible_native_rectangle": [
+        -0.0,
+        -0.0,
+        810.0,
+        1800.0
+      ],
+      "blocking_issue_remaining": false
+    },
+    {
+      "area": "9:22 crop",
+      "observation": "The principal boat, sail tip, narrow right stern point, flame and reflection remain inside the frame. The margin on the right is narrower and parts of the outer graphic ripple/foreground context fall outside the viewport; neither is an encoding change. The exact .535 horizontal focal point preserves more right-side clearance than the centre comparison.",
+      "visible_native_rectangle": [
+        65.16818181818185,
+        -0.0,
+        801.5318181818183,
+        1800.0000000000002
+      ],
+      "blocking_issue_remaining": false
+    }
+  ],
+  "verification": {
+    "original_source_pixels_equal_retained_master_crop": true,
+    "decoded_wallpaper_pixels_equal_entire_master": true,
+    "lossless_wallpaper_byte_reproduced": true,
+    "retained_thumbnail_byte_reproduced": true,
+    "all_three_crop_pngs_byte_reproduced": true,
+    "all_three_detail_triplets_verified_unadjusted": true,
+    "frozen_task_files_verified": 17,
+    "frozen_preserved_inputs_verified": 5,
+    "archived_records_equal_declared_git_origins": 6,
+    "other_preexisting_scene_files_unchanged": 23,
+    "unchanged_source_master_thumbnail_and_review_baseline_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "exact_focal_point_not_rounded_for_geometry": [
+      0.535,
+      0.48
+    ],
+    "production_validation_exit": 0,
+    "production_validation_errors": [],
+    "temporary_preapproval_state": "5 approved, 037 provisional, pending this replacement encoding gate; historical artistic approval is not rewritten."
+  },
+  "historical_records": {
+    "archive_manifest": {
+      "path": "orihon-yoru/artwork/037/history/encoding-q94/archive-manifest.json",
+      "bytes": 8799,
+      "sha256": "f98b38f1dea30e4029a121abe6fd1d51687982bf37e60262a7ed331b4aa14c0a"
+    },
+    "original_independent_processed_review_unchanged": {
+      "path": "orihon-yoru/artwork/037/review-processed.json",
+      "bytes": 9519,
+      "sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb"
+    },
+    "original_integrator_review_unchanged": {
+      "path": "orihon-yoru/artwork/037/review-root.json",
+      "bytes": 3212,
+      "sha256": "49e8d205dc69753c8e49d85aaeeed30fa467db58bd34a24bfae1ee48d322ac99"
+    },
+    "interpretation": "Earlier broad compression acceptance is preserved unchanged. This later targeted dark-field finding supersedes only that delivery encoding, not the selected composition or historical reviewer participation. No new owner preference or numerical score is asserted."
+  },
+  "measured_storage_change": {
+    "previous_wallpaper_bytes": 99186,
+    "replacement_wallpaper_bytes": 1128882,
+    "increase_bytes": 1029696,
+    "interpretation": "Measured per-asset correction. Complete collection storage and download limits remain a separate decision; no blanket format policy is approved here."
+  },
+  "remaining_limits": [
+    "Master and wallpaper stay 810 by 1800 native pixels. No upscale, full-HD, 1440p or 4K detail claim.",
+    "The shrine silhouette and paper ripple strips remain artistic interpretations; this encoding review adds no new archaeological or ritual-authenticity claim.",
+    "Physical OLED shadows, additional launcher/OEM cropping, clocks/widgets and exact Android Canvas filtering are not evaluated by the technical panels.",
+    "No Android decode-time, memory or full-collection package measurement was performed for this revision.",
+    "Local Git provenance and preserved prior receipts do not constitute a new remote verification."
+  ],
+  "required_changes": [],
+  "production_files_modified_by_reviewer": false
+}

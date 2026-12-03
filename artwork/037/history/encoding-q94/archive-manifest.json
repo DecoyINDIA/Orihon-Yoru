@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "archived_at_utc": "2026-12-03T17:59:50.715987+00:00",
+  "purpose": "Preserve the approved release-from-shore artwork and its published Q94 processing/approval records unchanged before a lossless delivery correction.",
+  "published_artwork_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+  "records": [
+    {
+      "original_repository_path": "artwork/037/metadata.json",
+      "archived_repository_path": "artwork/037/history/encoding-q94/metadata.json",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+      "bytes": 2137,
+      "byte_identical_to_published_origin": true
+    },
+    {
+      "original_repository_path": "artwork/037/processing.json",
+      "archived_repository_path": "artwork/037/history/encoding-q94/processing.json",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "a357edf90e92a86888c756605cd5f27d08e608827c17a0acbcaf9bf79cc7db3b",
+      "bytes": 8069,
+      "byte_identical_to_published_origin": true
+    },
+    {
+      "original_repository_path": "artwork/037/review.json",
+      "archived_repository_path": "artwork/037/history/encoding-q94/review.json",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "4afa926e2e810e9a35124f6be707adb0662d7f1e3cabc8e48fe91db48d611ec4",
+      "bytes": 6852,
+      "byte_identical_to_published_origin": true
+    },
+    {
+      "original_repository_path": "artwork/037/review-processed.json",
+      "archived_repository_path": "artwork/037/history/encoding-q94/review-processed.json",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb",
+      "bytes": 9519,
+      "byte_identical_to_published_origin": true
+    },
+    {
+      "original_repository_path": "artwork/037/review-root.json",
+      "archived_repository_path": "artwork/037/history/encoding-q94/review-root.json",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "49e8d205dc69753c8e49d85aaeeed30fa467db58bd34a24bfae1ee48d322ac99",
+      "bytes": 3212,
+      "byte_identical_to_published_origin": true
+    },
+    {
+      "original_repository_path": "artwork/037/README.md",
+      "archived_repository_path": "artwork/037/history/encoding-q94/README.md",
+      "published_record_origin_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+      "sha256": "8c20007c0777b76212e6483bb42c305e1ebc34cbb03654f19e41cd5169af36c1",
+      "bytes": 2400,
+      "byte_identical_to_published_origin": true
+    }
+  ],
+  "published_provenance_check": "Each archived record was compared with its actual last-published local Git origin. All four existing images were compared byte-for-byte against the published artwork commit. The prior remote verification receipt is bound below; no fresh remote fetch is claimed here.",
+  "prior_remote_receipt": {
+    "path": "production/receipts/037-recalibrated.json",
+    "sha256": "c5a1ae6b34ff52e32b280b06140d799e5c352a7dc1bf747fb955d79eafb491a7"
+  },
+  "old_wallpaper": {
+    "repository_path": "artwork/037/wallpaper.webp",
+    "git_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "research_copy": "research/reviews/037-lossless-processed/wallpaper-q94-published.webp",
+    "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "bytes": 99186,
+    "encoder_recipe": {
+      "format": "WebP",
+      "quality": 94,
+      "method": 6,
+      "resize": false
+    }
+  },
+  "no_archived_record_contents_changed": true,
+  "all_preexisting_scene_files": [
+    {
+      "path": "artwork/037/README.md",
+      "sha256": "8c20007c0777b76212e6483bb42c305e1ebc34cbb03654f19e41cd5169af36c1",
+      "bytes": 2400
+    },
+    {
+      "path": "artwork/037/alternates/provisional-13dd4cf/README.json",
+      "sha256": "c79095a60d467b25dac478164ae1fbd9dc9f250e26e3a60d82fd68ca70bd36d5",
+      "bytes": 1533
+    },
+    {
+      "path": "artwork/037/alternates/provisional-13dd4cf/metadata-at-main.json",
+      "sha256": "94e0a4c32e6de6e4876f90c1114b6b5fbbd3b3e4da796db137fa1505122b41c1",
+      "bytes": 1285
+    },
+    {
+      "path": "artwork/037/alternates/provisional-13dd4cf/review-at-main.json",
+      "sha256": "022b9e52568fdb2aa62f45599e348e331536c6f59b10bc26e37f7eeb8c5951f9",
+      "bytes": 2245
+    },
+    {
+      "path": "artwork/037/calibration-studies-prompt.txt",
+      "sha256": "5b168ca9b787991a951d43e215cd338e4582aec142105f8a53c8d54c0dc630d9",
+      "bytes": 4211
+    },
+    {
+      "path": "artwork/037/creative-brief.json",
+      "sha256": "aae2d9719bce9d90c1e80b5251195e5735e0cc8fcf580d422f08882a54494a18",
+      "bytes": 3586
+    },
+    {
+      "path": "artwork/037/evidence/037-9x16-comparison.png",
+      "sha256": "481bf2023349dd336bc47cc6f536fbe0719882f17b0f91239db7d9d3eb9395fc",
+      "bytes": 492910
+    },
+    {
+      "path": "artwork/037/evidence/037-9x20-comparison.png",
+      "sha256": "8bb629594a950dd4ced82aa30e04de667a5a501e89dba793bfeb6fad95e4014c",
+      "bytes": 324778
+    },
+    {
+      "path": "artwork/037/evidence/037-9x22-comparison.png",
+      "sha256": "bc733c4dd76b4ee26d01e9d67e935a4bb84e1448e7c0752fbd3d404c1881f0db",
+      "bytes": 587758
+    },
+    {
+      "path": "artwork/037/evidence/packaging-validation.json",
+      "sha256": "c90c715b45e4ab6453f241aad12d1378888d75613972c578c445fc2e8115df4c",
+      "bytes": 1346
+    },
+    {
+      "path": "artwork/037/evidence/processing-before-review.json",
+      "sha256": "adcd5d612684449f90f1ac615d9bd19d22025cf94e390e7c504a176ab2c6f120",
+      "bytes": 7465
+    },
+    {
+      "path": "artwork/037/evidence/production-validation.json",
+      "sha256": "643e465cbf3081ec1cbd283c3120facaaeaaf00ec7be425fc3f4efcdd2dc8540",
+      "bytes": 987
+    },
+    {
+      "path": "artwork/037/master.png",
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "bytes": 1417626
+    },
+    {
+      "path": "artwork/037/metadata.json",
+      "sha256": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+      "bytes": 2137
+    },
+    {
+      "path": "artwork/037/portrait-prompt.txt",
+      "sha256": "58cd866d06f914ff2d48bf1920884069390ec10965300bc76e781c1639ee5522",
+      "bytes": 2461
+    },
+    {
+      "path": "artwork/037/processing.json",
+      "sha256": "a357edf90e92a86888c756605cd5f27d08e608827c17a0acbcaf9bf79cc7db3b",
+      "bytes": 8069
+    },
+    {
+      "path": "artwork/037/prompt.txt",
+      "sha256": "81935800c122af95ef20805ef3afb5315b3146a62f210ed804cef30238d12b36",
+      "bytes": 3347
+    },
+    {
+      "path": "artwork/037/recomposition-prompt.txt",
+      "sha256": "85b2f0101bf61c02c6c4f6ba5c10245acb137c2b61928885d8de4abcc74d751c",
+      "bytes": 4168
+    },
+    {
+      "path": "artwork/037/review-attempt1.json",
+      "sha256": "9b5b7d4b1b487e775155c4d47a19b4e306100c856e00d6758fe800002d7e90cf",
+      "bytes": 3384
+    },
+    {
+      "path": "artwork/037/review-before-excellence-directive.json",
+      "sha256": "fbbf56d2f27da6c0e28700a65d643ca47727cbed3244a9b0ee22ec1ad706823b",
+      "bytes": 8309
+    },
+    {
+      "path": "artwork/037/review-composition-studies.json",
+      "sha256": "a6f24f9e487533c5c53fd8a8666e161ba56ee1e3487b6223faf072cf63666664",
+      "bytes": 7678
+    },
+    {
+      "path": "artwork/037/review-composition.json",
+      "sha256": "c4a43d0312ef51e81abcd0bf5b6e187dd13d3974db3b18271dd9344a134d0234",
+      "bytes": 9170
+    },
+    {
+      "path": "artwork/037/review-processed.json",
+      "sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb",
+      "bytes": 9519
+    },
+    {
+      "path": "artwork/037/review-root.json",
+      "sha256": "49e8d205dc69753c8e49d85aaeeed30fa467db58bd34a24bfae1ee48d322ac99",
+      "bytes": 3212
+    },
+    {
+      "path": "artwork/037/review.json",
+      "sha256": "4afa926e2e810e9a35124f6be707adb0662d7f1e3cabc8e48fe91db48d611ec4",
+      "bytes": 6852
+    },
+    {
+      "path": "artwork/037/source-native.png",
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+      "bytes": 1806621
+    },
+    {
+      "path": "artwork/037/thumbnail.webp",
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+      "bytes": 17560
+    },
+    {
+      "path": "artwork/037/wallpaper.webp",
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+      "bytes": 99186
+    }
+  ],
+  "historical_path_note": "Old records retain their exact words, original paths and then-current hashes. Prior artwork/study reviews and their PNG evidence remain unchanged at existing paths."
+}

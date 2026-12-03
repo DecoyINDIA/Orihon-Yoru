@@ -1,6 +1,9 @@
 {
   "schema_version": 1,
   "scene_id": "037",
+  "encoding_revision": 1,
+  "approval_state": "pending_exact_lossless_independent_review",
+  "production_approval": false,
   "pillow_version": "13.0.0",
   "libwebp_version": "1.6.0",
   "source": {
@@ -32,11 +35,16 @@
       "bottom": 62
     }
   },
+  "crop_identity_rechecked": true,
+  "original_source_retention": "Exact original 817x1926 PNG remains byte-preserved with the exact original 810x1800 cropped master; neither file is re-encoded in this correction.",
   "wallpaper_encoding": {
     "format": "WebP",
-    "quality": 94,
+    "lossless": true,
     "method": 6,
-    "resize": false
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
   },
   "thumbnail_encoding": {
     "dimensions": [
@@ -46,7 +54,11 @@
     "resampling": "LANCZOS",
     "format": "WebP",
     "quality": 92,
-    "method": 6
+    "method": 6,
+    "retained_existing_bytes": true,
+    "new_encoding_performed": false,
+    "historical_recipe_source": "history/encoding-q94/processing.json",
+    "recipe_note": "This is the documented historical recipe; current preservation is verified directly against published thumbnail bytes."
   },
   "assets": {
     "source-native.png": {
@@ -67,8 +79,8 @@
       "width": 810,
       "height": 1800,
       "mode": "RGB",
-      "bytes": 99186,
-      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
     },
     "thumbnail.webp": {
       "width": 360,
@@ -78,14 +90,12 @@
       "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
     }
   },
-  "compression_measurements": {
-    "mean_absolute_rgb_error_8bit": [
-      1.0236893004115226,
-      0.9084218106995885,
-      1.160664609053498
-    ],
-    "psnr_db": 44.729610321578086,
-    "meaning": "Compression diagnostic only, not an artistic score or proof of imperceptibility"
+  "compression_verification": {
+    "comparison": "Decoded replacement RGB bytes against the entire approved cropped RGB master",
+    "all_decoded_rgb_pixels_equal": true,
+    "different_channel_bytes": 0,
+    "decoded_rgb_sha256": "35d318d4240907132f9bfeed87369da80a60ed3cf867bb2a894871c34adfe2d0",
+    "meaning": "Exact decoded RGB equality; not an artistic score or a physical-display qualification."
   },
   "focal_point": [
     0.535,
@@ -94,17 +104,21 @@
   "crop_previews": {
     "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
     "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
-    "renderer": "Pillow inverse-affine bicubic, same cover-placement geometry; not exact Android Canvas filtering",
+    "renderer_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+    "renderer": "Pillow inverse-affine BICUBIC; current app cover geometry, not bit-identical Android Canvas filtering",
+    "source_sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+    "research_directory": "research/reviews/037-lossless-processed",
+    "png_encoding": "Pillow default PNG encoding; optimize not passed",
     "actual_device_screenshots": false,
     "comparisons": [
       {
         "aspect_ratio": "9:16",
-        "file": "evidence/037-9x16-comparison.png",
-        "sha256": "481bf2023349dd336bc47cc6f536fbe0719882f17b0f91239db7d9d3eb9395fc",
         "viewport": [
-          360,
-          640
+          540,
+          960
         ],
+        "file": "comparison-9x16.png",
+        "sha256": "34f03a9acc5d55c97df65f74be7f813730bfd6e07fba29c8455d6d6b95908382",
         "variants": {
           "current": {
             "focal_point": [
@@ -112,11 +126,11 @@
               0.48
             ],
             "placement": {
-              "scale": 0.4444444444444444,
+              "scale": 0.6666666666666666,
               "left": 0.0,
-              "top": -64.0,
-              "width": 360.0,
-              "height": 800.0
+              "top": -96.0,
+              "width": 540.0,
+              "height": 1200.0
             },
             "visible_source_rectangle": [
               -0.0,
@@ -138,11 +152,11 @@
               0.5
             ],
             "placement": {
-              "scale": 0.4444444444444444,
+              "scale": 0.6666666666666666,
               "left": 0.0,
-              "top": -80.0,
-              "width": 360.0,
-              "height": 800.0
+              "top": -120.0,
+              "width": 540.0,
+              "height": 1200.0
             },
             "visible_source_rectangle": [
               -0.0,
@@ -162,12 +176,12 @@
       },
       {
         "aspect_ratio": "9:20",
-        "file": "evidence/037-9x20-comparison.png",
-        "sha256": "8bb629594a950dd4ced82aa30e04de667a5a501e89dba793bfeb6fad95e4014c",
         "viewport": [
-          360,
-          800
+          540,
+          1200
         ],
+        "file": "comparison-9x20.png",
+        "sha256": "02b16ad03793b2858cc550d915ad3168a40bcbac07fd3b730d6aec549a03784e",
         "variants": {
           "current": {
             "focal_point": [
@@ -175,11 +189,11 @@
               0.48
             ],
             "placement": {
-              "scale": 0.4444444444444444,
+              "scale": 0.6666666666666666,
               "left": 0.0,
               "top": 0.0,
-              "width": 360.0,
-              "height": 800.0
+              "width": 540.0,
+              "height": 1200.0
             },
             "visible_source_rectangle": [
               -0.0,
@@ -201,11 +215,11 @@
               0.5
             ],
             "placement": {
-              "scale": 0.4444444444444444,
+              "scale": 0.6666666666666666,
               "left": 0.0,
               "top": 0.0,
-              "width": 360.0,
-              "height": 800.0
+              "width": 540.0,
+              "height": 1200.0
             },
             "visible_source_rectangle": [
               -0.0,
@@ -225,12 +239,12 @@
       },
       {
         "aspect_ratio": "9:22",
-        "file": "evidence/037-9x22-comparison.png",
-        "sha256": "bc733c4dd76b4ee26d01e9d67e935a4bb84e1448e7c0752fbd3d404c1881f0db",
         "viewport": [
-          360,
-          880
+          540,
+          1320
         ],
+        "file": "comparison-9x22.png",
+        "sha256": "f141d8860075785e94d58270d882e2288d5aa6789f010d4a5bcc85216e56b99a",
         "variants": {
           "current": {
             "focal_point": [
@@ -238,17 +252,17 @@
               0.48
             ],
             "placement": {
-              "scale": 0.4888888888888889,
-              "left": -31.860000000000014,
+              "scale": 0.7333333333333333,
+              "left": -47.79000000000002,
               "top": 0.0,
-              "width": 396.0,
-              "height": 880.0
+              "width": 594.0,
+              "height": 1320.0
             },
             "visible_source_rectangle": [
               65.16818181818185,
               -0.0,
               801.5318181818183,
-              1800.0
+              1800.0000000000002
             ],
             "native_pixels_clipped": {
               "left": 65.16818181818185,
@@ -264,17 +278,17 @@
               0.5
             ],
             "placement": {
-              "scale": 0.4888888888888889,
-              "left": -18.0,
+              "scale": 0.7333333333333333,
+              "left": -27.0,
               "top": 0.0,
-              "width": 396.0,
-              "height": 880.0
+              "width": 594.0,
+              "height": 1320.0
             },
             "visible_source_rectangle": [
               36.81818181818182,
               -0.0,
               773.1818181818182,
-              1800.0
+              1800.0000000000002
             ],
             "native_pixels_clipped": {
               "left": 36.81818181818182,
@@ -286,17 +300,27 @@
           }
         }
       }
-    ]
+    ],
+    "label_precision_note": "Panel typography rounds focal values to two decimals (.54, .48); the actual placements and JSON records use exact (.535, .48)."
   },
-  "production_approval": true,
-  "approval_state": "Approved by independent actual-pixel review and integrator; remote verification pending individual artwork commit",
-  "processing_record_before_review": {
-    "file": "evidence/processing-before-review.json",
-    "sha256": "adcd5d612684449f90f1ac615d9bd19d22025cf94e390e7c504a176ab2c6f120"
+  "encoding_change": {
+    "scope": "Delivery encoding only. The approved source, master crop, composition, diya, thumbnail and focal metadata remain unchanged.",
+    "previous_published_artwork_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "previous_wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "previous_wallpaper_bytes": 99186,
+    "replacement_wallpaper_bytes": 1128882,
+    "increase_bytes": 1029696,
+    "reason": "A later unadjusted 1:1 audit found fine native dark-paper variation broadly mottled and flattened by published Q94 delivery. Lossless preserves the exact approved pixels without changing the boat/light composition.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "native_source_master_thumbnail_focal_and_crop_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
   },
-  "final_independent_review": {
-    "file": "review-processed.json",
-    "sha256": "dd801771cffa4f214199b2f77a64ed8969eff8b7729e71f3c45fed54ee1249cb"
-  },
-  "original_source_retention": "source-native.png preserves the exact original generation; master.png is the exact native-pixel9:20 crop. Neither is packaged in the Android app."
+  "historical_processing_record": "history/encoding-q94/processing.json",
+  "master_metadata_keys": [],
+  "limits": [
+    "Native application master remains 810x1800, below full-HD portrait width; no upscale or extra detail is claimed.",
+    "Technical crops are not Android screenshots and do not simulate extra OEM zoom, clock/widget coverage, OLED black crush or exact Android filtering.",
+    "The inherited thumbnail is an overview asset and does not preserve all native paper detail."
+  ]
 }

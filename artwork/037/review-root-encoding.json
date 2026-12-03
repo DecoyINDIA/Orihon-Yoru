@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "reviewer": "/root",
+  "reviewed_at": "2026-12-03T23:36:30.323422+05:30",
+  "role": "Integrator and actual-pixel challenger; independent specialist review is retained unchanged.",
+  "decision": "approve_exact_lossless_encoding_revision",
+  "approved_for_collection_integration": true,
+  "scope": "Encoding only; no new artwork, generation, recolour, resize, composition, focal or thumbnail change.",
+  "assets": {
+    "source-native.png": {
+      "width": 817,
+      "height": 1926,
+      "mode": "RGB",
+      "bytes": 1806621,
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+    },
+    "master.png": {
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "bytes": 1417626,
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
+    },
+    "wallpaper.webp": {
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "bytes": 1128882,
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    }
+  },
+  "focal_point": [
+    0.535,
+    0.48
+  ],
+  "actual_pixels_inspected": [
+    {
+      "path": "orihon-yoru/artwork/037/wallpaper.webp",
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+    },
+    {
+      "path": "orihon-yoru/artwork/037/thumbnail.webp",
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/upper-left-encoding-comparison.png",
+      "sha256": "ce26c69c97b9eb8e84346c5ebf4b1f44a45249e44547281936467b1c42bfac4f"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/upper-centre-encoding-comparison.png",
+      "sha256": "6212cf0ef99b08446ea4551efc072f728c9dedf5bc912d9b14bc1b8c25eba805"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/sail-diya-folds-encoding-comparison.png",
+      "sha256": "1fccecfbd594daecd01616391ac10ad09583cbc7efeec1dc6c5f3a9c00935e8f"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/comparison-9x16.png",
+      "sha256": "34f03a9acc5d55c97df65f74be7f813730bfd6e07fba29c8455d6d6b95908382"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/comparison-9x20.png",
+      "sha256": "02b16ad03793b2858cc550d915ad3168a40bcbac07fd3b730d6aec549a03784e"
+    },
+    {
+      "path": "research/reviews/037-lossless-processed/comparison-9x22.png",
+      "sha256": "f141d8860075785e94d58270d882e2288d5aa6789f010d4a5bcc85216e56b99a"
+    }
+  ],
+  "findings": [
+    "The unadjusted native and lossless upper fields retain fine dark paper variation. The old Q94 image smooths that variation into broader mottled areas; the replacement restores the native pixels without brightening them.",
+    "The folded sail return, sheltered diya and wick, hull creases, flower and leaf remain unchanged in the detail triplet. The full frame retains the original hierarchy between the large departing boat, two distant lights and low shrine.",
+    "The retained thumbnail clearly communicates the folded boat and sheltered flame, with the documented reduction of fine paper grain at overview size.",
+    "All three focal crops retain the complete main boat, sail tip, flame and reflection, with a quiet upper quarter. The 9:16 crop omits lower ghat steps and open water; the 9:22 crop trims peripheral ripple and foreground context and has a narrower right margin. These are unchanged framing tradeoffs.",
+    "This is an encoding correction of the approved 810 by 1800 master crop. It introduces no new artwork, cultural claim, owner preference or additional source detail."
+  ],
+  "checks": {
+    "decoded_wallpaper_rgb_equals_native": true,
+    "frozen_task_files_rehashed": 17,
+    "preserved_inputs_rehashed": 5,
+    "processing_record_preserved_unchanged": true
+  },
+  "independent_review": {
+    "path": "review-independent-encoding.json",
+    "sha256": "b0e1e3f638a9369a5577ee79a4c3fcd6290a17a060f1f4a728944d690108190b",
+    "technical_path": "evidence/lossless-encoding-independent-technical.json",
+    "technical_sha256": "612ba77e78cb66ca5ef06338dcb74f1167910268acc71b20c0f4e40d7e9a9d90"
+  },
+  "size_increase_bytes": 1029696,
+  "approval_history": "Six archived records preserve their actual published origins, and23 other pre-existing files remain unchanged. The original independent and integrator artistic reviews are retained. processing.json preserves its creation-stage pending approval, closed by these exact independent and root reviews.",
+  "limits": [
+    "No additional native detail, physical-display sharpness, OEM crop, clock overlay or OLED measurement is claimed.",
+    "The retained thumbnail is a lossy overview image.",
+    "Full collection download/install budget remains under calibration.",
+    "No new owner approval or whole-product release approval is claimed."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "scene_id": "037",
+  "recorded_at_utc": "2026-12-03T18:01:24.039266+00:00",
+  "scope": "Delivery encoding correction, no generation/recomposition/recolour/resize.",
+  "root_authorized_action": "Preserve exact source, approved crop/master, thumbnail and (.535,.48); prepare lossless delivery, archive published records and require a separate independent gate.",
+  "defect_source": {
+    "research_path": "research/approved-encoding-review/independent-findings.json",
+    "sha256": "4b24234ecdba5881826e5161e0bd2a4c24fe239e3dd5117c5df356852276a058",
+    "reviewer": "/root/engineering_audit",
+    "scene037_finding_copied_verbatim": {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "source_hashes": {
+        "master": {
+          "path": "artwork/037/master.png",
+          "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+          "bytes": 1417626
+        },
+        "wallpaper": {
+          "path": "artwork/037/wallpaper.webp",
+          "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+          "bytes": 99186
+        }
+      },
+      "inspected_panel_hashes": [
+        {
+          "path": "research/approved-encoding-review/037-upper-left.png",
+          "sha256": "dbb6806e902af0ca84a16ead5694e178c04288d88081ceddb73670da15691d44"
+        },
+        {
+          "path": "research/approved-encoding-review/037-upper-centre.png",
+          "sha256": "61025d92025d61477cb7979406631febd307fb798b651cb849283a2ae2b6262d"
+        },
+        {
+          "path": "research/approved-encoding-review/037-fine-fold.png",
+          "sha256": "dde5f02254c456498beb0fdbf005cd20dd252ce6595739bc0784d6da97298622"
+        }
+      ],
+      "encoding_review_required": true,
+      "upper_field": "The native dark field contains fine paper variation; the current delivery becomes more broadly mottled and comparatively flat. The same texture loss is visible in both sampled upper regions.",
+      "fine_fold": "The large folded sail, returned edges and warm-lit creases survive. Their geometry does not show a new blocker in the sampled detail.",
+      "next_action": "Evaluate an individual higher-fidelity delivery encoding against this exact native master and keep the boat/light composition unchanged."
+    }
+  },
+  "prior_remote_receipt": {
+    "repository_path": "production/receipts/037-recalibrated.json",
+    "sha256": "c5a1ae6b34ff52e32b280b06140d799e5c352a7dc1bf747fb955d79eafb491a7"
+  },
+  "historical_archive": {
+    "path": "history/encoding-q94/archive-manifest.json",
+    "sha256": "f98b38f1dea30e4029a121abe6fd1d51687982bf37e60262a7ed331b4aa14c0a"
+  },
+  "replacement": {
+    "width": 810,
+    "height": 1800,
+    "mode": "RGB",
+    "bytes": 1128882,
+    "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+  },
+  "preserved": {
+    "source": {
+      "width": 817,
+      "height": 1926,
+      "mode": "RGB",
+      "bytes": 1806621,
+      "sha256": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a"
+    },
+    "master": {
+      "width": 810,
+      "height": 1800,
+      "mode": "RGB",
+      "bytes": 1417626,
+      "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435"
+    },
+    "thumbnail": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    },
+    "focal_point": [
+      0.535,
+      0.48
+    ],
+    "source_crop_box": [
+      3,
+      64,
+      813,
+      1864
+    ]
+  },
+  "encoding": {
+    "format": "WebP",
+    "lossless": true,
+    "method": 6,
+    "quality_argument": "omitted; lossless=True preserves RGB pixels, method controls encoding effort",
+    "resize": false,
+    "recolour": false,
+    "upscale": false
+  },
+  "pixel_identity": {
+    "decoded_final_equals_master": {
+      "comparison": "Decoded replacement RGB bytes against the entire approved cropped RGB master",
+      "all_decoded_rgb_pixels_equal": true,
+      "different_channel_bytes": 0,
+      "decoded_rgb_sha256": "35d318d4240907132f9bfeed87369da80a60ed3cf867bb2a894871c34adfe2d0",
+      "meaning": "Exact decoded RGB equality; not an artistic score or a physical-display qualification."
+    },
+    "master_equals_exact_native_crop": true,
+    "native_source_dimensions": [
+      817,
+      1926
+    ],
+    "master_dimensions": [
+      810,
+      1800
+    ],
+    "source_crop_box": [
+      3,
+      64,
+      813,
+      1864
+    ],
+    "crop_convention": "left, top, exclusive right, exclusive bottom",
+    "new_resizing_recolour_or_generation": false
+  },
+  "size_tradeoff": {
+    "scope": "Delivery encoding only. The approved source, master crop, composition, diya, thumbnail and focal metadata remain unchanged.",
+    "previous_published_artwork_commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e",
+    "previous_wallpaper_sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c",
+    "previous_wallpaper_bytes": 99186,
+    "replacement_wallpaper_bytes": 1128882,
+    "increase_bytes": 1029696,
+    "reason": "A later unadjusted 1:1 audit found fine native dark-paper variation broadly mottled and flattened by published Q94 delivery. Lossless preserves the exact approved pixels without changing the boat/light composition.",
+    "historical_records": "history/encoding-q94/archive-manifest.json",
+    "native_source_master_thumbnail_focal_and_crop_unchanged": true,
+    "generation_calls_added": 0,
+    "collection_budget": "Measured per-asset correction. Complete collection delivery budget remains provisional until the 12-image calibration and actual release-package measurements."
+  },
+  "independent_final_verdict": "pending",
+  "owner_feedback": {
+    "criticized_previous_037": true,
+    "corrected_criticized_scenes": [
+      "037",
+      "061"
+    ],
+    "new_artwork_owner_approval_claimed": false,
+    "new_artwork_numeric_score": null
+  }
+}
