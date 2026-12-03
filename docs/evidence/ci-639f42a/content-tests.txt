@@ -1,0 +1,15 @@
+test_corrupt_or_replaced_wallpaper_is_rejected (test_production.ArtGateTest.test_corrupt_or_replaced_wallpaper_is_rejected) ... ok
+test_dimension_claims_must_match_decoded_pixels (test_production.ArtGateTest.test_dimension_claims_must_match_decoded_pixels) ... ok
+test_duplicate_image_cannot_fill_another_scene (test_production.ArtGateTest.test_duplicate_image_cannot_fill_another_scene) ... ok
+test_exact_approved_bytes_are_accepted_in_development (test_production.ArtGateTest.test_exact_approved_bytes_are_accepted_in_development) ... ok
+test_incomplete_collection_blocks_release (test_production.ArtGateTest.test_incomplete_collection_blocks_release) ... ok
+test_missing_thumbnail_is_rejected (test_production.ArtGateTest.test_missing_thumbnail_is_rejected) ... ok
+test_review_of_other_bytes_is_rejected (test_production.ArtGateTest.test_review_of_other_bytes_is_rejected) ... ok
+test_unapproved_and_uninspected_images_are_rejected (test_production.ArtGateTest.test_unapproved_and_uninspected_images_are_rejected) ... ok
+test_missing_source_row_is_rejected (test_production.CatalogueTest.test_missing_source_row_is_rejected) ... ok
+test_source_import_matches_committed_manifest (test_production.CatalogueTest.test_source_import_matches_committed_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.658s
+
+OK

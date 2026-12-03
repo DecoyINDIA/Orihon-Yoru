@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.data.RotationStoreTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-03T11:05:07.381Z" hostname="runnervm0j63q" time="6.471">
+  <properties/>
+  <testcase name="checksumRoundTripPreservesEveryYearAndPreference" classname="com.orihon.yoru.data.RotationStoreTest" time="3.183"/>
+  <testcase name="outOfRangeSceneAndChangedSeedAreRejected" classname="com.orihon.yoru.data.RotationStoreTest" time="0.037"/>
+  <testcase name="corruptHistoryIsPreservedInsteadOfResettingItsSeed" classname="com.orihon.yoru.data.RotationStoreTest" time="0.03"/>
+  <testcase name="interruptedApplyDoesNotConsumeHistoryAndRemainsDetectableAfterRestart" classname="com.orihon.yoru.data.RotationStoreTest" time="0.026"/>
+  <testcase name="partialManualRecordAndIllegalLeapDateAreRejected" classname="com.orihon.yoru.data.RotationStoreTest" time="0.023"/>
+  <testcase name="decodedSetsDoNotShareMutableCallerInputs" classname="com.orihon.yoru.data.RotationStoreTest" time="0.019"/>
+  <testcase name="sameSceneReapplyRecoversOnlyAfterItsOwnTransactionWasCommitted" classname="com.orihon.yoru.data.RotationStoreTest" time="0.021"/>
+  <testcase name="modifiedPayloadFailsChecksum" classname="com.orihon.yoru.data.RotationStoreTest" time="0.024"/>
+  <testcase name="nullableAndBooleanFieldsDoNotCoerceWrongTypes" classname="com.orihon.yoru.data.RotationStoreTest" time="0.02"/>
+  <testcase name="committedApplyWithStaleJournalIsRecoveredWithoutDrawingAgain" classname="com.orihon.yoru.data.RotationStoreTest" time="0.02"/>
+  <testcase name="duplicateUsedScenesCannotSilentlyBecomeASet" classname="com.orihon.yoru.data.RotationStoreTest" time="0.018"/>
+  <testcase name="malformedAndUnsupportedVersionsAreRejected" classname="com.orihon.yoru.data.RotationStoreTest" time="0.016"/>
+  <testcase name="idempotentReapplyCannotBeMistakenForAnAlreadyCommittedTransaction" classname="com.orihon.yoru.data.RotationStoreTest" time="0.02"/>
+  <testcase name="correctedYearCanRecoverItsOwnEarlierUsedIds" classname="com.orihon.yoru.data.RotationStoreTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

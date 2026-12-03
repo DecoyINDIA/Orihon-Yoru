@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="3" failures="1" errors="0" skipped="0" time="0.000" timestamp="2026-12-03T11:11:23" hostname="localhost">
+  <testsuite name="com.orihon.yoru.YoruDeviceSmokeTest" tests="3" failures="1" errors="0" skipped="0" time="19.432" timestamp="2026-12-03T11:11:23" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="realScreensAndApplyPreviewRemainDarkUnderLightSystem" classname="com.orihon.yoru.YoruDeviceSmokeTest" time="10.504" />
+    <testcase name="acceptedWallpaperApplyCommitsTheActualPlatformId" classname="com.orihon.yoru.YoruDeviceSmokeTest" time="6.271" />
+    <testcase name="savedArtworkAndDestinationSurviveActivityRecreation" classname="com.orihon.yoru.YoruDeviceSmokeTest" time="2.657">
+      <failure>java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (ContentDescription = 'Save Batasia Steam Loop' (ignoreCase: false))
+Nodes found:
+1) Node #663 at (l=385.0, t=742.0, r=511.0, b=868.0)px
+BackgroundColor = 'Color(0.0, 0.0, 0.0, 0.0, sRGB IEC61966-2.1)'
+ContentDescription = '[Save Batasia Steam Loop]'
+Focused = 'false'
+Role = 'Button'
+Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+Actions = [OnClick, RequestFocus]
+MergeDescendants = 'true'
+2) Node #687 at (l=933.0, t=63.0, r=1059.0, b=189.0)px
+BackgroundColor = 'Color(0.0, 0.0, 0.0, 0.0, sRGB IEC61966-2.1)'
+ContentDescription = '[Save Batasia Steam Loop]'
+Focused = 'false'
+Role = 'Button'
+Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+Actions = [OnClick, RequestFocus]
+MergeDescendants = 'true'
+Has 4 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:413)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:61)
+	at com.orihon.yoru.YoruDeviceSmokeTest.savedArtworkAndDestinationSurviveActivityRecreation(YoruDeviceSmokeTest.kt:134)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

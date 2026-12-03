@@ -206,7 +206,7 @@
       "id": "T014",
       "title": "Prepare privacy policy, Play declaration inputs, listing copy and release checklist",
       "status": "prepared_not_published_to_store",
-      "commit": "self",
+      "commit": "567fce91f1946b4f75465d288fcd29df7da9aa2b",
       "evidence": [
         "release/PRIVACY_POLICY.md",
         "release/PLAY_DECLARATIONS.md",
@@ -217,7 +217,19 @@
       "limitations": [
         "Target collection claims remain gated on366 approvals",
         "Publisher account/signing/contact and final device/release review remain outstanding"
-      ]
+      ],
+      "remote_verification": "Fetched matching main; no external store publication"
+    },
+    {
+      "id": "T015",
+      "title": "Preserve real hosted device evidence and correct instrumentation selectors/capture synchronization",
+      "status": "compiled_pending_new_device_run",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/ci-639f42a.json",
+        "docs/evidence/instrumentation-reliability.json"
+      ],
+      "baseline_device_result": "2 passed,1 selector failure; all8 original captures preserved with limitations"
     }
   ],
   "blockers": [

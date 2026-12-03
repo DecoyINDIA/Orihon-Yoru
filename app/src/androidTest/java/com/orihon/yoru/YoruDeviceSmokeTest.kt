@@ -12,6 +12,9 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithTag
@@ -26,6 +29,7 @@ import androidx.compose.ui.test.performTextReplacement
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.test.core.app.takeScreenshot as takeDeviceScreenshot
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.orihon.yoru.data.WallpaperTarget
@@ -131,9 +135,9 @@ class YoruDeviceSmokeTest {
 
         try {
             openScene(scene)
-            compose.onNodeWithContentDescription(favoriteLabel(scene, originalFavorite)).performClick()
+            detailFavorite(scene, originalFavorite).performClick()
             compose.waitUntil(TIMEOUT) { (scene.id in repository.state.value.favorites) != originalFavorite }
-            compose.onNodeWithContentDescription(favoriteLabel(scene, !originalFavorite)).assertIsEnabled()
+            detailFavorite(scene, !originalFavorite).assertIsEnabled()
             compose.onNodeWithContentDescription(text(R.string.back)).performClick()
 
             compose.onNodeWithTag("nav_settings").performClick()
@@ -149,7 +153,7 @@ class YoruDeviceSmokeTest {
             assertFalse("Onboarding must stay completed after recreation", hasTag("welcome_enter"))
 
             openScene(scene)
-            compose.onNodeWithContentDescription(favoriteLabel(scene, !originalFavorite)).assertIsEnabled()
+            detailFavorite(scene, !originalFavorite).assertIsEnabled()
         } finally {
             // Restore preferences through production APIs even if a UI assertion fails.
             runBlocking {
@@ -204,7 +208,8 @@ class YoruDeviceSmokeTest {
             assertFalse("A confirmed apply must clear its journal",
                 File(context.filesDir, "yoru-pending-apply.json").exists())
 
-            compose.onNodeWithTag("nav_tonight").performClick()
+            compose.onNodeWithTag("nav_tonight").performClick().assertIsSelected()
+            compose.onNodeWithTag("tonight_artwork").assertIsDisplayed()
             awaitArtwork(scene)
             capture("07-after-real-wallpaper-apply")
             File(screenshotDirectory(), "wallpaper-apply.json").writeText(
@@ -311,8 +316,10 @@ class YoruDeviceSmokeTest {
 
     private fun capture(name: String) {
         compose.waitForIdle()
-        instrumentation.waitForIdleSync()
-        val bitmap = requireNotNull(instrumentation.uiAutomation.takeScreenshot()) { "Android returned no display capture" }
+        // DeviceCapture forces current root windows to redraw and waits one display
+        // frame before its UiAutomation capture. Compose semantics can be ready before
+        // SurfaceFlinger presents that frame; fixed sleeps do not establish readiness.
+        val bitmap = takeDeviceScreenshot()
         try {
             assertTrue("Display capture must have real device dimensions", bitmap.width >= 320 && bitmap.height >= 320)
             // App content has a quiet outer gutter. Sample both edges away from status/nav
@@ -329,7 +336,7 @@ class YoruDeviceSmokeTest {
             file.outputStream().use { assertTrue(bitmap.compress(Bitmap.CompressFormat.PNG, 100, it)) }
             File(screenshotDirectory(), "$name.json").writeText(
                 deviceEvidence().put("file", file.name).put("width", bitmap.width).put("height", bitmap.height)
-                    .put("sha256", sha256(file)).put("capture", "UiAutomation.takeScreenshot")
+                    .put("sha256", sha256(file)).put("capture", "AndroidX DeviceCapture / UiAutomation.takeScreenshot")
                     .put("dark_edge_samples", dark).put("total_edge_samples", total).toString(2),
             )
             assertTrue("Actual app surface must remain dark ($dark/$total edge samples)", dark >= total * .9)
@@ -354,6 +361,9 @@ class YoruDeviceSmokeTest {
     private fun hasTag(tag: String): Boolean = compose.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
     private fun awaitTag(tag: String) = compose.waitUntil(TIMEOUT) { hasTag(tag) }
     private fun text(id: Int): String = context.getString(id)
+    private fun detailFavorite(scene: YoruScene, saved: Boolean) = compose.onNode(
+        hasContentDescription(favoriteLabel(scene, saved)) and hasAnyAncestor(hasTestTag("scene_detail")),
+    )
     private fun favoriteLabel(scene: YoruScene, saved: Boolean): String =
         context.getString(if (saved) R.string.unsave_artwork else R.string.save_artwork, scene.title)
     private fun targetDescription(target: WallpaperTarget): String = text(when (target) {

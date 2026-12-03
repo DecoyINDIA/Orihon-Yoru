@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "prepared_at_utc": "2026-12-03T11:17:19.708413+00:00",
+  "baseline_commit": "639f42a7791b0608f96b2fe210cb3b78fcb421a1",
+  "test_path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+  "baseline_sha256": "84dfbc3b229e84fb86bad955b4cbdc8ba4e421d76ba804ba1a5294871130d1a4",
+  "reliability_only_sha256": "cd8db2ad48a75b53fd2e1c9036fc3a0a048f3b1e6e1410aed132bd9bf071df4a",
+  "combined_with_pending_worker_test_sha256": "916163cb1f57c8d96544c875cb3e426a904e215b52df97f6d582b33de55317c8",
+  "change_scope": [
+    "Scope favorite interactions to the actual scene_detail dialog ancestor.",
+    "Assert selected Tonight navigation and displayed hero before the post-apply capture.",
+    "Use the existing AndroidX Test1.7.0 full-screen capture wrapper to force redraw and synchronize the next display frame before actual UiAutomation capture."
+  ],
+  "unchanged": [
+    "No application behavior change.",
+    "No new dependency.",
+    "No fixed sleep.",
+    "Original failure and screenshots remain preserved."
+  ],
+  "upstream_source": {
+    "artifact": "androidx.test:core:1.7.0",
+    "source_url": "https://dl.google.com/dl/android/maven2/androidx/test/core/1.7.0/core-1.7.0-sources.jar",
+    "source_jar_sha256": "82d0bdf80bebb561b9b46f2dee164fa2d1ae839c99918fb3e1e2939633badba7",
+    "path": "androidx/test/core/app/DeviceCapture.kt",
+    "api": "androidx.test.core.app.takeScreenshot",
+    "documentation": "https://developer.android.com/reference/androidx/test/core/app/DeviceCapture",
+    "behavior": "Force-redraws all application root views, enables hardware drawing while needed, schedules a Choreographer frame, then invokes UiAutomation.takeScreenshot with bounded retries and a5-second timeout."
+  },
+  "baseline_evidence": "docs/evidence/ci-639f42a.json",
+  "verification": {
+    "combined_source_sha256": "916163cb1f57c8d96544c875cb3e426a904e215b52df97f6d582b33de55317c8",
+    "status": "Affected Kotlin compilation and instrumentation APK assembly succeeded in the preserved combined responsive build; new published device run remains pending.",
+    "scope": "Compiled source includes ordinary-worker addition; reliability-only source is a separately preserved subset, not a claim of separate device execution.",
+    "snapshot": "research/responsive-build-snapshot (local verification owner engineering_audit)"
+  },
+  "separate_pending_task": "Ordinary WorkManager test and least-privilege manifest cleanup are excluded from the reliability-only patch/source."
+}

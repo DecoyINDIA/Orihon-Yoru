@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-03T11:16:31.388416+00:00",
+  "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
+  "commit": "639f42a7791b0608f96b2fe210cb3b78fcb421a1",
+  "content_run": {
+    "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423446",
+    "conclusion": "success",
+    "production_tests": 10,
+    "catalogue_scenes": 366,
+    "categories": 61,
+    "validator_approved_scene_ids_at_run": [
+      "001",
+      "013"
+    ]
+  },
+  "android_run": {
+    "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47091423464",
+    "conclusion": "failure",
+    "attempts": [
+      {
+        "attempt": 1,
+        "build_job_id": 144201093965,
+        "result": "failed before compilation",
+        "cause": "Kotlin JVM plugin2.4.21 marker resolution failed; exact transport cause not exposed by log.",
+        "follow_up": "Public primary Maven/Plugin Portal endpoints returned HTTP200. One authorized unchanged retry was performed."
+      },
+      {
+        "attempt": 2,
+        "build_job_id": 144203243111,
+        "build_result": "success",
+        "device_job_id": 144205126487,
+        "device_result": "failure",
+        "dependency_versions_changed": false
+      }
+    ]
+  },
+  "artifact_downloads": [
+    {
+      "artifact_id": 15711335609,
+      "kind": "content",
+      "sha256": "7e19d6e2d8782f652308f287744d9c4cd73a892c1a6e822265b8c88f3227299d",
+      "bytes": 745
+    },
+    {
+      "artifact_id": 15711851018,
+      "kind": "verification",
+      "sha256": "c30e25b52fde5f08b4f9c77096d105cd370b45dabc70fe8035640f9fdc9c58a2",
+      "bytes": 72130
+    },
+    {
+      "artifact_id": 15711536219,
+      "kind": "debug-binaries",
+      "sha256": "176ba8be662269ba0e7f861d3b948fcf1a3f4cb8397b07c33342ee48ddf93450",
+      "bytes": 28991198
+    },
+    {
+      "artifact_id": 15711659009,
+      "kind": "device",
+      "sha256": "34096c3fc0ffd58c45282bb4dd41b0010cd03c92d8ad07cb1c7296cfe2d30162",
+      "bytes": 3777981
+    }
+  ],
+  "artifact_integrity": "All four downloaded ZIP SHA256 digests matched GitHub artifact metadata; every screenshot hash matched its instrumentation metadata. PNGs were copied unchanged.",
+  "unit_tests": {
+    "total": 70,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      {
+        "suite": "com.orihon.yoru.core.ImagePlacementTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "com.orihon.yoru.core.RotationTest",
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "com.orihon.yoru.core.ScheduleTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "com.orihon.yoru.data.LeapOwnershipTest",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "com.orihon.yoru.data.RotationStoreTest",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 23,
+    "warning_counts": {
+      "OldTargetApi": 1,
+      "GradleDependency": 2,
+      "NewerVersionAvailable": 2,
+      "ObsoleteSdkInt": 1,
+      "UnusedResources": 15,
+      "MonochromeLauncherIcon": 1,
+      "UseKtx": 1
+    },
+    "delta_from_previous_local_22": "One additional NewerVersionAvailable advisory for kotlinx-coroutines-android1.11.0; no source defect implied."
+  },
+  "binaries": [
+    {
+      "kind": "debug-apk",
+      "sha256": "1d49926a294520457560abea661cf91e4a5d9cf25cac088ee1679eb8626f5f14",
+      "bytes": 14815314,
+      "signature": "APK v2 verified; Android Debug certificate; not a publisher key",
+      "zipalign_16k_exit_code": 0
+    },
+    {
+      "kind": "debug-aab",
+      "sha256": "ea15f6291b914409e465b6d8b8b9ae5c7e81d5d3c0ab240a3fb649de74f56184",
+      "bytes": 13036634,
+      "bundletool_version": "1.18.3",
+      "bundletool_validate_exit_code": 0
+    },
+    {
+      "kind": "instrumentation-apk",
+      "sha256": "e13be1bbb5701cbde02d96a2c74c72938a5947c040bbbad5a32ae32c57a28aad",
+      "bytes": 1138760
+    }
+  ],
+  "packaged_wallpaper_hashes": {
+    "001": "fc68cc309dda2c9192d0e260c39128213e496814305b754534067d90dd31bf7f",
+    "013": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+  },
+  "device": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17
+  },
+  "device_tests": {
+    "total": 3,
+    "passed": 2,
+    "failed": 1,
+    "skipped": 0,
+    "cases": [
+      {
+        "name": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+        "elapsed_seconds": 10.504,
+        "result": "passed"
+      },
+      {
+        "name": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+        "elapsed_seconds": 6.271,
+        "result": "passed"
+      },
+      {
+        "name": "savedArtworkAndDestinationSurviveActivityRecreation",
+        "elapsed_seconds": 2.657,
+        "result": "failed",
+        "failure": "java.lang.AssertionError: Failed to inject touch input.\nReason: Expected exactly '1' node but found '2' nodes that satisfy: (ContentDescription = 'Save Batasia Steam Loop' (ignoreCase: false))\nNodes found:\n1) Node #663 at (l=385.0, t=742.0, r=511.0, b=868.0)px\nBackgroundColor = 'Color(0.0, 0.0, 0.0, 0.0, sRGB IEC61966-2.1)'\nContentDescription = '[Save Batasia Steam Loop]'\nFocused = 'false'\nRole = 'Button'\nShape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'\nActions = [OnClick, RequestFocus]\nMergeDescendants = 'true'\n2) Node #687 at (l=933.0, t=63.0, r=1059.0, b=189.0)px\nBackgroundColor = 'Color(0.0, 0.0, 0.0, 0.0, sRGB IEC61966-2.1)'\nContentDescription = '[Save Batasia Steam Loop]'\nFocused = 'false'\nRole = 'Button'\nShape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'\nActions = [OnClick, RequestFocus]\nMergeDescendants = 'true'\nHas 4 siblings\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)\n\tat androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:413)\n\tat androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)\n\tat androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:61)\n\tat com.orihon.yoru.YoruDeviceSmokeTest.savedArtworkAndDestinationSurviveActivityRecreation(YoruDeviceSmokeTest.kt:134)\n"
+      }
+    ],
+    "failure_assessment": "A global favorite selector matched both Collection and full-screen SceneDetail dialog controls. It failed before the preference/recreation assertions. A separately reviewed test-only selector correction is required; persistence is not yet device-approved."
+  },
+  "wallpaper_application": {
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17,
+    "process_pss_kib": 145150,
+    "managed_heap_used_bytes": 8922464,
+    "native_heap_allocated_bytes": 36203776,
+    "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile",
+    "scene_id": 1,
+    "surface": "HOME",
+    "before_wallpaper_id": 0,
+    "after_wallpaper_id": 2,
+    "persisted_wallpaper_id": 2,
+    "observed_apply_elapsed_ms": 1866,
+    "measurement_note": "Single emulator UI-to-persist observation, not a benchmark",
+    "existing_wallpaper_pixels_read": false
+  },
+  "observed_memory": {
+    "process_pss_kib_min": 138619,
+    "process_pss_kib_max": 153230,
+    "scope": "Eight point-in-time observations of instrumented debug code on one x86_64 emulator; not a release performance benchmark or physical-device memory guarantee."
+  },
+  "screenshots": {
+    "count": 8,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "source": "UiAutomation.takeScreenshot",
+    "publication_allowed": false,
+    "pixel_reviewed_by": [
+      "/root/release_review",
+      "/root/catalogue_art"
+    ],
+    "dark_samples": "Each screenshot reports288/288 dark outer-gutter samples; this only supports the sampled surfaces.",
+    "findings": [
+      {
+        "file": "00-welcome-system-light.png",
+        "finding": "Captured a genuine loading state (Opening\u2026) despite semantic readiness wait; primary Enter button also partly below initial viewport. Diagnostic only."
+      },
+      {
+        "file": "01-tonight-system-light.png",
+        "finding": "Artwork loaded and dark layout is legible; primary Set wallpaper button partly below initial viewport on this9:16 display. It was reachable by scrolling, but responsive sizing needs revision."
+      },
+      {
+        "file": "07-after-real-wallpaper-apply.png",
+        "finding": "Captured Collection plus Home wallpaper set snackbar, although test had requested Tonight. Confirms success-feedback screen only; capture synchronization needs revision."
+      },
+      {
+        "files": [
+          "02-scene-detail-system-light.png",
+          "03-apply-preview-system-light.png",
+          "04-collection-system-light.png",
+          "05-settings-system-light.png",
+          "06-privacy-system-light.png"
+        ],
+        "finding": "Actual loaded dark screens with legible visible controls. Detail is scrollable. These remain development screenshots of an incomplete collection, not final Play assets."
+      }
+    ]
+  },
+  "release_status": "Blocked: artwork is provisional under the subsequent owner directive, collection is incomplete, and the baseline device suite failed. No physical-device, release-signing, full accessibility, performance, OEM, Doze, reboot or least-privilege worker execution approval follows from this baseline.",
+  "preserved_files": [
+    {
+      "path": "docs/evidence/ci-639f42a/apk-alignment.txt",
+      "bytes": 10150,
+      "sha256": "522f901f02d816d36cf6469bd2894db2be6f4426cbd73b2498a63df71b2da794"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/apk-signature.txt",
+      "bytes": 955,
+      "sha256": "337bda567f05b134f3adcb935d23bcdb635d72a80039cf8880e42d77594ae272"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/bundle-validation.txt",
+      "bytes": 8682,
+      "sha256": "091787ac9b22cb5a102286f0c3ccbb4d76d483007c5791093a337470da669ef1"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/content-tests.txt",
+      "bytes": 1365,
+      "sha256": "22daa36c81f26e85d915c8d456ccf0419349e38693e44924e01249347c8e8cb8"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/content-validation.json",
+      "bytes": 190,
+      "sha256": "63e925f86972a703c2c724ef25b8133fa9c02ad5a9276a9a574b6fca47faa4ad"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/device-junit.xml",
+      "bytes": 2673,
+      "sha256": "fc6bd404ecdd2cb461ed53cb14f1677bccf2b48fcb35b7b449cf4d6660fc13e1"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "bytes": 1356,
+      "sha256": "a6519cf817952ec91bc37452e03f26d74538ad93f396576530da4a2e8172c70c"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "bytes": 4385,
+      "sha256": "2f812524ee194c7387af84c9461d5f097909a95057c0fe009cc0bb6c030bfe9e"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "bytes": 1104,
+      "sha256": "07196bf968095a46553e94988fa98202e46a6ea78a2dbf08e3b183222ffe192f"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.data.LeapOwnershipTest.xml",
+      "bytes": 1823,
+      "sha256": "9d31a402c406853c9a1485a30e77c00fc4834c31eb653b79119d024cb5634851"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "bytes": 2211,
+      "sha256": "730cd82187a2bcd0cfca7df1a69228de0be64198a9bb5fde8ff6127a51c9cfa2"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/junit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "bytes": 956,
+      "sha256": "ef5f0b5dbfd59c322808ed396de896222dff835169ef87f6013c1e8024248fb5"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/lint-debug.xml",
+      "bytes": 24715,
+      "sha256": "7aafb67a818615191f80cbc59eeb6f46ceaf4a10e637ad589bcfa01bfe63b4d6"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/00-welcome-system-light.json",
+      "bytes": 739,
+      "sha256": "fffff10399857304368554ae6e209302aee985d696afcd1b53035246b0ae5371"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/00-welcome-system-light.png",
+      "bytes": 88365,
+      "sha256": "4fef65b4f4ffa7629c0f5f73d8a53e6c2923cd556c416a9226dd20addb9cd748"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/01-tonight-system-light.json",
+      "bytes": 739,
+      "sha256": "e89a7f6a3e97525340db48ac2eb27ea5b622ca25321dccd684ef5dca164d967f"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/01-tonight-system-light.png",
+      "bytes": 605509,
+      "sha256": "6d2b86143fb5c2399cc18a66ad74352c52e452ac6ef0238e8e2b9f04d0868313"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/02-scene-detail-system-light.json",
+      "bytes": 744,
+      "sha256": "9a296b8b6cb83729cd94f1a3e380ad961c4a50d80dfe90cf0c869169277ead44"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/02-scene-detail-system-light.png",
+      "bytes": 816600,
+      "sha256": "64e78836a2d8fddf25af7b6893a77c7c0dd93cc72c4b880e51a4a21e6c1763a3"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/03-apply-preview-system-light.json",
+      "bytes": 744,
+      "sha256": "cc3b78fc80503b4a496ffb7d3e8f48c35595d3df8278b33cfef1e7f22a7deade"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/03-apply-preview-system-light.png",
+      "bytes": 372716,
+      "sha256": "74b10148cebc7cb8f8f74cb0714ba5a94f2cfd55c358005247c6353f6d31bbf1"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/04-collection-system-light.json",
+      "bytes": 741,
+      "sha256": "03c864121b0244283c835e1a840d102e7fab9c0516be3257d8e8978b5ba99883"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/04-collection-system-light.png",
+      "bytes": 614863,
+      "sha256": "730ebeb5f6831b6a3deec2129ee9662e7c5a2242b0826461db7357750a1aff0f"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/05-settings-system-light.json",
+      "bytes": 739,
+      "sha256": "dcbf2f5bcb5b5ea5111f0998b924f2b5f7bd861bdf9de581a6e17355937e994e"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/05-settings-system-light.png",
+      "bytes": 152533,
+      "sha256": "12d498b58cb1957744ec931ac2de7af67309d0e5e2f900185be88095808819cb"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/06-privacy-system-light.json",
+      "bytes": 738,
+      "sha256": "442863aeef370acd7b7bd76ed4ed88fd93d6d959ccc35d3df2e56147b2dbbd92"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/06-privacy-system-light.png",
+      "bytes": 142633,
+      "sha256": "78be5e80b958dbefa95f23db376cb40152d93a181a7b7d99855e3ba7ee03071c"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/07-after-real-wallpaper-apply.json",
+      "bytes": 744,
+      "sha256": "be03330dfe589524e8daa74c8f773a1382080ad344a184322b8df6b5598edb05"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/07-after-real-wallpaper-apply.png",
+      "bytes": 459697,
+      "sha256": "8917419da9678348d449626bb099644d4b3793845792b32e23b56cdfc74773d9"
+    },
+    {
+      "path": "docs/evidence/ci-639f42a/screenshots/wallpaper-apply.json",
+      "bytes": 769,
+      "sha256": "2505db7992e3f03f616bb94aa8180c71eb0dc7f21328dcdb044b424fa0bf4b8c"
+    }
+  ],
+  "artwork_status_after_owner_review": {
+    "owner_directive_commit": "536570043bb4883f177bfc90afb3709a41c2f876",
+    "status": "Provisional development studies, not production-approved artwork.",
+    "interpretation": "The validator-approved count and packaged hashes below describe the historical639f42a run only. Subsequent owner critique reopened artistic approval; no baseline screenshot establishes final artistic approval.",
+    "publication_allowed": false
+  }
+}
