@@ -21,6 +21,18 @@
       "attempt": 1,
       "reason": "Foreground locomotive had three visible coupled drivers per side and a generic long exposed boiler, weakening the DHR B-class identity.",
       "sha256": "247c4a12bc320792d3d768715e9bf409ceeacd947e41b9d6014f26719f2ce596"
+    },
+    {
+      "scene_id": "001",
+      "attempt": 2,
+      "reason": "Superseded by ownerorigamifirstgate: focal train read as realistic miniature",
+      "sha256": "aceccec47c3d1822771d6d2f07dd96938bd18530857a55d6fa03dc295680c5bd"
+    },
+    {
+      "scene_id": "013",
+      "attempt": 1,
+      "reason": "Focal tower read as smooth masonry miniature; visible origami construction required",
+      "sha256": "00e8d360c15a4ce3678925bb1b2707b40a71138e5ef979667351db78e841ca4e"
     }
   ],
   "tasks": [
@@ -49,23 +61,32 @@
     {
       "id": "T003",
       "title": "Audit source and establish independent Android foundation",
-      "status": "in_progress"
+      "status": "verified",
+      "commit": "f944e99c02b7878a9012bbfda9323ebdfe988793",
+      "evidence": [
+        "docs/SOURCE_PROVENANCE.md"
+      ]
     },
     {
       "id": "T004",
       "title": "Verify one image through generation, review, packaging and remote Git bytes",
-      "status": "verified",
+      "status": "replacement_verified_locally",
       "evidence": [
         "artwork/001/review.json",
         "artwork/001/metadata.json"
       ],
-      "remote_verification": "Fetched remote main and SHA-256 compared all three actual image blobs against approved metadata",
-      "commit": "b6e501c3650c0cf24f83af311c47127ff8c6ab10"
+      "remote_verification": "Neworigamifirstreplacement awaiting remote binary receipt; original pipeline proof retained in production/receipts/001.json",
+      "commit": "self"
     },
     {
       "id": "T005",
       "title": "Annual daily rotation and calendar simulations",
-      "status": "pending"
+      "status": "verified",
+      "evidence": [
+        "docs/evidence/core-tests.json"
+      ],
+      "commit": "4b32893a5f0d65455d52120b15a57cd5107963a4",
+      "tests_passed": 42
     },
     {
       "id": "T006",
@@ -108,5 +129,22 @@
     "regular_count": 365,
     "leap_scene_id": "366",
     "source_sha256": "496ba1d74acb46616ca85bae20dafb49f4e2462ce5f35c049f882de10340b788"
-  }
+  },
+  "owner_directives_acknowledged": {
+    "commit": "f54c3b2039456e3722318189a9ab44e9b88c075e",
+    "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
+    "catalogue_commit": "6170608",
+    "files": [
+      "docs/OWNER_DIRECTIVES.md",
+      "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+      "docs/MASTER_ARTWORK_CATALOGUE.txt"
+    ],
+    "status": "Full owner catalogue read and all366scene rows compared unchanged; origami-first gate applied to001replacement and013rejection"
+  },
+  "artwork_requiring_revision": [
+    {
+      "scene_id": "013",
+      "status": "focal tower failed origami-first gate; held until replacement001remoteconfirmed"
+    }
+  ]
 }
