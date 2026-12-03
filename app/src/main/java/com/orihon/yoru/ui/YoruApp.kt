@@ -10,7 +10,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -280,35 +279,40 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
 @Composable
 private fun Welcome(scene: YoruScene?, busy: Boolean, onEnter: (Boolean) -> Unit) {
     var rotate by rememberSaveable { mutableStateOf(false) }
-    Column(
-        Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(horizontal = 28.dp, vertical = 24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.labelLarge, color = Mist)
-        Spacer(Modifier.height(22.dp))
-        scene?.let {
-            ArtworkImage(it, Modifier.height(300.dp).aspectRatio(9f / 20f).clip(RoundedCornerShape(3.dp)))
-            Spacer(Modifier.height(24.dp))
-        }
-        Text(stringResource(R.string.welcome_heading), style = MaterialTheme.typography.headlineLarge,
-            textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
-        Spacer(Modifier.height(12.dp))
-        Text(stringResource(R.string.welcome_body), color = QuietText,
-            style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(20.dp))
-        Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(stringResource(R.string.welcome_rotation), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
-            val rotationLabel = stringResource(R.string.welcome_rotation)
-            Switch(checked = rotate, onCheckedChange = { rotate = it }, enabled = !busy && scene != null,
-                modifier = Modifier.semantics { contentDescription = rotationLabel })
-        }
-        Text(stringResource(R.string.welcome_later), style = MaterialTheme.typography.bodySmall, color = QuietText)
-        Spacer(Modifier.height(20.dp))
-        Button(onClick = { onEnter(rotate) }, enabled = !busy,
-            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter"), shape = RoundedCornerShape(6.dp)) {
-            Text(stringResource(R.string.welcome_enter))
-        }
-    }
+    ResponsiveArtworkColumn(
+        modifier = Modifier.fillMaxSize().safeDrawingPadding(),
+        contentPadding = PaddingValues(horizontal = 28.dp, vertical = 24.dp),
+        maximumArtworkHeight = 300.dp,
+        hasArtwork = scene != null,
+        header = {
+            Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.labelLarge, color = Mist)
+            Spacer(Modifier.height(22.dp))
+        },
+        artwork = {
+            scene?.let { ArtworkImage(it, Modifier.fillMaxSize().clip(RoundedCornerShape(3.dp))) }
+        },
+        footer = {
+            if (scene != null) Spacer(Modifier.height(24.dp))
+            Text(stringResource(R.string.welcome_heading), style = MaterialTheme.typography.headlineLarge,
+                textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+            Spacer(Modifier.height(12.dp))
+            Text(stringResource(R.string.welcome_body), color = QuietText,
+                style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(20.dp))
+            Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.welcome_rotation), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                val rotationLabel = stringResource(R.string.welcome_rotation)
+                Switch(checked = rotate, onCheckedChange = { rotate = it }, enabled = !busy && scene != null,
+                    modifier = Modifier.semantics { contentDescription = rotationLabel })
+            }
+            Text(stringResource(R.string.welcome_later), style = MaterialTheme.typography.bodySmall, color = QuietText)
+            Spacer(Modifier.height(20.dp))
+            Button(onClick = { onEnter(rotate) }, enabled = !busy,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter"), shape = RoundedCornerShape(6.dp)) {
+                Text(stringResource(R.string.welcome_enter))
+            }
+        },
+    )
 }
 
 @Composable
@@ -316,60 +320,64 @@ private fun Tonight(
     scene: YoruScene?, state: AppState, busy: Boolean, today: LocalDate,
     onPreview: (Int) -> Unit, onFavorite: (Int) -> Unit, onApply: (Int) -> Unit, onSettings: () -> Unit,
 ) {
-    BoxWithConstraints(Modifier.fillMaxSize()) {
-        val artHeight = (maxHeight - 190.dp).coerceIn(300.dp, 600.dp)
-        LazyColumn(contentPadding = PaddingValues(horizontal = 24.dp, vertical = 18.dp),
-            horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxSize()) {
-            item {
-                Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.titleSmall, color = Mist)
-                Spacer(Modifier.height(8.dp))
-                Text(today.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)),
-                    style = MaterialTheme.typography.bodySmall, color = QuietText)
-                Spacer(Modifier.height(20.dp))
-            }
+    ResponsiveArtworkColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 24.dp, vertical = 18.dp),
+        maximumArtworkHeight = 600.dp,
+        hasArtwork = scene != null,
+        header = {
+            Text(stringResource(R.string.app_wordmark), style = MaterialTheme.typography.titleSmall, color = Mist)
+            Spacer(Modifier.height(8.dp))
+            Text(today.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)),
+                style = MaterialTheme.typography.bodySmall, color = QuietText)
+            Spacer(Modifier.height(20.dp))
+        },
+        artwork = {
             if (scene != null) {
-                item {
-                    val previewLabel = stringResource(R.string.open_artwork, scene.title)
-                    ArtworkImage(scene,
-                        Modifier.height(artHeight).aspectRatio(9f / 20f).testTag("tonight_artwork")
-                            .clip(RoundedCornerShape(3.dp))
-                            .border(1.dp, PaperEdge.copy(alpha = .09f), RoundedCornerShape(3.dp))
-                            .clickable(role = Role.Button, onClickLabel = previewLabel) { onPreview(scene.id) },
-                    )
-                    Spacer(Modifier.height(20.dp))
-                    Text(scene.title, style = MaterialTheme.typography.headlineMedium,
-                        textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
-                    Spacer(Modifier.height(5.dp))
-                    Text(scene.category, style = MaterialTheme.typography.bodySmall, color = QuietText,
-                        textAlign = TextAlign.Center)
-                    Spacer(Modifier.height(18.dp))
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp),
-                        verticalAlignment = Alignment.CenterVertically) {
-                        Button(onClick = { onApply(scene.id) }, enabled = !busy,
-                            modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply"), shape = RoundedCornerShape(6.dp)) {
-                            Text(stringResource(R.string.set_wallpaper))
-                        }
-                        FavoriteButton(scene, scene.id in state.favorites, !busy && !state.stateCorrupt,
-                            onClick = { onFavorite(scene.id) })
+                val previewLabel = stringResource(R.string.open_artwork, scene.title)
+                ArtworkImage(scene, Modifier.fillMaxSize().testTag("tonight_artwork")
+                    .clip(RoundedCornerShape(3.dp))
+                    .border(1.dp, PaperEdge.copy(alpha = .09f), RoundedCornerShape(3.dp))
+                    .clickable(role = Role.Button, onClickLabel = previewLabel) { onPreview(scene.id) })
+            }
+        },
+        footer = {
+            if (scene != null) {
+                Spacer(Modifier.height(20.dp))
+                Text(scene.title, style = MaterialTheme.typography.headlineMedium,
+                    textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+                Spacer(Modifier.height(5.dp))
+                Text(scene.category, style = MaterialTheme.typography.bodySmall, color = QuietText,
+                    textAlign = TextAlign.Center)
+                Spacer(Modifier.height(18.dp))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    Button(onClick = { onApply(scene.id) }, enabled = !busy,
+                        modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply"), shape = RoundedCornerShape(6.dp)) {
+                        Text(stringResource(R.string.set_wallpaper))
                     }
+                    FavoriteButton(scene, scene.id in state.favorites, !busy && !state.stateCorrupt,
+                        onClick = { onFavorite(scene.id) })
                 }
-                item {
-                    TextButton(onClick = onSettings, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
-                        Text(stringResource(if (state.autoRotation) R.string.daily_on else R.string.daily_off),
-                            color = Mist, style = MaterialTheme.typography.bodySmall)
-                        Spacer(Modifier.width(8.dp))
-                        LineIcon(Glyph.Arrow, modifier = Modifier.size(16.dp), color = Mist)
-                    }
-                }
-            } else item {
+            } else {
                 EmptyRoom(R.string.no_artwork_title, R.string.no_artwork_body)
             }
-            if (BuildConfig.DEBUG) item {
+        },
+        trailing = {
+            if (scene != null) {
+                TextButton(onClick = onSettings, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                    Text(stringResource(if (state.autoRotation) R.string.daily_on else R.string.daily_off),
+                        color = Mist, style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.width(8.dp))
+                    LineIcon(Glyph.Arrow, modifier = Modifier.size(16.dp), color = Mist)
+                }
+            }
+            if (BuildConfig.DEBUG) {
                 Text(stringResource(R.string.debug_production_count, state.scenes.count { it.available }),
                     style = MaterialTheme.typography.bodySmall, color = QuietText, textAlign = TextAlign.Center)
             }
-        }
-    }
+        },
+    )
 }
 
 @Composable
@@ -550,19 +558,24 @@ private fun SceneDetail(
                         style = MaterialTheme.typography.labelSmall, color = QuietText, textAlign = TextAlign.Center)
                     FavoriteButton(scene, favorite, canFavorite, onFavorite)
                 }
-                Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally) {
-                    ArtworkImage(scene, Modifier.widthIn(max = 540.dp).fillMaxWidth().aspectRatio(9f / 20f))
-                    Spacer(Modifier.height(24.dp))
-                    Text(scene.title, style = MaterialTheme.typography.headlineLarge,
-                        modifier = Modifier.fillMaxWidth().semantics { heading() })
-                    Spacer(Modifier.height(8.dp))
-                    Text(scene.category, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = Mist)
-                    Spacer(Modifier.height(20.dp))
-                    Text(scene.subject, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge)
-                    Spacer(Modifier.height(12.dp))
-                    Text(scene.setting, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = QuietText)
-                    Spacer(Modifier.height(28.dp))
+                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp)) {
+                    // The complete composition is visible first; its caption and
+                    // provenance follow below in the same scrollable reading area.
+                    val portraitHeight = minOf(maxHeight, minOf(maxWidth, 540.dp) * 20f / 9f)
+                    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
+                        horizontalAlignment = Alignment.CenterHorizontally) {
+                        ArtworkImage(scene, Modifier.height(portraitHeight).aspectRatio(9f / 20f).testTag("scene_detail_artwork"))
+                        Spacer(Modifier.height(24.dp))
+                        Text(scene.title, style = MaterialTheme.typography.headlineLarge,
+                            modifier = Modifier.fillMaxWidth().semantics { heading() })
+                        Spacer(Modifier.height(8.dp))
+                        Text(scene.category, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = Mist)
+                        Spacer(Modifier.height(20.dp))
+                        Text(scene.subject, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge)
+                        Spacer(Modifier.height(12.dp))
+                        Text(scene.setting, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+                        Spacer(Modifier.height(28.dp))
+                    }
                 }
                 Button(onClick = onApply, enabled = canApply,
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply"),

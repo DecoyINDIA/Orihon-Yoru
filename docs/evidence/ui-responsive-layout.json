@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "reviewer": "independent product/art reviewer /root/catalogue_art",
+  "baseline_commit": "639f42a",
+  "status": "compiled_and_linted; device_reverification_pending",
+  "scope": "Actual API36 emulator screenshots; no TalkBack or large-font verification inferred",
+  "files": [
+    {
+      "file": "00-welcome-system-light.png",
+      "sha256": "4fef65b4f4ffa7629c0f5f73d8a53e6c2923cd556c416a9226dd20addb9cd748",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "01-tonight-system-light.png",
+      "sha256": "6d2b86143fb5c2399cc18a66ad74352c52e452ac6ef0238e8e2b9f04d0868313",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "02-scene-detail-system-light.png",
+      "sha256": "64e78836a2d8fddf25af7b6893a77c7c0dd93cc72c4b880e51a4a21e6c1763a3",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "03-apply-preview-system-light.png",
+      "sha256": "74b10148cebc7cb8f8f74cb0714ba5a94f2cfd55c358005247c6353f6d31bbf1",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "04-collection-system-light.png",
+      "sha256": "730ebeb5f6831b6a3deec2129ee9662e7c5a2242b0826461db7357750a1aff0f",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "05-settings-system-light.png",
+      "sha256": "12d498b58cb1957744ec931ac2de7af67309d0e5e2f900185be88095808819cb",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "06-privacy-system-light.png",
+      "sha256": "78be5e80b958dbefa95f23db376cb40152d93a181a7b7d99855e3ba7ee03071c",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    },
+    {
+      "file": "07-after-real-wallpaper-apply.png",
+      "sha256": "8917419da9678348d449626bb099644d4b3793845792b32e23b56cdfc74773d9",
+      "metadata_hash_matches": true,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "actual_pixels_inspected": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "UI-DEVICE-001",
+      "severity": "medium",
+      "screen": "01-tonight-system-light.png",
+      "observation": "Primary Set wallpaper action is clipped by bottom navigation in the initial default-font viewport. It remains reachable by scrolling.",
+      "cause": "Hero height maxHeight minus190dp reserves less than the rendered header, title, category, spacing and action height.",
+      "recommendation": "Size the hero using the measured surrounding content, retaining a shorter minimum and scroll fallback for large text or short windows."
+    },
+    {
+      "id": "UI-DEVICE-002",
+      "severity": "medium",
+      "screen": "00-welcome-system-light.png",
+      "observation": "Enter Yoru action is partially below the initial default-font viewport.",
+      "cause": "Fixed300dp artwork height plus introductory copy exceeds available safe area.",
+      "recommendation": "Use responsive hero sizing with the same measured-content principle as Tonight."
+    },
+    {
+      "id": "TEST-CAPTURE-001",
+      "severity": "test_evidence",
+      "screen": "00-welcome-system-light.png",
+      "observation": "Artwork remains Opening\u2026 in screenshot.",
+      "recommendation": "Await decoded-image semantics plus rendered frame before capturing."
+    },
+    {
+      "id": "TEST-CAPTURE-002",
+      "severity": "test_evidence",
+      "screen": "07-after-real-wallpaper-apply.png",
+      "observation": "Screenshot still shows Collection and success snackbar despite test requesting Tonight before capture.",
+      "recommendation": "Await selected destination semantics and transition frame before capturing."
+    }
+  ],
+  "verified_observations": [
+    "Collection and Settings visible states have no overlapping or clipped text at captured default font/window size.",
+    "SceneDetail has a separate fullscreen Dialog and does not visually expose the Collection underneath. Duplicate favorite selectors across Compose roots should be scoped to scene_detail in instrumentation.",
+    "Apply and Privacy dialogs are dark, legible and visibly separated from their dimmed background.",
+    "All captured app surfaces remain dark with system ui_mode17 (light).",
+    "Artwork preview retains native portrait proportions. SceneDetail intentionally scrolls a larger image rather than stretching it."
+  ],
+  "limitations": [
+    "Screenshot review does not prove TalkBack focus containment, keyboard focus, large-text behavior, color correction, or gesture navigation behavior.",
+    "Welcome and post-apply captures are not store-ready because expected image or destination state was not captured.",
+    "Measurements reflect an instrumented emulator debug build, not a release-device performance profile."
+  ],
+  "source_edits_made": true,
+  "changed_files": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "sha256": "c7be7a4f40e4bbfd02fa6737295f55ba68fda7c0c8c2c28b33ea4273084532c1"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ResponsiveArtworkColumn.kt",
+      "sha256": "2564166264f4433571f7d2302a990f728ef8cefd11120fef4773562a71a74afe"
+    }
+  ],
+  "implementation": [
+    "Welcome and Tonight measure their rendered header, caption and primary controls before allocating the remaining height to portrait artwork.",
+    "Artwork remains proportional at9:20; a160dp minimum preserves a usable preview while short windows and enlarged type scroll.",
+    "Tonight places secondary daily-status and debug production text after the primary viewport instead of hiding its primary action.",
+    "SceneDetail fits the entire portrait inside the available middle viewport before caption and provenance scroll below; sticky Apply stays visible.",
+    "Existing interaction tags are unchanged and scene_detail_artwork identifies the detail portrait."
+  ],
+  "validation": {
+    "diff_whitespace": "pass",
+    "compile": "passed; exact source snapshot in docs/evidence/responsive-android-build.json",
+    "lint": "passed:0 errors;22 assessed warnings",
+    "new_device_screenshots": "pending",
+    "large_font_and_landscape": "pending",
+    "unit_tests": "70 passing results;28 app tests executed and42 unchanged core tests reused in this build",
+    "debug_apk_and_aab": "assembled successfully; development studies only, not production signed",
+    "instrumentation_compilation": "Selector/capture/worker source916163cb compiled in the APK build; subsequent UI assertion sourceea3c6f29 passed separate targeted compilation documented in ui-assertion-compile.json.",
+    "build_evidence": "docs/evidence/responsive-android-build.json"
+  },
+  "release_status": "The UI fix is compiled and linted; new device screenshots and large-font/landscape verification remain pending. Build success is not artistic approval or production release readiness."
+}

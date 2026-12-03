@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "prepared_at_utc": "2026-12-03T11:22:12.409427+00:00",
+  "test_path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+  "before_sha256": "916163cb1f57c8d96544c875cb3e426a904e215b52df97f6d582b33de55317c8",
+  "after_sha256": "ea3c6f2910f3a4676b084d4b677db79d877bf0ed8286ff9290860951e0d87385",
+  "scope": [
+    "Initial Welcome/Tonight primary actions must be fully visible at standard portrait baseline (width>=360dp,height>=640dp,fontScale<=1.05).",
+    "Tonight primary action must end above bottom navigation.",
+    "Detail must contain its own loaded image, fully visible at9:20 before scrolling."
+  ],
+  "measurement": "Compare public SemanticsNode.size(unclipped) with boundsInRoot(clipped), rather than assertIsDisplayed, which accepts partial visibility.",
+  "primary_source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui/1.13.0/ui-1.13.0-sources.jar",
+  "source_path": "commonMain/androidx/compose/ui/semantics/SemanticsNode.kt",
+  "verification": "Targeted compile passed for exact source ea3c6f2910f3a4676b084d4b677db79d877bf0ed8286ff9290860951e0d87385; new device execution remains pending.",
+  "artwork_status": "Tests use the actual packaged development studies; they do not approve artistic quality or imply a complete collection.",
+  "compile_evidence": "docs/evidence/ui-assertion-compile.json"
+}

@@ -89,6 +89,7 @@ class YoruDeviceSmokeTest {
         compose.onNodeWithTag("tonight_artwork").assertIsDisplayed()
         awaitArtwork(scene)
         capture("01-tonight-system-light")
+        assertInitialActionVisible("tonight_apply")
 
         compose.onNodeWithTag("tonight_apply").performScrollTo().assertIsEnabled()
         compose.onNodeWithTag("tonight_artwork").performScrollTo().performClick()
@@ -96,6 +97,7 @@ class YoruDeviceSmokeTest {
         compose.onNodeWithTag("detail_apply").assertIsDisplayed().assertIsEnabled()
         awaitArtwork(scene)
         capture("02-scene-detail-system-light")
+        assertCompleteDetailPortrait(scene)
 
         compose.onNodeWithTag("detail_apply").performClick()
         compose.onNodeWithText(text(R.string.apply_title)).assertIsDisplayed()
@@ -338,6 +340,7 @@ class YoruDeviceSmokeTest {
                 currentVisibleScene().let(::awaitArtwork)
                 capture("00-welcome-system-light")
             }
+            assertInitialActionVisible("welcome_enter")
             compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
         }
         awaitTag("nav_tonight")
@@ -368,6 +371,46 @@ class YoruDeviceSmokeTest {
         }
         assertTrue("Displayed artwork must decode successfully",
             compose.onAllNodesWithText(text(R.string.artwork_load_error), useUnmergedTree = true).fetchSemanticsNodes().isEmpty())
+    }
+
+    private fun assertInitialActionVisible(tag: String) {
+        val configuration = context.resources.configuration
+        // Compact/landscape windows and enlarged type deliberately permit scrolling.
+        // The standard portrait baseline must show its primary action without a scroll.
+        if (configuration.orientation == Configuration.ORIENTATION_PORTRAIT &&
+            configuration.fontScale <= 1.05f && configuration.screenWidthDp >= 360 &&
+            configuration.screenHeightDp >= 640) {
+            val node = assertFullyVisible(tag)
+            if (tag == "tonight_apply") {
+                val navigation = compose.onNodeWithTag("nav_tonight").fetchSemanticsNode().boundsInRoot
+                assertTrue("The primary action must remain above the bottom navigation",
+                    node.boundsInRoot.bottom <= navigation.top + 1f)
+            }
+        }
+    }
+
+    private fun assertCompleteDetailPortrait(scene: YoruScene) {
+        compose.waitUntil(TIMEOUT) {
+            compose.onAllNodes(
+                hasContentDescription(scene.title) and hasAnyAncestor(hasTestTag("scene_detail_artwork")),
+                useUnmergedTree = true,
+            ).fetchSemanticsNodes().isNotEmpty()
+        }
+        val node = assertFullyVisible("scene_detail_artwork")
+        assertEquals("Initial detail framing must show the complete 9:20 portrait",
+            9f / 20f, node.size.width.toFloat() / node.size.height.toFloat(), .005f)
+    }
+
+    private fun assertFullyVisible(tag: String): androidx.compose.ui.semantics.SemanticsNode {
+        val node = compose.onNodeWithTag(tag).assertIsDisplayed().fetchSemanticsNode()
+        // SemanticsNode.size is unclipped; boundsInRoot includes ancestor clipping.
+        // assertIsDisplayed alone also accepts the partial buttons seen in the baseline.
+        assertTrue("$tag must have a real layout size", node.size.width > 0 && node.size.height > 0)
+        assertEquals("$tag must not be clipped horizontally",
+            node.size.width.toFloat(), node.boundsInRoot.width, 1f)
+        assertEquals("$tag must not be clipped vertically",
+            node.size.height.toFloat(), node.boundsInRoot.height, 1f)
+        return node
     }
 
     private fun assertFixedDarkThemeInLightSystem() {

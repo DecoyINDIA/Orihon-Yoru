@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T11:38:14.641142+00:00",
+  "status": "targeted_compilation_passed_device_execution_pending",
+  "scope": "Compile the responsive UI clipping/full-portrait assertions against the frozen current Android source and provisional-content gate. This is a combined working-tree snapshot, not a claim that a particular published commit passed device tests.",
+  "command": "./gradlew :app:compileDebugAndroidTestKotlin --console=plain",
+  "exit_code": 0,
+  "duration_seconds_from_gradle": 55,
+  "executed_tasks": 2,
+  "up_to_date_tasks": 30,
+  "transcript": "docs/evidence/ui-assertion-compile.txt",
+  "transcript_sha256": "bd6391a65531a806de7657ef65482887f84042b0e866ff1c23779084c0d645e9",
+  "instrumentation_source_sha256": "ea3c6f2910f3a4676b084d4b677db79d877bf0ed8286ff9290860951e0d87385",
+  "preserved_source_snapshot": "/workspace/scratch/96fada439f82/research/ui-assertions-ea3c6f29.kt",
+  "source_sha256": {
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "ea3c6f2910f3a4676b084d4b677db79d877bf0ed8286ff9290860951e0d87385",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "c7be7a4f40e4bbfd02fa6737295f55ba68fda7c0c8c2c28b33ea4273084532c1",
+    "app/src/main/java/com/orihon/yoru/ui/ResponsiveArtworkColumn.kt": "2564166264f4433571f7d2302a990f728ef8cefd11120fef4773562a71a74afe",
+    "app/build.gradle.kts": "127345985618d8c7e498a6c5aaa95d5d2972c0c5dddefd125d566f4771aed0c5",
+    "tools/production/validate_production.py": "ae8635c9fedbaccb6c5dddeb05bf37383fc54cf21feb92bb0df7583d46d85951",
+    "tools/production/prepare_app_assets.py": "f8fdab07714733dc9116a6606789ea00b40dd7eda9cfc41628760e4953089597"
+  },
+  "assertions_compiled": [
+    "Welcome and Tonight initial primary actions compare unclipped semantic dimensions with clipped bounds.",
+    "Tonight primary action ends above bottom navigation.",
+    "Detail contains its own decoded artwork in a complete portrait viewport."
+  ],
+  "warnings": [
+    "Existing createAndroidComposeRule v1 deprecation; no compilation errors."
+  ],
+  "limits": [
+    "No instrumentation test was executed in this invocation.",
+    "No new APK/AAB was produced; historical artifacts retain their previous exact source hashes.",
+    "The explicit provisional-content gate is a separate task and requires its own source/evidence commit."
+  ]
+}

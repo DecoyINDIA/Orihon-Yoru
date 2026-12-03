@@ -250,14 +250,27 @@
       "id": "T017",
       "title": "Verify display crop geometry and provide deterministic framing previews",
       "status": "verified",
-      "commit": "self",
+      "commit": "7846ecbb6bca53a69797cdb0943322db52b71421",
       "evidence": [
         "docs/evidence/crop-framing.json"
       ],
       "geometry_fixtures": 23,
       "compared_values": 115,
       "maximum_difference": 0.0,
-      "limitation": "Existing focal point revisions deferred until artwork recomposition; no artistic approval or device screenshot claim"
+      "limitation": "Existing focal point revisions deferred until artwork recomposition; no artistic approval or device screenshot claim",
+      "remote_verification": "Fetched main and compared all7 exact remote blobs"
+    },
+    {
+      "id": "T018",
+      "title": "Fit portrait artwork around measured controls and guard initial viewport visibility",
+      "status": "compiled_pending_device_reverification",
+      "commit": "self",
+      "evidence": [
+        "docs/evidence/ui-responsive-layout.json",
+        "docs/evidence/responsive-android-build.json",
+        "docs/evidence/ui-assertion-compile.json"
+      ],
+      "verification": "APK/AAB,70 test results and lint0 errors/22 warnings; final visibility assertions separately compiled; new screenshots pending"
     }
   ],
   "blockers": [
