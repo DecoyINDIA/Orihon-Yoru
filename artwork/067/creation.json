@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "author": "catalogue_art",
+  "tool": "built-in image_gen.imagegen",
+  "known_generation_calls": 4,
+  "fresh_generations": 1,
+  "edits": 3,
+  "selected_attempt": 4,
+  "selected_native_sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+  "final_prompt": "prompts/067-construction-tank-revision-prompt.txt",
+  "final_prompt_file_sha256": "376bb36b8fe7456887ffda35eb5006e51bd50e7719a7806a3df7e3b5424165ca",
+  "exact_final_tool_prompt_sha256": "5142944a34c655851b9cac3dab8401b184ae66acbdac04303ac8625ba8b9c998",
+  "generation_reference_inputs": "Only prior generated067 images; no external photograph was supplied.",
+  "master_byte_identical_to_generation": true,
+  "master_resized_or_cropped": false,
+  "history": "history/index.json",
+  "source_research": "source-research/architectural-brief.md",
+  "candidate_review": "Native candidate passed processing gates. Replacement lossless encoding awaits a new exact processed-file gate; generation count remains four.",
+  "delivery_encoding_revision": 2,
+  "wallpaper_encoding": "Lossless WebP, method6; decoded pixels equal the native master",
+  "delivery_history": "history/encoding-q94/"
+}

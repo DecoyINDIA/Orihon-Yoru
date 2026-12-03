@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "scene_id": 67,
+  "reviewed_utc": "2026-12-03T17:08:53.237983+00:00",
+  "reviewer": "/root/engineering_audit; independent of artwork authorship and generation",
+  "verdict": "approve_to_processing_only",
+  "decision": "The fourth native candidate resolves the two blocking findings from the third review sufficiently to proceed to exact WebP, thumbnail and final crop review. This is not final production approval.",
+  "assets_inspected": [
+    {
+      "path": "generated_images/exec-6b3c066a-801c-40ab-a1f2-bc6046629481.png",
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "bytes": 1634261,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/preview.png",
+      "sha256": "93dcfbdafcfdf9a6aebe328905954c78e43c66a253b331ad6e97d8cf1562737e",
+      "bytes": 284900,
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/near-pavilion.png",
+      "sha256": "97ecc261d6b0df5350484e686cce624d9f4c49a76a6d90fd5effc560c888d0c5",
+      "bytes": 192516,
+      "dimensions": [
+        560,
+        355
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/tank.png",
+      "sha256": "4290ec3947fe97284513b7fb76dad8ba0a6f97bb37591d75efbf241cbc14f3ae",
+      "bytes": 43130,
+      "dimensions": [
+        220,
+        185
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/stair-return.png",
+      "sha256": "26bc5993b131e54e24893ac7321e3e807ef86f528d4169c0306638113f262559",
+      "bytes": 83296,
+      "dimensions": [
+        275,
+        300
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x16.png",
+      "sha256": "f6de0eb5cd3119e3968a71ace99ed9135c26746e1621f305e4a9fb35bd5ba3cc",
+      "bytes": 1186845,
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x20.png",
+      "sha256": "033a4052c40040e7e40b280647e99a9d8905cb8e9e248124ffcd20c8d422296b",
+      "bytes": 1434750,
+      "dimensions": [
+        1140,
+        1384
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x22.png",
+      "sha256": "c16aec7f82f7e05f7e15072da81a89fa90b73893821c8bef403be5ea6d449245",
+      "bytes": 832627,
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "crop_record": {
+    "path": "research/reviews/067-fourth-inspection/crops.json",
+    "sha256": "15ec003bb0ac47079b33509ac415af48c37d04ea0e684260b183352b09eb5581",
+    "proposed_focal": [
+      0.5,
+      0.47
+    ],
+    "geometry_independently_recomputed": [
+      {
+        "aspect": "9:16",
+        "placement_recomputed_matches": true,
+        "uniform_scale_below_one": true
+      },
+      {
+        "aspect": "9:20",
+        "placement_recomputed_matches": true,
+        "uniform_scale_below_one": true
+      },
+      {
+        "aspect": "9:22",
+        "placement_recomputed_matches": true,
+        "uniform_scale_below_one": true
+      }
+    ]
+  },
+  "previous_review": {
+    "path": "research/reviews/067-third-independent-art-challenge.json",
+    "sha256": "d1effd977da7eb1c933c04262cb233ca48a60e56b00a7791822074103eed6674",
+    "preserved_unchanged": true
+  },
+  "resolved_blockers": [
+    {
+      "finding": "Distant bright patch read as a luminous floor rather than a recessed tank.",
+      "actual_observation": "The water is now a dark rectangular plane with visible side and near boundaries below the surrounding framing. Its restrained silver reflection stays within the basin and is visible in the 360-pixel preview. The depression no longer depends on a verbal caption to read as water.",
+      "status": "resolved_for_native_candidate"
+    },
+    {
+      "finding": "At thumbnail size, massive supports and patterned surfaces outweighed paper construction.",
+      "actual_observation": "The nearest left lintel has an open rectangular end with a thin continuous rim, and the supporting bracket is a visibly stepped folded stack. The exposed stair-side return and crisp folded relief figures reinforce this sheet construction. These cues survive the actual 360-pixel preview, while the shaft fold is supplementary rather than the only evidence.",
+      "status": "resolved_for_native_candidate"
+    }
+  ],
+  "artistic_assessment": {
+    "composition": "The long descent, successive thresholds and selectively illuminated left relief group create a clear spatial sequence. The far tank supplies a quiet visual destination rather than an isolated luminous effect.",
+    "lighting": "Restrained cool highlights on upward-facing edges and the small relief group, deep plum recesses and a subdued water reflection read as nocturnal light. The image avoids the earlier evenly illuminated architectural-model appearance. This is a visual judgment, not a physical lighting simulation.",
+    "collection_contribution": "A recessed architectural interior with repeated descending planes adds a distinct spatial experience beside the approved train, lighthouse, boats, wheel and flower. It shares the visible sheet construction and selective illumination without repeating their compositions.",
+    "standalone_judgment": "The fourth composition has sufficient intentional hierarchy and material evidence to warrant the next production gate; no further generation is required by this review."
+  },
+  "reservations": [
+    {
+      "issue": "One opened shaft corner can initially suggest a damaged model.",
+      "assessment": "At native detail the edges are straight, thin and folded rather than fractured. In context with the hollow lintel and returned stair edge, it reads plausibly as deliberate construction. Its location and small size make this a nonblocking reservation; do not advertise it as archaeological damage or a faithful monument detail."
+    },
+    {
+      "issue": "Wavy crease pattern persists on the large near beam and stair landings.",
+      "assessment": "It remains visible at native size, but the thin returns and hollow form now establish the material before the surface pattern does. Compression must not erase those structural cues while retaining only the texture."
+    },
+    {
+      "issue": "Very dark reliefs and recesses depend on display black-level handling.",
+      "assessment": "Their treatment is intentional and important to the spatial depth, but physical OLED, ambient-light and OEM contrast behavior are unmeasured."
+    }
+  ],
+  "cultural_assessment": {
+    "actual_observation": "Four longitudinal pavilion positions remain distinguishable: three nearer thresholds and the distant stacked pavilion. Four distant opening bands plus the three nearer threshold bands support the seven-band descent motif. The long corridor, descending stairs and figurative side registers preserve the intended Rani-ki-Vav identity.",
+    "bounded_claim": "This is a paper-art interpretation, not an exact archaeological reconstruction or proof of every real stair level. No deity-specific identification is asserted. The folded beam opening and shaft return are paper-construction choices.",
+    "source_url": "https://whc.unesco.org/en/list/922/",
+    "source_scope": "Previously independently inspected primary UNESCO account describes the longitudinal corridor, four pavilions, seven levels, tank and well. Water is artistically interpreted; the current monument no longer functions as a water well.",
+    "new_cultural_blocker_identified": false
+  },
+  "crop_assessment": [
+    {
+      "aspect": "9:16",
+      "observation": "The proposed focal (.5,.47) retains a quieter upper quarter than the centre comparison. The central thresholds, selected reliefs, hollow near beam, shaft return and tank remain intact. Foreground steps are cropped more heavily, which is acceptable because the descent still reads fully.",
+      "visible_source_rectangle": [
+        0,
+        131.34444444444443,
+        841,
+        1626.4555555555555
+      ]
+    },
+    {
+      "aspect": "9:20",
+      "observation": "Essentially the whole portrait is visible. Both variants preserve all primary architecture and the generous quiet upper area; the proposed placement clips only approximately 1.11 native pixels at the bottom."
+    },
+    {
+      "aspect": "9:22",
+      "observation": "Both variants are identical after clamping. Approximately 38 native pixels are removed from either side. Outer wall context and part of the stair-side return narrow, while the central architecture, tank, near hollow beam and selected reliefs remain complete. No focal subject clipping blocker is visible."
+    }
+  ],
+  "next_gate": [
+    "Process this exact native candidate without stretching or claiming added native detail.",
+    "Inspect the actual final WebP and 360x800 thumbnail for thin-rim, bracket, shaft-return and tank-boundary retention.",
+    "Reinspect the final processed 9:16, 9:20 and 9:22 crops at proposed focal (.5,.47) before approval for integration."
+  ],
+  "limits": [
+    "All crop panels are technical research comparisons, not Android screenshots.",
+    "Uniform placement math was independently recomputed; every displayed panel scales down from the 841x1870 native image.",
+    "No physical OLED, high-resolution-device, OEM crop or in-app rendering claim is made.",
+    "No numeric self-score, generation, production asset, metadata, app source, ledger or repository commit changed in this review."
+  ]
+}

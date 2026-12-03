@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "encoding_revision": 2,
+  "reviewer": "catalogue_art",
+  "independent_of_generation": false,
+  "authorship": "Creator and processor; this record does not replace independent final approval.",
+  "reviewed_utc": "2026-12-03T17:21:23.569654+00:00",
+  "verdict": "no_additional_creator_objection_to_selected_lossless_encoding_pending_independent_gate",
+  "approved_for_collection_integration": false,
+  "actual_files_inspected": [
+    {
+      "path": "orihon-yoru/artwork/067/wallpaper.webp",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    {
+      "path": "orihon-yoru/artwork/067/thumbnail.webp",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-lossless-processed/comparison-9x16.png",
+      "bytes": 1186928,
+      "sha256": "e2fe479229c52544dd40d0a121c4d793d7a38ec1403699b14c020faafcbd5f62",
+      "width": 1140,
+      "height": 1144,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-lossless-processed/comparison-9x20.png",
+      "bytes": 1434795,
+      "sha256": "11b3f691027c77fd58fb385101bfa49079bd9a814a2215d2a94defdecb3ea1b3",
+      "width": 1140,
+      "height": 1384,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-lossless-processed/comparison-9x22.png",
+      "bytes": 832755,
+      "sha256": "3327326e4a0374093effe263d4e3fc813ecbcb938a08c1bbb7148b91a9ba214c",
+      "width": 1140,
+      "height": 1504,
+      "mode": "RGB"
+    }
+  ],
+  "master_binding": {
+    "path": "orihon-yoru/artwork/067/master.png",
+    "bytes": 1634261,
+    "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB"
+  },
+  "processing_binding": {
+    "path": "orihon-yoru/artwork/067/processing.json",
+    "bytes": 9304,
+    "sha256": "afc829fa3660121df381fed52e78c1b1a03bff0da5cbd23c2869a42292c728e9"
+  },
+  "observations": [
+    "The selected lossless WebP restores the fine native plum variation in the upper field; whole-image decoded RGB identity also confirms that no source pixels changed.",
+    "The hollow box-beam, pleated bracket, exposed shaft corner and recessed rectangular tank remain as in the native artwork.",
+    "All three newly rendered crop panels retain the same composition at focal(.50,.47); there is no geometry change.",
+    "The unchanged Q92 thumbnail was re-inspected at its actual360×800 dimensions. Its main construction and tank remain clear; no new blocking thumbnail artifact was observed."
+  ],
+  "prior_review_correction": "The earlier broad Q94 review missed subtle coarse plateaus in the quiet field. Root identified the concern, and matching unadjusted1:1 crops confirmed it. Historical creator and independent reviews are preserved unchanged rather than silently rewritten.",
+  "storage_tradeoff": {
+    "old_wallpaper_bytes": 94722,
+    "new_wallpaper_bytes": 1031644,
+    "increase_bytes": 936922,
+    "full_collection_delivery_budget": "Pending planned12-scene calibration and ongoing measured production; no blanket lossless rule."
+  },
+  "limits": [
+    "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crops do not simulate additional OEM launcher zoom/crop, clocks/icons or OLED black crush.",
+    "Native output is approximately9:20 within one source pixel; exact360×800 thumbnail uses uniform cover geometry.",
+    "Fine surface creases and the single exposed shaft corner remain explicit artistic cautions pending final exact-asset review.",
+    "The water/completed seven-level paper interpretation is not a claim about the monument’s present physical condition.",
+    "Faint surface creases and the single exposed shaft corner remain artistic qualifications; encoding does not change those native features.",
+    "Actual OLED low-brightness, physical-device sharpness and additional OEM cropping remain untested."
+  ],
+  "independent_final_gate": "Pending exact replacement-file review. This creator record grants no collection approval."
+}

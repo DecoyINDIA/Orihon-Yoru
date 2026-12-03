@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "attempt": 3,
+  "created_utc": "2026-12-03T16:59:44.985968+00:00",
+  "author": "catalogue_art",
+  "authorship": "Creator of all three067 prompts and generations; this record is explicitly NOT independent review.",
+  "status": "submitted_for_independent_review_unprocessed",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "mode": "image_edit",
+    "reference": {
+      "path": "generated_images/exec-40c83ddc-354b-4d47-b68a-673e6ca57857.png",
+      "bytes": 2176718,
+      "sha256": "6ef765426ab4f6837f22da82fda4aabeedbb4bbda0c7ad89db59034e903a44d8",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    "prompt": {
+      "path": "research/reviews/067-light-material-revision-prompt.txt",
+      "bytes": 4357,
+      "sha256": "4d809192ef3f0707957092e3d0e786d76085bf4d0551248a9247277d2b0d8ffa"
+    },
+    "exact_tool_prompt_sha256": "81f54c3e0b43ea4a4561755b7e16d6601f50896cc44f548729ef8aa8cf917b48",
+    "image": {
+      "path": "generated_images/exec-67be923a-b9b4-4468-bdce-d4096d5ad81a.png",
+      "bytes": 1594035,
+      "sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    "transparent_background": false,
+    "native_resolution_note": "841×1870 native, below full-HD width. No upscale, stretch or fabricated detail. Approximate9:20 aspect is the tool output, not an exact1440×3200 master."
+  },
+  "actual_inspected_files": [
+    {
+      "path": "generated_images/exec-67be923a-b9b4-4468-bdce-d4096d5ad81a.png",
+      "bytes": 1594035,
+      "sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/preview.png",
+      "bytes": 280097,
+      "sha256": "1e664734614fcb6cf362db62c0fdf3766ab2a6381bd9adb76f519dcb46996a34",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/near-pavilion.png",
+      "bytes": 169050,
+      "sha256": "66ba82d67cf3659e00283029a4d46bf1c52ebbfcfeabafa2b8128c387f535f5e",
+      "width": 540,
+      "height": 350,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/relief-and-water.png",
+      "bytes": 187585,
+      "sha256": "91d692b4f727795c9392090ac5c7744ad237637ff35a77e83c0607a4edf2b9f9",
+      "width": 535,
+      "height": 320,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/crop-9x16.png",
+      "bytes": 1162901,
+      "sha256": "7287f04de059ad338e5502a6990bb8cd1e6ffc203fd65c972877b93108aef09c",
+      "width": 1140,
+      "height": 1144,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/crop-9x20.png",
+      "bytes": 1413624,
+      "sha256": "a928bac8ac461b538ed39dc898192fb1e7f402920dc1dfbaa958fe91706f2d69",
+      "width": 1140,
+      "height": 1384,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-third-inspection/crop-9x22.png",
+      "bytes": 823125,
+      "sha256": "2a636f60c6de305f34d92d65ebe3888f4ee48ca6fa995097f0dc2c8e45079acf",
+      "width": 1140,
+      "height": 1504,
+      "mode": "RGB"
+    }
+  ],
+  "creator_observations": {
+    "spatial_light_change": "Near walls now form coherent plum shadow groups; only a selected near-left folded relief group and portions of the receding landing edges catch cool light. The water patch is now the deepest small visual endpoint, rather than being incidental in a uniformly bright model.",
+    "construction_evidence": "The near lintel has an actual open rectangular sheet channel at its left end. Polygonal pillar planes, folded bracket facets, thin left wall returns and angular draped figures are visible at native scale. The selected relief group remains visibly folded at360px preview.",
+    "architectural_identity": "Long rectangular excavation, stair flights and sculptural niche walls remain. Three nearer transverse spans precede a more distant multistorey pavilion, giving four structures at different depths. This is an artistic paper interpretation, not a measured reconstruction or a certification of the current monument condition.",
+    "palette": "Warm neutral paper is now subdued beneath cool grey light and plum-charcoal shadows. No decorative amber/cyan glow or moon disc was added.",
+    "quiet_space": "Upper quarter is unoccupied night; at proposed focal(.5,.47),9:16 keeps the near left ground rim below the upper-quarter marker."
+  },
+  "remaining_concerns_to_challenge": [
+    "At small scale much of the nearest architecture still reads as substantial polygonal mass; darkness may conceal too many sheet cues even though the open channel and folded figures are real. Do not assume the origami-first thumbnail gate is resolved.",
+    "Light patterned creases remain on the nearest lintel top. This is less distracting than the previous marbling but may still read as patterned stone when separated from the open sheet return.",
+    "The pale endpoint has a folded surface, but a distinct recessed rectangular tank boundary is weak. At small scale it can read as an illuminated floor under the portico or an emitting patch rather than reflected moonlight on water.",
+    "The seven descending sculptural register intention is present in the repeated walls but some levels are deliberately in deep shadow. Do not claim all seven were individually resolved from the thumbnail.",
+    "Actual OLED low-brightness readability, launcher crop and clock/icon interaction are untested."
+  ],
+  "crop_review": {
+    "proposed_focal": [
+      0.5,
+      0.47
+    ],
+    "record": {
+      "path": "research/reviews/067-third-inspection/crops.json",
+      "bytes": 5424,
+      "sha256": "e562d67873f7e7a9886eb20406be4bf8a868f574a6fd2f85833441c22e2c1964"
+    },
+    "9_16": "All four transverse structures and tank patch remain, with more quiet sky than centre. Foreground stair continuation is cropped; the nearest pavilion feet remain complete.",
+    "9_20": "Near-full native composition; app cover geometry removes approximately1.1px total height at the proposed focal. No significant subject loss.",
+    "9_22": "All four main pavilion spans remain complete with useful lateral margin. Peripheral side walls naturally run out of frame; no isolated focal subject is cut.",
+    "limitations": "Research Pillow geometry previews only, not device screenshots or pixel-identical Android rendering. Proposed focal is not production metadata."
+  },
+  "previous_rejected_attempts": [
+    {
+      "path": "research/reviews/067-first-generation.json",
+      "bytes": 3016,
+      "sha256": "b04f99688c6e538454d8964beea270996b7f90f329745035dfec80c3d764901f"
+    },
+    {
+      "path": "research/reviews/067-second-generation.json",
+      "bytes": 2432,
+      "sha256": "844597d4d57f3d348f5cdfaa4fe7fe665c0c3ad13231d1059779bbd650dd943a"
+    }
+  ],
+  "source_research": {
+    "brief": {
+      "path": "research/reviews/067-source-and-concept-brief.md",
+      "bytes": 3877,
+      "sha256": "6652237f63683d2df7a269c0556a40abc59d0c2d6b225b26b718f4246f94c792"
+    },
+    "primary_sources": [
+      "https://whc.unesco.org/en/list/922/",
+      "https://whc.unesco.org/document/154599"
+    ],
+    "actual_photo_inspected": {
+      "path": "research/067-references/gujarat-tourism.jpg",
+      "bytes": 493828,
+      "sha256": "8b457e28d3bbfa5921d67c38ddbd2ce4cb5991a3650ebe52311cf46ed37fafe3",
+      "width": 2000,
+      "height": 729,
+      "mode": "RGB"
+    },
+    "photograph_passed_to_imagegen": false,
+    "photo_product_copy": false,
+    "interpretation_limit": "UNESCO says the stepwell no longer functions as a water well. The moonlit water and completed seven-level sequence follow the creative catalogue and are not claims about present archaeological conditions."
+  },
+  "requested_independent_reviewers": [
+    "root",
+    "engineering_audit"
+  ],
+  "next_action": "Await actual-pixel independent challenge. No further generation, application-ready derivative, production mutation, artwork approval or subsequent-scene production has been performed."
+}

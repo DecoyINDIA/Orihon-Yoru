@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "created_utc": "2026-12-03T17:16:20.046194+00:00",
+  "purpose": "Targeted native-scale dark-field compression study. Research alternatives only; frozen product files remain unchanged.",
+  "source": {
+    "path": "artwork/067/master.png",
+    "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+    "bytes": 1634261,
+    "dimensions": [
+      841,
+      1870
+    ],
+    "mode": "RGB"
+  },
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "encoding": {
+    "q94": "Existing delivery file, quality94 method6",
+    "q98": "quality98 method6",
+    "q100": "quality100 method6, still lossy",
+    "lossless": "lossless=True method6"
+  },
+  "variants": [
+    {
+      "variant": "q94",
+      "path": "orihon-yoru/artwork/067/wallpaper.webp",
+      "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+      "bytes": 94722,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "pixel_identical_to_master": false,
+      "panels": [
+        {
+          "region": "upper-left",
+          "source_box": [
+            0,
+            20,
+            400,
+            420
+          ],
+          "path": "research/067-encoding-study/upper-left-native-vs-q94.png",
+          "sha256": "af772e02409efe86435b18271166a6a6394f8156a4982b313199829799c9fa96",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "upper-centre",
+          "source_box": [
+            300,
+            80,
+            700,
+            480
+          ],
+          "path": "research/067-encoding-study/upper-centre-native-vs-q94.png",
+          "sha256": "e84ba037b56c884d39ce979673f7856e0815b45f20246859ee9849cdb3c36c31",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "near-joint",
+          "source_box": [
+            195,
+            1220,
+            595,
+            1575
+          ],
+          "path": "research/067-encoding-study/near-joint-native-vs-q94.png",
+          "sha256": "b0d6edc3603fc117cef86974563416d98b14cd12d2bc2fdd5133ca0a7c88f1e1",
+          "panel_dimensions": [
+            836,
+            417
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "tank",
+          "source_box": [
+            435,
+            800,
+            655,
+            985
+          ],
+          "path": "research/067-encoding-study/tank-native-vs-q94.png",
+          "sha256": "c2cd3e458b371b859598625f29800fc5814817f0cf95c959e8246b10ebfda280",
+          "panel_dimensions": [
+            476,
+            247
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        }
+      ]
+    },
+    {
+      "variant": "q98",
+      "path": "research/067-encoding-study/wallpaper-q98.webp",
+      "sha256": "393af9059a945db45aa2f1c47f922a8b52146096fbae7f05a9843c3c9d6857b2",
+      "bytes": 147878,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "pixel_identical_to_master": false,
+      "panels": [
+        {
+          "region": "upper-left",
+          "source_box": [
+            0,
+            20,
+            400,
+            420
+          ],
+          "path": "research/067-encoding-study/upper-left-native-vs-q98.png",
+          "sha256": "ada5b94a05e01742f093a4a14bab6ae6c815f47795b43477c56ebfa32f214989",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "upper-centre",
+          "source_box": [
+            300,
+            80,
+            700,
+            480
+          ],
+          "path": "research/067-encoding-study/upper-centre-native-vs-q98.png",
+          "sha256": "41031267138e49b6ad829ee936ffb56ef4b78a6968d1da52ea647546a44d3916",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "near-joint",
+          "source_box": [
+            195,
+            1220,
+            595,
+            1575
+          ],
+          "path": "research/067-encoding-study/near-joint-native-vs-q98.png",
+          "sha256": "57c3cdcc01efcd908ae7d1bc8b7756cb3cb5649dbcaac955eb0ba8b4d05ad0a9",
+          "panel_dimensions": [
+            836,
+            417
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "tank",
+          "source_box": [
+            435,
+            800,
+            655,
+            985
+          ],
+          "path": "research/067-encoding-study/tank-native-vs-q98.png",
+          "sha256": "a31fbc13519a0b38a7c6ea11bb6dd2b0d7dec08c50e0c48c883b2f6e456637e2",
+          "panel_dimensions": [
+            476,
+            247
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        }
+      ]
+    },
+    {
+      "variant": "q100",
+      "path": "research/067-encoding-study/wallpaper-q100.webp",
+      "sha256": "cd5f9dfcd0444ccc623d577506b63f8bd9b4a968d4a8f52434643ac51bc580b2",
+      "bytes": 177478,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "pixel_identical_to_master": false,
+      "panels": [
+        {
+          "region": "upper-left",
+          "source_box": [
+            0,
+            20,
+            400,
+            420
+          ],
+          "path": "research/067-encoding-study/upper-left-native-vs-q100.png",
+          "sha256": "56cfc56da1b0bd6efecf443bd423e7fa7192f60aec6aac3bed93b1da435799ea",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "upper-centre",
+          "source_box": [
+            300,
+            80,
+            700,
+            480
+          ],
+          "path": "research/067-encoding-study/upper-centre-native-vs-q100.png",
+          "sha256": "39fcb377a01a040f8444d5a4d6d60d9213427709add15e01f4eaefd8315851e8",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "near-joint",
+          "source_box": [
+            195,
+            1220,
+            595,
+            1575
+          ],
+          "path": "research/067-encoding-study/near-joint-native-vs-q100.png",
+          "sha256": "bedbf3dec411e7ff4e17e7960c5b9092c52ca5a983099e87f32397268837933a",
+          "panel_dimensions": [
+            836,
+            417
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "tank",
+          "source_box": [
+            435,
+            800,
+            655,
+            985
+          ],
+          "path": "research/067-encoding-study/tank-native-vs-q100.png",
+          "sha256": "cb63d7280f7447aab6954c439f15a236ce162d1b2d008d38d22ffd12c663c1be",
+          "panel_dimensions": [
+            476,
+            247
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        }
+      ]
+    },
+    {
+      "variant": "lossless",
+      "path": "research/067-encoding-study/wallpaper-lossless.webp",
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "bytes": 1031644,
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "pixel_identical_to_master": true,
+      "panels": [
+        {
+          "region": "upper-left",
+          "source_box": [
+            0,
+            20,
+            400,
+            420
+          ],
+          "path": "research/067-encoding-study/upper-left-native-vs-lossless.png",
+          "sha256": "47c63f572384caf6267880311671d21d17be5adf7018e92b372e5edd726f2061",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "upper-centre",
+          "source_box": [
+            300,
+            80,
+            700,
+            480
+          ],
+          "path": "research/067-encoding-study/upper-centre-native-vs-lossless.png",
+          "sha256": "914744505a7307f8dbc096de28ca1b9f4870bdab2dbe8c0e5e9a260fc9188276",
+          "panel_dimensions": [
+            836,
+            462
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "near-joint",
+          "source_box": [
+            195,
+            1220,
+            595,
+            1575
+          ],
+          "path": "research/067-encoding-study/near-joint-native-vs-lossless.png",
+          "sha256": "c54496c7b77204d9ae92d44c59fde7a1e30f25be10ca4ac065251e21aaa922f2",
+          "panel_dimensions": [
+            836,
+            417
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        },
+        {
+          "region": "tank",
+          "source_box": [
+            435,
+            800,
+            655,
+            985
+          ],
+          "path": "research/067-encoding-study/tank-native-vs-lossless.png",
+          "sha256": "5cab7ced052a01bc5a80eed3cfaec4d3dc5005c0913677dff18493532e504ba7",
+          "panel_dimensions": [
+            476,
+            247
+          ],
+          "source_pixels_resampled": false,
+          "colour_adjustment": false
+        }
+      ]
+    }
+  ],
+  "frozen_hashes_before": {
+    "master.png": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+    "wallpaper.webp": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+    "thumbnail.webp": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+  },
+  "frozen_hashes_after": {
+    "master.png": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+    "wallpaper.webp": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+    "thumbnail.webp": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+  },
+  "actual_pixel_review": "Pending; this manifest records preparation, not visual findings.",
+  "limits": [
+    "No recolouring, exposure lift, gamma transformation, resizing or image generation.",
+    "Panels preserve one source pixel per panel pixel; application display scaling is outside the file.",
+    "Q100 is a lossy WebP setting, distinct from lossless=True."
+  ]
+}

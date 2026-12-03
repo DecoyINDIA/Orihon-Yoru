@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "catalogue_scenes": 366,
+  "categories": 61,
+  "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+  "approved_count": 5,
+  "provisional_count": 1,
+  "release_check": false,
+  "errors": [],
+  "approved_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "259"
+  ],
+  "provisional_scene_ids": [
+    "067"
+  ],
+  "verified_records": {
+    "001": {
+      "metadata_sha256": "09904f69e1d462d389222288793a9505b5bf3abeb056382ee053958239fcc731",
+      "review_sha256": "c27feea00d07b11b6db60e79ba2433c838669f7a25b852f8f9be3958f1442fcc"
+    },
+    "013": {
+      "metadata_sha256": "61f3e010b0cada2de80227fc1f7694e03e821569c5a8c578dc4537c797ebc0c2",
+      "review_sha256": "dc169a486def425b20cd67d59e766178a07e59c14eda27fd02a1e77a8d3c901b"
+    },
+    "037": {
+      "metadata_sha256": "d15875bf466616a0df00626189ec604297aa153126805f2cef56694691b3f903",
+      "review_sha256": "4afa926e2e810e9a35124f6be707adb0662d7f1e3cabc8e48fe91db48d611ec4"
+    },
+    "061": {
+      "metadata_sha256": "d4bcc6543488472f7c42cc83ee1a70df0244092dde5fc7d05ae1db6fc73ae875",
+      "review_sha256": "f1b4ee9380e771d9f5d448494f7e71d81a23e754d861ad034ecae0cf5aa8f0b7"
+    },
+    "067": {
+      "metadata_sha256": "ebf8ff98d1f1b0f705e5a150cadf3d1a135d6410dc9989a0e6bec898eacdd20e",
+      "review_sha256": "b870a7d2d9469e5eb11372ba1334ad8aabffa3a8e8257a6b1ac12622939d3f89"
+    },
+    "259": {
+      "metadata_sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+      "review_sha256": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2"
+    }
+  }
+}

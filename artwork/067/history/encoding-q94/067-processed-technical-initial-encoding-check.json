@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-12-03T17:11:55.699051+00:00",
+  "scope": "Read-only in-memory byte reproduction and uniform geometry checks; no artwork edits",
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "processing_sha256": "397c66cdc852081dc2bacf05011c0358507429d4e19b3ce3d0030194cbd80f93",
+  "checks": {
+    "master_matches_generation_bytes": true,
+    "wallpaper_reencoded_bytes_match": true,
+    "thumbnail_reencoded_bytes_match": true,
+    "current_geometry_source_hash_matches_processing": true,
+    "current_renderer_hash_matches_processing": true,
+    "all_panels_byte_reproduced": false
+  },
+  "encoded_wallpaper_sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+  "encoded_thumbnail_sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+  "panels": [
+    {
+      "aspect": "9:16",
+      "geometry_independently_recomputed": true,
+      "uniform_scale_no_upscale": true,
+      "rendered_png_bytes_match": false,
+      "expected_sha256": "6b4d59d62c8a142e9da6c1e8feace785f67159491137df95359942a9e4c94845",
+      "actual_sha256": "6b4d59d62c8a142e9da6c1e8feace785f67159491137df95359942a9e4c94845"
+    },
+    {
+      "aspect": "9:20",
+      "geometry_independently_recomputed": true,
+      "uniform_scale_no_upscale": true,
+      "rendered_png_bytes_match": false,
+      "expected_sha256": "b787192f4a09cbd2657ca4aaea74b42ad1836d61fc4941b3cc526b7f1da98a48",
+      "actual_sha256": "b787192f4a09cbd2657ca4aaea74b42ad1836d61fc4941b3cc526b7f1da98a48"
+    },
+    {
+      "aspect": "9:22",
+      "geometry_independently_recomputed": true,
+      "uniform_scale_no_upscale": true,
+      "rendered_png_bytes_match": false,
+      "expected_sha256": "74008ceaa1bd023aea2bac5d81f8d0651c7e44a654c00322328c8ecc4e7a4c01",
+      "actual_sha256": "74008ceaa1bd023aea2bac5d81f8d0651c7e44a654c00322328c8ecc4e7a4c01"
+    }
+  ]
+}

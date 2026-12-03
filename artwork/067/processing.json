@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "approval": "Root selected lossless encoding after targeted upper-field review; exact replacement-file final independent gate pending",
+  "source_generation_file": "exec-6b3c066a-801c-40ab-a1f2-bc6046629481.png",
+  "source_sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+  "master_is_original_generation_bytes": true,
+  "master_cropped_or_resized": false,
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "wallpaper_encoding": {
+    "format": "WebP",
+    "lossless": true,
+    "method": 6,
+    "quality_argument_omitted": true,
+    "resize": false
+  },
+  "thumbnail_encoding": {
+    "dimensions": [
+      360,
+      800
+    ],
+    "resampling": "LANCZOS",
+    "uniform_cover_box": [
+      -0.0,
+      -0.0,
+      841.0,
+      1868.888888888889
+    ],
+    "format": "WebP",
+    "quality": 92,
+    "method": 6,
+    "stretch": false,
+    "upscale": false
+  },
+  "focal_point": [
+    0.5,
+    0.47
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    }
+  },
+  "compression_measurements": {
+    "decoded_rgb_pixel_identical_to_master": true,
+    "differing_pixels": 0,
+    "meaning": "Exact decoded identity verification, not a numeric artistic quality score"
+  },
+  "crop_previews": {
+    "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "renderer_sha256": "ccf5947b1a2ee26dc9017ab570579d3a6aca4c19a17877fcb642dbccbdd3a9be",
+    "renderer": "Pillow inverse-affine bicubic; current app cover geometry, not exact Android Canvas filtering",
+    "actual_device_screenshots": false,
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "research_file": "research/reviews/067-lossless-processed/comparison-9x16.png",
+        "sha256": "e2fe479229c52544dd40d0a121c4d793d7a38ec1403699b14c020faafcbd5f62",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.47
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -84.33531510107014,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              131.34444444444443,
+              841.0,
+              1626.4555555555555
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 131.34444444444443,
+              "right": 0.0,
+              "bottom": 243.54444444444448
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "research_file": "research/reviews/067-lossless-processed/comparison-9x20.png",
+        "sha256": "11b3f691027c77fd58fb385101bfa49079bd9a814a2215d2a94defdecb3ea1b3",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.47
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1868.888888888889
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 1.1111111111110858
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "research_file": "research/reviews/067-lossless-processed/comparison-9x22.png",
+        "sha256": "3327326e4a0374093effe263d4e3fc813ecbcb938a08c1bbb7148b91a9ba214c",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.47
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ]
+  },
+  "limits": [
+    "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crops do not simulate additional OEM launcher zoom/crop, clocks/icons or OLED black crush.",
+    "Native output is approximately9:20 within one source pixel; exact360×800 thumbnail uses uniform cover geometry.",
+    "Fine surface creases and the single exposed shaft corner remain explicit artistic cautions pending final exact-asset review.",
+    "The water/completed seven-level paper interpretation is not a claim about the monument’s present physical condition."
+  ],
+  "encoding_revision": 2,
+  "encoding_decision": {
+    "reason": "Unadjusted 1:1 comparisons revealed coarse near-black plateaus and erased fine variation at Q94. Q98 and Q100 still differed; lossless preserves every native decoded pixel.",
+    "previous_wallpaper": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 94722,
+      "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f"
+    },
+    "new_wallpaper": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    "increase_bytes": 936922,
+    "scope": "Measured per-asset quality decision. The full 366-image installation and delivery budget remains pending the planned 12-scene calibration and subsequent measured production; no blanket lossless requirement is introduced.",
+    "previous_records": "history/encoding-q94/",
+    "thumbnail_unchanged": true,
+    "study_record": "history/encoding-study/creator-findings.json"
+  }
+}

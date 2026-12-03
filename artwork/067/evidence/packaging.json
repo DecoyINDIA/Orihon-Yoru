@@ -1,0 +1,107 @@
+{
+  "content_mode": "approved_only",
+  "packaged_count": 6,
+  "approved_count": 6,
+  "provisional_count": 0,
+  "catalogue_scenes": 366,
+  "privacy_policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+  "privacy_policy_bytes": 4373,
+  "source_commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+  "source_files": {
+    "tools/production/prepare_app_assets.py": "413e0f9cce3c8dfd291999f3af0d97ab22ce167f510a939f9aed5c9e87cff905",
+    "tools/production/validate_production.py": "ae8635c9fedbaccb6c5dddeb05bf37383fc54cf21feb92bb0df7583d46d85951"
+  },
+  "execution": "Exact published packaging code executed in an isolated temporary tree with current reviewed scene records and bytes.",
+  "scene067_manifest_entry": {
+    "title": "Rani-ki-Vav Inverted Descent",
+    "category": "Moonlit Stepwells & Subterranean Water",
+    "subject": "Seven-tiered sculptural sandstone stepwell plunging toward a rectangular subterranean tank",
+    "setting": "Real \u2014 Rani-ki-Vav, Patan, Gujarat, India",
+    "leap_day_only": false,
+    "id": 67,
+    "category_id": 12,
+    "wallpaper": "wallpapers/067.webp",
+    "thumbnail": "thumbnails/067.webp",
+    "focal_x": 0.5,
+    "focal_y": 0.47,
+    "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+    "artwork_status": "approved"
+  },
+  "all_output_files": [
+    {
+      "path": "catalogue.json",
+      "bytes": 155178,
+      "sha256": "d952462e262066ea0ab9407c791eee385c37bcb6139eccce550bf8f0185dd688"
+    },
+    {
+      "path": "privacy-policy.md",
+      "bytes": 4373,
+      "sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7"
+    },
+    {
+      "path": "thumbnails/001.webp",
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    },
+    {
+      "path": "thumbnails/013.webp",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    },
+    {
+      "path": "thumbnails/037.webp",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    },
+    {
+      "path": "thumbnails/061.webp",
+      "bytes": 43576,
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+    },
+    {
+      "path": "thumbnails/067.webp",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    },
+    {
+      "path": "thumbnails/259.webp",
+      "bytes": 21610,
+      "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+    },
+    {
+      "path": "wallpapers/001.webp",
+      "bytes": 157306,
+      "sha256": "e4c4b0aab1944110169ce34bb3606d928f32caa1fc8b5bfc09d8a7dac2815034"
+    },
+    {
+      "path": "wallpapers/013.webp",
+      "bytes": 253722,
+      "sha256": "5e64b97ef9b1579ff2d96846981bf2d75ff136aaa6acb8fc7a3192df9b8f2485"
+    },
+    {
+      "path": "wallpapers/037.webp",
+      "bytes": 99186,
+      "sha256": "12a9d89d5362a83ded1e56f2a5aaee3632fc4728353fc4e9243f123bbe45ea9c"
+    },
+    {
+      "path": "wallpapers/061.webp",
+      "bytes": 245606,
+      "sha256": "c6b1cdf4ce6882bbe2717f88ac911ea441b616d11c225fb2cf5ca70bb66c6bda"
+    },
+    {
+      "path": "wallpapers/067.webp",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    {
+      "path": "wallpapers/259.webp",
+      "bytes": 97192,
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+    }
+  ],
+  "total_generated_asset_bytes": 2216575,
+  "masters_excluded": true,
+  "scene067_exact_bytes": true,
+  "canonical_policy_exact_bytes": true,
+  "release_artifact_claimed": false
+}

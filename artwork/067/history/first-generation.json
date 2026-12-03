@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "attempt": 1,
+  "created_utc": "2026-12-03T16:53:50.888424+00:00",
+  "author": "catalogue_art",
+  "independent_review": false,
+  "status": "rejected_before_processing",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "mode": "fresh_generation",
+    "references": [],
+    "prompt": {
+      "path": "research/reviews/067-first-interpretation-prompt.txt",
+      "bytes": 4698,
+      "sha256": "6f31456d00746f5186ddfaae2dcc9803a67a31346e9ece7f2b76ab2b809b3e84"
+    },
+    "exact_tool_prompt_sha256": "f1b918ac83299984953d31405248e9f1ff9ffd01a2b5cbfd61affe040cef987c",
+    "response_display_note": "Generation result display was truncated at context boundary; exact generated file was recovered by filesystem inventory, decoded and inspected. No regeneration was performed to recover the result.",
+    "image": {
+      "path": "generated_images/exec-c1e2f635-d37e-4351-9af4-4b9e878d150b.png",
+      "bytes": 2379755,
+      "sha256": "d45d0581b10bc255ffc4ee4ca2c6dc7c2edb47dee41cef314a4950b2dc21ea60",
+      "width": 1062,
+      "height": 1482,
+      "mode": "RGB"
+    }
+  },
+  "inspected": [
+    "Actual native image via view_image; 1062×1482 RGB."
+  ],
+  "confirmed_strengths": [
+    "Long narrow descending corridor reads as a subterranean stepwell, with a legible deep water destination.",
+    "Repeated niches contain simplified folded figures. Large near-left open returns, concertina-like stair treads and angular column shafts establish paper construction beyond surface texture.",
+    "Warm taupe and plum palette has no decorative amber or cyan glow."
+  ],
+  "rejection_reasons": [
+    {
+      "issue": "Wrong canvas shape",
+      "evidence": "Actual native ratio 1062/1482=0.7166, target9/20=0.45. A full-height9:20 crop retains only666.9px of1062px width and discards395.1px (37.20%). Main pavilion breadth and near-left sheet-return identity cannot both be retained in that crop.",
+      "action": "Recompose on a genuinely tall9:20 canvas; no stretching or upscaling."
+    }
+  ],
+  "remaining_creator_concerns": [
+    "Water patch has specular photographic-looking ripples rather than a quiet translucent paper layer.",
+    "Even illumination of most of the left relief wall makes the scene closer to a displayed architectural model than the strongest nocturnal spatial gesture.",
+    "Four separate pavilion structures and seven terraced registers must be assessed from the final composition; repeated rows are visible but the rear grouping is not yet an unambiguous count."
+  ],
+  "source_research": {
+    "brief": {
+      "path": "research/reviews/067-source-and-concept-brief.md",
+      "bytes": 3877,
+      "sha256": "6652237f63683d2df7a269c0556a40abc59d0c2d6b225b26b718f4246f94c792"
+    },
+    "photo_not_used_as_generation_reference": true
+  },
+  "next_action": "Same-scene tall recomposition retaining the longitudinal identity and real sheet construction; independent challenge requested from engineering. No production asset or approval."
+}

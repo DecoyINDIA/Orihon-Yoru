@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "scene_id": 67,
+  "reviewed_utc": "2026-12-03T16:55:00.473712+00:00",
+  "reviewer": "engineering_audit independent from this scene author",
+  "verdict": "reject_current_candidate_for_publication_recompose_same_scene",
+  "scope": "Native candidate and actual proportional small preview, with actual cultural reference and approved013/061 comparison. No generation, image processing, production edits or final derivative approval.",
+  "assets": {
+    "candidate": {
+      "path": "/workspace/scratch/96fada439f82/generated_images/exec-c1e2f635-d37e-4351-9af4-4b9e878d150b.png",
+      "bytes": 2379755,
+      "sha256": "d45d0581b10bc255ffc4ee4ca2c6dc7c2edb47dee41cef314a4950b2dc21ea60",
+      "width": 1062,
+      "height": 1482,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    "small_preview": {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-first-inspection/preview.png",
+      "bytes": 269002,
+      "sha256": "a5896fac78655e598ecc567063b77ed4782a86c578417362c1c3176490d3b73d",
+      "width": 360,
+      "height": 502,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    "reference": {
+      "path": "/workspace/scratch/96fada439f82/research/067-references/gujarat-tourism.jpg",
+      "bytes": 493828,
+      "sha256": "8b457e28d3bbfa5921d67c38ddbd2ce4cb5991a3650ebe52311cf46ed37fafe3",
+      "width": 2000,
+      "height": 729,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    "approved013": {
+      "path": "/workspace/scratch/96fada439f82/orihon-yoru/artwork/013/master.png",
+      "bytes": 2121606,
+      "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    "approved061": {
+      "path": "/workspace/scratch/96fada439f82/orihon-yoru/artwork/061/master.png",
+      "bytes": 2276864,
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actually_viewed": true
+    }
+  },
+  "strengths": [
+    "The composition presents a long subterranean corridor and descending stair approach; it avoids a generic square or triangular stair pit.",
+    "Near-left hollow returns, thin overhanging ledges and the angular standing/seated figures show intentional sheet construction. They are useful material evidence, not merely a pasted paper texture.",
+    "The receding plum shadow and small water reflection lead the eye through the corridor without an exaggerated cyan glow."
+  ],
+  "publication_blockers": [
+    {
+      "issue": "Wrong native creative format",
+      "evidence": "1062x1482 is materially wider than9:20. A narrow crop would discard much of the near-left exposed construction; padding alone would retain the unresolved model-like composition.",
+      "required_change": "Create a native portrait composition that protects the corridor, selected near paper returns and quiet upper region."
+    },
+    {
+      "issue": "Nocturnal artistic hierarchy is weaker than the approved comparison works",
+      "evidence": "At the actual360px-wide preview, evenly lit peach/taupe stairs and repeated niche bands dominate. The eye reads a tidy architectural model before it reads motivated nocturnal illumination or a distinctive material event. The dark purple sky alone does not resolve this.",
+      "required_change": "Make the cool source and selective edge lighting legible, let larger near/remote planes separate in value, and retain materially meaningful folds without illuminating every repeated face equally."
+    },
+    {
+      "issue": "Spatial count and cultural structure remain unverified",
+      "evidence": "Four horizontal pillared bands can be seen, but the distant two read as stacked storeys rather than four clearly separate successive pavilion thresholds. Repeated sculptural rows do not by themselves verify seven distinct descent levels; the lower wall sequence is partly occluded.",
+      "required_change": "Organize four successive pavilion positions and the descending structural levels so their relationship can be read, without counting requested prompt words as evidence."
+    }
+  ],
+  "cultural_assessment": {
+    "observed": "Long stair corridor, terraced figurative walls and bracketed column forms credibly refer to this stepwell family. No clearly offensive or contradictory deity-specific depiction was identified, but iconographic fidelity is not established.",
+    "source_url": "https://whc.unesco.org/en/list/922/",
+    "source_retrieved": true,
+    "source_basis": "UNESCO describes a longitudinal stepped corridor, four pavilions that gain storeys, seven stair/sculptural levels, a tank and a well. The image is an artistic paper interpretation, not a documentary reconstruction; the site is no longer a functioning water well."
+  },
+  "comparison": "Approved013 has a clearer constructed focal silhouette and purposeful luminous gesture; approved061 exposes structural paper channels under controlled raking light.067 adds a valuable interior descent, but its broad repeated illumination and tiny repeated architectural details currently weaken its individual signature.",
+  "next_action": "Recompose the same scene. Preserve the longitudinal approach, folded figurative language and selected hollow returns; revise light and progressive pavilion depth before final crop/processed review.",
+  "limits": [
+    "No numeric score or assumption of creator approval.",
+    "No final9:20 WebP/thumbnail/crop panels exist in this review.",
+    "No physical-display, Android-crop, OEM, or exact iconographic reconstruction claim."
+  ]
+}

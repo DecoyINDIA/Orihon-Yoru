@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+  "parent": "17da969642473fe6a2db15b241b6964a59637a60",
+  "verified_at_utc": "2026-12-03T17:14:55.076864+00:00",
+  "verification": "All selected fetched remote Git blobs match SHA256 and Git blob identity; actual raster bytes decoded",
+  "file_count": 14,
+  "decoded_images": [],
+  "files": [
+    {
+      "path": "tools/ci/device_health.py",
+      "sha256": "3f02ed4cfd19b4e4b5ad3e3add1e2b7d889005ccf0aa99ee61ce0405f565b102",
+      "git_sha": "c277822332afba4c25e9dac1247998f25a9c697e",
+      "bytes": 11078
+    },
+    {
+      "path": "tools/ci/test_device_health.py",
+      "sha256": "43f6694a9fd6b58808fa9befb1536f2b7c854dcd9302d62e7f94f0145384bfc1",
+      "git_sha": "5d93203ebcc6fd1342f23635409c93eae01fbbeb",
+      "bytes": 16638
+    },
+    {
+      "path": "tools/ci/run_device_tests.sh",
+      "sha256": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf",
+      "git_sha": "40aea3877c8c6cd52626b391cc81960a00e11aa1",
+      "bytes": 5369
+    },
+    {
+      "path": "tools/ci/fixtures/quickstep-4017193.log",
+      "sha256": "c2995bc004a597d9d7af91b87be9b7987bdf826f72bee8efa47583b6a3bd1e5b",
+      "git_sha": "89fc71e08fdef73297cc50684d57a7f0200a72ec",
+      "bytes": 358
+    },
+    {
+      "path": "docs/DEVICE_HEALTH.md",
+      "sha256": "5e3742da0fcdd767be03ba574e724daffd026d3128e8012c46fe43327b966796",
+      "git_sha": "97becd90df854cfe6797ca3d2245db1e1e44001f",
+      "bytes": 4413
+    },
+    {
+      "path": "docs/evidence/device-health-gate.json",
+      "sha256": "d2a9d48441d930c81a3e1c632420864546840dcd3d2e17d9640759d88633a6a5",
+      "git_sha": "39193aa84e6b1a6206639b120c9eab3bf308437c",
+      "bytes": 7263
+    },
+    {
+      "path": "docs/evidence/device-health/host-tests.txt",
+      "sha256": "6ed5341e6522530669c2be0c3ebe12d11ae92beab47a49f548ed2e44695a07ac",
+      "git_sha": "ff6825c3bfab087c66f4db0ca4d01ab2378e572b",
+      "bytes": 8218
+    },
+    {
+      "path": "docs/evidence/device-health/host-verification.json",
+      "sha256": "40032f3a6b9424be3fd0df102b699ed1c14134519c539942464115530a29c880",
+      "git_sha": "e9656c49d7488eceecc3139e60b82bc595d441fd",
+      "bytes": 793
+    },
+    {
+      "path": "docs/evidence/device-health/primary-source-check.json",
+      "sha256": "ea6212107b6922ada5e48ee476b29021e3b380840269ceac66e41256e9145de9",
+      "git_sha": "3f8505b50f4187bac47340c33489f6e4f062802f",
+      "bytes": 1350
+    },
+    {
+      "path": "docs/evidence/device-health/recorded-log-replay.json",
+      "sha256": "001b3e53f435002ef3b2b1280f2e73c9e3bc4b5e0971f0e65853e5d7590699b3",
+      "git_sha": "e27fe210a0a8b11429e8076996ff0cb082272bf8",
+      "bytes": 1762
+    },
+    {
+      "path": "docs/evidence/device-health/root-host-tests.txt",
+      "sha256": "ef1701ac6e6ce2f1c14f4685180cf85414bdf2bc01b189516fe97aab489485bc",
+      "git_sha": "d1a82efc5379bafe905965ef9ed0f9e0af345d0f",
+      "bytes": 8218
+    },
+    {
+      "path": "docs/evidence/device-health/root-independent-review.json",
+      "sha256": "dc67a753d7b23d3ebbcf2aab731ec765889eeb420d404e0aa7471201fb0da4c6",
+      "git_sha": "68b45b1c62e8e5c6ebeff896b9345e4b4dfc6ed9",
+      "bytes": 2607
+    },
+    {
+      "path": "production/ledger.json",
+      "sha256": "4a669227c54e3f7377830c7ff0cdb6caaec59729b1725ba6fad922b12487485e",
+      "git_sha": "a2f8ab425e4ea94d2bf8e16db6c7d86f3b908e4f",
+      "bytes": 58715
+    },
+    {
+      "path": "production/receipts/259-queen-of-the-night.json",
+      "sha256": "d9ed60ce7e02806b95578b589941d477999e99007dc89d9372d6368d9fcc41a3",
+      "git_sha": "0c2681fa3d0ee68e679d489323dd642b53a684e1",
+      "bytes": 8892
+    }
+  ],
+  "limitations": [
+    "Git fetch and actual blob decoding establish availability and integrity; they do not constitute a new artistic, application runtime or release approval."
+  ]
+}

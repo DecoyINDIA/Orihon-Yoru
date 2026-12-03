@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "verified_on": "2026-12-03",
+  "production_tests": {
+    "command": "python -m unittest discover -s tools/production -p 'test_*.py'",
+    "passed": 46,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 3.941,
+    "log_sha256": "afec66cb0cfec2bb996fb5706a026bc37aed1782738a9a990c4d8adbfc3b3e12"
+  },
+  "exact_asset_validation": "production-validation.json",
+  "packaging": "packaging.json",
+  "historical_records_verified_unchanged": 20,
+  "q94_history_records_verified_unchanged": 9,
+  "image_asset_count": 3,
+  "external_reference_photographs_in_product": false,
+  "reviewer_record_hashes_match": true,
+  "similarity": {
+    "report": "similarity.json",
+    "report_sha256": "cfcfea4b631b8bdc242b9a6908cb2bd89f33eaeedcedd7729c4f081a064e60d9",
+    "scenes": 6,
+    "pairs_computed": 15,
+    "exact_encoded_duplicates": [],
+    "exact_decoded_duplicates": [],
+    "actual_contact_sheets_inspected_by_root": [
+      {
+        "file": "neighbors-001.png",
+        "sha256": "2f0e4ffa66b4f9b2a0fe5f003c323dfa5eca150b22b8438084db051da84cdffa"
+      },
+      {
+        "file": "neighbors-002.png",
+        "sha256": "ac48cee6348d8794ec36342dc3e89d87f65698cf88218e8edca17c93b70e7da9"
+      },
+      {
+        "file": "neighbors-003.png",
+        "sha256": "7b22589378bdda65c2808106bdab70288eaf91191e6c28b5120d7d6d7502f39f"
+      }
+    ],
+    "human_finding": "The six scenes have distinct focal subjects, silhouettes, scale and spatial relationships. The stepwell adds a long axial inward descent and deep-plum architectural field; it does not duplicate the train, lighthouse, ritual boat, wheel or botanical composition.",
+    "limits": "Three contact sheets show the12 nominated nearest pairs from15 computed comparisons. Perceptual metrics nominate human review; they do not establish artistic quality, whole-collection uniqueness or absence of copying across external art."
+  },
+  "approved_metadata_count": 6,
+  "planned_calibration_count": 12,
+  "existing_art_delivery_review": "A separate targeted audit identified dark-field encoding concerns in001/013/037/061; their creative subjects remain intact and individual encoding reviews are next. This does not represent a final12-scene or366-scene release pass.",
+  "remote_verification": "Pending individual artwork commit and actual fetched-byte verification."
+}

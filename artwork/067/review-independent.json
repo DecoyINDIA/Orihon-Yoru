@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "title": "Rani-ki-Vav Inverted Descent",
+  "reviewed_utc": "2026-12-03T17:24:00.895482+00:00",
+  "reviewer": "/root/engineering_audit; independent of artwork generation and final processing",
+  "verdict": "approve_exact_lossless_wallpaper_and_retained_thumbnail_for_integration",
+  "approved_for_collection_integration": true,
+  "approval_scope": {
+    "focal_point": [
+      0.5,
+      0.47
+    ],
+    "master": {
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "bytes": 1634261
+    },
+    "wallpaper": {
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "bytes": 1031644
+    },
+    "thumbnail": {
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "bytes": 19458
+    },
+    "master_and_wallpaper_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "status_note": "Metadata/review remain provisional at this independent inspection. Root owns the final approval-status update and publication."
+  },
+  "why_this_review_is_separate": {
+    "prior_review": "research/reviews/067-processed-independent-review.json",
+    "prior_review_sha256": "fb44f4d4cec5288bb5c11781dd971bda4dc6e1e44d22753bd3707ac63590e0e1",
+    "original_preserved_unchanged": true,
+    "new_finding": "A targeted unadjusted1:1 upper-field comparison reveals coarse tonal plateaus and lost fine plum variation in the previously approved Q94 wallpaper. The earlier full-frame/material review missed that subtle encoding issue. The historical approval is not rewritten or used as the current encoding gate.",
+    "resolution": "The selected lossless WebP retains every decoded native RGB pixel, including the quiet upper field. This review supersedes the delivery-encoding decision for scene067 while preserving the native artistic decision and historical evidence."
+  },
+  "actual_pixel_inspection": [
+    {
+      "path": "orihon-yoru/artwork/067/wallpaper.webp",
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "observation": "The full lossless wallpaper retains the finer native upper-field variation as well as the tank reflection, thin beam rim, bracket folds and stair return. No new artistic or framing change is introduced."
+    },
+    {
+      "path": "orihon-yoru/artwork/067/thumbnail.webp",
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "observation": "The retained360x800 thumbnail is unchanged. It still softens the subtle plum field, but the construction, basin, relief hierarchy and crop remain clear for its overview role. It is accepted as a lossy thumbnail, not described as a native-equivalent image."
+    },
+    {
+      "path": "research/067-encoding-study/upper-centre-native-vs-q94.png",
+      "sha256": "e84ba037b56c884d39ce979673f7856e0815b45f20246859ee9849cdb3c36c31",
+      "observation": "The actual unadjusted1:1 pair shows the previous Q94 flattening/coarse plateaus. This is a visible encoding difference, not evidence that the native texture was removed by the artist."
+    },
+    {
+      "path": "research/067-encoding-study/upper-centre-native-vs-lossless.png",
+      "sha256": "914744505a7307f8dbc096de28ca1b9f4870bdab2dbe8c0e5e9a260fc9188276",
+      "observation": "Both actual displayed regions retain the same fine native variation; whole-image decoded equality is independently confirmed in the technical record."
+    },
+    {
+      "path": "research/reviews/067-lossless-processed/thumbnail-upper-field-reference.png",
+      "sha256": "e07f1d12ff663ec3d9d61ddfc2580deb4d84eab72581c19811f06f03a0b5cfd4",
+      "observation": "Matched360px downsampled master versus retainedQ92 thumbnail, with no exposure/colour adjustment. The thumbnail softness is explicit and does not establish full-resolution fidelity."
+    }
+  ],
+  "new_crop_panels_inspected": [
+    {
+      "aspect": "9:16",
+      "path": "research/reviews/067-lossless-processed/comparison-9x16.png",
+      "sha256": "e2fe479229c52544dd40d0a121c4d793d7a38ec1403699b14c020faafcbd5f62",
+      "bytes": 1186928,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "aspect": "9:20",
+      "path": "research/reviews/067-lossless-processed/comparison-9x20.png",
+      "sha256": "11b3f691027c77fd58fb385101bfa49079bd9a814a2215d2a94defdecb3ea1b3",
+      "bytes": 1434795,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "aspect": "9:22",
+      "path": "research/reviews/067-lossless-processed/comparison-9x22.png",
+      "sha256": "3327326e4a0374093effe263d4e3fc813ecbcb938a08c1bbb7148b91a9ba214c",
+      "bytes": 832755,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "crop_decision": {
+    "9:16": "Accepted at(.5,.47): quiet upper quarter, principal spans, feet, joints and tank retained; continuous foreground steps partly trimmed.",
+    "9:20": "Accepted: essentially full composition retained, with approximately1.11 native pixels clipped from the bottom.",
+    "9:22": "Accepted: approximately38 native pixels trimmed from each outer side; central construction/tank and selected reliefs remain. Current and centre variants coincide after clamping."
+  },
+  "technical_verification": {
+    "path": "research/reviews/067-lossless-independent-technical.json",
+    "sha256": "663a93d843bef0a889d2f9f83648673cd24c5dbee7660cde0f46923925e0b4cb",
+    "whole_decoded_master_and_wallpaper_rgb_equal": true,
+    "wallpaper_and_thumbnail_bytes_reproduced": true,
+    "all_three_complete_crop_panels_bytes_reproduced": true,
+    "geometry_independently_recomputed": true,
+    "metadata_asset_hashes_and_bytes_consistent": true,
+    "historical_reviews_unchanged": true
+  },
+  "reviewed_metadata_snapshot": {
+    "metadata_sha256": "ebf8ff98d1f1b0f705e5a150cadf3d1a135d6410dc9989a0e6bec898eacdd20e",
+    "review_sha256": "b870a7d2d9469e5eb11372ba1334ad8aabffa3a8e8257a6b1ac12622939d3f89",
+    "processing_sha256": "afc829fa3660121df381fed52e78c1b1a03bff0da5cbd23c2869a42292c728e9"
+  },
+  "tradeoff": {
+    "wallpaper_bytes": 1031644,
+    "prior_q94_bytes": 94722,
+    "increase_bytes": 936922,
+    "decision": "The larger scene-specific delivery asset is justified by the observed quiet-field defect and exact native preservation. This does not set a blanket encoding rule or establish the eventual366-asset delivery budget."
+  },
+  "retained_artistic_reservations": [
+    "The single opened shaft corner remains an unconventional but deliberate paper return; exact archaeology is not claimed.",
+    "Broad beam/landing creases remain in the native image and are not disguised as removed.",
+    "Dark recesses may lose separation on physical displays; this has not been measured."
+  ],
+  "limits": [
+    "No generation, recolouring, stretching or upscaling occurred in this review.",
+    "The preserved native artwork is an interpretation of the catalogue stepwell identity, not a monument survey or claim about its present water level.",
+    "Technical crop panels do not simulate extra OEM zoom, icons, physical OLED contrast or exact Android filtering.",
+    "No production asset, metadata, review, app source, ledger, approval count or Git history was changed by this reviewer.",
+    "Publication, remote byte availability, packaging and real-device appearance remain separate verification steps."
+  ],
+  "blocking_findings": []
+}

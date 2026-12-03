@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "scene_id": 67,
+  "reviewed_utc": "2026-12-03T17:02:12.390561+00:00",
+  "reviewer": "engineering_audit, independent from all067 generation attempts",
+  "verdict": "reject_for_final_processing_pending_focused_material_and_tank_revision",
+  "assets_inspected": [
+    {
+      "path": "/workspace/scratch/96fada439f82/generated_images/exec-67be923a-b9b4-4468-bdce-d4096d5ad81a.png",
+      "bytes": 1594035,
+      "sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/preview.png",
+      "bytes": 280097,
+      "sha256": "1e664734614fcb6cf362db62c0fdf3766ab2a6381bd9adb76f519dcb46996a34",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/near-pavilion.png",
+      "bytes": 169050,
+      "sha256": "66ba82d67cf3659e00283029a4d46bf1c52ebbfcfeabafa2b8128c387f535f5e",
+      "width": 540,
+      "height": 350,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/relief-and-water.png",
+      "bytes": 187585,
+      "sha256": "91d692b4f727795c9392090ac5c7744ad237637ff35a77e83c0607a4edf2b9f9",
+      "width": 535,
+      "height": 320,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/crop-9x16.png",
+      "bytes": 1162901,
+      "sha256": "7287f04de059ad338e5502a6990bb8cd1e6ffc203fd65c972877b93108aef09c",
+      "width": 1140,
+      "height": 1144,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/crop-9x20.png",
+      "bytes": 1413624,
+      "sha256": "a928bac8ac461b538ed39dc898192fb1e7f402920dc1dfbaa958fe91706f2d69",
+      "width": 1140,
+      "height": 1384,
+      "mode": "RGB",
+      "actually_viewed": true
+    },
+    {
+      "path": "/workspace/scratch/96fada439f82/research/reviews/067-third-inspection/crop-9x22.png",
+      "bytes": 823125,
+      "sha256": "2a636f60c6de305f34d92d65ebe3888f4ee48ca6fa995097f0dc2c8e45079acf",
+      "width": 1140,
+      "height": 1504,
+      "mode": "RGB",
+      "actually_viewed": true
+    }
+  ],
+  "crop_record_sha256": "e562d67873f7e7a9886eb20406be4bf8a868f574a6fd2f85833441c22e2c1964",
+  "improvements_since_first_study": [
+    "Correct native portrait geometry and quiet upper region; the main architectural rim begins below the upper quarter in the native view.",
+    "Cool selective light on the upper-right edge, the left relief group and successive lintels produces a more deliberate nocturnal hierarchy. Broad even brown illumination no longer dominates.",
+    "The long descent now reads clearly through three nearer thresholds toward one more distant stacked pavilion; this adds a spatial experience different from the approved standalone objects and exterior scenes."
+  ],
+  "blocking_findings": [
+    {
+      "id": "tank_readability",
+      "observation": "The bright patch beneath the distant nearer pavilion has a geometric/veined surface continuous in character with the lit landings. At both native inspection and360px preview, no clear lowered waterline, recessed retaining edge or separate basin boundary establishes it as a tank. It can read as a spotlight on a patterned floor.",
+      "why_it_matters": "A descent toward water is a defining subject of this catalogue scene. A luminous floor at the focal endpoint weakens both the stepwell identity and the motivated reflection.",
+      "focused_change": "Make a restrained dark water plane visibly lower than its surrounding rim, with at least one readable returning basin edge. Keep the silver illumination as a limited reflection; do not turn the basin into a glowing pool."
+    },
+    {
+      "id": "foreground_paper_construction",
+      "observation": "The open end at the near-left lintel and the folded relief figures are credible sheet cues. However, at360px the nearest shafts, stepped bracket blocks and thick pedestal faces still read as solid mass; broad landing/stair faces carry a marbled/wavy pattern that is more prominent than their actual fold construction.",
+      "why_it_matters": "The principal foreground structure should establish a crafted paper interpretation without relying on tiny figurative folds or surface texture alone. Current construction is promising but not consistently legible at wallpaper-browsing size.",
+      "focused_change": "Expose one or two purposeful hollow returns or folded collars at the nearest structurally meaningful joint, and a readable thin/concertina edge where the stair construction turns. Reduce the marble-like landing pattern. Keep most shafts closed where architecturally appropriate; do not open every surface or increase all exposure."
+    }
+  ],
+  "cultural_and_level_assessment": {
+    "observation": "I can now distinguish four longitudinal pavilion positions: three nearer threshold structures and a distant multi-storey pavilion. The distant four opening bands plus the three nearer threshold bands provide seven visible colonnade bands. This improves the intended hierarchy; it is not an exact survey or proof that every real stair/sculptural level is reconstructed.",
+    "identity": "The long corridor, descending flights and dense figurative side registers credibly distinguish the intended stepwell family from a generic triangular stair pit. No deity-specific identification is asserted.",
+    "source_url": "https://whc.unesco.org/en/list/922/",
+    "source_scope": "UNESCO describes the longitudinal corridor, four pavilions, seven levels, tank and well; artistic water reconstruction is qualified because the present monument no longer functions as a water well.",
+    "additional_cultural_blocker_identified": false
+  },
+  "crop_assessment": {
+    "proposed_focal": [
+      0.5,
+      0.47
+    ],
+    "9x16": "Proposed focal retains a quieter upper quarter than centre while keeping all main pavilion positions and the illuminated relief group. It removes more low foreground steps; these are a continuous architectural field, not a severed focal object.",
+    "9x20": "Both variants retain effectively the native composition; no meaningful subject difference.",
+    "9x22": "The central pavilions, relief highlight and proposed tank endpoint remain complete. Side cropping trims outer wall context; the main near pavilion remains intact. Proposed and centre are identical because vertical placement is clamped.",
+    "framing_blocker_identified": false,
+    "technical_limit": "Actual research panels were inspected and hashes checked. No final processed WebP, physical screen, Android/OEM screenshot or high-resolution performance claim."
+  },
+  "decision_boundary": "Retain this composition and light hierarchy. The request is a focused material/tank correction, not a new camera concept or a format-only change. A fresh native/small review and later exact processed-asset gate remain required.",
+  "limits": [
+    "No numeric score or predetermined approval.",
+    "The first independent review remains unchanged and historical.",
+    "No production asset, metadata, application source, ledger or repository commit was modified."
+  ]
+}

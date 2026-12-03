@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "attempt": 4,
+  "created_utc": "2026-12-03T17:06:22.866890+00:00",
+  "author": "catalogue_art",
+  "authorship": "Creator of all four067 prompts and generations. This is NOT an independent approval.",
+  "status": "submitted_for_independent_native_review_unprocessed",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "mode": "focused_image_edit",
+    "reference": {
+      "path": "generated_images/exec-67be923a-b9b4-4468-bdce-d4096d5ad81a.png",
+      "bytes": 1594035,
+      "sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    "reference_actual_native_reinspected_before_edit": true,
+    "prompt": {
+      "path": "research/reviews/067-construction-tank-revision-prompt.txt",
+      "bytes": 3974,
+      "sha256": "376bb36b8fe7456887ffda35eb5006e51bd50e7719a7806a3df7e3b5424165ca"
+    },
+    "exact_tool_prompt_sha256": "5142944a34c655851b9cac3dab8401b184ae66acbdac04303ac8625ba8b9c998",
+    "image": {
+      "path": "generated_images/exec-6b3c066a-801c-40ab-a1f2-bc6046629481.png",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    "transparent_background": false,
+    "native_resolution_note": "841×1870 RGB native output, below full-HD width. No stretching, upscaling or fabricated detail."
+  },
+  "actual_inspected_files": [
+    {
+      "path": "generated_images/exec-6b3c066a-801c-40ab-a1f2-bc6046629481.png",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/preview.png",
+      "bytes": 284900,
+      "sha256": "93dcfbdafcfdf9a6aebe328905954c78e43c66a253b331ad6e97d8cf1562737e",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/near-pavilion.png",
+      "bytes": 192516,
+      "sha256": "97ecc261d6b0df5350484e686cce624d9f4c49a76a6d90fd5effc560c888d0c5",
+      "width": 560,
+      "height": 355,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/tank.png",
+      "bytes": 43130,
+      "sha256": "4290ec3947fe97284513b7fb76dad8ba0a6f97bb37591d75efbf241cbc14f3ae",
+      "width": 220,
+      "height": 185,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/stair-return.png",
+      "bytes": 83296,
+      "sha256": "26bc5993b131e54e24893ac7321e3e807ef86f528d4169c0306638113f262559",
+      "width": 275,
+      "height": 300,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x16.png",
+      "bytes": 1186845,
+      "sha256": "f6de0eb5cd3119e3968a71ace99ed9135c26746e1621f305e4a9fb35bd5ba3cc",
+      "width": 1140,
+      "height": 1144,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x20.png",
+      "bytes": 1434750,
+      "sha256": "033a4052c40040e7e40b280647e99a9d8905cb8e9e248124ffcd20c8d422296b",
+      "width": 1140,
+      "height": 1384,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-fourth-inspection/crop-9x22.png",
+      "bytes": 832627,
+      "sha256": "c16aec7f82f7e05f7e15072da81a89fa90b73893821c8bef403be5ea6d449245",
+      "width": 1140,
+      "height": 1504,
+      "mode": "RGB"
+    }
+  ],
+  "prior_rejection": {
+    "path": "research/reviews/067-third-rejection.json",
+    "bytes": 1798,
+    "sha256": "38e6d7b0c8248df29ff6af6409bcbed508bbb53ee0e107730a49b75369850f09"
+  },
+  "independent_findings_addressed": [
+    {
+      "finding": "foreground_paper_construction",
+      "observed_change": "The near-left box-beam end is now an appreciable dark hollow rectangle bordered by thin turned lips. The supporting bracket has separated pleated returns. A single near shaft shows a thin open returned corner at its base. The lower-left stairs reveal a continuous thin side sheet and dark underside. These changes remain visible in the actual360px preview.",
+      "creator_assessment": "Substantive construction change rather than merely darker texture. Independent reviewer still decides whether it establishes the whole scene as paper."
+    },
+    {
+      "finding": "tank_readability",
+      "observed_change": "The endpoint now has a clear rectangular basin boundary, returning side edges and a dark lowered surface. Cool reflection is spread softly over only part of the dark plane; the previous white central patch is absent.",
+      "creator_assessment": "At both native detail and360px preview I now read a recessed tank instead of a lit floor. The water remains a paper interpretation, not a current-condition reconstruction."
+    }
+  ],
+  "remaining_creator_cautions": [
+    "Fine wavy or creased surface pattern remains on some landing and stair faces. It was not completely removed despite the prompt. It is now subordinate to open sheet construction, but must be judged in the final material gate.",
+    "The single open near-shaft corner is a deliberately exposed paper return; its reading as assembly versus damage deserves independent challenge. It is not being certified as a literal buildable archaeological reconstruction.",
+    "Deep-shadow detail and the paper cues must survive final WebP compression; no final derivative has been made or reviewed yet.",
+    "Actual low-brightness OLED readability, launchers/OEM crops and icon/clock overlays remain untested."
+  ],
+  "composition_retained": [
+    "Long rectangular descent, four successively placed pavilion structures and seven visible architectural bands from the prior reviewed composition.",
+    "Selected folded relief strip, quiet plum night above and interrupted cool illumination.",
+    "No extra decorative subject, lamp, moon disc, text or signature."
+  ],
+  "crop_review": {
+    "proposed_focal": [
+      0.5,
+      0.47
+    ],
+    "record": {
+      "path": "research/reviews/067-fourth-inspection/crops.json",
+      "bytes": 5417,
+      "sha256": "15ec003bb0ac47079b33509ac415af48c37d04ea0e684260b183352b09eb5581"
+    },
+    "9_16": "Quiet top remains approximately one quarter; all main pavilion spans including nearest feet, folded joint and tank survive. Some lowest stairs and their side return are naturally cropped.",
+    "9_20": "Near-complete native composition; approximately1.1px total height is removed by uniform cover geometry.",
+    "9_22": "New box-beam end, shaft return, all transverse spans, relief strip and tank remain complete. Only peripheral wall context is cropped.",
+    "limits": "Actual research PNG panels inspected. These are not Android screenshots or pixel-identical Android filtering; no source pixels were retouched."
+  },
+  "requested_reviewers": [
+    "root",
+    "engineering_audit"
+  ],
+  "next_action": "Independent native/small-pixel decision; final processed-asset review only if accepted. No further generation or product-file mutation while awaiting that decision."
+}

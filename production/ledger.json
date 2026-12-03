@@ -17,6 +17,7 @@
     "013",
     "037",
     "061",
+    "067",
     "259"
   ],
   "rejected_artworks": [
@@ -94,6 +95,27 @@
       "sha256": "930077eb0a013ab20bc591534db9777cd758cd64202150446abb0c59df0479e0",
       "reason": "Root upheld independent rejection: corrected framing retained an overly naturalistic flower/model reading; folded bases, edges, stamens and stem required revision.",
       "historical_records": "artwork/259/history/index.json"
+    },
+    {
+      "scene_id": "067",
+      "attempt": 1,
+      "sha256": "d45d0581b10bc255ffc4ee4ca2c6dc7c2edb47dee41cef314a4950b2dc21ea60",
+      "reason": "Wrong1062×1482 aspect;9:20 crop would remove critical architecture. Root/independent challenge also rejected evenly lit model appearance, ambiguous pavilion grouping and photographic water.",
+      "historical_records": "artwork/067/history/index.json"
+    },
+    {
+      "scene_id": "067",
+      "attempt": 2,
+      "sha256": "6ef765426ab4f6837f22da82fda4aabeedbb4bbda0c7ad89db59034e903a44d8",
+      "reason": "Format corrected, but evenly displayed brown niche walls and marbled solid-looking mass remained. Creator rejected before final processing; lighting and material needed substantive revision.",
+      "historical_records": "artwork/067/history/index.json"
+    },
+    {
+      "scene_id": "067",
+      "attempt": 3,
+      "sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+      "reason": "Independent review and root rejected foreground solid-mass/material reading and weak thin sheet cues at360px. Bright deep endpoint read as an illuminated floor, lacking a lowered waterline and returning basin edge.",
+      "historical_records": "artwork/067/history/index.json"
     }
   ],
   "tasks": [
@@ -905,7 +927,7 @@
     {
       "id": "T043",
       "title": "Preserve exact UI/privacy device assertions and identify contaminated visual evidence",
-      "status": "verified_evidence_publication_pending_exact_screenshot_disclosure_review",
+      "status": "verified_evidence_publication_blocked_pending_explicit_screenshot_permission",
       "evidence": [
         "docs/evidence/ci-4017193.json",
         "docs/evidence/ci-4017193/log-observations.json",
@@ -939,12 +961,12 @@
       "independent_public_scope_review": "No remaining blocking finding;107-file scope preserves106 reviewed files and adds the unchanged independent review.",
       "public_scope_files": 110,
       "screenshot_publication_review": "Initial collection screenshot transmission was rejected as insufficiently identified. Root and an independent reviewer then inspected its actual pixels, exact origin and PNG chunks; no personal/account/message data or text/EXIF/location metadata was identified. One exact-byte retry through the same operation was accepted. All19 files retain original bytes and the visual obstruction classification.",
-      "remote_status": "No evidence commit or branch update yet; automatic review requested exact-payload identification for another screenshot after accepting the identified04 unchanged-byte retry. All actual test results and original artifacts are preserved locally and in source CI; independent scope and disclosure review continue."
+      "remote_status": "No401 evidence commit/ref update. Exact screenshots were independently identified and root inspected the questioned captures; automatic review still requested explicit owner permission. Async permission for the exact19-image set is pending; no further transmission until it is resolved."
     },
     {
       "id": "T044",
       "title": "Reject unhealthy emulators before installation and detect platform failures during device tests",
-      "status": "verified_source_pending_remote_commit_actual_device_run_pending",
+      "status": "source_verified_health_gate_rejected_starting_emulator_readiness_fix_pending",
       "evidence": [
         "docs/DEVICE_HEALTH.md",
         "docs/evidence/device-health-gate.json",
@@ -957,7 +979,7 @@
       "new_health_host_cases": 19,
       "existing_host_cases_unchanged": 32,
       "device_test_cases_unchanged": 7,
-      "actual_health_gated_device_execution": false,
+      "actual_health_gated_device_execution": true,
       "behavior": "Read-only bounded pre/post observations and continuous host log monitoring fail closed on platform ANR/crash, invalid observation, incomplete boot or changed boot. Actual test statuses remain separately preserved. No dismissal, app suppression or log clearing.",
       "source_and_fixture_hashes_verified": true,
       "documentation_publication_change": "Root replaced only the pending relative401 evidence hyperlink with the exact existing Actions run; eleven other prepared files and all source/test bytes are unchanged.",
@@ -965,7 +987,52 @@
         "Host tests and historical replay do not substitute for a new emulator run.",
         "No underlying launcher root cause or physical-device behavior is proven.",
         "Original401 test assertions passed but all19 captures remain visually obstructed."
-      ]
+      ],
+      "commit": "e369ae052fba258ab0d354d454318be04a0a0085",
+      "remote_verification": "All14 selected files match exact fetched remote bytes; no image assets in this task.",
+      "remote_receipt": "production/receipts/device-health-gate.json",
+      "actual_run": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47160077176",
+      "actual_device_cases_executed": 0,
+      "actual_preflight_result": "Rejected before installation: no focused window; actual screenshot shows Phone is starting. No ANR/crash was reported in this preflight snapshot. Bounded transient-readiness wait is being independently verified."
+    },
+    {
+      "id": "T045",
+      "title": "Approve Rani-ki-Vav Inverted Descent with lossless dark-field preservation",
+      "status": "verified_artwork_pending_remote_commit",
+      "evidence": [
+        "artwork/067/review.json",
+        "artwork/067/review-independent.json",
+        "artwork/067/review-root.json",
+        "artwork/067/evidence/independent-technical.json",
+        "artwork/067/processing.json",
+        "artwork/067/history/index.json",
+        "artwork/067/evidence/integration-verification.json"
+      ],
+      "known_generation_calls": 4,
+      "rejected_native_candidates": 3,
+      "independent_pixel_reviewers": 1,
+      "integrator_actual_pixel_review": true,
+      "assets": 3,
+      "application_assets": 2,
+      "wallpaper_encoding": "Lossless WebP, decoded RGB identical to native master",
+      "wallpaper_bytes": 1031644,
+      "thumbnail_bytes": 19458,
+      "encoding_revision_reason": "Targeted1:1 inspection found visible coarse plateaus after the initialQ94 full-frame pass; that pass is preserved and superseded.",
+      "limitations": [
+        "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+        "Technical crops do not simulate additional OEM zoom/cropping, clocks, icons or OLED black crush.",
+        "The native image is approximately9:20 within one source pixel; the thumbnail is exactly360×800.",
+        "Fine wavy surface creases remain; the exposed shaft return is slightly awkward but its crisp sheet edges establish intentional paper construction.",
+        "This is a researched paper interpretation of Rani-ki-Vav, not a measured archaeological reconstruction or a claim about its present water level or surviving condition.",
+        "The Q92 thumbnail slightly softens the fine dark field and is accepted for overview use; it is not equivalent to the full native image.",
+        "Lossless wallpaper adds936922bytes over Q94. Full collection size, device decoding cost and delivery budget remain to be measured as production proceeds.",
+        "No physical-device, owner approval, numerical artistic score or whole-product release approval is claimed."
+      ],
+      "production_tests_passed": 46,
+      "packaging_exact_bytes_verified": true,
+      "similarity_pairs_computed": 15,
+      "original_history_records_verified": 20,
+      "q94_history_records_verified": 9
     }
   ],
   "blockers": [
@@ -976,7 +1043,7 @@
     },
     {
       "id": "B003",
-      "description": "Approved native artwork remains below1080-pixel width (001/013/061/259841x1870;037810x1800 crop). Representative display sharpness,OLED and OEM crop checks remain unverified.",
+      "description": "Native artwork remains below1080-pixel width (001/013/061/067/259841×1870;037810×1800 crop). Representative display sharpness, OLED and OEM crop checks remain unverified.",
       "scope": "release art quality"
     },
     {
@@ -988,10 +1055,15 @@
       "id": "B005",
       "description": "Exact401 hosted emulator reported a launcher ANR before Yoru installation; it persisted over all19 captures. Preserve contaminated evidence and require healthy emulator/run before clean visual acceptance.",
       "scope": "device verification environment and screenshot acceptance"
+    },
+    {
+      "id": "B006",
+      "description": "Automatic approval review requires explicit owner permission for public publication of the exact19 reviewed401 emulator captures. Root requested it asynchronously after actual-pixel, PNG metadata and provenance checks; publication is paused, with no workaround.",
+      "scope": "401 diagnostic screenshot publication; unrelated engineering/artwork continues"
     }
   ],
   "release_ready": false,
-  "next_action": "Monitor the exact health-gate source commit in Android CI. Complete exact screenshot disclosure review and publish the pending401 evidence/checklist. Independently verify final067 assets, integrate and publish that one artwork before selecting another scene.",
+  "next_action": "Complete067 exact integration checks, commit and verify its remote assets. Then revise the flagged001/013/037/061 delivery encodings individually, preserve native artwork, and complete the emulator readiness correction and a fresh exact-source run. Await explicit permission for the reviewed401 screenshots without blocking other work.",
   "catalogue": {
     "scene_count": 366,
     "category_count": 61,
@@ -1052,10 +1124,10 @@
   ],
   "provisional_artworks": [],
   "calibration": {
-    "state": "Five of12 planned calibration artworks approved and remotely verified:001,013,037,061,259.",
+    "state": "Six scene identities have independent creative approvals; five were remotely verified and067 awaits its individual publication. Four earlier delivery encodings are under targeted revision review; full12-scene calibration remains incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
     "scene061": "Approved exact processed assets committed and actual remote bytes verified",
-    "next_artwork": "067: read exact catalogue scene and begin its individual creative cycle.",
+    "next_artwork": "First verify067 individual publication, then address identified delivery-encoding revisions individually before continuing the remaining planned calibration scenes.",
     "scoring_policy": "No manufactured perfect score or owner approval; use specific independent visual criticism and comparison.",
     "accepted_benchmark": {
       "scene_id": "013",
@@ -1063,7 +1135,8 @@
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
     "scene001": "Individually committed and exact remote binary bytes verified",
-    "scene259": "Individually committed at17da969 and actual remote binary bytes verified."
+    "scene259": "Individually committed at17da969 and actual remote binary bytes verified.",
+    "scene067": "Exact lossless wallpaper and retained overview thumbnail independently approved; publication and remote-byte verification pending."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
@@ -1143,7 +1216,7 @@
     "meaningful_chunks": true,
     "minor_edit_pushes": false,
     "github_request_policy": "Bulk preparation and verification; avoid redundant reads/polling; honor Retry-After and bounded exponential backoff if rate limited",
-    "current_chunk": "Publish independently verified emulator health gate while exact screenshot disclosure review continues, then inspect a fresh actual Android run. Preserve task and artwork commit boundaries.",
+    "current_chunk": "Individually publish and verify067 after final lossless/crop/packaging checks. Continue bounded readiness correction and per-art encoding reviews; honor the pending diagnostic-screenshot permission boundary.",
     "artwork_boundary": "Each completed artwork retains its own reviewed asset commit; record remote receipts locally and include with the next meaningful checkpoint rather than a receipt-only push",
     "public_diagnostics": "Publish only necessary sanitized diagnostics and original product screenshots; privately checkpoint broad raw emulator/job logs where needed. Do not bypass automatic approval review through encoding or transport changes. Preserve precise original hashes and distinguish raw versus derived evidence."
   }

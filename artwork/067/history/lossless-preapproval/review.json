@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "scene_title": "Rani-ki-Vav Inverted Descent",
+  "reviewed_at": "2026-12-03",
+  "review_revision": 2,
+  "verdict": "provisional_pending_independent_lossless_processed_review",
+  "candidate_verdict": "accept_for_processing",
+  "processed_verdict": "pending_independent_lossless_review",
+  "approved_for_collection_integration": false,
+  "approval_scope": "No final collection approval. Lossless delivery replaces Q94 after an observed dark-field encoding defect; new exact-file independent gate is pending.",
+  "governing_art_direction": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+  "reviewers": [
+    {
+      "id": "catalogue_art",
+      "role": "Creator and processor; actual replacement WebP, thumbnail and new crop inspection",
+      "independent_of_generation": false,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "record": "history/067-lossless-processed-creator-review.json",
+      "record_sha256": "c779389a3253ea9ff0d1eeb5b287b3743ed27dc47cc4ae5f1d26faae6454c304"
+    },
+    {
+      "id": "engineering_audit",
+      "role": "Independent native candidate gate only; exact final processed review pending",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "inspected_files": [
+        "master.png"
+      ],
+      "record": "history/067-fourth-independent-art-challenge.json",
+      "record_sha256": "dda55de611d25387459e883ce3dd36ba11fb5fbbf73e1abdf0a87545b7929716"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    }
+  },
+  "origami_first_gate_status": "Final independent processed-asset gates remain pending. Creator and independent native observations are retained without claiming final approval.",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.47
+    ],
+    "aspects_creator_inspected": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "technical_previews_only": true,
+    "short_crop_tradeoff": "Low continuous foreground stairs are partly cropped; nearest pavilion feet, exposed joint and all deeper main spans remain.",
+    "tall_crop_tradeoff": "Peripheral outer-wall context is trimmed; principal spans, tank and selected relief strip remain complete."
+  },
+  "compression_measurements": {
+    "decoded_rgb_pixel_identical_to_master": true,
+    "differing_pixels": 0,
+    "meaning": "Exact decoded identity verification, not a numeric artistic quality score"
+  },
+  "limitations": [
+    "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crops do not simulate additional OEM launcher zoom/crop, clocks/icons or OLED black crush.",
+    "Native output is approximately9:20 within one source pixel; exact360×800 thumbnail uses uniform cover geometry.",
+    "Fine surface creases and the single exposed shaft corner remain explicit artistic cautions pending final exact-asset review.",
+    "The water/completed seven-level paper interpretation is not a claim about the monument’s present physical condition.",
+    "The exposed shaft corner is an unconventional but deliberate open paper return; no literal engineering or archaeological reconstruction is claimed.",
+    "Fine surface creases remain. They are not represented as removed, and their acceptability remains an independent artistic decision."
+  ],
+  "cultural_research": "source-research/architectural-brief.md",
+  "history": "history/index.json",
+  "historical_status_note": "All Q94 processing, metadata and actual approval records are preserved under history/encoding-q94 or their original history paths. A later targeted crop review found subtle dark-field changes and led to this lossless replacement. Earlier generation rejections remain unchanged.",
+  "remote_verification_status": "Not committed; individual artwork commit and actual remote-byte receipt pending",
+  "encoding_revision": 2,
+  "encoding_decision": {
+    "reason": "Unadjusted 1:1 comparisons revealed coarse near-black plateaus and erased fine variation at Q94. Q98 and Q100 still differed; lossless preserves every native decoded pixel.",
+    "previous_wallpaper": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 94722,
+      "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f"
+    },
+    "new_wallpaper": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    "increase_bytes": 936922,
+    "scope": "Measured per-asset quality decision. The full 366-image installation and delivery budget remains pending the planned 12-scene calibration and subsequent measured production; no blanket lossless requirement is introduced.",
+    "previous_records": "history/encoding-q94/",
+    "thumbnail_unchanged": true,
+    "study_record": "history/encoding-study/creator-findings.json"
+  }
+}

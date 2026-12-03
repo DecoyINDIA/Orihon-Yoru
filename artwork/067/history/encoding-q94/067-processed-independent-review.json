@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "title": "Rani-ki-Vav Inverted Descent",
+  "reviewed_utc": "2026-12-03T17:13:28.591992+00:00",
+  "reviewer": {
+    "id": "/root/engineering_audit",
+    "independent_of_artwork_generation_and_processing": true,
+    "basis": "Actual native master, exact processed WebP and thumbnail, three processed detail crops, all three processed aspect panels, in-memory reproduction and catalogue/source comparison"
+  },
+  "verdict": "approve_exact_processed_assets_for_collection_integration",
+  "approved_for_collection_integration": true,
+  "approval_scope": "The exact master, wallpaper and thumbnail hashes below at focal (.5,.47). This authorizes the artwork integration decision; remote publication, packaging and device behavior require their own verification.",
+  "assets_inspected": [
+    {
+      "path": "orihon-yoru/artwork/067/master.png",
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "bytes": 1634261,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "orihon-yoru/artwork/067/wallpaper.webp",
+      "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+      "bytes": 94722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "orihon-yoru/artwork/067/thumbnail.webp",
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "bytes": 19458,
+      "dimensions": [
+        360,
+        800
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/near-pavilion.png",
+      "sha256": "5bb65e3770c92f47e777005f85be314a6633fe6c60690426b344c243a724534b",
+      "bytes": 95432,
+      "dimensions": [
+        560,
+        355
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/tank.png",
+      "sha256": "2a33aac970dcb3e9f9fff2580a71d4e98aa96c1cd99f2a5984749f47effe2770",
+      "bytes": 29081,
+      "dimensions": [
+        220,
+        185
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/stair-return.png",
+      "sha256": "917e71886bcddb6978ba854caae42635678fda7fc2665eaad282ea8d5b608a6e",
+      "bytes": 43532,
+      "dimensions": [
+        275,
+        300
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x16.png",
+      "sha256": "6b4d59d62c8a142e9da6c1e8feace785f67159491137df95359942a9e4c94845",
+      "bytes": 847940,
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x20.png",
+      "sha256": "b787192f4a09cbd2657ca4aaea74b42ad1836d61fc4941b3cc526b7f1da98a48",
+      "bytes": 990817,
+      "dimensions": [
+        1140,
+        1384
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x22.png",
+      "sha256": "74008ceaa1bd023aea2bac5d81f8d0651c7e44a654c00322328c8ecc4e7a4c01",
+      "bytes": 587136,
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "mode": "RGB",
+      "actual_pixels_inspected": true
+    }
+  ],
+  "focal_point": [
+    0.5,
+    0.47
+  ],
+  "native_review": {
+    "path": "research/reviews/067-fourth-independent-art-challenge.json",
+    "sha256": "dda55de611d25387459e883ce3dd36ba11fb5fbbf73e1abdf0a87545b7929716",
+    "prior_status": "Approved to processing only; this is the separate exact processed-asset gate"
+  },
+  "technical_verification": {
+    "path": "research/reviews/067-processed-independent-technical.json",
+    "sha256": "c3fd31c4665cc2a8b8e0401fee2e914ad6d7357bce4744d0d15238e8af797c8d",
+    "master_exact_original_generation_bytes": true,
+    "wallpaper_byte_reproduced_from_master": true,
+    "thumbnail_byte_reproduced_from_master": true,
+    "all_three_panels_pixel_and_byte_reproduced_from_decoded_wallpaper": true,
+    "cover_geometry_independently_recomputed": true,
+    "no_stretch_or_upscale_in_assets_or_panels": true,
+    "initial_png_encoding_assumption": "An initial PNG optimize=True assumption differed only in lossless encoding. Actual default PNG encoding reproduces all panels exactly; historical check is preserved in the technical record."
+  },
+  "source_and_metadata_snapshot": {
+    "metadata_sha256": "b289f2c5bfbb2884db9ff21bace264a793ddadd73adbea665b1edc77a70a3d23",
+    "metadata_status_at_inspection": "provisional",
+    "review_sha256": "9875250a8589b61014cd8dfb80af4ff3339d2e3874e6b7443df630f41deba0c5",
+    "processing_sha256": "397c66cdc852081dc2bacf05011c0358507429d4e19b3ce3d0030194cbd80f93",
+    "catalogue_sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753",
+    "scene_title_category_and_focal_consistent": true,
+    "status_note": "Creator metadata/review deliberately await this final independent gate. Updating only approval/status records afterward does not change the exact approved image hashes."
+  },
+  "actual_visual_findings": [
+    {
+      "area": "Material and joints",
+      "finding": "The exact WebP retains the hollow left lintel rim, stepped folded bracket, crisp returned shaft edge and foreground stair return. The thumbnail still shows the hollow beam and pleated bracket clearly, so the paper reading does not depend on fine surface texture."
+    },
+    {
+      "area": "Water and depth",
+      "finding": "The recessed rectangular tank retains its surrounding boundaries and subdued silver reflection in the WebP and thumbnail. It does not revert to the bright-floor ambiguity that blocked the third candidate."
+    },
+    {
+      "area": "Lighting and composition",
+      "finding": "Cool edge light, a selected group of relief figures, deep plum recesses and successive thresholds preserve the nocturnal spatial progression. The upper field remains quiet. Compression has not introduced a visible large-scale band or edge defect that changes this judgment."
+    },
+    {
+      "area": "Compression",
+      "finding": "Some fine surface pattern and shadow detail soften, as expected for the delivery derivatives. The important structural edges and tank separation remain legible in the actual inspected images. Numerical compression diagnostics support provenance only and do not confer artistic approval."
+    },
+    {
+      "area": "Catalogue identity",
+      "finding": "The longitudinal descent, four successive pavilion positions, distant stacked colonnades, figurative side registers and rectangular tank preserve the intended Rani-ki-Vav interpretation. No deity-specific iconography or exact archaeological reconstruction is claimed."
+    }
+  ],
+  "crop_findings": [
+    {
+      "aspect": "9:16",
+      "decision": "accepted",
+      "observation": "At (.5,.47), the upper quarter stays quiet and all primary spans, near pavilion feet, paper joints and tank remain. Lower continuous stairs are trimmed more than in the centre comparison; the descent remains coherent."
+    },
+    {
+      "aspect": "9:20",
+      "decision": "accepted",
+      "observation": "Essentially the entire portrait remains, with approximately 1.11 native pixels clipped from the bottom. The clock field, full near pavilion and foreground stair return are preserved."
+    },
+    {
+      "aspect": "9:22",
+      "decision": "accepted",
+      "observation": "Approximately 38 native pixels per side are trimmed. The two focal variants coincide after clamping. Peripheral wall and stair-side context narrows, while central spans, selected reliefs, hollow beam and recessed tank remain complete."
+    }
+  ],
+  "nonblocking_reservations": [
+    "The isolated shaft return can initially suggest a damaged model; its straight thin folded edges and the other explicit sheet constructions support a deliberate paper interpretation.",
+    "Wavy surface creases remain visible on broad landings and the near beam. They are accepted here as subordinate material detail, not represented as removed.",
+    "Very dark wall reliefs may lose separation on displays with aggressive black handling. No physical display verification was performed."
+  ],
+  "cultural_source": {
+    "url": "https://whc.unesco.org/en/list/922/",
+    "basis": "Previously independently inspected UNESCO description and research brief; four pavilions and seven-level descent are artistic identity checks, not a monument survey. Present-day water/condition is not asserted."
+  },
+  "validation_at_review": {
+    "command": "python3 tools/production/validate_production.py",
+    "exit_code": 0,
+    "errors": [],
+    "catalogue_scenes": 366,
+    "categories": 61,
+    "approved_count_at_provisional_snapshot": 5,
+    "provisional_scene_ids": [
+      "067"
+    ],
+    "scope": "Counts precede root acceptance/status update and remote publication."
+  },
+  "limits": [
+    "Native master and wallpaper are 841x1870; no extra high-resolution detail is claimed.",
+    "360x800 thumbnail uses the verified uniform cover box and LANCZOS downsampling; source is never stretched.",
+    "Technical comparison panels are not Android screenshots and do not model extra OEM crop/zoom, clocks, icons or exact Android filtering.",
+    "This review does not establish OLED performance, device memory behavior, application integration, repository availability or full release readiness.",
+    "No production asset, metadata, review, global ledger, application source or Git history was changed by this reviewer."
+  ],
+  "blocking_findings": []
+}

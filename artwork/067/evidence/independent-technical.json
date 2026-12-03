@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-12-03T17:23:36.353987+00:00",
+  "checks": {
+    "master_exact_generation": true,
+    "wallpaper_whole_decoded_rgb_pixel_identical_to_master": true,
+    "unchanged_thumbnail_sha256": true,
+    "wallpaper_lossless_encoding_byte_reproduced": true,
+    "retained_thumbnail_encoding_byte_reproduced": true,
+    "metadata_and_processing_and_review_asset_hashes_match": true,
+    "focal_preserved": true,
+    "all_three_new_panels_byte_reproduced": true,
+    "historical_independent_records_unchanged": true,
+    "all_inputs_unchanged_after_verification": true
+  },
+  "inputs": {
+    "master.png": {
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "bytes": 1634261
+    },
+    "wallpaper.webp": {
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "bytes": 1031644
+    },
+    "thumbnail.webp": {
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "bytes": 19458
+    },
+    "metadata.json": {
+      "sha256": "ebf8ff98d1f1b0f705e5a150cadf3d1a135d6410dc9989a0e6bec898eacdd20e",
+      "bytes": 1754
+    },
+    "review.json": {
+      "sha256": "b870a7d2d9469e5eb11372ba1334ad8aabffa3a8e8257a6b1ac12622939d3f89",
+      "bytes": 5508
+    },
+    "processing.json": {
+      "sha256": "afc829fa3660121df381fed52e78c1b1a03bff0da5cbd23c2869a42292c728e9",
+      "bytes": 9304
+    }
+  },
+  "pillow_version": "13.0.0",
+  "libwebp_version": "1.6.0",
+  "wallpaper_encoding": {
+    "lossless": true,
+    "method": 6,
+    "quality_argument_omitted": true
+  },
+  "panels": [
+    {
+      "aspect": "9:16",
+      "path": "research/reviews/067-lossless-processed/comparison-9x16.png",
+      "sha256": "e2fe479229c52544dd40d0a121c4d793d7a38ec1403699b14c020faafcbd5f62",
+      "bytes": 1186928,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "aspect": "9:20",
+      "path": "research/reviews/067-lossless-processed/comparison-9x20.png",
+      "sha256": "11b3f691027c77fd58fb385101bfa49079bd9a814a2215d2a94defdecb3ea1b3",
+      "bytes": 1434795,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    },
+    {
+      "aspect": "9:22",
+      "path": "research/reviews/067-lossless-processed/comparison-9x22.png",
+      "sha256": "3327326e4a0374093effe263d4e3fc813ecbcb938a08c1bbb7148b91a9ba214c",
+      "bytes": 832755,
+      "geometry_independently_recomputed": true,
+      "complete_png_bytes_reproduced": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "historical_independent_records": {
+    "067-processed-independent-review.json": "fb44f4d4cec5288bb5c11781dd971bda4dc6e1e44d22753bd3707ac63590e0e1",
+    "067-processed-independent-technical.json": "c3fd31c4665cc2a8b8e0401fee2e914ad6d7357bce4744d0d15238e8af797c8d",
+    "067-fourth-independent-art-challenge.json": "dda55de611d25387459e883ce3dd36ba11fb5fbbf73e1abdf0a87545b7929716"
+  },
+  "size_tradeoff": {
+    "prior_q94_bytes": 94722,
+    "new_lossless_bytes": 1031644,
+    "increase_bytes": 936922
+  },
+  "scope": "In-memory exact-byte/pixel verification and actual-pixel inspection; no production writes or device claim"
+}

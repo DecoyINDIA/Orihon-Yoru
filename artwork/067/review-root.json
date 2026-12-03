@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "reviewer": "root",
+  "role": "Creative direction, rejection follow-up, encoding decision and integrator actual-pixel review",
+  "independent_of_generation": false,
+  "reviewed_at_utc": "2026-12-03T17:29:44.621300+00:00",
+  "verdict": "approve_exact_lossless_processed_assets",
+  "actual_pixels_inspected": true,
+  "assets": {
+    "master.png": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0"
+    },
+    "wallpaper.webp": {
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "bytes": 1031644,
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+    },
+    "thumbnail.webp": {
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    }
+  },
+  "focal_point": [
+    0.5,
+    0.47
+  ],
+  "inspected_views": [
+    "Fourth native image and actual360px preview",
+    "Initial Q94 wallpaper and unchanged final thumbnail",
+    "Unadjusted1:1 native-versus-Q94, Q100 and lossless upper-field panels",
+    "Exact final lossless wallpaper.webp",
+    "Exact lossless comparison-9x16.png",
+    "Exact lossless comparison-9x20.png",
+    "Exact lossless comparison-9x22.png"
+  ],
+  "observations": [
+    "The long axial descent, successive pavilion thresholds and folded relief registers give the work a coherent stepwell identity rather than a generic three-sided stair court.",
+    "An open thin-rim box beam, pleated bracket, returned shaft edge and stair-sheet return make structural paper construction visible at native and overview scales.",
+    "Selective warm relief lighting and cool landing/water reflections reveal a receding path within deep plum shadow; they do not evenly illuminate every wall niche.",
+    "The final dark rectangular tank has a readable lowered boundary and restrained reflection. The earlier ambiguous white floor-like endpoint is gone.",
+    "The selected focal point retains quiet clock space at9:16 and preserves the central architecture and tank at9:20/22. Peripheral wall context or continuous foreground stairs are the crop tradeoffs.",
+    "Q94 introduced visible coarse plateaus in the fine upper field despite its initially accepted full-frame review. Q100 still changed that field; the chosen lossless wallpaper preserves every native RGB pixel. Historical reviews are retained with this correction explicit.",
+    "The work adds an inward architectural descent and plum palette to the calibration; a numerical similarity score is not being used as artistic approval."
+  ],
+  "limitations": [
+    "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crops do not simulate additional OEM zoom/cropping, clocks, icons or OLED black crush.",
+    "The native image is approximately9:20 within one source pixel; the thumbnail is exactly360×800.",
+    "Fine wavy surface creases remain; the exposed shaft return is slightly awkward but its crisp sheet edges establish intentional paper construction.",
+    "This is a researched paper interpretation of Rani-ki-Vav, not a measured archaeological reconstruction or a claim about its present water level or surviving condition.",
+    "The Q92 thumbnail slightly softens the fine dark field and is accepted for overview use; it is not equivalent to the full native image.",
+    "Lossless wallpaper adds936922bytes over Q94. Full collection size, device decoding cost and delivery budget remain to be measured as production proceeds.",
+    "No physical-device, owner approval, numerical artistic score or whole-product release approval is claimed."
+  ],
+  "remote_verification": "Pending individual artwork commit and actual fetched-byte verification"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "title": "Rani-ki-Vav Inverted Descent",
+  "status": "provisional",
+  "date": "2026-12-03",
+  "focal_point": [
+    0.5,
+    0.47
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "known_generation_calls": 4,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_is_exact_original_bytes": true,
+    "master_resized_or_upscaled": false,
+    "final_prompt_file": "prompts/067-construction-tank-revision-prompt.txt",
+    "note": "One original generation and three edits. First three candidates rejected; fourth passed independent native processing gate. Exact processed review and collection approval remain pending."
+  },
+  "remote_verification": "Not committed; individual commit and actual binary receipt pending",
+  "provenance": "history/index.json",
+  "source_research": "source-research/architectural-brief.md",
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1634261,
+    "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "bytes": 1031644,
+    "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "bytes": 19458,
+    "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+  },
+  "delivery_encoding_revision": 2,
+  "delivery_note": "Lossless wallpaper selected after targeted dark-field comparison; thumbnail remains Q92. Replacement exact-asset independent review is pending."
+}

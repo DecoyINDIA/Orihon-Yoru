@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "attempt": 3,
+  "candidate_sha256": "b6f9efd823e73af068117351a0aa9b2eba77d529fef4d36b336c4180bd96feec",
+  "recorded_utc": "2026-12-03T17:03:34.691390+00:00",
+  "decision": "rejected_for_final_processing",
+  "creator_record_preserved_unchanged": {
+    "path": "research/reviews/067-third-generation.json",
+    "bytes": 8194,
+    "sha256": "a4c8f0538384f975b4f4ad6d588b594ec4015e0e48e585ae51a82d18f717f2af"
+  },
+  "independent_review": {
+    "path": "research/reviews/067-third-independent-art-challenge.json",
+    "bytes": 7509,
+    "sha256": "d1effd977da7eb1c933c04262cb233ca48a60e56b00a7791822074103eed6674"
+  },
+  "root_decision": "Root viewed actual360px preview and upheld independent material and tank blockers; authorized focused fourth same-scene edit, not a new camera.",
+  "blockers": [
+    "Nearest solid shafts/brackets and decorative marbling still outrank thin paper construction at360px.",
+    "Bright deep endpoint lacks an observable lowered waterline and returning rectangular basin edge; it reads as illuminated patterned floor."
+  ],
+  "resolved_or_retained": [
+    "Correct tall geometry",
+    "Proposed(.5,.47) technical framing",
+    "Long corridor and four successive pavilion positions",
+    "Seven visible architectural bands as artistic interpretation, not measured reconstruction",
+    "Nocturnal plum shadow grouping and selected relief strip"
+  ],
+  "next_prompt": {
+    "path": "research/reviews/067-construction-tank-revision-prompt.txt",
+    "bytes": 3974,
+    "sha256": "376bb36b8fe7456887ffda35eb5006e51bd50e7719a7806a3df7e3b5424165ca"
+  },
+  "exact_tool_prompt_sha256": "5142944a34c655851b9cac3dab8401b184ae66acbdac04303ac8625ba8b9c998",
+  "prior_actual_native_reinspected": true,
+  "production_mutations": false
+}

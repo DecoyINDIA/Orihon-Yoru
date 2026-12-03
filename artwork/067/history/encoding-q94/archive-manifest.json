@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "archived_at_utc": "2026-12-03T17:20:16.729763+00:00",
+  "purpose": "Preserve originalQ94 processing/metadata and actual approvals unchanged before replacement with lossless encoding. These are historical records, not the current asset decision.",
+  "records": [
+    {
+      "original_repository_path": "artwork/067/metadata.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/metadata.json",
+      "sha256": "b289f2c5bfbb2884db9ff21bace264a793ddadd73adbea665b1edc77a70a3d23",
+      "bytes": 1551
+    },
+    {
+      "original_repository_path": "artwork/067/processing.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/processing.json",
+      "sha256": "397c66cdc852081dc2bacf05011c0358507429d4e19b3ce3d0030194cbd80f93",
+      "bytes": 8220
+    },
+    {
+      "original_repository_path": "artwork/067/review.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/review.json",
+      "sha256": "9875250a8589b61014cd8dfb80af4ff3339d2e3874e6b7443df630f41deba0c5",
+      "bytes": 4331
+    },
+    {
+      "original_repository_path": "artwork/067/creation.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/creation.json",
+      "sha256": "4b9457af75c1b0978ce731397e34bf673b96eae37b92afca7191f53e9ffce71a",
+      "bytes": 978
+    },
+    {
+      "original_repository_path": "artwork/067/history/index.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/index-before-encoding-decision.json",
+      "sha256": "8791ac0efae2d5688d146e54c02efe73842c0b5ce050143d7f1bcbedfbc0d99d",
+      "bytes": 10340
+    },
+    {
+      "original_repository_path": "artwork/067/history/processed-crop-evidence.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/processed-crop-evidence.json",
+      "sha256": "6d51aecc2ef2184c9a426c8e642283ed005df8f76066505cd2a5a400f1b01145",
+      "bytes": 6194
+    },
+    {
+      "original_research_path": "research/reviews/067-processed-independent-review.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/067-processed-independent-review.json",
+      "sha256": "fb44f4d4cec5288bb5c11781dd971bda4dc6e1e44d22753bd3707ac63590e0e1",
+      "bytes": 9778
+    },
+    {
+      "original_research_path": "research/reviews/067-processed-independent-technical.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/067-processed-independent-technical.json",
+      "sha256": "c3fd31c4665cc2a8b8e0401fee2e914ad6d7357bce4744d0d15238e8af797c8d",
+      "bytes": 3147
+    },
+    {
+      "original_research_path": "research/reviews/067-processed-technical-initial-encoding-check.json",
+      "archived_repository_path": "artwork/067/history/encoding-q94/067-processed-technical-initial-encoding-check.json",
+      "sha256": "df70aeafa3fbf364219cd05e29fcded3c72665ae10b345a43b2bc8934f78f65c",
+      "bytes": 1902
+    }
+  ],
+  "old_wallpaper_research_copy": {
+    "path": "research/067-encoding-study/wallpaper-q94-reviewed.webp",
+    "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+    "bytes": 94722
+  },
+  "original_creator_record_retained": "history/067-processed-creator-review.json",
+  "original_validation_retained": "evidence/production-validation-preapproval.json",
+  "no_records_rewritten": true,
+  "historical_path_note": "Original record contents preserve their then-current paths/hashes. The archive mappings identify where unchanged copies now live."
+}

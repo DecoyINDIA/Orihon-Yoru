@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "reviewer": "catalogue_art",
+  "independent_of_generation": false,
+  "authorship": "Authored all four generation prompts and prepared derivatives. This creator-side check cannot replace independent approval.",
+  "reviewed_utc": "2026-12-03T17:11:56.209955+00:00",
+  "verdict": "no_additional_creator_processing_objection_pending_independent_gate",
+  "approved_for_collection_integration": false,
+  "assets_inspected": [
+    {
+      "path": "orihon-yoru/artwork/067/master.png",
+      "bytes": 1634261,
+      "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    {
+      "path": "orihon-yoru/artwork/067/wallpaper.webp",
+      "bytes": 94722,
+      "sha256": "3200159c826fe5d5376153785896e1e577b5c87b1740b92f1501e8b20f81335f",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    },
+    {
+      "path": "orihon-yoru/artwork/067/thumbnail.webp",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x16.png",
+      "bytes": 847940,
+      "sha256": "6b4d59d62c8a142e9da6c1e8feace785f67159491137df95359942a9e4c94845",
+      "width": 1140,
+      "height": 1144,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x20.png",
+      "bytes": 990817,
+      "sha256": "b787192f4a09cbd2657ca4aaea74b42ad1836d61fc4941b3cc526b7f1da98a48",
+      "width": 1140,
+      "height": 1384,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-processed/comparison-9x22.png",
+      "bytes": 587136,
+      "sha256": "74008ceaa1bd023aea2bac5d81f8d0651c7e44a654c00322328c8ecc4e7a4c01",
+      "width": 1140,
+      "height": 1504,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-processed/near-pavilion.png",
+      "bytes": 95432,
+      "sha256": "5bb65e3770c92f47e777005f85be314a6633fe6c60690426b344c243a724534b",
+      "width": 560,
+      "height": 355,
+      "mode": "RGB"
+    },
+    {
+      "path": "research/reviews/067-processed/tank.png",
+      "bytes": 29081,
+      "sha256": "2a33aac970dcb3e9f9fff2580a71d4e98aa96c1cd99f2a5984749f47effe2770",
+      "width": 220,
+      "height": 185,
+      "mode": "RGB"
+    }
+  ],
+  "processing_record": {
+    "repository_path": "artwork/067/processing.json",
+    "sha256": "397c66cdc852081dc2bacf05011c0358507429d4e19b3ce3d0030194cbd80f93"
+  },
+  "observations": [
+    "Actual WebP retains the thin lip of the open box-beam, pleated bracket, selected shaft return and stairs; the important dark interior separations remain.",
+    "Exact360×800 WebP thumbnail still shows those construction cues and the recessed rectangular tank.",
+    "The tank rim and returning edge remain distinct from its darker water plane; compression has not restored the rejected white floor-like patch.",
+    "No conspicuous new ringing, broad colour banding or focal-edge loss was observed in these actual displayed files. This is not proof of imperceptibility on every display.",
+    "All three exact-processed-source crop panels preserve the main spans and tank at(.5,.47). The9:16 panel trims the low stair continuation, retaining the nearest feet and new joint."
+  ],
+  "remaining_cautions": [
+    "Native841×1870 is below full-HD portrait width; no upscale detail is claimed.",
+    "Technical crops do not simulate additional OEM launcher zoom/crop, clocks/icons or OLED black crush.",
+    "Native output is approximately9:20 within one source pixel; exact360×800 thumbnail uses uniform cover geometry.",
+    "Fine surface creases and the single exposed shaft corner remain explicit artistic cautions pending final exact-asset review.",
+    "The water/completed seven-level paper interpretation is not a claim about the monument’s present physical condition.",
+    "The exposed shaft corner is an unconventional but deliberate open paper return; no literal engineering or archaeological reconstruction is claimed.",
+    "Fine surface creases remain. They are not represented as removed, and their acceptability remains an independent artistic decision."
+  ],
+  "pending": "Independent exact processed master/WebP/thumbnail/crop review and root final approval. No next scene or publication is authorized by this creator record."
+}

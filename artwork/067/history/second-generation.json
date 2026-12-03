@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "attempt": 2,
+  "created_utc": "2026-12-03T16:56:41.527375+00:00",
+  "author": "catalogue_art",
+  "independent_review": false,
+  "status": "rejected_before_processing",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "mode": "edit_with_portrait_recomposition",
+    "reference": {
+      "path": "generated_images/exec-c1e2f635-d37e-4351-9af4-4b9e878d150b.png",
+      "bytes": 2379755,
+      "sha256": "d45d0581b10bc255ffc4ee4ca2c6dc7c2edb47dee41cef314a4950b2dc21ea60",
+      "width": 1062,
+      "height": 1482,
+      "mode": "RGB"
+    },
+    "prompt": {
+      "path": "research/reviews/067-portrait-recomposition-prompt.txt",
+      "bytes": 3974,
+      "sha256": "b6fa0a4634b32c9394c9687f60f7c9189a59f3f1fc642c49f61120bc284eda54"
+    },
+    "exact_tool_prompt_sha256": "4c55a9764080a9f0746891bd74032e274abf4ecd7692b709a648e32a75c6b187",
+    "image": {
+      "path": "generated_images/exec-40c83ddc-354b-4d47-b68a-673e6ca57857.png",
+      "bytes": 2176718,
+      "sha256": "6ef765426ab4f6837f22da82fda4aabeedbb4bbda0c7ad89db59034e903a44d8",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB"
+    }
+  },
+  "actual_inspection": [
+    "Native complete image from generator output",
+    "Actual proportional360×800 preview",
+    "Native near-pavilion detail crop"
+  ],
+  "resolved": [
+    "Native841×1870 is the expected near9:20 output without stretching.",
+    "Four transverse structures now occupy successively different depths; the distant structure has multiple storeys. This resolves the earlier ambiguous far grouping enough for independent review, not an archaeological precision certificate.",
+    "Water is more diffuse and has fewer photographic sparkles."
+  ],
+  "remaining_rejection_reasons": [
+    "Broad warm exposure still displays both niche walls and most foreground stairs evenly. The image has spatial depth but insufficient nocturnal hierarchy; the water endpoint remains incidental.",
+    "Marbled surface texture is conspicuous on landings and columns, conflicting with the desired plain folded-sheet construction. Several nearest beams still read as substantial carved mass at small scale even though specific sheet returns and figure folds are credible."
+  ],
+  "next_action": "Substantive same-scene light and material revision; preserve longitudinal cultural identity and correct tall format. No production assets and no final approval."
+}

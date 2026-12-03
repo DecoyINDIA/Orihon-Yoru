@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scene_id": "067",
+  "checked_on": "2026-12-03",
+  "purpose": "Cultural and architectural research only; external photograph was not a generation input or product image.",
+  "primary_text_sources": [
+    {
+      "url": "https://whc.unesco.org/en/list/922/",
+      "scope": "Longitudinal east–west corridor, four pavilions, seven levels, sculptural registers, tank/well; no longer functioning as a water well."
+    },
+    {
+      "url": "https://whc.unesco.org/document/154599",
+      "scope": "ICOMOS evaluationPDF pages1–2; architectural sequence, pillar geometry and sculpture. Text read; no additional PDF photograph is claimed as visually inspected."
+    }
+  ],
+  "actual_photo_inspected": {
+    "research_path": "research/067-references/gujarat-tourism.jpg",
+    "sha256": "8b457e28d3bbfa5921d67c38ddbd2ce4cb5991a3650ebe52311cf46ed37fafe3",
+    "bytes": 493828,
+    "dimensions": [
+      2000,
+      729
+    ],
+    "source_image_url": "https://gujarattourism.com/content/dam/gujrattourism/images/heritage-sites/rani-ki-vav/Rani-Ki-Vav-Banner.jpg",
+    "credit_page": "https://gujarattourism.com/north-zone/patan/rani-ki-vav.html",
+    "credit": "Gujarat Tourism",
+    "copyright_or_license": "Copyright Gujarat Tourism; research inspection only. No reuse license claimed.",
+    "actual_pixels_inspected": true,
+    "passed_to_imagegen": false,
+    "included_in_product": false
+  },
+  "unavailable_reference": "The Commons download recorded in original-photo-retrieval.json returnedHTTP403 and was not inspected. No unavailable UNESCO/Commons photograph is claimed as seen.",
+  "interpretation_limit": "Water and completed seven-level sequence follow the creative catalogue. This is not a measured reconstruction or a claim about current conditions; no deity-specific identity is asserted.",
+  "original_retrieval_sha256": "df52252919472093dbb8880a715ea0e69a6735ae7ed7e1aaa8fbb88fc6529564"
+}
