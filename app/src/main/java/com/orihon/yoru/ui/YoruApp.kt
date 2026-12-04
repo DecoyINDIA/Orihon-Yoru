@@ -83,6 +83,7 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
     val state by repository.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val resources = LocalResources.current
+    val supportsLiveRotation = WallpaperActions.supportsLiveRotation
     val focusManager = LocalFocusManager.current
     val destinationState = rememberSaveableStateHolder()
     val scope = rememberCoroutineScope()
@@ -96,14 +97,16 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
     var overlayError by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
     var wallpaperFeedback by rememberSaveable { mutableStateOf<WallpaperTarget?>(null) }
+    var wallpaperFeedbackPending by rememberSaveable { mutableStateOf(false) }
     var wallpaperFeedbackSequence by rememberSaveable { mutableLongStateOf(0L) }
     val feedbackTarget = wallpaperFeedback
+    val feedbackPending = wallpaperFeedbackPending
     val feedbackSequence = wallpaperFeedbackSequence
-    LaunchedEffect(feedbackSequence, feedbackTarget) {
+    LaunchedEffect(feedbackSequence, feedbackTarget, feedbackPending) {
         if (feedbackTarget != null) {
             // A newer event cancels the older displayed/queued wallpaper status.
             // Only normal completion of this same event clears its saved feedback.
-            val message = when (feedbackTarget) {
+            val message = if (feedbackPending) R.string.wallpaper_live_queued else when (feedbackTarget) {
                 WallpaperTarget.HOME -> R.string.wallpaper_set_home
                 WallpaperTarget.LOCK -> R.string.wallpaper_set_lock
                 WallpaperTarget.BOTH -> R.string.wallpaper_set_both
@@ -160,7 +163,7 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
             }
         } else if (!state.welcomed && !state.stateCorrupt) {
             Box(Modifier.fillMaxSize()) {
-                Welcome(current, busy) { rotate ->
+                Welcome(current, busy, canEnableRotation = supportsLiveRotation) { rotate ->
                     operation(action = {
                         val welcomed = repository.markWelcomed()
                         if (welcomed.isSuccess && rotate) repository.setRotationEnabled(true) else welcomed
@@ -200,6 +203,15 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                             Modifier.fillMaxWidth().background(PaperShadow).padding(horizontal = 24.dp, vertical = 12.dp),
                             color = Lamplight, style = MaterialTheme.typography.bodySmall)
                     }
+                    if (state.liveApplyPending && !state.stateCorrupt) {
+                        Text(stringResource(if (state.lastError == null) R.string.live_apply_pending
+                            else R.string.live_apply_pending_waiting),
+                            Modifier.fillMaxWidth().background(PaperShadow)
+                                .padding(horizontal = 24.dp, vertical = 12.dp)
+                                .testTag("live_apply_pending")
+                                .semantics { liveRegion = LiveRegionMode.Polite },
+                            color = PaperEdge, style = MaterialTheme.typography.bodySmall)
+                    }
                     Crossfade(
                         targetState = destination,
                         animationSpec = tween(if (motionEnabled) 150 else 0),
@@ -228,12 +240,16 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                                     canFavorite = !busy && !state.stateCorrupt,
                                 )
                                 Destination.Settings -> Settings(
-                                    state = state, busy = busy,
+                                    state = state, busy = busy, supportsLiveRotation = supportsLiveRotation,
                                     onRotation = { operation({ repository.setRotationEnabled(it) }) },
                                     onTarget = { operation({ repository.setTarget(it) }) },
+                                    onBrowseCollection = { destination = Destination.Collection },
                                     onLivePicker = {
-                                        val opened = runCatching { context.startActivity(WallpaperActions.livePickerIntent(context)) }.isSuccess
-                                        if (!opened) showFailure(R.string.picker_unavailable)
+                                        if (!supportsLiveRotation) showFailure(R.string.live_requires_android14)
+                                        else {
+                                            val opened = runCatching { context.startActivity(WallpaperActions.livePickerIntent(context)) }.isSuccess
+                                            if (!opened) showFailure(R.string.picker_unavailable)
+                                        }
                                     },
                                     onInformation = { information = it },
                                     onPublisher = { openLink(R.string.publisher_url) },
@@ -261,6 +277,7 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
     if (toApply != null) {
         ApplyDialog(
             daily = applyDaily, initialTarget = state.target, busy = busy, failed = applyError,
+            failureMessage = state.lastError,
             onDismiss = { if (!busy) applyId = null },
             onApply = { target ->
                 applyError = false
@@ -272,6 +289,9 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                 }, success = {
                     applyId = null
                     detailId = null
+                    // Queue acceptance precedes a real live-surface post. Read the
+                    // completed operation's state, not the prior composed snapshot.
+                    wallpaperFeedbackPending = applyDaily && repository.state.value.liveApplyPending
                     wallpaperFeedback = target
                     // Repeated applies to the same destination are distinct events.
                     wallpaperFeedbackSequence++
@@ -298,7 +318,7 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
 }
 
 @Composable
-private fun Welcome(scene: YoruScene?, busy: Boolean, onEnter: (Boolean) -> Unit) {
+private fun Welcome(scene: YoruScene?, busy: Boolean, canEnableRotation: Boolean, onEnter: (Boolean) -> Unit) {
     var rotate by rememberSaveable { mutableStateOf(false) }
     ResponsiveArtworkColumn(
         modifier = Modifier.fillMaxSize().safeDrawingPadding(),
@@ -323,12 +343,14 @@ private fun Welcome(scene: YoruScene?, busy: Boolean, onEnter: (Boolean) -> Unit
             Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text(stringResource(R.string.welcome_rotation), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
                 val rotationLabel = stringResource(R.string.welcome_rotation)
-                Switch(checked = rotate, onCheckedChange = { rotate = it }, enabled = !busy && scene != null,
+                Switch(checked = rotate && canEnableRotation, onCheckedChange = { rotate = it },
+                    enabled = !busy && scene != null && canEnableRotation,
                     modifier = Modifier.semantics { contentDescription = rotationLabel })
             }
-            Text(stringResource(R.string.welcome_later), style = MaterialTheme.typography.bodySmall, color = QuietText)
+            Text(stringResource(if (canEnableRotation) R.string.welcome_later else R.string.welcome_static_setup),
+                style = MaterialTheme.typography.bodySmall, color = QuietText)
             Spacer(Modifier.height(20.dp))
-            Button(onClick = { onEnter(rotate) }, enabled = !busy,
+            Button(onClick = { onEnter(rotate && canEnableRotation) }, enabled = !busy,
                 modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter"), shape = RoundedCornerShape(6.dp)) {
                 Text(stringResource(R.string.welcome_enter))
             }
@@ -519,7 +541,8 @@ private fun Collection(
 
 @Composable
 private fun Settings(
-    state: AppState, busy: Boolean, onRotation: (Boolean) -> Unit, onTarget: (WallpaperTarget) -> Unit,
+    state: AppState, busy: Boolean, supportsLiveRotation: Boolean,
+    onRotation: (Boolean) -> Unit, onTarget: (WallpaperTarget) -> Unit, onBrowseCollection: () -> Unit,
     onLivePicker: () -> Unit, onInformation: (Information) -> Unit, onPublisher: () -> Unit,
 ) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp)) {
@@ -535,6 +558,15 @@ private fun Settings(
                 modifier = Modifier.testTag("rotation_switch").semantics { contentDescription = rotationLabel })
         }
         Text(stringResource(R.string.daily_rotation_body), color = QuietText, style = MaterialTheme.typography.bodyMedium)
+        if (!supportsLiveRotation && !state.stateCorrupt) {
+            Spacer(Modifier.height(12.dp))
+            Text(stringResource(R.string.legacy_rotation_setup), color = QuietText,
+                style = MaterialTheme.typography.bodySmall, modifier = Modifier.testTag("legacy_rotation_guidance"))
+            Spacer(Modifier.height(10.dp))
+            OutlinedButton(onClick = onBrowseCollection, enabled = !busy,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("legacy_static_setup"),
+                shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.choose_static_wallpaper)) }
+        }
         Spacer(Modifier.height(16.dp))
         Text(stringResource(R.string.daily_target), style = MaterialTheme.typography.labelLarge)
         Spacer(Modifier.height(10.dp))
@@ -546,12 +578,20 @@ private fun Settings(
         Spacer(Modifier.height(24.dp))
         Text(stringResource(R.string.live_wallpaper), style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.height(7.dp))
-        Text(stringResource(R.string.live_wallpaper_body), style = MaterialTheme.typography.bodyMedium, color = QuietText)
-        Spacer(Modifier.height(14.dp))
-        OutlinedButton(onClick = onLivePicker, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp),
-            shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.open_wallpaper_picker)) }
-        Spacer(Modifier.height(8.dp))
-        Text(stringResource(R.string.system_picker_note), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        if (supportsLiveRotation) {
+            Text(stringResource(R.string.live_wallpaper_body), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+            Spacer(Modifier.height(14.dp))
+            OutlinedButton(onClick = onLivePicker, enabled = !busy,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp),
+                shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.open_wallpaper_picker)) }
+            Spacer(Modifier.height(8.dp))
+            Text(stringResource(R.string.system_picker_note), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        } else {
+            Text(stringResource(R.string.live_requires_android14), style = MaterialTheme.typography.bodyMedium,
+                color = QuietText, modifier = Modifier.testTag("live_requires_android14"))
+            Spacer(Modifier.height(8.dp))
+            Text(stringResource(R.string.live_legacy_hold), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        }
         Spacer(Modifier.height(30.dp))
         SectionLabel(R.string.about_section)
         Spacer(Modifier.height(10.dp))
@@ -637,6 +677,7 @@ private fun SceneDetail(
 @Composable
 private fun ApplyDialog(
     daily: Boolean, initialTarget: WallpaperTarget, busy: Boolean, failed: Boolean,
+    failureMessage: String?,
     onDismiss: () -> Unit, onApply: (WallpaperTarget) -> Unit,
 ) {
     var target by rememberSaveable { mutableStateOf(initialTarget) }
@@ -651,7 +692,7 @@ private fun ApplyDialog(
                 TargetChoices(target, !busy) { target = it }
                 if (failed) {
                     Spacer(Modifier.height(16.dp))
-                    Text(stringResource(R.string.apply_failed), color = MaterialTheme.colorScheme.error,
+                    Text(failureMessage ?: stringResource(R.string.apply_failed), color = MaterialTheme.colorScheme.error,
                         style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
                 }

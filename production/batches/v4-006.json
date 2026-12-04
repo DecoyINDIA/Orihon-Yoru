@@ -3,19 +3,19 @@
   "batch_id": "v4-006",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
-  "status": "provisional_pending_root_visual_review",
-  "accepted_scene_ids": [],
-  "accepted_count": 0,
-  "generated_attempt_count": 8,
-  "rejected_attempt_count": 3,
-  "provisional_scene_ids": [
+  "status": "accepted_integrated_locally_pending_publication",
+  "accepted_scene_ids": [
     "396",
     "397",
     "398",
     "399",
     "400"
   ],
-  "awaiting_review_count": 5,
+  "accepted_count": 5,
+  "generated_attempt_count": 8,
+  "rejected_attempt_count": 3,
+  "provisional_scene_ids": [],
+  "awaiting_review_count": 0,
   "attempts": [
     {
       "scene_id": "396",
@@ -39,8 +39,8 @@
         841,
         1870
       ],
-      "status": "provisional_pending_root_visual_review",
-      "accepted_count_contribution": 0,
+      "status": "accepted_integrated_locally_pending_publication",
+      "accepted_count_contribution": 1,
       "record": "production/attempts/v4-006/396-attempt002.json"
     },
     {
@@ -52,8 +52,8 @@
         841,
         1870
       ],
-      "status": "provisional_pending_root_visual_review",
-      "accepted_count_contribution": 0,
+      "status": "accepted_integrated_locally_pending_publication",
+      "accepted_count_contribution": 1,
       "record": "production/attempts/v4-006/397-attempt001.json"
     },
     {
@@ -78,8 +78,8 @@
         841,
         1870
       ],
-      "status": "provisional_pending_root_visual_review",
-      "accepted_count_contribution": 0,
+      "status": "accepted_integrated_locally_pending_publication",
+      "accepted_count_contribution": 1,
       "record": "production/attempts/v4-006/398-attempt002.json"
     },
     {
@@ -91,8 +91,8 @@
         841,
         1870
       ],
-      "status": "provisional_pending_root_visual_review",
-      "accepted_count_contribution": 0,
+      "status": "accepted_integrated_locally_pending_publication",
+      "accepted_count_contribution": 1,
       "record": "production/attempts/v4-006/399-attempt001.json"
     },
     {
@@ -117,12 +117,35 @@
         841,
         1870
       ],
-      "status": "provisional_pending_root_visual_review",
-      "accepted_count_contribution": 0,
+      "status": "accepted_integrated_locally_pending_publication",
+      "accepted_count_contribution": 1,
       "record": "production/attempts/v4-006/400-attempt002.json"
     }
   ],
   "remote_commit": null,
-  "scope": "Local next-batch state only. Creator and platform reviews exist; root final actual-pixel review is pending. No next-batch image is included in the Batch005 publication.",
-  "next_action": "Inspect each native, actual thumbnail and 9:16/20/22 crop, retain rejection authority, then perform the collection/integrity gates."
+  "scope": "Five artworks have passed individual and collection review and are accepted and integrated in the producing workspace. They await separate artwork publication after this engineering checkpoint. Their pixels and catalogue additions are excluded from this engineering tree; remote_commit remains null.",
+  "next_action": "Publish and fetch-verify the exact accepted five-artwork Batch006 package after the Android checkpoint.",
+  "awaiting_collection_review_count": 0,
+  "reviewed_pending_integration_count": 0,
+  "local_individual_review_checkpoint": {
+    "status": "local_not_in_this_engineering_publication",
+    "root_summary": "build/reports/v4-crops/batch006/root-review-summary.json",
+    "root_summary_sha256": "a3206eada8e84d5bb00c6d0a0df9abc5e8bbaead91592c9ec008d38922c1fb4b",
+    "root_reviews": {
+      "396": "1ca85824a35e8209e53861bd61dce061165aa2ccc95d535619e0f24674661a9f",
+      "397": "36b6ce64a7301d04213245a8eabda9664747298055a5970f2f9e0b217dbd8021",
+      "398": "7e35d188f7b0f0034c4277b300f86b18f1b30d26a1d466a121adcab499be46bf",
+      "399": "03276cf61acf3c66eb7b5739cfac5c221a76c5ad698035ff2f3328d62dfc5f76",
+      "400": "2d1581271b46f21643a56ab43cefcef62ff764304a2121cf377be5934374ba7d"
+    },
+    "scope": "Five actual native displays, five actual thumbnail displays and15 actual crop-sheet displays; decoded wallpaper equality verified. Root did not create these images, but the review was not blind to prior summaries."
+  },
+  "local_completion": {
+    "accepted_collection_count": 39,
+    "remaining": 691,
+    "asset_validation_sha256": "8877bb516262948d80431fb03bc5611c860dde8ea3e11c32fdf1508d160c031a",
+    "collection_review_sha256": "45dc2e41097e629b76f0dc9f855794826a4729320c956598261ebbfd1c64b1d3",
+    "publication_inventory_sha256": "ef87748e7d68058c80585b9040c3cd772e787d8e092317e5ac52384be066bbed",
+    "publication_claimed": false
+  }
 }

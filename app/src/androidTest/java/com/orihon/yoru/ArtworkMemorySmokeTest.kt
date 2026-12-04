@@ -7,12 +7,16 @@ import android.os.Build
 import android.os.Debug
 import android.os.SystemClock
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.lifecycle.Lifecycle
@@ -54,6 +58,12 @@ class ArtworkMemorySmokeTest {
         assertFalse("Keep automatic changes disabled during this isolated measurement", repository.state.value.autoRotation)
         compose.waitUntil(TIMEOUT) { hasTag("welcome_enter") || hasTag("nav_tonight") }
         if (hasTag("welcome_enter")) {
+            // Whichever class consumes Welcome must verify first-launch consent.
+            compose.onNodeWithContentDescription(context.getString(R.string.welcome_rotation)).assertIsOff()
+            if (Build.VERSION.SDK_INT < 34) {
+                compose.onNodeWithContentDescription(context.getString(R.string.welcome_rotation)).assertIsNotEnabled()
+                compose.onNodeWithText(context.getString(R.string.welcome_static_setup)).assertIsDisplayed()
+            }
             captureWelcome()
             compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
         }

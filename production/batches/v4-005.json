@@ -3,7 +3,7 @@
   "batch_id": "v4-005",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
-  "status": "accepted_integrated_pending_publication",
+  "status": "published_verified",
   "accepted_scene_ids": [
     "391",
     "392",
@@ -27,9 +27,10 @@
         841,
         1870
       ],
-      "status": "accepted_integrated_pending_publication",
+      "status": "published_verified",
       "accepted_count_contribution": 1,
-      "record": "production/attempts/v4-005/391-attempt001.json"
+      "record": "production/attempts/v4-005/391-attempt001.json",
+      "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2"
     },
     {
       "scene_id": "392",
@@ -53,9 +54,10 @@
         841,
         1870
       ],
-      "status": "accepted_integrated_pending_publication",
+      "status": "published_verified",
       "accepted_count_contribution": 1,
-      "record": "production/attempts/v4-005/392-attempt002.json"
+      "record": "production/attempts/v4-005/392-attempt002.json",
+      "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2"
     },
     {
       "scene_id": "393",
@@ -79,9 +81,10 @@
         841,
         1870
       ],
-      "status": "accepted_integrated_pending_publication",
+      "status": "published_verified",
       "accepted_count_contribution": 1,
-      "record": "production/attempts/v4-005/393-attempt002.json"
+      "record": "production/attempts/v4-005/393-attempt002.json",
+      "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2"
     },
     {
       "scene_id": "394",
@@ -105,9 +108,10 @@
         841,
         1870
       ],
-      "status": "accepted_integrated_pending_publication",
+      "status": "published_verified",
       "accepted_count_contribution": 1,
-      "record": "production/attempts/v4-005/394-attempt002.json"
+      "record": "production/attempts/v4-005/394-attempt002.json",
+      "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2"
     },
     {
       "scene_id": "395",
@@ -131,15 +135,18 @@
         841,
         1870
       ],
-      "status": "accepted_integrated_pending_publication",
+      "status": "published_verified",
       "accepted_count_contribution": 1,
-      "record": "production/attempts/v4-005/395-attempt002.json"
+      "record": "production/attempts/v4-005/395-attempt002.json",
+      "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2"
     }
   ],
   "asset_validation": "production/evidence/v4-005-asset-validation.json",
   "release_gate": "production/evidence/v4-005-release-gate.json",
   "collection_review": "catalogue/v4-batch005-similarity-review.json",
-  "remote_commit": null,
+  "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
   "scope": "Five distinct originals accepted after actual native, thumbnail and crop reviews; 34 accepted originals in the publication snapshot. No production-release or device-verification implication.",
-  "next_action": "Publish this verified five-artwork batch, fetch it and verify every changed byte."
+  "next_action": "Publish the reviewed Android milestone and inspect exact hosted results; finish the next five candidates' collection review before acceptance.",
+  "verification_receipt": "production/receipts/v4-005.json",
+  "verified_at_utc": "2026-12-04T09:40:52.932958+00:00"
 }

@@ -95,19 +95,43 @@ development artifacts, not publisher-signed releases.
 Use a disposable emulator: the opt-in smoke suite can change its wallpaper.
 Wallpaper mutation is restricted to emulators in the test itself. A physical
 device run skips that mutation test and must not be counted as wallpaper-apply
-verification. An API 36 emulator is the configured CI baseline. Connect only
-that test device with ADB. The dark-theme smoke test requires the system to be in
-light mode before launch:
+verification. The ordinary smoke suite runs separately on API 26 and API 36.
+Connect only the disposable test device with ADB. The dark-theme smoke test
+requires the system to be in light mode before launch. Select only the three
+smoke classes named in the [device test plan](../tools/ci/device-test-plan.json):
 
 ```sh
 adb devices
 adb shell cmd uimode night no
 ./gradlew :app:connectedDebugAndroidTest \
+  -Pandroid.testInstrumentationRunnerArguments.class=com.orihon.yoru.ArtworkMemorySmokeTest,com.orihon.yoru.YoruDeviceSmokeTest,com.orihon.yoru.YoruGalleryNavigationTest \
   -Pandroid.testInstrumentationRunnerArguments.yoruIsolatedDevice=true \
   -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true
 mkdir -p build/device-evidence
 adb pull /sdcard/Android/data/com.orihon.yoru.debug/files/screenshots build/device-evidence/
 ```
+
+This selects the ten ordinary smoke tests. An unfiltered instrumentation run
+also discovers the recovery and live probes, whose phases require separate
+host orchestration and fresh saved state; do not combine them with smoke tests.
+For the CI artifact-bound smoke path, use
+[`run_device_tests.sh`](../tools/ci/run_device_tests.sh).
+
+Each additional probe requires its own fresh disposable API 36 emulator and the
+same build's verified APK pair, test plan and `device-artifacts.json` staged in
+`build/device-inputs`, as prepared by the Android workflow:
+
+- [`run_recovery_probe.py`](../tools/ci/run_recovery_probe.py) performs the real
+  timezone changes, reboot and prelaunch state capture. Follow
+  [recovery verification](RECOVERY_DEVICE_VERIFICATION.md), including the
+  emulator startup option `-timezone Pacific/Kiritimati`.
+- [`run_live_probe.sh`](../tools/ci/run_live_probe.sh) owns the actual picker,
+  preview/frame observations and outside-replacement scenario. Follow
+  [live verification](LIVE_DEVICE_VERIFICATION.md).
+
+Use the host runners to supply their phase arguments and retain their evidence.
+Do not run either probe on the emulator used for the ordinary smoke suite.
+These commands describe verification procedures, not successful execution.
 
 Actual device results appear in `app/build/outputs/androidTest-results/` and
 `app/build/reports/androidTests/`. The smoke suite writes screenshots and device

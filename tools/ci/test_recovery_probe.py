@@ -23,6 +23,7 @@ BOOT_B = '22222222-2222-2222-2222-222222222222'
 def history(day='2026-12-03', ids=(101,), wallpaper=7):
     return {'seed': 'fixture-seed', 'auto': True, 'target': 'HOME', 'last_target': 'HOME',
             'manual_date': None, 'manual_scene': None, 'manual_target': None,
+            'live_owned': [], 'live_scenes': {}, 'live_request': None, 'pause_reason': None,
             'last_applied': ids[-1], 'wallpaper_ids': {'home': wallpaper},
             'transaction_id': f'{wallpaper:08x}-1111-4111-8111-111111111111',
             'years': {day[:4]: {'used': list(ids), 'date': day, 'scene': ids[-1]}},
@@ -31,7 +32,7 @@ def history(day='2026-12-03', ids=(101,), wallpaper=7):
 
 def encoded(value):
     text = json.dumps(value, separators=(',', ':'))
-    return json.dumps({'schema_version': 2, 'payload': text, 'sha256': sha(text.encode())}).encode()
+    return json.dumps({'schema_version': 3, 'payload': text, 'sha256': sha(text.encode())}).encode()
 
 
 def job_record(job):
@@ -87,6 +88,25 @@ class RecoveryShellHelpTest(unittest.TestCase):
 
 
 class RecoveryHistoryGuardTest(unittest.TestCase):
+    def test_static_probe_requires_explicit_empty_schema3_live_state(self):
+        value = history()
+        self.assertEqual(decode_history(encoded(value)), value)
+        for field in ('live_owned', 'live_scenes', 'live_request', 'pause_reason'):
+            missing = copy.deepcopy(value)
+            missing.pop(field)
+            with self.subTest(missing=field), self.assertRaises(ValueError):
+                decode_history(encoded(missing))
+        cases = [('live_owned', ['home']), ('live_owned', None),
+                 ('live_scenes', {'home': 101}), ('live_scenes', []),
+                 ('live_request', {'id': '00000000-0000-0000-0000-000000000001',
+                                   'date': '2026-12-03', 'scene': 101, 'surfaces': ['home']}),
+                 ('pause_reason', 'wallpaper_changed'), ('pause_reason', 'unknown')]
+        for field, invalid in cases:
+            changed = copy.deepcopy(value)
+            changed[field] = invalid
+            with self.subTest(field=field, invalid=invalid), self.assertRaises(ValueError):
+                decode_history(encoded(changed))
+
     def test_unchanged_history_waits_for_actual_background_draw(self):
         before = snapshot()
         waiting = snapshot(day='2026-12-04', value=before['history'])

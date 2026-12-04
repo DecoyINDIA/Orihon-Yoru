@@ -6,10 +6,17 @@ Read-only source: `DecoyINDIA/orihon` at
 - Gradle wrapper, verified distribution checksum and module/dependency pattern.
 - Fraunces and Instrument Sans font files, preserved SIL Open Font License
   notices and source records in `app/src/main/res/raw`.
-- Stable SplitMix64 shuffle and rejection-sampling approach. Yoru changes its
-  catalogue domain to 365 regular scenes plus the February 29 exclusive.
+- Stable SplitMix64 shuffle and rejection-sampling approach. The historical
+  early Yoru adaptation used a 366-scene domain: 365 regular scenes plus a
+  February 29 exclusive.
 - Display typography proportions, restrained UI principles, reduced-motion
   handling, wallpaper capability checks, and visible-only live-render lifecycle.
+
+The current [YORU-MASTER-004 mandate](MASTER_004.md) requires 730 unique original
+After Dark artworks. Every installed artwork is reachable on every calendar
+date, including February 29; no artwork is exclusive to that date. The earlier
+366-scene domain is retained above only as engineering provenance. Current
+selection and history behavior are documented in [SCHEDULING.md](SCHEDULING.md).
 
 Original almanac dates, hemisphere rules, 2027 Prelude, layered clock renderer,
 source wallpaper artwork, purchasing state, signing configuration, release

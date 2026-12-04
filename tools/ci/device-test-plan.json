@@ -52,5 +52,15 @@
       "class": "com.orihon.yoru.YoruRecoveryProbeTest",
       "method": "verifyAutomaticRecovery"
     }
+  ],
+  "live_tests": [
+    {
+      "class": "com.orihon.yoru.LiveSurfaceEvidenceTest",
+      "method": "surfaceIdentityAndCompletedFrameGuardsRejectFalseEvidence"
+    },
+    {
+      "class": "com.orihon.yoru.YoruLiveWallpaperProbeTest",
+      "method": "realPickerFramesHoldExcludedHomeAndOutsideReplacementPausesDailyWork"
+    }
   ]
 }

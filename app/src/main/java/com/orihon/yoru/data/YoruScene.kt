@@ -30,4 +30,6 @@ data class AppState(
     val stateCorrupt: Boolean = false,
     val loading: Boolean = true,
     val currentIsManual: Boolean = false,
+    /** A dated explicit Today request still awaits a confirmed live presentation. */
+    val liveApplyPending: Boolean = false,
 )

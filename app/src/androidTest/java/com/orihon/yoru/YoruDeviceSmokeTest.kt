@@ -22,6 +22,7 @@ import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.assertHasClickAction
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasAnyAncestor
@@ -141,7 +142,18 @@ class YoruDeviceSmokeTest {
         compose.onNodeWithText(text(R.string.settings_heading)).assertIsDisplayed()
         compose.onNodeWithTag("rotation_switch").assertIsDisplayed().assertIsEnabled()
         capture("05-settings-system-light")
-        compose.onNodeWithText(text(R.string.open_wallpaper_picker)).performScrollTo().assertIsEnabled()
+        if (Build.VERSION.SDK_INT >= 34) {
+            compose.onNodeWithText(text(R.string.open_wallpaper_picker)).performScrollTo().assertIsEnabled()
+        } else {
+            compose.onNodeWithTag("legacy_rotation_guidance").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithTag("legacy_static_setup").performScrollTo().assertIsEnabled().performClick()
+            compose.onNodeWithTag("nav_collection").assertIsSelected()
+            compose.onNodeWithText(text(R.string.collection_heading)).assertIsDisplayed()
+            compose.onNodeWithTag("nav_settings").performClick().assertIsSelected()
+            compose.onNodeWithText(text(R.string.live_requires_android14)).performScrollTo().assertIsDisplayed()
+            assertTrue("Legacy live setup must not offer an unsupported picker action",
+                compose.onAllNodesWithText(text(R.string.open_wallpaper_picker)).fetchSemanticsNodes().isEmpty())
+        }
         compose.onNodeWithText(text(R.string.privacy_title)).performScrollTo().performClick()
         compose.onNodeWithText(text(R.string.privacy_body)).assertIsDisplayed()
         capture("06-privacy-system-light")
@@ -284,6 +296,9 @@ class YoruDeviceSmokeTest {
             runBlocking {
                 repository.setRotationEnabled(false).getOrThrow()
                 repository.setTarget(WallpaperTarget.HOME).getOrThrow()
+                // Establish this test's own confirmed static ownership before
+                // the daily baseline; a manual choice consumes neither history.
+                repository.applyScene(firstRegularScene().id, WallpaperTarget.HOME).getOrThrow()
             }
             val date = LocalDate.now()
             val before = payload()
@@ -675,6 +690,10 @@ class YoruDeviceSmokeTest {
         if (hasTag("welcome_enter")) {
             // The onboarding default must not silently enable automatic wallpaper changes.
             compose.onNodeWithContentDescription(text(R.string.welcome_rotation)).assertIsOff()
+            if (Build.VERSION.SDK_INT < 34) {
+                compose.onNodeWithContentDescription(text(R.string.welcome_rotation)).assertIsNotEnabled()
+                compose.onNodeWithText(text(R.string.welcome_static_setup)).assertIsDisplayed()
+            }
             if (captureWelcome) {
                 currentVisibleScene().let(::awaitArtwork)
                 capture("00-welcome-system-light")

@@ -29,9 +29,11 @@ def load_plan(path: Path) -> dict:
             'com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner', 'Unexpected instrumentation component')
     smoke_tests = plan.get('expected_tests', [])
     recovery_tests = plan.get('recovery_tests', [])
+    live_tests = plan.get('live_tests', [])
     require(isinstance(smoke_tests, list) and bool(smoke_tests), 'The test plan must not be empty')
     require(isinstance(recovery_tests, list), 'Invalid recovery-test plan')
-    tests = smoke_tests + recovery_tests
+    require(isinstance(live_tests, list), 'Invalid live-test plan')
+    tests = smoke_tests + recovery_tests + live_tests
     identities = [(test['class'], test['method']) for test in tests]
     require(all(isinstance(c, str) and isinstance(m, str) and
                 re.fullmatch(r'[A-Za-z_$][A-Za-z0-9_$]*(?:\.[A-Za-z_$][A-Za-z0-9_$]*)+', c) and

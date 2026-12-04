@@ -131,10 +131,14 @@ def job_signature(snapshot: dict) -> tuple:
 
 def decode_history(data: bytes) -> dict:
     envelope = json.loads(data)
-    require(envelope.get('schema_version') == 2, 'Expected the real schema-2 history')
+    require(envelope.get('schema_version') == 3, 'Expected the real schema-3 history')
     text = envelope['payload']
     require(isinstance(text, str) and sha(text.encode()) == envelope['sha256'], 'History checksum mismatch')
     value = json.loads(text)
+    require(value.get('live_owned') == [] and value.get('live_scenes') == {} and
+            'live_request' in value and value['live_request'] is None and
+            'pause_reason' in value and value['pause_reason'] is None,
+            'The static recovery probe must have explicit empty live state and no pause reason')
     require(value.get('auto') is True and value.get('target') == 'HOME', 'Automatic HOME rotation is not enabled')
     require(all(value.get(key) is None for key in ('manual_date', 'manual_scene', 'manual_target')),
             'A manual selection must not influence the recovery probe')

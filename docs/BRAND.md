@@ -1,6 +1,8 @@
 # Orihon Yoru brand and interface guidelines
 
-Status: the logo, wordmark and icon family retain their integration review. The feature graphic now uses the approved scene 001 replacement and has passed a separate review of its actual 1024×500 image and 512×250 reduction. It is approved for promotional integration; store publication remains subject to the project release gates and actual store-context verification. Four of the twelve planned calibration scenes are approved. The 366-artwork collection and calibration are not complete.
+Status: the logo, wordmark and icon family retain their integration review. The feature graphic now uses the approved scene 001 replacement and has passed a separate review of its actual 1024×500 image and 512×250 reduction. It is approved for promotional integration; store publication remains subject to the project release gates and actual store-context verification.
+
+Historical collection status at that brand-review checkpoint: four of the twelve planned calibration scenes were approved, and the former 366-artwork collection and calibration were incomplete. The governing [YORU-MASTER-004 mandate](MASTER_004.md) now requires 730 unique original After Dark artworks. Every installed artwork is reachable on every calendar date, including February 29; no artwork is reserved exclusively for that date. The [production ledger](../production/ledger.json) records current progress.
 
 ## Identity
 
@@ -8,7 +10,7 @@ Orihon Yoru is a quiet exhibition of nocturnal origami worlds for Android. Its s
 
 The symbol is a three-panel folded book. Its alternating planes connect the Orihon name to the physical act of folding; the cream, muted lilac and lamplight faces belong to Yoru's dark palette. It deliberately has no lunar disc, stars or ornamental glow. Preserve the Xolver publisher attribution convention in the About/Settings area as `powered by solver`, linked to the verified DecoyINDIA publisher profile. Do not claim an affiliation with OpenAI or any other organization.
 
-The current owners' [origami-first direction](ORIGAMI_FIRST_ART_DIRECTION.md), [catalogue](MASTER_ARTWORK_CATALOGUE.txt) and [directives](OWNER_DIRECTIVES.md) govern artwork interpretation. The subject's folded construction must be immediately apparent at both full size and thumbnail size. Paper texture on a realistic miniature does not satisfy this identity. Darkness supports readable folds, material depth and the scene's atmosphere.
+The [governing mandate](MASTER_004.md), [origami-first direction](ORIGAMI_FIRST_ART_DIRECTION.md) and [owner directives](OWNER_DIRECTIVES.md) govern artwork interpretation. The [earlier catalogue](MASTER_ARTWORK_CATALOGUE.txt) is optional historical reference. The subject's folded construction must be immediately apparent at both full size and thumbnail size. Paper texture on a realistic miniature does not satisfy this identity. Darkness supports readable folds, material depth and the scene's atmosphere.
 
 ## Symbol and wordmark
 
@@ -69,9 +71,9 @@ Navigation currently uses a 150ms crossfade. The implementation sets it to zero 
 
 Use calm, direct language that tells the user what happens. `Tonight`, `The collection`, `Set wallpaper`, `Home`, `Lock`, and `Both` are the principal interface terms. The promotional line is **Night worlds, folded in paper.** It describes the work without promising an unverified collection size or resolution.
 
-Explain daily rotation as randomized annual discovery without repetition for successful automatic daily selections. Explain manual choices separately: they can revisit a scene and pause automatic changes for the current day. Android background execution can delay a scheduled change. Do not claim exact midnight delivery, unrestricted lock-screen support on every manufacturer, device-tested behavior before evidence exists, or an exclusive leap-day image on ordinary dates.
+Explain daily rotation as randomized annual discovery without repetition for successful automatic daily selections. Explain manual choices separately: they can revisit a scene and pause automatic changes for the current day. Android background execution can delay a scheduled change. Do not claim exact midnight delivery, unrestricted lock-screen support on every manufacturer, device-tested behavior before evidence exists, or date-exclusive artwork.
 
-Do not describe native 841×1870 artwork as Full HD, 1440p or 4K. Do not promote all 366 artworks as available until catalogue, individual reviews, asset integration and remote verification actually establish that count. Avoid awards, rankings, testimonials and product-quality guarantees without evidence.
+Do not describe native 841×1870 artwork as Full HD, 1440p or 4K. Do not promote all 730 artworks as available until catalogue, individual reviews, asset integration and remote verification actually establish that count. Avoid awards, rankings, testimonials and product-quality guarantees without evidence.
 
 ## Android and store assets
 

@@ -1,6 +1,8 @@
 package com.orihon.yoru.platform
 
 import android.app.Application
+import android.app.WallpaperManager
+import android.app.WallpaperInfo
 import android.graphics.Canvas
 import android.graphics.Rect
 import android.os.Handler
@@ -35,6 +37,7 @@ import org.robolectric.annotation.Implements
 import org.robolectric.annotation.LooperMode
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowSurface
+import org.robolectric.shadows.ShadowWallpaperManager
 import org.robolectric.util.ReflectionHelpers
 
 /**
@@ -45,7 +48,7 @@ import org.robolectric.util.ReflectionHelpers
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [36], application = Application::class,
-    shadows = [ControlledSurface::class, AttachedWallpaperEngine::class])
+    shadows = [ControlledSurface::class, AttachedWallpaperEngine::class, UnboundWallpaperManager::class])
 @GraphicsMode(GraphicsMode.Mode.LEGACY)
 @LooperMode(LooperMode.Mode.PAUSED)
 class LiveFrameSchedulingTest {
@@ -176,6 +179,13 @@ class LiveFrameSchedulingTest {
 @Implements(WallpaperService.Engine::class)
 class AttachedWallpaperEngine {
     @Implementation fun isPreview(): Boolean = false
+    @Implementation fun getWallpaperFlags(): Int = WallpaperManager.FLAG_SYSTEM
+}
+
+/** The queue fixture has no installed live component on either destination. */
+@Implements(WallpaperManager::class)
+class UnboundWallpaperManager : ShadowWallpaperManager() {
+    @Implementation(minSdk = 34) fun getWallpaperInfo(which: Int): WallpaperInfo? = null
 }
 
 /** Deterministic Android surface boundary; scheduling/repository code is unmodified. */

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "Source-reviewed engineering changes; exact combined Gradle, lint and hosted device verification remains pending.",
+  "contract": [
+    "Daily live setup is offered on Android 14/API 34 and later. Legacy installed live wallpapers can hold an image without silently consuming daily history; uncertain legacy ownership requires an explicit static selection.",
+    "Per-surface ownership and posted scenes are persisted separately. An outside wallpaper replacement pauses automatic changes. A shared live engine cannot silently override an excluded destination.",
+    "Schema 3 preserves annual and full-collection histories, validates new ownership/request fields and retains crash-journal checks. Explicit live Today requests remain pending until a confirmed non-preview frame.",
+    "The UI distinguishes a queued live request from a successfully set wallpaper and retains an actionable explanation for ownership pauses."
+  ],
+  "relevant_source_sha256": {
+    "app/src/main/java/com/orihon/yoru/data/LiveWallpaperPolicy.kt": "214ce89c4d72453b2c9b2d9e71ba7fb799d7d96c1ff3662ca542ac02e6215439",
+    "app/src/main/java/com/orihon/yoru/data/RotationStore.kt": "135c968afa2da5da334ff8292c78ad772d53182e9be338e81f3b47ddd2315689",
+    "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt": "f0e76c062e560c9ccf572cf139573a74bfd3c35859355a535a0dc53eccf8222b",
+    "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt": "41c1b7ad357f809149f3596dbe55c3442dd67df559e9cfbe7935cd5167cfa1a8",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "bf288ebefa0e35c3db6d4566b56d2ce9062bb97e075c98d339ca56852332f127",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "8c7b5d75626c475370560292c8e591f6c69544d5bda31417060bc9556271d938",
+    "app/src/androidTest/java/com/orihon/yoru/YoruLiveWallpaperProbeTest.kt": "fb992dbb84902e7de8a91dc125099ebbefa9daf41f6ae3157ccd09af6bb5aaef",
+    ".github/workflows/android.yml": "4a42bac0a95e1bdd3bb86e38d9c67be9aeabb2f18683a2dce1ff5d4219558b1f"
+  },
+  "completed_scoped_checks": [
+    {
+      "scope": "Pure production/API policy tests",
+      "passed": 36,
+      "qualification": "Also independently repeated; not device execution."
+    },
+    {
+      "scope": "Persistence, migration and journal tests under Robolectric",
+      "passed": 31,
+      "qualification": "Also independently compiled and repeated by root; not Android instrumentation."
+    },
+    {
+      "scope": "Legacy API 33 metadata-routing fixtures under Robolectric",
+      "passed": 2,
+      "qualification": "Also independently repeated; mocked platform metadata is not a real installed live component."
+    },
+    {
+      "scope": "Host harness fixtures",
+      "passed": 97,
+      "qualification": "Validates evidence and orchestration guards, not app behavior on an emulator."
+    },
+    {
+      "scope": "Pure frame-evidence parser",
+      "passed": 1,
+      "qualification": "Independently compiled and repeated."
+    },
+    {
+      "scope": "Atomic-file observer interference reproduction",
+      "passed": 1,
+      "qualification": "API 36 Robolectric reproduction supporting the read-only observer correction; not a device scenario."
+    }
+  ],
+  "resolved_review_findings": [
+    "Legacy metadata redaction no longer authorizes guessed live ownership or an unproven automatic static overwrite.",
+    "The live probe requires an actual presented preview frame before asserting preview isolation, and tests excluded-Home holding while automatic Lock rotation is enabled.",
+    "The test observer reads committed bytes directly instead of invoking an AtomicFile recovery read that could interfere with a writer.",
+    "All three smoke classes check first-launch rotation consent and legacy guidance before consuming onboarding, independent of class order.",
+    "Recovery evidence binds the scheduled work before verifier startup and rejects stale deadlines, inconsistent copied state and unexpected timezone changes."
+  ],
+  "review_independence": "Production and harness authors supplied separate self-review evidence. Other agents independently reviewed the boundaries, persistence, frame-proof guards, UI and onboarding correction. No author self-review is represented as independent approval.",
+  "full_review_record_sha256": {
+    "production_author": "b127bee0e9daef60494cc671d49003c21f7081fea002dc991deb9ce30bf3b51f",
+    "independent_platform": "aa89d31cba13c3d54313af4a38a0b4c9076b60f1e5fa8c7d2e88ba263b41c156",
+    "independent_persistence": "f842ea0e7f8be6002c72d9fb25972ed9d740b6e79326b48b3d11bb50ccd4146a",
+    "independent_harness": "d3395988f22a1a2625fc393eef564503ce1b6f78392c617cf6b85d31a091251c"
+  },
+  "limits": [
+    "Scoped compilation used disclosed build-only wiring stubs; it is not a full application Gradle build. UI syntax checks do not establish Compose typechecking.",
+    "Historical hosted tests predate this implementation. API 26/API 36 smoke, actual picker/frame/destination behavior and amended timezone/reboot recovery must run against the published combined commit.",
+    "The app retains normal permissions. No production success hook or invented device result is used."
+  ]
+}

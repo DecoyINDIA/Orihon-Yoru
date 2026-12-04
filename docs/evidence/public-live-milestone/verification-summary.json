@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scope": "Historical hosted verification before the new live-ownership implementation and probe. These results do not validate the combined engineering milestone.",
+  "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+  "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651",
+  "overall_result": "failed: recovery timezone expectation after reboot",
+  "build": {
+    "result": "passed",
+    "core_unit_tests_passed": 31,
+    "app_unit_tests_passed": 36,
+    "host_tests_passed": 87,
+    "lint_errors": 0,
+    "lint_warnings": 22,
+    "outputs": "Debug APK, test APK and debug AAB; not publisher-signed release artifacts.",
+    "approved_artworks_in_these_historical_outputs": 29
+  },
+  "smoke": [
+    {
+      "android_api": 26,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "before_and_after_health_checks": "passed"
+    },
+    {
+      "android_api": 36,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "before_and_after_health_checks": "passed"
+    }
+  ],
+  "recovery": {
+    "passed_scope": [
+      "Initial static-wallpaper baseline",
+      "Timezone change preserving the civil date while moving the UTC deadline",
+      "Timezone change advancing the civil date"
+    ],
+    "real_reboot_performed": true,
+    "post_reboot_environment_health": "passed after bounded readiness checks",
+    "failure": "The emulator restarted in its host-provided timezone rather than the required test timezone. The strict zone check rejected that state.",
+    "post_reboot_app_verifier": "not run",
+    "rollback_phase": "not run",
+    "app_recovery_conclusion": "not established by this failed run",
+    "subsequent_source_correction": "Set the recovery emulator startup timezone explicitly. This correction has source review, but no successful amended hosted run is claimed."
+  },
+  "public_artifact_links": {
+    "debug_build": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651/artifacts/15827010642",
+    "build_verification": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651/artifacts/15826446398",
+    "api26_smoke": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651/artifacts/15826267036",
+    "api36_smoke": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651/artifacts/15824789654",
+    "api36_recovery": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651/artifacts/15825354100"
+  },
+  "full_record_sha256": "6215832f8ed5016d16c1870daa9271f1456bc33f5f0f01632b30831199321671",
+  "limits": [
+    "Artifact links identify the original hosted artifacts and remain subject to GitHub access and retention. Their contents are not copied into this public summary.",
+    "No new live-wallpaper, schema-3, revised onboarding or combined-source device pass is inferred.",
+    "No physical-device, OEM battery-policy, exact-midnight or performance benchmark claim."
+  ]
+}

@@ -8,6 +8,7 @@ import android.graphics.Bitmap
 import android.graphics.Color
 import android.os.Handler
 import android.os.HandlerThread
+import android.os.Build
 import android.service.wallpaper.WallpaperService
 import android.view.SurfaceHolder
 import androidx.core.content.ContextCompat
@@ -62,6 +63,11 @@ class YoruWallpaperService : WallpaperService() {
             if (visible) requestFrame()
         }
 
+        override fun onWallpaperFlagsChanged(which: Int) {
+            if (Build.VERSION.SDK_INT >= 34) super.onWallpaperFlagsChanged(which)
+            requestFrame()
+        }
+
         override fun onSurfaceCreated(holder: SurfaceHolder) {
             super.onSurfaceCreated(holder)
             surfaceReady = true
@@ -95,8 +101,11 @@ class YoruWallpaperService : WallpaperService() {
             handler.removeCallbacks(frame)
             if (destroyed || !visible || !surfaceReady) return
             val repository = (application as YoruApplication).repository
+            val expectedFlags = currentWallpaperFlags()
             // This dedicated renderer thread blocks, never Android's main thread.
-            val outcome = runBlocking { repository.presentLiveFrame(isPreview) { scene -> postScene(scene) } }
+            val outcome = runBlocking {
+                repository.presentLiveFrame(isPreview, ::currentWallpaperFlags) { scene -> postScene(scene, expectedFlags) }
+            }
             if (!destroyed && visible && surfaceReady) {
                 val now = ZonedDateTime.now()
                 if (outcome.isSuccess) failedFrames = 0 else failedFrames++
@@ -109,8 +118,11 @@ class YoruWallpaperService : WallpaperService() {
             }
         }
 
-        private fun postScene(scene: YoruScene?): Boolean {
+        private fun currentWallpaperFlags(): Int? = if (Build.VERSION.SDK_INT >= 34) wallpaperFlags else null
+
+        private fun postScene(scene: YoruScene?, expectedFlags: Int?): Boolean {
             if (destroyed || !visible || !surfaceReady || !surfaceHolder.surface.isValid) return false
+            if (currentWallpaperFlags() != expectedFlags) return false
             val bounds = surfaceHolder.surfaceFrame
             val width = bounds.width().coerceAtLeast(1)
             val height = bounds.height().coerceAtLeast(1)
@@ -127,6 +139,10 @@ class YoruWallpaperService : WallpaperService() {
                     }
                     bitmapKey = key
                 }
+                // A destination callback may arrive during decode. Leave that
+                // new configuration to its queued frame instead of presenting
+                // this frame on a surface the request did not authorize.
+                if (currentWallpaperFlags() != expectedFlags) return false
                 val canvas = surfaceHolder.lockCanvas() ?: return false
                 var drawn = false
                 try {

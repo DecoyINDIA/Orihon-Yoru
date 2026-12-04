@@ -176,10 +176,15 @@ class YoruRecoveryProbeTest {
 
     private fun payload(): JSONObject {
         val envelope = JSONObject(history.readText())
-        assertEquals(2, envelope.getInt("schema_version"))
+        assertEquals(3, envelope.getInt("schema_version"))
         val text = envelope.getString("payload")
         assertEquals(envelope.getString("sha256"), sha256(text.toByteArray(Charsets.UTF_8)))
-        return JSONObject(text)
+        return JSONObject(text).also { value ->
+            assertEquals(0, value.getJSONArray("live_owned").length())
+            assertEquals(0, value.getJSONObject("live_scenes").length())
+            assertTrue(value.has("live_request") && value.isNull("live_request"))
+            assertTrue(value.has("pause_reason") && value.isNull("pause_reason"))
+        }
     }
 
     private fun pendingTransaction(): Boolean =

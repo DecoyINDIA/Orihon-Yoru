@@ -1,15 +1,20 @@
 package com.orihon.yoru
 
 import android.graphics.Bitmap
+import android.os.Build
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextReplacement
@@ -89,7 +94,15 @@ class YoruGalleryNavigationTest {
         assertFalse("Production catalogue and saved state must load", repository.state.value.stateCorrupt)
         assertTrue("Test requires real installed artwork", repository.state.value.scenes.any { it.available })
         compose.waitUntil(20_000) { hasTag("welcome_enter") || hasTag("nav_tonight") }
-        if (hasTag("welcome_enter")) compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
+        if (hasTag("welcome_enter")) {
+            // Whichever class consumes Welcome must verify first-launch consent.
+            compose.onNodeWithContentDescription(context.getString(R.string.welcome_rotation)).assertIsOff()
+            if (Build.VERSION.SDK_INT < 34) {
+                compose.onNodeWithContentDescription(context.getString(R.string.welcome_rotation)).assertIsNotEnabled()
+                compose.onNodeWithText(context.getString(R.string.welcome_static_setup)).assertIsDisplayed()
+            }
+            compose.onNodeWithTag("welcome_enter").performScrollTo().performClick()
+        }
         compose.waitUntil(20_000) { hasTag("nav_tonight") }
         compose.onNodeWithTag("nav_tonight").performClick()
     }

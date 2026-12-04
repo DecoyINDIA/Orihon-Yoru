@@ -13,6 +13,7 @@
     <string name="welcome_enter">Enter Yoru</string>
     <string name="welcome_rotation">Turn on daily wallpaper</string>
     <string name="welcome_later">You can change this anytime in Settings.</string>
+    <string name="welcome_static_setup">On this phone, first choose an artwork in Collection and set it on your chosen screens. Then turn on daily rotation in Settings.</string>
     <string name="loading_collection">Opening the exhibition…</string>
     <string name="artwork_loading">Opening…</string>
     <string name="artwork_load_error">Unable to open artwork</string>
@@ -52,6 +53,9 @@
     <string name="wallpaper_set_home">Home wallpaper set.</string>
     <string name="wallpaper_set_lock">Lock-screen wallpaper set.</string>
     <string name="wallpaper_set_both">Home and lock-screen wallpaper set.</string>
+    <string name="wallpaper_live_queued">Artwork queued for your live wallpaper.</string>
+    <string name="live_apply_pending">Your artwork is queued. View the selected screens to finish applying it.</string>
+    <string name="live_apply_pending_waiting">Your artwork is still queued.</string>
     <string name="operation_failed">That change could not be saved. Please try again.</string>
     <string name="action_error_title">Could not complete action</string>
     <string name="close">Close</string>
@@ -68,10 +72,14 @@
     <string name="daily_section">YOUR DAILY RITUAL</string>
     <string name="daily_rotation">Automatic daily wallpaper</string>
     <string name="daily_rotation_body">A shuffled journey through the entire collection. Each artwork appears once per cycle, with no repeated daily artwork within a calendar year.</string>
+    <string name="legacy_rotation_setup">Daily rotation works with static wallpapers on this phone. First set an artwork from Collection on the screens you want to rotate, then turn on Automatic daily wallpaper here.</string>
+    <string name="choose_static_wallpaper">Choose a static wallpaper</string>
     <string name="daily_timing">Android may delay background changes while your phone sleeps or restricts battery use. Opening Yoru refreshes the date; exact midnight changes are not guaranteed.</string>
     <string name="daily_target">Daily wallpaper destination</string>
     <string name="live_wallpaper">Use Yoru as a live wallpaper</string>
     <string name="live_wallpaper_body">A still paper world that can refresh when the wallpaper becomes visible. Android chooses which screens support it.</string>
+    <string name="live_requires_android14">Live wallpaper setup needs Android 14 or later.</string>
+    <string name="live_legacy_hold">An existing Yoru live wallpaper keeps its artwork. You can still choose static wallpapers from Collection.</string>
     <string name="open_wallpaper_picker">Open Android wallpaper picker</string>
     <string name="picker_unavailable">This device could not open its live-wallpaper picker.</string>
     <string name="external_link_unavailable">No app is available to open this link.</string>

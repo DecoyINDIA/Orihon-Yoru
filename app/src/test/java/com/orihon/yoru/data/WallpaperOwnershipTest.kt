@@ -27,4 +27,11 @@ class WallpaperOwnershipTest {
         assertEquals(mapOf("home" to 100, "lock" to 201),
             updateWallpaperOwnership(mapOf("home" to 100, "lock" to 200), WallpaperTarget.LOCK, 100, 201))
     }
+
+    @Test fun `a zero lock record cannot claim a new independent lock by matching old home`() {
+        assertEquals(mapOf("home" to 200, "lock" to 0),
+            updateWallpaperOwnership(mapOf("home" to 100, "lock" to 0), WallpaperTarget.HOME, 200, 100))
+        assertEquals(mapOf("home" to 200, "lock" to 0),
+            updateWallpaperOwnership(emptyMap(), WallpaperTarget.BOTH, 200, 0))
+    }
 }

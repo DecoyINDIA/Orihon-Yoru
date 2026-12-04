@@ -28,8 +28,9 @@
     "artistic_approval": "Accepted after two creation-independent exact-pixel reviews and the creator’s final native, thumbnail and three-crop review; all reservations retained in review.json."
   },
   "publication": {
-    "status": "local_candidate",
-    "remote_commit": null
+    "status": "published_verified",
+    "remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "verification_receipt": "production/receipts/v4-005.json"
   },
   "master": {
     "file": "master.png",

@@ -77,17 +77,31 @@ class InstrumentationProtocolTest(unittest.TestCase):
         self.assertTrue(declared, 'No instrumentation tests were discovered')
         smoke = {(row['class'], row['method']) for row in plan['expected_tests']}
         recovery = {(row['class'], row['method']) for row in plan.get('recovery_tests', [])}
+        live = {(row['class'], row['method']) for row in plan.get('live_tests', [])}
         self.assertFalse(smoke & recovery, 'Recovery phases must never run in the ordinary smoke invocation')
-        self.assertEqual(smoke | recovery, declared)
+        self.assertFalse(smoke & live or recovery & live, 'The live probe requires its own fresh device')
+        self.assertEqual(smoke | recovery | live, declared)
 
     def test_selector_excludes_separate_recovery_methods_and_rejects_unsafe_identities(self):
         plan = copy.deepcopy(PLAN)
         plan['recovery_tests'] = [{'class': 'fixture.Recovery', 'method': 'prepare'}]
+        plan['live_tests'] = [{'class': 'fixture.Live', 'method': 'actualPicker'}]
         self.assertEqual(selector(plan), ','.join(f'fixture.Example#fixture{i}' for i in range(1, 5)))
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'plan.json'
             for bad in ('prepare,fixture.Other#method', 'prepare;ignored', 'two words'):
                 plan['recovery_tests'][0]['method'] = bad
+                path.write_text(json.dumps(plan))
+                with self.assertRaises(ValueError):
+                    load_plan(path)
+
+    def test_live_plan_rejects_duplicate_and_unsafe_test_identity(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'plan.json'
+            for row in (PLAN['expected_tests'][0], {'class': 'fixture.Live', 'method': 'a,b#other'},
+                        {'class': 'fixture.Live;invalid', 'method': 'actualPicker'}):
+                plan = copy.deepcopy(PLAN)
+                plan['live_tests'] = [row]
                 path.write_text(json.dumps(plan))
                 with self.assertRaises(ValueError):
                     load_plan(path)

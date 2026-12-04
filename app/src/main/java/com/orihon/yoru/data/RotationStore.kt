@@ -28,6 +28,10 @@ internal data class StoredState(
     val lastAppliedTarget: WallpaperTarget? = null,
     val transactionId: String? = null,
     val cycle: RotationCycle = RotationCycle(),
+    val liveOwnedSurfaces: Set<WallpaperSurface> = emptySet(),
+    val liveSceneIds: Map<WallpaperSurface, Int> = emptyMap(),
+    val liveDailyRequest: LiveDailyRequest? = null,
+    val rotationPauseReason: RotationPauseReason? = null,
 )
 
 internal class RotationStore(file: File) {
@@ -50,8 +54,15 @@ internal class RotationStore(file: File) {
     fun reconcilePendingApply(committed: StoredState): Boolean {
         if (!hasPendingApply()) return true
         val proposed = readPendingApply()
-        if (committed.copy(wallpaperIds = emptyMap()) !=
-            proposed.copy(wallpaperIds = emptyMap())) return false
+        val legacyTransaction = schemaVersion(file) < 3 && schemaVersion(pending) < 3
+        fun comparable(value: StoredState): StoredState = if (legacyTransaction) {
+            // Old journals did not contain live ownership. Migration must not turn a
+            // confirmed legacy static write into an ambiguous new transaction merely
+            // because its before/after Android IDs imply different migration defaults.
+            value.copy(wallpaperIds = emptyMap(), liveOwnedSurfaces = emptySet(),
+                liveSceneIds = emptyMap(), liveDailyRequest = null, rotationPauseReason = null)
+        } else value.copy(wallpaperIds = emptyMap())
+        if (comparable(committed) != comparable(proposed)) return false
         clearPendingApply()
         return true
     }
@@ -63,6 +74,10 @@ internal class RotationStore(file: File) {
     fun write(state: StoredState) = writeAtomic(file, RotationCodec.encode(state))
 
     private fun exists(value: AtomicFile): Boolean = value.baseFile.exists() || File(value.baseFile.path + ".bak").exists()
+
+    private fun schemaVersion(value: AtomicFile): Int = value.openRead().bufferedReader(Charsets.UTF_8).use {
+        JSONObject(it.readText()).getInt("schema_version")
+    }
 
     private fun writeAtomic(destination: AtomicFile, text: String) {
         val bytes = text.toByteArray(Charsets.UTF_8)
@@ -110,15 +125,24 @@ internal object RotationCodec {
         payload.put("cycle", JSONObject().put("generation", state.cycle.generation.toString())
             .put("used", JSONArray(state.cycle.usedIds.sorted()))
             .put("scene", state.cycle.lastSceneId ?: JSONObject.NULL))
+        payload.put("live_owned", JSONArray(state.liveOwnedSurfaces.sortedBy { it.key }.map { it.key }))
+        payload.put("live_scenes", JSONObject().also { value ->
+            state.liveSceneIds.toSortedMap(compareBy { it.key }).forEach { (surface, id) -> value.put(surface.key, id) }
+        })
+        payload.put("live_request", state.liveDailyRequest?.let { request ->
+            JSONObject().put("id", request.id).put("date", request.date.toString()).put("scene", request.sceneId)
+                .put("surfaces", JSONArray(request.surfaces.sortedBy { it.key }.map { it.key }))
+        } ?: JSONObject.NULL)
+        payload.put("pause_reason", state.rotationPauseReason?.key ?: JSONObject.NULL)
         val text = payload.toString()
-        return JSONObject().put("schema_version", 2).put("payload", text)
+        return JSONObject().put("schema_version", 3).put("payload", text)
             .put("sha256", digest(text)).toString()
     }
 
     fun decode(text: String): StoredState {
         val envelope = JSONObject(text)
         val version = envelope.strictInt("schema_version")
-        require(version in 1..2) { "Unsupported saved-state version" }
+        require(version in 1..3) { "Unsupported saved-state version" }
         val maxId = if (version == 1) 366 else RotationEngine.COLLECTION_SIZE
         val payloadText = envelope.strictString("payload")
         require(envelope.strictString("sha256") == digest(payloadText)) { "Saved history checksum mismatch" }
@@ -171,10 +195,63 @@ internal object RotationCodec {
         require(transactionId == null || UUID.fromString(transactionId).toString() == transactionId) {
             "Invalid wallpaper transaction identity"
         }
+        val lastLive = payload.optionalId("last_live", maxId)
+        val liveOwned: Set<WallpaperSurface>
+        val liveScenes: Map<WallpaperSurface, Int>
+        val liveRequest: LiveDailyRequest?
+        val pauseReason: RotationPauseReason?
+        if (version < 3) {
+            // The old single live identity referred to home. Keep a conservative
+            // ownership marker when no static home ID can detect an outside change.
+            liveOwned = if (lastLive != null && "home" !in ownership) setOf(WallpaperSurface.HOME) else emptySet()
+            liveScenes = lastLive?.let { mapOf(WallpaperSurface.HOME to it) }.orEmpty()
+            liveRequest = null
+            pauseReason = null
+        } else {
+            liveOwned = payload.surfaces("live_owned")
+            val values = payload.getJSONObject("live_scenes")
+            liveScenes = buildMap {
+                for (key in values.keys()) {
+                    val surface = WallpaperSurface.fromKey(key)
+                    put(surface, requireNotNull(values.optionalId(key, maxId)))
+                }
+            }
+            require(payload.has("live_request")) { "Missing explicit live request field" }
+            liveRequest = if (payload.isNull("live_request")) null else payload.getJSONObject("live_request").let { request ->
+                require(request.keys().asSequence().toSet() == setOf("id", "date", "scene", "surfaces")) {
+                    "Unknown or incomplete explicit live request"
+                }
+                val id = request.strictString("id")
+                require(UUID.fromString(id).toString() == id) { "Invalid explicit live request identity" }
+                val requested = request.surfaces("surfaces")
+                require(requested.isNotEmpty()) { "An explicit live request needs a destination" }
+                LiveDailyRequest(id, LocalDate.parse(request.strictString("date")),
+                    requireNotNull(request.optionalId("scene", maxId)), requested)
+            }
+            require(payload.has("pause_reason")) { "Missing daily rotation pause reason" }
+            pauseReason = payload.optionalString("pause_reason")?.let(RotationPauseReason::fromKey)
+        }
+        val target = WallpaperTarget.valueOf(payload.strictString("target"))
+        require(liveRequest == null || target.surfaces().containsAll(liveRequest.surfaces)) {
+            "Explicit live request exceeds its selected destinations"
+        }
+        require(pauseReason == null || !payload.strictBoolean("auto")) { "Paused rotation cannot be enabled" }
         return StoredState(seed, years, payload.ids("favorites", maxId), payload.strictBoolean("auto"),
-            WallpaperTarget.valueOf(payload.strictString("target")), payload.strictBoolean("welcomed"),
+            target, payload.strictBoolean("welcomed"),
             manualDate, manualScene, manualTarget, payload.optionalId("last_applied", maxId), ownership,
-            payload.optionalId("last_live", maxId), payload.optionalString("last_target")?.let(WallpaperTarget::valueOf), transactionId, cycle)
+            lastLive, payload.optionalString("last_target")?.let(WallpaperTarget::valueOf), transactionId, cycle,
+            liveOwned, liveScenes, liveRequest, pauseReason)
+    }
+
+    private fun JSONObject.surfaces(key: String): Set<WallpaperSurface> {
+        val array = getJSONArray(key)
+        val values = (0 until array.length()).map { index ->
+            val value = array.get(index)
+            require(value is String) { "Invalid wallpaper surface" }
+            WallpaperSurface.fromKey(value)
+        }
+        require(values.distinct().size == values.size) { "Duplicate wallpaper surfaces" }
+        return values.toSet()
     }
 
     private fun JSONObject.ids(key: String, maxId: Int): Set<Int> {
