@@ -334,6 +334,12 @@ class ActualDriverHealthTest(unittest.TestCase):
         evidence=root/'build/device-evidence'
         self.assertTrue(json.loads((evidence/'instrumentation-result.json').read_text())['passed'])
         self.assertTrue(json.loads((evidence/'health-after-run/health.json').read_text())['passed'])
+        calls = [json.loads(line) for line in (root/'calls.txt').read_text().splitlines()]
+        run = next(call for call in calls if call[:3] == ['shell', 'am', 'instrument'])
+        selected = run[run.index('class') + 1].split(',')
+        plan = json.loads((root/'tools/ci/device-test-plan.json').read_text())
+        self.assertEqual(set(selected), {row['class'] + '#' + row['method'] for row in plan['expected_tests']})
+        self.assertFalse(set(selected) & {row['class'] + '#' + row['method'] for row in plan.get('recovery_tests', [])})
 
     def test_boot_anr_stops_before_install_and_preserves_system_evidence(self):
         root,result=self.run_driver('preexisting');self.assertNotEqual(result.returncode,0)

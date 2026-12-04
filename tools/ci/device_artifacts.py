@@ -27,13 +27,23 @@ def load_plan(path: Path) -> dict:
     require(plan.get('schema_version') == 1, 'Unsupported test-plan schema')
     require(plan.get('instrumentation') ==
             'com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner', 'Unexpected instrumentation component')
-    tests = plan.get('expected_tests', [])
-    require(bool(tests), 'The test plan must not be empty')
+    smoke_tests = plan.get('expected_tests', [])
+    recovery_tests = plan.get('recovery_tests', [])
+    require(isinstance(smoke_tests, list) and bool(smoke_tests), 'The test plan must not be empty')
+    require(isinstance(recovery_tests, list), 'Invalid recovery-test plan')
+    tests = smoke_tests + recovery_tests
     identities = [(test['class'], test['method']) for test in tests]
-    require(all(isinstance(c, str) and isinstance(m, str) and c and m for c, m in identities),
+    require(all(isinstance(c, str) and isinstance(m, str) and
+                re.fullmatch(r'[A-Za-z_$][A-Za-z0-9_$]*(?:\.[A-Za-z_$][A-Za-z0-9_$]*)+', c) and
+                re.fullmatch(r'[A-Za-z_$][A-Za-z0-9_$]*', m) for c, m in identities),
             'Invalid expected test identity')
     require(len(set(identities)) == len(identities), 'Duplicate expected test identity')
     return plan
+
+
+def selector(plan: dict) -> str:
+    """Select only the normal smoke suite; recovery methods require host phases."""
+    return ','.join(f"{row['class']}#{row['method']}" for row in plan['expected_tests'])
 
 
 def describe(root: Path, commit: str, plan: dict) -> dict:
@@ -65,13 +75,19 @@ def verify(root: Path, commit: str, plan: dict) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument('operation', choices=('create', 'verify'))
-    parser.add_argument('--root', type=Path, required=True)
-    parser.add_argument('--commit', required=True)
+    parser.add_argument('operation', choices=('create', 'verify', 'selector'))
+    parser.add_argument('--root', type=Path)
+    parser.add_argument('--commit')
     parser.add_argument('--plan', type=Path, required=True)
     args = parser.parse_args()
+    if args.operation != 'selector' and (args.root is None or args.commit is None):
+        parser.error('--root and --commit are required for artifact creation/verification')
     try:
-        result = (create if args.operation == 'create' else verify)(args.root, args.commit, load_plan(args.plan))
+        plan = load_plan(args.plan)
+        if args.operation == 'selector':
+            print(selector(plan))
+            return
+        result = (create if args.operation == 'create' else verify)(args.root, args.commit, plan)
     except (ValueError, KeyError, TypeError, OSError) as exc:
         raise SystemExit(str(exc)) from exc
     print(json.dumps(result, indent=2))

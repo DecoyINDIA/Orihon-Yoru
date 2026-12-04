@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+  "test_plan": {
+    "schema_version": 1,
+    "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+    "expected_tests": [
+      {
+        "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+        "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "fullScreenRestoresStateAndReturnsToDetails"
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "collectionFiltersSurviveTabsAndResetEmptyResults"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 33395109,
+      "sha256": "6d7ef34fe4af8a9ada8db5660c9e3ed1888c165c2599950845e0119a73f12bf3"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1187240,
+      "sha256": "e4c9f48c8726ce7d51de39a26c85cd03526adb9dead672cd337c0098bb61e8fa"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 31544863,
+      "sha256": "ab02ce64bc063d01e7c1507d5d18b94c08056e4f24d424cee271d21718c2bbed"
+    }
+  ]
+}

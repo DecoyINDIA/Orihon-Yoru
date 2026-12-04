@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "report_kind": "independent_android_recovery_source_and_host_review",
+  "recorded_at_utc": "2026-12-04T05:14:22Z",
+  "reviewer": "/root/android_recovery_review",
+  "repository": "DecoyINDIA/Orihon-Yoru",
+  "branch": "main",
+  "scope": {
+    "implementation_author_is_reviewer": false,
+    "reviewer_changed_implementation": false,
+    "reviewer_changed_artwork": false,
+    "reviewer_written_file": "docs/evidence/v4-recovery-independent-review.json",
+    "purpose": "Review exact APK reuse on API 26 and API 36 and a separate real API 36 timezone/reboot recovery probe, with durable history and OS scheduling observed before verifier launch.",
+    "historical_android_baseline_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+    "historical_baseline_is_not_validation_of_new_code": true,
+    "head_commit_at_hash_capture": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177",
+    "implementation_is_uncommitted_at_capture": true,
+    "hash_binding_note": "The file hashes identify the current reviewed working-tree files. The 79-test full run below occurred before the final visible-generation guard; the 19-test focused run covers that guard. These runs must not be represented as a single full final 80-test execution."
+  },
+  "reviewed_files": [
+    {
+      "path": ".github/workflows/android.yml",
+      "bytes": 9376,
+      "sha256": "d35d6b882345aabb9952c31dec6ecaa0c31e80ffcf74daf5b6ddb90fb51487c4"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruRecoveryProbeTest.kt",
+      "bytes": 11832,
+      "sha256": "9a887b1bfd34be5194b48c99db2335aa4697ba3d528989ce85a719737241e0cb"
+    },
+    {
+      "path": "tools/ci/device-test-plan.json",
+      "bytes": 1781,
+      "sha256": "a355c8c89a7a7c90c49ec48ed1578f0c1c0df9273144952d9afe593de99a982b"
+    },
+    {
+      "path": "tools/ci/device_artifacts.py",
+      "bytes": 4149,
+      "sha256": "cc06cd3ffe2ebd909cd8c510ef22ce21f1d7855937f09e36f5787ee61c045983"
+    },
+    {
+      "path": "tools/ci/run_device_tests.sh",
+      "bytes": 5711,
+      "sha256": "97fa5c51fc95378d2e557c82a47ab97bdd73d03100ab9f664d7b68802b615bd8"
+    },
+    {
+      "path": "tools/ci/run_recovery_probe.py",
+      "bytes": 40113,
+      "sha256": "c8d1408b47f99181be842ac65fc1f24680a0c4200a588693f1cc6ef3ec783386"
+    },
+    {
+      "path": "tools/ci/test_device_harness.py",
+      "bytes": 13931,
+      "sha256": "40950ec5c02e8ee56e983e66d00e4bc8d7a9435bcc058b6c5f59bb9912a44bfb"
+    },
+    {
+      "path": "tools/ci/test_device_health.py",
+      "bytes": 25856,
+      "sha256": "c513f64dcee4785e3f9eb11169c1c846d5fc952f74807ad1e1826d833a606333"
+    },
+    {
+      "path": "tools/ci/test_recovery_probe.py",
+      "bytes": 18482,
+      "sha256": "a1ac2f69474392d0c113b56be780a425f2b498a4c19170bc542aee0503505de0"
+    },
+    {
+      "path": "docs/PLATFORM_VERIFICATION.md",
+      "bytes": 10421,
+      "sha256": "5f141a5c2356fe3c24eb5272617299b1f89c9a2b335af7a97b220ecb5e672477"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "raised_in_original_review": true,
+      "severity": "high",
+      "title": "Original delay and integer job IDs did not prove the prelaunch future schedule",
+      "affected_symbols": [
+        "registered_jobs",
+        "wait_recovery",
+        "verify_phase",
+        "YoruRecoveryProbeTest.verifyAutomaticRecovery"
+      ],
+      "original_defect": "The parser accepted a Minimum latency field even when Run time: earliest was negative, allowed an absent WorkSpec UUID, and bound only the integer job ID across verifier startup.",
+      "observed_reproduction": "A registered Yoru job with Minimum latency: +12h0m0s0ms and Run time: earliest=-1h0m0s0ms was accepted as future evidence.",
+      "resolution": "Parse positive remaining earliest runtime; bracket the dump with device UTC observations and compare its absolute interval with local midnight. Bind one ENQUEUED production daily WorkSpec UUID/generation through SystemIdInfo to the registered platform job. Preserve two matching complete DB/WAL source captures, read only local copies, and reject integrity/schema failures. Stabilization and the Kotlin verifier retain the complete job/WorkSpec/generation tuple.",
+      "verification": [
+        "Original overdue-job reproduction now returns no future jobs.",
+        "Focused fixtures reject changed UUID behind an unchanged job ID and reset stabilization when work identity changes.",
+        "Actual local SQLite WAL-only mapping read passed without modifying source bytes."
+      ],
+      "status": "resolved_in_reviewed_source_and_host_checks"
+    },
+    {
+      "id": "R2",
+      "raised_in_original_review": true,
+      "severity": "medium",
+      "title": "The Honolulu/Kiritimati pair alone cannot detect an unchanged UTC midnight deadline",
+      "original_defect": "The two zones differ by exactly 24 hours: they change the civil date but share the next midnight UTC instant, so a scheduler retaining the old zone's deadline could pass.",
+      "resolution": "Add a same-date timezone-deadline phase using Marquesas or Pago Pago, selected from the observed OS clock, and require a changed next-midnight UTC instant and corresponding prelaunch OS schedule. Retain the Kiritimati phase for civil-date reconciliation.",
+      "verification": [
+        "Independent timezone calculation demonstrated the original equal-deadline limitation.",
+        "12,960 minute-resolution zone-selection cases preserved the civil date and moved midnight by at least 30 minutes.",
+        "Focused cases cover the near-midnight zone-choice boundary and reject unchanged or mismatched deadlines."
+      ],
+      "status": "resolved_in_reviewed_source_and_host_checks"
+    },
+    {
+      "id": "R3",
+      "raised_in_original_review": true,
+      "severity": "medium",
+      "title": "Byte-identical rollback history rejected legitimate prior-year wallpaper restoration",
+      "original_defect": "December 31 to January 1 to December 31 can legitimately restore the prior year's already-selected wallpaper, changing last-applied, ownership and transaction fields while consuming no draw.",
+      "resolution": "Retain byte-identical history for same-year rollback; for prior-year restoration preserve annual ledgers, cycle and unrelated fields while allowing only the expected last-applied artwork, fresh transaction and wallpaper ownership metadata.",
+      "verification": [
+        "Complete New Year forward, reboot and rollback fixture passes.",
+        "The fixture rejects altered annual ledgers or collection cycle during restoration."
+      ],
+      "status": "resolved_in_reviewed_source_and_host_checks"
+    },
+    {
+      "id": "R4",
+      "raised_in_original_review": false,
+      "severity": "build_blocker",
+      "title": "Explicitly destructured Kotlin lambda referenced nonexistent implicit it",
+      "original_defect": "awaitNextJob used .also { (_, job) -> ... it.first.generation ... }; an explicitly declared lambda parameter does not supply implicit it.",
+      "resolution": "The lambda now destructures (work, job) and compares work.generation with the platform extras generation.",
+      "verification": [
+        "Corrected source inspected directly.",
+        "The WorkInfo generation property and extras key were checked against primary AndroidX documentation/source."
+      ],
+      "status": "fixed_by_source_inspection_compilation_pending"
+    },
+    {
+      "id": "R5",
+      "raised_in_original_review": false,
+      "severity": "medium",
+      "title": "Visible OS WorkSpec generation was ignored during database binding",
+      "original_defect": "A visible OS UUID A/generation 9 could bind to the same UUID and job ID in a database row at generation 0.",
+      "resolution": "Parse a visible EXTRA_WORK_SPEC_GENERATION as a nonnegative Int and require it to agree with the database mapping; retain the captured database mapping when extras remain parcelled.",
+      "verification": [
+        "The focused fixture rejects OS generation 9 versus database generation 0 despite matching UUID and job ID, accepts matching generation 9, and rejects malformed or negative generation.",
+        "All 19 focused recovery tests passed after this guard."
+      ],
+      "status": "resolved_in_reviewed_source_and_host_checks"
+    }
+  ],
+  "independently_executed_test_runs": [
+    {
+      "id": "full_host_before_final_generation_guard",
+      "command": "python3 -m unittest discover -s tools/ci -p 'test_*.py' -v",
+      "tests_run": 79,
+      "elapsed_seconds_reported_by_unittest": 28.236,
+      "exit_code": 0,
+      "result": "OK",
+      "scope": "Entire host harness after the three initial findings and Kotlin source correction, before the additional visible-generation fixture/guard.",
+      "android_execution": false,
+      "raw_output_retention": "Observed in reviewer tool output in this session; this report records the actual result, but no separate raw log file was written by the reviewer."
+    },
+    {
+      "id": "focused_recovery_after_final_generation_guard",
+      "command": "python3 -m unittest discover -s tools/ci -p 'test_recovery_probe.py' -v",
+      "tests_run": 19,
+      "elapsed_seconds_reported_by_unittest": 0.014,
+      "exit_code": 0,
+      "result": "OK",
+      "scope": "Recovery fixtures after the final visible-generation guard. Re-executed when preparing this report with the current file set; again 19 tests passed in 0.014 seconds.",
+      "android_execution": false,
+      "raw_output_retention": "Observed in reviewer tool output in this session; no separate raw log file was written by the reviewer."
+    }
+  ],
+  "additional_independent_checks": [
+    {
+      "id": "actual_sqlite_wal_mapping",
+      "result": "passed",
+      "execution_type": "Host Python and actual SQLite, with temporary files",
+      "procedure": "Create WorkSpec, WorkName and SystemIdInfo tables in a WAL-mode SQLite database; disable automatic checkpointing; checkpoint the schema; commit the daily-work mapping into WAL while keeping the writer open; copy base plus WAL; query the copied files through read_work_database.",
+      "expected_and_observed_row": {
+        "work_id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+        "generation": 2,
+        "state": 0,
+        "job_id": 18
+      },
+      "source_files_sha256_before_equal_after": true,
+      "limitation": "Validates copied-file WAL reading on host SQLite. It is not an atomic Android database-backup claim or Android runtime execution."
+    },
+    {
+      "id": "timezone_selection_minute_sweep",
+      "result": "passed",
+      "execution_type": "Host Python zoneinfo",
+      "case_count": 12960,
+      "years": [
+        2026,
+        2027,
+        2028
+      ],
+      "month_day_pairs": [
+        "12-31",
+        "01-01",
+        "06-30"
+      ],
+      "minutes_per_day": 1440,
+      "reference_zone": "Pacific/Honolulu",
+      "checked_invariants": [
+        "Chosen zone retained the reference civil date.",
+        "Chosen zone moved the next midnight UTC instant by at least 1800000 milliseconds."
+      ],
+      "limitation": "Computed timezone checks; no Android clock was changed by this sweep."
+    },
+    {
+      "id": "overdue_job_regression",
+      "result": "passed",
+      "original_minimum_latency": "+12h0m0s0ms",
+      "remaining_earliest_runtime": "-1h0m0s0ms",
+      "observed_current_parser_result": [],
+      "limitation": "Host parser reproduction using an AOSP-shaped fixture."
+    },
+    {
+      "id": "syntax_and_scoped_diff",
+      "result": "passed",
+      "commands": [
+        "bash -n tools/ci/run_device_tests.sh",
+        "git diff --check -- .github/workflows/android.yml tools/ci/device-test-plan.json tools/ci/device_artifacts.py tools/ci/run_device_tests.sh tools/ci/test_device_harness.py tools/ci/test_device_health.py"
+      ],
+      "python_ast_parse_files": [
+        "tools/ci/device_artifacts.py",
+        "tools/ci/run_recovery_probe.py",
+        "tools/ci/test_device_harness.py",
+        "tools/ci/test_device_health.py",
+        "tools/ci/test_recovery_probe.py"
+      ],
+      "python_ast_parse_passed_at_report_creation": true
+    }
+  ],
+  "unchanged_existing_guards": {
+    "compared_against_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+    "method": "Compare current bytes with git show BASELINE:path, then calculate SHA-256.",
+    "files": [
+      {
+        "path": "tools/ci/device_health.py",
+        "sha256": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+        "byte_identical_to_baseline": true
+      },
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+        "sha256": "407259c68d798efeecc09b0cde655f68844d3506ad95626454dba24225c74ee3",
+        "byte_identical_to_baseline": true
+      },
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt",
+        "sha256": "58d039d6434b2705d99ec1e427d5989d4e8782dbbcf844be121369886392428b",
+        "byte_identical_to_baseline": true
+      },
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+        "sha256": "483d2483ec17a479ac6f51647c28e4411eafd52e5df9f84ca380149dcecada0f",
+        "byte_identical_to_baseline": true
+      }
+    ],
+    "expected_smoke_tests_count": 10,
+    "expected_smoke_test_rows_bytewise_json_values_equal_to_baseline": true,
+    "recovery_methods_excluded_from_ordinary_smoke_selector": true,
+    "artifact_reuse_review": "All API 26/API 36 smoke and separate recovery jobs download the same build artifact; its manifest binds the APK/AAB bytes, complete source commit and test plan.",
+    "intentional_reboot_health_review": "Existing device_health.py remains unchanged; intentional reboot separates two strict health/log segments rather than relaxing the same-boot contract."
+  },
+  "primary_sources_actually_inspected": [
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/9c748b5c58dfccad22593c042cb5e5794b0e0984/apex/jobscheduler/service/java/com/android/server/job/controllers/JobStatus.java",
+      "supports": "Namespaced job identity, original Minimum latency output, and Run time: earliest computed relative to dump time."
+    },
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/apex/jobscheduler/service/java/com/android/server/job/JobSchedulerService.java",
+      "supports": "Registered jobs section and individual job dump boundaries."
+    },
+    {
+      "url": "https://developer.android.com/reference/kotlin/androidx/work/WorkInfo",
+      "supports": "Public generation property and the distinction between WorkManager nextScheduleTimeMillis and actual system scheduling."
+    },
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/support/+/51d6201997540676c0b72e1283e15e9d12dbbab7/work/work-runtime/src/main/java/androidx/work/impl/background/systemjob/SystemJobInfoConverter.java",
+      "supports": "EXTRA_WORK_SPEC_ID and EXTRA_WORK_SPEC_GENERATION fields in platform job extras.",
+      "inspection_note": "Primary-source excerpt returned by web search was inspected."
+    }
+  ],
+  "conclusion": {
+    "static_review_result": "No remaining material static blocker identified within the reviewed scope.",
+    "suitable_next_gate": "Compile the current Kotlin/test APK and execute the real hosted API 26 smoke, API 36 smoke and API 36 timezone/reboot recovery jobs on the exact committed source and bound artifacts.",
+    "kotlin_compilation_of_new_helper": "pending",
+    "api26_execution_of_new_matrix_job": "pending",
+    "api36_execution_of_changed_test_apk_and_driver": "pending",
+    "real_api36_timezone_reboot_probe_execution": "pending",
+    "local_android_sdk_or_adb_available_to_reviewer": false,
+    "new_android_success_claimed": false,
+    "final_full_80_test_execution_claimed_by_this_reviewer": false,
+    "remaining_boundaries": [
+      "Host fixtures and source inspection do not establish Android execution.",
+      "Two matching source DB/WAL captures are successive observations, not an atomic target-side SQLite backup.",
+      "No exact-midnight delivery, Doze/OEM behavior, physical-device compatibility or production-release approval is established by this review."
+    ]
+  }
+}

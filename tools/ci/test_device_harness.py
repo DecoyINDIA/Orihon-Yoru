@@ -9,7 +9,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 
-from device_artifacts import FILES, MANIFEST, create, load_plan, verify
+from device_artifacts import FILES, MANIFEST, create, load_plan, selector, verify
 from parse_instrumentation import junit, parse
 
 PLAN = {'schema_version': 1,
@@ -75,7 +75,22 @@ class InstrumentationProtocolTest(unittest.TestCase):
             declared.update(identities)
         plan = load_plan(root / 'tools/ci/device-test-plan.json')
         self.assertTrue(declared, 'No instrumentation tests were discovered')
-        self.assertEqual({(row['class'], row['method']) for row in plan['expected_tests']}, declared)
+        smoke = {(row['class'], row['method']) for row in plan['expected_tests']}
+        recovery = {(row['class'], row['method']) for row in plan.get('recovery_tests', [])}
+        self.assertFalse(smoke & recovery, 'Recovery phases must never run in the ordinary smoke invocation')
+        self.assertEqual(smoke | recovery, declared)
+
+    def test_selector_excludes_separate_recovery_methods_and_rejects_unsafe_identities(self):
+        plan = copy.deepcopy(PLAN)
+        plan['recovery_tests'] = [{'class': 'fixture.Recovery', 'method': 'prepare'}]
+        self.assertEqual(selector(plan), ','.join(f'fixture.Example#fixture{i}' for i in range(1, 5)))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'plan.json'
+            for bad in ('prepare,fixture.Other#method', 'prepare;ignored', 'two words'):
+                plan['recovery_tests'][0]['method'] = bad
+                path.write_text(json.dumps(plan))
+                with self.assertRaises(ValueError):
+                    load_plan(path)
 
     def test_complete_exact_run_is_accepted_and_junit_contains_only_observed_tests(self):
         report = parse(transcript(), PLAN)

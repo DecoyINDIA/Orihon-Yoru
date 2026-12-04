@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+  "workflow_run_id": 47269220424,
+  "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47269220424",
+  "workflow_conclusion": "success",
+  "build_job_id": 144827399731,
+  "device_job_id": 144828531093,
+  "artifacts": [
+    {
+      "id": 15810816647,
+      "kind": "verification",
+      "bytes": 82570,
+      "sha256": "16985be64ec86b8bf36efc799a5b7ac5067f95fe42c714866fc6e3eee825770c"
+    },
+    {
+      "id": 15810756872,
+      "kind": "development_apk_aab_test_apk",
+      "bytes": 66130085,
+      "sha256": "b8fb9a3839fd784d4e73882517fbcbc93fd9d9290b85baec78cf38ce92e4d91a"
+    },
+    {
+      "id": 15809974672,
+      "kind": "api36_device",
+      "bytes": 17515897,
+      "sha256": "3a06699031d97211513eaef6a876f5887a44b9bae2f3e6822b947a9f20141e3e"
+    }
+  ],
+  "build": {
+    "core_passed": 31,
+    "app_unit_passed": 36,
+    "suite_results": [
+      {
+        "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.CatalogueReaderTest.xml",
+        "suite": "com.orihon.yoru.data.CatalogueReaderTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "673131c942239c105268076d857e3b38d7652ffd8fdfceccce6b883b0898a6e5"
+      },
+      {
+        "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+        "suite": "com.orihon.yoru.data.RotationStoreTest",
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "8f9881fa86277bbc143ca1e471b3f51b70d25de55f931fa5ad6f5882da246548"
+      },
+      {
+        "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+        "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "a4b053dcbdeb8e1b2147e500f95185b0c6e1eeb19087af78d2863870421a50e3"
+      },
+      {
+        "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+        "suite": "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "181f8f7fa58f42dcd5a77cec4a3e974b3548b2d24ca05984de19b7591467351b"
+      },
+      {
+        "path": "app/build/test-results/testDebugUnitTest/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+        "suite": "com.orihon.yoru.ui.ArtworkCacheTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "77465e050552508204edd75ad77ee924f37263bce4dc27271828cb70070524b0"
+      },
+      {
+        "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+        "suite": "com.orihon.yoru.core.ImagePlacementTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "f1b6bf30df1b161fefeaf2ac08f5980a7b6cdefc2d1b41b345d2884c69d6ddb9"
+      },
+      {
+        "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml",
+        "suite": "com.orihon.yoru.core.RotationTest",
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "094982ab8d20ff6bb3c19a6ec7a5f891d4b7e31558a017a351d551a1b57c74a7"
+      },
+      {
+        "path": "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+        "suite": "com.orihon.yoru.core.ScheduleTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "sha256": "b035fce5ebb6a18f2962287700671602272c8947c2d35419640f9fe35b669e5b"
+      }
+    ],
+    "lint_severity_counts": {
+      "Warning": 22
+    },
+    "lint_sha256": "d16c6020055a53d728cf22beeeb0d4ccaa9b419ae25da62a6532e3446efa99f4",
+    "development_artifacts": [
+      {
+        "path": "apk/debug/app-debug.apk",
+        "bytes": 33395109,
+        "sha256": "6d7ef34fe4af8a9ada8db5660c9e3ed1888c165c2599950845e0119a73f12bf3"
+      },
+      {
+        "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1187240,
+        "sha256": "e4c9f48c8726ce7d51de39a26c85cd03526adb9dead672cd337c0098bb61e8fa"
+      },
+      {
+        "path": "bundle/debug/app-debug.aab",
+        "bytes": 31544863,
+        "sha256": "ab02ce64bc063d01e7c1507d5d18b94c08056e4f24d424cee271d21718c2bbed"
+      }
+    ]
+  },
+  "device": {
+    "api": 36,
+    "expected_tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "protocol_errors": 0,
+    "before_health": "healthy",
+    "after_health": "healthy",
+    "same_boot": true,
+    "boot_id": "c2f40a3f-d086-412d-865c-4c8a27151b03",
+    "anr_or_crash_events": 0,
+    "corrected_assertion": "The full localized filtered-count string now passes; search, Saved filter, navigation restoration and reset assertions all completed.",
+    "actual_reset_capture": "docs/evidence/ci-v4-corrected-gallery/screenshots/14-collection-restored.png"
+  },
+  "retained_evidence": [
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/instrumentation.txt",
+      "bytes": 6778,
+      "sha256": "a7e802d61eb72b1959441d66cd33220d0eeec8424e5d93534fdf40eee1264a90"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/instrumentation-result.json",
+      "bytes": 2412,
+      "sha256": "0be797d7b0b439dbe920266d32c2a38d5fb98a1cf30d52e360ac9758058e42fc"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/device-junit.xml",
+      "bytes": 1375,
+      "sha256": "ce34c59a9e581de735df499505cae25bf6f2f5218f33c6a89d7593cc54dae0bd"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/device-outcome.json",
+      "bytes": 134,
+      "sha256": "ad33b6b137034df87ef8ba970bb6c19299435d6e0dda247779b61dcf2f1c988e"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/verified-inputs.json",
+      "bytes": 2249,
+      "sha256": "07a33ce51a2a7497a5ffebb842568e15fba3c0ab8a0194a3baf96f66d2a3cb4b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/logcat-monitor.json",
+      "bytes": 109,
+      "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/health-before-install/health.json",
+      "bytes": 4139,
+      "sha256": "3d8c1763ebae81958b6c27b262304f3875a4a4162f29f1f27b055a4d2494c342"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/health-after-run/health.json",
+      "bytes": 2821,
+      "sha256": "23a622b66bf8204a2240de969ee20f61cb2c805ad3c41d895b89bb0c5ad33494"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/screenshots/14-collection-restored.png",
+      "bytes": 514573,
+      "sha256": "8c378aa43cb26a5bfd9ca150b7ffd9898b2521c4421652cd765637596aeb34de"
+    },
+    {
+      "path": "docs/evidence/ci-v4-corrected-gallery/screenshots/14-collection-restored.json",
+      "bytes": 241,
+      "sha256": "1321e4bef8e546c8d21132a83fb3c16eec35424c57772e5c7ff08150ef90c2f3"
+    }
+  ],
+  "limits": [
+    "Development artifacts with 14 available approved artworks; not a 730-art production release.",
+    "API 26, real reboot/timezone recovery and a 16 KB page-size device have not been verified by this run.",
+    "Production signing, release PAD split installation and physical-device verification remain separate gates.",
+    "Earlier cancelled, throttled and failed attempts remain preserved in their original evidence files."
+  ]
+}

@@ -41,8 +41,11 @@ commands, debug outputs and independent release signing. The
 [architecture notes](docs/ARCHITECTURE.md) explain calendar behaviour, crash
 recovery, ownership, rendering budgets and Android scheduling limits.
 
-[Android evidence](docs/evidence/android-tests.json) records the tested local
-snapshot, including source hashes and raw reports. [GitHub Actions](https://github.com/DecoyINDIA/Orihon-Yoru/actions)
+[Verified Android evidence](docs/evidence/ci-v4-corrected-gallery.json) binds the
+successful development build and API 36 run to its exact commit, artifacts and
+raw reports. [Platform verification](docs/PLATFORM_VERIFICATION.md) separates
+minimum-version and background-recovery checks from that completed run.
+[GitHub Actions](https://github.com/DecoyINDIA/Orihon-Yoru/actions)
 runs fresh-checkout checks and isolated emulator tests; inspect each actual run
 before treating it as verified. Debug packages and screenshots are development
 evidence. Publisher-signed release verification remains separate.

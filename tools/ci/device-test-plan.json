@@ -42,5 +42,15 @@
       "class": "com.orihon.yoru.YoruDeviceSmokeTest",
       "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain"
     }
+  ],
+  "recovery_tests": [
+    {
+      "class": "com.orihon.yoru.YoruRecoveryProbeTest",
+      "method": "prepareAutomaticRecovery"
+    },
+    {
+      "class": "com.orihon.yoru.YoruRecoveryProbeTest",
+      "method": "verifyAutomaticRecovery"
+    }
   ]
 }

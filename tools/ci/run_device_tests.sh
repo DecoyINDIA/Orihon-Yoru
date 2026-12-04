@@ -74,6 +74,10 @@ yoru_preflight_passed=true
 adb logcat -b all -v threadtime > "$yoru_evidence/run-logcat.txt" 2> "$yoru_evidence/run-logcat.stderr.txt" &
 yoru_log_pid=$!
 yoru_phase=device-setup
+if [ -n "${YORU_EXPECTED_API:-}" ]; then
+  adb shell getprop ro.build.version.sdk > "$yoru_evidence/device-api.txt"
+  test "$(tr -d '\r\n' < "$yoru_evidence/device-api.txt")" = "$YORU_EXPECTED_API"
+fi
 adb shell cmd uimode night no
 adb shell settings put system accelerometer_rotation 0
 adb shell settings put system user_rotation 0
@@ -84,9 +88,11 @@ adb shell pm list instrumentation > "$yoru_evidence/installed-instrumentation.tx
 # adb's process exit alone does not reflect JUnit failures. Preserve the raw status
 # protocol, then validate every expected identity, count and terminal status.
 yoru_phase=instrumentation
+yoru_test_selector=$(python3 tools/ci/device_artifacts.py selector --plan tools/ci/device-test-plan.json)
 set +e
 timeout --signal=TERM 8m adb shell am instrument -w -r \
   -e yoruIsolatedDevice true \
+  -e class "$yoru_test_selector" \
   com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner \
   2>&1 | tee "$yoru_evidence/instrumentation.txt"
 yoru_pipeline_status=("${PIPESTATUS[@]}")
