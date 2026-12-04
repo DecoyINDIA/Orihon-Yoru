@@ -1,4 +1,5 @@
 """System-health fixtures and isolated real-driver checks, never Android results."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -149,13 +150,14 @@ class ReadinessWaitingTest(unittest.TestCase):
 
         def observe(directory, *, phase, deadline, include_screen):
             self.assertEqual(phase, 'before-install')
-            self.assertFalse(include_screen)
             self.assertEqual(deadline, budget)
             index = min(len(calls), len(alterations) - 1)
             data = snapshot(); data.update(alterations[index])
             calls.append(data)
             elapsed[0] += min(observation_seconds, max(0.0, deadline - elapsed[0]))
             report = assess(data, phase=phase); report['commands'] = {}
+            if include_screen:
+                report['screenshot_complete_png'] = True
             return report
 
         def pause(seconds):
@@ -175,10 +177,38 @@ class ReadinessWaitingTest(unittest.TestCase):
         state, report, calls, pauses, _, _ = self.run_wait([
             dict(pending, **{'boot-completed.txt': '0'}), pending, {}])
         self.assertTrue(state['passed']); self.assertTrue(report['passed'])
-        self.assertEqual(state['final_reason'], 'ready'); self.assertEqual(len(calls), 3)
+        self.assertEqual(state['final_reason'], 'ready'); self.assertEqual(len(calls), 4)
         self.assertEqual(len(pauses), 2); self.assertEqual(state['boot_id'], BOOT)
         self.assertEqual(state['attempts'][0]['errors'], [BOOT_PENDING, FOCUS_PENDING])
         self.assertEqual(state['attempts'][1]['errors'], [FOCUS_PENDING])
+        self.assertEqual(state['attempts'][2]['decision'], 'confirm_strict_capture')
+        self.assertEqual(state['attempts'][3]['kind'], 'strict_confirmation')
+        self.assertTrue(report['screenshot_complete_png'])
+
+    def test_focus_lost_between_ready_and_confirmation_stays_inside_original_budget(self):
+        state, report, calls, pauses, elapsed, _ = self.run_wait([{}, self.no_focus(), {}, {}])
+        self.assertTrue(state['passed']); self.assertTrue(report['passed'])
+        self.assertEqual(len(calls), 4); self.assertEqual(pauses, [1.0])
+        self.assertLess(elapsed, state['timeout_seconds'])
+        self.assertEqual([row['kind'] for row in state['attempts']], [
+            'preliminary', 'strict_confirmation', 'preliminary', 'strict_confirmation'])
+        self.assertEqual(state['attempts'][1]['errors'], [FOCUS_PENDING])
+        self.assertEqual(state['attempts'][1]['decision'], 'wait_for_boot_or_focus')
+
+    def test_failed_confirmation_cannot_replenish_deadline_or_accept_preliminary_ready(self):
+        state, report, calls, pauses, elapsed, _ = self.run_wait([{}, self.no_focus()], budget=2.5)
+        self.assertFalse(state['passed']); self.assertFalse(report['passed'])
+        self.assertEqual(state['final_reason'], 'deadline_exceeded'); self.assertEqual(elapsed, 2.5)
+        self.assertEqual(state['attempts'][0]['decision'], 'confirm_strict_capture')
+        self.assertEqual(state['attempts'][1]['kind'], 'strict_confirmation')
+        self.assertTrue(all(0 < value <= 1 for value in pauses)); self.assertGreater(len(calls), 2)
+
+    def test_confirmation_anr_is_terminal_before_a_later_healthy_capture(self):
+        state, report, calls, pauses, _, _ = self.run_wait([{}, {'logcat.txt': GOOD + ANR}, {}])
+        self.assertFalse(state['passed']); self.assertEqual(len(calls), 2); self.assertEqual(pauses, [])
+        self.assertEqual(state['final_reason'], 'unhealthy_or_invalid_observation')
+        self.assertEqual(state['attempts'][-1]['kind'], 'strict_confirmation')
+        self.assertEqual([event['kind'] for event in report['events']], ['anr'])
 
     def test_persistent_startup_reaches_deadline_without_accepting_or_oversleeping(self):
         state, report, calls, pauses, elapsed, _ = self.run_wait([self.no_focus()], budget=2.5)
@@ -256,6 +286,7 @@ if args and args[0]=='logcat':
     print(c['good'],end='',flush=True)
     if '-d' in args:
         if mode=='preexisting' or (mode=='post_anr' and done.exists()) or \
+                (mode=='confirmation_anr' and observed_windows>=1) or \
                 (mode=='startup_then_anr' and observed_windows>=1):print(c['anr'],end='')
         sys.exit(0)
     if mode=='monitor_failure':sys.exit(0)
@@ -268,7 +299,8 @@ if args==['shell','dumpsys','window']:
     observed_windows+=1;window_count.write_text(str(observed_windows))
     if mode=='observation_failure':sys.exit(7)
     if mode=='unavailable_window' and done.exists():print("Can't find service: window");sys.exit(0)
-    if mode in ('startup_then_ready','startup_then_anr','startup_then_reboot') and observed_windows==1:
+    if (mode in ('startup_then_ready','startup_then_anr','startup_then_reboot') and observed_windows==1) or \
+            (mode=='focus_lost_during_confirmation' and observed_windows==2):
         print(c['windows'].replace('Window{123 u0 fixture.launcher/Main}','null'))
     else:print(c['windows'])
 elif args==['shell','dumpsys','activity','processes']:
@@ -280,6 +312,7 @@ elif args==['shell','cat','/proc/sys/kernel/random/boot_id']:
         print('aaaaaaaa-1234-1234-1234-123456789abc')
     else:print(c['boot'])
 elif args==['exec-out','screencap','-p']:
+    if mode=='confirmation_png_failure':sys.stdout.buffer.write(b'invalid PNG');sys.exit(0)
     sys.stdout.buffer.write((root/'fixture.png').read_bytes())
 elif args and args[0]=='install':
     (root/'installed').touch();print('Success')
@@ -356,12 +389,54 @@ class ActualDriverHealthTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         evidence = root/'build/device-evidence'
         health = json.loads((evidence/'health-before-install/health.json').read_text())
-        self.assertTrue(health['passed']); self.assertEqual(len(health['readiness']['attempts']), 2)
+        self.assertTrue(health['passed']); self.assertEqual(len(health['readiness']['attempts']), 3)
         self.assertEqual(health['readiness']['attempts'][0]['errors'], [FOCUS_PENDING])
+        self.assertEqual(health['readiness']['attempts'][-1]['kind'], 'strict_confirmation')
         calls = [json.loads(line) for line in (root/'calls.txt').read_text().splitlines()]
         install_index = next(i for i, call in enumerate(calls) if call[0] == 'install')
         self.assertEqual(calls[:install_index].count(['shell','dumpsys','window']), 3)
         self.assertTrue(json.loads((evidence/'instrumentation-result.json').read_text())['passed'])
+
+    def test_actual_driver_retains_failed_confirmation_before_later_strict_health(self):
+        root, result = self.run_driver('focus_lost_during_confirmation')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        evidence = root/'build/device-evidence'; health_dir = evidence/'health-before-install'
+        health = json.loads((health_dir/'health.json').read_text())
+        attempts = health['readiness']['attempts']
+        self.assertTrue(health['passed']); self.assertEqual(len(attempts), 4)
+        self.assertEqual(attempts[1]['kind'], 'strict_confirmation')
+        self.assertEqual(attempts[1]['errors'], [FOCUS_PENDING])
+        self.assertEqual(attempts[-1]['decision'], 'ready')
+        for row in attempts:
+            observed = health_dir/row['report']
+            self.assertEqual(hashlib.sha256(observed.read_bytes()).hexdigest(), row['report_sha256'])
+        final_directory = (health_dir/attempts[-1]['report']).parent
+        self.assertEqual((health_dir/'windows.txt').read_bytes(), (final_directory/'windows.txt').read_bytes())
+        self.assertEqual((health_dir/'screen.png').read_bytes(), (final_directory/'screen.png').read_bytes())
+        calls = [json.loads(line) for line in (root/'calls.txt').read_text().splitlines()]
+        install_index = next(i for i, call in enumerate(calls) if call[0] == 'install')
+        self.assertEqual(calls[:install_index].count(['shell','dumpsys','window']), 4)
+
+    def test_confirmation_anr_or_corrupt_screenshot_stops_actual_driver_without_retry(self):
+        for mode in ('confirmation_anr', 'confirmation_png_failure'):
+            with self.subTest(mode=mode):
+                root, result = self.run_driver(mode)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertFalse((root/'installed').exists()); self.assertFalse((root/'instrumented').exists())
+                health_dir = root/'build/device-evidence/health-before-install'
+                health = json.loads((health_dir/'health.json').read_text())
+                self.assertFalse(health['passed']); self.assertEqual(len(health['readiness']['attempts']), 2)
+                self.assertEqual(health['readiness']['final_reason'], 'unhealthy_or_invalid_observation')
+                self.assertEqual(health['readiness']['attempts'][-1]['kind'], 'strict_confirmation')
+                calls = [json.loads(line) for line in (root/'calls.txt').read_text().splitlines()]
+                self.assertEqual(calls.count(['shell','dumpsys','window']), 2)
+                exit_diagnostics = next(i for i, call in enumerate(calls) if call[0] == 'pull')
+                self.assertEqual(calls[:exit_diagnostics].count(['exec-out','screencap','-p']), 1)
+                if mode == 'confirmation_png_failure':
+                    self.assertFalse(health['screenshot_complete_png'])
+                    self.assertEqual((health_dir/'screen.png').read_bytes(), b'invalid PNG')
+                else:
+                    self.assertEqual([event['kind'] for event in health['events']], ['anr'])
 
     def test_anr_or_reboot_during_readiness_stops_the_actual_driver_before_install(self):
         for mode in ('startup_then_anr', 'startup_then_reboot', 'reboot_after_ready'):
@@ -372,11 +447,11 @@ class ActualDriverHealthTest(unittest.TestCase):
                 evidence = root/'build/device-evidence'
                 health = json.loads((evidence/'health-before-install/health.json').read_text())
                 self.assertFalse(health['passed'])
+                self.assertFalse(health['readiness']['passed'])
+                self.assertEqual(health['readiness']['final_reason'], 'unhealthy_or_invalid_observation')
                 if mode == 'reboot_after_ready':
-                    self.assertTrue(health['readiness']['passed'])
-                    self.assertIn('Device boot identity changed after readiness before strict assessment', health['errors'])
-                else:
-                    self.assertEqual(health['readiness']['final_reason'], 'unhealthy_or_invalid_observation')
+                    self.assertEqual(health['readiness']['attempts'][-1]['kind'], 'strict_confirmation')
+                    self.assertIn('Device boot identity changed while waiting for readiness', health['errors'])
 
     def test_midrun_anr_or_recovered_stream_crash_fails_without_rewriting_junit_passes(self):
         for mode in ('post_anr','stream_only_crash'):

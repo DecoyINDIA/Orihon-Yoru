@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "phase": "baseline",
+  "api": 36,
+  "fingerprint": "Android\/sdk_phone64_x86_64\/emu64x:16\/BE2A.250530.026.D1\/13818094:userdebug\/test-keys",
+  "supported_abis": [
+    "x86_64"
+  ],
+  "time_zone": "Pacific\/Honolulu",
+  "local_date": "2026-12-03",
+  "observed_at": "2026-12-03T19:46:29.036341-10:00[Pacific\/Honolulu]",
+  "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2",
+  "actual_home_wallpaper_id": 2,
+  "actual_lock_wallpaper_id": 0,
+  "scene_id": 385,
+  "annual_history": {
+    "2026": {
+      "year": 2026,
+      "seed": "-9220001723697695464",
+      "used": [
+        385
+      ],
+      "date": "2026-12-03",
+      "scene": 385
+    }
+  },
+  "cycle": {
+    "generation": "0",
+    "used": [
+      385
+    ],
+    "scene": 385
+  },
+  "work_id": "7217735d-e015-431e-965c-aa0d374411be",
+  "work_state": "ENQUEUED",
+  "work_generation": 0,
+  "next_schedule_time_ms": 1796378400007,
+  "next_local_midnight_ms": 1796378400000,
+  "platform_job_id": 1,
+  "job_namespace": "androidx.work.systemjobscheduler",
+  "job_service": "com.orihon.yoru.debug\/androidx.work.impl.background.systemjob.SystemJobService",
+  "rotation_disabled_after_verification": false,
+  "scope": "Real disposable-device observations; not an exact-midnight, Doze, OEM or release-performance guarantee."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.data.RotationStoreTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-04T05:43:56.983Z" hostname="runnervmdxvd2" time="0.786">
+  <properties/>
+  <testcase name="checksumRoundTripPreservesEveryYearAndPreference" classname="com.orihon.yoru.data.RotationStoreTest" time="0.059"/>
+  <testcase name="outOfRangeSceneAndChangedSeedAreRejected" classname="com.orihon.yoru.data.RotationStoreTest" time="0.036"/>
+  <testcase name="corruptHistoryIsPreservedInsteadOfResettingItsSeed" classname="com.orihon.yoru.data.RotationStoreTest" time="0.034"/>
+  <testcase name="legacyHistoryMigratesWithoutLosingYearExclusionsSeedFavoritesOrOwnership" classname="com.orihon.yoru.data.RotationStoreTest" time="0.03"/>
+  <testcase name="interruptedApplyDoesNotConsumeHistoryAndRemainsDetectableAfterRestart" classname="com.orihon.yoru.data.RotationStoreTest" time="0.067"/>
+  <testcase name="decodedSetsDoNotShareMutableCallerInputs" classname="com.orihon.yoru.data.RotationStoreTest" time="0.055"/>
+  <testcase name="sameSceneReapplyRecoversOnlyAfterItsOwnTransactionWasCommitted" classname="com.orihon.yoru.data.RotationStoreTest" time="0.034"/>
+  <testcase name="modifiedPayloadFailsChecksum" classname="com.orihon.yoru.data.RotationStoreTest" time="0.03"/>
+  <testcase name="partialManualRecordIsRejectedAndFormerLeapArtIsAvailableEveryDay" classname="com.orihon.yoru.data.RotationStoreTest" time="0.048"/>
+  <testcase name="nullableAndBooleanFieldsDoNotCoerceWrongTypes" classname="com.orihon.yoru.data.RotationStoreTest" time="0.052"/>
+  <testcase name="committedApplyWithStaleJournalIsRecoveredWithoutDrawingAgain" classname="com.orihon.yoru.data.RotationStoreTest" time="0.044"/>
+  <testcase name="duplicateUsedScenesCannotSilentlyBecomeASet" classname="com.orihon.yoru.data.RotationStoreTest" time="0.057"/>
+  <testcase name="malformedAndUnsupportedVersionsAreRejected" classname="com.orihon.yoru.data.RotationStoreTest" time="0.021"/>
+  <testcase name="expandedCollectionIdsAndCycleSurviveRestart" classname="com.orihon.yoru.data.RotationStoreTest" time="0.017"/>
+  <testcase name="idempotentReapplyCannotBeMistakenForAnAlreadyCommittedTransaction" classname="com.orihon.yoru.data.RotationStoreTest" time="0.024"/>
+  <testcase name="interruptedCycleAdvanceRemainsUnconfirmedAfterProcessRestart" classname="com.orihon.yoru.data.RotationStoreTest" time="0.037"/>
+  <testcase name="correctedYearCanRecoverItsOwnEarlierUsedIds" classname="com.orihon.yoru.data.RotationStoreTest" time="0.041"/>
+  <testcase name="malformedCycleCannotSilentlyResetLongTermHistory" classname="com.orihon.yoru.data.RotationStoreTest" time="0.079"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

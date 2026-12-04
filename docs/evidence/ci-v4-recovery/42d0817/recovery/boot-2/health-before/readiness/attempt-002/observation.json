@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "phase": "before-install",
+  "boot_id": "381d3177-114a-429f-83f7-a58805f3cd3e",
+  "focused_windows": [
+    "Window{4fa6855 u0 com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}"
+  ],
+  "errors": [],
+  "events": [],
+  "snapshot_log_records": 19833,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2779163,
+      "sha256": "a62ee509e7fe691148e4baf02b65c2d4fa95ab863b6408d509f09c0c3c286986"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 53150,
+      "sha256": "c9bce04f77e96319da35c0faaa65bd35c8dec794496c1acb4f58a71977d40e69"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 184258,
+      "sha256": "04cd006f7d94a6f494d8fa69a10c48365ee46e3be20f14aabfbb6830f2304a66"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "041a66551684ef72acb69bed085f1c57c7e8584554ba9ddee66a4b199a702b1d"
+    }
+  }
+}

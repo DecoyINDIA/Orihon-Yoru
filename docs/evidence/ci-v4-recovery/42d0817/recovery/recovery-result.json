@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+  "passed": false,
+  "phases": [
+    {
+      "phase": "timezone-deadline",
+      "passed": true,
+      "prelaunch_snapshot": "prelaunch/timezone-deadline/attempt-004/snapshot.json",
+      "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2",
+      "boot_id": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+      "time_zone": "Pacific/Marquesas",
+      "local_date": "2026-12-03",
+      "next_midnight_epoch_ms": 1796376600000,
+      "jobs": [
+        {
+          "job_id": 3,
+          "identity": "androidx.work.systemjobscheduler:u0a150/3",
+          "work_id": "19ae8d53-6b25-4ae3-bdb5-b72b37af4bc5",
+          "work_generation": null,
+          "remaining_earliest_ms": 13404950,
+          "generation": 0,
+          "identity_source": "prelaunch_database_and_os_job",
+          "earliest_min_epoch_ms": 1796376599950,
+          "earliest_max_epoch_ms": 1796376600950,
+          "matches_next_midnight": true
+        }
+      ],
+      "helper_observation_sha256": "649ac3dcd0b1585e583ec14460177a67dfa896a4414323d00441f4dbe19274d7"
+    },
+    {
+      "phase": "timezone-forward",
+      "passed": true,
+      "prelaunch_snapshot": "prelaunch/timezone-forward/attempt-004/snapshot.json",
+      "history_sha256": "ec184be1f84509bf53556df8288589da3ae3c4fe05e29ec5e79c8cdec1710aea",
+      "boot_id": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+      "time_zone": "Pacific/Kiritimati",
+      "local_date": "2026-12-04",
+      "next_midnight_epoch_ms": 1796378400000,
+      "jobs": [
+        {
+          "job_id": 5,
+          "identity": "androidx.work.systemjobscheduler:u0a150/5",
+          "work_id": "34299b00-5c84-4c63-a537-3e9b5fdf3a3c",
+          "work_generation": null,
+          "remaining_earliest_ms": 15197962,
+          "generation": 0,
+          "identity_source": "prelaunch_database_and_os_job",
+          "earliest_min_epoch_ms": 1796378399962,
+          "earliest_max_epoch_ms": 1796378400962,
+          "matches_next_midnight": true
+        }
+      ],
+      "helper_observation_sha256": "f3afc91a24a01c10c57d869b22a9730a627d03823667e0092e4ee480ede93f98"
+    }
+  ],
+  "errors": [
+    "Observation command failed; inspect /home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/preflight.txt: {'command': ['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/tools/ci/device_health.py', '--phase', 'before-install', '--output', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/health-before'], 'timeout_seconds': 90, 'started_epoch_seconds': 1796363231.3999743, 'exit_code': 1, 'bytes': 274, 'sha256': '842e1377f1d6149a36449a1cd6dec2a7b46dc3c9c25c057f3136b9418f3b7efb', 'completed_epoch_seconds': 1796363236.7005}",
+    "Final system health: Observation command failed; inspect /home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/postflight.txt: {'command': ['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/tools/ci/device_health.py', '--phase', 'after-run', '--output', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/health-after', '--baseline', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/health-before/health.json', '--stream', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/continuous-logcat.txt', '--monitor', '/home/runner/work/Orihon-Yoru/Orihon-Yoru/build/recovery-evidence/boot-2/monitor.json'], 'timeout_seconds': 120, 'started_epoch_seconds': 1796363236.832213, 'exit_code': 1, 'bytes': 252, 'sha256': '2548eb5ba6e294f0ba758130c8eb47ceb1c8fb74d82b84adbb46b6a72a152d0f', 'completed_epoch_seconds': 1796363238.558577}"
+  ],
+  "scope": "Real API 36 timezone and reboot probe. No exact-time, Doze, OEM or physical-device guarantee.",
+  "baseline": {
+    "snapshot": "prelaunch/baseline/snapshot.json",
+    "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2"
+  },
+  "timezone_settings_restored": true
+}

@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "test": "largeTextAndShortLandscapeKeepControlsReachable",
+  "last_phase": "probe_closed",
+  "events": [
+    {
+      "phase": "font_change:start",
+      "elapsed_realtime_ms": 90615,
+      "details": {}
+    },
+    {
+      "phase": "font_change:waiting",
+      "elapsed_realtime_ms": 90658,
+      "details": {
+        "font_scale": 2,
+        "orientation": 1
+      }
+    },
+    {
+      "phase": "font_change:ready",
+      "elapsed_realtime_ms": 90979,
+      "details": {
+        "font_scale": 2,
+        "orientation": 1,
+        "requested_orientation": -1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731,
+        "window_width_px": 1080,
+        "window_height_px": 1920
+      }
+    },
+    {
+      "phase": "orientation_request",
+      "elapsed_realtime_ms": 90982,
+      "details": {
+        "requested_orientation": 0
+      }
+    },
+    {
+      "phase": "landscape:waiting",
+      "elapsed_realtime_ms": 90992,
+      "details": {
+        "font_scale": 2,
+        "orientation": 2
+      }
+    },
+    {
+      "phase": "landscape:ready",
+      "elapsed_realtime_ms": 91459,
+      "details": {
+        "font_scale": 2,
+        "orientation": 2,
+        "requested_orientation": 0,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411,
+        "window_width_px": 1920,
+        "window_height_px": 1080
+      }
+    },
+    {
+      "phase": "configuration_ready",
+      "elapsed_realtime_ms": 91460,
+      "details": {}
+    },
+    {
+      "phase": "compose_ready:start",
+      "elapsed_realtime_ms": 91473,
+      "details": {}
+    },
+    {
+      "phase": "compose_ready:complete",
+      "elapsed_realtime_ms": 91608,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight Apply:start",
+      "elapsed_realtime_ms": 91609,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight Apply:action",
+      "elapsed_realtime_ms": 91652,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 345
+      }
+    },
+    {
+      "phase": "scroll:Tonight Apply:complete",
+      "elapsed_realtime_ms": 91758,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:10-tonight-large-type-landscape:start",
+      "elapsed_realtime_ms": 91791,
+      "details": {}
+    },
+    {
+      "phase": "capture:10-tonight-large-type-landscape:complete",
+      "elapsed_realtime_ms": 91976,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight artwork:start",
+      "elapsed_realtime_ms": 91976,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Tonight artwork:action",
+      "elapsed_realtime_ms": 91982,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": -64
+      }
+    },
+    {
+      "phase": "scroll:Tonight artwork:complete",
+      "elapsed_realtime_ms": 92033,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:11-detail-large-type-landscape:start",
+      "elapsed_realtime_ms": 92467,
+      "details": {}
+    },
+    {
+      "phase": "capture:11-detail-large-type-landscape:complete",
+      "elapsed_realtime_ms": 92753,
+      "details": {}
+    },
+    {
+      "phase": "capture:12-apply-large-type-landscape:start",
+      "elapsed_realtime_ms": 93226,
+      "details": {}
+    },
+    {
+      "phase": "capture:12-apply-large-type-landscape:complete",
+      "elapsed_realtime_ms": 93737,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Apply HOME:start",
+      "elapsed_realtime_ms": 93749,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Apply HOME:action",
+      "elapsed_realtime_ms": 93766,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 458
+      }
+    },
+    {
+      "phase": "scroll:Apply HOME:complete",
+      "elapsed_realtime_ms": 93825,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:12b-apply-destinations-large-type-landscape:start",
+      "elapsed_realtime_ms": 94454,
+      "details": {}
+    },
+    {
+      "phase": "capture:12b-apply-destinations-large-type-landscape:complete",
+      "elapsed_realtime_ms": 94838,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Collection search:start",
+      "elapsed_realtime_ms": 95589,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Collection search:complete",
+      "elapsed_realtime_ms": 95603,
+      "details": {
+        "attempts": 0
+      }
+    },
+    {
+      "phase": "capture:13-collection-large-type-landscape:start",
+      "elapsed_realtime_ms": 96350,
+      "details": {}
+    },
+    {
+      "phase": "capture:13-collection-large-type-landscape:complete",
+      "elapsed_realtime_ms": 96505,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Rotation switch:start",
+      "elapsed_realtime_ms": 96712,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Rotation switch:complete",
+      "elapsed_realtime_ms": 96718,
+      "details": {
+        "attempts": 0
+      }
+    },
+    {
+      "phase": "scroll:Settings HOME:start",
+      "elapsed_realtime_ms": 96766,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Settings HOME:action",
+      "elapsed_realtime_ms": 96782,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 316
+      }
+    },
+    {
+      "phase": "scroll:Settings HOME:complete",
+      "elapsed_realtime_ms": 96837,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:14-settings-large-type-landscape:start",
+      "elapsed_realtime_ms": 97015,
+      "details": {}
+    },
+    {
+      "phase": "capture:14-settings-large-type-landscape:complete",
+      "elapsed_realtime_ms": 97169,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Privacy settings entry:start",
+      "elapsed_realtime_ms": 97170,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Privacy settings entry:action",
+      "elapsed_realtime_ms": 97183,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 1783
+      }
+    },
+    {
+      "phase": "scroll:Privacy settings entry:complete",
+      "elapsed_realtime_ms": 97240,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "scroll:Full privacy policy entry:start",
+      "elapsed_realtime_ms": 97603,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Full privacy policy entry:action",
+      "elapsed_realtime_ms": 97618,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 1144
+      }
+    },
+    {
+      "phase": "scroll:Full privacy policy entry:complete",
+      "elapsed_realtime_ms": 97737,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "scroll:Policy retention heading:start",
+      "elapsed_realtime_ms": 98316,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Policy retention heading:action",
+      "elapsed_realtime_ms": 98333,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 17145
+      }
+    },
+    {
+      "phase": "scroll:Policy retention heading:complete",
+      "elapsed_realtime_ms": 98386,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:15-policy-retention-large-type-landscape:start",
+      "elapsed_realtime_ms": 98416,
+      "details": {}
+    },
+    {
+      "phase": "capture:15-policy-retention-large-type-landscape:complete",
+      "elapsed_realtime_ms": 98626,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Policy contact heading:start",
+      "elapsed_realtime_ms": 98626,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Policy contact heading:action",
+      "elapsed_realtime_ms": 98632,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 5364
+      }
+    },
+    {
+      "phase": "scroll:Policy contact heading:complete",
+      "elapsed_realtime_ms": 98683,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "scroll:Policy support button:start",
+      "elapsed_realtime_ms": 98732,
+      "details": {}
+    },
+    {
+      "phase": "scroll:Policy support button:action",
+      "elapsed_realtime_ms": 98749,
+      "details": {
+        "attempt": 1,
+        "dx": 0,
+        "dy": 2140
+      }
+    },
+    {
+      "phase": "scroll:Policy support button:complete",
+      "elapsed_realtime_ms": 98801,
+      "details": {
+        "attempts": 1
+      }
+    },
+    {
+      "phase": "capture:16-policy-final-controls-large-type-landscape:start",
+      "elapsed_realtime_ms": 98940,
+      "details": {}
+    },
+    {
+      "phase": "capture:16-policy-final-controls-large-type-landscape:complete",
+      "elapsed_realtime_ms": 99140,
+      "details": {}
+    },
+    {
+      "phase": "layout_assertions_completed",
+      "elapsed_realtime_ms": 99153,
+      "details": {}
+    },
+    {
+      "phase": "restore_font:start",
+      "elapsed_realtime_ms": 99155,
+      "details": {}
+    },
+    {
+      "phase": "restore_font:waiting",
+      "elapsed_realtime_ms": 99169,
+      "details": {
+        "font_scale": 1,
+        "orientation": null
+      }
+    },
+    {
+      "phase": "restore_font:ready",
+      "elapsed_realtime_ms": 99535,
+      "details": {
+        "font_scale": 1,
+        "orientation": 2,
+        "requested_orientation": 0,
+        "screen_width_dp": 731,
+        "screen_height_dp": 411,
+        "window_width_px": 1920,
+        "window_height_px": 1080
+      }
+    },
+    {
+      "phase": "orientation_request",
+      "elapsed_realtime_ms": 99537,
+      "details": {
+        "requested_orientation": -1
+      }
+    },
+    {
+      "phase": "restore_orientation:waiting",
+      "elapsed_realtime_ms": 99544,
+      "details": {
+        "font_scale": 1,
+        "orientation": 1
+      }
+    },
+    {
+      "phase": "restore_orientation:ready",
+      "elapsed_realtime_ms": 100021,
+      "details": {
+        "font_scale": 1,
+        "orientation": 1,
+        "requested_orientation": -1,
+        "screen_width_dp": 411,
+        "screen_height_dp": 731,
+        "window_width_px": 1080,
+        "window_height_px": 1920
+      }
+    },
+    {
+      "phase": "restoration_completed",
+      "elapsed_realtime_ms": 100038,
+      "details": {}
+    },
+    {
+      "phase": "probe_closed",
+      "elapsed_realtime_ms": 100055,
+      "details": {}
+    }
+  ]
+}

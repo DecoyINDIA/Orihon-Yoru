@@ -1,0 +1,60 @@
+{
+  "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+  "files": [
+    {
+      "path": ".github/workflows/android.yml",
+      "bytes": 9376,
+      "sha256": "d35d6b882345aabb9952c31dec6ecaa0c31e80ffcf74daf5b6ddb90fb51487c4"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "bytes": 7588,
+      "sha256": "1721ed5824737d2eb35b400595c85cec8c773a64abef05b2f4b8e53b89c596f4"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "bytes": 60312,
+      "sha256": "c0591914ae13f4ede5308e331f8bd82b14f75e6f00e5cbcf7df01f89465ca629"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt",
+      "bytes": 6155,
+      "sha256": "a7d21b9800a2d028c49307f2cb9ce027c06e4502024293575874e9c315c44acd"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+      "bytes": 13394,
+      "sha256": "2a08792ebe67930573ac6ba9263c135e5db010f728c5fbb3b01519be45cb4a4d"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruRecoveryProbeTest.kt",
+      "bytes": 11870,
+      "sha256": "9720708ef682af5f4fe75db70503f5ecb96b181a8c9e57c7f53c641b07414dff"
+    },
+    {
+      "path": "tools/ci/run_recovery_probe.py",
+      "bytes": 40589,
+      "sha256": "2c9c47716e2ed93b98f765d04b488301ffadf4dff78b88d4f832098b28eb374a"
+    },
+    {
+      "path": "tools/ci/test_recovery_probe.py",
+      "bytes": 20261,
+      "sha256": "0e2083d5524a97beef770dacd00ebfc2574144b898be62cf59697b0fbe99c678"
+    },
+    {
+      "path": "tools/ci/device_health.py",
+      "bytes": 18052,
+      "sha256": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288"
+    },
+    {
+      "path": "tools/ci/device-test-plan.json",
+      "bytes": 1781,
+      "sha256": "a355c8c89a7a7c90c49ec48ed1578f0c1c0df9273144952d9afe593de99a982b"
+    },
+    {
+      "path": "catalogue/catalogue.json",
+      "bytes": 15790,
+      "sha256": "68a3849f20aa0d361a42a663934f1696dfbe55c79e4ac5b101cbc576aab69f2e"
+    }
+  ]
+}

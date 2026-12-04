@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-04T05:54:02.429010+00:00",
+  "source_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+  "source_tree": "6541c7bf976aaf4c1a1e058d95993df6adf30bff",
+  "workflow_run": {
+    "id": 47275810654,
+    "number": 25,
+    "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "id": 144849158521,
+        "name": "Tests, lint and debug artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 144850118246,
+        "name": "API 26 emulator smoke and screenshots",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 144850118294,
+        "name": "API 36 emulator smoke and screenshots",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 144850118359,
+        "name": "API 36 real timezone and reboot recovery",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  "scope": "Actual hosted development build and emulator evidence for this exact commit. Local artwork additions and the unpublished live-ownership/schema3 implementation are outside this run.",
+  "collection_at_build": {
+    "expected_artworks": 730,
+    "catalogue_scenes": 24,
+    "catalogue_sha256": "68a3849f20aa0d361a42a663934f1696dfbe55c79e4ac5b101cbc576aab69f2e",
+    "approved_count": 24,
+    "provisional_count": 0,
+    "remaining_count": 706,
+    "release_check": false,
+    "errors": []
+  },
+  "build": {
+    "job_id": 144849158521,
+    "passed": true,
+    "unit_reports": {
+      "core": {
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "app": {
+        "tests": 36,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "host_tests": {
+      "tests": 82,
+      "failures": 0,
+      "elapsed_seconds": 18.606,
+      "report": "hosted-harness-tests.txt"
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22
+    },
+    "android_test_compilation": "compileDebugAndroidTestKotlin succeeded with the three Compose1.13.0 v2 rule imports",
+    "artifacts": [
+      {
+        "path": "apk/debug/app-debug.apk",
+        "bytes": 45727825,
+        "sha256": "e92820f9052eef28a825a59af508e19eebac8772876944a6ce581df588d71705"
+      },
+      {
+        "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1194720,
+        "sha256": "06e0d4c1696b2fb435ad8d1335c434d00a70f557ed884fb4cce91fbebefa867a"
+      },
+      {
+        "path": "bundle/debug/app-debug.aab",
+        "bytes": 43743110,
+        "sha256": "fe52497572b56fc13a9a45a78439641603d7604c28b0939dfc2982859773dd27"
+      }
+    ],
+    "actual_apk_asset_check": {
+      "unique_scenes": 24,
+      "wallpapers_decoded_and_hashed": 24,
+      "thumbnails_decoded_and_hashed": 24,
+      "runtime_catalogue_sha256": "041a72514055046aecc379484c8190aec69906994ce4561eebf5c57ed052bf42",
+      "content_mode": "development_studies",
+      "delivery": "bundled"
+    }
+  },
+  "smoke_runs": [
+    {
+      "api": 26,
+      "job_id": 144850118246,
+      "passed": true,
+      "passed_count": 10,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "protocol_errors": [],
+      "all_expected_identities_complete": true,
+      "exact_build_manifest_match": true,
+      "boot_id_before": "539de396-0a4c-48f9-88b0-08457bb5a2e8",
+      "boot_id_after": "539de396-0a4c-48f9-88b0-08457bb5a2e8",
+      "health_before_passed": true,
+      "health_after_passed": true,
+      "health_events": [],
+      "instrumentation_sha256": "a5483b32812fcfa3821a625b1e2adb6893ea5d863c72ad065e9b04dcbee63441",
+      "configuration_restoration": {
+        "schema_version": 1,
+        "original_font_setting": null,
+        "original_requested_orientation": -1,
+        "original_orientation": 1,
+        "layout_assertions_completed": true,
+        "restoration_completed": true,
+        "scope": "Actual font and orientation restoration is recorded separately from layout assertions; no TalkBack or error-state claim.",
+        "restored_font_setting": null,
+        "restored_frame": {
+          "font_scale": 1,
+          "orientation": 1,
+          "requested_orientation": -1,
+          "screen_width_dp": 411,
+          "screen_height_dp": 659,
+          "window_width_px": 1080,
+          "window_height_px": 1920
+        },
+        "device_after_restoration": {
+          "api": 26,
+          "model": "Android SDK built for x86_64",
+          "fingerprint": "Android/sdk_phone_x86_64/generic_x86_64:8.0.0/OSR1.180418.004/4931640:userdebug/test-keys",
+          "application_id": "com.orihon.yoru.debug",
+          "version": "0.1.0-preview",
+          "ui_mode": 17,
+          "font_scale": 1,
+          "orientation": 1,
+          "screen_width_dp": 411,
+          "screen_height_dp": 659,
+          "process_pss_kib": 107893,
+          "managed_heap_used_bytes": 9382304,
+          "native_heap_allocated_bytes": 35059368,
+          "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile"
+        }
+      },
+      "screenshots_visually_inspected": [
+        "api26/screenshots/12b-apply-destinations-large-type-landscape.png",
+        "api26/screenshots/16-policy-final-controls-large-type-landscape.png"
+      ]
+    },
+    {
+      "api": 36,
+      "job_id": 144850118294,
+      "passed": true,
+      "passed_count": 10,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "protocol_errors": [],
+      "all_expected_identities_complete": true,
+      "exact_build_manifest_match": true,
+      "boot_id_before": "04697b82-7ec1-4a98-9f75-cac9939c1d53",
+      "boot_id_after": "04697b82-7ec1-4a98-9f75-cac9939c1d53",
+      "health_before_passed": true,
+      "health_after_passed": true,
+      "health_events": [],
+      "instrumentation_sha256": "8eb52026f843f949794024d117490340e67a1837c363a2a84c02501306d57a31",
+      "configuration_restoration": {
+        "schema_version": 1,
+        "original_font_setting": "1.0",
+        "original_requested_orientation": -1,
+        "original_orientation": 1,
+        "layout_assertions_completed": true,
+        "restoration_completed": true,
+        "scope": "Actual font and orientation restoration is recorded separately from layout assertions; no TalkBack or error-state claim.",
+        "restored_font_setting": "1.0",
+        "restored_frame": {
+          "font_scale": 1,
+          "orientation": 1,
+          "requested_orientation": -1,
+          "screen_width_dp": 411,
+          "screen_height_dp": 731,
+          "window_width_px": 1080,
+          "window_height_px": 1920
+        },
+        "device_after_restoration": {
+          "api": 36,
+          "model": "Android SDK built for x86_64",
+          "fingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+          "application_id": "com.orihon.yoru.debug",
+          "version": "0.1.0-preview",
+          "ui_mode": 17,
+          "font_scale": 1,
+          "orientation": 1,
+          "screen_width_dp": 411,
+          "screen_height_dp": 731,
+          "process_pss_kib": 139231,
+          "managed_heap_used_bytes": 10210000,
+          "native_heap_allocated_bytes": 30045712,
+          "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile"
+        }
+      },
+      "screenshots_visually_inspected": [
+        "api36/screenshots/04-collection-system-light.png",
+        "api36/screenshots/12b-apply-destinations-large-type-landscape.png"
+      ]
+    }
+  ],
+  "previous_failure_followup": {
+    "api26": "Styled-attribute gating and two-phase font restoration passed in this run; recorded absent font setting is restored to null and effective font scale to1.0.",
+    "api36": "The previously failing wallpaper/dialog and Tonight-selected test identities passed with unchanged single-click/assertion behavior. This observed pass does not independently prove the precise cause of the earlier navigation failure.",
+    "investigation": "docs/evidence/compose-v2-investigation.json"
+  },
+  "recovery": {
+    "job_id": 144850118359,
+    "passed": false,
+    "actual_passed_phases": [
+      {
+        "phase": "timezone-deadline",
+        "passed": true,
+        "prelaunch_snapshot": "prelaunch/timezone-deadline/attempt-004/snapshot.json",
+        "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2",
+        "boot_id": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+        "time_zone": "Pacific/Marquesas",
+        "local_date": "2026-12-03",
+        "next_midnight_epoch_ms": 1796376600000,
+        "jobs": [
+          {
+            "job_id": 3,
+            "identity": "androidx.work.systemjobscheduler:u0a150/3",
+            "work_id": "19ae8d53-6b25-4ae3-bdb5-b72b37af4bc5",
+            "work_generation": null,
+            "remaining_earliest_ms": 13404950,
+            "generation": 0,
+            "identity_source": "prelaunch_database_and_os_job",
+            "earliest_min_epoch_ms": 1796376599950,
+            "earliest_max_epoch_ms": 1796376600950,
+            "matches_next_midnight": true
+          }
+        ],
+        "helper_observation_sha256": "649ac3dcd0b1585e583ec14460177a67dfa896a4414323d00441f4dbe19274d7"
+      },
+      {
+        "phase": "timezone-forward",
+        "passed": true,
+        "prelaunch_snapshot": "prelaunch/timezone-forward/attempt-004/snapshot.json",
+        "history_sha256": "ec184be1f84509bf53556df8288589da3ae3c4fe05e29ec5e79c8cdec1710aea",
+        "boot_id": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+        "time_zone": "Pacific/Kiritimati",
+        "local_date": "2026-12-04",
+        "next_midnight_epoch_ms": 1796378400000,
+        "jobs": [
+          {
+            "job_id": 5,
+            "identity": "androidx.work.systemjobscheduler:u0a150/5",
+            "work_id": "34299b00-5c84-4c63-a537-3e9b5fdf3a3c",
+            "work_generation": null,
+            "remaining_earliest_ms": 15197962,
+            "generation": 0,
+            "identity_source": "prelaunch_database_and_os_job",
+            "earliest_min_epoch_ms": 1796378399962,
+            "earliest_max_epoch_ms": 1796378400962,
+            "matches_next_midnight": true
+          }
+        ],
+        "helper_observation_sha256": "f3afc91a24a01c10c57d869b22a9730a627d03823667e0092e4ee480ede93f98"
+      }
+    ],
+    "baseline": {
+      "local_date": "2026-12-03",
+      "time_zone": "Pacific/Honolulu",
+      "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2",
+      "next_midnight_epoch_ms": 1796378400000
+    },
+    "same_date_utc_deadline_delta_ms": -1800000,
+    "same_date_history_unchanged": true,
+    "forward_date": {
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "annual_used_before": [
+        385
+      ],
+      "annual_used_after": [
+        382,
+        385
+      ]
+    },
+    "real_reboot_command_executed": true,
+    "boot_id_before": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+    "boot_id_after": "381d3177-114a-429f-83f7-a58805f3cd3e",
+    "boot_id_changed": true,
+    "first_boot_health_passed": true,
+    "second_boot_health_passed": false,
+    "second_boot_health_errors": [
+      "No focused window is established before installation"
+    ],
+    "second_boot_postflight_errors": [
+      "Healthy pre-install boot identity was not preserved"
+    ],
+    "second_boot_health_events": [],
+    "observed_readiness_sequence": [
+      "valid null focus",
+      "preliminary launcher focus",
+      "strict capture null focus",
+      "later postflight launcher focus"
+    ],
+    "app_recovery_result_after_reboot": "unverified; health preflight stopped the probe before its reboot snapshot/verifier and rollback phase",
+    "timezone_settings_restored": true,
+    "raw_result": "recovery/recovery-result.json"
+  },
+  "pending_readiness_correction": {
+    "status": "local host tested; independent review and hosted verification pending",
+    "changes": [
+      "Keep preliminary readiness and strict confirmation inside one original60-second deadline.",
+      "Retain every confirmation; continue only valid boot/focus-pending observations on the same boot.",
+      "ANR/crash, malformed required data, screenshot failure, boot change or deadline expiry remains terminal.",
+      "Use the actual passing strict confirmation as the final health report; no app or recovery assertions changed."
+    ],
+    "host_tests": {
+      "tests": 87,
+      "failures": 0,
+      "elapsed_seconds": 34.095,
+      "report": "local-readiness-harness-tests.txt"
+    },
+    "source_files": [
+      {
+        "path": "tools/ci/device_health.py",
+        "sha256": "20bcbce86425d87870460a56a27a88b46c414cdacbc04731047048e2b86c9c94"
+      },
+      {
+        "path": "tools/ci/test_device_health.py",
+        "sha256": "d5b0ea4c18a6b37770647de58e01c5e56a50855246a4a15ea90f9da31b9fe115"
+      }
+    ]
+  },
+  "visual_review": {
+    "reviewer": "platform_research",
+    "inspected": [
+      "api26/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "api26/screenshots/16-policy-final-controls-large-type-landscape.png",
+      "api36/screenshots/04-collection-system-light.png",
+      "api36/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "recovery/boot-2/health-before/screen.png"
+    ],
+    "findings": "The two large-type destination dialogs retain all destinations and actions; the API26 policy capture retains support and Close; the API36 collection shows24 artworks and unobstructed search/filter/navigation. The reboot capture shows the launcher and wallpaper with no visible error dialog. Scroll-position clipping of preceding policy text is not a claim that every frame was reviewed.",
+    "limitations": "No approval is inferred for uninspected screenshots, physical displays, TalkBack, all OEMs or every possible configuration."
+  },
+  "artifact_archives": [
+    {
+      "id": 15814095444,
+      "name": "orihon-yoru-debug-42d0817ad39cfa7cde68fc54852156759db8858c",
+      "bytes": 90668797,
+      "sha256": "6ebdeeeb6a4010d4efe60ca0518963bd8c00e6815836eba656cfb3f6e82e2fe6",
+      "downloaded_and_verified": true,
+      "expires_at": "2026-12-18T05:44:30Z",
+      "local_raw_archive": "build/ci-42d0817/debug.zip"
+    },
+    {
+      "id": 15813690905,
+      "name": "device-api26-42d0817ad39cfa7cde68fc54852156759db8858c",
+      "bytes": 12429313,
+      "sha256": "db5bbbd3c50d44a9fef79d05447fe7e7380fb73af6ed1dc2b6c230f9bb5f3074",
+      "downloaded_and_verified": true,
+      "expires_at": "2026-12-18T05:47:10Z",
+      "local_raw_archive": "build/ci-42d0817/api26.zip"
+    },
+    {
+      "id": 15813157529,
+      "name": "device-api36-42d0817ad39cfa7cde68fc54852156759db8858c",
+      "bytes": 16779686,
+      "sha256": "89f06c1885583753b8c90dc55a5de07eb74f23e8c7ce2324cfd899dac0a820a8",
+      "downloaded_and_verified": true,
+      "expires_at": "2026-12-18T05:48:09Z",
+      "local_raw_archive": "build/ci-42d0817/api36.zip"
+    },
+    {
+      "id": 15813152447,
+      "name": "recovery-api36-42d0817ad39cfa7cde68fc54852156759db8858c",
+      "bytes": 13319234,
+      "sha256": "b40c78f3426ba71e366fb5f9005772179a076484faaefdbebfbf87b7c20f9041",
+      "downloaded_and_verified": true,
+      "expires_at": "2026-12-18T05:47:20Z",
+      "local_raw_archive": "build/ci-42d0817/recovery.zip"
+    },
+    {
+      "id": 15812319717,
+      "name": "verification-42d0817ad39cfa7cde68fc54852156759db8858c",
+      "bytes": 84697,
+      "sha256": "a760364b893530494d98c5e19014bf9dac8eec1823fc0041c37787e40f341dde",
+      "downloaded_and_verified": true,
+      "expires_at": "2026-12-18T05:44:29Z",
+      "local_raw_archive": "build/ci-42d0817/verification.zip"
+    }
+  ],
+  "public_evidence_policy": "Selected app reports, targeted observations and inspected screenshots are retained here. Broad raw system dumps/logs and full artifact archives remain in the local build directory or original CI retention; their hashes do not substitute for an inspected report.",
+  "unverified": [
+    "Successful hosted execution of the revised readiness loop.",
+    "Post-reboot prelaunch durable app/work state and rollback recovery.",
+    "The unpublished live-ownership/schema3 production correction.",
+    "A production730-artwork release, production signing, Play delivery, physical-device/OEM behavior, exact-time or Doze guarantees."
+  ],
+  "retained_files": [
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/core-unit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+      "bytes": 1356,
+      "sha256": "5ac28d090620c29ac4d6b9afd0779dde88cb4fce5d22add0d54474183da0df2a"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/core-unit/TEST-com.orihon.yoru.core.RotationTest.xml",
+      "bytes": 2995,
+      "sha256": "f8407506a42ff8187e728afbd18c2c9ffda8dc61fc9ffeb58b6257ea61be669f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/core-unit/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+      "bytes": 1104,
+      "sha256": "22d08e39db80ed8bfea3f5ff43c9482f409a51b99dbbc160ea6bcb9040747e03"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/app-unit/TEST-com.orihon.yoru.data.CatalogueReaderTest.xml",
+      "bytes": 1178,
+      "sha256": "4e4d7dd4a1c5d8657d681dff8980b87f35803e8fc7134016d4f4adf3e340bbef"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/app-unit/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+      "bytes": 1003,
+      "sha256": "bb2e30f4dc9d183895efe87c20dde26254ae1ba55c8da3d963128408a2c7a944"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/app-unit/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+      "bytes": 2796,
+      "sha256": "74409c75ad0106bf8bd373b66a0cd535c082aafbf9c4ec700369ee5c0fe8e509"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/app-unit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+      "bytes": 956,
+      "sha256": "21a262b6efa852443c96023d028da0de663baaf8567fcdb1a0325ced7e0eb1e5"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/app-unit/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+      "bytes": 804,
+      "sha256": "7b7767bb6dc0b18d087c3cd58385936ce98453a4e21606dfb7f77460adfac271"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/lint-results-debug.xml",
+      "bytes": 25257,
+      "sha256": "d16c6020055a53d728cf22beeeb0d4ccaa9b419ae25da62a6532e3446efa99f4"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/hosted-harness-tests.txt",
+      "bytes": 14146,
+      "sha256": "48373633a251d3927b19d9e641a712bb3d7d87c0c6856872c5634db21ef94d87"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/production-validation.json",
+      "bytes": 21200,
+      "sha256": "33c6f094878a0ddef67f64504874de59b3be7460ab5ea59235bfab940f2a794f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/device-artifacts.json",
+      "bytes": 2518,
+      "sha256": "2670d666896661acf03c00f89713c007760ea2eb746f8156fabea83a3d959a20"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/source-hashes.json",
+      "bytes": 2020,
+      "sha256": "dbf672547aeaff799c361d8ecdab6e6b6e0d53d49cb92febe232aaca1d9274b8"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/apk-asset-integrity.json",
+      "bytes": 13661,
+      "sha256": "5b6de1e1345ed571d69cd291f0d7e79a5f2477d5e36b88dfd520bfb73f5c3823"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/local-readiness-harness-tests.txt",
+      "bytes": 15139,
+      "sha256": "8ad8d51e4b2d574bc564f0249956cd90368068e03dafe8f4cdfb1fe3a9a8c9fc"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/device-junit.xml",
+      "bytes": 1375,
+      "sha256": "ce34c59a9e581de735df499505cae25bf6f2f5218f33c6a89d7593cc54dae0bd"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/device-outcome.json",
+      "bytes": 134,
+      "sha256": "ad33b6b137034df87ef8ba970bb6c19299435d6e0dda247779b61dcf2f1c988e"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/device-api.txt",
+      "bytes": 3,
+      "sha256": "20d2add851bf39edcc6b5e830930f962db7e19dffa2cab8610eed551eda6c302"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/instrumentation-result.json",
+      "bytes": 2412,
+      "sha256": "e2ade5d86bd6bc6c3eb8dc80b869b410d3f33be62f584d6984ee98546b9f6a85"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/instrumentation.txt",
+      "bytes": 6778,
+      "sha256": "a5483b32812fcfa3821a625b1e2adb6893ea5d863c72ad065e9b04dcbee63441"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/instrumentation-process-status.json",
+      "bytes": 41,
+      "sha256": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/verified-inputs.json",
+      "bytes": 2518,
+      "sha256": "2670d666896661acf03c00f89713c007760ea2eb746f8156fabea83a3d959a20"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/logcat-monitor.json",
+      "bytes": 109,
+      "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/health-before-install/health.json",
+      "bytes": 3359,
+      "sha256": "f8ac2da97e5f8ff20f8d31373407c1f411e4ae07093e1da8208882e13e2ab1ac"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/health-after-run/health.json",
+      "bytes": 2798,
+      "sha256": "8b685e8412d783477a30085c1db3b7543888df93f9d18b1455a604a28a29b7c8"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/configuration-restoration.json",
+      "bytes": 1225,
+      "sha256": "6bea201f82c0a855ac689bd815238835e748d5a422cc0f1ea59e12251ec0c540"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/daily-rotation-cycle.json",
+      "bytes": 819,
+      "sha256": "a733c5f273f18a0cf83b50073c480140d20c5a73644ff857106a86afb3805c6a"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/ordinary-worker.json",
+      "bytes": 1279,
+      "sha256": "a425ea09dea89e753f04d679cca3898f88f9fac30aa3872d166ce2b2df2fc9e4"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/memory-lifecycle.json",
+      "bytes": 3937,
+      "sha256": "57713ca5b346bea854d73d314723d1e66d6417881fa9fe4f2dcf91decbc11f58"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/wallpaper-apply.json",
+      "bytes": 866,
+      "sha256": "b1de29097b6ea627426d812b297036bb36bc6ca3da4e4daa2e6d2e331115472b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/wallpaper-destinations.json",
+      "bytes": 1232,
+      "sha256": "113a6c08fb2940225ed2b2d23bb7224b73dab3666951bfa4c016d026677d88c5"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/wallpaper-feedback.json",
+      "bytes": 1534,
+      "sha256": "d89c9b44601072befe4a7c5bc4e734665f5d5f9ddeb2afbdc640dd346ba6d8c7"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/observations/large-type-progress.json",
+      "bytes": 10673,
+      "sha256": "c26ee92c15f5c6f682de320cfbd9e8e247053b43034fdf2850029a7d8aad689e"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "bytes": 82289,
+      "sha256": "c4c3cc18507df03bf1eb39ea3e5cc9ef0bbdb34cf484cc295171a605614c8089"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/screenshots/12b-apply-destinations-large-type-landscape.json",
+      "bytes": 881,
+      "sha256": "f23808b3cb0952967d2e5b3cc70b106747c1b1b5b8fd45807286a17eb3210f78"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/screenshots/16-policy-final-controls-large-type-landscape.png",
+      "bytes": 126428,
+      "sha256": "3fc85c06831e3c0665906cf61f563f9d0cf7f4f5872ac5867727c2e1d0d5dcd3"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api26/screenshots/16-policy-final-controls-large-type-landscape.json",
+      "bytes": 883,
+      "sha256": "4ac0c11a9f55d1b129a7e021c0003c57a34ae1c679ff6bc6ee35279c27555fc8"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/device-junit.xml",
+      "bytes": 1375,
+      "sha256": "ce34c59a9e581de735df499505cae25bf6f2f5218f33c6a89d7593cc54dae0bd"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/device-outcome.json",
+      "bytes": 134,
+      "sha256": "ad33b6b137034df87ef8ba970bb6c19299435d6e0dda247779b61dcf2f1c988e"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/device-api.txt",
+      "bytes": 3,
+      "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/instrumentation-result.json",
+      "bytes": 2412,
+      "sha256": "758d51220bac7affe7f7ceef96f5a59a4c6972d42e69ff7d4b0d573e1265d571"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/instrumentation.txt",
+      "bytes": 6778,
+      "sha256": "8eb52026f843f949794024d117490340e67a1837c363a2a84c02501306d57a31"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/instrumentation-process-status.json",
+      "bytes": 41,
+      "sha256": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/verified-inputs.json",
+      "bytes": 2518,
+      "sha256": "2670d666896661acf03c00f89713c007760ea2eb746f8156fabea83a3d959a20"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/logcat-monitor.json",
+      "bytes": 109,
+      "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/health-before-install/health.json",
+      "bytes": 4138,
+      "sha256": "6451e78369e89d18bd66d9a44e1c7219c6a1d94807cfb252eb763715a895d327"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/health-after-run/health.json",
+      "bytes": 2821,
+      "sha256": "85f3347b406b86da2c692eede19643f6b48ddc72270162df0742643af8da2221"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/configuration-restoration.json",
+      "bytes": 1223,
+      "sha256": "574107414fead2405cb4aa6034f3173ad7412b548eaa66b83ee1281f4cea4518"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/daily-rotation-cycle.json",
+      "bytes": 813,
+      "sha256": "95eeaeeb7099f72bd6ccaa96fc67b23cf1c22a2db2baac938a2a4c7d188b4229"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/ordinary-worker.json",
+      "bytes": 1276,
+      "sha256": "fa4a8360357e1cf9489079550c1789bd61ed7d1e3b76096b0cb524739c6ae391"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/memory-lifecycle.json",
+      "bytes": 3939,
+      "sha256": "8e497f99f73e802c23b7b2011f108f231f7cd3ff8ba59d51c87930e6b0b7a60d"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/wallpaper-apply.json",
+      "bytes": 861,
+      "sha256": "b882625b86e449b2e36cc5954f20d4eba819402bf6f3095a07b28b312eb98bf9"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/wallpaper-destinations.json",
+      "bytes": 1227,
+      "sha256": "4f75be87aa64d37b346453f1b45649b9bacc5a48d72f244cd79f818459d71e47"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/wallpaper-feedback.json",
+      "bytes": 1534,
+      "sha256": "1db47c495947c31c9ade111b4efbc82ce1c9720ef5ba75f84d1aa4d88a1aec32"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/observations/large-type-progress.json",
+      "bytes": 10149,
+      "sha256": "4a930524ad2ee2fe013af6fffb9b063174005b774cc9de595ab43bffd06705ac"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/screenshots/04-collection-system-light.png",
+      "bytes": 515547,
+      "sha256": "f21883c2fcb60db9f2fdc01c14089f5758997e8150e3d17b63a4720dc4956a2f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/screenshots/04-collection-system-light.json",
+      "bytes": 859,
+      "sha256": "e97dd029708d4c8a0612de4f1728e131baaa4ff999016710aae3a0de55358fb1"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/screenshots/12b-apply-destinations-large-type-landscape.png",
+      "bytes": 75092,
+      "sha256": "1afda9666b356130dd166a3928bc6c3859fff8ffeee52c9115ac5c3ad01ff5ed"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/api36/screenshots/12b-apply-destinations-large-type-landscape.json",
+      "bytes": 876,
+      "sha256": "5a176edc722d2f494a7459e3175824c93b874cfba11823b7a6f166e43c38a922"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/recovery-result.json",
+      "bytes": 4100,
+      "sha256": "87baaa58b9a43e6274dec540d237774f177db7f975e3ac9eae6b9572abc29c07"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/verified-inputs.json",
+      "bytes": 2518,
+      "sha256": "2670d666896661acf03c00f89713c007760ea2eb746f8156fabea83a3d959a20"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/device/alarm-help.txt",
+      "bytes": 468,
+      "sha256": "5c9f6ee25b1bd07e2339a2241d8de1c5a8783913b7dba4389bbfe23cd7679af4"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/device/alarm-help.txt.command.json",
+      "bytes": 320,
+      "sha256": "0ca11b36b3c6cee37dfd0cb7ad74ff678196d085a028a425974efd47b00f10e5"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/device/api.txt",
+      "bytes": 3,
+      "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/device/fingerprint.txt",
+      "bytes": 85,
+      "sha256": "7f2f5174c2e469dae4c99ea26dc6949fa6a0b3cb4028ac07eb6983251215812a"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/device/original-timezone.txt",
+      "bytes": 8,
+      "sha256": "f0dcac7b1d721d2f68937a71f0229b4c4f88564fd711339951528889913cd85d"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/intentional-reboot/command.txt.command.json",
+      "bytes": 282,
+      "sha256": "0aeadd6d3cd9bccfb4b359fc273520bf0073e8478af3b1e608dfc0301dbb3c7b"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-1/health-before/health.json",
+      "bytes": 3383,
+      "sha256": "054881fdd4f8a57bfab98216427d716c3e6dcdfdc3dfe10ad0a1fec605bf12b0"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-1/health-after/health.json",
+      "bytes": 2821,
+      "sha256": "8a81df7bbe4ecbff69adcb5e75a46f2fc75f3ff2cc57b82346c9cb8c07a92a1a"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-1/monitor.json",
+      "bytes": 121,
+      "sha256": "4eee01b21b62b9b83374dfdef1abe31d3aaa85ab84b55016bcd195a97c0b4429"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/health-before/health.json",
+      "bytes": 4618,
+      "sha256": "f27eb767c11ca5f4608ba556264cfa53151ff63aa104515b1e4174da44a8a260"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/health-after/health.json",
+      "bytes": 3750,
+      "sha256": "2a8829c14b9d8ebefd7cc7a14893617b9534ec3801c2fa1f819949ef467be70e"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/monitor.json",
+      "bytes": 121,
+      "sha256": "4eee01b21b62b9b83374dfdef1abe31d3aaa85ab84b55016bcd195a97c0b4429"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/preflight.txt",
+      "bytes": 274,
+      "sha256": "842e1377f1d6149a36449a1cd6dec2a7b46dc3c9c25c057f3136b9418f3b7efb"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/postflight.txt",
+      "bytes": 252,
+      "sha256": "2548eb5ba6e294f0ba758130c8eb47ceb1c8fb74d82b84adbb46b6a72a152d0f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/health-before/readiness/attempt-001/observation.json",
+      "bytes": 2184,
+      "sha256": "d1f16bbd114e89393cf76f65ecbbadb85b74fd5d07c5b45ecfeaa8076eff3695"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/health-before/readiness/attempt-002/observation.json",
+      "bytes": 2209,
+      "sha256": "6eaded771598324bf7ba1fd71fda5350b5690c5d62fd85704e0ab0c4f82a5541"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/boot-2/health-before/screen.png",
+      "bytes": 1352308,
+      "sha256": "85b13ccfe34cc1a3cfa2238763fda3dd44d29f46f4835157c6786018a90cb7dc"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/baseline/phase-plan.json",
+      "bytes": 255,
+      "sha256": "2f3e99ed523af46d9e9f346e07e0989da6f61db7692138a61e320cf7f372ff61"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/baseline/result.json",
+      "bytes": 555,
+      "sha256": "6734296ff0acc373442e88e467063cf60ef2f9b9c4a31df407fea9ebb725e15a"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/baseline/junit.xml",
+      "bytes": 232,
+      "sha256": "f4edc81b02fa24508e6ee04d73718b5ebaacad0e6c291a3f56108549762d06c8"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/baseline/observation.json",
+      "bytes": 1336,
+      "sha256": "7d8aeb9683fc416668bedde29476c5b379ec53ee003b51136ba36d46857e5b99"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/baseline/raw.txt",
+      "bytes": 725,
+      "sha256": "b245081519bc4d635ff16f4a70631aa640ded7aad527925057c4d831bbc90280"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/baseline/snapshot.json",
+      "bytes": 1581,
+      "sha256": "f334668833944a266088334c3847b49638a88e782a7b20cf6cc32df13653ca6d"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/baseline/history.json",
+      "bytes": 622,
+      "sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/baseline/work-database/database-observation.json",
+      "bytes": 1486,
+      "sha256": "1712e6c713198f74edaf851ded667f74dd8823585d6c6640b67408c1d468abea"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-deadline/phase-plan.json",
+      "bytes": 254,
+      "sha256": "d2329d773afbfbb28b95601e7da1c540fbf754761509d084f753292115a0a0a4"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-deadline/result.json",
+      "bytes": 554,
+      "sha256": "43a436e389a1a296812f20b1494766810158322610ab0d10f020867e46893f39"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-deadline/junit.xml",
+      "bytes": 231,
+      "sha256": "e0d51af6d2555249644d49dae2ea33a57660e577e19a3bbf5ea7dfefe14f4583"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-deadline/observation.json",
+      "bytes": 1347,
+      "sha256": "649ac3dcd0b1585e583ec14460177a67dfa896a4414323d00441f4dbe19274d7"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-deadline/raw.txt",
+      "bytes": 723,
+      "sha256": "0c258474b91ea340d2b90c6daf74c4f7b73f92c7ced06cf3dc1ccb9156e7c36d"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-deadline/attempt-004/snapshot.json",
+      "bytes": 1603,
+      "sha256": "26e875811bcc09ea7af13c3567be235b6b30e2b77a77e48a5f40a16c65530f83"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-deadline/attempt-004/history.json",
+      "bytes": 622,
+      "sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-deadline/attempt-004/work-database/database-observation.json",
+      "bytes": 1490,
+      "sha256": "6291ce7a6530edaf065e753c5628b5c1cd6bf6ded46734a4add62d2447a57a8f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-forward/phase-plan.json",
+      "bytes": 254,
+      "sha256": "d2329d773afbfbb28b95601e7da1c540fbf754761509d084f753292115a0a0a4"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-forward/result.json",
+      "bytes": 554,
+      "sha256": "e0473dbb9076f3d9a0854a9921237b45f5a61e4b5dbd8b5ca45ef59c12e4945f"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-forward/junit.xml",
+      "bytes": 231,
+      "sha256": "e0d51af6d2555249644d49dae2ea33a57660e577e19a3bbf5ea7dfefe14f4583"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-forward/observation.json",
+      "bytes": 1372,
+      "sha256": "f3afc91a24a01c10c57d869b22a9730a627d03823667e0092e4ee480ede93f98"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/instrumentation/timezone-forward/raw.txt",
+      "bytes": 723,
+      "sha256": "8610a76406ac7c00051e07f60efbb4cdb213d8a4c82c5af31de84f75c3f7d780"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-forward/attempt-004/snapshot.json",
+      "bytes": 1631,
+      "sha256": "d09cdd1e442fd01adc3766ffba9ca7554f4259972098d7bcf8c672d1d70e1381"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-forward/attempt-004/history.json",
+      "bytes": 630,
+      "sha256": "ec184be1f84509bf53556df8288589da3ae3c4fe05e29ec5e79c8cdec1710aea"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/prelaunch/timezone-forward/attempt-004/work-database/database-observation.json",
+      "bytes": 1490,
+      "sha256": "fb673603fa13b9ff667bb2fd4f61a242c6b38c1cbe9efe8cd73b544190b98733"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/initial/set-timezone.txt.command.json",
+      "bytes": 348,
+      "sha256": "4847c0c575c17f521b9eeac17e9674c2517e136926b1b4ca3e5ed955dfde8730"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/initial/actual-zone.txt",
+      "bytes": 17,
+      "sha256": "b5d4ba7f1f37ff8e31df775692b31bca5d555f3d2e53e69200063ab50c9b7a4c"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/same-date-deadline/set-timezone.txt.command.json",
+      "bytes": 349,
+      "sha256": "b733b50d94ac91e2a34a475e9c9138cda333adc88323617d14c6b1ce32882bf7"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/same-date-deadline/actual-zone.txt",
+      "bytes": 18,
+      "sha256": "a9bd330615cd89e8e0784e7e858d83393c9119d7e9f1332f089368c75256aa42"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/forward/set-timezone.txt.command.json",
+      "bytes": 350,
+      "sha256": "5613f10a5a22c523e77155551c075ca6e6b9c7479e5594cde665a1517b114a20"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/forward/actual-zone.txt",
+      "bytes": 19,
+      "sha256": "b1cf00310c159f3afbcdd9dab54bd7e8054afcd721fabd22d0c7eb2222354467"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/restore-original/set-timezone.txt.command.json",
+      "bytes": 340,
+      "sha256": "6293e45474675a00cd3ea7578df566c6790630409a5133c7b20c3f339772883d"
+    },
+    {
+      "path": "docs/evidence/ci-v4-recovery/42d0817/recovery/timezone-commands/restore-original/actual-zone.txt",
+      "bytes": 8,
+      "sha256": "f0dcac7b1d721d2f68937a71f0229b4c4f88564fd711339951528889913cd85d"
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "schema_version": 2,
+  "expected_artworks": 730,
+  "catalogue_scenes": 24,
+  "categories": 15,
+  "catalogue_sha256": "68a3849f20aa0d361a42a663934f1696dfbe55c79e4ac5b101cbc576aab69f2e",
+  "approved_count": 24,
+  "provisional_count": 0,
+  "remaining_count": 706,
+  "release_check": false,
+  "errors": [],
+  "approved_scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "067",
+    "259",
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "373",
+    "374",
+    "375",
+    "376",
+    "378",
+    "379",
+    "380",
+    "381",
+    "382",
+    "383",
+    "384",
+    "385"
+  ],
+  "provisional_scene_ids": [],
+  "verified_records": {
+    "001": {
+      "metadata_sha256": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+      "review_sha256": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25"
+    },
+    "013": {
+      "metadata_sha256": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+      "review_sha256": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab"
+    },
+    "037": {
+      "metadata_sha256": "b1306d112dd939e2a5f1c0cbdb66cd3a74b8a5f9523016dc13e082507205b43c",
+      "review_sha256": "6cc11a3c6f7a612adc665c03f630815c868eeecb85c4269704e20f96b404df55"
+    },
+    "061": {
+      "metadata_sha256": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+      "review_sha256": "b7b1e9bbdeec6b9a4a501a45ec889a88bd0b31852c0b0c32578c1f6e01d8aabd"
+    },
+    "067": {
+      "metadata_sha256": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+      "review_sha256": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c"
+    },
+    "259": {
+      "metadata_sha256": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+      "review_sha256": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2"
+    },
+    "367": {
+      "metadata_sha256": "6888344c0c7c119fba9a76c6fb145271beb86c6ac6c46e2bef5b47838b6f5453",
+      "review_sha256": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4"
+    },
+    "368": {
+      "metadata_sha256": "55fdb607a8bc624bf2a40f6e608347e20105e408986ca411cd9732a196837cad",
+      "review_sha256": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2"
+    },
+    "369": {
+      "metadata_sha256": "4506746dd4e803580861a74b5d17963ba345ae86cf05a779ace95b767cd68acc",
+      "review_sha256": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24"
+    },
+    "370": {
+      "metadata_sha256": "b49b60d7403f61d6d66165eecb18b489707e3d41fbaf91edab580ef0de3bb743",
+      "review_sha256": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a"
+    },
+    "371": {
+      "metadata_sha256": "8078bffc3db1af140ab4df83d98a7828cad6ed105ace881afde57fc4de8090fa",
+      "review_sha256": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be"
+    },
+    "372": {
+      "metadata_sha256": "0cf831418552c6309d50fabcef69262fc0428879bd27503a6d6922e44ea2a0ff",
+      "review_sha256": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe"
+    },
+    "373": {
+      "metadata_sha256": "30b70de556d9f2483dcda632a69a8dc28302786f0cca7b92f651afeaddb85b70",
+      "review_sha256": "aada9fbcc7969000aeb341e591ff2720f14a113bbff4d17bfd4f8936c65571fe"
+    },
+    "374": {
+      "metadata_sha256": "3cf1d6a0eb8c38714973d5bc24506a968e91587c0aeb3611d96ef8dd1214b37f",
+      "review_sha256": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be"
+    },
+    "375": {
+      "metadata_sha256": "e22160fa5ec5939a156cfce17affc891375fdfcad42e2f8a65b7e3a1baf4cb3a",
+      "review_sha256": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd"
+    },
+    "376": {
+      "metadata_sha256": "12b88667bd4f6b1a13c7627ead56dd6d10e196a7aa0543d28c36cdc81940b9c0",
+      "review_sha256": "ad279e89df537037b86204dd2b864efed5c7480310c94f46a716650dad920fa3"
+    },
+    "378": {
+      "metadata_sha256": "2ae8d24fbf40c392da94736583fb83e07346ff339e34aa8729de7dd438fcbb39",
+      "review_sha256": "4cd0d42d61f006fd01b8e72b1c80576db3d8f927d452dcbba21c4f643887debd"
+    },
+    "379": {
+      "metadata_sha256": "7b2856428bf067f071234b6c633ee2a35af6dbd7a1202feb5dfb25fa9ea8acdd",
+      "review_sha256": "0b7f2fe288fd8994f9404d550b06e7baa13b1ee403568d04c3700d51a433ce15"
+    },
+    "380": {
+      "metadata_sha256": "cae9311178c70f5e07b6acab8f54942450f8ed1937aab7ba58b21b312096a711",
+      "review_sha256": "dc04846a8700e89d68ae8559ddffce44f5ff0b5b574025a771ebf2e95255b995"
+    },
+    "381": {
+      "metadata_sha256": "47058a5aae85b18fb6ba9270ac8fbec83b36310fd8054a144bb220ad47907b4e",
+      "review_sha256": "e2d982b34f4179f39788c0416050e4bda3b78c1f1eed7d997aef00576533d87e"
+    },
+    "382": {
+      "metadata_sha256": "df37e05303171650518a1a0fe76146ead773a56a8ff72cbb2536ee76be1e40cb",
+      "review_sha256": "4dec5d55b6f9797be18fc3813d007d362875738efa850070212bf590b8f51f12"
+    },
+    "383": {
+      "metadata_sha256": "1d5654632f74904f2e1c2683f82de8b57d047dbc8531476c2fa188b0a9aa856e",
+      "review_sha256": "7e069320227ae2f74c798884041d541921ab6cd9e745967e802d01e46f7cabc5"
+    },
+    "384": {
+      "metadata_sha256": "404c53d8ac73f95e50335a5eb4c7437248a2bbb32423f36f515b1b3f62b60dc1",
+      "review_sha256": "e4d6b200a17ae6e05c9ee68e4b846aeb702b50d4af848d3c6d1b3545cc9ba787"
+    },
+    "385": {
+      "metadata_sha256": "52344fd59a3ee841159988063c5f6b073e24e6e4e7dcda9b10ce05032763b9a2",
+      "review_sha256": "cb1544b1fdf6e179343310e00ecf8447b585a09f0c1462d186fcf5beb4e3a678"
+    }
+  },
+  "asset_metrics": {
+    "001": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "3c8dc3ebc66002ac0602465e8799b4b7072fb25664ede277c10fc5712faf018d",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.4146,
+        "lower_region_mean_absolute_rgb_difference": 1.66658,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "013": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "fc361b9dd9a2f12b5845a48a570752e09071b629696fed63d286cd4d235d3f5a",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.4769,
+        "lower_region_mean_absolute_rgb_difference": 1.70788,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "037": {
+      "native_dimensions": [
+        817,
+        1926
+      ],
+      "master_dimensions": [
+        810,
+        1800
+      ],
+      "wallpaper_dimensions": [
+        810,
+        1800
+      ],
+      "decoded_wallpaper_sha256": "b87db023f614dba9951a0ff90462a24eaccb7891b6d9ef0649ef9d7006c745ff",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.09902,
+        "lower_region_mean_absolute_rgb_difference": 1.19716,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "061": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "dbf7dcfe0f2e402e48d6ec31e27384e7a834be0212fa13006f6153e68a993ce2",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 2.34177,
+        "lower_region_mean_absolute_rgb_difference": 2.83278,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "067": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "dc10cbbe73ea69414ac4407e088b48b823245eaeb92be63321a7b042a3c1f32d",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.68424,
+        "lower_region_mean_absolute_rgb_difference": 2.01551,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "259": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "d1a83bf2cc40f7666a358927559c691d81ff0a273a28afc217e1d03c0d5be713",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 0.86756,
+        "lower_region_mean_absolute_rgb_difference": 1.02613,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "367": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "dfe538bbf070e7f266723c5052200ab17a55aefcce0aae4798b5ed664a666b8b",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.62405,
+        "lower_region_mean_absolute_rgb_difference": 1.79888,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "368": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "886bc00e84f6ec0fec42f72349a293dd6be41bd029c68f0e33b8a6978374de3f",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.33436,
+        "lower_region_mean_absolute_rgb_difference": 1.4397,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "369": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "3aa0f0cabea25a8135d5a4db9824263d2f60f95d6c476eea51c6544b129c3d38",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.58551,
+        "lower_region_mean_absolute_rgb_difference": 1.75593,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "370": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "9598aedd27d6385c4386aa6f79e007dd8216135e0b673602675f09f5bcaebbe4",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.1574,
+        "lower_region_mean_absolute_rgb_difference": 1.28963,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "371": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "21f2e9335e14460d62ab10a0ce9f2555451c6764a667f015dc01a4b568b2a4b0",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.18945,
+        "lower_region_mean_absolute_rgb_difference": 1.25539,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "372": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "a83df7105b6ca4e0d05889b39a0040a7f6d9cf1958b4e270c6b2d248e70176fa",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.48507,
+        "lower_region_mean_absolute_rgb_difference": 1.60876,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "373": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "0d521b237fbc78c4299e63838a528e05bd007776040d38890c3383706c585237",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 0.87282,
+        "lower_region_mean_absolute_rgb_difference": 0.77058,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "374": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "c94c6eb01646b9306a1a3a237ec795ecc55be404706cebe0e77823b0b6f8c209",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.09624,
+        "lower_region_mean_absolute_rgb_difference": 1.12983,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "375": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "cea7c67996c452c41a87395abf137a5bad9065572254bc2e1f4edbd98423aebe",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.26541,
+        "lower_region_mean_absolute_rgb_difference": 1.27658,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "376": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "a615040024d4ffa432704b1cdd911a06179ff1f56e804430bc4292dedf654cdd",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.23187,
+        "lower_region_mean_absolute_rgb_difference": 1.29683,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "378": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "fc439a16479b3b094c069d6d08636625bf3e025b40f7b0c0f469340b7e9c2e78",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 0.99212,
+        "lower_region_mean_absolute_rgb_difference": 1.10495,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "379": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "6de037a3a0d9b7e4a85442f65542dcb89e67017efa84e69701929ef86e2fb104",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.03219,
+        "lower_region_mean_absolute_rgb_difference": 1.15307,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "380": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "f3f73834f1a398d3eaf9e5b2826269757ab51652fb0a313da523cfc6ea8d9c3f",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 0.88264,
+        "lower_region_mean_absolute_rgb_difference": 0.95942,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "381": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "d5c9891f98a2ac61b8fbdab539bc7759963662ff72eda06c2a7e72857a68b459",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.01376,
+        "lower_region_mean_absolute_rgb_difference": 1.07531,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "382": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "785fd7a1f18f8f9f467acda0d90e31cf2b9eb2b2f8c0ce01e02e2160d9fbbe73",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.01465,
+        "lower_region_mean_absolute_rgb_difference": 1.03414,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "383": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "bb2a823e5964360c0cc3728119b0feab993769730d7e8dc9cc2e846d1f0e2569",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.05621,
+        "lower_region_mean_absolute_rgb_difference": 1.09268,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "384": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "e52fe8ac85d589a36004dce6b0eb735e821bfaecbd188b4f0ddf2413b803cab1",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.0328,
+        "lower_region_mean_absolute_rgb_difference": 1.16476,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    },
+    "385": {
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "master_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "decoded_wallpaper_sha256": "befb7685724e57e97bdd7ccd1ee1422751741ad12d24b386221aca23fd1bb3bc",
+      "thumbnail_correspondence": {
+        "mean_absolute_rgb_difference": 1.0168,
+        "lower_region_mean_absolute_rgb_difference": 1.09576,
+        "method": "LANCZOS full-frame resize; RGB difference on 0\u2013255 scale",
+        "limits": "Detects gross mismatches only; actual thumbnail inspection is still required"
+      }
+    }
+  }
+}

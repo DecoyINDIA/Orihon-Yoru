@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "phase": "before-install",
+  "boot_id": "539de396-0a4c-48f9-88b0-08457bb5a2e8",
+  "focused_windows": [
+    "Window{f880300 u0 com.android.launcher3/com.android.launcher3.Launcher}"
+  ],
+  "errors": [],
+  "events": [],
+  "snapshot_log_records": 7441,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 822049,
+      "sha256": "2f077b0383c2f7132555d5e8a152f050191026c2d9c5c4056d9b78c5e34474d5"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 14568,
+      "sha256": "e598ae84b0f8ef95e8972b6f99c0c68de8f1b5442518ba3db399a3787c74517f"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 67658,
+      "sha256": "8c9f191c7b85a9053ddbf22960a79b27a43b5eb074a7613e058631e11cf3a242"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "608c8e9f8545df11e0d65d1836f570cbceca5b33d3bb3c8e5c3a5907e35e151a"
+    },
+    "screen.png": {
+      "command": [
+        "adb",
+        "exec-out",
+        "screencap",
+        "-p"
+      ],
+      "stdout": "screen.png",
+      "stderr": "screen.png.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 459666,
+      "sha256": "6f3b05c44ab1dc5a1cb07e5f341a285d12d92fc4713a3f94182d306df0bc2c38"
+    }
+  },
+  "screenshot_complete_png": true,
+  "readiness": {
+    "passed": true,
+    "timeout_seconds": 59.99999624399999,
+    "poll_interval_seconds": 1.0,
+    "attempts": [
+      {
+        "number": 1,
+        "elapsed_seconds": 0.28686833300000103,
+        "report": "readiness/attempt-001/observation.json",
+        "report_sha256": "041a4838e98069de66369cb29535e3f120ad0040ef15eab7322805fd51fca36e",
+        "errors": [],
+        "decision": "ready"
+      }
+    ],
+    "boot_id": "539de396-0a4c-48f9-88b0-08457bb5a2e8",
+    "final_reason": "ready",
+    "elapsed_seconds": 0.28704155799999853
+  },
+  "status": "healthy",
+  "scope": "System/emulator observation only. JUnit counts remain in instrumentation-result.json. No logs cleared, dialogs dismissed or launcher disabled; screenshot CRCs do not confer visual approval."
+}

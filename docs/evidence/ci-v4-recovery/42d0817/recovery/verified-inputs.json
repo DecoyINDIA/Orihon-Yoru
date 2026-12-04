@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+  "test_plan": {
+    "schema_version": 1,
+    "instrumentation": "com.orihon.yoru.debug.test/androidx.test.runner.AndroidJUnitRunner",
+    "expected_tests": [
+      {
+        "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+        "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "fullScreenRestoresStateAndReturnsToDetails"
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "collectionFiltersSurviveTabsAndResetEmptyResults"
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain"
+      }
+    ],
+    "recovery_tests": [
+      {
+        "class": "com.orihon.yoru.YoruRecoveryProbeTest",
+        "method": "prepareAutomaticRecovery"
+      },
+      {
+        "class": "com.orihon.yoru.YoruRecoveryProbeTest",
+        "method": "verifyAutomaticRecovery"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 45727825,
+      "sha256": "e92820f9052eef28a825a59af508e19eebac8772876944a6ce581df588d71705"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1194720,
+      "sha256": "06e0d4c1696b2fb435ad8d1335c434d00a70f557ed884fb4cce91fbebefa867a"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 43743110,
+      "sha256": "fe52497572b56fc13a9a45a78439641603d7604c28b0939dfc2982859773dd27"
+    }
+  ]
+}

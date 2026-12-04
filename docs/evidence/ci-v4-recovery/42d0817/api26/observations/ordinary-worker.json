@@ -1,0 +1,31 @@
+{
+  "api": 26,
+  "model": "Android SDK built for x86_64",
+  "fingerprint": "Android\/sdk_phone_x86_64\/generic_x86_64:8.0.0\/OSR1.180418.004\/4931640:userdebug\/test-keys",
+  "application_id": "com.orihon.yoru.debug",
+  "version": "0.1.0-preview",
+  "ui_mode": 17,
+  "font_scale": 1,
+  "orientation": 1,
+  "screen_width_dp": 411,
+  "screen_height_dp": 659,
+  "process_pss_kib": 95077,
+  "managed_heap_used_bytes": 9513008,
+  "native_heap_allocated_bytes": 31296592,
+  "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile",
+  "worker": "com.orihon.yoru.platform.RotationWorker",
+  "work_id": "7bd0fe97-5757-4eb6-a90f-23263e0cd778",
+  "observed_platform_job_id": 0,
+  "state": "SUCCEEDED",
+  "run_attempt_count": 1,
+  "requested_permissions": [
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.SET_WALLPAPER",
+    "android.permission.WAKE_LOCK",
+    "com.orihon.yoru.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "history_unchanged": true,
+  "wallpaper_ids_unchanged": true,
+  "observed_enqueue_to_completion_ms": 13156,
+  "scope": "OS accepted an unconstrained ordinary job and the real RotationWorker completed; foreground execution is allowed. This is not an exact-time or Doze guarantee."
+}

@@ -189,8 +189,11 @@ def wait_for_readiness(output: Path, *, deadline: float, clock=None, pause=None,
                        observe=None) -> tuple[dict, dict, Path]:
     """Retry only valid boot/focus-pending snapshots; never retry a health failure.
 
-    The same deadline covers every adb observation, pause and the subsequent
-    strict pre-install capture. Each attempted observation is retained.
+    The same deadline covers every preliminary observation, strict confirmation
+    and pause. A preliminary ready observation is never the final proof: the
+    following complete capture must also pass, including its screenshot. Valid
+    boot/focus-pending confirmation captures return to readiness observation.
+    Each attempted observation is retained, including failed confirmations.
     Injectable clock/observer boundaries support deterministic host fixtures.
     """
     clock = clock or time.monotonic
@@ -202,6 +205,7 @@ def wait_for_readiness(output: Path, *, deadline: float, clock=None, pause=None,
              'boot_id': None, 'final_reason': None}
     last_report = None
     last_directory = output / 'readiness'
+    confirming = False
     while True:
         if state['attempts'] and clock() >= deadline:
             state['final_reason'] = 'deadline_exceeded'
@@ -209,7 +213,7 @@ def wait_for_readiness(output: Path, *, deadline: float, clock=None, pause=None,
         last_directory = output / 'readiness' / f"attempt-{len(state['attempts']) + 1:03d}"
         last_directory.mkdir(parents=True, exist_ok=False)
         last_report = observe(last_directory, phase='before-install', deadline=deadline,
-                              include_screen=False)
+                              include_screen=confirming)
         observed_boot = last_report.get('boot_id')
         if state['boot_id'] is None and isinstance(observed_boot, str) and BOOT_ID.fullmatch(observed_boot):
             state['boot_id'] = observed_boot
@@ -218,25 +222,29 @@ def wait_for_readiness(output: Path, *, deadline: float, clock=None, pause=None,
             last_report['passed'] = False
         if clock() >= deadline:
             state['final_reason'] = 'deadline_exceeded'
-        elif last_report['passed']:
+        elif last_report['passed'] and confirming:
             state['passed'] = True
             state['final_reason'] = 'ready'
-        elif not set(last_report['errors']).issubset({BOOT_PENDING, FOCUS_PENDING}):
+        elif not last_report['passed'] and not set(last_report['errors']).issubset({BOOT_PENDING, FOCUS_PENDING}):
             state['final_reason'] = 'unhealthy_or_invalid_observation'
         report_file = last_directory / 'observation.json'
         report_bytes = (json.dumps(last_report, indent=2) + '\n').encode()
         report_file.write_bytes(report_bytes)
         state['attempts'].append({'number': len(state['attempts']) + 1,
+                                  'kind': 'strict_confirmation' if confirming else 'preliminary',
                                   'elapsed_seconds': max(0.0, clock() - started),
                                   'report': report_file.relative_to(output).as_posix(),
                                   'report_sha256': hashlib.sha256(report_bytes).hexdigest(),
                                   'errors': list(last_report['errors']),
-                                  'decision': state['final_reason'] or 'wait_for_boot_or_focus'})
+                                  'decision': state['final_reason'] or (
+                                      'confirm_strict_capture' if last_report['passed'] else 'wait_for_boot_or_focus')})
         state['elapsed_seconds'] = max(0.0, clock() - started)
         (output / 'readiness.json').write_text(json.dumps(state, indent=2) + '\n')
         if state['final_reason']:
             break
-        pause(min(READINESS_POLL_SECONDS, max(0.0, deadline - clock())))
+        confirming = last_report['passed']
+        if not confirming:
+            pause(min(READINESS_POLL_SECONDS, max(0.0, deadline - clock())))
     state['elapsed_seconds'] = max(0.0, clock() - started)
     (output / 'readiness.json').write_text(json.dumps(state, indent=2) + '\n')
     assert last_report is not None
@@ -281,25 +289,25 @@ def main() -> int:
     readiness = None
     if args.phase == 'before-install':
         readiness, last_report, last_directory = wait_for_readiness(args.output, deadline=deadline)
-    if readiness is not None and not readiness['passed']:
-        # Keep the rejected observation as the final basis; a later snapshot
-        # must not erase an ANR, reboot or invalid observation already seen.
+    if readiness is not None:
+        # Preserve the actual strict confirmation (or terminal rejected
+        # observation) as the final basis. A separate capture here would reopen
+        # the readiness/confirmation race and could erase a terminal failure.
         for path in last_directory.iterdir():
             if path.name != 'observation.json':
                 shutil.copyfile(path, args.output / path.name)
         report = last_report
-        report['commands']['screen.png'] = capture(COMMANDS['screen.png'], args.output / 'screen.png',
-                                                   deadline=deadline)
-        report['screenshot_complete_png'] = png_complete((args.output / 'screen.png').read_bytes())
-        if report['commands']['screen.png']['exit_code'] != 0 or not report['screenshot_complete_png']:
-            report['errors'].append('Rejected environment screenshot could not complete within the deadline')
+        if 'screen.png' not in report['commands']:
+            # A preliminary health failure has no screenshot yet. Capture only
+            # this additional diagnostic; never re-assess away the failure.
+            report['commands']['screen.png'] = capture(COMMANDS['screen.png'], args.output / 'screen.png',
+                                                       deadline=deadline)
+            report['screenshot_complete_png'] = png_complete((args.output / 'screen.png').read_bytes())
+            if report['commands']['screen.png']['exit_code'] != 0 or not report['screenshot_complete_png']:
+                report['errors'].append('Rejected environment screenshot could not complete within the deadline')
     else:
         report = capture_observation(args.output, phase=args.phase, deadline=deadline,
                                      stream=stream, **extras)
-        if readiness is not None and report['boot_id'] != readiness['boot_id']:
-            report['errors'].append('Device boot identity changed after readiness before strict assessment')
-        if deadline is not None and time.monotonic() >= deadline:
-            report['errors'].append('Readiness deadline exhausted before a strict healthy capture')
     if readiness is not None:
         report['readiness'] = readiness
     report['errors'].extend(extra_errors)

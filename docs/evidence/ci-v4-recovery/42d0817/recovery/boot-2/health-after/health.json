@@ -1,0 +1,139 @@
+{
+  "passed": false,
+  "phase": "after-run",
+  "boot_id": "381d3177-114a-429f-83f7-a58805f3cd3e",
+  "focused_windows": [
+    "Window{21623ff u0 com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}"
+  ],
+  "errors": [
+    "Healthy pre-install boot identity was not preserved"
+  ],
+  "events": [],
+  "snapshot_log_records": 22772,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 3215105,
+      "sha256": "3f0d72878bd1353543da7fc261ae094890234c5dc34efcad760aaf473274baa6"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 51840,
+      "sha256": "a65821c166ec5b32f0216d3c0d0950c5c06cf4d9fa74fb076c56dbd636e84e03"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 246037,
+      "sha256": "5232f1e98260c69eee493c7c17d3eb6e8fce80d99d17b242356f00537a52d303"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "041a66551684ef72acb69bed085f1c57c7e8584554ba9ddee66a4b199a702b1d"
+    },
+    "screen.png": {
+      "command": [
+        "adb",
+        "exec-out",
+        "screencap",
+        "-p"
+      ],
+      "stdout": "screen.png",
+      "stderr": "screen.png.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 1357664,
+      "sha256": "ce2745d922fcf6ec790ea3c5a663fd7182691846de279dcf61ed949394353dac"
+    }
+  },
+  "screenshot_complete_png": true,
+  "status": "system_health_failed",
+  "additional_diagnostics": {
+    "last-anr.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "lastanr"
+      ],
+      "stdout": "last-anr.txt",
+      "stderr": "last-anr.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 88,
+      "sha256": "42cf4931006fd0ff42d3522af31f9346431b409aa22a793ecc16b5aedeed28a1"
+    },
+    "dropbox-system-app-anr.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "dropbox",
+        "--print",
+        "system_app_anr"
+      ],
+      "stdout": "dropbox-system-app-anr.txt",
+      "stderr": "dropbox-system-app-anr.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 300,
+      "sha256": "2d99fe73b9f24927238865810e8b48e0c010080a12c56759f43fd542dd7dfd60"
+    }
+  },
+  "scope": "System/emulator observation only. JUnit counts remain in instrumentation-result.json. No logs cleared, dialogs dismissed or launcher disabled; screenshot CRCs do not confer visual approval."
+}

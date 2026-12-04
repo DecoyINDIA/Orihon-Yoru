@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-04",
+  "reviewer": "root",
+  "independent_of_implementation": true,
+  "status": "approved_for_publication_pending_real_recovery_rerun",
+  "scope": "Independent source review of the bounded emulator-readiness correction and actual focused host fixture execution. No Android reboot-recovery success is claimed.",
+  "triggering_run": {
+    "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "run_id": 47275810654,
+    "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654",
+    "observed": "Both API26/API36 smoke jobs passed. The separate recovery probe passed same-date timezone relocation and forward-date drawing, then failed its strict health preflight after a real reboot. Exact retained evidence is in ci-v4-42d0817.json."
+  },
+  "source_bindings": {
+    "tools/ci/device_health.py": "20bcbce86425d87870460a56a27a88b46c414cdacbc04731047048e2b86c9c94",
+    "tools/ci/test_device_health.py": "d5b0ea4c18a6b37770647de58e01c5e56a50855246a4a15ea90f9da31b9fe115"
+  },
+  "checks": [
+    {
+      "requirement": "A preliminary ready observation is not final proof",
+      "finding": "wait_for_readiness accepts only a successful strict_confirmation capture, including complete screenshot checks."
+    },
+    {
+      "requirement": "Bounded retry without expanding the deadline",
+      "finding": "The original single deadline is passed to every command, preliminary observation, strict confirmation and pause. Failed focus-only confirmations return to observation inside that budget; no fresh deadline is allocated."
+    },
+    {
+      "requirement": "Health failures cannot be retried away",
+      "finding": "Only errors exclusively in the valid boot/focus-pending set may retry. Crash/ANR, malformed/denied platform records, invalid screenshot, command failure or boot-identity change remain terminal."
+    },
+    {
+      "requirement": "Retain failed and accepted observations",
+      "finding": "Each attempt retains an observation.json with its digest and kind. The final health record copies the actual last strict capture or terminal failed capture instead of taking another unrelated snapshot."
+    },
+    {
+      "requirement": "Preserve application and recovery acceptance criteria",
+      "finding": "No Android test assertion, recovery phase check, timeout extension, crash suppression, log clearing, process killing or launcher workaround is added."
+    }
+  ],
+  "root_verification": {
+    "command": "python -m unittest test_device_health.ReadinessWaitingTest test_device_health.ActualDriverHealthTest.test_actual_driver_retains_failed_confirmation_before_later_strict_health test_device_health.ActualDriverHealthTest.test_confirmation_anr_or_corrupt_screenshot_stops_actual_driver_without_retry test_device_health.ActualDriverHealthTest.test_anr_or_reboot_during_readiness_stops_the_actual_driver_before_install -v",
+    "working_directory": "tools/ci",
+    "passed": 13,
+    "failed": 0,
+    "errors": 0,
+    "seconds": 11.922,
+    "exit_code": 0,
+    "coverage": "Pending boot/focus progression, focus regression during strict confirmation, shared deadline exhaustion, command-budget propagation, rejected invalid/crashing snapshots, ANR/PNG terminal behavior, boot identity and actual shell-driver evidence preservation."
+  },
+  "verification_setup_note": "An initial root-level dotted-module invocation could not import sibling device_artifacts and produced four unittest loader errors before any test ran. Running from the suite's tools/ci directory resolved the invocation path; no source or acceptance change was needed.",
+  "implementer_suite": {
+    "passed": 87,
+    "failed": 0,
+    "seconds": 34.095,
+    "record": "docs/evidence/ci-v4-recovery/42d0817/local-readiness-harness-tests.txt",
+    "sha256": "8ad8d51e4b2d574bc564f0249956cd90368068e03dafe8f4cdfb1fe3a9a8c9fc",
+    "scope": "Separately reported actual full host suite, not root's 13-test run and not Android device execution."
+  },
+  "remaining_gate": "Publish this exact correction and run the real emulator recovery workflow. Keep42d0817 failed recovery historical; neither the app's reboot behavior nor the proposed fix is validated by host fixtures alone."
+}

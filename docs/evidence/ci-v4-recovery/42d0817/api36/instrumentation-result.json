@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "expected_count": 10,
+  "started_count": 10,
+  "completed_count": 10,
+  "passed_count": 10,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "adb_exit_code": 0,
+  "final_codes": [
+    -1
+  ],
+  "passed": true,
+  "errors": [],
+  "protocol_errors": [],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "collectionFiltersSurviveTabsAndResetEmptyResults",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "fullScreenRestoresStateAndReturnsToDetails",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "8eb52026f843f949794024d117490340e67a1837c363a2a84c02501306d57a31"
+}

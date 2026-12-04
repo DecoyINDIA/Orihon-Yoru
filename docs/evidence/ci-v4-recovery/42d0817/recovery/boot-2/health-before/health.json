@@ -1,0 +1,167 @@
+{
+  "passed": false,
+  "phase": "before-install",
+  "boot_id": "381d3177-114a-429f-83f7-a58805f3cd3e",
+  "focused_windows": [
+    "null"
+  ],
+  "errors": [
+    "No focused window is established before installation"
+  ],
+  "events": [],
+  "snapshot_log_records": 20373,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2860052,
+      "sha256": "16b15772f5027cc6f5f6efe31f790d96073bea05b3d4d9cc425dee9965fbb06c"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 51482,
+      "sha256": "c50acc03fb9021ec62f861dfbc155676f22860688096c386bef9c95c34394c38"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 195707,
+      "sha256": "782345c39fb22aa94ca988694d64c62799ce48315b7349a633ca8e653eb3309a"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "041a66551684ef72acb69bed085f1c57c7e8584554ba9ddee66a4b199a702b1d"
+    },
+    "screen.png": {
+      "command": [
+        "adb",
+        "exec-out",
+        "screencap",
+        "-p"
+      ],
+      "stdout": "screen.png",
+      "stderr": "screen.png.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 1352308,
+      "sha256": "85b13ccfe34cc1a3cfa2238763fda3dd44d29f46f4835157c6786018a90cb7dc"
+    }
+  },
+  "screenshot_complete_png": true,
+  "readiness": {
+    "passed": true,
+    "timeout_seconds": 59.99999547599998,
+    "poll_interval_seconds": 1.0,
+    "attempts": [
+      {
+        "number": 1,
+        "elapsed_seconds": 0.7334960150000143,
+        "report": "readiness/attempt-001/observation.json",
+        "report_sha256": "d1f16bbd114e89393cf76f65ecbbadb85b74fd5d07c5b45ecfeaa8076eff3695",
+        "errors": [
+          "No focused window is established before installation"
+        ],
+        "decision": "wait_for_boot_or_focus"
+      },
+      {
+        "number": 2,
+        "elapsed_seconds": 2.4716592330000253,
+        "report": "readiness/attempt-002/observation.json",
+        "report_sha256": "6eaded771598324bf7ba1fd71fda5350b5690c5d62fd85704e0ab0c4f82a5541",
+        "errors": [],
+        "decision": "ready"
+      }
+    ],
+    "boot_id": "381d3177-114a-429f-83f7-a58805f3cd3e",
+    "final_reason": "ready",
+    "elapsed_seconds": 2.4720067580000205
+  },
+  "status": "environment_rejected_before_install",
+  "additional_diagnostics": {
+    "last-anr.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "lastanr"
+      ],
+      "stdout": "last-anr.txt",
+      "stderr": "last-anr.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 88,
+      "sha256": "42cf4931006fd0ff42d3522af31f9346431b409aa22a793ecc16b5aedeed28a1"
+    },
+    "dropbox-system-app-anr.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "dropbox",
+        "--print",
+        "system_app_anr"
+      ],
+      "stdout": "dropbox-system-app-anr.txt",
+      "stderr": "dropbox-system-app-anr.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 300,
+      "sha256": "2d99fe73b9f24927238865810e8b48e0c010080a12c56759f43fd542dd7dfd60"
+    }
+  },
+  "scope": "System/emulator observation only. JUnit counts remain in instrumentation-result.json. No logs cleared, dialogs dismissed or launcher disabled; screenshot CRCs do not confer visual approval."
+}

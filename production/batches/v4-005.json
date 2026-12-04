@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-005",
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_at_utc": "2026-12-04T06:11:40.550347+00:00",
+  "status": "in_progress",
+  "accepted_scene_ids": [],
+  "accepted_count": 0,
+  "generated_attempt_count": 1,
+  "rejected_attempt_count": 0,
+  "provisional_scene_ids": [
+    "391"
+  ],
+  "awaiting_final_record_scene_ids": [
+    "391"
+  ],
+  "attempts": [
+    {
+      "scene_id": "391",
+      "attempt": 1,
+      "title": "A Last Length of Silence",
+      "source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
+      "native_sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "ingested_provisional_pending_root_final_crop_review",
+      "accepted_count_contribution": 0
+    }
+  ],
+  "remote_commit": null,
+  "scope": "Work-in-progress attempt checkpoint only. No new Batch005 image is included in the readiness engineering publication.",
+  "next_action": "Finalize391 and independently inspect392–395. Publish the next batch only after at least five distinct originals pass all acceptance gates."
+}

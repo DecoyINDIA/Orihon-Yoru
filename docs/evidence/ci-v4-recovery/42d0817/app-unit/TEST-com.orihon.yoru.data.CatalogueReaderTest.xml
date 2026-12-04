@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.data.CatalogueReaderTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-04T05:43:48.638Z" hostname="runnervmdxvd2" time="8.327">
+  <properties/>
+  <testcase name="duplicateOutOfRangeOrMismatchedAssetPathsAreRejected" classname="com.orihon.yoru.data.CatalogueReaderTest" time="4.584"/>
+  <testcase name="wrongTargetOrFutureSchemaIsRejected" classname="com.orihon.yoru.data.CatalogueReaderTest" time="0.039"/>
+  <testcase name="incompleteCollectionContainsOnlyItsRealEntriesWithoutInventingTheOther724" classname="com.orihon.yoru.data.CatalogueReaderTest" time="0.037"/>
+  <testcase name="incompleteIntegrityAndInvalidFocalCoordinatesAreRejected" classname="com.orihon.yoru.data.CatalogueReaderTest" time="0.03"/>
+  <testcase name="legacyLeapMetadataDoesNotRestrictTheArtworkAfterMigration" classname="com.orihon.yoru.data.CatalogueReaderTest" time="0.023"/>
+  <testcase name="full730AndNonContiguousCategoriesRemainAccessible" classname="com.orihon.yoru.data.CatalogueReaderTest" time="0.096"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

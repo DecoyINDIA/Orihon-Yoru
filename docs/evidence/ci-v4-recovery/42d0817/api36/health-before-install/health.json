@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "phase": "before-install",
+  "boot_id": "04697b82-7ec1-4a98-9f75-cac9939c1d53",
+  "focused_windows": [
+    "Window{bd9b61b u0 com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}"
+  ],
+  "errors": [],
+  "events": [],
+  "snapshot_log_records": 25399,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 3575046,
+      "sha256": "49e2c4efdea6031a1dba03f103e0683f87913f4709045d253c9c2b9727fbf47d"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 50575,
+      "sha256": "f11114ef03d55d42737552cde517ce3971a1a56cdb0a62c2b3f4ff7894b6bac8"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 218111,
+      "sha256": "454723ab82e30f7bc5933624dcfeeafd0bcea2b73ef619363914f162a6b65784"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "df9dff03e5e94fbd0b798e3660cf84ac538560a10240efc5f2230f3be11c8f34"
+    },
+    "screen.png": {
+      "command": [
+        "adb",
+        "exec-out",
+        "screencap",
+        "-p"
+      ],
+      "stdout": "screen.png",
+      "stderr": "screen.png.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 1211174,
+      "sha256": "dceff5573147ee2ef1e9dbca7190a7bb27f10aa65d3b242176585dee4f05168b"
+    }
+  },
+  "screenshot_complete_png": true,
+  "readiness": {
+    "passed": true,
+    "timeout_seconds": 59.999991997999985,
+    "poll_interval_seconds": 1.0,
+    "attempts": [
+      {
+        "number": 1,
+        "elapsed_seconds": 2.3241857300000106,
+        "report": "readiness/attempt-001/observation.json",
+        "report_sha256": "3bc3186fdde59c1ec650bb0dd1bafff9d80d901ff3f40751fa02aa3cb83a37e3",
+        "errors": [
+          "No focused window is established before installation"
+        ],
+        "decision": "wait_for_boot_or_focus"
+      },
+      {
+        "number": 2,
+        "elapsed_seconds": 4.626005207999981,
+        "report": "readiness/attempt-002/observation.json",
+        "report_sha256": "df7259cf8648079c9a04286839ef558120b1b23218de478e87edb77e0ab03d53",
+        "errors": [
+          "No focused window is established before installation"
+        ],
+        "decision": "wait_for_boot_or_focus"
+      },
+      {
+        "number": 3,
+        "elapsed_seconds": 6.771398040000008,
+        "report": "readiness/attempt-003/observation.json",
+        "report_sha256": "fce45f7f656c99089abed24656596baab313370e9f8cb079c14f9728e4448400",
+        "errors": [],
+        "decision": "ready"
+      }
+    ],
+    "boot_id": "04697b82-7ec1-4a98-9f75-cac9939c1d53",
+    "final_reason": "ready",
+    "elapsed_seconds": 6.772008879999987
+  },
+  "status": "healthy",
+  "scope": "System/emulator observation only. JUnit counts remain in instrumentation-result.json. No logs cleared, dialogs dismissed or launcher disabled; screenshot CRCs do not confer visual approval."
+}

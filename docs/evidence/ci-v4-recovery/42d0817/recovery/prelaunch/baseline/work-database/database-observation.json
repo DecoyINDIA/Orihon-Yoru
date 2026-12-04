@@ -1,0 +1,56 @@
+{
+  "twice_matching_source_captures": true,
+  "captures": [
+    {
+      "complete": true,
+      "files": {
+        "androidx.work.workdb": {
+          "bytes": 4096,
+          "sha256": "bfaef8fac18709034d1b023086575733ab2f5ba0628478989b5e704180ca2513"
+        },
+        "androidx.work.workdb-wal": {
+          "bytes": 288432,
+          "sha256": "afc121ba0810a7bdf6e125cb956b72e31a454fd2e0c486653e991a8135896e61"
+        }
+      },
+      "before": [
+        "androidx.work.workdb",
+        "androidx.work.workdb-wal"
+      ],
+      "after": [
+        "androidx.work.workdb",
+        "androidx.work.workdb-wal"
+      ]
+    },
+    {
+      "complete": true,
+      "files": {
+        "androidx.work.workdb": {
+          "bytes": 4096,
+          "sha256": "bfaef8fac18709034d1b023086575733ab2f5ba0628478989b5e704180ca2513"
+        },
+        "androidx.work.workdb-wal": {
+          "bytes": 288432,
+          "sha256": "afc121ba0810a7bdf6e125cb956b72e31a454fd2e0c486653e991a8135896e61"
+        }
+      },
+      "before": [
+        "androidx.work.workdb",
+        "androidx.work.workdb-wal"
+      ],
+      "after": [
+        "androidx.work.workdb",
+        "androidx.work.workdb-wal"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "work_id": "7217735d-e015-431e-965c-aa0d374411be",
+      "generation": 0,
+      "state": 0,
+      "job_id": 1
+    }
+  ],
+  "scope": "Two matching read-only source-file observations, including an explicitly present/absent WAL; no target-side SQLite operation."
+}

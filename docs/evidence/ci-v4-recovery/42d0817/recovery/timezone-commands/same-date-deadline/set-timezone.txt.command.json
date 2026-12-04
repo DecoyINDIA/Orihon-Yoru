@@ -1,0 +1,16 @@
+{
+  "command": [
+    "adb",
+    "shell",
+    "cmd",
+    "alarm",
+    "set-timezone",
+    "Pacific/Marquesas"
+  ],
+  "timeout_seconds": 10.0,
+  "started_epoch_seconds": 1796363191.3656297,
+  "exit_code": 0,
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "completed_epoch_seconds": 1796363191.397641
+}

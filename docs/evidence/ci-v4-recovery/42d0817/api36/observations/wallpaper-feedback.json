@@ -1,0 +1,43 @@
+{
+  "api": 36,
+  "model": "Android SDK built for x86_64",
+  "fingerprint": "Android\/sdk_phone64_x86_64\/emu64x:16\/BE2A.250530.026.D1\/13818094:userdebug\/test-keys",
+  "application_id": "com.orihon.yoru.debug",
+  "version": "0.1.0-preview",
+  "ui_mode": 17,
+  "font_scale": 1,
+  "orientation": 1,
+  "screen_width_dp": 411,
+  "screen_height_dp": 731,
+  "process_pss_kib": 144549,
+  "managed_heap_used_bytes": 11510384,
+  "native_heap_allocated_bytes": 32712096,
+  "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile",
+  "observations": [
+    {
+      "surface": "HOME",
+      "phase": "after_apply",
+      "matched_displayed_text": "Home wallpaper set.",
+      "observed_elapsed_realtime_ms": 104703
+    },
+    {
+      "surface": "LOCK",
+      "phase": "before_explicit_recreation",
+      "matched_displayed_text": "Lock-screen wallpaper set.",
+      "observed_elapsed_realtime_ms": 110166
+    },
+    {
+      "surface": "LOCK",
+      "phase": "after_explicit_recreation",
+      "matched_displayed_text": "Lock-screen wallpaper set.",
+      "observed_elapsed_realtime_ms": 110417
+    },
+    {
+      "surface": "BOTH",
+      "phase": "after_apply",
+      "matched_displayed_text": "Home and lock-screen wallpaper set.",
+      "observed_elapsed_realtime_ms": 114116
+    }
+  ],
+  "scope": "Exact success text was positively displayed before capture or explicit recreation. This does not measure replacement latency or prove that a prior queued message was interrupted immediately."
+}

@@ -1,0 +1,61 @@
+{
+  "directory": "prelaunch/timezone-deadline/attempt-004",
+  "captured_before_verifier_launch": true,
+  "history": {
+    "seed": "-9220001723697695464",
+    "favorites": [],
+    "auto": true,
+    "target": "HOME",
+    "welcomed": false,
+    "manual_date": null,
+    "manual_scene": null,
+    "manual_target": null,
+    "last_applied": 385,
+    "last_live": null,
+    "last_target": "HOME",
+    "transaction_id": "225e92dd-ec80-4f6e-902d-df445fc884eb",
+    "years": {
+      "2026": {
+        "year": 2026,
+        "seed": "-9220001723697695464",
+        "used": [
+          385
+        ],
+        "date": "2026-12-03",
+        "scene": 385
+      }
+    },
+    "wallpaper_ids": {
+      "home": 2
+    },
+    "cycle": {
+      "generation": "0",
+      "used": [
+        385
+      ],
+      "scene": 385
+    }
+  },
+  "history_sha256": "5ed4e3ea75dc47c13d9faf6b7ff411af31b3e648dab6e82c7bee1957bd8656b2",
+  "jobs": [
+    {
+      "job_id": 3,
+      "identity": "androidx.work.systemjobscheduler:u0a150/3",
+      "work_id": "19ae8d53-6b25-4ae3-bdb5-b72b37af4bc5",
+      "work_generation": null,
+      "remaining_earliest_ms": 13404950,
+      "generation": 0,
+      "identity_source": "prelaunch_database_and_os_job",
+      "earliest_min_epoch_ms": 1796376599950,
+      "earliest_max_epoch_ms": 1796376600950,
+      "matches_next_midnight": true
+    }
+  ],
+  "work_database_stable": true,
+  "next_midnight_epoch_ms": 1796376600000,
+  "boot_id": "3919cbf2-39c7-4623-9461-c6b97c2f6824",
+  "time_zone": "Pacific/Marquesas",
+  "local_date": "2026-12-03",
+  "epoch_seconds": 1796363195,
+  "pending_transaction": false
+}

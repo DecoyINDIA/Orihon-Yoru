@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-004",
+  "commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+  "parent": "42d0817ad39cfa7cde68fc54852156759db8858c",
+  "tree": "d135df4266703dcda67eb9b049abffd988f45d20",
+  "verified_at_utc": "2026-12-04T06:08:40.667785+00:00",
+  "accepted_scene_ids": [
+    "386",
+    "387",
+    "388",
+    "389",
+    "390"
+  ],
+  "published_collection_count": 29,
+  "changed_paths_verified": 64,
+  "new_image_files_verified": 15,
+  "method": "Fetch the actual remote main commit, verify parent/tree and changed-path set, then compare every published file byte length and SHA256 with the frozen publication snapshot.",
+  "protected_013_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "files": [
+    {
+      "path": "artwork/386/independent-v4-review.json",
+      "bytes": 12458,
+      "sha256": "8e22df90ed782cc28f1904acc69d17059318a4c248d1790943c334a4b7c7cea2"
+    },
+    {
+      "path": "artwork/386/master.png",
+      "bytes": 1753674,
+      "sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93"
+    },
+    {
+      "path": "artwork/386/metadata.json",
+      "bytes": 1748,
+      "sha256": "399d99d94af9b255c33d1354a7e06f649123701c274ffa5f183acf116cdca717"
+    },
+    {
+      "path": "artwork/386/prompt.txt",
+      "bytes": 2533,
+      "sha256": "9c18098dad05839001b6347a1f657420ee83a430704d2e1d2bc8e0a09b27a4ad"
+    },
+    {
+      "path": "artwork/386/provenance.json",
+      "bytes": 2657,
+      "sha256": "2cd0895be19a38374c0a4edf2d113fd7943e9455b71b2c4d33267f2d9ae823b5"
+    },
+    {
+      "path": "artwork/386/review.json",
+      "bytes": 12458,
+      "sha256": "8e22df90ed782cc28f1904acc69d17059318a4c248d1790943c334a4b7c7cea2"
+    },
+    {
+      "path": "artwork/386/thumbnail.webp",
+      "bytes": 46766,
+      "sha256": "cf6c188ef5f24cea7f0c0935a07c3eba636d9683addf8bd3f5543bab1fe28ce5"
+    },
+    {
+      "path": "artwork/386/wallpaper.webp",
+      "bytes": 1203712,
+      "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601"
+    },
+    {
+      "path": "artwork/387/independent-v4-review.json",
+      "bytes": 10965,
+      "sha256": "1eee013ef24145b52ffbbdd0c2db1fca587e028d12829f7aeded6eb8639fd3f5"
+    },
+    {
+      "path": "artwork/387/master.png",
+      "bytes": 1853782,
+      "sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e"
+    },
+    {
+      "path": "artwork/387/metadata.json",
+      "bytes": 1756,
+      "sha256": "235ca35060cd44e2abb040ceeb5a48549a7ab1c906a4e09d21f5f94af27066e5"
+    },
+    {
+      "path": "artwork/387/prompt.txt",
+      "bytes": 2231,
+      "sha256": "d1b71dec8ce5189476b12939700644a394d9049a2eeee8feb7c37bff0857afd2"
+    },
+    {
+      "path": "artwork/387/provenance.json",
+      "bytes": 2282,
+      "sha256": "4b6a24f2072ca2d6e23ef6641ce5149aa929fe656bc6b15e4172b530522ec84d"
+    },
+    {
+      "path": "artwork/387/review.json",
+      "bytes": 10965,
+      "sha256": "1eee013ef24145b52ffbbdd0c2db1fca587e028d12829f7aeded6eb8639fd3f5"
+    },
+    {
+      "path": "artwork/387/thumbnail.webp",
+      "bytes": 32956,
+      "sha256": "4c47bb23b96963f427743a73ea829eaaf7792889a37b958256a187299fb77a48"
+    },
+    {
+      "path": "artwork/387/wallpaper.webp",
+      "bytes": 1185100,
+      "sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375"
+    },
+    {
+      "path": "artwork/388/creator-review.json",
+      "bytes": 6584,
+      "sha256": "e4367c007a08a4b02e7241afa87c2bbdbf5e245218982417bc406493e5284f5e"
+    },
+    {
+      "path": "artwork/388/independent-review-platform.json",
+      "bytes": 4072,
+      "sha256": "bfcd57b003e2c054f3104bb3a8b2faa36e05e924758ba1bc5fbd354e27a855fb"
+    },
+    {
+      "path": "artwork/388/independent-v4-review.json",
+      "bytes": 11382,
+      "sha256": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+    },
+    {
+      "path": "artwork/388/master.png",
+      "bytes": 2146206,
+      "sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be"
+    },
+    {
+      "path": "artwork/388/metadata.json",
+      "bytes": 1814,
+      "sha256": "ce841211e63df6c7ceabc1d8c795128dbdc2fb4d06f001c1a3534b91ce0b8db9"
+    },
+    {
+      "path": "artwork/388/prompt.txt",
+      "bytes": 2524,
+      "sha256": "04cd4cf3d57917ba4bf37813b881df41401c439dede231d235d2374488630f45"
+    },
+    {
+      "path": "artwork/388/provenance.json",
+      "bytes": 2714,
+      "sha256": "b044c451ffb295091b2e5b98e4ffbc29d20e646bbe5cabfa4e680bbe1e187947"
+    },
+    {
+      "path": "artwork/388/review.json",
+      "bytes": 11382,
+      "sha256": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+    },
+    {
+      "path": "artwork/388/root-review.json",
+      "bytes": 3998,
+      "sha256": "8072943a0f1e19274b4e2c87d3b3a862608de0376975f242c3f8f91556c453de"
+    },
+    {
+      "path": "artwork/388/thumbnail.webp",
+      "bytes": 51928,
+      "sha256": "22db38cf9e3e00bcc29f31403cb44784af21103c176b99eb9f42341cd4b667f4"
+    },
+    {
+      "path": "artwork/388/wallpaper.webp",
+      "bytes": 1467996,
+      "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558"
+    },
+    {
+      "path": "artwork/389/creator-review.json",
+      "bytes": 6649,
+      "sha256": "594170b658bc52e3a632cd6373b6824ed6bd63465524cde2ab196ce23d99a45a"
+    },
+    {
+      "path": "artwork/389/independent-review-platform.json",
+      "bytes": 4123,
+      "sha256": "c0b3bba51c6b0b5954a532b8d6ae84c6aa6330801db83f9102117d25dc45af98"
+    },
+    {
+      "path": "artwork/389/independent-v4-review.json",
+      "bytes": 11571,
+      "sha256": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a"
+    },
+    {
+      "path": "artwork/389/master.png",
+      "bytes": 2095495,
+      "sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3"
+    },
+    {
+      "path": "artwork/389/metadata.json",
+      "bytes": 1802,
+      "sha256": "575fa98c0cf116f0529d7fca15b8209ffa400ea1d059c606bbaf94c820c1bdc4"
+    },
+    {
+      "path": "artwork/389/prompt.txt",
+      "bytes": 2752,
+      "sha256": "cf601a0498b2ba2017096a0872219a78f0a437d05b71d71c7c6deffc66456f56"
+    },
+    {
+      "path": "artwork/389/provenance.json",
+      "bytes": 3746,
+      "sha256": "87f8e36d38c92396de0535306cdbb2b0565a412ba127df7994179755764adadb"
+    },
+    {
+      "path": "artwork/389/review.json",
+      "bytes": 11571,
+      "sha256": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a"
+    },
+    {
+      "path": "artwork/389/root-review.json",
+      "bytes": 4057,
+      "sha256": "05692e66dc523eee59f72a7340712b1eb0c414c8a8a90a0da6d9dfacb120290d"
+    },
+    {
+      "path": "artwork/389/thumbnail.webp",
+      "bytes": 68094,
+      "sha256": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315"
+    },
+    {
+      "path": "artwork/389/wallpaper.webp",
+      "bytes": 1458676,
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568"
+    },
+    {
+      "path": "artwork/390/creator-review.json",
+      "bytes": 6964,
+      "sha256": "5afae44059950ad68f0efb6eeaa6ac2bdc8c02471a7033f89d8355528ca4b204"
+    },
+    {
+      "path": "artwork/390/independent-review-platform.json",
+      "bytes": 4140,
+      "sha256": "2e2b491ac31d3057a7c3e4ab1d076772b568c4ea7365f53df968f9ba3c173956"
+    },
+    {
+      "path": "artwork/390/independent-v4-review.json",
+      "bytes": 12379,
+      "sha256": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
+    },
+    {
+      "path": "artwork/390/master.png",
+      "bytes": 2506814,
+      "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3"
+    },
+    {
+      "path": "artwork/390/metadata.json",
+      "bytes": 1821,
+      "sha256": "9c9562152e6bcedb24b9ec1c5ee4cec6c8eae0f46424065341f8303faec4934b"
+    },
+    {
+      "path": "artwork/390/prompt.txt",
+      "bytes": 2880,
+      "sha256": "70faf3516ab25c6c14a5ca1fb71e73899ebd332382cdf85119b13efda7c4f3f3"
+    },
+    {
+      "path": "artwork/390/provenance.json",
+      "bytes": 2718,
+      "sha256": "c414ea187c0d2abfdc8719295a573cc10f28863e13b6d39fe4eb237f59b31af4"
+    },
+    {
+      "path": "artwork/390/review.json",
+      "bytes": 12379,
+      "sha256": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
+    },
+    {
+      "path": "artwork/390/root-review.json",
+      "bytes": 4120,
+      "sha256": "312e1f4cb15bd0ecdd25905fbc882f85a56aa7ac62f7cb4ba1ea326670d6851d"
+    },
+    {
+      "path": "artwork/390/thumbnail.webp",
+      "bytes": 78378,
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190"
+    },
+    {
+      "path": "artwork/390/wallpaper.webp",
+      "bytes": 1658822,
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad"
+    },
+    {
+      "path": "catalogue/catalogue.json",
+      "bytes": 18708,
+      "sha256": "d49dbe5c824a47b94cc7f137d45fc799d525c50a5ad595e264d8ed4864e9254a"
+    },
+    {
+      "path": "catalogue/v4-061-material-recheck.json",
+      "bytes": 18995,
+      "sha256": "bbcf037e1afcba1d2e39aabcc7bb11ea87ada7e613e0e1d786edc1a3674bfed8"
+    },
+    {
+      "path": "catalogue/v4-batch004-independent-overview-appendix.json",
+      "bytes": 3185,
+      "sha256": "3e530f65e3ee61b16b20e3be173caf75cdcc7e98abd9b71a22f3e242bef7d9bd"
+    },
+    {
+      "path": "catalogue/v4-batch004-similarity-review.json",
+      "bytes": 108852,
+      "sha256": "545918e9aa68d229195c3cd7c2546737e434068dc9d37f11bf97f2065dd92985"
+    },
+    {
+      "path": "production/attempts/v4-004/388-attempt001.json",
+      "bytes": 1532,
+      "sha256": "dab2a589807a6def93e03021bb7845dec6ad624bbae9e946b272ef1c0f607a76"
+    },
+    {
+      "path": "production/attempts/v4-004/389-attempt001.json",
+      "bytes": 1537,
+      "sha256": "bed307d331a28773f23bb7c59d08b4431afb06e3682e9451dd561b873fd5b226"
+    },
+    {
+      "path": "production/attempts/v4-004/390-attempt001.json",
+      "bytes": 1635,
+      "sha256": "88dac8d5c70bea3904a4e8f93adf9cd07e45df12200b02d4680af935eeda720c"
+    },
+    {
+      "path": "production/batches/v4-004.json",
+      "bytes": 4314,
+      "sha256": "11770a0c11e77a51ea7ef76c206d9643315f15618d00573121711747119f58d7"
+    },
+    {
+      "path": "production/evidence/v4-004-asset-validation.json",
+      "bytes": 25527,
+      "sha256": "54c683c0f66a00ec0e7548a270b65d995095f65fc41aa432ec34bde5d8808d63"
+    },
+    {
+      "path": "production/evidence/v4-004-release-gate.json",
+      "bytes": 25660,
+      "sha256": "fe6e2b082a771756826ca964903b5a72a1d5e27396ea870a1d15612b6e422cd3"
+    },
+    {
+      "path": "production/ledger.json",
+      "bytes": 107200,
+      "sha256": "4cd7e188c5aac881dd283129b9367efaa79c39118e98e0e090464734b0e82d37"
+    },
+    {
+      "path": "production/research/v4-004-candidate-briefs.json",
+      "bytes": 14384,
+      "sha256": "edacd1b3a965b1e9d9605bc8b6a39cf88a30ef165071cb0843d570d1b9bbc2d7"
+    },
+    {
+      "path": "production/research/v4-004-prompts/388-attempt001.txt",
+      "bytes": 2524,
+      "sha256": "04cd4cf3d57917ba4bf37813b881df41401c439dede231d235d2374488630f45"
+    },
+    {
+      "path": "production/research/v4-004-prompts/389-attempt001.txt",
+      "bytes": 2752,
+      "sha256": "cf601a0498b2ba2017096a0872219a78f0a437d05b71d71c7c6deffc66456f56"
+    },
+    {
+      "path": "production/research/v4-004-prompts/390-attempt001.txt",
+      "bytes": 2880,
+      "sha256": "70faf3516ab25c6c14a5ca1fb71e73899ebd332382cdf85119b13efda7c4f3f3"
+    }
+  ],
+  "release_ready": false,
+  "scope": "Verified artwork/source publication, not completed730 collection or production device/release proof."
+}

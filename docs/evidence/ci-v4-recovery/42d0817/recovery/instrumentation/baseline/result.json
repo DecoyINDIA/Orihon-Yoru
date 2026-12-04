@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "expected_count": 1,
+  "started_count": 1,
+  "completed_count": 1,
+  "passed_count": 1,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "adb_exit_code": 0,
+  "final_codes": [
+    -1
+  ],
+  "passed": true,
+  "errors": [],
+  "protocol_errors": [],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.YoruRecoveryProbeTest",
+      "method": "prepareAutomaticRecovery",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "b245081519bc4d635ff16f4a70631aa640ded7aad527925057c4d831bbc90280"
+}

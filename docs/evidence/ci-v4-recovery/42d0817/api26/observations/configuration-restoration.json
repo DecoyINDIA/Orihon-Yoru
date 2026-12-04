@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "original_font_setting": null,
+  "original_requested_orientation": -1,
+  "original_orientation": 1,
+  "layout_assertions_completed": true,
+  "restoration_completed": true,
+  "scope": "Actual font and orientation restoration is recorded separately from layout assertions; no TalkBack or error-state claim.",
+  "restored_font_setting": null,
+  "restored_frame": {
+    "font_scale": 1,
+    "orientation": 1,
+    "requested_orientation": -1,
+    "screen_width_dp": 411,
+    "screen_height_dp": 659,
+    "window_width_px": 1080,
+    "window_height_px": 1920
+  },
+  "device_after_restoration": {
+    "api": 26,
+    "model": "Android SDK built for x86_64",
+    "fingerprint": "Android\/sdk_phone_x86_64\/generic_x86_64:8.0.0\/OSR1.180418.004\/4931640:userdebug\/test-keys",
+    "application_id": "com.orihon.yoru.debug",
+    "version": "0.1.0-preview",
+    "ui_mode": 17,
+    "font_scale": 1,
+    "orientation": 1,
+    "screen_width_dp": 411,
+    "screen_height_dp": 659,
+    "process_pss_kib": 107893,
+    "managed_heap_used_bytes": 9382304,
+    "native_heap_allocated_bytes": 35059368,
+    "memory_measurement_note": "Point-in-time instrumented emulator process; not a release performance profile"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "api": 36,
+  "model": "Android SDK built for x86_64",
+  "fingerprint": "Android\/sdk_phone64_x86_64\/emu64x:16\/BE2A.250530.026.D1\/13818094:userdebug\/test-keys",
+  "application_id": "com.orihon.yoru.debug",
+  "version": "0.1.0-preview",
+  "scope": "Instrumented emulator, actual packaged WebP decodes and actual Activity stop\/resume with Gallery thumbnails. Cache ownership is exact; PSS\/native heap are observational samples. No physical-device, battery or frame-rate claim.",
+  "capture_note": "If this class encountered onboarding, it captured Welcome before measurement and recycled that capture bitmap. Samples are not a cold process or screenshot-free allocation benchmark.",
+  "timing_note": "Two sequential calls through one loader; first includes its integrity check. Files may already be in the OS page cache. This is not a cold-start or release benchmark.",
+  "cache_budget_bytes": 16777216,
+  "samples": [
+    {
+      "phase": "foreground_loaded",
+      "elapsed_realtime_ms": 56618,
+      "process_pss_kib": 136547,
+      "managed_heap_used_bytes": 13562896,
+      "native_heap_allocated_bytes": 27665296,
+      "cache_bytes": 8594680,
+      "cache_entries": 3,
+      "cache_accepting_writes": true
+    },
+    {
+      "phase": "activity_stopped",
+      "elapsed_realtime_ms": 57560,
+      "process_pss_kib": 136456,
+      "managed_heap_used_bytes": 13935728,
+      "native_heap_allocated_bytes": 27399872,
+      "cache_bytes": 0,
+      "cache_entries": 0,
+      "cache_accepting_writes": false
+    },
+    {
+      "phase": "late_decode_not_retained",
+      "elapsed_realtime_ms": 57570,
+      "process_pss_kib": 136404,
+      "managed_heap_used_bytes": 13968496,
+      "native_heap_allocated_bytes": 27399952,
+      "cache_bytes": 0,
+      "cache_entries": 0,
+      "cache_accepting_writes": false
+    },
+    {
+      "phase": "foreground_resumed",
+      "elapsed_realtime_ms": 57964,
+      "process_pss_kib": 139050,
+      "managed_heap_used_bytes": 14296272,
+      "native_heap_allocated_bytes": 29969648,
+      "cache_bytes": 2304000,
+      "cache_entries": 2,
+      "cache_accepting_writes": true
+    }
+  ],
+  "decodes": [
+    {
+      "scene_id": 1,
+      "source_sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "pass": 1,
+      "elapsed_nanos": 36077065,
+      "width": 841,
+      "height": 1870,
+      "allocation_bytes": 6290680,
+      "config": "ARGB_8888"
+    },
+    {
+      "scene_id": 1,
+      "source_sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "pass": 2,
+      "elapsed_nanos": 32760139,
+      "width": 841,
+      "height": 1870,
+      "allocation_bytes": 6290680,
+      "config": "ARGB_8888"
+    },
+    {
+      "scene_id": 13,
+      "source_sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "pass": 1,
+      "elapsed_nanos": 37576711,
+      "width": 841,
+      "height": 1870,
+      "allocation_bytes": 6290680,
+      "config": "ARGB_8888"
+    },
+    {
+      "scene_id": 13,
+      "source_sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "pass": 2,
+      "elapsed_nanos": 34139788,
+      "width": 841,
+      "height": 1870,
+      "allocation_bytes": 6290680,
+      "config": "ARGB_8888"
+    },
+    {
+      "scene_id": 37,
+      "source_sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "pass": 1,
+      "elapsed_nanos": 32902370,
+      "width": 810,
+      "height": 1800,
+      "allocation_bytes": 5832000,
+      "config": "ARGB_8888"
+    },
+    {
+      "scene_id": 37,
+      "source_sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "pass": 2,
+      "elapsed_nanos": 30310812,
+      "width": 810,
+      "height": 1800,
+      "allocation_bytes": 5832000,
+      "config": "ARGB_8888"
+    }
+  ],
+  "lifecycle_assertions_completed": true,
+  "activity_restored_to_resumed": true
+}

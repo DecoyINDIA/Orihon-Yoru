@@ -1,0 +1,89 @@
+{
+  "passed": false,
+  "phase": "before-install",
+  "boot_id": "381d3177-114a-429f-83f7-a58805f3cd3e",
+  "focused_windows": [
+    "null"
+  ],
+  "errors": [
+    "No focused window is established before installation"
+  ],
+  "events": [],
+  "snapshot_log_records": 17706,
+  "commands": {
+    "logcat.txt": {
+      "command": [
+        "adb",
+        "logcat",
+        "-b",
+        "all",
+        "-d",
+        "-v",
+        "threadtime"
+      ],
+      "stdout": "logcat.txt",
+      "stderr": "logcat.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2510221,
+      "sha256": "a16adeb42c70c1b4da7b9cceb7a4322696393dbcdde9fdb54018c8179e51f1c5"
+    },
+    "windows.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "window"
+      ],
+      "stdout": "windows.txt",
+      "stderr": "windows.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 27850,
+      "sha256": "4299f922a099753fd260b716243413aa422ec693fac4d9a49fa93a167ec95113"
+    },
+    "processes.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "dumpsys",
+        "activity",
+        "processes"
+      ],
+      "stdout": "processes.txt",
+      "stderr": "processes.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 136016,
+      "sha256": "9f70bdc3ebd6ad271917ca87652cb021f7f15e3bc7b505ce67412e8ba369f6ce"
+    },
+    "boot-completed.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "getprop",
+        "sys.boot_completed"
+      ],
+      "stdout": "boot-completed.txt",
+      "stderr": "boot-completed.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "boot-id.txt": {
+      "command": [
+        "adb",
+        "shell",
+        "cat",
+        "/proc/sys/kernel/random/boot_id"
+      ],
+      "stdout": "boot-id.txt",
+      "stderr": "boot-id.txt.stderr.txt",
+      "timeout_seconds": 10.0,
+      "exit_code": 0,
+      "bytes": 37,
+      "sha256": "041a66551684ef72acb69bed085f1c57c7e8584554ba9ddee66a4b199a702b1d"
+    }
+  }
+}
