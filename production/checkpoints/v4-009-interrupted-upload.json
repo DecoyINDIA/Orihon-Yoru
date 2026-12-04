@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_at_utc": "2026-12-04 15:13:44 UTC",
+  "kind": "interrupted_upload_recovery_checkpoint",
+  "last_verified_artwork_commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
+  "published_artwork_count": 49,
+  "locally_accepted_and_validated_artwork_count": 54,
+  "locally_staged_accepted_count": 5,
+  "provisional_artwork_count": 15,
+  "target": 730,
+  "remaining_after_local_acceptance": 676,
+  "remaining_unpublished_to_target": 681,
+  "completed_generation_attempts_v4": 114,
+  "new_accepted_originals_in_workspace": 48,
+  "retained_existing_originals": 6,
+  "rejected_attempts_v4": 51,
+  "rejected_attempts_all_mandates": 66,
+  "count_equation": "114 completed v4 attempts = 48 new accepted originals + 51 rejected attempts + 15 provisional candidates. Six retained originals are additional. Only49 artworks are published.",
+  "publication_scope": "This checkpoint records completed local work and its integrity bindings. It publishes no additional artwork assets and does not claim the54-work catalogue or delivery-probe implementation is present on main.",
+  "batch009": {
+    "ids": [
+      "411",
+      "412",
+      "413",
+      "414",
+      "415"
+    ],
+    "attempts": 15,
+    "rejected": 10,
+    "status": "accepted_integrated_validated_frozen_upload_interrupted",
+    "asset_file_count": 15,
+    "asset_bytes": 16879477,
+    "whitelist_path_count": 132,
+    "whitelist_text_count": 117,
+    "catalogue_sha256": "d39feda4a6f5bee9732f02034c288494127a0e8296b411a48743547cf1fa40b5",
+    "art_inventory_sha256": "6e87f9d7c1f84704de912eb1ce16055288261f27aeaa8ca5fce9c3a4e743f1e3",
+    "frozen_art_entries_sha256": "989a9dcb2cdfa738c569fa1222118afbb6eabb3ac2a48ff6e0b234c407c71204",
+    "root_publication_check_sha256": "2232de6c81c571590a90e26814c1b13bcbe26cae18f5aaba1a33bd308bb12bf0",
+    "validation_dependencies": 272,
+    "protected_inputs": 801,
+    "validation_errors": [],
+    "independent_collection_review_sha256": "d406518387f8bfc0edde898b3f6b47f22cb9dd2c477df7edc07fa2dda9df0828",
+    "root_collection_review_sha256": "d84eb6414038bf93537dbc46424cee6c726a7a70fa44129b9eeb84660aacfeb6",
+    "review_scope": "Root25 individual displays and6 overview/34 selected pairs; separate reviewer25 individual displays and6 overview/46 selected pairs. 1,431 computed pairs are not claimed as1,431 visual inspections.",
+    "protected_original013_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+    "recovery_paths": [
+      "build/publication/v4-009-art/inventory.json",
+      "build/reports/batch009-root-publication-check/independent-validation.json",
+      "production/evidence/v4-009-publication-check.json"
+    ],
+    "pending_external_dependencies": "The five406–410 publication metadata annotations are required outside the art whitelist; preserve both415 root review records.",
+    "remote_upload_state": "A verified411 thumbnail blob response was observed before runtime replacement. Other unreferenced blob operations may have completed; inspect saved upload receipt or safely reuse content-addressed objects. No009 tree, commit or branch update was attempted."
+  },
+  "batch010": {
+    "ids": [
+      "416",
+      "417",
+      "418",
+      "419",
+      "420"
+    ],
+    "attempts": 8,
+    "rejected": 3,
+    "provisional": 5,
+    "status": "two_individual_reviews_and_independent_collection_review_passed_root_collection_review_pending",
+    "creator_handoff_sha256": "d7cf31b1ecd553dd8f8af0fa4b9cf076e7a08c200a9814a6351cff9254affe89",
+    "input_manifest_sha256": "a8cad2c138966cfbac980cbcf5f262c8385fe9eee732d54b265965a1dfb0dae3",
+    "independent_individual_review_sha256": "235adec408e8f4ccbb01054808172cadd6ccc8350271299011a1c44a575b4ba8",
+    "independent_collection_review_sha256": "a37770f1372baa062e4e81def9569a720a8fff8386e1ed533e34dfb85f4bc2b1",
+    "collection_scope": "Frozen54 accepted +5 provisional overlay; independent6overviews/50selectedpairs actually viewed; no root collection-view claim yet."
+  },
+  "batch011": {
+    "ids": [
+      "421",
+      "422",
+      "423",
+      "424",
+      "425"
+    ],
+    "attempts": 8,
+    "rejected": 3,
+    "provisional": 5,
+    "status": "creator_and_separate_individual_review_passed_root_and_collection_reviews_pending",
+    "creator_handoff_sha256": "2f7b94577ae6c1a73dbbc638fea9d7e63f82d0450f8b4fa0d51a795317761edc",
+    "input_manifest_sha256": "119229ee47894379005e5c95166a17a9a6a3f3612f4e6a8b51f7649f5632e666",
+    "independent_individual_review_sha256": "467c4a879c0f47f8a76a5a7818542b838b3226b25ce7a75a9f2725b12741daa7"
+  },
+  "batch012": {
+    "ids": [
+      "426",
+      "427",
+      "428",
+      "429",
+      "430"
+    ],
+    "attempts": 12,
+    "rejected": 7,
+    "provisional": 5,
+    "status": "creator_complete_fresh_reviews_pending",
+    "creator_handoff_sha256": "06adf503d8c81ffac45416e18440f2dbc2ea666800640305b6025100c7c71e9f",
+    "input_manifest_sha256": "17d0173859dff646d4a6876bec7ee73304323e325f740623ebb4afd843885c97",
+    "creator_freeze_sha256": "211af39e5004441531d78f282dc4ebd2dbab2eae4ad20ac88e13a67e65aec3bd"
+  },
+  "delivery_probe": {
+    "status": "source_implemented_independently_reviewed_diagnostics_fix_reviewed_unpublished_unbuilt",
+    "source_files": 16,
+    "revised_freeze_sha256": "a9df54a723cf069f6837db29c9ad229dca48f54da34d01a3a5f590efab627ea3",
+    "original_independent_review_sha256": "a9a00213fa6095763048d96772a7b2e492f2a5f58a3f39f79e2cc36dfd12438b",
+    "diagnostics_fix_independent_review_sha256": "d8c62e5deaa8ae79e0c90fd3de276bbf54e90edc39f9c5a3aa60cf5639253e05",
+    "local_scope": "15 probe host tests and6 independent synthetic APK-policy challenges passed. Three diagnostic tests independently rerun. Production730 gates and health checks unchanged.",
+    "pending": "Root publication review, real Gradle/AAB/APKS construction, API26 installation/mounted asset decoding/public wallpaper apply. Separate development fixture is not production Play-release proof."
+  },
+  "infrastructure": {
+    "status": "blocked_workspace_unavailable",
+    "observed": [
+      "Two orchestration runtimes replaced while uploads were outstanding.",
+      "Execution workspace intermittently returned environment_offline409, then capability connection502.",
+      "GitHub read APIs remain available and main was confirmed at the last artwork commit."
+    ],
+    "no_automatic_review_rejection_claimed": true,
+    "no_credentials_or_cost_action_needed_identified": true,
+    "background_execution_claimed": false,
+    "unavoidable_for_current_execution": true,
+    "last_independent_probe_at_utc": "2026-12-04 15:13:40 UTC",
+    "recovery_probe_scope": "Root capability handshake and a separate reviewer's initial runtime-replacement plus two bounded fresh read-only attempts failed before filesystem access. No reconnect capability was available. The last pre-outage root check verified all132 frozen entries.",
+    "saved_upload_receipt_reinspection": "Pending; no filesystem result after the latest outage.",
+    "requested_owner_authorization": null
+  },
+  "resume": [
+    "Recover the workspace; verify frozen009 files and saved upload receipt before retrying pending operations.",
+    "Refresh main and owner directives. Publish the exact009 art whitelist plus required prior metadata, current ledger/batch/evidence; lease against the new current branch and fetch-verify every changed byte.",
+    "Finish root010 collection views, then independently integrate/validate59 only if they pass.",
+    "Review and publish the revised delivery-probe source; execute and assess real hosted Android construction and installation.",
+    "Continue root011 review and012 fresh review without counting provisional work."
+  ]
+}
