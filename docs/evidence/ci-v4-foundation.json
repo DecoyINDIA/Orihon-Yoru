@@ -224,6 +224,103 @@
       "lint": "no_completed_result",
       "debug_apk_aab": "not_produced",
       "device_tests": "skipped"
+    },
+    {
+      "commit": "485b1056502094e2a1e430ff4c34daad36200122",
+      "run_id": 47266775399,
+      "attempt": 1,
+      "build_job_id": 144819213706,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47266775399/attempts/1",
+      "conclusion": "failure",
+      "stopped_at": ":app:testDebugUnitTest runtime-classpath resolution before test execution",
+      "finding": "Application source and application unit-test source compiled successfully. Forced dependency refresh then received three HTTP 429 responses to HEAD requests for Robolectric nativeruntime-dist-compat:1.0.20. This is a dependency-resolution failure, not a failing application-test assertion.",
+      "exact_log_excerpt": "2026-12-04T04:30:01.8865446Z Failed to get resource: HEAD. [HTTP 429: https://repo.maven.apache.org/maven2/org/robolectric/nativeruntime-dist-compat/1.0.20/nativeruntime-dist-compat-1.0.20.jar)]",
+      "artifact": {
+        "id": 15808378621,
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47266775399/artifacts/15808378621",
+        "bytes": 18983,
+        "sha256": "0d943c6611f8e09bdcaa4b200e85a61f9a83a49a299fd32a1ee2c404a7812112",
+        "matches_github_digest": true
+      },
+      "reports": {
+        "build/reports/ci/harness-tests.txt": {
+          "bytes": 9939,
+          "sha256": "7726405b2e60c89ea74f2bed8eae2fd18990195be7b54798f9cbdd90fe4fad13"
+        },
+        "build/reports/production/validation.json": {
+          "bytes": 12542,
+          "sha256": "4373c8569261711eddf24ceea3077e9cd24d98817dce541f723397533481f34b"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml": {
+          "bytes": 1353,
+          "sha256": "e4c3c1f9d9455332e67f1091df727fce41404d93e8f656e035a471ec94f77871"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml": {
+          "bytes": 2990,
+          "sha256": "d44e372f529aa6166fe9cffaecbb1969fa473a1d2a03ef0acf25ce13f08c0360"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml": {
+          "bytes": 1101,
+          "sha256": "53fee51a3fff08a0a3179f53a047f349705467548286fe6ed6a950e49d4152f2"
+        }
+      },
+      "core_junit": {
+        "status": "passed",
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "com.orihon.yoru.core.ImagePlacementTest",
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.RotationTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.ScheduleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ]
+      },
+      "host_harness": {
+        "status": "passed",
+        "tests": 60,
+        "seconds": 17.744
+      },
+      "production_validation": {
+        "approved_count": 14,
+        "provisional_count": 0,
+        "remaining_count": 716,
+        "errors": []
+      },
+      "source_compilation": {
+        "application": "passed",
+        "application_unit_tests": "passed",
+        "instrumentation_tests": "not_completed",
+        "log_evidence": [
+          "2026-12-04T04:29:54.7883963Z > Task :app:compileDebugKotlin",
+          "2026-12-04T04:29:54.7884299Z i: Finished executing kotlin compiler using DAEMON strategy",
+          "2026-12-04T04:29:57.2876079Z > Task :app:bundleDebugClassesToCompileJar",
+          "2026-12-04T04:29:59.2859625Z > Task :app:compileDebugUnitTestKotlin",
+          "2026-12-04T04:29:59.6860432Z i: Finished executing kotlin compiler using DAEMON strategy"
+        ]
+      },
+      "application_unit_tests": "not_run",
+      "lint": "no_completed_result",
+      "debug_apk_aab": "not_produced",
+      "device_tests": "skipped"
     }
   ],
   "retry_contract": {
@@ -245,9 +342,11 @@
       "Core and host-test passes do not establish a passing Android build.",
       "Neither cancelled nor failed jobs establish application UI, wallpaper application, emulator, physical-device, performance or Play asset-pack installation verification.",
       "Release preparation still requires all 730 approved artworks; these attempts validate a 14-artwork development snapshot."
-    ]
+    ],
+    "application_source_compiled_at_commit": "485b1056502094e2a1e430ff4c34daad36200122",
+    "application_unit_test_source_compiled_at_commit": "485b1056502094e2a1e430ff4c34daad36200122"
   },
-  "next_required_validation": "Publish the focused RotationStore cross-module smart-cast correction, then build and test that exact new commit through application tests, lint, debug packaging and the configured ten-method device suite. Preserve all failed attempts as historical evidence.",
+  "next_required_validation": "Publish the focused workflow correction, then verify that exact new commit through application unit tests, lint, debug APK/AAB and instrumentation compilation, followed by the configured ten-method device suite. Successful source compilation at 485b1056 does not establish any of those remaining results.",
   "source_remediation": {
     "status": "prepared_for_hosted_compilation",
     "file": "app/src/main/java/com/orihon/yoru/data/RotationStore.kt",
@@ -256,5 +355,14 @@
     "review": "Root inspected the focused diff; git diff --check passes.",
     "local_android_compile": false,
     "hosted_result": null
+  },
+  "workflow_correction": {
+    "change": "Remove only --refresh-dependencies from the normal CI Gradle invocation. Retain --info, pinned versions, existing cache setup, test selection and all artifact/device/content guards.",
+    "reason": "The normal build repeatedly forced repository revalidation and hit observed Maven Central HTTP 429 responses, first for the Kotlin marker and then for Robolectric runtime. Use normal Gradle caching instead of an ad-hoc diagnostic refresh on every run.",
+    "historical_context": "docs/evidence/ci-resolution-diagnostic.json describes the earlier negative-cache hypothesis; it was not a demonstrated reason to refresh every later build.",
+    "reference": "https://docs.gradle.org/current/userguide/dependency_caching.html#sec:refreshing-dependencies",
+    "reference_scope": "Official Gradle documentation describes refresh as fresh module/artifact resolution, including HTTP HEAD checks for cached metadata and artifacts.",
+    "verification_status": "Source change prepared; no successful build after this workflow correction is claimed.",
+    "no_retry_loop_or_alternate_repository": true
   }
 }

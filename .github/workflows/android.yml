@@ -85,7 +85,7 @@ jobs:
         run: >-
           ./gradlew :core:test :app:testDebugUnitTest :app:lintDebug
           :app:assembleDebug :app:bundleDebug :app:assembleDebugAndroidTest
-          --stacktrace --info --refresh-dependencies --no-daemon --max-workers=2
+          --stacktrace --info --no-daemon --max-workers=2
       - name: Bind debug artifacts and device test plan to this commit
         run: >-
           python tools/ci/device_artifacts.py create --root app/build/outputs
