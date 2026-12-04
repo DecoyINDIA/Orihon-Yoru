@@ -167,15 +167,606 @@
         }
       ],
       "focused_correction": {
-        "status": "implemented_locally_pending_publication_and_hosted_verification",
+        "status": "published_in_9330c4c5_and_verified_by_successful_android_test_compile_and_lint",
         "change": "Replace the helper class @RequiresApi(36) with @SdkSuppress(minSdkVersion = 36, maxSdkVersion = 36).",
         "guards_preserved": [
           "The helper still asserts actual API36 and isolated emulator opt-in.",
           "The normal ten-test smoke selector remains unchanged.",
           "Skipped tests remain failures of the expected protocol contract.",
           "No lint issue is disabled or added to a baseline."
-        ]
+        ],
+        "published_commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49"
       }
+    },
+    {
+      "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+      "workflow_run_id": 47273655480,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47273655480",
+      "attempt": 1,
+      "conclusion": "failure",
+      "build": {
+        "job_id": 144842068949,
+        "conclusion": "success",
+        "core_tests_passed": 31,
+        "app_unit_tests_passed": 36,
+        "host_harness_tests_passed": 80,
+        "host_harness_duration_seconds": 18.129,
+        "lint_errors": 0,
+        "lint_warnings": 22,
+        "android_test_kotlin_compiled": true,
+        "development_apk_aab_and_test_apk_created": true,
+        "suite_reports": [
+          {
+            "suite": "com.orihon.yoru.data.CatalogueReaderTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "51af850d61fe279b86c9d4786b7b2203e882c0e7d7fff9647a9084f868f3231b"
+          },
+          {
+            "suite": "com.orihon.yoru.data.RotationStoreTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "4820e3cb79ed0b69b6f298adf6d0104f2d092d6bd5baba9b910fd004391ca377"
+          },
+          {
+            "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "3344a99c0ad3ceff6f6913fde412c950c5e6fafad8f43e5fcbcfe2cc456bc32b"
+          },
+          {
+            "suite": "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+            "tests": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "14c4d2cb0798132b172dbd2c29d29aeeea0291128235f9beb65e843786e62621"
+          },
+          {
+            "suite": "com.orihon.yoru.ui.ArtworkCacheTest",
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "789645a4840845e52dd5ae8c91be6eff6eecb312c0ab7310250cc9cc803cdcb7"
+          },
+          {
+            "suite": "com.orihon.yoru.core.ImagePlacementTest",
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "96661d313112ec36c659bb194c4bfcfd89d64b7e7b63eed5a44fabdeb78db205"
+          },
+          {
+            "suite": "com.orihon.yoru.core.RotationTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "28b2be7d33a7c0fbe5a9da50269129a5636101bde7b810ea2c57d74d2626080e"
+          },
+          {
+            "suite": "com.orihon.yoru.core.ScheduleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "75f89c3a1a3b47a7d2474e33c16571482f16993fb425a1310fb1891be5ff6d7e"
+          }
+        ]
+      },
+      "artwork_snapshot": {
+        "approved_count": 19,
+        "provisional_count": 0,
+        "remaining_count": 711,
+        "catalogue_sha256": "1ad23b5336fd69fab7afc4db19fcdc67f2627892a65a0897e989e5a555015991",
+        "release_check": false
+      },
+      "smoke_jobs": [
+        {
+          "api": 26,
+          "job_id": 144843267470,
+          "conclusion": "failure",
+          "expected_tests": 10,
+          "passed": 8,
+          "failed": 2,
+          "skipped": 0,
+          "protocol_errors": [],
+          "raw_instrumentation_sha256": "3f78aa40f49e78d92be774434e7d173e0ce5939e44ca7fd7fa7c53ebf0fb6b1f",
+          "exact_input_bytes_verified": true,
+          "health_before": "healthy",
+          "health_after": "healthy",
+          "same_boot": true,
+          "boot_id": "bbb083a6-d054-48fe-bc7e-30d046a03493",
+          "system_crash_or_anr_events": [],
+          "failures": [
+            {
+              "test": "com.orihon.yoru.YoruDeviceSmokeTest#largeTextAndShortLandscapeKeepControlsReachable",
+              "message": "java.lang.AssertionError"
+            },
+            {
+              "test": "com.orihon.yoru.YoruDeviceSmokeTest#realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+              "message": "java.lang.AssertionError"
+            }
+          ]
+        },
+        {
+          "api": 36,
+          "job_id": 144843267481,
+          "conclusion": "failure",
+          "expected_tests": 10,
+          "passed": 8,
+          "failed": 2,
+          "skipped": 0,
+          "protocol_errors": [],
+          "raw_instrumentation_sha256": "3636cc4328113156ef540d315b0dd91f88476e192275af30ad499e802595afb0",
+          "exact_input_bytes_verified": true,
+          "health_before": "healthy",
+          "health_after": "healthy",
+          "same_boot": true,
+          "boot_id": "c4c6804c-88e1-411d-97f4-517066045ca2",
+          "system_crash_or_anr_events": [],
+          "failures": [
+            {
+              "test": "com.orihon.yoru.YoruDeviceSmokeTest#acceptedWallpaperApplyCommitsTheActualPlatformId",
+              "message": "java.lang.AssertionError: Failed to assert the following: (Selected = 'true')"
+            },
+            {
+              "test": "com.orihon.yoru.YoruDeviceSmokeTest#lockAndBothApplicationsCommitTheActualSurfaceIds",
+              "message": "java.lang.IllegalStateException: Method removeObserver must be called on the main thread"
+            }
+          ]
+        }
+      ],
+      "recovery": {
+        "job_id": 144843267450,
+        "conclusion": "failure",
+        "completed_phases": 0,
+        "app_install_attempted": false,
+        "instrumentation_started": false,
+        "actual_reboot_attempted": false,
+        "timezone_mutation_attempted": false,
+        "failure": "Harness rejected complete AlarmManager help because its exit status was 255. The actual response lists set-timezone TZ. No application recovery behavior was exercised.",
+        "raw_help_sha256": "5c9f6ee25b1bd07e2339a2241d8de1c5a8783913b7dba4389bbfe23cd7679af4",
+        "observed_exit_code": 255,
+        "health_before": "healthy",
+        "health_after": "healthy",
+        "same_boot": true,
+        "boot_id": "bebc0bac-bff3-44d2-b914-d3a0ad053654"
+      },
+      "diagnosis": {
+        "api26": "Both tests fail on reading windowLightNavigationBar XML attribute before its API 27 introduction; the API 26 runtime controller assertion is not reached. Large-text cleanup also fails its absent font_scale provider-row check despite observed effective font 1.0 and portrait restoration. Exact failed reports are retained.",
+        "api36": "Navigation selection and off-main-thread dialog composition disposal failures remain under investigation; the prior 6bed3e 10/10 result does not establish a pass for this commit.",
+        "recovery": "Read-only help supports exit 255; actual timezone commands still require exit 0 and observed-zone agreement. Focused host-only correction implemented after this failed run."
+      },
+      "focused_recovery_correction": {
+        "status": "implemented_locally_pending_publication_and_hosted_verification",
+        "changed_files": [
+          "tools/ci/run_recovery_probe.py",
+          "tools/ci/test_recovery_probe.py"
+        ],
+        "local_test_command": "python -m unittest discover -s tools/ci -p test_recovery_probe.py -v",
+        "local_recovery_fixtures_passed": 21,
+        "local_duration_seconds": 0.017,
+        "limits": "These are host fixtures, not Android recovery results. Actual device phases remain unverified.",
+        "source": "https://android.googlesource.com/platform/prebuilts/fullsdk/sources/+/dc3f885ebe8ddc75bd9cf2d567eef4d1ed433a09/android-35/com/android/modules/utils/BasicShellCommandHandler.java"
+      },
+      "artifacts": [
+        {
+          "id": 15813005017,
+          "name": "orihon-yoru-debug-9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "bytes": 77911355,
+          "sha256": "29983145ccc8023b258d089dc5e620622af77ecab1030e3bf05eedf145a099f8",
+          "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "downloaded_bytes_verified": true
+        },
+        {
+          "id": 15812578217,
+          "name": "device-api26-9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "bytes": 8524687,
+          "sha256": "cdb1efc1f255445a3b0a1f864bcd6f23c9c3a32416e93eb29afd6fa4665344eb",
+          "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "downloaded_bytes_verified": true
+        },
+        {
+          "id": 15812568580,
+          "name": "device-api36-9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "bytes": 16265666,
+          "sha256": "d2e512c9eae3bf285481b64ed581833d08293dccef10579f6271e8db29eddc37",
+          "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "downloaded_bytes_verified": true
+        },
+        {
+          "id": 15812322378,
+          "name": "recovery-api36-9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "bytes": 4153550,
+          "sha256": "61c3b5065dc193cd21c385923b510f0c7838c79054f44fe892cef2cb6a0904a9",
+          "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "downloaded_bytes_verified": true
+        },
+        {
+          "id": 15811359394,
+          "name": "verification-9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "bytes": 83913,
+          "sha256": "b561466e94d6ddf9a2f84c5f08bb6500a3e34fd23458b1010c237e07b23afde8",
+          "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+          "downloaded_bytes_verified": true
+        }
+      ],
+      "built_files": [
+        {
+          "path": "apk/debug/app-debug.apk",
+          "bytes": 39319845,
+          "sha256": "92989226aa54ddaca66af698007fe1c626729bfbc5d4496b89f2a7b9b9d5b9db"
+        },
+        {
+          "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+          "bytes": 1194756,
+          "sha256": "589b85509f2c94e9b53810858c0d9737f2301fa6f0a50dac36720954f56da4ce"
+        },
+        {
+          "path": "bundle/debug/app-debug.aab",
+          "bytes": 37393612,
+          "sha256": "faa76e43dac454ef13cd3c75606eb67567c2aa6d30476297d16cd3c621735c1a"
+        }
+      ],
+      "exact_commit_source_files": [
+        {
+          "path": ".github/workflows/android.yml",
+          "bytes": 9376,
+          "sha256": "d35d6b882345aabb9952c31dec6ecaa0c31e80ffcf74daf5b6ddb90fb51487c4"
+        },
+        {
+          "path": "tools/ci/run_recovery_probe.py",
+          "bytes": 40113,
+          "sha256": "c8d1408b47f99181be842ac65fc1f24680a0c4200a588693f1cc6ef3ec783386"
+        },
+        {
+          "path": "tools/ci/test_recovery_probe.py",
+          "bytes": 18482,
+          "sha256": "a1ac2f69474392d0c113b56be780a425f2b498a4c19170bc542aee0503505de0"
+        },
+        {
+          "path": "tools/ci/device-test-plan.json",
+          "bytes": 1781,
+          "sha256": "a355c8c89a7a7c90c49ec48ed1578f0c1c0df9273144952d9afe593de99a982b"
+        },
+        {
+          "path": "tools/ci/run_device_tests.sh",
+          "bytes": 5711,
+          "sha256": "97fa5c51fc95378d2e557c82a47ab97bdd73d03100ab9f664d7b68802b615bd8"
+        },
+        {
+          "path": "tools/ci/device_artifacts.py",
+          "bytes": 4149,
+          "sha256": "cc06cd3ffe2ebd909cd8c510ef22ce21f1d7855937f09e36f5787ee61c045983"
+        },
+        {
+          "path": "tools/ci/device_health.py",
+          "bytes": 18052,
+          "sha256": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288"
+        },
+        {
+          "path": "tools/ci/parse_instrumentation.py",
+          "bytes": 9218,
+          "sha256": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482"
+        },
+        {
+          "path": "app/src/androidTest/java/com/orihon/yoru/YoruRecoveryProbeTest.kt",
+          "bytes": 11870,
+          "sha256": "9720708ef682af5f4fe75db70503f5ecb96b181a8c9e57c7f53c641b07414dff"
+        },
+        {
+          "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+          "bytes": 59209,
+          "sha256": "407259c68d798efeecc09b0cde655f68844d3506ad95626454dba24225c74ee3"
+        }
+      ],
+      "retained_evidence": [
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/app-unit/TEST-com.orihon.yoru.data.CatalogueReaderTest.xml",
+          "bytes": 1180,
+          "sha256": "51af850d61fe279b86c9d4786b7b2203e882c0e7d7fff9647a9084f868f3231b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/app-unit/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+          "bytes": 2796,
+          "sha256": "4820e3cb79ed0b69b6f298adf6d0104f2d092d6bd5baba9b910fd004391ca377"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/app-unit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+          "bytes": 959,
+          "sha256": "3344a99c0ad3ceff6f6913fde412c950c5e6fafad8f43e5fcbcfe2cc456bc32b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/app-unit/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+          "bytes": 806,
+          "sha256": "14c4d2cb0798132b172dbd2c29d29aeeea0291128235f9beb65e843786e62621"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/app-unit/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+          "bytes": 1005,
+          "sha256": "789645a4840845e52dd5ae8c91be6eff6eecb312c0ab7310250cc9cc803cdcb7"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/core-unit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+          "bytes": 1356,
+          "sha256": "96661d313112ec36c659bb194c4bfcfd89d64b7e7b63eed5a44fabdeb78db205"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/core-unit/TEST-com.orihon.yoru.core.RotationTest.xml",
+          "bytes": 2994,
+          "sha256": "28b2be7d33a7c0fbe5a9da50269129a5636101bde7b810ea2c57d74d2626080e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/core-unit/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+          "bytes": 1105,
+          "sha256": "75f89c3a1a3b47a7d2474e33c16571482f16993fb425a1310fb1891be5ff6d7e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/lint-results-debug.xml",
+          "bytes": 25257,
+          "sha256": "d16c6020055a53d728cf22beeeb0d4ccaa9b419ae25da62a6532e3446efa99f4"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/harness-tests.txt",
+          "bytes": 13766,
+          "sha256": "76908c4ef20e0edb08fe993f400a9054b76bd1360ca9c545c71c45c11f9c47c3"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/production-validation.json",
+          "bytes": 16872,
+          "sha256": "644f419208a0452d4c6db561e0b147ce11882fefdba654ff567ec2b1b2b9a039"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/device-artifacts.json",
+          "bytes": 2518,
+          "sha256": "ebbcf0a7855c417a706b22c28df1c881547d06a075e005b6b633636a2977d29e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/device-junit.xml",
+          "bytes": 22755,
+          "sha256": "ac2ccd848a3e2cfe67660c45b23285f6d3fc59e9c629c6d3cbc047ea91410892"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/instrumentation-result.json",
+          "bytes": 46535,
+          "sha256": "c2c6763be95da4e08f565839250e1ebffd4e7fc57ee0e7d651e9273580afffec"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/instrumentation.txt",
+          "bytes": 70915,
+          "sha256": "3f78aa40f49e78d92be774434e7d173e0ce5939e44ca7fd7fa7c53ebf0fb6b1f"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/device-outcome.json",
+          "bytes": 147,
+          "sha256": "ddd8d822170f0fa38bc54b1bc95678b74d3de176c24c8c2b06b6911e59c3ced2"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/verified-inputs.json",
+          "bytes": 2518,
+          "sha256": "ebbcf0a7855c417a706b22c28df1c881547d06a075e005b6b633636a2977d29e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/device-api.txt",
+          "bytes": 3,
+          "sha256": "20d2add851bf39edcc6b5e830930f962db7e19dffa2cab8610eed551eda6c302"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/logcat-monitor.json",
+          "bytes": 109,
+          "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/health-before-install/health.json",
+          "bytes": 3357,
+          "sha256": "b43bb0deb7f6ecbbbdfd3931de63e8be0707ea2a7c121b72b0238b0f3caa3b0d"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/health-after-run/health.json",
+          "bytes": 2799,
+          "sha256": "f7122a6ecd486ec932f34eceeb1b634b553a6304c6fc7d73e857e49b2d40774d"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/configuration-restoration.json",
+          "bytes": 6248,
+          "sha256": "bcd657b943cf46cd2482284f46fbe0a382424235270775bea64b49e61f0e5fd1"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/large-type-progress.json",
+          "bytes": 17231,
+          "sha256": "40e7c87bfdf0a2d8c4259133099fd74316319f93318218de26f35e24a5ae217c"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/daily-rotation-cycle.json",
+          "bytes": 818,
+          "sha256": "6874ae286bbe9245b94f7a625025d555cd45ba988e33a4d2176bd9156199f184"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/memory-lifecycle.json",
+          "bytes": 3937,
+          "sha256": "f0ddfd8abed706a373571852d6cd9196f368196838c216af8af6354752d8ed8c"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/ordinary-worker.json",
+          "bytes": 1279,
+          "sha256": "e22652f74710b48de7099273077f1dccd1d6ae92c1f2ec7d7a86b527676a41bb"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/wallpaper-destinations.json",
+          "bytes": 1230,
+          "sha256": "53315c58f77d4046e5ed48798e0bcacfea5df40fc80eb1940ed34da830ba89e0"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/device-junit.xml",
+          "bytes": 8359,
+          "sha256": "9bbbf6a58ec6634ec5961e043fc114f9c124dd09438697c1a7b862e136fe6333"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/instrumentation-result.json",
+          "bytes": 16572,
+          "sha256": "f6783f7c48bab60a52808ff423b2fc191f9d9b0bfd93422cebf46ed11813364b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/instrumentation.txt",
+          "bytes": 27721,
+          "sha256": "3636cc4328113156ef540d315b0dd91f88476e192275af30ad499e802595afb0"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/device-outcome.json",
+          "bytes": 147,
+          "sha256": "ddd8d822170f0fa38bc54b1bc95678b74d3de176c24c8c2b06b6911e59c3ced2"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/verified-inputs.json",
+          "bytes": 2518,
+          "sha256": "ebbcf0a7855c417a706b22c28df1c881547d06a075e005b6b633636a2977d29e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/device-api.txt",
+          "bytes": 3,
+          "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/logcat-monitor.json",
+          "bytes": 109,
+          "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/health-before-install/health.json",
+          "bytes": 4139,
+          "sha256": "26287c69f756328645d9f1123263bc47b3e56a3266d5c8cc0354e84b1fd0fce2"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/health-after-run/health.json",
+          "bytes": 2821,
+          "sha256": "868a890d8138b4a7307ccb89e54c7e0cd08df384bc6584d23daaf45146064f34"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/configuration-restoration.json",
+          "bytes": 1223,
+          "sha256": "625b70ef0e8a86849e595b13b8df8bcc3d2d15019f35edf9ef06492fad67411b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/large-type-progress.json",
+          "bytes": 10146,
+          "sha256": "d3a72b10af872589f3064c191eb1c8315a3bfc4242871dcbe742085357ec834b"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/daily-rotation-cycle.json",
+          "bytes": 815,
+          "sha256": "d9e113df9817f1bc64995dd79d98e2a87e1abe4945eee571506932dbec70aa89"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/memory-lifecycle.json",
+          "bytes": 3939,
+          "sha256": "8db379cf60a5f209ddeb01e9fed04566365ad87b8ebe059b051fdf52101cd131"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/ordinary-worker.json",
+          "bytes": 1276,
+          "sha256": "878b498d526244ad3a712ebef76907e13273ac6eec81db463f27f5bef3b2f2a3"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/wallpaper-destinations.json",
+          "bytes": 995,
+          "sha256": "066eabd0899c0772adbe1cd2b241b93d8d57dab308c75dec7e6f1288592487c6"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/00-welcome-system-light.png",
+          "bytes": 299322,
+          "sha256": "db0ee5d4e54dd0806d958c3b2f27e889a6fb26e4443c511cd9509e91fa4978bf"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/00-welcome-system-light.json",
+          "bytes": 712,
+          "sha256": "9192ca52ecb8f97ab27da804f847535c59fef71019bf8d72ac7d526314687b52"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/12b-apply-destinations-large-type-landscape.png",
+          "bytes": 76393,
+          "sha256": "5a196185198fd4c6c82652c4463f04b13548278d94f282065fb9443e927e4bb2"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/12b-apply-destinations-large-type-landscape.json",
+          "bytes": 876,
+          "sha256": "2b681382e8f4ba5da62cfbf8fbb24885f44d6a207dacd28ea6c862c2edbca0c8"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/04-collection-system-light.png",
+          "bytes": 516327,
+          "sha256": "4ccf51509350bd51f8d20dad1ce00a77ff21014fb82aea7c447c147cb5584087"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/04-collection-system-light.json",
+          "bytes": 859,
+          "sha256": "cb5020e4a12ba42ddf25005a2e2f14580d2c067141e7b630fe70f466a01c5a37"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/recovery-result.json",
+          "bytes": 694,
+          "sha256": "f417f8dd1537fbdcc840d766a0bd19a9cf1df358b5b931e9466a9414e9bb8a0e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/verified-inputs.json",
+          "bytes": 2518,
+          "sha256": "ebbcf0a7855c417a706b22c28df1c881547d06a075e005b6b633636a2977d29e"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/device/api.txt",
+          "bytes": 3,
+          "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/device/fingerprint.txt",
+          "bytes": 85,
+          "sha256": "7f2f5174c2e469dae4c99ea26dc6949fa6a0b3cb4028ac07eb6983251215812a"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/device/abis.txt",
+          "bytes": 7,
+          "sha256": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/device/alarm-help.txt",
+          "bytes": 468,
+          "sha256": "5c9f6ee25b1bd07e2339a2241d8de1c5a8783913b7dba4389bbfe23cd7679af4"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/device/alarm-help.txt.command.json",
+          "bytes": 320,
+          "sha256": "e682b2a9929ef700f27f1b4f5543684fd3ab4b646565af71c4e19510aad837ca"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/boot-1/health-before/health.json",
+          "bytes": 3383,
+          "sha256": "7ee185aee440a796d3a648e34037e354ee2f3225e1c511d0b3b2fdbac83a8a4d"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/boot-1/health-after/health.json",
+          "bytes": 2821,
+          "sha256": "b6ea574ca919df81ad57d5450305c535a4ec55b8741231eeb8e1ffb9314a9644"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/9330c4c5/recovery/boot-1/monitor.json",
+          "bytes": 121,
+          "sha256": "4eee01b21b62b9b83374dfdef1abe31d3aaa85ab84b55016bcd195a97c0b4429"
+        }
+      ],
+      "limits": [
+        "The workflow failed; neither API 26 nor API 36 smoke suite is accepted for this commit.",
+        "No timezone deadline relocation, date-transition or reboot behavior was verified.",
+        "The APK and AAB are debug development artifacts with 19 approved wallpapers; the 730-artwork release gate remains unmet.",
+        "No production signing, Play split installation, 16 KB runtime, physical device, OEM battery restriction or exact-midnight guarantee is established."
+      ]
     }
   ]
 }

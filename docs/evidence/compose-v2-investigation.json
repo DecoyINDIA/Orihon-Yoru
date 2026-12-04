@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "scope": "Independent read-only diagnosis of actual 9330c4c5 device failures and review of the subsequent focused test corrections. No corrected Android run or separate runtime reproduction is claimed.",
+  "failed_commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+  "workflow_run_id": 47273655480,
+  "build_job_id": 144842068949,
+  "resolved_dependencies_observed_in_build_log": {
+    "compose_bom": "2026.11.01",
+    "compose_ui_runtime_and_test": "1.13.0",
+    "compose_material3": "1.5.0",
+    "kotlinx_coroutines": "1.10.2"
+  },
+  "source_artifacts": [
+    {
+      "file": "ui-test-android-1.13.0-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-test-android/1.13.0/ui-test-android-1.13.0-sources.jar",
+      "downloaded_bytes": 245260,
+      "sha256": "46af05bfdc009ad1e1e28d280efcca76e6476e6f7a9b9e0286320a5a8f5af28b",
+      "inspected": true
+    },
+    {
+      "file": "ui-test-junit4-android-1.13.0-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-test-junit4-android/1.13.0/ui-test-junit4-android-1.13.0-sources.jar",
+      "downloaded_bytes": 27418,
+      "sha256": "d821494fd897f3700f2da23483c021766da5c10c62039d467ae2403750c609f7",
+      "inspected": true
+    },
+    {
+      "file": "runtime-android-1.13.0-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.0/runtime-android-1.13.0-sources.jar",
+      "downloaded_bytes": 599719,
+      "sha256": "da49a07fa0bf0a73cd3ff16be83de985eb87bedf614d21f850cacd83ee47a4b0",
+      "inspected": true
+    },
+    {
+      "file": "ui-android-1.13.0-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.0/ui-android-1.13.0-sources.jar",
+      "downloaded_bytes": 1060587,
+      "sha256": "dc792b09830252c0c9f285933172ed63a1e7c67c4ec7e1588a962e04c525241e",
+      "inspected": true
+    },
+    {
+      "file": "kotlinx-coroutines-core-jvm-1.10.2-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2-sources.jar",
+      "downloaded_bytes": 409492,
+      "sha256": "cd86e9635cc7ac1b7d9854ed589e3041fb11cc67d2273e7d312278ba5628e2c8",
+      "inspected": true
+    }
+  ],
+  "inspected_source_entries": [
+    {
+      "artifact": "ui-test-junit4-android-1.13.0-sources.jar",
+      "entry": "androidMain/androidx/compose/ui/test/junit4/AndroidComposeTestRule.android.kt",
+      "sha256": "56a0ca614947cc6c08388c9aa5d0b81a60790ff256c4b007f537e02442aca1b0",
+      "source_observation": "Legacy factory and constructor select useStandardTestDispatcher=false and enforceInputModeFromConfig=false."
+    },
+    {
+      "artifact": "ui-test-junit4-android-1.13.0-sources.jar",
+      "entry": "androidMain/androidx/compose/ui/test/junit4/v2/AndroidComposeTestRule.android.kt",
+      "sha256": "2fe7580dd6ac3b2b039acde9f2908467aabf8dccbc739e781dfa8392706f9e18",
+      "source_observation": "Replacement factory preserves MainActivity ActivityScenarioRule type, uses queued composition, and no-argument overload preserves the existing infinite internal timeout."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "androidMain/androidx/compose/ui/test/ComposeUiTest.android.kt",
+      "sha256": "61cc4ad645a95b44eebf6ecd60507b32c0a2597bcfdb87ce55056bc89897d880",
+      "source_observation": "Composition context contains ApplyingContinuationInterceptor wrapping the frame interceptor; standard mode runs queued work during waitUntil and idling."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "commonMain/androidx/compose/ui/test/ApplyingContinuationInterceptor.kt",
+      "sha256": "d72c5ae386388882b506054a191d3d814f17c1e66101db581687b2674137e245",
+      "source_observation": "resumeWith resumes the wrapped continuation, then calls Snapshot.sendApplyNotifications; matches actual stack lines52-53."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "jvmAndAndroidMain/androidx/compose/ui/test/FrameDeferringContinuationInterceptor.jvmAndAndroid.kt",
+      "sha256": "9f6e3bfeff0326395a79c40f157bb09f2c02761c1cc7f52018565fd64805ae11",
+      "source_observation": "Parent interception occurs only when dispatch is needed; otherwise resumeWith may invoke the original continuation directly. Actual stack includes line187."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "jvmAndAndroidMain/androidx/compose/ui/test/TestMonotonicFrameClock.jvmAndAndroid.kt",
+      "sha256": "b4a21c2cb05e78a73a4ac49f5dbc50ee3d7ff6d3f682f82aebcde278880990fc",
+      "source_observation": "Frame callbacks run through the deferring interceptor, matching the actual frame callback stack."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "commonMain/androidx/compose/ui/test/AbstractMainTestClock.kt",
+      "sha256": "09c8e0d035b5f02070fcfc9c4cbced54504cbbee87ee1410e0ce77d8e8411631",
+      "source_observation": "runCurrent and scheduler advancement are wrapped in runOnUiThread."
+    },
+    {
+      "artifact": "ui-test-android-1.13.0-sources.jar",
+      "entry": "androidMain/androidx/compose/ui/test/MainTestClockImpl.android.kt",
+      "sha256": "90de7ec8d10317fd5239dc7b1cd73add88decc086a47bbd86056d0de293628d0",
+      "source_observation": "Supplies Android runOnUiThread to the abstract scheduler driver."
+    },
+    {
+      "artifact": "runtime-android-1.13.0-sources.jar",
+      "entry": "commonMain/androidx/compose/runtime/Effects.kt",
+      "sha256": "e888128ec8581f2b718545bb2805246988a7dcc36661c6e71f66d3cc2e1bf575",
+      "source_observation": "rememberCoroutineScope inherits the composition applying context; its dispatcher is not unconditionally Android Main inside a replaced test recomposer."
+    },
+    {
+      "artifact": "runtime-android-1.13.0-sources.jar",
+      "entry": "commonMain/androidx/compose/runtime/Recomposer.kt",
+      "sha256": "bc3893ce682af392bbd27b5157671f2aa774a806f8d5be755fe0f744f92268a3",
+      "source_observation": "Snapshot observer resumes pending work at line1108; frame work calls composition.applyChanges at line732, matching actual stack."
+    },
+    {
+      "artifact": "kotlinx-coroutines-core-jvm-1.10.2-sources.jar",
+      "entry": "commonMain/Builders.common.kt",
+      "sha256": "13b583301147d7629d79fd1f2544e0e8e58b5afee22b29be526bd01c84cd487e",
+      "source_observation": "withContext with a changed dispatcher returns through uCont.intercepted().resumeCancellableWith; NonCancellable alone does not replace the dispatcher."
+    }
+  ],
+  "observed": {
+    "api36_dialog_failure": {
+      "report": "docs/evidence/ci-v4-recovery/9330c4c5/api36/device-junit.xml",
+      "report_sha256": "9bbbf6a58ec6634ec5961e043fc114f9c124dd09438697c1a7b862e136fe6333",
+      "exception": "IllegalStateException: Method removeObserver must be called on the main thread",
+      "call_path": "LimitedDispatcher worker -> DispatchedCoroutine.afterResume -> FrameDeferredContinuation -> ApplyingContinuationInterceptor -> Snapshot.sendApplyNotifications -> Recomposer observer -> TestMonotonicFrameClock -> composition.applyChanges -> DialogWrapper.disposeComposition -> LifecycleRegistry.removeObserver"
+    },
+    "api36_navigation_failure": {
+      "test": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+      "assertion": "nav_tonight remained Selected=false after one performClick",
+      "concurrent_os_events": "Real wallpaper color overlay update, CONFIG_ASSETS_PATHS change and MainActivity destruction/recreation precede the reported failure.",
+      "raw_log_sha256": "07b4388333873392e021e30b74601d19e22cc2ae3a10bc690d0925ddfe16e393",
+      "selected_raw_log_lines": [
+        "12-04 05:30:20.459   978   978 D ThemeOverlayController: Updating theme setting from {\"android.theme.customization.color_both\":\"0\",\"android.theme.customization.color_source\":\"home_wallpaper\",\"_applied_timestamp\":1796362181385} to {\"android.theme.customization.color_both\":\"0\",\"android.theme.customization.color_source\":\"home_wallpaper\",\"_applied_timestamp\":1796362220458}",
+        "12-04 05:30:20.713  1459  1459 D TaskbarManager: onConfigurationChanged: | configDiff={CONFIG_ASSETS_PATHS} displayId=0 isDefaultDisplay=true",
+        "12-04 05:30:20.717  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@ce5fadf in: PAUSED",
+        "12-04 05:30:20.746  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@ce5fadf in: STOPPED",
+        "12-04 05:30:20.771  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@ce5fadf in: DESTROYED",
+        "12-04 05:30:20.788  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: PRE_ON_CREATE",
+        "12-04 05:30:20.791  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: CREATED",
+        "12-04 05:30:20.794  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: STARTED",
+        "12-04 05:30:20.798  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: RESUMED",
+        "12-04 05:30:21.050  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: PAUSED",
+        "12-04 05:30:21.324  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: STOPPED",
+        "12-04 05:30:21.391  2469  2469 D LifecycleMonitor: Lifecycle status change: com.orihon.yoru.MainActivity@1c62cb2 in: DESTROYED",
+        "12-04 05:30:21.446  2469  2499 E TestRunner: java.lang.AssertionError: Failed to assert the following: (Selected = 'true')"
+      ],
+      "status": "unresolved_pending_exact_corrected_device_run"
+    },
+    "api26_failures": {
+      "report": "docs/evidence/ci-v4-recovery/9330c4c5/api26/device-junit.xml",
+      "report_sha256": "ac2ccd848a3e2cfe67660c45b23285f6d3fc59e9c629c6d3cbc047ea91410892",
+      "primary": "Both failing tests read the API 27 windowLightNavigationBar XML attribute on API 26 with a default-true fallback.",
+      "cleanup": "The old test rejected a non-null font_scale row after deleting it while changing effective scale; retained progress records show effective 1.0 and original portrait/requested orientation restored."
+    }
+  },
+  "source_supported_inference": [
+    "The legacy test recomposer is unconfined. Returning from repository IO can therefore resume composition-scoped work on that worker and immediately notify snapshots, explaining the actual off-main disposal stack without demonstrating a production Main-dispatcher defect.",
+    "The v2 factory replaces eager execution with queued standard-dispatcher work and integrates its processing with UI-thread idling and clock advancement. This removes the identified inline IO resumption path; actual suite success still requires the next hosted run.",
+    "The navigation failure could involve asynchronous window or Activity replacement. Its actual cause is not established by the disposal stack; no extra click, sleep, retry or removed selection assertion is proposed.",
+    "Android 8 ActivityManager reads an absent font_scale as 1.0, and if effective scale changes, persists that configuration. Restoring the effective value before deleting a previously absent row avoids that demonstrated persistence trigger."
+  ],
+  "reviewed_correction": {
+    "compose": "Only change the createAndroidComposeRule import to androidx.compose.ui.test.junit4.v2 in all three rule users; keep the MainActivity factory invocation, test methods and assertions.",
+    "api26_theme": "Query the XML navigation-bar appearance attribute only on API 27+, preserving unconditional actual status/navigation controller checks on API 26.",
+    "font_restoration": "Restore original effective font value, await native configuration/draw, restore orientation and await, then delete an originally absent row and verify both absence and effective configuration. Record actual provider row and frame before assertions.",
+    "files": [
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+        "sha256": "c0591914ae13f4ede5308e331f8bd82b14f75e6f00e5cbcf7df01f89465ca629"
+      },
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt",
+        "sha256": "a7d21b9800a2d028c49307f2cb9ce027c06e4502024293575874e9c315c44acd"
+      },
+      {
+        "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+        "sha256": "2a08792ebe67930573ac6ba9263c135e5db010f728c5fbb3b01519be45cb4a4d"
+      }
+    ],
+    "static_review": "The inspected diff makes these scoped changes. No test identities, skips, expected counts, platform health checks or production code are changed by this milestone.",
+    "hosted_validation": "pending"
+  },
+  "primary_references": [
+    {
+      "url": "https://developer.android.com/develop/ui/compose/testing/migrate-v2?hl=en",
+      "supports": "Official factory mapping and standard versus unconfined dispatch; existing standard synchronization APIs process queued work."
+    },
+    {
+      "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui",
+      "supports": "Compose UI 1.13.0 release and its source commit range ending ac6d2ce3d991b07d9b981d616bddc6d3ab461eab."
+    },
+    {
+      "url": "https://developer.android.com/sdk/api_diff/27/changes/android.R.attr",
+      "supports": "windowLightNavigationBar XML attribute was added from API 26 to API 27."
+    },
+    {
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/android-8.0.0_r1/services/core/java/com/android/server/am/ActivityManagerService.java",
+      "symbols": [
+        "updateFontScaleIfNeeded",
+        "updatePersistentConfigurationLocked",
+        "UPDATE_CONFIGURATION_MSG"
+      ],
+      "supports": "Absent font-scale default, early return when already equivalent, and configuration persistence."
+    }
+  ],
+  "limits": [
+    "This is exact-version source analysis corroborated by actual failure stacks, not a new Android reproduction.",
+    "The original 61-file evidence checkpoint is unchanged.",
+    "Both API smoke failures and all recovery phases remain unverified until the corrected run completes.",
+    "The production live-wallpaper ownership defect is a separate workstream and is not repaired or accepted by this test migration."
+  ]
+}

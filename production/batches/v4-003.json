@@ -5,7 +5,7 @@
   "recorded_on": "2026-12-04",
   "recorded_at_utc": "2026-12-04T05:32:14.208157+00:00",
   "baseline_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177",
-  "status": "reviewed_validated_pending_publication",
+  "status": "published_verified",
   "generated_attempt_count": 7,
   "accepted_scene_ids": [
     "376",
@@ -40,8 +40,9 @@
         1870
       ],
       "source_sha256": "ce2b90c2851e9d7098df60bae4b41b7ad513a180bcc5040df33a2a15ee243426",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "published_verified",
+      "published": true,
+      "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093"
     },
     {
       "scene_id": "383",
@@ -52,8 +53,9 @@
         1870
       ],
       "source_sha256": "d8ebd56f655b30cc56786819b7c65ac0a0c29825ddc9e0635bcd1719c6e97884",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "published_verified",
+      "published": true,
+      "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093"
     },
     {
       "scene_id": "376",
@@ -77,8 +79,9 @@
         1870
       ],
       "source_sha256": "82135d8a8dee76bab2a91cbb5c6be1da7fa5c35ff378d8e3c8e1284821571b60",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "published_verified",
+      "published": true,
+      "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093"
     },
     {
       "scene_id": "376",
@@ -89,8 +92,9 @@
         1870
       ],
       "source_sha256": "f8dacdda878b39768bb8ad92dccd4a3d87174c208fd2134f24ae10f95dae6d27",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "published_verified",
+      "published": true,
+      "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093"
     },
     {
       "scene_id": "385",
@@ -101,15 +105,18 @@
         1870
       ],
       "source_sha256": "d2a66a00bb9c35308592f1919d5a2844cdb73cb3e8d681290d6c57a015f755e7",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "published_verified",
+      "published": true,
+      "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093"
     }
   ],
-  "remote_commit": null,
-  "next_action": "Publish and fetch-verify five accepted originals and complete evidence, then continue Batch004.",
+  "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+  "next_action": "Continue Batch004 and resolve exact Android device findings.",
   "publication_base_commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
   "evidence": [
     "catalogue/v4-batch003-similarity-review.json",
     "production/evidence/v4-003-asset-validation.json"
-  ]
+  ],
+  "remote_receipt": "production/receipts/v4-003.json",
+  "verified_at_utc": "2026-12-04T05:38:58.186544+00:00"
 }

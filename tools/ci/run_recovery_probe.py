@@ -298,6 +298,15 @@ class Probe:
     def adb(self, args: list[str], path: Path, **options) -> bytes:
         return self.command(['adb', *args], path, **options)
 
+    def check_timezone_shell(self, facts: Path) -> None:
+        # AOSP's default help handler returns -1 even after printing valid help;
+        # adb exposes that as 255. Only this read-only help query accepts it.
+        help_text = self.adb(['shell', 'cmd', 'alarm', 'help'], facts / 'alarm-help.txt',
+                             allowed_exit_codes=(0, 255)).decode()
+        require(help_text.startswith('Alarm manager service (alarm) commands:\n') and
+                re.search(r'^\s+set-timezone TZ\s*$', help_text, re.MULTILINE) is not None,
+                'Hosted shell did not expose recognized AlarmManager timezone help; recovery is unverified')
+
     def start_segment(self, name: str, *, collect_during_boot: bool = False):
         require(self.segment is None, 'Prior boot segment is still open')
         directory = self.output / name
@@ -528,8 +537,7 @@ class Probe:
             require(api == '36', 'The recovery job must run the declared API 36 image')
             self.adb(['shell', 'getprop', 'ro.build.fingerprint'], facts / 'fingerprint.txt')
             self.adb(['shell', 'getprop', 'ro.product.cpu.abilist'], facts / 'abis.txt')
-            help_text = self.adb(['shell', 'cmd', 'alarm', 'help'], facts / 'alarm-help.txt').decode()
-            require('set-timezone' in help_text, 'Hosted shell cannot perform a real timezone change; recovery is unverified')
+            self.check_timezone_shell(facts)
             self.original_zone = self.adb(['shell', 'getprop', 'persist.sys.timezone'], facts / 'original-timezone.txt').decode().strip()
             self.original_auto_zone = self.adb(['shell', 'settings', 'get', 'global', 'auto_time_zone'], facts / 'original-auto-zone.txt').decode().strip()
             require(self.original_auto_zone in ('0', '1', 'null'), 'Unrecognized automatic-timezone setting')

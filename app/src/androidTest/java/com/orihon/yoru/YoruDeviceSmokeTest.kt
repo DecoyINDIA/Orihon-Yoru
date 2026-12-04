@@ -27,7 +27,7 @@ import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
@@ -635,18 +635,26 @@ class YoruDeviceSmokeTest {
             restorationFile.writeText(restoration.toString(2))
             try {
                 probe.phase("restore_font:start")
-                if (originalFontValue == null) runShell("settings delete system font_scale")
-                else runShell("settings put system font_scale $originalFontValue")
+                // On API26, deleting the setting while the effective scale changes
+                // asks ActivityManager to persist the new default configuration and
+                // can recreate the row. Restore the effective value first, then
+                // remove an originally absent row after the configuration is stable.
+                runShell("settings put system font_scale ${originalFontValue ?: originalFontScale}")
                 probe.awaitConfiguration(originalFontScale, null, "restore_font")
                 probe.requestOrientation(originalRequestedOrientation)
-                val restored = probe.awaitConfiguration(originalFontScale, originalOrientation, "restore_orientation")
+                var restored = probe.awaitConfiguration(originalFontScale, originalOrientation, "restore_orientation")
+                if (originalFontValue == null) {
+                    runShell("settings delete system font_scale")
+                    restored = probe.awaitConfiguration(originalFontScale, originalOrientation, "restore_absent_font_setting")
+                }
                 val restoredSetting = Settings.System.getString(context.contentResolver, Settings.System.FONT_SCALE)
+                restoration.put("restored_font_setting", restoredSetting ?: JSONObject.NULL)
+                    .put("restored_frame", restored.json()).put("device_after_restoration", deviceEvidence())
                 if (originalFontValue == null) assertTrue("The initially absent setting must be removed", restoredSetting == null)
                 else assertEquals(originalFontValue, requireNotNull(restoredSetting).toFloat(), .001f)
                 assertEquals(originalRequestedOrientation, restored.requestedOrientation)
+                assertEquals(originalFontScale, restored.configuration.fontScale, .01f)
                 restoration.put("restoration_completed", true)
-                    .put("restored_font_setting", restoredSetting ?: JSONObject.NULL)
-                    .put("restored_frame", restored.json()).put("device_after_restoration", deviceEvidence())
                 probe.phase("restoration_completed")
             } catch (failure: Throwable) {
                 restoration.put("restoration_failure", failure.stackTraceToString())
@@ -861,12 +869,18 @@ class YoruDeviceSmokeTest {
                 assertEquals("Resource palette must remain dark in both configurations", NIGHT,
                     activity.createConfigurationContext(configuration).getColor(R.color.yoru_background))
             }
-            val attributes = activity.obtainStyledAttributes(intArrayOf(android.R.attr.colorBackground,
-                android.R.attr.windowLightStatusBar, android.R.attr.windowLightNavigationBar))
+            // The runtime navigation-bar flag exists on API26, but its theme XML
+            // attribute was added in API27. Query only attributes supported by the
+            // device; both actual runtime appearance assertions remain unconditional.
+            val attributeIds = if (Build.VERSION.SDK_INT >= 27) {
+                intArrayOf(android.R.attr.colorBackground, android.R.attr.windowLightStatusBar,
+                    android.R.attr.windowLightNavigationBar)
+            } else intArrayOf(android.R.attr.colorBackground, android.R.attr.windowLightStatusBar)
+            val attributes = activity.obtainStyledAttributes(attributeIds)
             try {
                 assertEquals(NIGHT, attributes.getColor(0, Color.WHITE))
                 assertFalse(attributes.getBoolean(1, true))
-                assertFalse(attributes.getBoolean(2, true))
+                if (Build.VERSION.SDK_INT >= 27) assertFalse(attributes.getBoolean(2, true))
             } finally { attributes.recycle() }
             val controller = WindowInsetsControllerCompat(activity.window, activity.window.decorView)
             assertFalse(controller.isAppearanceLightStatusBars)

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.core.ImagePlacementTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-04T05:26:20.100Z" hostname="ip-10-0-140-97" time="0.035">
+  <properties/>
+  <testcase name="invalid dimensions and focal points fail before rendering" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.02"/>
+  <testcase name="large dimensions do not overflow integer arithmetic" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.006"/>
+  <testcase name="wider viewport crops vertically with the same scale on both axes" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.0"/>
+  <testcase name="focal point moves crop but clamps before revealing an empty edge" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.0"/>
+  <testcase name="portrait landscape square and unusual viewport dimensions all remain covered" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.001"/>
+  <testcase name="narrower viewport crops horizontally without stretching" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.0"/>
+  <testcase name="matching 9 by 20 portrait fills without crop or distortion" classname="com.orihon.yoru.core.ImagePlacementTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

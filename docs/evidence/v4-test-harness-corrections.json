@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "source_baseline": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+  "scope": "Test/harness correction; actual rerun required before claiming Android success. Product live ownership fixes are a separate active workstream.",
+  "observed_failure_commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
+  "observed_failure_evidence": "docs/evidence/ci-v4-recovery.json",
+  "changes": [
+    "Use the pinned Compose1.13 v2 rule factory for all three existing UI-test rule users, preserving all ten cases/assertions and bounded external test driver.",
+    "Query the navigation theme XML attribute only on API27+, while preserving actual runtime status/navigation appearance assertions on every supported API.",
+    "Restore effective font scale and orientation before deleting an originally absent font_scale row; record raw setting and fresh frame before assertions, and verify both.",
+    "Allow observed AlarmManager help exit255 only when its exact service header and set-timezone command are present; every timezone mutation still requires exit0."
+  ],
+  "host_execution": {
+    "command": "python -m unittest discover -s tools/ci -p 'test_*.py'",
+    "tests": 82,
+    "failures": 0,
+    "seconds": 28.496,
+    "executed_by": "root",
+    "scope": "Actual Python host harness tests, not Android instrumentation"
+  },
+  "android_execution": "pending_next_exact_commit_CI",
+  "screenshots_actually_inspected_by_root": [
+    "docs/evidence/ci-v4-recovery/9330c4c5/api26/screenshots/00-welcome-system-light.png",
+    "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/04-collection-system-light.png",
+    "docs/evidence/ci-v4-recovery/9330c4c5/api36/screenshots/12b-apply-destinations-large-type-landscape.png"
+  ],
+  "pixel_findings": [
+    "API26 welcome shows light system icons on a dark surface; full welcome content and Enter control are visible.",
+    "API36 collection shows actual19-artwork count, search/filter controls and two correctly loaded paper-art thumbnails.",
+    "API36 enlarged-type landscape apply dialog shows all three destination choices and both confirm/cancel actions within the viewport."
+  ],
+  "limits": [
+    "The three inspected captures do not approve all screens or devices.",
+    "The navigation selection failure is unresolved until an actual rerun; the runner migration is supported by exact dependency source, not a fabricated device result.",
+    "No production signing, full collection or physical-device performance result."
+  ],
+  "primary_references": [
+    "https://developer.android.com/sdk/api_diff/27/changes/android.R.attr",
+    "https://android.googlesource.com/platform/frameworks/base/+/android-8.0.0_r1/services/core/java/com/android/server/am/ActivityManagerService.java",
+    "https://developer.android.com/develop/ui/compose/testing/migrate-v2"
+  ],
+  "files": [
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "bytes": 60312,
+      "sha256": "c0591914ae13f4ede5308e331f8bd82b14f75e6f00e5cbcf7df01f89465ca629"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt",
+      "bytes": 6155,
+      "sha256": "a7d21b9800a2d028c49307f2cb9ce027c06e4502024293575874e9c315c44acd"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/ArtworkMemorySmokeTest.kt",
+      "bytes": 13394,
+      "sha256": "2a08792ebe67930573ac6ba9263c135e5db010f728c5fbb3b01519be45cb4a4d"
+    },
+    {
+      "path": "tools/ci/run_recovery_probe.py",
+      "bytes": 40589,
+      "sha256": "2c9c47716e2ed93b98f765d04b488301ffadf4dff78b88d4f832098b28eb374a"
+    },
+    {
+      "path": "tools/ci/test_recovery_probe.py",
+      "bytes": 20261,
+      "sha256": "0e2083d5524a97beef770dacd00ebfc2574144b898be62cf59697b0fbe99c678"
+    }
+  ]
+}

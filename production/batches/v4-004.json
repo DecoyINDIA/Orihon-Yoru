@@ -3,11 +3,11 @@
   "batch_id": "v4-004",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_on": "2026-12-04",
-  "status": "preflight_started_while_batch003_publishes",
-  "accepted_count": 0,
+  "status": "in_progress",
+  "accepted_count": 2,
   "generated_attempt_count": 4,
   "rejected_attempt_count": 2,
-  "awaiting_review_count": 1,
+  "awaiting_review_count": 0,
   "attempts": [
     {
       "scene_id": "386",
@@ -31,11 +31,9 @@
         1870
       ],
       "source_sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93",
-      "status": "visually_reviewed_pending_integration",
+      "status": "accepted_integrated_not_published",
       "published": false,
-      "accepted_count_contribution": 0,
-      "review_sha256": "45e2f85b9af23c8cb95314a8c7be2bb9bb6fbd52839c98fd6d6d9a85a76302f0",
-      "note": "Two actual-pixel reviews pass with recorded reservations. Catalogue integration is held until Batch003 publication."
+      "accepted_count_contribution": 1
     },
     {
       "scene_id": "387",
@@ -59,12 +57,16 @@
         1870
       ],
       "source_sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e",
-      "status": "awaiting_artistic_review",
+      "status": "accepted_integrated_not_published",
       "published": false,
-      "accepted_count_contribution": 0
+      "accepted_count_contribution": 1
     }
   ],
   "recorded_at_utc": "2026-12-04T05:32:14.208157+00:00",
-  "reviewed_pending_integration_count": 1,
-  "next_action": "Complete exact native/thumbnail/crop review of 387 attempt2; integrate 386 only after Batch003 is published, then continue a diverse five-to-ten-work batch."
+  "reviewed_pending_integration_count": 0,
+  "next_action": "Create, independently inspect and technically validate three more distinct accepted originals before the normal five-artwork publication boundary.",
+  "accepted_scene_ids": [
+    "386",
+    "387"
+  ]
 }

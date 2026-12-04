@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import shutil
 import sqlite3
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -49,6 +50,40 @@ def snapshot(value=None, *, day='2026-12-03', boot=BOOT_A, job=12, zone='Pacific
 
 def advanced():
     return snapshot(history('2026-12-04', (101, 102), 8), day='2026-12-04', job=14, zone='Pacific/Kiritimati')
+
+
+class RecoveryShellHelpTest(unittest.TestCase):
+    # Host fixture of the relevant lines in the actual API36 help response.
+    HELP = b'Alarm manager service (alarm) commands:\n  help\n    Print this help text.\n  set-timezone TZ\n'
+
+    def observe(self, directory, payload, exit_code):
+        probe = Probe.__new__(Probe)
+
+        def shell(args, *, stdout, stderr, timeout):
+            self.assertEqual(args, ['adb', 'shell', 'cmd', 'alarm', 'help'])
+            stdout.write(payload)
+            return subprocess.CompletedProcess(args, exit_code)
+
+        with patch('run_recovery_probe.subprocess.run', side_effect=shell):
+            probe.check_timezone_shell(Path(directory))
+
+    def test_valid_help_accepts_observed_255_and_preserves_actual_exit_evidence(self):
+        for code in (0, 255):
+            with self.subTest(exit_code=code), tempfile.TemporaryDirectory() as directory:
+                self.observe(directory, self.HELP, code)
+                record = json.loads((Path(directory) / 'alarm-help.txt.command.json').read_text())
+                self.assertEqual(record['exit_code'], code)
+                self.assertEqual(record['sha256'], sha(self.HELP))
+
+    def test_permission_unknown_command_and_other_exit_status_are_rejected(self):
+        cases = [(b'SecurityException: requires SET_TIME_ZONE\n', 255),
+                 (b'Unknown command: set-timezone\n', 255),
+                 (b'Alarm manager service (alarm) commands:\n  help\n', 0),
+                 (self.HELP, 1)]
+        for payload, code in cases:
+            with self.subTest(payload=payload, exit_code=code), tempfile.TemporaryDirectory() as directory:
+                with self.assertRaises(ValueError):
+                    self.observe(directory, payload, code)
 
 
 class RecoveryHistoryGuardTest(unittest.TestCase):

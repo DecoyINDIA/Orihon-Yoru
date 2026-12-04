@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "expected_count": 10,
+  "started_count": 10,
+  "completed_count": 10,
+  "passed_count": 8,
+  "failed_count": 2,
+  "skipped_count": 0,
+  "adb_exit_code": 0,
+  "final_codes": [
+    -1
+  ],
+  "passed": false,
+  "errors": [
+    "2 device test(s) failed or errored"
+  ],
+  "protocol_errors": [],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+      "status_code": -2,
+      "stack": "java.lang.AssertionError: Failed to assert the following: (Selected = 'true')\nSemantics of the node:\nNode #1642 at (l=0.0, t=1584.0, r=346.0, b=1794.0)px, Tag: 'nav_tonight'\nFocused = 'false'\nRole = 'Tab'\nSelected = 'false'\nText = '[Tonight]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\nSelector used: (TestTag = 'nav_tonight')\n\n\tat androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:348)\n\tat androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:338)\n\tat androidx.compose.ui.test.AssertionsKt.assertIsSelected(Assertions.kt:94)\n\tat com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:251)\n",
+      "stream": "\nError in acceptedWallpaperApplyCommitsTheActualPlatformId(com.orihon.yoru.YoruDeviceSmokeTest):\njava.lang.AssertionError: Failed to assert the following: (Selected = 'true')\nSemantics of the node:\nNode #1642 at (l=0.0, t=1584.0, r=346.0, b=1794.0)px, Tag: 'nav_tonight'\nFocused = 'false'\nRole = 'Tab'\nSelected = 'false'\nText = '[Tonight]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\nSelector used: (TestTag = 'nav_tonight')\n\n\tat androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:348)\n\tat androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:338)\n\tat androidx.compose.ui.test.AssertionsKt.assertIsSelected(Assertions.kt:94)\n\tat com.orihon.yoru.YoruDeviceSmokeTest.acceptedWallpaperApplyCommitsTheActualPlatformId(YoruDeviceSmokeTest.kt:251)\n"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+      "status_code": -2,
+      "stack": "java.lang.IllegalStateException: Method removeObserver must be called on the main thread\n\tat androidx.lifecycle.LifecycleRegistry.enforceMainThreadIfNeeded(LifecycleRegistry.kt:382)\n\tat androidx.lifecycle.LifecycleRegistry.removeObserver(LifecycleRegistry.kt:263)\n\tat androidx.compose.ui.platform.WrappedComposition.dispose(Wrapper.android.kt:136)\n\tat androidx.compose.ui.platform.AbstractComposeView.disposeComposition(ComposeView.android.kt:437)\n\tat androidx.compose.ui.window.DialogWrapper.disposeComposition(AndroidDialog.android.kt:856)\n\tat androidx.compose.ui.window.AndroidDialog_androidKt$Dialog$lambda$3$0$$inlined$onDispose$1.dispose(Effects.kt:885)\n\tat androidx.compose.runtime.DisposableEffectImpl.onForgotten(Effects.kt:272)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:223)\n\tat androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1295)\n\tat androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1322)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend$lambda$2(Recomposer.kt:732)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvmAndAndroid.kt:108)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvmAndAndroid.kt:108)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.performFrame$lambda$0(TestMonotonicFrameClock.jvmAndAndroid.kt:153)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor.runWithoutResumingCoroutines(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:59)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.performFrame(TestMonotonicFrameClock.jvmAndAndroid.kt:135)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.access$performFrame(TestMonotonicFrameClock.jvmAndAndroid.kt:57)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$2.invokeSuspend(TestMonotonicFrameClock.jvmAndAndroid.kt:113)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)\n\tat kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)\n\tat kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)\n\tat kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)\n\tat kotlinx.coroutines.BuildersKt.launch(Unknown Source:1)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)\n\tat kotlinx.coroutines.BuildersKt.launch$default(Unknown Source:1)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.withFrameNanos(TestMonotonicFrameClock.jvmAndAndroid.kt:111)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(Recomposer.kt:625)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:187)\n\tat kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:163)\n\tat kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:152)\n\tat kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)\n\tat androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend$lambda$0(Recomposer.kt:1108)\n\tat androidx.compose.runtime.Recomposer$recompositionRunner$2$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.advanceGlobalSnapshot(Snapshot.kt:2200)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.advanceGlobalSnapshot(Snapshot.kt:2215)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.access$advanceGlobalSnapshot(Snapshot.kt:1)\n\tat androidx.compose.runtime.snapshots.Snapshot$Companion.sendApplyNotifications(Snapshot.kt:701)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:53)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:187)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)\n\tat kotlinx.coroutines.DispatchedCoroutine.afterResume(Builders.common.kt:256)\n\tat kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:101)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:47)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)\n\tat kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:820)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)\n",
+      "stream": "\nError in lockAndBothApplicationsCommitTheActualSurfaceIds(com.orihon.yoru.YoruDeviceSmokeTest):\njava.lang.IllegalStateException: Method removeObserver must be called on the main thread\n\tat androidx.lifecycle.LifecycleRegistry.enforceMainThreadIfNeeded(LifecycleRegistry.kt:382)\n\tat androidx.lifecycle.LifecycleRegistry.removeObserver(LifecycleRegistry.kt:263)\n\tat androidx.compose.ui.platform.WrappedComposition.dispose(Wrapper.android.kt:136)\n\tat androidx.compose.ui.platform.AbstractComposeView.disposeComposition(ComposeView.android.kt:437)\n\tat androidx.compose.ui.window.DialogWrapper.disposeComposition(AndroidDialog.android.kt:856)\n\tat androidx.compose.ui.window.AndroidDialog_androidKt$Dialog$lambda$3$0$$inlined$onDispose$1.dispose(Effects.kt:885)\n\tat androidx.compose.runtime.DisposableEffectImpl.onForgotten(Effects.kt:272)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:223)\n\tat androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1295)\n\tat androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1322)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend$lambda$2(Recomposer.kt:732)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvmAndAndroid.kt:108)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$1.invoke(TestMonotonicFrameClock.jvmAndAndroid.kt:108)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.performFrame$lambda$0(TestMonotonicFrameClock.jvmAndAndroid.kt:153)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor.runWithoutResumingCoroutines(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:59)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.performFrame(TestMonotonicFrameClock.jvmAndAndroid.kt:135)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.access$performFrame(TestMonotonicFrameClock.jvmAndAndroid.kt:57)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock$withFrameNanos$2$1$2.invokeSuspend(TestMonotonicFrameClock.jvmAndAndroid.kt:113)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:375)\n\tat kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)\n\tat kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)\n\tat kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)\n\tat kotlinx.coroutines.BuildersKt.launch(Unknown Source:1)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)\n\tat kotlinx.coroutines.BuildersKt.launch$default(Unknown Source:1)\n\tat androidx.compose.ui.test.TestMonotonicFrameClock.withFrameNanos(TestMonotonicFrameClock.jvmAndAndroid.kt:111)\n\tat androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(Recomposer.kt:625)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:187)\n\tat kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:163)\n\tat kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:152)\n\tat kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)\n\tat kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:359)\n\tat androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend$lambda$0(Recomposer.kt:1108)\n\tat androidx.compose.runtime.Recomposer$recompositionRunner$2$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.advanceGlobalSnapshot(Snapshot.kt:2200)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.advanceGlobalSnapshot(Snapshot.kt:2215)\n\tat androidx.compose.runtime.snapshots.SnapshotKt.access$advanceGlobalSnapshot(Snapshot.kt:1)\n\tat androidx.compose.runtime.snapshots.Snapshot$Companion.sendApplyNotifications(Snapshot.kt:701)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:53)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvmAndAndroid.kt:187)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)\n\tat kotlinx.coroutines.DispatchedCoroutine.afterResume(Builders.common.kt:256)\n\tat kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:101)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:47)\n\tat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\n\tat kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)\n\tat kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:820)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)\n\tat kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)\n"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "collectionFiltersSurviveTabsAndResetEmptyResults",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "fullScreenRestoresStateAndReturnsToDetails",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "3636cc4328113156ef540d315b0dd91f88476e192275af30ad499e802595afb0"
+}
