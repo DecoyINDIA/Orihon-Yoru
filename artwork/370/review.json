@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "370",
+  "scene_title": "Where the Sand Listens",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "a3c5eef69450cd2f3deb55b5191af6ae94ac46267b577e8470d2fffb30cde092",
+      "bytes": 2015614,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+      "bytes": 1341154,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6",
+      "bytes": 38260,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: tucked pointed ears, angular muzzle, thin folded legs and faceted tail form an unmistakable paper fennec.",
+    "overall_composition": "Pass: a small lower-right animal is held between immense opposing dune diagonals; the quiet upper field reinforces scale and listening.",
+    "material_craftsmanship": "Pass: animal creases change planes purposefully; broad dune sheets use restrained fibrous texture and clear ridges.",
+    "colour_sophistication": "Pass: warm-black umber and ivory are cut by a narrow cold crest, avoiding a uniform blue-night formula.",
+    "spatial_relationships": "Pass: overlapping dunes, foreground cut and the animal shadow create large clear planes and a stable ground contact.",
+    "emotional_impact": "Pass: the alert animal surrounded by empty space communicates vulnerability, attention and silence.",
+    "originality": "Pass within the inspected set: first nocturnal land animal and first restrained desert composition.",
+    "visual_storytelling": "Pass: raised head and oversized ears make listening the single clear action.",
+    "after_dark_identity": "Pass: dark sky, predominantly unlit dunes and cold grazing crest support night; the nocturnal subject strengthens the reading without requiring a moon.",
+    "wallpaper_functionality": "Pass: ears, feet and tail remain complete at native size, thumbnail and all three inspected aspect crops; upper central space is calm.",
+    "artistic_distinction": "Pass: confidence comes from scale and restraint; it does not need added stars, lanterns or decorative plants.",
+    "collection_contribution": "Pass: adds animal life, tactile earthen paper and a minimal large-scale landscape."
+  },
+  "framing": {
+    "focal_point": [
+      0.62,
+      0.55
+    ],
+    "source_sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "03bef8c62bff101f37aabef3a5433c85e84d661b67bcec0d6e059cf6834321c1",
+        "visible_source_rectangle": [
+          -0.0,
+          280.9444444444444,
+          841.0,
+          1776.0555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "61c5bc2e60008938b52c7556b10767adeb92b6858794e7f80d22c064cc06bedf",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "bab21b15033609adf8e7df6631b9f83b5d978d43b656b644484f76d2ed7efad8",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [.62,.55] keeps the complete fox, including ears and tail, inside all three crops.9:22 sacrifices empty left dune continuation;9:16 sacrifices sky and foreground margin, preserving the listening silhouette.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The night reading is conveyed through low-key light and a cold crest rather than a visible astronomical source; it is intentionally understated.",
+    "Dark dune separation needs physical OLED evaluation; no display-brightness claim is made."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

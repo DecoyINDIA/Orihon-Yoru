@@ -1,0 +1,48 @@
+{
+  "reviewed_at": "2026-12-04",
+  "mandate": "YORU-MASTER-004 v4.0",
+  "attempts": [
+    {
+      "scene_id": "373",
+      "attempt": 1,
+      "verdict": "revise",
+      "accepted": false,
+      "reviewer": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_native_pixels_inspected": true,
+      "sha256": "7f7ed4b0b330dc8b383b3f7a08bacf2244c7c31dd84e3675a571ab2e08c8ba6e",
+      "bytes": 2068326,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "findings": "The folded whale is artistically strong, with continuous throat pleats and convincing night beneath the ice. Its nose touches the native left edge and the tail nearly touches the right. A narrow9:22 crop will worsen both losses, while the bright upper ice competes with a white clock. The crop problem is material because the complete whale silhouette is the principal subject.",
+      "required_change": "Pull the whale back approximately15–20% with real lateral breathing room around the nose and both tail tips. Retain pleated throat, beam and dark negative space; restrain bright upper ice rather than adding detail.",
+      "processed_derivatives_inspected": false,
+      "owner_approval_claimed": false,
+      "source_file_at_review": "/workspace/scratch/9c1e226dd38a/generated_images/exec-d2a29675-a8f9-4f5a-b179-0aa142c3c043.png",
+      "source_preservation": "Rejected source archive pending at review time; the original inspected bytes are bound by SHA-256 and were available at source_file_at_review."
+    },
+    {
+      "scene_id": "376",
+      "attempt": 1,
+      "verdict": "revise",
+      "accepted": false,
+      "reviewer": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_native_pixels_inspected": true,
+      "sha256": "6018e068bfd3ebe37e70af0104f5d1c35dbfa7c0dee6991d6d773b4b57c689f2",
+      "bytes": 2161715,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "findings": "The bronze/rain atmosphere, repeating spirals and restrained composition are promising. The principal fronds nevertheless read as organic dried leaves: vein networks dominate over folded planes, and curled tips look like natural fiddleheads. The basin and foreground steps read as solid stone with surface creases. Origami authenticity fails despite attractive atmosphere.",
+      "required_change": "Rebuild leaflets from obvious continuous valley/mountain folds and returned paper edges; use an open sheet-built basin with visible rim returns and layered or hollow paper steps. Preserve warm bronze, nocturnal rain and spatial restraint.",
+      "processed_derivatives_inspected": false,
+      "owner_approval_claimed": false,
+      "source_file_at_review": "/workspace/scratch/9c1e226dd38a/generated_images/exec-862d5eef-c534-43ab-b6d7-7919db571def.png",
+      "source_preservation": "Rejected source archive pending at review time; the original inspected bytes are bound by SHA-256 and were available at source_file_at_review."
+    }
+  ]
+}

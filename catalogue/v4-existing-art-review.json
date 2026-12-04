@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "art_review_pipeline",
+  "independent_of_generation": true,
+  "owner_approval_claimed_for_other_artwork": false,
+  "new_artwork_count": 0,
+  "retained_count": 6,
+  "numerical_scores": null,
+  "scope": "Independent inspection of exact current delivered wallpaper and thumbnail pixels, with original source metadata/hash preservation. This is curation compatibility review, not physical-device acceptance.",
+  "original_orihon_references_inspected": [
+    "design/reference/assets/wall_001_crane_light.png",
+    "design/reference/assets/wall_035_morpho_dark.png",
+    "content/gate0/folds/2028/189/subject_light.webp"
+  ],
+  "source_reference_notes": "The two wall_ assets are design reference compositions with text, not importable Yoru wallpapers. Their simplified silhouettes and restrained paper shadows were studied; no source files were changed.",
+  "railway_reference": {
+    "reviewed_on": "2026-12-04",
+    "title": "Moonlit Paper Railway Viaduct",
+    "actual_pixels_inspected_by": "art_review_pipeline",
+    "sha256": "775cdc163f9242cdbe7d819b3417ce98292cf7e42c47eb9247ff0478801bc451",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "earlier_review_state": "At initial six-image review only the historical hash record was present. Actual pixels were subsequently retrieved by the integrator and inspected independently here.",
+    "findings": [
+      "The diagonal bridge crosses layered near trees, a mist-filled arched void and increasingly pale mountains; negative space under the bridge carries much of the depth.",
+      "A warm carriage rhythm and headlamp provide a human journey through the broad cool setting. Foreground blossoms give scale and delicacy without becoming the primary subject.",
+      "The locomotive and masonry are relatively realistic. This reference informs atmosphere and depth but does not lower the requirement that Yoru principal subjects visibly use folded-paper construction.",
+      "The upper moon and branch detail occupy lock-clock territory. Their exact arrangement should not become a repeated wallpaper template."
+    ],
+    "production_approval": false,
+    "pixels_incorporated_into_yoru": false
+  },
+  "owner_lighthouse_original_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "collection_findings": [
+    "Six distinct subject/composition identities remain compatible with the unrestricted After Dark mandate.",
+    "Five of the six rely on quiet dark upper fields; future art should vary framing, colour and material while remaining usable.",
+    "These six largely represent Indian landmarks and one bloom; they are a starting point, not a diversity quota or a fixed catalogue.",
+    "Future art should add interiors, abstraction and unexpected paper techniques without mechanically repeating lanterns, mountains or moons."
+  ],
+  "limitations": [
+    "No perfect score is asserted.",
+    "All current final images remain below 1080 px width; no upscale is described as native quality.",
+    "Physical-device sharpness, OLED separation, launcher/OEM crops and long-term viewing remain unverified.",
+    "Standalone artistic quality is judgment, not a measurable completion guarantee."
+  ],
+  "artworks": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Faceted boiler, folded wheels, folded smoke and accordion hill layers establish construction rather than a paper overlay.",
+        "overall_composition": "An S-shaped rail route leads from foreground light into the train and distant hillside.",
+        "material_craftsmanship": "Fold continuity and thin cabin eaves remain readable; wheel linkage is deliberately simplified.",
+        "colour_sophistication": "Slate, muted green and narrow amber light maintain a disciplined cool/warm hierarchy.",
+        "spatial_relationships": "Large foreground terrain, small memorial and stacked distant ridges produce distinct scale intervals.",
+        "emotional_impact": "The train alone at night suggests a patient journey and refuge in its warm carriage.",
+        "originality": "Composition is distinct among the six inspected works; no worldwide uniqueness claim is made.",
+        "visual_storytelling": "The lit bend indicates movement toward the viewer while the trailing carriage turns into darkness.",
+        "after_dark_identity": "Light reveals only the immediate route; terrain and settlement recede into nocturnal shadow.",
+        "wallpaper_functionality": "Quiet upper sky and legible thumbnail pass; sub1080 native width and OEM cropping remain release checks.",
+        "artistic_distinction": "The curve is built through folded landscape and light rather than added decorative objects.",
+        "collection_contribution": "Provides a travelling narrative and an expansive folded landscape."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Tower bands fold around a faceted structure; foliage and roots visibly turn and return as sheets.",
+        "overall_composition": "Right-shifted tower balances an open leftward beam and broad quiet sky.",
+        "material_craftsmanship": "Thin roof edges, lantern framing and paper root thickness are clear in both delivered sizes.",
+        "colour_sophistication": "Restrained brick red and ivory keep the focal tower readable against cool blue-green foliage.",
+        "spatial_relationships": "Foreground roots, middle canopy and low horizon establish deliberate depth without crowding.",
+        "emotional_impact": "The distant beacon feels quiet and protective.",
+        "originality": "Owner-selected original remains exact; it is not a new artwork or a regenerated variation.",
+        "visual_storytelling": "The beam crossing empty space and small reflections imply a navigable passage.",
+        "after_dark_identity": "The lighthouse function, dark mangroves and selective reflections make the nocturnal premise explicit.",
+        "wallpaper_functionality": "Clean upper field supports clock placement; actual thumbnail preserves the silhouette.",
+        "artistic_distinction": "Its restraint and coherent folded silhouette make it an appropriate benchmark.",
+        "collection_contribution": "Provides calm sculptural clarity, protected as the exact owner-preferred original."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Folded bow, triangular sail, turned hull edges and simplified paper water marks identify the medium.",
+        "overall_composition": "One near boat is dominant while two distant lights and foreground steps establish its departure.",
+        "material_craftsmanship": "The hull overlap and sail plane retain fibrous material and believable thickness.",
+        "colour_sophistication": "Warm candlelight is concentrated around ochre paper within a dark restrained lake.",
+        "spatial_relationships": "The edge of the steps anchors the viewpoint; small distant boats and shore recede clearly.",
+        "emotional_impact": "A quiet ritual is conveyed through a small lit vessel moving away from a landing.",
+        "originality": "The current departure composition is independent of the former repeated-boat display, which is historical.",
+        "visual_storytelling": "The foreground ripples and diminishing companions suggest release and movement.",
+        "after_dark_identity": "Candle-lit ritual, still water and dark shore are meaningfully nocturnal.",
+        "wallpaper_functionality": "Actual810×1800 crop retains the boat and quiet top; small source resolution remains disclosed.",
+        "artistic_distinction": "The asymmetric hierarchy corrects the earlier staged arrangement without added spectacle.",
+        "collection_contribution": "Provides an intimate cultural scene distinct from the large train and beacon."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+          "dimensions": [
+            810,
+            1800
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+          "dimensions": [
+            810,
+            1800
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Open channel spokes, sheet rims and architectural returns reveal layered paper construction.",
+        "overall_composition": "The close wheel, low viewing position and angled plinth give a coherent monumental encounter.",
+        "material_craftsmanship": "Thin edges and the lotus boss remain legible; ornament is simplified as folded/cut layers.",
+        "colour_sophistication": "Cool grazing light against warm grey paper supports restrained historical mood.",
+        "spatial_relationships": "Spokes cast depth into open channels; wall and plinth establish successive planes.",
+        "emotional_impact": "The composition is contemplative and monumental rather than action-driven.",
+        "originality": "The current open-sheet construction is distinct within this collection and from its retained rejected revisions.",
+        "visual_storytelling": "The wheel and small elephant reliefs imply time and cultural memory; it does not need an added narrative figure.",
+        "after_dark_identity": "Low-key illumination and a dark sky turn the architectural encounter into a night study.",
+        "wallpaper_functionality": "The complete wheel survives native frame and thumbnail; lower plinth can lose detail on dim OLED displays.",
+        "artistic_distinction": "The technically convincing open construction is stronger than the earlier solid mass; it is the most formal, least narrative of the six.",
+        "collection_contribution": "Adds a close architectural relief; avoid repeating centered monuments throughout the larger collection."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "067",
+      "title": "Rani-ki-Vav Inverted Descent",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Returned wall edges, pleated steps and open paper beam ends make the stepwell a constructed paper space.",
+        "overall_composition": "Converging walls and successive platforms direct the eye down toward a small remote water basin.",
+        "material_craftsmanship": "Foreground hollow folds are explicit; finer niche statues become relief silhouettes at thumbnail size.",
+        "colour_sophistication": "Deep plum replaces the common navy, with thin selective cool highlights.",
+        "spatial_relationships": "Clear near, middle and remote platforms produce the strongest recession in the retained set.",
+        "emotional_impact": "The empty descent creates silence, depth and a restrained sense of discovery.",
+        "originality": "No other retained composition uses this inward architectural perspective.",
+        "visual_storytelling": "The unoccupied stair and remote pool create a destination without lamps or people.",
+        "after_dark_identity": "Minimal rim light, dark recesses and a night sky support a nocturnal architectural study.",
+        "wallpaper_functionality": "Quiet upper field remains usable; dark side niches must still be checked on physical OLED screens.",
+        "artistic_distinction": "Perspective is intrinsic to the paper construction; exposed hollow ends help prevent a solid-stone reading.",
+        "collection_contribution": "Adds depth-led architecture and a plum colour family; repeated niche geometry is justified by the subject."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "259",
+      "title": "Queen of the Night Bloom",
+      "decision": "retain_existing_approval_under_v4",
+      "actual_pixels_inspected": [
+        "wallpaper.webp",
+        "thumbnail.webp"
+      ],
+      "criteria": {
+        "origami_authenticity": "Folded petal bases, pinched edges, angular stamens and faceted cactus pad maintain paper identity despite organic curves.",
+        "overall_composition": "The asymmetrical blossom and long descending stem form a clear isolated sculpture with breathing room.",
+        "material_craftsmanship": "Translucent-looking thin sheets, curling petals and creased support vary material behavior.",
+        "colour_sophistication": "Ivory, muted green and faint rose are restrained against a near-black field.",
+        "spatial_relationships": "Overlapping petals and the curved stem provide intimate local depth rather than forced landscape layers.",
+        "emotional_impact": "The open bloom feels fragile and transient.",
+        "originality": "The sole botanical composition is distinct among the retained scenes.",
+        "visual_storytelling": "The night-blooming subject makes the flowering moment meaningful without extra props.",
+        "after_dark_identity": "Night-blooming identity and low-key presentation supply the nocturnal premise; the field is deliberately minimal.",
+        "wallpaper_functionality": "Flower silhouette survives thumbnail; fine stamen sharpness remains limited by native resolution.",
+        "artistic_distinction": "The gentle wet-folded surfaces broaden the harder architectural fold language.",
+        "collection_contribution": "Adds organic material, softness and botanical intimacy."
+      },
+      "assets": {
+        "master": {
+          "file": "master.png",
+          "sha256": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "wallpaper": {
+          "file": "wallpaper.webp",
+          "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+          "dimensions": [
+            841,
+            1870
+          ]
+        },
+        "thumbnail": {
+          "file": "thumbnail.webp",
+          "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+          "dimensions": [
+            360,
+            800
+          ]
+        }
+      }
+    }
+  ],
+  "source_repository": "https://github.com/DecoyINDIA/orihon",
+  "source_checkout_commit": "b8a3c75ce50ad7e42a4c1ca550c45fc82ac7c92d",
+  "original_orihon_reference_assets": [
+    {
+      "path": "design/reference/assets/wall_001_crane_light.png",
+      "sha256": "16ec3d3f6ead8749b7d62334f6470dc7b660d281a2c0053731272fc266d9e6fb",
+      "dimensions": [
+        1080,
+        2400
+      ]
+    },
+    {
+      "path": "design/reference/assets/wall_035_morpho_dark.png",
+      "sha256": "f646ebf0e933c6857dbfe5122c9a27ebcda0b8eaab11b700d20cfbbfe4edf1e6",
+      "dimensions": [
+        1080,
+        2400
+      ]
+    },
+    {
+      "path": "content/gate0/folds/2028/189/subject_light.webp",
+      "sha256": "3815bd2a440b216108ddd0009dbc863e7118faea60bc061a3935bfa05904b277",
+      "dimensions": [
+        1440,
+        1440
+      ]
+    }
+  ],
+  "additional_finished_source_references_inspected": {
+    "source_tree_sha": "7a0b62ee29c8a02d18aeab9317eb5aa13440d3bf",
+    "retrieval_record": "../docs/evidence/v4-creative-references.json",
+    "reviewed_on": "2026-12-04",
+    "references": [
+      {
+        "file": "001-red-crowned-crane.png",
+        "sha256": "0433173e39dbab287341a3cc5ae2fcb92bba59a54409957c8e73d19fbd3f34a8",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "actual_pixels_inspected_by": "art_review_pipeline",
+        "findings": "The wing feathers emerge as overlapping triangular folds, with coherent direction and thin edge shadows. The raised head and spread wings create gesture without scenic decoration. Its isolated studio presentation is useful material evidence, not a complete template for After Dark."
+      },
+      {
+        "file": "dark-004-golden-jewel-beetle.png",
+        "sha256": "a48142ebd71d04b1e7617b618a7e976256250c8dc3569cc0368c4db9b68c0eac",
+        "dimensions": [
+          887,
+          1774
+        ],
+        "actual_pixels_inspected_by": "art_review_pipeline",
+        "findings": "Translucent pleated inner wings separate materially from thicker coloured outer sheets. Folded abdomen segments and narrow jointed legs give the body a readable construction hierarchy. Foil-like colour is restrained by a neutral field rather than neon light."
+      },
+      {
+        "file": "light-003-jaguar.png",
+        "sha256": "0b31699844a5ad93a75a7e7b8390389ed06a06506b55b6f4141a3293ce888d61",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "actual_pixels_inspected_by": "art_review_pipeline",
+        "findings": "Muzzle folds, ear openings and a jointed curled tail define the animal before texture or printed spots. Large torso planes connect to smaller facial and paw details. It demonstrates hierarchy of folds, while the pale studio background is outside the Yoru night premise."
+      }
+    ],
+    "pixels_incorporated_into_yoru": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "375",
+  "title": "The Unsent Shore",
+  "concept": "An unmarked paper envelope opens into a nocturnal harbour and a journey never taken.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:49:47.907396+00:00",
+  "focal_point": [
+    0.55,
+    0.52
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "independent exact native, derivative, thumbnail and crop review passed; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2425164,
+    "sha256": "df61ec41672e23dd2c81c4c535de4a68e98c14a2a9d15dd8d3640e2203207895"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1571036,
+    "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 74972,
+    "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde"
+  }
+}

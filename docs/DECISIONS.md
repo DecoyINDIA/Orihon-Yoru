@@ -26,3 +26,11 @@ become approved assets until an independent reviewer inspects their pixels and
 technical checks pass. A completed generation must produce accessible binary
 bytes and a verified remote Git asset before the next image is generated.
 
+
+## 2026-12-04 — Unrestricted 730-artwork mandate
+
+YORU-MASTER-004 supersedes the historical 366-scene creative plan, fixed category quotas, exclusive leap date and individual-artwork commit boundary. Retain the old catalogue as provenance, and populate the active catalogue only with real current concepts/assets. Reassess the six retained images through actual independent pixel review. New work is published in batches of 5–10 accepted artworks.
+
+Use a persistent full-collection shuffle cycle plus per-calendar-year exclusions. Date changes, failures and manual selections must not accidentally consume an automatic draw. No artwork is inaccessible because of a date restriction. Actual core simulations and exact review evidence accompany the implementation; legacy test counts are historical.
+
+Current lossless images project beyond the current 500 MB Play base budget at 730 pieces. Implement two install-time wallpaper packs, base thumbnails/catalogue, and a separate complete standalone APK build path. This is an offline delivery choice, with no new backend, account or operating cost. Final complete-bundle measurements and Play installation remain release gates.

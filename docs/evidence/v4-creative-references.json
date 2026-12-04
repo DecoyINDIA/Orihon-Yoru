@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-04",
+  "source_repository": "https://github.com/DecoyINDIA/orihon",
+  "source_tree_sha": "7a0b62ee29c8a02d18aeab9317eb5aa13440d3bf",
+  "images": [
+    {
+      "file": "001-red-crowned-crane.png",
+      "sha256": "0433173e39dbab287341a3cc5ae2fcb92bba59a54409957c8e73d19fbd3f34a8",
+      "git_blob": "eb728656208778b91ec0a8eb4b10cd82afb34842",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected_by": "root",
+      "scope": "Read-only reference; no pixels copied into Yoru"
+    },
+    {
+      "file": "dark-004-golden-jewel-beetle.png",
+      "sha256": "a48142ebd71d04b1e7617b618a7e976256250c8dc3569cc0368c4db9b68c0eac",
+      "git_blob": "aebacaee82e669c7cb2a1adffeff5ce7f0b80adc",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "actual_pixels_inspected_by": "root",
+      "scope": "Read-only reference; no pixels copied into Yoru"
+    },
+    {
+      "file": "light-003-jaguar.png",
+      "sha256": "0b31699844a5ad93a75a7e7b8390389ed06a06506b55b6f4141a3293ce888d61",
+      "git_blob": "a037a7376b26c09b9cb13aef5f27e4a8f8c3e2a5",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "actual_pixels_inspected_by": "root",
+      "scope": "Read-only reference; no pixels copied into Yoru"
+    },
+    {
+      "title": "Moonlit Paper Railway Viaduct",
+      "sha256": "775cdc163f9242cdbe7d819b3417ce98292cf7e42c47eb9247ff0478801bc451",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "actual_pixels_inspected_by": "root",
+      "scope": "Owner reference, not approved production artwork"
+    }
+  ],
+  "visual_findings": [
+    "Original crane: layered sharp paper wing folds, clear gesture, quiet space; learn sheet hierarchy without borrowing composition.",
+    "Original beetle: carefully separated outer shell and fine pleated inner wings; material diversity can carry structure.",
+    "Original jaguar: folded anatomy and curled tail establish silhouette, although isolated display alone is not sufficient for the Yoru nocturnal universe.",
+    "Railway: foreground rocks/flowers, vast arched void and layered mountain distances create immersive scale; focal locomotive is comparatively realistic and should not relax the origami requirement.",
+    "Owner lighthouse013: exact master preserved; broad angular beam, asymmetric tower, mangrove roots and quiet water demonstrate restraint."
+  ],
+  "text_sources_read": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/337702",
+      "learning": "Tonal variation and selective atmospheric description; no external pixels incorporated."
+    },
+    {
+      "url": "https://shop.noguchi.org/blogs/stories/history-of-akari-light-sculptures",
+      "learning": "Paper itself can become luminous through internal light; no lamp design copied."
+    },
+    {
+      "url": "https://www.origamitessellations.com/2006/02/tessellated-origami-lamp/",
+      "learning": "Scored pleats generate physical form; no named crease pattern copied."
+    }
+  ],
+  "external_assets_incorporated": false,
+  "physical_foldability_tested": false
+}

@@ -56,6 +56,7 @@ import com.orihon.yoru.platform.WallpaperActions
 import com.orihon.yoru.platform.RotationWorker
 import java.io.File
 import java.security.MessageDigest
+import java.time.LocalDate
 import java.util.concurrent.TimeUnit
 import kotlin.math.abs
 import kotlinx.coroutines.flow.first
@@ -214,6 +215,7 @@ class YoruDeviceSmokeTest {
 
         try {
             if (originalAutoRotation) runBlocking { repository.setRotationEnabled(false).getOrThrow() }
+            val beforePayload = JSONObject(JSONObject(File(context.filesDir, "yoru-history.json").readText()).getString("payload"))
             openScene(scene)
             compose.onNodeWithTag("detail_apply").performClick()
             compose.onNodeWithContentDescription(text(R.string.target_home_description)).performClick().assertIsSelected()
@@ -239,6 +241,10 @@ class YoruDeviceSmokeTest {
             assertEquals(scene.id, saved.getInt("last_applied"))
             assertEquals("HOME", saved.getString("last_target"))
             assertEquals(afterId, saved.getJSONObject("wallpaper_ids").getInt("home"))
+            assertEquals("A manual choice must not consume annual daily history",
+                beforePayload.getJSONObject("years").toString(), saved.getJSONObject("years").toString())
+            assertEquals("A manual choice must not consume the collection cycle",
+                beforePayload.getJSONObject("cycle").toString(), saved.getJSONObject("cycle").toString())
             assertFalse("A confirmed apply must clear its journal",
                 File(context.filesDir, "yoru-pending-apply.json").exists())
 
@@ -266,13 +272,63 @@ class YoruDeviceSmokeTest {
     }
 
     @Test
+    fun dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain() {
+        assumeTrue("Wallpaper mutation requires explicit disposable-device opt-in",
+            InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
+        assumeTrue("Wallpaper mutation is restricted to an Android emulator", isEmulator())
+        enterYoru()
+        val originalTarget = repository.state.value.target
+        val originalAutoRotation = repository.state.value.autoRotation
+        fun payload(): JSONObject = JSONObject(JSONObject(File(context.filesDir, "yoru-history.json").readText()).getString("payload"))
+        try {
+            runBlocking {
+                repository.setRotationEnabled(false).getOrThrow()
+                repository.setTarget(WallpaperTarget.HOME).getOrThrow()
+            }
+            val date = LocalDate.now()
+            val before = payload()
+            runBlocking { repository.applyToday().getOrThrow() }
+            val after = payload()
+            val annual = after.getJSONObject("years").getJSONObject(date.year.toString())
+            val cycle = after.getJSONObject("cycle")
+            val selected = annual.getInt("scene")
+            assertEquals(date.toString(), annual.getString("date"))
+            assertEquals(selected, after.getInt("last_applied"))
+            assertEquals(selected, cycle.getInt("scene"))
+            val used = annual.getJSONArray("used")
+            assertTrue((0 until used.length()).any { used.getInt(it) == selected })
+            val cycleUsed = cycle.getJSONArray("used")
+            assertTrue((0 until cycleUsed.length()).any { cycleUsed.getInt(it) == selected })
+            val manager = WallpaperManager.getInstance(context)
+            assertEquals(manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM),
+                after.getJSONObject("wallpaper_ids").getInt("home"))
+            assertFalse(File(context.filesDir, "yoru-pending-apply.json").exists())
+            runBlocking { repository.applyToday().getOrThrow() }
+            val repeated = payload()
+            assertEquals(after.getJSONObject("years").toString(), repeated.getJSONObject("years").toString())
+            assertEquals(cycle.toString(), repeated.getJSONObject("cycle").toString())
+            File(screenshotDirectory(), "daily-rotation-cycle.json").writeText(deviceEvidence()
+                .put("date", date.toString()).put("scene_id", selected)
+                .put("annual_used_before", before.getJSONObject("years").optJSONObject(date.year.toString())?.getJSONArray("used")?.length() ?: 0)
+                .put("annual_used_after", used.length()).put("cycle_generation", cycle.getString("generation"))
+                .put("cycle_used_after", cycleUsed.length()).put("same_day_reapply_histories_unchanged", true)
+                .put("actual_home_wallpaper_id_verified", true).toString(2))
+        } finally {
+            runBlocking {
+                if (repository.state.value.target != originalTarget) repository.setTarget(originalTarget).getOrThrow()
+                if (repository.state.value.autoRotation != originalAutoRotation) repository.setRotationEnabled(originalAutoRotation).getOrThrow()
+            }
+        }
+    }
+
+    @Test
     fun ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions() {
         assumeTrue("Scheduler mutation requires explicit disposable-device opt-in",
             InstrumentationRegistry.getArguments().getString("yoruIsolatedDevice") == "true")
         assumeTrue("Scheduler mutation is restricted to an Android emulator", isEmulator())
         enterYoru()
         assertFalse("This scheduler check must not change the device wallpaper", repository.state.value.autoRotation)
-        assertFalse("No outstanding leap-day surface may be cleaned by this test",
+        assertFalse("Disabled daily rotation must not schedule background wallpaper changes",
             runBlocking { repository.schedulingRequired() })
 
         @Suppress("DEPRECATION")

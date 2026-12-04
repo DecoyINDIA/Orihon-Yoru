@@ -29,7 +29,10 @@ internal object ArtworkCache {
     }
 
     @Synchronized fun trimMemory(level: Int) {
-        if (level >= ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN) cache.evictAll()
+        // RUNNING_LOW and RUNNING_CRITICAL are numerically below UI_HIDDEN.
+        // A visible gallery must still release cached ownership when Android is
+        // short of memory; active Compose painters retain their own safe references.
+        if (level >= ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) cache.evictAll()
     }
 
     /** Byte ownership is observable without forcing GC or retaining additional bitmaps. */

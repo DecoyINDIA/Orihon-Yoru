@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "368",
+  "title": "The Vellum Tide",
+  "concept": "A folded translucent jellyfish carries a restrained peach glow through a wine-dark underwater void.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:41:47.004749+00:00",
+  "focal_point": [
+    0.47,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native master, lossless wallpaper, thumbnail and aspect crops independently approved; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2174547,
+    "sha256": "0ac3361063fe676a0f3679b8df3537404870e8e0870de920c9ca3ef0663e32d4"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1465856,
+    "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 56144,
+    "sha256": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "370",
+  "title": "Where the Sand Listens",
+  "concept": "A small folded fennec listens below immense warm-black paper dunes and a narrow cold crest of night light.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:41:50.641101+00:00",
+  "focal_point": [
+    0.62,
+    0.55
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native master, lossless wallpaper, thumbnail and aspect crops independently approved; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2015614,
+    "sha256": "a3c5eef69450cd2f3deb55b5191af6ae94ac46267b577e8470d2fffb30cde092"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1341154,
+    "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 38260,
+    "sha256": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6"
+  }
+}

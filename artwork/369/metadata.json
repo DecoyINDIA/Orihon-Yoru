@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "369",
+  "title": "The Last Tram in the Rain",
+  "concept": "An ochre origami tram follows an empty rain-dark hillside street past sleeping folded buildings.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:41:48.988875+00:00",
+  "focal_point": [
+    0.57,
+    0.54
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native master, lossless wallpaper, thumbnail and aspect crops independently approved; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2354853,
+    "sha256": "29b55cca0e6cc473401bde04e4a088688724e761e3e956f25f942eaffcc01df8"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1603976,
+    "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 78148,
+    "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+  }
+}

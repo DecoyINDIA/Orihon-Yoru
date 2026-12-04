@@ -1,10 +1,10 @@
 # Orihon Yoru
 
 A nocturnal paper-art collection for Android. One original scene each day, in a
-private annual order. The application is permanently dark.
+private collection-wide order. The application is permanently dark.
 
-**Status: in production; not release-ready.** The target is 366 individually
-reviewed wallpapers across 61 categories. No inherited image is counted as a new
+**Status: in production; not release-ready.** The target is 730 individually
+reviewed original artworks, with unrestricted creative subjects. No inherited image is counted as a new
 Yoru artwork. See [the production ledger](production/ledger.json) for verified
 progress and blockers.
 
@@ -16,23 +16,25 @@ progress and blockers.
 
 ## Product rules
 
-365 regular scenes form a randomized, persistent annual permutation. The
-additional scene, *The Intercalary Fold: 365.2422*, is reserved for February 29.
+All 730 artworks participate in a persistent shuffled collection cycle. It
+continues across years, with a separate calendar-year exclusion record. All
+artwork is available on every date, including February 29.
 Android background execution can delay wallpaper changes; the product must
 describe that limitation accurately rather than promise an exact midnight change.
 
-Every approved image and every completed engineering task is verified, committed
-and pushed separately. [Decisions](docs/DECISIONS.md) record consequential choices.
+Publish artwork batches of 5–10 accepted pieces and independently verifiable
+engineering milestones. [The v4 mandate](docs/MASTER_004.md) governs production;
+[decisions](docs/DECISIONS.md) record consequential choices.
 
 Published by Xolver · powered by solver.
 
 
 ## Build and inspect
 
-The native Android client includes Tonight, Collection, saved artworks, previews,
+The native Android client includes Tonight, Collection, saved artworks, full-screen previews,
 home/lock wallpaper actions, daily rotation and a live-wallpaper handoff. Only
 individually approved assets are packaged; unfinished scenes never become image
-placeholders. The production build is gated on the complete 366-artwork collection.
+placeholders. The production build is gated on the complete 730-artwork collection.
 
 Use [BUILDING.md](docs/BUILDING.md) for the pinned SDK/JDK/Python setup, verification
 commands, debug outputs and independent release signing. The
@@ -47,7 +49,8 @@ evidence. Publisher-signed release verification remains separate.
 
 ## Production records
 
-- [Catalogue](catalogue/catalogue.json): all scene identities and creative intent.
+- [Catalogue](catalogue/catalogue.json): current real artwork identities and creative intent; the old 366-scene plan is historical reference.
+- [Scheduling](docs/SCHEDULING.md): the collection cycle, annual exclusion and migration contract.
 - [Ledger](production/ledger.json): completed work, current counts, blockers and next actions.
 - [Owner directives](docs/OWNER_DIRECTIVES.md): live production instructions.
 - [Art direction](docs/ORIGAMI_FIRST_ART_DIRECTION.md): mandatory folded-subject acceptance gates.

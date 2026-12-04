@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "374",
+  "title": "The Bell Tower Sleeps",
+  "concept": "Folded roosting birds shelter in a hollow paper bell tower while one wakeful bird watches the night.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:49:45.962962+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "independent exact native, derivative, thumbnail and crop review passed; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2151717,
+    "sha256": "12c321a49fc2fb00f077035b353571bcd4585880526ed098f4f2ba94e2b08b2d"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1399366,
+    "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 57762,
+    "sha256": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1"
+  }
+}

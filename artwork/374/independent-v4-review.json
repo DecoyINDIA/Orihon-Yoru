@@ -1,0 +1,135 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "374",
+  "scene_title": "The Bell Tower Sleeps",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "12c321a49fc2fb00f077035b353571bcd4585880526ed098f4f2ba94e2b08b2d",
+      "bytes": 2151717,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+      "bytes": 1399366,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1",
+      "bytes": 57762,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the birds show layered wing folds, folded tail points and returned chest planes. The hollow bell, faceted arch and beam faces sustain the folded-paper language.",
+    "overall_composition": "Pass: diagonal roosts cross a deep vertical enclosure; the single wakeful foreground bird balances the clustered sleeping birds above and the suspended bell at right.",
+    "material_craftsmanship": "Pass: subtle paper grain, crease continuity, thin wing edges and separation between layers make the principal birds tactile. The bell has an open mouth and folded clapper rather than a solid metallic silhouette.",
+    "colour_sophistication": "Pass: an almost monochrome mauve-charcoal range uses small ivory and cool edge highlights for hierarchy, avoiding decorative illumination.",
+    "spatial_relationships": "Pass: the large near bird, smaller distant birds, overlapping structural members and suspended bell establish a coherent enclosed volume.",
+    "emotional_impact": "Pass: the contrast between a quiet roost and one watchful bird produces intimacy and protective stillness.",
+    "originality": "Pass within the collection: the architectural interior is experienced from the scale of roosting birds rather than as an architectural monument.",
+    "visual_storytelling": "Pass: lowered heads, closed folded wings and the silent bell communicate the tower sleeping; the brighter chest marks the lone sentinel.",
+    "after_dark_identity": "Pass: deep sheltering shadows and narrow cool light describe a sleeping nocturnal interior, without requiring a visible moon.",
+    "wallpaper_functionality": "Pass: all focal birds and the bell remain readable in the actual thumbnail and 9:16, 9:20 and 9:22 crops. The shorter crop brings one upper bird close to the lower edge of the clock region; the central upper field remains dark.",
+    "artistic_distinction": "Pass: nocturnal shelter is expressed through the relationship between thin folded wings and the larger paper architecture, not through spectacle.",
+    "collection_contribution": "Pass: introduces a quiet roost, restrained near-monochrome paper and an intimate architectural viewpoint."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "4e7bc1ff33fc7688f2fd9bd6ee15fec9f5c361e6a57838d5ece1cccfd25ffaef",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "0192960b22b27460a7ed0e33244ff2e91b0fb4a017e1670b3b5427371916c33d",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "831c09839da3a1bea3e5701dcb846fe9c1078c477311ca801583bff35d1c37ea",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Centred focal [.50,.50] preserves all visible birds and the bell in 9:16, 9:20 and 9:22. The foreground tail retains a small margin on the narrowest crop; no focal silhouette is severed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "Some structural beams look heavier than the thin birds; the layered principal subjects and open bell preserve paper identity.",
+    "The9:16 crop brings the highest bird near the lower edge of a generous clock area. An oversized personal clock may overlap it.",
+    "No species-level biological accuracy is claimed; the subject is folded roosting birds."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

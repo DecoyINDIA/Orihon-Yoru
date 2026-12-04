@@ -378,7 +378,8 @@ class ActualDriverHealthTest(unittest.TestCase):
                 root,result=self.run_driver(mode);self.assertNotEqual(result.returncode,0)
                 evidence=root/'build/device-evidence'
                 protocol=json.loads((evidence/'instrumentation-result.json').read_text())
-                self.assertTrue(protocol['passed']);self.assertEqual(protocol['passed_count'],7)
+                expected = json.loads((root/'tools/ci/device-test-plan.json').read_text())['expected_tests']
+                self.assertTrue(protocol['passed']);self.assertEqual(protocol['passed_count'],len(expected))
                 self.assertFalse(json.loads((evidence/'health-after-run/health.json').read_text())['passed'])
                 self.assertNotEqual(json.loads((evidence/'device-outcome.json').read_text())['overall_exit_code'],0)
 

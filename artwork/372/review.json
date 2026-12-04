@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "372",
+  "scene_title": "The Market After Everyone",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "a504092d1be1b77edc31eda44bc098e8be6c5897bc55579c3037d0d1beffb764",
+      "bytes": 2378587,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+      "bytes": 1614528,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca",
+      "bytes": 79878,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the kettle has folded facets, an angular handle and spout; its steam is a curling paper strip. Returned awnings, shutters, stall panels and overhead canopy carry sheet construction through the scene.",
+    "overall_composition": "Pass: a small warm kettle anchors the right side, while receding shuttered stalls and the reflection lead through a mostly empty street. The overhead canopy and foreground boxes form an asymmetrical frame.",
+    "material_craftsmanship": "Pass: the fine paper grain remains subordinate to coherent folds, layered awning edges and contact shadows; water reflects the folded paving without turning the principal subject into a realistic miniature.",
+    "colour_sophistication": "Pass: deep petrol green and muted bronze support a single amber focal light. Saturation and brightness remain restrained.",
+    "spatial_relationships": "Pass: foreground boxes, a nearby stall, smaller receding roofs and the shadowed end of the street establish depth without filling it with objects.",
+    "emotional_impact": "Pass: one still-warm object in an abandoned market communicates absence, memory and the quiet after a working day.",
+    "originality": "Pass within the collection: an empty market and small kettle provide a different narrative and viewpoint from the moving tram in 369, despite a shared rain motif.",
+    "visual_storytelling": "Pass: closed shutters, rainwater and the final curled steam suggest people have just left. No text or literal explanation is needed.",
+    "after_dark_identity": "Pass: the dark closed market, isolated warm light and wet reflection create an unmistakable late-night scene.",
+    "wallpaper_functionality": "Pass: the complete kettle, steam and major reflection survive9:16, 9:20 and 9:22. The thumbnail preserves their hierarchy; the upper dark canopy gives breathing room while keeping visible fold detail.",
+    "artistic_distinction": "Pass: the dramatic disparity between a broad quiet market and a tiny warm kettle makes the everyday subject memorable.",
+    "collection_contribution": "Pass: adds a human story told through an absent person and a domestic object, with a green rather than blue night palette."
+  },
+  "framing": {
+    "focal_point": [
+      0.55,
+      0.5
+    ],
+    "source_sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "93e3c0ff13a77b9a8c765b55cbb54d4519953a8d59b48d8e14d8a05c115e2747",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "937f7a11bc63a0bf26abd24f5851b7737e38d5823da6dfec1f632a29bd2e9f22",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "b81c835f38c87871b3f9e11c7f30a1a015889acc4be37ec93af767173fa9d4ca",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [.55,.50] preserves the full kettle, handle, spout and steam in all three crops. On9:22 the left foreground boxes lose some width, an intentional framing element rather than the principal subject.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The kettle is the visual source of the warm glow rather than a physically demonstrated lamp; the scene is intentionally imagined.",
+    "The wet paving has softer, more reflective material than the folded subject and stalls; it remains secondary."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

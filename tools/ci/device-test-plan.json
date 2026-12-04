@@ -29,6 +29,18 @@
     {
       "class": "com.orihon.yoru.YoruDeviceSmokeTest",
       "method": "savedArtworkAndDestinationSurviveActivityRecreation"
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "fullScreenRestoresStateAndReturnsToDetails"
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "collectionFiltersSurviveTabsAndResetEmptyResults"
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain"
     }
   ]
 }

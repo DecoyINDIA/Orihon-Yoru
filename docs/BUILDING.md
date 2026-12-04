@@ -59,8 +59,10 @@ their artistic quality. The generated catalogue records separate approved and
 provisional counts and a `development_studies` content mode.
 
 The Python packager excludes provisional studies unless that flag is supplied.
-Release assets use a separate `app/build/generated/yoruAssets/release`
-directory, which always requires all 366 artworks to be approved. A release
+Release assets use separate Play and standalone directories and always require
+all 730 artworks to be approved. Play bundles use two install-time wallpaper
+packs, while a standalone APK bundles the full payload. See
+[DELIVERY_IMPLEMENTATION.md](DELIVERY_IMPLEMENTATION.md) for exact paths and checks. A release
 build cannot inherit the debug asset directory. Do not edit either generated
 directory. Processed WebPs, thumbnails and catalogue metadata are shipped;
 masters remain outside the application. Missing artwork has no runtime image
@@ -121,10 +123,11 @@ test, UI, manifest or asset-gate sources.
 
 ```sh
 python3 tools/production/validate_production.py --release
-./gradlew :app:assembleRelease :app:bundleRelease --console=plain
+./gradlew -PyoruDelivery=play :app:bundleRelease --console=plain
+./gradlew -PyoruDelivery=standalone :app:assembleRelease --console=plain
 ```
 
-`preReleaseBuild` requires all 366 individually reviewed, hash-verified artworks.
+`preReleaseBuild` requires all 730 individually reviewed, hash-verified artworks.
 An incomplete collection deliberately fails this gate. Do not bypass it to
 produce a release-labelled preview.
 

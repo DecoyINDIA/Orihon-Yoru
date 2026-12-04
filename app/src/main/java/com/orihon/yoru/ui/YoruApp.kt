@@ -19,10 +19,13 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -34,6 +37,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
@@ -46,6 +50,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
@@ -71,13 +76,15 @@ private enum class Destination(@StringRes val label: Int, val glyph: Glyph) {
     Settings(R.string.settings, Glyph.Settings),
 }
 private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices, PrivacyPolicy }
-private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down }
+private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down, Expand }
 
 @Composable
 fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate = LocalDate.now()) {
     val state by repository.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val resources = LocalResources.current
+    val focusManager = LocalFocusManager.current
+    val destinationState = rememberSaveableStateHolder()
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     var destination by rememberSaveable { mutableStateOf(Destination.Tonight) }
@@ -136,15 +143,10 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
         if (!opened) showFailure(R.string.external_link_unavailable)
     }
 
-    LaunchedEffect(today, state.scenes) {
-        if (!isLeapDay(today)) {
-            if (state.scenes.any { it.id == detailId && it.leapDayOnly }) detailId = null
-            if (state.scenes.any { it.id == applyId && it.leapDayOnly }) applyId = null
-        }
-    }
-
-    val visibleScenes = state.scenes.filter { it.available && (!it.leapDayOnly || isLeapDay(today)) }
-    val current = state.currentScene?.takeIf { it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    // Every installed artwork is discoverable on every date. The legacy
+    // catalogue's February-only restriction is superseded by the 730-artwork edition.
+    val visibleScenes = state.scenes.filter { it.available }
+    val current = state.currentScene?.takeIf { it.available }
         ?: visibleScenes.firstOrNull()
 
     Surface(Modifier.fillMaxSize(), color = Night) {
@@ -177,7 +179,7 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                             NavigationBarItem(
                                 modifier = Modifier.testTag("nav_${item.name.lowercase()}"),
                                 selected = destination == item,
-                                onClick = { destination = item },
+                                onClick = { focusManager.clearFocus(); destination = item },
                                 icon = { LineIcon(item.glyph) },
                                 label = { Text(stringResource(item.label)) },
                                 colors = NavigationBarItemDefaults.colors(
@@ -204,35 +206,39 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                         label = "destination",
                         modifier = Modifier.weight(1f),
                     ) { screen ->
-                        when (screen) {
-                            Destination.Tonight -> Tonight(
-                                scene = current, state = state, busy = busy, today = today,
-                                onPreview = { detailId = it },
-                                onFavorite = { operation({ repository.toggleFavorite(it) }) },
-                                onApply = {
-                                    applyError = false
-                                    applyId = it
-                                    applyDaily = !state.stateCorrupt && state.currentScene?.id == it && !state.currentIsManual
-                                },
-                                onSettings = { destination = Destination.Settings },
-                            )
-                            Destination.Collection -> Collection(
-                                scenes = visibleScenes, favorites = state.favorites,
-                                onPreview = { detailId = it },
-                                onFavorite = { operation({ repository.toggleFavorite(it) }) },
-                                canFavorite = !busy && !state.stateCorrupt,
-                            )
-                            Destination.Settings -> Settings(
-                                state = state, busy = busy,
-                                onRotation = { operation({ repository.setRotationEnabled(it) }) },
-                                onTarget = { operation({ repository.setTarget(it) }) },
-                                onLivePicker = {
-                                    val opened = runCatching { context.startActivity(WallpaperActions.livePickerIntent(context)) }.isSuccess
-                                    if (!opened) showFailure(R.string.picker_unavailable)
-                                },
-                                onInformation = { information = it },
-                                onPublisher = { openLink(R.string.publisher_url) },
-                            )
+                        // Search, saved filters and scroll positions belong to their
+                        // destination and survive a visit to Tonight or Settings.
+                        destinationState.SaveableStateProvider(screen) {
+                            when (screen) {
+                                Destination.Tonight -> Tonight(
+                                    scene = current, state = state, busy = busy, today = today,
+                                    onPreview = { detailId = it },
+                                    onFavorite = { operation({ repository.toggleFavorite(it) }) },
+                                    onApply = {
+                                        applyError = false
+                                        applyId = it
+                                        applyDaily = !state.stateCorrupt && state.currentScene?.id == it && !state.currentIsManual
+                                    },
+                                    onSettings = { destination = Destination.Settings },
+                                )
+                                Destination.Collection -> Collection(
+                                    scenes = visibleScenes, favorites = state.favorites,
+                                    onPreview = { detailId = it },
+                                    onFavorite = { operation({ repository.toggleFavorite(it) }) },
+                                    canFavorite = !busy && !state.stateCorrupt,
+                                )
+                                Destination.Settings -> Settings(
+                                    state = state, busy = busy,
+                                    onRotation = { operation({ repository.setRotationEnabled(it) }) },
+                                    onTarget = { operation({ repository.setTarget(it) }) },
+                                    onLivePicker = {
+                                        val opened = runCatching { context.startActivity(WallpaperActions.livePickerIntent(context)) }.isSuccess
+                                        if (!opened) showFailure(R.string.picker_unavailable)
+                                    },
+                                    onInformation = { information = it },
+                                    onPublisher = { openLink(R.string.publisher_url) },
+                                )
+                            }
                         }
                     }
                 }
@@ -240,18 +246,18 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
         }
     }
 
-    val detail = state.scenes.firstOrNull { it.id == detailId && it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    val detail = state.scenes.firstOrNull { it.id == detailId && it.available }
     if (detail != null) {
         SceneDetail(
             scene = detail, favorite = detail.id in state.favorites,
             canFavorite = !busy && !state.stateCorrupt,
-            canApply = !busy && (!detail.leapDayOnly || isLeapDay(today)),
+            canApply = !busy,
             onClose = { detailId = null },
             onFavorite = { operation({ repository.toggleFavorite(detail.id) }) },
             onApply = { applyError = false; applyId = detail.id; applyDaily = false },
         )
     }
-    val toApply = state.scenes.firstOrNull { it.id == applyId && it.available && (!it.leapDayOnly || isLeapDay(today)) }
+    val toApply = state.scenes.firstOrNull { it.id == applyId && it.available }
     if (toApply != null) {
         ApplyDialog(
             daily = applyDaily, initialTarget = state.target, busy = busy, failed = applyError,
@@ -404,6 +410,7 @@ private fun Collection(
     var savedOnly by rememberSaveable { mutableStateOf(false) }
     var categoryId by rememberSaveable { mutableStateOf<Int?>(null) }
     var menuOpen by remember { mutableStateOf(false) }
+    val focusManager = LocalFocusManager.current
     val categories = scenes.distinctBy { it.categoryId }.sortedBy { it.categoryId }
     val selectedCategory = categories.firstOrNull { it.categoryId == categoryId }
     val filtered = scenes.filter { scene ->
@@ -422,8 +429,10 @@ private fun Collection(
                 Text(stringResource(R.string.collection_heading), style = MaterialTheme.typography.headlineLarge,
                     modifier = Modifier.semantics { heading() })
                 Spacer(Modifier.height(4.dp))
-                Text(pluralStringResource(R.plurals.artwork_count, scenes.size, scenes.size),
-                    color = QuietText, style = MaterialTheme.typography.bodySmall)
+                Text(if (filtered.size == scenes.size) pluralStringResource(R.plurals.artwork_count, scenes.size, scenes.size)
+                    else stringResource(R.string.collection_filtered_count, filtered.size, scenes.size),
+                    color = QuietText, style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.testTag("collection_count").semantics { liveRegion = LiveRegionMode.Polite })
                 Spacer(Modifier.height(20.dp))
                 OutlinedTextField(
                     value = query, onValueChange = { query = it },
@@ -435,12 +444,16 @@ private fun Collection(
                         }
                     }) else null,
                     singleLine = true,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                    keyboardActions = KeyboardActions(onSearch = { focusManager.clearFocus() }),
                     modifier = Modifier.fillMaxWidth().testTag("collection_search"), shape = RoundedCornerShape(6.dp),
                 )
                 Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     Box(Modifier.weight(1f)) {
-                        TextButton(onClick = { menuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                        val themeDescription = stringResource(R.string.choose_theme)
+                        TextButton(onClick = { menuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                            .semantics { contentDescription = themeDescription }) {
                             Text(selectedCategory?.category ?: stringResource(R.string.all_themes),
                                 Modifier.weight(1f), textAlign = TextAlign.Start, color = QuietText,
                                 maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -456,19 +469,28 @@ private fun Collection(
                             }
                         }
                     }
+                    val savedDescription = stringResource(R.string.saved_artworks)
                     FilterChip(selected = savedOnly, onClick = { savedOnly = !savedOnly },
                         label = { Text(stringResource(R.string.saved_only)) },
-                        modifier = Modifier.heightIn(min = 48.dp),
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("collection_saved_filter")
+                            .semantics { contentDescription = savedDescription },
                         leadingIcon = { LineIcon(Glyph.Bookmark, modifier = Modifier.size(16.dp), filled = savedOnly) })
                 }
             }
         }
         if (filtered.isEmpty()) {
             item(key = "collection_empty", span = { GridItemSpan(maxLineSpan) }) {
-                Box(Modifier.fillMaxWidth().heightIn(min = 240.dp), contentAlignment = Alignment.Center) {
+                Column(Modifier.fillMaxWidth().heightIn(min = 240.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     if (savedOnly && query.isBlank() && selectedCategory == null) {
                         EmptyRoom(R.string.no_favorites_title, R.string.no_favorites_body)
                     } else EmptyRoom(R.string.no_matches_title, R.string.no_matches_body)
+                    if (query.isNotBlank() || selectedCategory != null || savedOnly) {
+                        TextButton(onClick = {
+                            query = ""; categoryId = null; savedOnly = false; focusManager.clearFocus()
+                        }, modifier = Modifier.heightIn(min = 48.dp).testTag("collection_reset")) {
+                            Text(stringResource(R.string.reset_collection_filters))
+                        }
+                    }
                 }
             }
         } else {
@@ -563,39 +585,49 @@ private fun SceneDetail(
     scene: YoruScene, favorite: Boolean, canFavorite: Boolean, canApply: Boolean,
     onClose: () -> Unit, onFavorite: () -> Unit, onApply: () -> Unit,
 ) {
-    Dialog(onDismissRequest = onClose, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
-        BackHandler(onBack = onClose)
-        Surface(Modifier.fillMaxSize().testTag("scene_detail"), color = Night) {
-            Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = onClose) { LineIcon(Glyph.Back, description = stringResource(R.string.back)) }
-                    Text(stringResource(R.string.scene_number, scene.id), modifier = Modifier.weight(1f),
-                        style = MaterialTheme.typography.labelSmall, color = QuietText, textAlign = TextAlign.Center)
-                    FavoriteButton(scene, favorite, canFavorite, onFavorite)
-                }
-                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp)) {
-                    // The complete composition is visible first; its caption and
-                    // provenance follow below in the same scrollable reading area.
-                    val portraitHeight = minOf(maxHeight, minOf(maxWidth, 540.dp) * 20f / 9f)
-                    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
-                        horizontalAlignment = Alignment.CenterHorizontally) {
-                        ArtworkImage(scene, Modifier.height(portraitHeight).aspectRatio(9f / 20f).testTag("scene_detail_artwork"))
-                        Spacer(Modifier.height(24.dp))
-                        Text(scene.title, style = MaterialTheme.typography.headlineLarge,
-                            modifier = Modifier.fillMaxWidth().semantics { heading() })
-                        Spacer(Modifier.height(8.dp))
-                        Text(scene.category, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = Mist)
-                        Spacer(Modifier.height(20.dp))
-                        Text(scene.subject, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge)
-                        Spacer(Modifier.height(12.dp))
-                        Text(scene.setting, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = QuietText)
-                        Spacer(Modifier.height(28.dp))
+    var fullScreen by rememberSaveable(scene.id) { mutableStateOf(false) }
+    val detailScroll = rememberScrollState()
+    val dismiss = { if (fullScreen) fullScreen = false else onClose() }
+    Dialog(onDismissRequest = dismiss, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+        BackHandler(onBack = dismiss)
+        if (fullScreen) {
+            FullScreenArtwork(scene, onClose = { fullScreen = false })
+        } else {
+            Surface(Modifier.fillMaxSize().testTag("scene_detail"), color = Night) {
+                Column(Modifier.fillMaxSize().safeDrawingPadding()) {
+                    Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = onClose) { LineIcon(Glyph.Back, description = stringResource(R.string.back)) }
+                        Text(stringResource(R.string.scene_number, scene.id), modifier = Modifier.weight(1f),
+                            style = MaterialTheme.typography.labelSmall, color = QuietText, textAlign = TextAlign.Center)
+                        IconButton(onClick = { fullScreen = true }, modifier = Modifier.testTag("detail_fullscreen")) {
+                            LineIcon(Glyph.Expand, description = stringResource(R.string.open_full_preview))
+                        }
+                        FavoriteButton(scene, favorite, canFavorite, onFavorite)
                     }
-                }
-                Button(onClick = onApply, enabled = canApply,
-                    modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply"),
-                    shape = RoundedCornerShape(6.dp)) {
-                    Text(stringResource(if (scene.leapDayOnly && !isLeapDay(LocalDate.now())) R.string.leap_day_only else R.string.set_wallpaper))
+                    BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp)) {
+                        // The complete composition is visible first; its caption and
+                        // provenance follow below in the same scrollable reading area.
+                        val portraitHeight = minOf(maxHeight, minOf(maxWidth, 540.dp) * 20f / 9f)
+                        Column(Modifier.fillMaxSize().verticalScroll(detailScroll),
+                            horizontalAlignment = Alignment.CenterHorizontally) {
+                            ArtworkImage(scene, Modifier.height(portraitHeight).aspectRatio(9f / 20f).testTag("scene_detail_artwork"))
+                            Spacer(Modifier.height(24.dp))
+                            Text(scene.title, style = MaterialTheme.typography.headlineLarge,
+                                modifier = Modifier.fillMaxWidth().semantics { heading() })
+                            Spacer(Modifier.height(8.dp))
+                            Text(scene.category, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = Mist)
+                            Spacer(Modifier.height(20.dp))
+                            Text(scene.subject, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge)
+                            Spacer(Modifier.height(12.dp))
+                            Text(scene.setting, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+                            Spacer(Modifier.height(28.dp))
+                        }
+                    }
+                    Button(onClick = onApply, enabled = canApply,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply"),
+                        shape = RoundedCornerShape(6.dp)) {
+                        Text(stringResource(R.string.set_wallpaper))
+                    }
                 }
             }
         }
@@ -780,8 +812,6 @@ private fun SectionLabel(@StringRes title: Int) {
         modifier = Modifier.semantics { heading() })
 }
 
-private fun isLeapDay(date: LocalDate): Boolean = date.monthValue == 2 && date.dayOfMonth == 29
-
 @Composable
 private fun LineIcon(
     glyph: Glyph, modifier: Modifier = Modifier, color: Color = LocalContentColor.current,
@@ -815,6 +845,12 @@ private fun LineIcon(
             Glyph.Arrow -> { line(5f,12f,19f,12f); line(14f,7f,19f,12f); line(14f,17f,19f,12f) }
             Glyph.Search -> { drawCircle(color,6.2f*scale,point(10f,10f),style=Stroke(1.6f*scale)); line(15f,15f,21f,21f) }
             Glyph.Down -> { line(5f,9f,12f,16f); line(12f,16f,19f,9f) }
+            Glyph.Expand -> {
+                line(4f,9f,4f,4f); line(4f,4f,9f,4f)
+                line(15f,4f,20f,4f); line(20f,4f,20f,9f)
+                line(4f,15f,4f,20f); line(4f,20f,9f,20f)
+                line(15f,20f,20f,20f); line(20f,20f,20f,15f)
+            }
         }
     }
 }

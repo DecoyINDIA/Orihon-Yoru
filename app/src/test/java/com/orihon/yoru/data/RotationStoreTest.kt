@@ -1,6 +1,7 @@
 package com.orihon.yoru.data
 
 import android.app.Application
+import com.orihon.yoru.core.RotationCycle
 import com.orihon.yoru.core.RotationState
 import java.io.File
 import java.security.MessageDigest
@@ -27,7 +28,7 @@ class RotationStoreTest {
         ), favorites = setOf(3, 17), autoRotation = true, target = WallpaperTarget.BOTH, welcomed = true,
         manualDate = LocalDate.of(2028, 3, 1), manualSceneId = 3, manualTarget = WallpaperTarget.LOCK,
         lastAppliedSceneId = 3, wallpaperIds = mapOf("home" to 101, "lock" to 102), lastLiveSceneId = 9,
-        lastAppliedTarget = WallpaperTarget.HOME, leapWallpapers = mapOf("lock" to 102))
+        lastAppliedTarget = WallpaperTarget.HOME, cycle = RotationCycle(0, setOf(1, 2, 9, 366), 366))
 
     @Test fun checksumRoundTripPreservesEveryYearAndPreference() {
         assertEquals(state(), RotationCodec.decode(RotationCodec.encode(state())))
@@ -48,7 +49,7 @@ class RotationStoreTest {
 
     @Test fun malformedAndUnsupportedVersionsAreRejected() {
         rejected { RotationCodec.decode("{broken}") }
-        val envelope = JSONObject(RotationCodec.encode(state())).put("schema_version", 2)
+        val envelope = JSONObject(RotationCodec.encode(state())).put("schema_version", 3)
         rejected { RotationCodec.decode(envelope.toString()) }
     }
 
@@ -59,15 +60,15 @@ class RotationStoreTest {
     }
 
     @Test fun outOfRangeSceneAndChangedSeedAreRejected() {
-        rejected { RotationCodec.decode(rewrite { payload -> payload.put("favorites", JSONArray(listOf(367))) }) }
+        rejected { RotationCodec.decode(rewrite { payload -> payload.put("favorites", JSONArray(listOf(731))) }) }
         rejected { RotationCodec.decode(rewrite { payload ->
             payload.getJSONObject("years").getJSONObject("2027").put("seed", "73")
         }) }
     }
 
-    @Test fun partialManualRecordAndIllegalLeapDateAreRejected() {
+    @Test fun partialManualRecordIsRejectedAndFormerLeapArtIsAvailableEveryDay() {
         rejected { RotationCodec.decode(rewrite { it.put("manual_scene", JSONObject.NULL) }) }
-        rejected { RotationCodec.decode(rewrite { it.put("manual_scene", 366) }) }
+        assertEquals(366, RotationCodec.decode(rewrite { it.put("manual_scene", 366) }).manualSceneId)
     }
 
     @Test fun nullableAndBooleanFieldsDoNotCoerceWrongTypes() {
@@ -126,7 +127,7 @@ class RotationStoreTest {
         val proposed = before.copy(transactionId = "00000000-0000-0000-0000-000000000002")
         store.write(before)
         store.prepareApply(proposed)
-        val confirmed = proposed.copy(wallpaperIds = mapOf("home" to 301, "lock" to 302), leapWallpapers = mapOf("lock" to 302))
+        val confirmed = proposed.copy(wallpaperIds = mapOf("home" to 301, "lock" to 302))
         store.write(confirmed)
         assertTrue(store.reconcilePendingApply(store.read()))
         assertFalse(store.hasPendingApply())
@@ -140,6 +141,50 @@ class RotationStoreTest {
         file.writeText("damaged")
         rejected { store.read() }
         assertEquals("damaged", file.readText())
+    }
+
+    @Test fun expandedCollectionIdsAndCycleSurviveRestart() {
+        val expanded = state().copy(favorites = setOf(367, 730), manualSceneId = 730,
+            lastAppliedSceneId = 730, lastLiveSceneId = 367,
+            cycle = RotationCycle(4, setOf(367, 730), 730),
+            rotations = state().rotations + (2029 to RotationState(2029, 72L, setOf(730), LocalDate.of(2029, 1, 1), 730)))
+        val store = RotationStore(File(temporary.root, "expanded.json"))
+        store.write(expanded)
+        assertEquals(expanded, RotationStore(File(temporary.root, "expanded.json")).read())
+    }
+
+    @Test fun legacyHistoryMigratesWithoutLosingYearExclusionsSeedFavoritesOrOwnership() {
+        val legacy = JSONObject(rewrite { payload ->
+            payload.remove("cycle")
+            payload.put("leap_wallpapers", JSONObject().put("lock", 102))
+        }).put("schema_version", 1).toString()
+        val migrated = RotationCodec.decode(legacy)
+        assertEquals(state(), migrated)
+        assertEquals(setOf(1, 2, 9, 366), migrated.cycle.usedIds)
+        assertEquals(366, migrated.cycle.lastSceneId)
+        val upgraded = RotationCodec.encode(migrated)
+        assertEquals(2, JSONObject(upgraded).getInt("schema_version"))
+        assertEquals(migrated, RotationCodec.decode(upgraded))
+    }
+
+    @Test fun malformedCycleCannotSilentlyResetLongTermHistory() {
+        rejected { RotationCodec.decode(rewrite { it.remove("cycle") }) }
+        rejected { RotationCodec.decode(rewrite { it.getJSONObject("cycle").put("generation", "-1") }) }
+        rejected { RotationCodec.decode(rewrite { it.getJSONObject("cycle").put("used", JSONArray(listOf(1, 1))) }) }
+        rejected { RotationCodec.decode(rewrite { it.getJSONObject("cycle").put("scene", 730) }) }
+    }
+
+    @Test fun interruptedCycleAdvanceRemainsUnconfirmedAfterProcessRestart() {
+        val file = File(temporary.root, "cycle.json")
+        val store = RotationStore(file)
+        val before = state()
+        val after = before.copy(cycle = RotationCycle(1, setOf(730), 730))
+        store.write(before)
+        store.prepareApply(after)
+        val recreated = RotationStore(file)
+        assertEquals(before, recreated.read())
+        assertFalse(recreated.reconcilePendingApply(recreated.read()))
+        assertEquals(after, recreated.readPendingApply())
     }
 
     private fun rewrite(change: (JSONObject) -> Unit): String {

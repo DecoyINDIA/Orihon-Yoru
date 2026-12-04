@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "367",
+  "title": "The Last Reading Room",
+  "concept": "A monumental folded book becomes an empty midnight reading room; a descending paper stair leads to a small chair and one open book.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:40:47.865049+00:00",
+  "focal_point": [
+    0.58,
+    0.56
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native master, lossless wallpaper, thumbnail and aspect crops independently approved; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2303637,
+    "sha256": "0b5f8fdfa399739b4553f40aa0f961cbd9d86ac6bd17d12589491c12f90cdd2c"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1570782,
+    "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 73260,
+    "sha256": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600"
+  }
+}

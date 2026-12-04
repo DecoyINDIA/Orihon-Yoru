@@ -6,6 +6,7 @@ name: Android development verification
     paths:
       - 'app/**'
       - 'core/**'
+      - 'assetpacks/**'
       - 'gradle/**'
       - 'gradlew'
       - 'gradlew.bat'
@@ -19,6 +20,7 @@ name: Android development verification
     paths:
       - 'app/**'
       - 'core/**'
+      - 'assetpacks/**'
       - 'gradle/**'
       - 'gradlew'
       - 'gradlew.bat'

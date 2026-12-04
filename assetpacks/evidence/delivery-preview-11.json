@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "delivery": "install-time",
+  "content_mode": "development_studies",
+  "artworks": 11,
+  "expected_artworks": 730,
+  "complete_release": false,
+  "catalogue_sha256": "8e9d3c3e58d58f6418843f9f3452c9f398689c1eb3c479027b05af4c0036c0b4",
+  "modules": {
+    "base": {
+      "files": 13,
+      "bytes": 487088
+    },
+    "yoru_first": {
+      "files": 6,
+      "bytes": 6467196
+    },
+    "yoru_second": {
+      "files": 5,
+      "bytes": 7507154
+    }
+  },
+  "routing": {
+    "001": "yoru_first",
+    "013": "yoru_first",
+    "037": "yoru_first",
+    "061": "yoru_first",
+    "067": "yoru_first",
+    "259": "yoru_first",
+    "367": "yoru_second",
+    "368": "yoru_second",
+    "369": "yoru_second",
+    "370": "yoru_second",
+    "371": "yoru_second"
+  },
+  "all_paths_unique": true,
+  "all_images_hash_verified": true,
+  "comparison_to_bundled_debug": {
+    "artworks": 11,
+    "wallpapers_and_thumbnails_byte_identical": true
+  },
+  "release_gate_attempts": [
+    {
+      "delivery": "install-time",
+      "exit_code": 1,
+      "reason": "Release requires 730 approved artworks; found 11\nRelease catalogue must contain all 730 distinct completed identities",
+      "output_created": false
+    },
+    {
+      "delivery": "bundled",
+      "exit_code": 1,
+      "reason": "Release requires 730 approved artworks; found 11\nRelease catalogue must contain all 730 distinct completed identities",
+      "output_created": false
+    }
+  ],
+  "scope": "Real current eleven-artwork payload; local file-layout verification only. No Android split installation, Play publication or release completeness claimed."
+}

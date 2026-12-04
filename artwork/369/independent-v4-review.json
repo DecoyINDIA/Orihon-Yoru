@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "369",
+  "scene_title": "The Last Tram in the Rain",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "29b55cca0e6cc473401bde04e4a088688724e761e3e956f25f942eaffcc01df8",
+      "bytes": 2354853,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+      "bytes": 1603976,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3",
+      "bytes": 78148,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the focal tram has creased panels, simplified folded wheels and a folded pantograph; architectural eaves, balcony and foliage are also paper-built.",
+    "overall_composition": "Pass: a close balcony frames a curving route that leads past the tram into receding mist and buildings.",
+    "material_craftsmanship": "Pass: roof returns, wall facets and window recesses carry believable sheet depth. The wire and wet paving are quieter, less visibly folded supporting elements.",
+    "colour_sophistication": "Pass: ochre tram and restrained warm windows stand apart from muted terracotta houses and near-black sky.",
+    "spatial_relationships": "Pass: foreground balcony, middle tram, repeating receding facades and distant mist produce clear spatial intervals.",
+    "emotional_impact": "Pass: the empty street and warm carriage evoke a final sheltered ride through a sleeping city.",
+    "originality": "Pass within this collection: although001 also depicts rail travel, this is a different vehicle, urban viewpoint, scale, geometry and narrative.",
+    "visual_storytelling": "Pass: the road disappears around a bend while the warm tram emerges into a deserted foreground.",
+    "after_dark_identity": "Pass: sleeping facades, sparse warm lights and wet dark reflections make nighttime integral.",
+    "wallpaper_functionality": "Pass: actual thumbnail preserves tram/window hierarchy; all three aspect crops retain the tram, visible route and balcony framing.",
+    "artistic_distinction": "Pass: origami is legible in the focal vehicle and entire architectural framing, avoiding a realistic tram placed in paper scenery.",
+    "collection_contribution": "Pass: contributes a rain-soaked urban scene and terracotta/ochre material palette."
+  },
+  "framing": {
+    "focal_point": [
+      0.57,
+      0.54
+    ],
+    "source_sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "fccaae0b5c0349267568de9c43be5b9fd7fe235ec5f78f80d8607b2c7a0b5ddc",
+        "visible_source_rectangle": [
+          -0.0,
+          262.2444444444444,
+          841.0,
+          1757.3555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "259d15e6b15b465bfbf718d6a6b8c4d0b4ad9bfdb1fc06b0e1175363a1b36328",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "69320de373ae1fffb04c4a3b031fae071bbab231050fe20c6aafcd57e71ec70e",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "9:16 crops sky and balcony continuation but keeps the complete tram and approach.9:22 removes secondary balcony/side-wall edges while preserving the vehicle and distance. Central clock area remains dark.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "Wet pavement highlights and overhead wire read more naturalistically than the folded tram; acceptable as secondary surface behavior, not a license to relax future focal-material gates.",
+    "Do not repeat the curved warm vehicle composition frequently;001 and 369 are distinct but already occupy a related journey territory."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

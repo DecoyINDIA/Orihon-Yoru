@@ -1,13 +1,13 @@
 # Google Play declaration inputs
 
-Prepared: 3 December 2026. These are review inputs, not submitted Play Console declarations. Recheck the final signed release artifact before submission. The collection is still in production; this document does not claim that 366 artworks are currently available.
+Prepared: 4 December 2026. These are review inputs, not submitted Play Console declarations. Recheck the final signed release artifact before submission. The 730-artwork collection remains incomplete; the production ledger records the actual accepted count.
 
 ## Proposed answers supported by the current application
 
 | Topic | Proposed input | Evidence and remaining check |
 | --- | --- | --- |
 | Product | Orihon Yoru; Android app; Personalization | Independent application ID is `com.orihon.yoru`. Confirm package availability in the publisher's Play Console before the first upload. |
-| App access | All regular functionality is available without sign-in or credentials | Scene 366 is intentionally restricted to February 29. Explain that date restriction in reviewer notes; do not add a hidden access bypass. |
+| App access | All regular functionality is available without sign-in or credentials | All installed artwork is accessible on every date. No account or hidden access path is required. |
 | Advertising | No ads | No advertising SDK or advertising-ID permission is present in the reviewed runtime dependencies and merged debug manifest. Confirm the final release artifact. |
 | In-app purchases | None | No billing SDK or in-app purchase flow is implemented. A paid store download is handled by Google Play; publisher pricing and merchant setup remain external tasks. |
 | Data collection and sharing | Proposed: no user data collected or shared by the app | Preferences, favourites, annual selections and wallpaper IDs stay on-device. No application server or direct network permission is present. Final transitive-SDK and release-artifact review remains required. |

@@ -64,9 +64,11 @@ class ArtworkCacheTest {
         assertEquals(loaded.allocationByteCount, ArtworkCache.snapshot().bytes)
     }
 
-    @Test fun uiHiddenAndBackgroundTrimsReleaseOnlyCacheReferences() {
+    @Test fun runningLowCriticalAndBackgroundTrimsReleaseOnlyCacheReferences() {
         val held = bitmap()
-        for (level in listOf(ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN, ComponentCallbacks2.TRIM_MEMORY_BACKGROUND)) {
+        for (level in listOf(ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW,
+            ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL, ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN,
+            ComponentCallbacks2.TRIM_MEMORY_BACKGROUND)) {
             ArtworkCache.put("held", held)
             ArtworkCache.trimMemory(level)
             assertEquals(0, ArtworkCache.snapshot().bytes)

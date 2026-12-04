@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "verified_on": "2026-12-04",
+  "reviewer": "art_review_pipeline",
+  "git_base_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
+  "scope": "Restored workspace verification of the current production, delivery and similarity Python suite; exact accepted artwork and prior review evidence preservation. This is not an Android/device test.",
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/production",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "unit_tests": {
+    "count": 60,
+    "duration_seconds": 15.691,
+    "exit_code": 0,
+    "status": "passed",
+    "count_by_module": {
+      "test_delivery": 4,
+      "test_production": 44,
+      "test_similarity": 12
+    },
+    "log_sha256": "63328fc31be5b41f1067609e57540dbbd8d85f1b34e9140675955754bb6c53e1"
+  },
+  "source_sha256": {
+    "tools/production/COLLECTION_SCHEMA.md": "cbffaa7573bb43de12bace8ec445a5b070a27a18c6d98ebfc3df85c4306cd3fa",
+    "tools/production/SIMILARITY_REVIEW.md": "cfd768aed1eb14b59a5c2dda7dd27c7082f9dfa3e591b5a6edc327b183fd9003",
+    "tools/production/delivery_layout.py": "053fee34f8b5b99141b937bbd37d4ee1169d0a50737666452060279f1d9ad58b",
+    "tools/production/import_catalogue.py": "12051ec6e1866336758023e9d17d2333c2739d1949bd6d0dfaf2ef403866859d",
+    "tools/production/prepare_app_assets.py": "bff24ec4cd76839ad0833ab3e619ac4e56028e183bb1cee8a59d3e06d7b9dfbb",
+    "tools/production/preview_crops.py": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "tools/production/requirements.txt": "4190d5017e161c92f21d397025e0b5589d1e7db7d55c5a3b098e525fc3ab0b68",
+    "tools/production/review_similarity.py": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+    "tools/production/test_delivery.py": "45589fefd65b9e3f41a0770c95e53f75761bf254ef8977c5cf6f555d120bd9ae",
+    "tools/production/test_production.py": "757ee57240333343633826a7b0fb012a2c458ef4246fd21787fbc7ad74bf2316",
+    "tools/production/test_similarity.py": "559734ff905d8fb5b6dc846d64203285dc19932f5acb9138ff038629396ad1d0",
+    "tools/production/validate_production.py": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30"
+  },
+  "validation": {
+    "development": {
+      "approved_count": 14,
+      "provisional_count": 0,
+      "remaining_count": 716,
+      "errors": []
+    },
+    "release": {
+      "approved_count": 14,
+      "provisional_count": 0,
+      "remaining_count": 716,
+      "errors": [
+        "Release requires 730 approved artworks; found 14",
+        "Release catalogue must contain all 730 distinct completed identities"
+      ]
+    }
+  },
+  "eight_new_artworks": [
+    {
+      "scene_id": "367",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.58,
+        0.56
+      ]
+    },
+    {
+      "scene_id": "368",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.47,
+        0.5
+      ]
+    },
+    {
+      "scene_id": "369",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.57,
+        0.54
+      ]
+    },
+    {
+      "scene_id": "370",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.62,
+        0.55
+      ]
+    },
+    {
+      "scene_id": "371",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.53,
+        0.55
+      ]
+    },
+    {
+      "scene_id": "372",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.55,
+        0.5
+      ]
+    },
+    {
+      "scene_id": "374",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "scene_id": "375",
+      "status": "approved",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "wallpaper_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "lossless_pixels_identical": true,
+      "review_copy_identical": true,
+      "focal_point": [
+        0.55,
+        0.52
+      ]
+    }
+  ],
+  "new_artwork_file_inventory": [
+    {
+      "file": "artwork/367/master.png",
+      "bytes": 2303637,
+      "sha256": "0b5f8fdfa399739b4553f40aa0f961cbd9d86ac6bd17d12589491c12f90cdd2c"
+    },
+    {
+      "file": "artwork/367/wallpaper.webp",
+      "bytes": 1570782,
+      "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963"
+    },
+    {
+      "file": "artwork/367/thumbnail.webp",
+      "bytes": 73260,
+      "sha256": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600"
+    },
+    {
+      "file": "artwork/367/metadata.json",
+      "bytes": 1695,
+      "sha256": "0ba8147d0c02aec3728479224a2c6f8951a8a270e557ce289f57d80d93019456"
+    },
+    {
+      "file": "artwork/367/prompt.txt",
+      "bytes": 2214,
+      "sha256": "1dd8960e26237f87f8183e0f19374839624132f14dc36092409c313185d8c48a"
+    },
+    {
+      "file": "artwork/367/review.json",
+      "bytes": 6577,
+      "sha256": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4"
+    },
+    {
+      "file": "artwork/367/independent-v4-review.json",
+      "bytes": 6577,
+      "sha256": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4"
+    },
+    {
+      "file": "artwork/368/master.png",
+      "bytes": 2174547,
+      "sha256": "0ac3361063fe676a0f3679b8df3537404870e8e0870de920c9ca3ef0663e32d4"
+    },
+    {
+      "file": "artwork/368/wallpaper.webp",
+      "bytes": 1465856,
+      "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8"
+    },
+    {
+      "file": "artwork/368/thumbnail.webp",
+      "bytes": 56144,
+      "sha256": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624"
+    },
+    {
+      "file": "artwork/368/metadata.json",
+      "bytes": 1656,
+      "sha256": "3580025f6ef123ad4e56b3a7a13e62ed506a496238e23ac89f06b17eb414dcf5"
+    },
+    {
+      "file": "artwork/368/prompt.txt",
+      "bytes": 2004,
+      "sha256": "8bc478c755ba31688755f49a3e442dad1eacb02af29bbec89c96b46f9b54e54d"
+    },
+    {
+      "file": "artwork/368/review.json",
+      "bytes": 5560,
+      "sha256": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2"
+    },
+    {
+      "file": "artwork/368/independent-v4-review.json",
+      "bytes": 5560,
+      "sha256": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2"
+    },
+    {
+      "file": "artwork/369/master.png",
+      "bytes": 2354853,
+      "sha256": "29b55cca0e6cc473401bde04e4a088688724e761e3e956f25f942eaffcc01df8"
+    },
+    {
+      "file": "artwork/369/wallpaper.webp",
+      "bytes": 1603976,
+      "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d"
+    },
+    {
+      "file": "artwork/369/thumbnail.webp",
+      "bytes": 78148,
+      "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+    },
+    {
+      "file": "artwork/369/metadata.json",
+      "bytes": 1664,
+      "sha256": "7fd14f2460b517d6a2b2c07dcf2216f023b3b153b8eb57f1bcfbca2c75a31d99"
+    },
+    {
+      "file": "artwork/369/prompt.txt",
+      "bytes": 2095,
+      "sha256": "c9422e331ec2cb484ca64dc5dd7410a91c9f544004dfd9546e6d0bb4405dea1d"
+    },
+    {
+      "file": "artwork/369/review.json",
+      "bytes": 5692,
+      "sha256": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24"
+    },
+    {
+      "file": "artwork/369/independent-v4-review.json",
+      "bytes": 5692,
+      "sha256": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24"
+    },
+    {
+      "file": "artwork/370/master.png",
+      "bytes": 2015614,
+      "sha256": "a3c5eef69450cd2f3deb55b5191af6ae94ac46267b577e8470d2fffb30cde092"
+    },
+    {
+      "file": "artwork/370/wallpaper.webp",
+      "bytes": 1341154,
+      "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9"
+    },
+    {
+      "file": "artwork/370/thumbnail.webp",
+      "bytes": 38260,
+      "sha256": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6"
+    },
+    {
+      "file": "artwork/370/metadata.json",
+      "bytes": 1671,
+      "sha256": "3f10c22ae747bacc1edaaf9e430dc66b74d766aea5acb1eee7db07eee78f27f7"
+    },
+    {
+      "file": "artwork/370/prompt.txt",
+      "bytes": 2028,
+      "sha256": "3ba648069088adeea1d3e993eea57ec17db50b6ba900eb6fbfd5e7fe187059a6"
+    },
+    {
+      "file": "artwork/370/review.json",
+      "bytes": 5543,
+      "sha256": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a"
+    },
+    {
+      "file": "artwork/370/independent-v4-review.json",
+      "bytes": 5543,
+      "sha256": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a"
+    },
+    {
+      "file": "artwork/371/master.png",
+      "bytes": 2322005,
+      "sha256": "f14b533b092a8e4a8fa2475fff87b6f98a069341f906140ad03345241ef3712c"
+    },
+    {
+      "file": "artwork/371/wallpaper.webp",
+      "bytes": 1525386,
+      "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2"
+    },
+    {
+      "file": "artwork/371/thumbnail.webp",
+      "bytes": 57328,
+      "sha256": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff"
+    },
+    {
+      "file": "artwork/371/metadata.json",
+      "bytes": 1674,
+      "sha256": "67321a39592e3d4c06bc5f9f14c1419dfaf05421764c3cf39c382382ef3116be"
+    },
+    {
+      "file": "artwork/371/prompt.txt",
+      "bytes": 2154,
+      "sha256": "5cbb82a225c5d1d573cb98a9142afef2295bd546407f71bef51ea55fa327e395"
+    },
+    {
+      "file": "artwork/371/review.json",
+      "bytes": 5699,
+      "sha256": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be"
+    },
+    {
+      "file": "artwork/371/independent-v4-review.json",
+      "bytes": 5699,
+      "sha256": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be"
+    },
+    {
+      "file": "artwork/372/master.png",
+      "bytes": 2378587,
+      "sha256": "a504092d1be1b77edc31eda44bc098e8be6c5897bc55579c3037d0d1beffb764"
+    },
+    {
+      "file": "artwork/372/wallpaper.webp",
+      "bytes": 1614528,
+      "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb"
+    },
+    {
+      "file": "artwork/372/thumbnail.webp",
+      "bytes": 79878,
+      "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca"
+    },
+    {
+      "file": "artwork/372/metadata.json",
+      "bytes": 1628,
+      "sha256": "386c71d68d780ee1c8e7b57cb5a386a88306af7a4f4105687592e69cbc55ca6b"
+    },
+    {
+      "file": "artwork/372/prompt.txt",
+      "bytes": 1808,
+      "sha256": "89dfbe8e5615ebbe3c40459d0bf32248993f4e110f7fdc59fd4ef107ff4d184a"
+    },
+    {
+      "file": "artwork/372/review.json",
+      "bytes": 6051,
+      "sha256": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe"
+    },
+    {
+      "file": "artwork/372/independent-v4-review.json",
+      "bytes": 6051,
+      "sha256": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe"
+    },
+    {
+      "file": "artwork/374/master.png",
+      "bytes": 2151717,
+      "sha256": "12c321a49fc2fb00f077035b353571bcd4585880526ed098f4f2ba94e2b08b2d"
+    },
+    {
+      "file": "artwork/374/wallpaper.webp",
+      "bytes": 1399366,
+      "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5"
+    },
+    {
+      "file": "artwork/374/thumbnail.webp",
+      "bytes": 57762,
+      "sha256": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1"
+    },
+    {
+      "file": "artwork/374/metadata.json",
+      "bytes": 1642,
+      "sha256": "76a5e99bbf5eb85f8e617576b93b63b61ed8a60f7d81098f0132be5e8c08f7b6"
+    },
+    {
+      "file": "artwork/374/prompt.txt",
+      "bytes": 1873,
+      "sha256": "bbf80fb1bbbbd96a991ae7a5d3040d1b9b882b8f0328f48f01c910ea3b56a907"
+    },
+    {
+      "file": "artwork/374/review.json",
+      "bytes": 6104,
+      "sha256": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be"
+    },
+    {
+      "file": "artwork/374/independent-v4-review.json",
+      "bytes": 6104,
+      "sha256": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be"
+    },
+    {
+      "file": "artwork/375/master.png",
+      "bytes": 2425164,
+      "sha256": "df61ec41672e23dd2c81c4c535de4a68e98c14a2a9d15dd8d3640e2203207895"
+    },
+    {
+      "file": "artwork/375/wallpaper.webp",
+      "bytes": 1571036,
+      "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000"
+    },
+    {
+      "file": "artwork/375/thumbnail.webp",
+      "bytes": 74972,
+      "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde"
+    },
+    {
+      "file": "artwork/375/metadata.json",
+      "bytes": 1623,
+      "sha256": "0b2be9f1c584a94d6727f2dcdfc8aa228ec59e28906043653501e5ee2c2839cf"
+    },
+    {
+      "file": "artwork/375/prompt.txt",
+      "bytes": 1865,
+      "sha256": "32e912833a61ccdb062d18c461ea18829b24cf0cc740d7e53980edeb6bf24a4a"
+    },
+    {
+      "file": "artwork/375/review.json",
+      "bytes": 6081,
+      "sha256": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd"
+    },
+    {
+      "file": "artwork/375/independent-v4-review.json",
+      "bytes": 6081,
+      "sha256": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd"
+    }
+  ],
+  "preserved_curation_evidence": {
+    "file": "catalogue/v4-batch001-similarity-review.json",
+    "sha256": "5e22514af4b963855a036dfb1083f4f765737a9c5630d14923fc956a6fc62989",
+    "all_input_hashes_match_current_files": true,
+    "scene_count": 14,
+    "compared_pair_count": 91,
+    "exact_encoded_duplicates": 0,
+    "exact_decoded_duplicates": 0
+  },
+  "owner_original013_unchanged": true,
+  "rejected_attempt_sources": [
+    {
+      "scene_id": "373",
+      "accepted": false,
+      "source_available": true,
+      "source_hash_matches": true
+    },
+    {
+      "scene_id": "376",
+      "accepted": false,
+      "source_available": true,
+      "source_hash_matches": true
+    }
+  ],
+  "artwork_and_catalogue_modified": false,
+  "limitations": [
+    "Only 14 accepted artworks exist; production release still requires 730.",
+    "No new artistic acceptance is inferred from technical tests; prior exact-pixel reviews remain authoritative.",
+    "Android compilation, device behavior, OLED quality and extra launcher/OEM crops are outside this verification."
+  ]
+}

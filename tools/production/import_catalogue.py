@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import the supplied Yoru catalogue without inventing or renaming scene identities."""
+"""Reproduce the historical 366-scene brief; it is optional inspiration under v4."""
 from __future__ import annotations
 
 import argparse
@@ -97,6 +97,9 @@ def main() -> None:
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
+    current = Path(__file__).resolve().parents[2] / 'catalogue/catalogue.json'
+    if args.output.resolve() == current:
+        parser.error('The historical importer cannot overwrite the evolving v4 collection. Use catalogue/legacy-366.json.')
     manifest = parse(args.source)
     args.output.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({

@@ -11,13 +11,37 @@ from PIL import Image
 
 from import_catalogue import parse
 from prepare_app_assets import prepare_assets
-from validate_production import ROOT, sha256, validate
+from validate_production import ROOT, TARGET_ARTWORKS, sha256, validate, validate_catalogue
 
 
 class CatalogueTest(unittest.TestCase):
-    def test_source_import_matches_committed_manifest(self):
+    def test_source_import_matches_preserved_historical_manifest(self):
         self.assertEqual(parse(ROOT / 'catalogue/source-catalogue.txt'),
-                         json.loads((ROOT / 'catalogue/catalogue.json').read_text()))
+                         json.loads((ROOT / 'catalogue/legacy-366.json').read_text()))
+
+    def test_current_collection_is_open_and_has_the_new_release_target(self):
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        scenes, errors = validate_catalogue(catalogue)
+        self.assertEqual(errors, [])
+        self.assertEqual(catalogue['expected_artworks'], 730)
+        self.assertTrue(all(not scene['leap_day_only'] for scene in scenes))
+
+    def test_duplicate_identity_or_exclusive_date_is_rejected(self):
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        catalogue['scenes'].append(dict(catalogue['scenes'][0]))
+        self.assertTrue(any('duplicate scene identity' in e for e in validate_catalogue(catalogue)[1]))
+        catalogue['scenes'].pop()
+        catalogue['scenes'][0]['leap_day_only'] = True
+        self.assertTrue(any('date-exclusive' in e for e in validate_catalogue(catalogue)[1]))
+
+    def test_category_ids_cannot_be_fractional_or_boolean(self):
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        for invalid in (1.5, True, '1.5', 0, '00'):
+            catalogue['scenes'][0]['category_id'] = invalid
+            self.assertTrue(any('category identity' in e for e in validate_catalogue(catalogue)[1]), invalid)
+        for valid in (1, '01', '62'):
+            catalogue['scenes'][0]['category_id'] = valid
+            self.assertEqual(validate_catalogue(catalogue)[1], [])
 
     def test_missing_source_row_is_rejected(self):
         lines = (ROOT / 'catalogue/source-catalogue.txt').read_text().splitlines()
@@ -59,18 +83,29 @@ class ArtGateTest(unittest.TestCase):
         self.change('metadata.json', lambda d: d.update(status='provisional'))
         self.change('review.json', lambda d: d.update(approved_for_collection_integration=False, verdict='provisional'))
 
+    def append_scene(self, sid, title):
+        path = self.root / 'catalogue/catalogue.json'
+        data = json.loads(path.read_text())
+        data['scenes'].append({'id': sid, 'title': title, 'category_id': '99', 'category': 'Fixture',
+            'subject': 'Synthetic fixture', 'setting': 'Test only', 'leap_day_only': False})
+        path.write_text(json.dumps(data))
+
     def synthetic_complete_collection(self):
         """Tiny synthetic test pixels, never product artwork or an artistic review."""
         shutil.rmtree(self.root / 'artwork')
-        for index in range(1, 367):
+        catalogue = {'schema_version': 2, 'expected_artworks': TARGET_ARTWORKS, 'scenes': []}
+        for index in range(1, TARGET_ARTWORKS + 1):
             sid = f'{index:03}'
+            title = f'Synthetic fixture {sid}'
+            catalogue['scenes'].append({'id': sid, 'title': title, 'category_id': 1, 'category': 'Synthetic',
+                'subject': 'Synthetic fixture', 'setting': 'Test only', 'leap_day_only': False})
             folder = self.root / 'artwork' / sid
             folder.mkdir(parents=True)
             image = Image.new('RGB', (9, 20), (index % 256, index // 256, 17))
             image.save(folder / 'master.png')
             image.save(folder / 'wallpaper.webp', lossless=True)
             image.save(folder / 'thumbnail.webp', lossless=True)
-            meta = {'scene_id': sid, 'status': 'approved', 'test_fixture_only': True}
+            meta = {'scene_id': sid, 'title': title, 'status': 'approved', 'test_fixture_only': True}
             assets = {}
             for kind, filename in [('master', 'master.png'), ('wallpaper', 'wallpaper.webp'), ('thumbnail', 'thumbnail.webp')]:
                 path = folder / filename
@@ -81,13 +116,14 @@ class ArtGateTest(unittest.TestCase):
                       'reviewers': [{'independent_of_generation': True, 'actual_pixels_inspected': True}], 'assets': assets}
             (folder / 'metadata.json').write_text(json.dumps(meta))
             (folder / 'review.json').write_text(json.dumps(review))
+        (self.root / 'catalogue/catalogue.json').write_text(json.dumps(catalogue))
 
     def test_exact_approved_bytes_are_accepted_in_development(self):
         self.assertEqual(validate(self.root)['errors'], [])
         self.assertEqual(validate(self.root)['approved_scene_ids'], ['001'])
 
     def test_incomplete_collection_blocks_release(self):
-        self.assertTrue(any('366 approved' in e for e in validate(self.root, True)['errors']))
+        self.assertTrue(any('730 approved' in e for e in validate(self.root, True)['errors']))
 
     def test_corrupt_or_replaced_wallpaper_is_rejected(self):
         path = self.root / 'artwork/001/wallpaper.webp'
@@ -108,17 +144,87 @@ class ArtGateTest(unittest.TestCase):
         self.change('metadata.json', lambda d: d['wallpaper'].update(width=1440, height=3200))
         self.assertTrue(any('decoded dimensions differ' in e for e in validate(self.root)['errors']))
 
+    def test_file_format_and_mode_claims_must_match_decoded_file(self):
+        self.change('metadata.json', lambda d: d['wallpaper'].update(format='PNG'))
+        self.assertTrue(any('format differs' in e for e in validate(self.root)['errors']))
+        self.change('metadata.json', lambda d: d['wallpaper'].update(format='WEBP', mode='RGBA'))
+        self.assertTrue(any('colour mode differs' in e for e in validate(self.root)['errors']))
+
+    def test_malformed_catalogue_identity_is_reported_without_a_diagnostic_crash(self):
+        path = self.root / 'catalogue/catalogue.json'; data = json.loads(path.read_text())
+        data['scenes'][0]['id'] = {'invalid': 'identity'}; path.write_text(json.dumps(data))
+        self.assertTrue(any('identity must be zero-padded' in e for e in validate(self.root)['errors']))
+
     def test_review_of_other_bytes_is_rejected(self):
         self.change('review.json', lambda d: d['assets']['wallpaper.webp'].update(sha256='0'*64))
         self.assertTrue(any('differs from inspected' in e for e in validate(self.root)['errors']))
 
     def test_duplicate_image_cannot_fill_another_scene(self):
+        self.append_scene('002', 'Synthetic duplicate fixture')
         shutil.copytree(self.root / 'artwork/001', self.root / 'artwork/002')
         path = self.root / 'artwork/002/metadata.json'
-        data = json.loads(path.read_text()); data['scene_id'] = '002'; path.write_text(json.dumps(data))
+        data = json.loads(path.read_text()); data.update(scene_id='002', title='Synthetic duplicate fixture'); path.write_text(json.dumps(data))
         path = self.root / 'artwork/002/review.json'
         data = json.loads(path.read_text()); data['scene_id'] = '002'; path.write_text(json.dumps(data))
         self.assertTrue(any('identical image' in e for e in validate(self.root)['errors']))
+
+    def test_same_pixels_in_different_container_cannot_fill_another_scene(self):
+        self.append_scene('002', 'Synthetic reencoded duplicate')
+        shutil.copytree(self.root / 'artwork/001', self.root / 'artwork/002')
+        folder = self.root / 'artwork/002'
+        wallpaper = folder / 'wallpaper.webp'
+        with Image.open(wallpaper) as original:
+            original.save(wallpaper, format='WEBP', lossless=True, xmp=b'<test>different container</test>')
+        path = folder / 'metadata.json'; meta = json.loads(path.read_text())
+        meta.update(scene_id='002', title='Synthetic reencoded duplicate')
+        meta['wallpaper'].update(sha256=sha256(wallpaper), bytes=wallpaper.stat().st_size)
+        path.write_text(json.dumps(meta))
+        path = folder / 'review.json'; review = json.loads(path.read_text()); review['scene_id'] = '002'
+        review['assets']['wallpaper.webp']['sha256'] = sha256(wallpaper)
+        path.write_text(json.dumps(review))
+        self.assertTrue(any('identical decoded pixels' in e for e in validate(self.root)['errors']))
+
+    def test_changed_thumbnail_with_updated_hash_still_must_show_the_same_wallpaper(self):
+        path = self.root / 'artwork/001/thumbnail.webp'
+        Image.new('RGB', (360, 800), (170, 50, 20)).save(path, format='WEBP', lossless=True)
+        self.change('metadata.json', lambda d: d['thumbnail'].update(sha256=sha256(path), bytes=path.stat().st_size))
+        self.change('review.json', lambda d: d['assets']['thumbnail.webp'].update(sha256=sha256(path)))
+        self.assertTrue(any('thumbnail does not correspond' in e for e in validate(self.root)['errors']))
+
+    def test_native_dimension_claim_is_verified_against_retained_source(self):
+        self.change('metadata.json', lambda d: d['generation'].update(native_source_dimensions=[1728, 3840]))
+        self.assertTrue(any('native source dimensions' in e for e in validate(self.root)['errors']))
+
+    def test_native_preservation_claim_requires_exact_source_or_crop_pixels(self):
+        folder = self.root / 'artwork/001'
+        with Image.open(folder / 'master.png') as master:
+            source = Image.new('RGB', (master.width + 2, master.height + 2), (0, 0, 0))
+            source.paste(master, (1, 1))
+            source.save(folder / 'source-native.png')
+            source.close()
+            width, height = master.size
+        path = folder / 'source-native.png'
+        source_record = {'file': path.name, 'sha256': sha256(path), 'bytes': path.stat().st_size,
+                         'width': width + 2, 'height': height + 2, 'mode': 'RGB', 'format': 'PNG'}
+        self.change('metadata.json', lambda d: d.update(schema_version=2, native_source=source_record,
+            generation={'native_source_dimensions': [width + 2, height + 2], 'master_resized_or_upscaled': False}))
+        self.change('review.json', lambda d: d['assets'].update({path.name: {'sha256': sha256(path)}}))
+        self.assertTrue(any('without an exact crop' in e for e in validate(self.root)['errors']))
+        self.change('metadata.json', lambda d: d['generation'].update(master_crop_box=[1, 1, width + 1, height + 1]))
+        self.assertEqual(validate(self.root)['errors'], [])
+        self.change('metadata.json', lambda d: d['generation'].update(master_crop_box=[0, 0, width, height]))
+        self.assertTrue(any('does not equal the declared native crop' in e for e in validate(self.root)['errors']))
+
+    def test_dynamic_last_id_is_available_without_a_fixed_category_quota(self):
+        self.append_scene('730', 'Synthetic final identity')
+        old = self.root / 'artwork/001'; new = self.root / 'artwork/730'; old.rename(new)
+        path = new / 'metadata.json'; meta = json.loads(path.read_text())
+        meta.update(scene_id='730', title='Synthetic final identity'); path.write_text(json.dumps(meta))
+        path = new / 'review.json'; review = json.loads(path.read_text()); review['scene_id'] = '730'
+        path.write_text(json.dumps(review))
+        report = validate(self.root)
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['approved_scene_ids'], ['730'])
 
     def test_provisional_bytes_are_verified_but_never_counted_as_approved(self):
         self.make_provisional()
@@ -169,8 +275,9 @@ class ArtGateTest(unittest.TestCase):
         self.assertTrue((self.debug_output / 'wallpapers/001.webp').is_file())
         self.assertFalse((self.debug_output / 'wallpapers/013.webp').exists())
         entries = json.loads((self.debug_output / 'catalogue.json').read_text())['scenes']
-        self.assertIsNone(entries[12]['wallpaper'])
-        self.assertIsNone(entries[12]['thumbnail'])
+        entry = next(item for item in entries if item['id'] == 13)
+        self.assertIsNone(entry['wallpaper'])
+        self.assertIsNone(entry['thumbnail'])
         self.assertFalse(list(self.debug_output.rglob('master*')))
 
     def test_explicit_debug_opt_in_packages_a_provisional_study_honestly(self):
@@ -298,7 +405,7 @@ class ArtGateTest(unittest.TestCase):
 
     def test_release_output_forbids_study_opt_in(self):
         self.make_provisional()
-        with self.assertRaisesRegex(ValueError, 'only for the debug'):
+        with self.assertRaisesRegex(ValueError, 'only for a debug study directory'):
             prepare_assets(self.release_output, self.root, include_provisional=True)
         self.assertFalse(self.release_output.exists())
 
@@ -336,18 +443,18 @@ class ArtGateTest(unittest.TestCase):
     def test_complete_synthetic_approved_fixture_can_package_release(self):
         self.synthetic_complete_collection()
         result = prepare_assets(self.release_output, self.root, release=True)
-        self.assertEqual((result['approved_count'], result['provisional_count']), (366, 0))
+        self.assertEqual((result['approved_count'], result['provisional_count']), (730, 0))
         self.assertEqual(result['content_mode'], 'release')
-        self.assertEqual(len(list((self.release_output / 'wallpapers').iterdir())), 366)
+        self.assertEqual(len(list((self.release_output / 'wallpapers').iterdir())), 730)
         self.assertEqual((self.release_output / 'privacy-policy.md').read_bytes(),
                          (self.root / 'release/PRIVACY_POLICY.md').read_bytes())
 
-    def test_366_total_images_do_not_pass_if_one_is_provisional(self):
+    def test_730_total_images_do_not_pass_if_one_is_provisional(self):
         self.synthetic_complete_collection()
         self.make_provisional()
         report = validate(self.root, release=True)
-        self.assertEqual((report['approved_count'], report['provisional_count']), (365, 1))
-        self.assertTrue(any('found 365' in e for e in report['errors']))
+        self.assertEqual((report['approved_count'], report['provisional_count']), (729, 1))
+        self.assertTrue(any('found 729' in e for e in report['errors']))
         with self.assertRaisesRegex(ValueError, 'provisional'):
             prepare_assets(self.release_output, self.root, release=True)
 

@@ -127,9 +127,9 @@ def main() -> None:
     try:
         scene_ids = list(dict.fromkeys(f'{int(value):03}' for value in args.scenes))
     except ValueError:
-        parser.error('Scene IDs must be integers between 001 and 366')
-    if any(not 1 <= int(value) <= 366 for value in scene_ids):
-        parser.error('Scene IDs must be between 001 and 366')
+        parser.error('Scene IDs must be integers between 001 and 730')
+    if any(not 1 <= int(value) <= 730 for value in scene_ids):
+        parser.error('Scene IDs must be between 001 and 730')
     output = args.output.resolve()
     for protected in ('artwork', 'catalogue', 'app/src', 'core/src'):
         if output.is_relative_to(ROOT / protected):

@@ -9,7 +9,7 @@
     <string name="collection_heading">The collection</string>
     <string name="settings_heading">Make room for quiet.</string>
     <string name="welcome_heading">A little darkness.\nA different world.</string>
-    <string name="welcome_body">Nocturnal places, folded in paper. A fresh scene can meet you each day, in an order that belongs to you.</string>
+    <string name="welcome_body">After dark, a world unfolds. Explore original paper artworks, keep your favourites, and let a different scene meet you each day.</string>
     <string name="welcome_enter">Enter Yoru</string>
     <string name="welcome_rotation">Turn on daily wallpaper</string>
     <string name="welcome_later">You can change this anytime in Settings.</string>
@@ -24,6 +24,8 @@
     <string name="no_favorites_body">Tap the bookmark on any artwork to find it here.</string>
     <string name="search_artworks">Search the collection</string>
     <string name="clear_search">Clear search</string>
+    <string name="collection_filtered_count">%1$d of %2$d artworks</string>
+    <string name="reset_collection_filters">Show all artworks</string>
     <string name="all_themes">All themes</string>
     <string name="choose_theme">Choose a theme</string>
     <string name="saved_only">Saved</string>
@@ -31,7 +33,10 @@
     <string name="save_artwork">Save %1$s</string>
     <string name="unsave_artwork">Unsave %1$s</string>
     <string name="open_artwork">Open %1$s</string>
-    <string name="open_full_preview">View the artwork</string>
+    <string name="open_full_preview">View artwork full screen</string>
+    <string name="close_full_preview">Return to artwork details</string>
+    <string name="hide_preview_controls">Hide preview controls</string>
+    <string name="show_preview_controls">Show preview controls</string>
     <string name="set_wallpaper">Set wallpaper</string>
     <string name="setting_wallpaper">Setting wallpaper…</string>
     <string name="apply_title">A place for this scene</string>
@@ -62,7 +67,7 @@
     <string name="daily_off_short">Set up automatic daily rotation.</string>
     <string name="daily_section">YOUR DAILY RITUAL</string>
     <string name="daily_rotation">Automatic daily wallpaper</string>
-    <string name="daily_rotation_body">A randomized order, with no repeated daily artwork within the same calendar year. February 29 has its own scene.</string>
+    <string name="daily_rotation_body">A shuffled journey through the entire collection. Each artwork appears once per cycle, with no repeated daily artwork within a calendar year.</string>
     <string name="daily_timing">Android may delay background changes while your phone sleeps or restricts battery use. Opening Yoru refreshes the date; exact midnight changes are not guaranteed.</string>
     <string name="daily_target">Daily wallpaper destination</string>
     <string name="live_wallpaper">Use Yoru as a live wallpaper</string>
@@ -95,8 +100,7 @@
     <string name="publisher_link_description">Open the publisher’s GitHub profile</string>
     <string name="state_recovery_title">Your daily history needs attention.</string>
     <string name="state_recovery_body">Automatic rotation is paused to protect your saved order. You can still view installed artwork and set a scene manually.</string>
-    <string name="leap_day_only">Reveals on February 29</string>
-    <string name="debug_production_count">Development preview · %1$d of 366 artworks integrated</string>
+    <string name="debug_production_count">Development preview · %1$d artworks integrated · collection target 730</string>
     <plurals name="artwork_count">
         <item quantity="one">%d artwork</item>
         <item quantity="other">%d artworks</item>

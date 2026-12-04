@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "372",
+  "title": "The Market After Everyone",
+  "concept": "A still-warm folded kettle is the last light in a closed paper market after rain.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:49:44.061513+00:00",
+  "focal_point": [
+    0.55,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "independent exact native, derivative, thumbnail and crop review passed; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2378587,
+    "sha256": "a504092d1be1b77edc31eda44bc098e8be6c5897bc55579c3037d0d1beffb764"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1614528,
+    "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 79878,
+    "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca"
+  }
+}

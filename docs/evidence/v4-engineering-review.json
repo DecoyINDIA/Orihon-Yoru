@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004",
+  "reviewed_at_utc": "2026-12-04T01:47:48.487312+00:00",
+  "reviewer": "independent android_engineering agent",
+  "scope": "Independent code review of UI, image pipeline, live service and production validation authored by other agents. The reviewer authored v4 rotation/data changes; those are excluded from independent approval.",
+  "release_approved": false,
+  "inspected_files": {
+    "app/src/main/java/com/orihon/yoru/ui/FullScreenArtwork.kt": "e244b7addb2bacb5351744f699adf47748248863c11246192e14381349bbeba2",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "134fc6f8d876ae4b8820cac7073f3cfb51946bc1ef571e52f786a74509d9a234",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkImage.kt": "d9ccaf15b859c42857357ce68299b3f982d213de82fbb312554cfe3dc7b9548e",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "bead52e1570b592eed4c70db7c34c265512b9b66b60034ec6a4fdd044b0e9504",
+    "app/src/main/java/com/orihon/yoru/platform/ArtworkLoader.kt": "fcebdcd876f5fc5aed6d86dc36308f0614e77d7c2c169cace1270faabbf7bdaa",
+    "app/src/main/java/com/orihon/yoru/platform/YoruWallpaperService.kt": "687448e5606bf826a374d196e145135f5f77fac1052ecf420a11be65659379ff",
+    "app/src/main/java/com/orihon/yoru/platform/WallpaperActions.kt": "95f3b60e9d146a3c72ea4a031d92c6b07d88e1ed3594b7b2beffe4986d24be46",
+    "app/src/main/java/com/orihon/yoru/MainActivity.kt": "fa39d379a308997ceb19dffd66d9a5e50eed38305339d1fceee8f96f1764e9af",
+    "app/src/main/java/com/orihon/yoru/YoruApplication.kt": "31a358190370b73817b37ef53cc1fd542e350238d85cc1a428ff2b9014c716bb",
+    "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt": "28e23f17dc46df164844ebc3dc48b42ee5251e4bd578228ee9f483a166162582",
+    "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt": "7f9af1ec404a2f47d9338a7b8289bf599a4a3556a8cd599b4c9e3058291df724",
+    "app/src/test/java/com/orihon/yoru/ui/ArtworkCacheTest.kt": "27cd8cd65ca59b76dc3a852eae842503ca88f70a9fa81e47cc898e3334435a18",
+    "app/src/test/java/com/orihon/yoru/platform/LiveFrameSchedulingTest.kt": "450a4e830d065b084d56e424d9cedc9fa42f9916da63871d2f925d365577a07a",
+    "tools/production/validate_production.py": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30",
+    "tools/production/prepare_app_assets.py": "bff24ec4cd76839ad0833ab3e619ac4e56028e183bb1cee8a59d3e06d7b9dfbb",
+    "tools/production/delivery_layout.py": "053fee34f8b5b99141b937bbd37d4ee1169d0a50737666452060279f1d9ad58b",
+    "tools/artwork/ingest_candidate.py": "3433188dc3e2c33f7af35784b3ed84b28918f2363d308a7718ceb67ba78fd2fa"
+  },
+  "findings": [
+    {
+      "id": "ENG-01",
+      "severity": "medium",
+      "area": "visible UI memory pressure",
+      "status": "fixed_pending_Android_test_execution",
+      "finding": "ArtworkCache ignored RUNNING_LOW=10 and RUNNING_CRITICAL=15 because eviction began only at UI_HIDDEN=20. Android low-memory signals during visible gallery use did not release the 16 MiB cache.",
+      "resolution": "Evict cached ownership at RUNNING_LOW and above; never recycle active Compose bitmap references. Existing cache test now covers low, critical, hidden and background trims."
+    },
+    {
+      "id": "ENG-02",
+      "severity": "low",
+      "area": "source catalogue numeric integrity",
+      "status": "fixed_by_author_independently_verified_with_targeted_regression",
+      "finding": "int(category_id) accepted fractional floats and the packager silently truncated them. Runtime catalogue uses integer identities.",
+      "resolution": "Validator author agreed to require a positive integer or positive digit string, excluding booleans and fractional numeric values."
+    },
+    {
+      "id": "ENG-03",
+      "severity": "medium",
+      "area": "future native master provenance",
+      "status": "fixed_by_author_independently_verified_with_targeted_regression",
+      "finding": "Schema2 claimed master_resized_or_upscaled=false but did not bind a separately retained native source to exact master pixels or an explicit crop. Current new artworks have no separate native source and are unaffected.",
+      "resolution": "Validator author agreed to require exact native/master pixels or an explicit integer crop rectangle matching the master; historical schema1 crop records stay preserved."
+    },
+    {
+      "id": "ENG-04",
+      "severity": "low",
+      "area": "ingestion provenance and failure recovery",
+      "status": "fixed_verified",
+      "finding": "The ingestion helper hard-coded attempt1 and could leave a partially written candidate after a missing prompt or encoding failure.",
+      "resolution": "Added positive --attempt, early regular-file/UTF-8/symlink checks, no existing-destination replacement, isolated staging and exclusive atomic directory install. Exact source and prompt bytes are retained. Six isolated checks passed, including injected encoding failure and refusal to overwrite."
+    }
+  ],
+  "observations": [
+    "Full-screen art retains complete composition with ContentScale.Fit; hidden controls retain an accessibility close action and back handling returns to detail. Window changes are confined to the dialog. Device execution is still required.",
+    "Collection filters use destination-scoped saved state; grid keys use stable artwork IDs, and reset clears all active filters. Navigation regression instrumentation is present but unexecuted in this review.",
+    "Wallpaper application uses home/lock flags, verifies the platform result, observes wallpaper IDs rather than existing wallpaper pixels, and keeps permission preflight separate from ambiguous application outcomes.",
+    "Live rendering is visibility/surface gated, has bounded retry intervals, and tears down its rendering thread and bitmap. No continuous animation or background polling loop was added.",
+    "Privacy policy displays packaged text without a WebView. External links come from fixed string resources.",
+    "Ingested PNG masters currently contain no ICC or EXIF metadata. The lossless WebP RGBA comparison verifies exact encoded derivative pixels for these images.",
+    "Production packaging binds metadata/review snapshots and copied image hashes, checks duplicate runtime paths and module routing, and does not permit incomplete release content."
+  ],
+  "remaining_risks": [
+    "Current installed wallpaper dimensions are 841x1870, except 037 at 810x1800; each full decoded ARGB frame is about 6 MiB. This is not a high-resolution memory benchmark.",
+    "Existing loader may decode up to 20 million pixels. A future 2048x4550 image can require roughly 35.6 MiB for a single frame before shared UI/live rendering overhead; remeasure and adjust decoding if native resolution grows.",
+    "No physical-device, accessibility-service, OLED, large-font or split-install verification is inferred from static review or JVM tests."
+  ],
+  "technical_asset_check": {
+    "approved_count": 11,
+    "provisional_count": 0,
+    "remaining_count": 719,
+    "catalogue_sha256": "ffcc4ce44a17d7b0a6d4a6d27ebd89dc0ac798169619ec032d28e1caadb8eb1a",
+    "errors": []
+  },
+  "evidence_limit": "Validation result and source hashes refer to this review snapshot. Subsequent author fixes, new artwork and builds require their own final verification.",
+  "review_completed_at_utc": "2026-12-04T01:49:37.234727+00:00",
+  "additional_verification": {
+    "ingest_checks_passed": 6,
+    "ingest_scope": [
+      "missing prompt leaves no candidate",
+      "invalid attempt rejected",
+      "symlink prompt rejected",
+      "native master preserved and attempt recorded",
+      "existing candidate remains unchanged",
+      "injected encoding failure cleans staging"
+    ],
+    "validator_regressions_passed": [
+      "CatalogueTest.test_category_ids_cannot_be_fractional_or_boolean",
+      "ArtGateTest.test_native_preservation_claim_requires_exact_source_or_crop_pixels"
+    ],
+    "android_cache_regression_execution": "Pending hosted Android unit tests"
+  },
+  "post_reconnect_verification": {
+    "verified_at_utc": "2026-12-04T03:38:53.805543+00:00",
+    "workspace_recovered": true,
+    "code_changed_by_this_verification": false,
+    "core_jvm_tests": {
+      "tests": 31,
+      "failures": 0,
+      "compile_exit_code": 0,
+      "test_exit_code": 0,
+      "sources_unchanged_during_test": true,
+      "evidence": "docs/evidence/v4-rotation-tests.json"
+    },
+    "ci_harness_host_tests": {
+      "executed_at_utc": "2026-12-04T03:38:37.693894+00:00",
+      "command": "python -m unittest discover -s tools/ci -p test_*.py -v",
+      "exit_code": 0,
+      "tests": 60,
+      "failures": 0,
+      "source_unchanged_during_test": true,
+      "source_sha256": {
+        "tools/ci/device_artifacts.py": "2cc56b64e068cb0e0f536c04c310c02cda23e2e9376783dfd4813a022ec19924",
+        "tools/ci/device_health.py": "b2294cc40cf71dc4e5ae5012af203c65061f92fc1ec05a78c76bd0c0aee52288",
+        "tools/ci/parse_instrumentation.py": "5f15c785c9d7c5f93c97ab1e5ca6047c4a8dc01392c6f9397df398d02255a482",
+        "tools/ci/test_device_harness.py": "4e8f29b5d3486f2dabb1c23b7fb3475fc543fffb1f368691748ceb3ee8024782",
+        "tools/ci/test_device_health.py": "e70287182128c58465025fd1ec7228d63a096b26cb919459dac79a0ae0098eec",
+        "tools/ci/device-test-plan.json": "7e81e268ddab52509bb27ddd4d8709c19b03d137a819da9d1f1f9f3d3b3d522a",
+        "tools/ci/run_device_tests.sh": "96b061adca56b86e7cb63fbc6e626c2127241626dba8756c0b5541025f00bacf"
+      },
+      "output": "test_arbitrary_manifest_file_paths_are_not_used (test_device_harness.BuildArtifactIdentityTest.test_arbitrary_manifest_file_paths_are_not_used) ... ok\ntest_artifacts_from_another_commit_are_rejected (test_device_harness.BuildArtifactIdentityTest.test_artifacts_from_another_commit_are_rejected) ... ok\ntest_different_test_plan_is_rejected (test_device_harness.BuildArtifactIdentityTest.test_different_test_plan_is_rejected) ... ok\ntest_exact_commit_bytes_and_plan_are_accepted (test_device_harness.BuildArtifactIdentityTest.test_exact_commit_bytes_and_plan_are_accepted) ... ok\ntest_missing_artifact_is_rejected (test_device_harness.BuildArtifactIdentityTest.test_missing_artifact_is_rejected) ... ok\ntest_replaced_apk_is_rejected (test_device_harness.BuildArtifactIdentityTest.test_replaced_apk_is_rejected) ... ok\ntest_symlinked_artifact_is_rejected (test_device_harness.BuildArtifactIdentityTest.test_symlinked_artifact_is_rejected) ... ok\ntest_adb_timeout_is_rejected_even_after_pass_events (test_device_harness.InstrumentationProtocolTest.test_adb_timeout_is_rejected_even_after_pass_events) ... ok\ntest_cli_returns_failure_and_still_preserves_machine_readable_reports (test_device_harness.InstrumentationProtocolTest.test_cli_returns_failure_and_still_preserves_machine_readable_reports) ... ok\ntest_committed_plan_names_every_current_device_test (test_device_harness.InstrumentationProtocolTest.test_committed_plan_names_every_current_device_test) ... ok\ntest_complete_exact_run_is_accepted_and_junit_contains_only_observed_tests (test_device_harness.InstrumentationProtocolTest.test_complete_exact_run_is_accepted_and_junit_contains_only_observed_tests) ... ok\ntest_crash_after_start_is_not_a_completed_test (test_device_harness.InstrumentationProtocolTest.test_crash_after_start_is_not_a_completed_test) ... ok\ntest_crash_before_tests_is_not_a_pass (test_device_harness.InstrumentationProtocolTest.test_crash_before_tests_is_not_a_pass) ... ok\ntest_duplicate_start_is_rejected (test_device_harness.InstrumentationProtocolTest.test_duplicate_start_is_rejected) ... ok\ntest_duplicate_terminal_event_is_rejected (test_device_harness.InstrumentationProtocolTest.test_duplicate_terminal_event_is_rejected) ... ok\ntest_error_after_final_code_is_rejected (test_device_harness.InstrumentationProtocolTest.test_error_after_final_code_is_rejected) ... ok\ntest_failure_in_second_class_is_not_a_suite_success (test_device_harness.InstrumentationProtocolTest.test_failure_in_second_class_is_not_a_suite_success) ... ok\ntest_final_code_before_events_is_rejected (test_device_harness.InstrumentationProtocolTest.test_final_code_before_events_is_rejected) ... ok\ntest_ignored_test_is_not_a_pass (test_device_harness.InstrumentationProtocolTest.test_ignored_test_is_not_a_pass) ... ok\ntest_incomplete_run_cannot_hide_behind_full_summary_count (test_device_harness.InstrumentationProtocolTest.test_incomplete_run_cannot_hide_behind_full_summary_count) ... ok\ntest_missing_disposable_device_opt_in_assumption_is_not_a_pass (test_device_harness.InstrumentationProtocolTest.test_missing_disposable_device_opt_in_assumption_is_not_a_pass) ... ok\ntest_missing_final_code_is_rejected (test_device_harness.InstrumentationProtocolTest.test_missing_final_code_is_rejected) ... ok\ntest_multiline_stack_is_preserved_in_report_and_junit (test_device_harness.InstrumentationProtocolTest.test_multiline_stack_is_preserved_in_report_and_junit) ... ok\ntest_real_failure_cannot_be_hidden_by_successful_adb_exit_or_optimistic_summary (test_device_harness.InstrumentationProtocolTest.test_real_failure_cannot_be_hidden_by_successful_adb_exit_or_optimistic_summary) ... ok\ntest_result_after_final_code_is_rejected (test_device_harness.InstrumentationProtocolTest.test_result_after_final_code_is_rejected) ... ok\ntest_result_summary_before_events_is_rejected (test_device_harness.InstrumentationProtocolTest.test_result_summary_before_events_is_rejected) ... ok\ntest_seven_expected_tests_across_classes_are_accepted (test_device_harness.InstrumentationProtocolTest.test_seven_expected_tests_across_classes_are_accepted) ... ok\ntest_unterminated_event_is_rejected (test_device_harness.InstrumentationProtocolTest.test_unterminated_event_is_rejected) ... ok\ntest_wrong_announced_count_fails_even_if_all_expected_names_appear (test_device_harness.InstrumentationProtocolTest.test_wrong_announced_count_fails_even_if_all_expected_names_appear) ... ok\ntest_wrong_reporter_is_rejected (test_device_harness.InstrumentationProtocolTest.test_wrong_reporter_is_rejected) ... ok\ntest_wrong_summary_count_is_rejected (test_device_harness.InstrumentationProtocolTest.test_wrong_summary_count_is_rejected) ... ok\ntest_wrong_test_identity_is_rejected_even_with_correct_count (test_device_harness.InstrumentationProtocolTest.test_wrong_test_identity_is_rejected_even_with_correct_count) ... ok\ntest_anr_or_reboot_during_readiness_stops_the_actual_driver_before_install (test_device_health.ActualDriverHealthTest.test_anr_or_reboot_during_readiness_stops_the_actual_driver_before_install) ... ok\ntest_boot_anr_stops_before_install_and_preserves_system_evidence (test_device_health.ActualDriverHealthTest.test_boot_anr_stops_before_install_and_preserves_system_evidence) ... ok\ntest_early_log_capture_exit_cannot_pass_after_valid_protocol (test_device_health.ActualDriverHealthTest.test_early_log_capture_exit_cannot_pass_after_valid_protocol) ... ok\ntest_healthy_driver_control_retains_all_configured_protocol_passes (test_device_health.ActualDriverHealthTest.test_healthy_driver_control_retains_all_configured_protocol_passes) ... ok\ntest_log_reader_ignoring_term_is_bounded_and_cannot_pass (test_device_health.ActualDriverHealthTest.test_log_reader_ignoring_term_is_bounded_and_cannot_pass) ... ok\ntest_midrun_anr_or_recovered_stream_crash_fails_without_rewriting_junit_passes (test_device_health.ActualDriverHealthTest.test_midrun_anr_or_recovered_stream_crash_fails_without_rewriting_junit_passes) ... ok\ntest_required_observation_failure_does_not_install (test_device_health.ActualDriverHealthTest.test_required_observation_failure_does_not_install) ... ok\ntest_startup_can_reach_strict_health_before_the_actual_driver_installs (test_device_health.ActualDriverHealthTest.test_startup_can_reach_strict_health_before_the_actual_driver_installs) ... ok\ntest_tee_failure_and_both_process_statuses_are_preserved (test_device_health.ActualDriverHealthTest.test_tee_failure_and_both_process_statuses_are_preserved) ... ok\ntest_zero_exit_service_unavailable_is_rejected_before_and_after_run (test_device_health.ActualDriverHealthTest.test_zero_exit_service_unavailable_is_rejected_before_and_after_run) ... ok\ntest_actual_401_boot_launcher_anr_rejects_preinstall_environment (test_device_health.HealthObservationTest.test_actual_401_boot_launcher_anr_rejects_preinstall_environment) ... ok\ntest_boot_incomplete_missing_focus_error_window_and_process_fail_closed (test_device_health.HealthObservationTest.test_boot_incomplete_missing_focus_error_window_and_process_fail_closed) ... ok\ntest_corrupt_or_truncated_screenshot_is_rejected (test_device_health.HealthObservationTest.test_corrupt_or_truncated_screenshot_is_rejected) ... ok\ntest_healthy_preflight_and_same_boot_run_are_accepted (test_device_health.HealthObservationTest.test_healthy_preflight_and_same_boot_run_are_accepted) ... ok\ntest_malformed_baseline_and_monitor_fail_without_discarding_assessment (test_device_health.HealthObservationTest.test_malformed_baseline_and_monitor_fail_without_discarding_assessment) ... ok\ntest_missing_run_log_or_baseline_is_not_healthy (test_device_health.HealthObservationTest.test_missing_run_log_or_baseline_is_not_healthy) ... ok\ntest_native_and_event_buffer_crashes_are_recognized (test_device_health.HealthObservationTest.test_native_and_event_buffer_crashes_are_recognized) ... ok\ntest_reboot_and_incomplete_monitor_are_rejected (test_device_health.HealthObservationTest.test_reboot_and_incomplete_monitor_are_rejected) ... ok\ntest_service_unavailable_and_malformed_dump_cannot_pass_either_phase (test_device_health.HealthObservationTest.test_service_unavailable_and_malformed_dump_cannot_pass_either_phase) ... ok\ntest_stream_retains_recovered_crash_missing_from_final_ring_buffer (test_device_health.HealthObservationTest.test_stream_retains_recovered_crash_missing_from_final_ring_buffer) ... ok\ntest_test_prose_and_normal_process_exit_are_not_crashes (test_device_health.HealthObservationTest.test_test_prose_and_normal_process_exit_are_not_crashes) ... ok\ntest_anr_during_startup_is_terminal_even_if_a_later_snapshot_would_be_healthy (test_device_health.ReadinessWaitingTest.test_anr_during_startup_is_terminal_even_if_a_later_snapshot_would_be_healthy) ... ok\ntest_each_command_receives_only_remaining_budget_and_expired_command_never_starts (test_device_health.ReadinessWaitingTest.test_each_command_receives_only_remaining_budget_and_expired_command_never_starts) ... ok\ntest_invalid_denied_error_window_or_crashing_observation_is_never_retried (test_device_health.ReadinessWaitingTest.test_invalid_denied_error_window_or_crashing_observation_is_never_retried) ... ok\ntest_observation_finishing_at_deadline_does_not_pass (test_device_health.ReadinessWaitingTest.test_observation_finishing_at_deadline_does_not_pass) ... ok\ntest_persistent_startup_reaches_deadline_without_accepting_or_oversleeping (test_device_health.ReadinessWaitingTest.test_persistent_startup_reaches_deadline_without_accepting_or_oversleeping) ... ok\ntest_reboot_during_startup_cannot_become_a_new_healthy_baseline (test_device_health.ReadinessWaitingTest.test_reboot_during_startup_cannot_become_a_new_healthy_baseline) ... ok\ntest_valid_boot_then_focus_progress_is_observed_before_acceptance (test_device_health.ReadinessWaitingTest.test_valid_boot_then_focus_progress_is_observed_before_acceptance) ... ok\n\n----------------------------------------------------------------------\nRan 60 tests in 27.181s\n\nOK",
+      "limitation": "Host-side emulator harness fixtures only; not Android execution or emulator health approval."
+    },
+    "files_changed_since_independent_code_review": [],
+    "android_unit_test_execution": "Not performed locally; pending hosted Gradle/Android runtime",
+    "instrumentation_execution": "Not performed locally; host fixture results do not establish an emulator run",
+    "release_approved": false
+  }
+}

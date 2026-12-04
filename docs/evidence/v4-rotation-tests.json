@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004",
+  "tested_at_utc": "2026-12-04T03:38:20.975549+00:00",
+  "execution": "Actual JVM compilation and JUnit execution using Kotlin compiler embeddable; not Gradle or Android instrumentation",
+  "compiler": "Kotlin 2.4.21",
+  "jvm_target": 17,
+  "java_runtime": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)",
+  "test_classes": [
+    "RotationTest",
+    "ScheduleTest",
+    "ImagePlacementTest"
+  ],
+  "test_count": 31,
+  "failures": 0,
+  "multi_year_simulated_dates": 17528,
+  "full_cycle_reachability_days": 730,
+  "year_range_starts": [
+    2026,
+    2099,
+    2399
+  ],
+  "seeds": [
+    "0",
+    "781",
+    "-9223372036854775808",
+    "9223372036854775807"
+  ],
+  "test_output": "JUnit version 4.13.2\n...............................\nTime: 1.913\n\nOK (31 tests)",
+  "source_sha256": {
+    "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt": "8bfbe443a917610648df0e60a5f98486092414a75b475416d05bdbbf35d4fa62",
+    "core/src/main/kotlin/com/orihon/yoru/core/Schedule.kt": "29a1e51bc00aad6f12d01dbc56f947eb60601e854c0108d782a01c1082d7cd10",
+    "core/src/test/kotlin/com/orihon/yoru/core/ImagePlacementTest.kt": "ffeec77aee1becfc9d7c0c4285fe6029e477630d8baab49212a14437dfcefb79",
+    "core/src/test/kotlin/com/orihon/yoru/core/RotationTest.kt": "4d1681add375506b92fb874c7edc7a32f026afc7cdad762b94d42c17b3d2b216",
+    "core/src/test/kotlin/com/orihon/yoru/core/ScheduleTest.kt": "bad3281c8b81f6fba7fa5eaa5bdfa3115a1464e4f0d1f510d3479afe66ceb1c8"
+  },
+  "tool_dependencies": [
+    {
+      "artifact": "kotlin-compiler-embeddable-2.4.21.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.4.21/kotlin-compiler-embeddable-2.4.21.jar",
+      "bytes": 58593291,
+      "sha256": "ef19419c765e7ac8404465fa026ca8fc4dbb8a822de0fc79aa53c8dce29f1d02"
+    },
+    {
+      "artifact": "kotlin-build-tools-api-2.4.21.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-tools-api/2.4.21/kotlin-build-tools-api-2.4.21.jar",
+      "bytes": 468126,
+      "sha256": "c5cd6a49bd072b529ae10809111c16a7aa0f92147e95d288354017fd65799461"
+    },
+    {
+      "artifact": "kotlin-stdlib-2.4.21.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.jar",
+      "bytes": 1853315,
+      "sha256": "bd8250210584cb659847dce9cda660f8e9906e5def7fbebcea93dc6dcb6a88a3"
+    },
+    {
+      "artifact": "kotlin-script-runtime-2.4.21.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/2.4.21/kotlin-script-runtime-2.4.21.jar",
+      "bytes": 46533,
+      "sha256": "a658cf5902a1525a06c264a5e42b437e97a6679ddeef8ca641246f270cf6a013"
+    },
+    {
+      "artifact": "kotlin-reflect-1.6.10.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar",
+      "bytes": 3038560,
+      "sha256": "3277ac102ae17aad10a55abec75ff5696c8d109790396434b496e75087854203"
+    },
+    {
+      "artifact": "kotlin-daemon-embeddable-2.4.21.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.4.21/kotlin-daemon-embeddable-2.4.21.jar",
+      "bytes": 393410,
+      "sha256": "7b3ef24674e5bcffcadfc4e43202ea314194939ecbcdd90a4770b2f1b04e0d07"
+    },
+    {
+      "artifact": "kotlinx-coroutines-core-jvm-1.8.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar",
+      "bytes": 1548360,
+      "sha256": "9860906a1937490bf5f3b06d2f0e10ef451e65b95b269f22daf68a3d1f5065c5"
+    },
+    {
+      "artifact": "annotations-26.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.0.2/annotations-26.0.2.jar",
+      "bytes": 31170,
+      "sha256": "2037be378980d3ba9333e97955f3b2cde392aa124d04ca73ce2eee6657199297"
+    },
+    {
+      "artifact": "junit-4.13.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar",
+      "bytes": 384581,
+      "sha256": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+    },
+    {
+      "artifact": "hamcrest-core-1.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+      "bytes": 45024,
+      "sha256": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+    }
+  ],
+  "limits": [
+    "Android unit tests and instrumentation are not claimed by this JVM run.",
+    "Physical device, OLED, OEM scheduling and power behavior remain unverified."
+  ],
+  "verified_after_runtime_reconnect": true,
+  "compile_exit_code": 0,
+  "test_exit_code": 0,
+  "source_unchanged_during_test": true
+}

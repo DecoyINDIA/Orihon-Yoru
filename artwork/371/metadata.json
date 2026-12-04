@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "371",
+  "title": "The Aurora's Hem",
+  "concept": "Translucent folded veils arc across night above a tiny unlit concertina boat, turning an aurora into tactile paper.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T01:41:52.262755+00:00",
+  "focal_point": [
+    0.53,
+    0.55
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native master, lossless wallpaper, thumbnail and aspect crops independently approved; see review.json"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2322005,
+    "sha256": "f14b533b092a8e4a8fa2475fff87b6f98a069341f906140ad03345241ef3712c"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1525386,
+    "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 57328,
+    "sha256": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff"
+  }
+}

@@ -3,6 +3,14 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+val deliveryMode = rootProject.extra["yoruDeliveryMode"] as String
+val playDelivery = deliveryMode == "play"
+val releaseAssets = layout.buildDirectory.dir(
+    if (deliveryMode == "standalone") "generated/yoruAssets/standalone-release" else "generated/yoruAssets/release")
+val packAssetDirectories = listOf("yoru_first", "yoru_second").map {
+    rootProject.file("assetpacks/$it/src/main/assets")
+}
+
 // Yoru has its own upload identity. No Orihon key or credential is inherited.
 val signingNames = listOf("YORU_KEYSTORE", "YORU_KEYSTORE_PASSWORD", "YORU_KEY_ALIAS", "YORU_KEY_PASSWORD")
 val signingValues = signingNames.map { providers.environmentVariable(it).orNull }
@@ -14,6 +22,7 @@ android {
     namespace = "com.orihon.yoru"
     compileSdk { version = release(37) { minorApiLevel = 1 } }
     buildToolsVersion = "36.0.0"
+    if (playDelivery) assetPacks += listOf(":yoru_first", ":yoru_second")
     defaultConfig {
         applicationId = "com.orihon.yoru"
         minSdk = 26
@@ -45,7 +54,7 @@ android {
     // Development studies have a separate source directory and can never be
     // inherited through main assets by a release build.
     sourceSets.getByName("debug").assets.directories.add(layout.buildDirectory.dir("generated/yoruAssets/debug").get().asFile.path)
-    sourceSets.getByName("release").assets.directories.add(layout.buildDirectory.dir("generated/yoruAssets/release").get().asFile.path)
+    sourceSets.getByName("release").assets.directories.add(releaseAssets.get().asFile.path)
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -58,13 +67,17 @@ android {
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 
 val prepareDebugArt = tasks.register<Exec>("prepareDebugArt") {
+    doFirst { check(deliveryMode == "debug") { "Use a separate debug invocation (or -PyoruDelivery=debug) for a complete bundled development app." } }
     workingDir(rootProject.projectDir)
     commandLine("python3", "tools/production/prepare_app_assets.py", "--include-provisional", "--output",
         layout.buildDirectory.dir("generated/yoruAssets/debug").get().asFile)
+    inputs.property("deliveryMode", deliveryMode)
     inputs.file(rootProject.file("catalogue/catalogue.json"))
     inputs.file(rootProject.file("release/PRIVACY_POLICY.md"))
+    inputs.file(rootProject.file("production/ledger.json"))
     inputs.dir(rootProject.file("artwork"))
-    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
+    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"),
+        rootProject.file("tools/production/delivery_layout.py"))
     outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/debug"))
 }
 val verifyReleaseContent = tasks.register<Exec>("verifyReleaseContent") {
@@ -74,16 +87,29 @@ val verifyReleaseContent = tasks.register<Exec>("verifyReleaseContent") {
 val prepareReleaseArt = tasks.register<Exec>("prepareReleaseArt") {
     dependsOn(verifyReleaseContent)
     workingDir(rootProject.projectDir)
-    commandLine("python3", "tools/production/prepare_app_assets.py", "--release", "--output",
-        layout.buildDirectory.dir("generated/yoruAssets/release").get().asFile)
+    doFirst { check(deliveryMode in setOf("play", "standalone")) { "Release requires -PyoruDelivery=play or -PyoruDelivery=standalone; no development assets may enter a release." } }
+    commandLine("python3", "tools/production/prepare_app_assets.py", "--release", "--delivery",
+        if (playDelivery) "install-time" else "bundled", "--output", releaseAssets.get().asFile,
+        "--report", layout.buildDirectory.file("reports/delivery/$deliveryMode.json").get().asFile)
+    inputs.property("deliveryMode", deliveryMode)
     inputs.file(rootProject.file("catalogue/catalogue.json"))
     inputs.file(rootProject.file("release/PRIVACY_POLICY.md"))
+    inputs.file(rootProject.file("production/ledger.json"))
     inputs.dir(rootProject.file("artwork"))
-    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"))
-    outputs.dir(layout.buildDirectory.dir("generated/yoruAssets/release"))
+    inputs.files(rootProject.file("tools/production/prepare_app_assets.py"), rootProject.file("tools/production/validate_production.py"),
+        rootProject.file("tools/production/delivery_layout.py"))
+    outputs.dir(releaseAssets)
+    if (playDelivery) outputs.dirs(packAssetDirectories)
+    outputs.file(layout.buildDirectory.file("reports/delivery/$deliveryMode.json"))
 }
 tasks.matching { it.name == "preDebugBuild" }.configureEach { dependsOn(prepareDebugArt) }
 tasks.matching { it.name == "preReleaseBuild" }.configureEach { dependsOn(prepareReleaseArt) }
+tasks.matching { it.name == "packageRelease" || it.name == "assembleRelease" || it.name == "installRelease" }.configureEach {
+    doFirst { check(deliveryMode == "standalone") { "Use -PyoruDelivery=standalone :app:assembleRelease; a Play base APK does not contain the wallpaper packs." } }
+}
+tasks.matching { it.name in setOf("packageReleaseBundle", "signReleaseBundle", "bundleRelease") }.configureEach {
+    doFirst { check(playDelivery) { "Google Play release bundles require -PyoruDelivery=play and both install-time artwork packs." } }
+}
 
 dependencies {
     implementation(project(":core"))

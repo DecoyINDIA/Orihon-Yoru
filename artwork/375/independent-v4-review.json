@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "375",
+  "scene_title": "The Unsent Shore",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "df61ec41672e23dd2c81c4c535de4a68e98c14a2a9d15dd8d3640e2203207895",
+      "bytes": 2425164,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+      "bytes": 1571036,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde",
+      "bytes": 74972,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the envelope is defined by its overlapping triangular flaps and stacked paper edges; the harbour inside continues into folded roofs, angular sails and repeated wave folds.",
+    "overall_composition": "Pass: the large red envelope flap becomes a diagonal sky over a miniature harbour, with the small ivory sail as a precise lower focal point. The window provides a calmer upper field.",
+    "material_craftsmanship": "Pass: layered envelope seams and edge thickness are convincing. The interior waves and mountain planes visibly emerge from sheets instead of relying on applied texture.",
+    "colour_sophistication": "Pass: warm ivory and muted burgundy are balanced by slate water and a dim grey window. The sail catches a restrained pale reflection.",
+    "spatial_relationships": "Pass: nested scales move from the near envelope edge through a harbour and overlapping mountains into a small remote horizon.",
+    "emotional_impact": "Pass: an unsent envelope containing an empty harbour suggests longing and a possible journey, giving the miniature scene an emotional purpose.",
+    "originality": "Pass within the collection: ordinary stationery becomes a nocturnal world; the image differs materially and compositionally from the reading room even though both transform paper objects into spaces.",
+    "visual_storytelling": "Pass: the unmarked envelope, solitary boat and unoccupied houses suggest an unrealised departure without literal lettering or human figures.",
+    "after_dark_identity": "Pass: the dim window, sleeping harbour and plum night beneath the flap form a coherent dreamlike After Dark setting.",
+    "wallpaper_functionality": "Pass: the envelope seams, harbour and complete sail remain readable in the actual thumbnail and 9:16, 9:20 and 9:22 crops. A distant window crossbar is the main upper-field detail; the central clock region stays subdued.",
+    "artistic_distinction": "Pass: the envelope flap serving simultaneously as paper object and immense sky makes the scale transition memorable.",
+    "collection_contribution": "Pass: expands the collection into intimate surrealism and the transformation of an ordinary folded object into a journey."
+  },
+  "framing": {
+    "focal_point": [
+      0.55,
+      0.52
+    ],
+    "source_sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "8cf9f03cb4d665bff6c4e2a68649c952589cdee60ecb6d47dc0f82af07292723",
+        "visible_source_rectangle": [
+          -0.0,
+          224.84444444444446,
+          841.0,
+          1719.9555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "a6fd441f3faf0cf82f77bbce97e6c33029fed9e301d31a2618534c540894dc74",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "380c367ec7f79ae973e57935c0706d5b15dc29e44e47f8d350fada477f79b581",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [.55,.52] preserves the full boat, harbour and defining folded envelope seams. The leftmost envelope edge and right sky continue outside the frame intentionally; the object-to-landscape relationship survives all three crops.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The envelope and wave structure carry the medium more strongly than the background window, whose texture is comparatively continuous.",
+    "The tiny sail remains secondary at thumbnail scale; its illuminated silhouette is readable but not a detailed model."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

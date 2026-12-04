@@ -1,0 +1,319 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "art_review_pipeline",
+  "source_report_sha256": "c5301f48303a078202a63703b8e5d5bebb7ec31d16a121e376d33d8b796bcb4d",
+  "input_sha256": {
+    "catalogue/catalogue.json": "d76d6e0a7afcb3920d9447f9948643779f41c43e65f81f4a6c71dd4c61e9d88f",
+    "artwork/001/metadata.json": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+    "artwork/001/review.json": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25",
+    "artwork/001/wallpaper.webp": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+    "artwork/013/metadata.json": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+    "artwork/013/review.json": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab",
+    "artwork/013/wallpaper.webp": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+    "artwork/037/metadata.json": "b1306d112dd939e2a5f1c0cbdb66cd3a74b8a5f9523016dc13e082507205b43c",
+    "artwork/037/review.json": "6cc11a3c6f7a612adc665c03f630815c868eeecb85c4269704e20f96b404df55",
+    "artwork/037/wallpaper.webp": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+    "artwork/061/metadata.json": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+    "artwork/061/review.json": "b7b1e9bbdeec6b9a4a501a45ec889a88bd0b31852c0b0c32578c1f6e01d8aabd",
+    "artwork/061/wallpaper.webp": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+    "artwork/067/metadata.json": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+    "artwork/067/review.json": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c",
+    "artwork/067/wallpaper.webp": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+    "artwork/259/metadata.json": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+    "artwork/259/review.json": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2",
+    "artwork/259/wallpaper.webp": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+    "artwork/367/metadata.json": "0ba8147d0c02aec3728479224a2c6f8951a8a270e557ce289f57d80d93019456",
+    "artwork/367/review.json": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4",
+    "artwork/367/wallpaper.webp": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+    "artwork/368/metadata.json": "3580025f6ef123ad4e56b3a7a13e62ed506a496238e23ac89f06b17eb414dcf5",
+    "artwork/368/review.json": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2",
+    "artwork/368/wallpaper.webp": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+    "artwork/369/metadata.json": "7fd14f2460b517d6a2b2c07dcf2216f023b3b153b8eb57f1bcfbca2c75a31d99",
+    "artwork/369/review.json": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24",
+    "artwork/369/wallpaper.webp": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+    "artwork/370/metadata.json": "3f10c22ae747bacc1edaaf9e430dc66b74d766aea5acb1eee7db07eee78f27f7",
+    "artwork/370/review.json": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a",
+    "artwork/370/wallpaper.webp": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+    "artwork/371/metadata.json": "67321a39592e3d4c06bc5f9f14c1419dfaf05421764c3cf39c382382ef3116be",
+    "artwork/371/review.json": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be",
+    "artwork/371/wallpaper.webp": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+    "artwork/372/metadata.json": "386c71d68d780ee1c8e7b57cb5a386a88306af7a4f4105687592e69cbc55ca6b",
+    "artwork/372/review.json": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe",
+    "artwork/372/wallpaper.webp": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+    "artwork/374/metadata.json": "76a5e99bbf5eb85f8e617576b93b63b61ed8a60f7d81098f0132be5e8c08f7b6",
+    "artwork/374/review.json": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be",
+    "artwork/374/wallpaper.webp": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+    "artwork/375/metadata.json": "0b2be9f1c584a94d6727f2dcdfc8aa228ec59e28906043653501e5ee2c2839cf",
+    "artwork/375/review.json": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd",
+    "artwork/375/wallpaper.webp": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000"
+  },
+  "scene_count": 14,
+  "compared_pair_count": 91,
+  "exact_encoded_groups": [],
+  "exact_decoded_pixel_groups": [],
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "limitations": [
+    "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+    "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+    "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+    "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+    "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+    "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review."
+  ],
+  "closest_pairs": [
+    {
+      "a": "367",
+      "b": "369",
+      "full_hamming": 22,
+      "lower_hamming": 20,
+      "lower_rgb_grid_mae": 22.9036,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "367:whole_frame:1",
+        "367:lower_three_quarters:1",
+        "369:whole_frame:2",
+        "369:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "001",
+      "b": "367",
+      "full_hamming": 32,
+      "lower_hamming": 20,
+      "lower_rgb_grid_mae": 37.7109,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:lower_three_quarters:1",
+        "367:lower_three_quarters:2"
+      ]
+    },
+    {
+      "a": "369",
+      "b": "370",
+      "full_hamming": 22,
+      "lower_hamming": 22,
+      "lower_rgb_grid_mae": 22.0833,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "369:whole_frame:3",
+        "369:lower_three_quarters:2",
+        "370:whole_frame:2",
+        "370:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "368",
+      "b": "371",
+      "full_hamming": 22,
+      "lower_hamming": 22,
+      "lower_rgb_grid_mae": 43.7214,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "368:whole_frame:1",
+        "368:lower_three_quarters:1",
+        "371:whole_frame:1",
+        "371:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "061",
+      "b": "367",
+      "full_hamming": 28,
+      "lower_hamming": 22,
+      "lower_rgb_grid_mae": 28.4141,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "061:lower_three_quarters:1",
+        "367:lower_three_quarters:3"
+      ]
+    },
+    {
+      "a": "370",
+      "b": "372",
+      "full_hamming": 20,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 18.401,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "370:whole_frame:1",
+        "370:lower_three_quarters:2",
+        "372:whole_frame:1",
+        "372:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "372",
+      "b": "375",
+      "full_hamming": 22,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 29.3958,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "372:whole_frame:3",
+        "372:lower_three_quarters:2",
+        "375:whole_frame:1",
+        "375:lower_three_quarters:1"
+      ]
+    },
+    {
+      "a": "259",
+      "b": "368",
+      "full_hamming": 22,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 37.0885,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "259:whole_frame:2",
+        "259:lower_three_quarters:1",
+        "368:whole_frame:2",
+        "368:lower_three_quarters:2"
+      ]
+    },
+    {
+      "a": "061",
+      "b": "368",
+      "full_hamming": 24,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 31.7188,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "061:whole_frame:1",
+        "061:lower_three_quarters:2",
+        "368:lower_three_quarters:3"
+      ]
+    },
+    {
+      "a": "001",
+      "b": "375",
+      "full_hamming": 24,
+      "lower_hamming": 24,
+      "lower_rgb_grid_mae": 35.125,
+      "same_encoded_bytes": false,
+      "same_decoded_pixels": false,
+      "suggested_by": [
+        "001:whole_frame:2",
+        "001:lower_three_quarters:2",
+        "375:whole_frame:3",
+        "375:lower_three_quarters:2"
+      ]
+    }
+  ],
+  "independent_artistic_comparison": [
+    {
+      "scene_ids": [
+        "367",
+        "369"
+      ],
+      "finding": "Both warm architectural compositions, but a radial interior descent toward a chair versus a city street and tram. Different silhouette, spatial hierarchy and story; retain both."
+    },
+    {
+      "scene_ids": [
+        "001",
+        "369"
+      ],
+      "finding": "Related rail journeys are a visible collection theme, not a duplicated composition. An open hillside loop and an urban street seen behind a balcony have different scale, structure, palette and focal vehicle."
+    },
+    {
+      "scene_ids": [
+        "368",
+        "371"
+      ],
+      "finding": "Both use translucent sheet folds; one is a close jellyfish bell with radial folds and trailing ribbons, the other a vast rising aurora over a tiny vessel. Different geometry, environment and emotional scale; retain both."
+    },
+    {
+      "scene_ids": [
+        "369",
+        "370"
+      ],
+      "finding": "Shared warm-dark palette and a small lower-right focal subject explain a descriptor neighbor; city occlusion and winding route differ from broad opposing dunes and a static listening animal."
+    },
+    {
+      "scene_ids": [
+        "061",
+        "367"
+      ],
+      "finding": "Similar placement of warm detail in lower frame but distinct centered wheel/relief versus enveloping interior stair/vault; no reused structural composition."
+    },
+    {
+      "scene_ids": [
+        "259",
+        "368"
+      ],
+      "finding": "Organic radial forms share some descriptor features; pinched opaque petals versus translucent laminated bell and free tentacles establish independent forms."
+    },
+    {
+      "scene_ids": [
+        "370",
+        "372"
+      ],
+      "finding": "Both use a small bright lower-right focal form, but the fox is bounded by open dune silhouettes while the kettle occupies a deep shuttered market. Material, scale, palette and narrative differ; both retained."
+    },
+    {
+      "scene_ids": [
+        "372",
+        "375"
+      ],
+      "finding": "A receding closed street and an envelope containing a harbour both concentrate detail below a quiet upper region. The envelope’s nested object-to-landscape scale and broad diagonal flap differ from the market’s linear roof rhythm and vertical reflection."
+    },
+    {
+      "scene_ids": [
+        "369",
+        "372"
+      ],
+      "finding": "Rain-dark public spaces are related motifs, but the tram uses an elevated balcony viewpoint, a curving street and a moving focal vehicle. The market uses an overhead canopy, empty linear stalls and one stationary domestic object. Both retained; avoid another similar street in the next batch."
+    },
+    {
+      "scene_ids": [
+        "374",
+        "375"
+      ],
+      "finding": "Muted mauve architecture and diagonal paper planes create superficial similarity. Birds distributed vertically within a hollow bell tower have a different silhouette and scale relationship from a harbour nested within an envelope."
+    },
+    {
+      "scene_ids": [
+        "001",
+        "375"
+      ],
+      "finding": "Folded surface rhythms and a bright subject in the lower frame are shared. An exterior mountain rail loop differs from an interior piece of correspondence opening into a marine world; no duplicated composition."
+    }
+  ],
+  "decision": "No inspected pair requires rejection as a duplicate. All 14 current exact images are represented in the recorded snapshot; descriptors do not establish worldwide originality or artistic quality.",
+  "contact_sheets_inspected": [
+    {
+      "file": "neighbors-001.png",
+      "sha256": "5905c17fc40566564df4048cdee65769b6656bce290446c4fd91e757ea9275e9"
+    },
+    {
+      "file": "neighbors-002.png",
+      "sha256": "5bcbb79ccd4f7292602a7b551b4ae9ccaf9564e66a8c268caa4c123c8119401f"
+    },
+    {
+      "file": "neighbors-003.png",
+      "sha256": "d970268e01672505d7ae72581e86f4fb0083fe0e391d419f08a9867e931b55db"
+    }
+  ],
+  "collection_direction": "The fourteen accepted compositions are individually distinct. Quiet architectural enclosures and small luminous objects recur among the eight new works; subsequent batches should broaden motion, material, colour and abstraction instead of repeatedly returning to streets, rooms or isolated warm lights."
+}

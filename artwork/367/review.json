@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "367",
+  "scene_title": "The Last Reading Room",
+  "reviewed_at": "2026-12-04",
+  "reviewer": "art_review_pipeline",
+  "independent_of_generation": true,
+  "actual_pixels_inspected": true,
+  "candidate_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "assets": {
+    "master.png": {
+      "sha256": "0b5f8fdfa399739b4553f40aa0f961cbd9d86ac6bd17d12589491c12f90cdd2c",
+      "bytes": 2303637,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+      "bytes": 1570782,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600",
+      "bytes": 73260,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: stepped concertina stair, radiating folded-page vault, tucked chair legs and faceted window reveal paper construction in the principal architecture.",
+    "overall_composition": "Pass: the stair enters from the foreground and curves into successive shelves; depth resolves at the vacant chair and open book. The upper wall gives the busy architecture room.",
+    "material_craftsmanship": "Pass: thin returned step edges, page separations, fibrous burgundy sheets and angular joints have distinct material scales; shelf books are folded book-like forms rather than photoreal props.",
+    "colour_sophistication": "Pass: copper interiors and a muted violet window sit against a wine-dark wall. Palette expands the existing blue-black collection without neon.",
+    "spatial_relationships": "Pass: near large stair pleats, middle shelves, distant recesses and a small chair produce clear occlusion and scale changes.",
+    "emotional_impact": "Pass: the empty chair and book imply a departed or awaited reader; the sheltered warm area feels intimate rather than spectacular.",
+    "originality": "Pass within inspected collection: no book-interior composition exists among the six retained artworks. This does not claim a worldwide originality search.",
+    "visual_storytelling": "Pass: an unoccupied reading place reached by an enveloping stair communicates quiet late-night discovery without adding a figure.",
+    "after_dark_identity": "Pass as an imagined nocturnal interior: the closed dark wall, violet exterior light and localized warmth support after-hours solitude. No visible lamp is necessary under v4; the warm pool can be read as magical book-light, though it is intentionally not physically explained.",
+    "wallpaper_functionality": "Pass for exact delivered artwork and thumbnail plus three inspected aspect crops. Upper central quiet wall remains readable; noncentral shelf corners may approach the clock area on shorter displays. Physical/OEM testing remains open.",
+    "artistic_distinction": "Pass: folding builds the space itself. The page-vault and stair echo each other without simply placing a paper object against a dark field.",
+    "collection_contribution": "Pass: warm quiet interior, fictional architecture and human absence expand a collection currently dominated by outdoor landmarks and one botanical study."
+  },
+  "reservations": [
+    "Bright upper page-vault is a secondary focus; ensure the chair and book still resolve in the final thumbnail.",
+    "Large foreground stair can dominate at small size; inspect crop framing before integration.",
+    "Native 841×1870 is below 1080px width. No upscale or physical-display sharpness approval is claimed."
+  ],
+  "suggested_focal_point": [
+    0.58,
+    0.56
+  ],
+  "pending": [
+    "Physical-device sharpness, OLED rendering and launcher/OEM crop verification"
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "processed_verdict": "approve",
+  "verdict": "approve",
+  "approval_scope": "Exact native master, lossless wallpaper and actual 360×800 thumbnail; technical9:16/9:20/9:22 app-geometry crops inspected. Physical/OEM release checks remain open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "framing": {
+    "focal_point": [
+      0.58,
+      0.56
+    ],
+    "source_sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "6b8950159d63fb7e8c59de135acdc55e4e3712dc211976f53c1acbc4d1d39cd9",
+        "visible_source_rectangle": [
+          -0.0,
+          299.6444444444445,
+          841.0,
+          1794.7555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "08ae5db237a32883e723058bc6fb95a5ed03454233d1c10c0ed675ddc1abf120",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "f021615ec11336e6690e09bf3dc58c61e6e78b380ce0f38d3771b6e5bd928530",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "All three inspected crops retain the chair, open book and connecting stairs.9:16 trims quiet upper wall and some foreground while keeping central clock space;9:22 trims secondary side shelves. No subject is severed. These are technical crops, not Android screenshots."
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "processed_findings": [
+    "Actual thumbnail retains clear pleated stairs and chair/book relationship; tiny book detail is appropriately subordinate.",
+    "The warm field is readable at thumbnail size and the violet window remains a separate cool plane.",
+    "Foreground stairs remain strong but guide the eye into the reading space; no extra revision is justified."
+  ]
+}

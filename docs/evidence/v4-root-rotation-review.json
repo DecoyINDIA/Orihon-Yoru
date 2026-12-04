@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "reviewer": "root",
+  "implementation_author": "android_engineering",
+  "independent_of_implementation_author": true,
+  "scope": "Read complete Rotation.kt and the v4 diffs in RotationStore.kt and YoruRepository.kt. This is source review, not Android execution.",
+  "source_sha256": {
+    "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt": "8bfbe443a917610648df0e60a5f98486092414a75b475416d05bdbbf35d4fa62",
+    "app/src/main/java/com/orihon/yoru/data/RotationStore.kt": "6a6a62114966136fb9a96e9a1c00f3a99258a92a4970abccdb5ce6a5bf16f0cf",
+    "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt": "62b40b61ca6970bd118d7417ccf8ba2577d63dcc8e28dde40c2345d655ce3027"
+  },
+  "checks": [
+    "Full collection cycle and calendar-year exclusions both constrain selection; annual exclusions remain authoritative at cycle boundaries.",
+    "Same-day retries hold the recorded artwork; missed days consume no extra choices; saved annual ledgers constrain clock rollback.",
+    "Underfilled installed collections hold instead of repeating, and later installed identities can enter the existing cycle.",
+    "Manual choices do not consume the automatic annual or collection history.",
+    "Rotation proposals remain uncommitted until wallpaper application or live-surface presentation succeeds.",
+    "Schema1 migration retains seed, annual histories and user state while retiring obsolete leap-day expiry; schema2 persists cycle and annual state together.",
+    "Corrupt-state handling pauses automatic rotation and permits manual use instead of silently resetting exclusion history."
+  ],
+  "material_findings": [],
+  "assessment": "No material defect identified in the inspected rotation changes. Suitable for the current implementation checkpoint; release remains blocked.",
+  "execution_evidence": "docs/evidence/v4-rotation-tests.json",
+  "limits": [
+    "Android storage migration tests and actual OS wallpaper application for v4 have not yet run.",
+    "Source review does not establish device scheduling, crash-recovery or physical-device behavior.",
+    "Only 14 artworks currently exist; 730-ID reachability is a core simulation, not a claim that 730 images are installed."
+  ]
+}

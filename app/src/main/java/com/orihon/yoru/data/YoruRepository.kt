@@ -74,7 +74,7 @@ class YoruRepository(context: Context) {
     suspend fun markWelcomed(): Result<Unit> = change { copy(welcomed = true) }
 
     suspend fun toggleFavorite(id: Int): Result<Unit> = change {
-        require(id in 1..366)
+        require(scenes.any { it.id == id && it.available }) { "This artwork is not installed." }
         copy(favorites = if (id in favorites) favorites - id else favorites + id)
     }
 
@@ -102,9 +102,8 @@ class YoruRepository(context: Context) {
     /** A deliberate gallery selection may repeat. It pauses the daily change for this civil day. */
     suspend fun applyScene(id: Int, target: WallpaperTarget = state.value.target): Result<Unit> = operation {
         val date = LocalDate.now()
-        val scene = availableScene(id, date) ?: error("This artwork is unavailable on this date.")
+        val scene = availableScene(id) ?: error("This artwork is not installed.")
         if (corrupt) {
-            check(id != 366) { "The leap artwork needs a healthy saved history for automatic expiry." }
             applyStatic(scene, target, date)
             mutableState.value = state.value.copy(currentScene = scene, lastError = CORRUPT_MESSAGE, currentIsManual = true)
         } else {
@@ -112,7 +111,7 @@ class YoruRepository(context: Context) {
             val next = current.copy(manualDate = date, manualSceneId = id, manualTarget = target,
                 lastAppliedSceneId = id, lastAppliedTarget = target, transactionId = UUID.randomUUID().toString())
             val ownership = applyStatic(scene, target, date) { store.prepareApply(next) }
-            commitApplied(recordStaticApplication(next, id, target, ownership))
+            commitApplied(recordStaticApplication(next, target, ownership))
         }
         YoruWallpaperService.refresh(context)
     }.also { if (it.isSuccess) RotationScheduler.reschedule(context, schedulingRequired()) }
@@ -126,13 +125,12 @@ class YoruRepository(context: Context) {
     /** Worker entry point; a disabled/corrupt history cannot silently restart rotation. */
     suspend fun runAutomaticRotation(): Result<Unit> = operation {
         healthy()
-        if (!isLeapDay(LocalDate.now())) expireStaticLeapSurfaces()
         if (requireNotNull(saved).autoRotation) applyDaily(automatic = true)
     }
 
     suspend fun schedulingRequired(): Boolean {
         ready.await()
-        return mutex.withLock { !corrupt && saved?.let { it.autoRotation || it.leapWallpapers.isNotEmpty() } == true }
+        return mutex.withLock { !corrupt && saved?.autoRotation == true }
     }
 
     /**
@@ -143,19 +141,20 @@ class YoruRepository(context: Context) {
         val date = LocalDate.now()
         val current = saved
         val manual = current?.takeIf { it.manualDate == date && it.manualTarget != WallpaperTarget.LOCK }
-            ?.manualSceneId?.let { availableScene(it, date) }
+            ?.manualSceneId?.let { availableScene(it) }
         val result = if (!corrupt && current != null) proposal(date, current) else null
-        val held = current?.lastLiveSceneId?.let { availableScene(it, date) }
+        val held = current?.lastLiveSceneId?.let { availableScene(it) }
         val scene = when {
             manual != null -> manual
-            preview -> result?.sceneId?.let { availableScene(it, date) }
+            preview -> result?.sceneId?.let { availableScene(it) }
             current?.autoRotation == false && held != null -> held
-            else -> result?.sceneId?.let { availableScene(it, date) }
+            else -> result?.sceneId?.let { availableScene(it) }
         }
         val shouldRecord = manual == null && scene != null && result?.sceneId == scene.id &&
             result.status in setOf(RotationStatus.SELECTED, RotationStatus.ALREADY_SELECTED)
         val candidateState = current?.copy(
             rotations = if (shouldRecord) current.rotations + (date.year to requireNotNull(result).state) else current.rotations,
+            cycle = if (shouldRecord) requireNotNull(result).cycle else current.cycle,
             lastLiveSceneId = scene?.id,
         )
         val pending = !preview && !corrupt && scene != null && current != null && candidateState != current
@@ -199,12 +198,12 @@ class YoruRepository(context: Context) {
 
     private fun healthy() = check(!corrupt && saved != null) { CORRUPT_MESSAGE }
 
-    private fun availableScene(id: Int, date: LocalDate): YoruScene? = scenes.firstOrNull {
-        it.id == id && it.available && (!it.leapDayOnly || isLeapDay(date))
+    private fun availableScene(id: Int): YoruScene? = scenes.firstOrNull {
+        it.id == id && it.available
     }
 
     private fun proposal(date: LocalDate, current: StoredState): RotationResult = RotationEngine.advance(
-        date, scenes.filter { it.available }.mapTo(mutableSetOf()) { it.id }, current.seed, current.rotations[date.year],
+        date, scenes.filter { it.available }.mapTo(mutableSetOf()) { it.id }, current.seed, current.rotations[date.year], current.cycle,
     )
 
     private fun applyDaily(automatic: Boolean) {
@@ -213,7 +212,7 @@ class YoruRepository(context: Context) {
             val date = LocalDate.now()
             if (automatic && current.manualDate == date) return
             val selection = proposal(date, current)
-            val scene = selection.sceneId?.let { availableScene(it, date) }
+            val scene = selection.sceneId?.let { availableScene(it) }
             val liveHome = WallpaperActions.isOurLiveWallpaper(context)
             if (liveHome && current.target == WallpaperTarget.HOME) {
                 // Let the service confirm its draw only after the real surface is posted.
@@ -242,16 +241,16 @@ class YoruRepository(context: Context) {
             }
             if (automatic && selection.status != RotationStatus.SELECTED &&
                 current.lastAppliedSceneId == scene.id && current.lastAppliedTarget == target && expected.isNotEmpty()) {
-                if (selection.status != RotationStatus.ALREADY_SELECTED) publish("No unused artwork is installed for this date. The current regular scene is held.")
+                if (selection.status != RotationStatus.ALREADY_SELECTED) publish("No unused artwork is installed for this date. The current artwork is held.")
                 return
             }
             // The draw really was shown. Record it in its own year's ledger even if the civil
             // date crossed midnight during the OS call; then immediately select the new day.
-            val next = current.copy(rotations = current.rotations + (date.year to selection.state),
+            val next = current.copy(rotations = current.rotations + (date.year to selection.state), cycle = selection.cycle,
                 manualDate = null, manualSceneId = null, manualTarget = null,
                 lastAppliedSceneId = scene.id, lastAppliedTarget = target, transactionId = UUID.randomUUID().toString())
             val ownership = applyStatic(scene, target, date) { store.prepareApply(next) }
-            commitApplied(recordStaticApplication(next, scene.id, target, ownership))
+            commitApplied(recordStaticApplication(next, target, ownership))
             if (liveHome) YoruWallpaperService.refresh(context)
             if (LocalDate.now() == date) return
         }
@@ -281,36 +280,10 @@ class YoruRepository(context: Context) {
         publish()
     }
 
-    private fun recordStaticApplication(next: StoredState, id: Int?, target: WallpaperTarget,
+    private fun recordStaticApplication(next: StoredState, target: WallpaperTarget,
                                         snapshot: WallpaperSnapshot): StoredState = next.copy(
         wallpaperIds = updateWallpaperOwnership(next.wallpaperIds, target, snapshot.homeId, snapshot.lockId),
-        leapWallpapers = updateLeapOwnership(next.leapWallpapers, id, target, snapshot.homeId, snapshot.lockId),
     )
-
-    private fun expireStaticLeapSurfaces() {
-        for (surface in listOf("home", "lock")) {
-            val current = requireNotNull(saved)
-            if (surface !in current.leapWallpapers) continue
-            val now = LocalDate.now()
-            if (isLeapDay(now)) return
-            val snapshot = WallpaperActions.snapshot(context)
-            if (!leapSurfaceStillOwned(current.leapWallpapers, surface, snapshot.homeId, snapshot.lockId)) {
-                val remaining = current.leapWallpapers.toMutableMap().apply {
-                    remove(surface)
-                    if (surface == "lock") remove("lock_home")
-                }.toMap()
-                persist(current.copy(leapWallpapers = remaining,
-                    lastAppliedSceneId = if (remaining.isEmpty() && current.lastAppliedSceneId == 366) null else current.lastAppliedSceneId))
-                continue
-            }
-            // Android may keep lock shared or migrate the old home image to an independent
-            // lock. Update ownership for either transition, then recheck the lock's actual ID.
-            val target = if (surface == "home") WallpaperTarget.HOME else WallpaperTarget.LOCK
-            val next = current.copy(lastAppliedSceneId = null, lastAppliedTarget = target, transactionId = UUID.randomUUID().toString())
-            val changed = applyStatic(null, target, now) { store.prepareApply(next) }
-            commitApplied(recordStaticApplication(next, null, target, changed))
-        }
-    }
 
     private fun commitApplied(next: StoredState) {
         store.write(next)
@@ -322,17 +295,15 @@ class YoruRepository(context: Context) {
     private fun publish(error: String? = null) {
         val date = LocalDate.now()
         val value = saved
-        val manual = value?.takeIf { it.manualDate == date }?.manualSceneId?.let { availableScene(it, date) }
-        val proposed = if (!corrupt && value != null) proposal(date, value).sceneId?.let { availableScene(it, date) } else null
+        val manual = value?.takeIf { it.manualDate == date }?.manualSceneId?.let { availableScene(it) }
+        val proposed = if (!corrupt && value != null) proposal(date, value).sceneId?.let { availableScene(it) } else null
         mutableState.value = AppState(scenes, manual ?: proposed,
             value?.favorites.orEmpty().toSet(), value?.autoRotation == true && !corrupt,
             value?.target ?: WallpaperTarget.HOME, value?.welcomed ?: false,
             error, corrupt, loading = false, currentIsManual = manual != null)
     }
 
-    private fun isLeapDay(date: LocalDate): Boolean = date.monthValue == 2 && date.dayOfMonth == 29
-
     companion object {
-        private const val CORRUPT_MESSAGE = "Saved rotation history could not be confirmed. Daily rotation is paused to protect your no-repeat history. Manual regular wallpapers remain available."
+        private const val CORRUPT_MESSAGE = "Saved rotation history could not be confirmed. Daily rotation is paused to protect your no-repeat history. Manual wallpapers remain available."
     }
 }

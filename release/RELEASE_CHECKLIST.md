@@ -1,20 +1,20 @@
 # Orihon Yoru release checklist
 
-Requirements checked against the linked official documentation on 3 December 2026. Current decision: **not ready for a production release**. The artwork collection is incomplete, signed production artifacts and publisher access are unverified, and device evidence must be produced and inspected. Debug APK/AAB files are development artifacts.
+Requirements checked against the linked official documentation on 4 December 2026. Current decision: **not ready for a production release**. The artwork collection is incomplete, signed production artifacts and publisher access are unverified, and device evidence must be produced and inspected. Debug APK/AAB files are development artifacts.
 
 ## Product and content gates
 
-- [ ] `python tools/production/validate_production.py --release` passes with exactly 366 independently approved, distinct artworks and the preserved 61-category catalogue.
-- [ ] Every approved artwork has its own commit and verified remote binary. Replacement history and rejection evidence remain in the ledger.
+- [ ] `python tools/production/validate_production.py --release` passes with exactly 730 independently approved, distinct artworks and a complete validated collection manifest.
+- [ ] Every approved artwork belongs to a verified batch of 5–10 accepted pieces with verified remote binaries. Replacement history and rejection evidence remain in the ledger.
 - [ ] Every focal subject passes the four origami-first gates at native and thumbnail size. Review collection diversity rather than treating asset count as artistic completion.
-- [ ] Verify final wallpaper quality on representative displays and launcher crops. Current calibration masters are 841 × 1870; do not claim native full-HD, 1440p or 4K quality.
+- [ ] Verify final wallpaper quality on representative displays and launcher crops. Current reviewed masters are 841 × 1870 except scene 037's documented 810 × 1800 crop; source and final dimensions are recorded per artwork. Do not claim native full-HD, 1440p or 4K quality.
 - [ ] Confirm complete offline availability from a clean install with networking unavailable. The application packages approved wallpaper/thumbnail WebPs and catalogue data; masters are production source assets.
-- [ ] Complete all-calendar simulations, leap-day expiry, per-surface ownership, clock rollback, corrected-year, timezone/DST, process restart, reboot and uncertain-apply recovery verification.
+- [ ] Complete all-calendar simulations, leap years, full-collection reachability, per-surface ownership, clock rollback, corrected-year, timezone/DST, process restart, reboot and uncertain-apply recovery verification.
 - [ ] Verify static Home, Lock and Both actions and the Android live-wallpaper picker on supported devices. Check unsupported/managed-device refusal and changes made by another wallpaper app.
 - [ ] Exercise exclusively dark app surfaces under a light system theme, onboarding, previews, dialogs, empty/error states, text scaling, accessibility and disabled animations. System picker appearance is controlled by Android.
 - [ ] Measure startup, decoding/apply latency, peak memory, scroll/frame behaviour and background battery impact on representative hardware. Instrumented emulator point samples alone are not a performance profile.
 
-Automatic static rotation is scheduled using persistent, inexact work. Doze and manufacturer restrictions can delay execution; a force-stopped application cannot promise automatic recovery before the user interacts with it. Likewise, a static leap-day image can remain visible until Android permits the next cleanup. Explain these platform limits accurately instead of promising an exact midnight switch. Official references: [WorkManager](https://developer.android.com/develop/background-work/background-tasks/persistent-work), [Doze](https://developer.android.com/training/monitoring-device-state/doze-standby), and [Android 15 stopped-state changes](https://developer.android.com/about/versions/15/behavior-changes-all#stopped-state).
+Automatic static rotation is scheduled using persistent, inexact work. Doze and manufacturer restrictions can delay execution; a force-stopped application cannot promise automatic recovery before the user interacts with it. Explain these platform limits accurately instead of promising an exact midnight switch. Official references: [WorkManager](https://developer.android.com/develop/background-work/background-tasks/persistent-work), [Doze](https://developer.android.com/training/monitoring-device-state/doze-standby), and [Android 15 stopped-state changes](https://developer.android.com/about/versions/15/behavior-changes-all#stopped-state).
 
 ## Build, security and delivery gates
 
@@ -26,7 +26,7 @@ Automatic static rotation is scheduled using persistent, inexact work. Doze and 
 - [ ] Enrol/configure Play App Signing and register the upload certificate. Verify APK signatures and validate the upload-signed AAB with bundletool. A debug certificate is not a production upload identity.
 - [ ] Install APKs derived from the actual AAB on representative phones; compare installed assets and behaviour with the audited release candidate.
 - [ ] Inspect all packaged native libraries, including transitive dependencies, and test a 16 KB page-size environment. Kotlin-only application source does not prove that every dependency is native-free.
-- [ ] Measure compressed download size with bundletool and confirm it in Play Console. Keep the base module below its limit; if the completed collection needs asset packs, choose a delivery mode that preserves the promised offline experience and validate clean installation.
+- [ ] Measure compressed download size with bundletool and confirm it in Play Console. Keep the base module below its limit; validate both install-time packs, the complete standalone APK, clean installation and update behaviour.
 
 Google Play currently requires new phone apps and updates to target API 36 or later; the configured target is 36. See [target API policy](https://support.google.com/googleplay/android-developer/answer/11926878). [App signing documentation](https://developer.android.com/studio/publish/app-signing) explains upload-key signing and Play App Signing. The current [16 KB guidance](https://developer.android.com/guide/practices/page-sizes) identifies 1 February 2027 as the update enforcement date for unsupported packages; verify compatibility before this product's first release.
 

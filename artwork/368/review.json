@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "368",
+  "scene_title": "The Vellum Tide",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "0ac3361063fe676a0f3679b8df3537404870e8e0870de920c9ca3ef0663e32d4",
+      "bytes": 2174547,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+      "bytes": 1465856,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624",
+      "bytes": 56144,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: radial concertina folds, stacked thin bell margins and angular twisting ribbon tentacles make the jellyfish structurally folded.",
+    "overall_composition": "Pass: the large left-entering bell releases diagonal tendrils toward the lower right, balanced by two remote small forms and a quiet upper field.",
+    "material_craftsmanship": "Pass: translucent overlapping sheets reveal fold seams and restrained fibres; the material reads as vellum rather than a glass model.",
+    "colour_sophistication": "Pass: muted peach luminosity against wine-red depth avoids a conventional neon-blue ocean.",
+    "spatial_relationships": "Pass: huge near bell, faint distant jellyfish and overlapping tentacle ribbons establish both scale and local depth.",
+    "emotional_impact": "Pass: its suspended movement suggests fragile, quiet life in deep darkness.",
+    "originality": "Pass within the inspected collection: no previous macro aquatic composition; no global originality search is claimed.",
+    "visual_storytelling": "Pass: the large drifting organism and faint companions imply a passage through a dark water column.",
+    "after_dark_identity": "Pass: low surrounding visibility and internally revealed translucent folds give a meaningful nocturnal/deep-ocean atmosphere.",
+    "wallpaper_functionality": "Pass: exact thumbnail and 9:16/20/22 crops retain recognizable bell and fold transitions. FocalY changed from.54 to.50 to preserve more top clock space on9:16.",
+    "artistic_distinction": "Pass: the graceful ribbon geometry and laminated bell make material itself expressive.",
+    "collection_contribution": "Pass: adds macro scale, translucent paper and deep-ocean life."
+  },
+  "framing": {
+    "focal_point": [
+      0.47,
+      0.5
+    ],
+    "source_sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "dff00e3fddc5c9db9dbad5974f320759806b9b8efde93ceb759a5d544540e676",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "8c2fb08baeed8fe602e3373a41d9327ac0384c5de013d54b769e89e2884d29ce",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "fdbedaada35a150523f38bb441ccac7bdcc5601aa547a678a9b9567869db440c",
+        "visible_source_rectangle": [
+          12.769999999999982,
+          -0.0,
+          777.77,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "All three final crops retain the central folded bell and flowing tentacles.9:16 removes additional tail continuation, not the focal junction.9:22 trims secondary side ribbons; existing intentional left-edge macro truncation is preserved.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The near bell and long tendrils intentionally extend beyond the native frame; this is a macro composition, not a complete scientific specimen.",
+    "Fine translucency and fibre detail still require physical display evaluation."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

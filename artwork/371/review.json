@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "371",
+  "scene_title": "The Aurora's Hem",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/20/22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "f14b533b092a8e4a8fa2475fff87b6f98a069341f906140ad03345241ef3712c",
+      "bytes": 2322005,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+      "bytes": 1525386,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff",
+      "bytes": 57328,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the principal aurora is built from continuous translucent pleats and folded sheet overlaps; the small concertina vessel reinforces scale.",
+    "overall_composition": "Pass: a sweeping diagonal veil rises from the lower-left horizon to the upper-right edge, balanced by a very small boat and reflected folds.",
+    "material_craftsmanship": "Pass: thin layered vellum, visible creases and softer light transmission make the sky tangible without plastic shine.",
+    "colour_sophistication": "Pass: restrained sage, lilac and muted violet sit against charcoal; luminous areas avoid neon saturation.",
+    "spatial_relationships": "Pass: near reflections, low folded horizon and vast rising veil produce convincing differences in scale.",
+    "emotional_impact": "Pass: the fragile small vessel beneath an immense paper sky conveys awe and stillness.",
+    "originality": "Pass within the collection: the major subject is an abstracted sky phenomenon; it is not a colour variant of the jellyfish despite related translucency.",
+    "visual_storytelling": "Pass: a solitary small vessel under the veil provides a quiet encounter rather than an event spectacle.",
+    "after_dark_identity": "Pass: auroral light, dark sky and still reflected luminance make After Dark explicit.",
+    "wallpaper_functionality": "Pass: the boat remains complete and legible in actual thumbnail and 9:16/20/22 crops. The veil intentionally reaches the upper-right edge; central/left clock space remains calm.",
+    "artistic_distinction": "Pass: turning the light itself into folds creates a distinctive abstraction grounded by a tiny vessel.",
+    "collection_contribution": "Pass: expands the collection into abstract paper atmosphere and celestial scale."
+  },
+  "framing": {
+    "focal_point": [
+      0.53,
+      0.55
+    ],
+    "source_sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "bf48d9a12ed3112bb5504ce7dfdfbbbf7838426df75cf579fa63f3590480d197",
+        "visible_source_rectangle": [
+          -0.0,
+          280.9444444444444,
+          841.0,
+          1776.0555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "3be94a411abe9e2bdf7b67003ca5f34f417d7072986b109b715f01505a45dbe3",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "70199506bbd2031a5a478f82e783814e75aa557213df28e88d45c749e8c3fafe",
+        "visible_source_rectangle": [
+          63.22999999999999,
+          -0.0,
+          828.23,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [.53,.55] keeps the small vessel fully visible in 9:16, 9:20 and 9:22 while reducing the amount of reflected foreground on shorter displays. The principal veil continues beyond the frame intentionally; no critical fold junction is severed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The small boat is deliberately secondary and remains close to the lower region; individual home-screen icon layouts may cover it.",
+    "The veil occupies the upper-right region, so very wide or oversized clocks need user preview. This is a declared composition tradeoff, not identical clock-safe framing."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and extra launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

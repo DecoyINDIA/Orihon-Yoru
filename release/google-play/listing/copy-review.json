@@ -1,189 +1,34 @@
 {
-  "schema_version": 1,
-  "product": "Orihon Yoru",
-  "language": "en",
-  "prepared_at": "2026-12-03",
-  "status": "prepared_release_target_copy_not_published",
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004",
+  "reviewed_on": "2026-12-04",
   "publication_allowed": false,
-  "publication_block_reason": "The product release gates are not satisfied. The 366-artwork and 61-theme availability statements describe the intended completed release, not the currently installed or approved collection.",
-  "counting_method": "Unicode code points and UTF-16 units measured on the exact text field, excluding one terminal LF used as a file convention. Internal paragraph line breaks count. Both measures are equal for this copy.",
-  "files": [
+  "publication_block_reason": "The complete 730-artwork collection and release/device/signing gates are not satisfied. Target copy must not be published as current availability.",
+  "planned_collection_count": 730,
+  "date_exclusive_artwork": false,
+  "claim_gates": [
     {
-      "file": "title.txt",
-      "characters": 11,
-      "utf16_code_units": 11,
-      "file_characters_including_terminal_newline": 12,
-      "character_limit": 30,
-      "limit_basis": "Google Play official app details limit",
-      "bytes": 12,
-      "sha256": "009b774c699fca9dc4ca75d61b0bd57070e8efc5fce8245d725f712ebcc656af",
-      "within_limit": true
+      "claim": "730 original After Dark artworks",
+      "requires": "Exactly730 unique originals independently reviewed, technically validated and accessible in the production application."
     },
     {
-      "file": "short-description.txt",
-      "characters": 49,
-      "utf16_code_units": 49,
-      "file_characters_including_terminal_newline": 50,
-      "character_limit": 80,
-      "limit_basis": "Google Play official app details limit",
-      "bytes": 50,
-      "sha256": "91f61cf07c677a418d37601d7d79f406f0c65b9ab25d9da0268a93693c8bca09",
-      "within_limit": true
+      "claim": "Full collection cycle continues across years without automatic same-year repeat",
+      "requires": "Core simulations plus actual migration/background/wallpaper device verification on the release candidate."
     },
     {
-      "file": "full-description.txt",
-      "characters": 1831,
-      "utf16_code_units": 1831,
-      "file_characters_including_terminal_newline": 1832,
-      "character_limit": 4000,
-      "limit_basis": "Google Play official app details limit",
-      "bytes": 1832,
-      "sha256": "b41726bebc1df3e8ed828392c55b99f5387c863270cb73b91a14c98501e6c139",
-      "within_limit": true
+      "claim": "Works offline",
+      "requires": "Complete clean standalone installation and both install-time asset packs verified offline."
     },
     {
-      "file": "release-notes.txt",
-      "characters": 303,
-      "utf16_code_units": 303,
-      "file_characters_including_terminal_newline": 304,
-      "character_limit": 500,
-      "limit_basis": "internal editorial budget; not a claimed official limit",
-      "bytes": 304,
-      "sha256": "3f9772af95802e32c731fd41542dbad415b134585a44951026201684bae0e505",
-      "within_limit": true
+      "claim": "No account, ads or analytics",
+      "requires": "Final dependency, merged manifest and runtime privacy audit."
     }
   ],
-  "observed_repository_head": "977966045bb209d30c516d1201710ed55e80511e",
-  "observed_production_validation": {
-    "command": "python3 tools/production/validate_production.py --release",
-    "exit_code": 1,
-    "result": {
-      "schema_version": 1,
-      "catalogue_scenes": 366,
-      "categories": 61,
-      "approved_count": 3,
-      "release_check": true,
-      "errors": [
-        "Release requires 366 approved artworks; found 3"
-      ],
-      "approved_scene_ids": [
-        "001",
-        "013",
-        "037"
-      ]
-    },
-    "interpretation": "Expected release gate failure while the collection is incomplete; this is not approval to publish target-count claims."
-  },
-  "gated_claims": [
-    {
-      "id": "COLLECTION366",
-      "file": "full-description.txt",
-      "claim": "366 original scenes across 61 themes",
-      "state": "blocked",
-      "release_conditions": [
-        "Exactly 366 individually approved unique artworks integrated, all 61 categories complete with six scenes each.",
-        "python3 tools/production/validate_production.py --release passes on the final release tree.",
-        "Every approved artwork commit and remote binary is verified.",
-        "Final signed package contains the intended assets and is inspected."
-      ]
-    },
-    {
-      "id": "LEAP_DAY",
-      "file": "full-description.txt",
-      "claim": "one artwork reserved for February 29",
-      "state": "blocked",
-      "release_conditions": [
-        "Scene 366 exists, is independently approved and is remotely verified.",
-        "Final app date-boundary tests and actual device checks verify ordinary-day concealment, leap-day availability and expiry behavior."
-      ]
-    },
-    {
-      "id": "DAILY_ROTATION",
-      "file": "full-description.txt",
-      "claim": "randomized annual sequence without repeated automatic selections",
-      "state": "implementation_and_automated_test_evidence_present; final_device_gate_pending",
-      "evidence": [
-        "core/src",
-        "app/src/main/java/com/orihon/yoru/data",
-        "docs/evidence/android-tests.json"
-      ],
-      "release_conditions": [
-        "Inspect final release calendar-test evidence and representative device background/date/timezone behavior.",
-        "Retain explicit Android timing and local-history-reset qualifications in copy."
-      ]
-    },
-    {
-      "id": "WALLPAPER_TARGETS",
-      "file": "full-description.txt",
-      "claim": "home, lock, both and optional live-wallpaper mode",
-      "state": "implemented; actual_platform_verification_required",
-      "release_conditions": [
-        "Verify supported surfaces and live-picker behavior on representative devices.",
-        "Keep the device-support qualification; do not imply universal OEM support."
-      ]
-    },
-    {
-      "id": "DARK_OFFLINE_PRIVACY",
-      "file": "full-description.txt",
-      "claim": "always-dark interface, offline included artwork, no account, ads or analytics",
-      "state": "supported_by_current_code_and_privacy_audit; final_artifact_recheck_required",
-      "evidence": [
-        "app/src/main/java/com/orihon/yoru/ui/Theme.kt",
-        "app/src/main/AndroidManifest.xml",
-        "release/PRIVACY_POLICY.md",
-        "release/PLAY_DECLARATIONS.md"
-      ],
-      "release_conditions": [
-        "Inspect actual final device screenshots and startup/system-bar behavior.",
-        "Recheck merged manifest, dependencies, bundled assets and data practices for the final signed release."
-      ]
-    }
-  ],
-  "editorial_review": {
-    "author": "catalogue_art",
-    "self_review_complete": true,
-    "independent_review": {
-      "reviewer": "release_review",
-      "verdict": "acceptable as explicitly gated release-target copy, with one wording correction",
-      "actual_files_read": [
-        "title.txt",
-        "short-description.txt",
-        "full-description.txt",
-        "release-notes.txt"
-      ],
-      "finding": "Manual selection phrasing whenever you like conflicted with February 29-only scene 366 eligibility.",
-      "resolution": "Replaced with: You can also choose any available scene manually.",
-      "other_findings": "Offline, account, ads, analytics and local-state claims match reviewed implementation. No pricing, native-resolution or affiliation overclaim found.",
-      "publication_approval": false
-    },
-    "checks": [
-      "Exact product name retained.",
-      "Short description identifies nocturnal origami wallpapers without keyword stuffing.",
-      "No price, free/paid model, subscription, native-resolution, award, ranking, testimonial or organizational-affiliation claims.",
-      "No exact-midnight promise; background/device differences explained.",
-      "Automatic and manual selection semantics distinguished.",
-      "No current 366-available claim may be published until the explicit release gate is cleared.",
-      "No changes made to release policy or checklist files."
-    ]
-  },
-  "sources": [
-    {
-      "url": "https://support.google.com/googleplay/android-developer/answer/9859152?hl=en",
-      "checked": "2026-12-03",
-      "supports": "Title 30, short-description 80 and full-description 4000 character limits."
-    },
-    {
-      "url": "https://support.google.com/googleplay/android-developer/answer/13393723?hl=en",
-      "checked": "2026-12-03",
-      "supports": "Accurate, concise store metadata without unsupported affiliations, rankings, promotional pricing or repetitive keywords."
-    }
-  ],
-  "external_publication": "none",
-  "next_action": "Complete product release gates, revalidate all counts and claims against the final signed artifact, obtain final editorial approval, then enter prepared copy in the authorized Play Console listing.",
-  "subsequent_owner_directive": {
-    "commit": "536570043bb4883f177bfc90afb3709a41c2f876",
-    "all_current_artwork_approvals": "provisional",
-    "current_approved_count": 0,
-    "historical_observation_preserved": true
+  "history": "Previous366-scene copy review remains in Git history. Existing device and privacy evidence has its original scope; new claims do not inherit unrun tests.",
+  "character_counts": {
+    "full-description.txt": 1925,
+    "title.txt": 11,
+    "release-notes.txt": 303,
+    "short-description.txt": 49
   }
 }

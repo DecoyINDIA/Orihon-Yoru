@@ -1,6 +1,8 @@
 # Orihon Yoru — the working artistic signature
 
-This direction comes from the four approved calibration artworks: [Batasia Steam Loop](../artwork/001/review.json), [the owner-preferred lighthouse](../artwork/013/review-owner-restoration.json), [the boat departure](../artwork/037/review-processed.json), and [Konark Chariot Wheel](../artwork/061/review.json). Four of the twelve planned calibration scenes are complete. Organic subjects, atmospheric phenomena and the intercalary artwork still need to challenge this direction. This is a working artistic language, not a claim that the collection is complete.
+Current authority: [YORU-MASTER-004](MASTER_004.md), effective 4 December 2026, supersedes the fixed twelve-scene calibration plan, intercalary subject requirement and individual-artwork publication sequence. The target is 730 original After Dark artworks, with unrestricted creative exploration and batches of 5–10 accepted artworks. This working signature is guidance, not a mandatory template or a claim of collection completion.
+
+The historical observations below began with four calibration artworks: [Batasia Steam Loop](../artwork/001/review.json), [the owner-preferred lighthouse](../artwork/013/review-owner-restoration.json), [the boat departure](../artwork/037/review-processed.json), and [Konark Chariot Wheel](../artwork/061/review.json). Their earlier approval is not a claim of artistic perfection. The later owner criticism of the boat and wheel remains part of the current mandate; use current asset reviews and the production ledger for their status, and preserve the preferred original lighthouse.
 
 ## A world built by folding
 
@@ -16,20 +18,20 @@ Every prominent light needs a reason within the scene. A train's lamp reveals th
 
 ## Give each image one clear action or relationship
 
-The current artworks differ through a journey, a distant beacon, an intimate ritual and a close architectural encounter. Their unity comes from material, restraint and deliberate attention. It does not require the same camera, repeated foreground foliage or a centered object above decorative layers.
+Those four historical artworks differ through a journey, a distant beacon, an intimate ritual and a close architectural encounter. Their unity comes from material, restraint and deliberate attention. It does not require the same camera, repeated foreground foliage or a centered object above decorative layers.
 
 Remove supporting objects when they compete with the subject. Retain them when they establish place, scale, culture or a meaningful relationship. An independent reviewer may reject a technically correct scene whose objects remain evenly displayed and emotionally interchangeable.
 
 ## Compose for the screen from the beginning
 
-The portrait is approximately 9:20, with a generally quiet upper quarter. Quiet space should belong to the artwork: sky, darkness, canopy or an unlit surface. It is not a mandatory identical black rectangle.
+Prefer a portrait ratio of 9:20 and sufficient breathing room for system UI, chosen separately for each composition. Quiet space should belong to the artwork: sky, darkness, canopy or an unlit surface. A quiet upper quarter is one option, not a mandatory layout.
 
 Choose focal placement separately for each scene, then inspect the actual application WebP and thumbnail. Review 9:16, 9:20 and 9:22 cover crops against the app's geometry. Preserve the primary subject and record which secondary detail is sacrificed. Do not stretch, silently upscale or describe technical crop previews as device screenshots. Current native assets are below 1080 pixels wide; physical-display sharpness, OLED shadows and extra launcher cropping remain open release checks.
 
 ## Protect identity and invite rejection
 
-Use primary sources to identify the details that make a real subject itself. Translate them into paper without claiming a measured reconstruction. Preserve the catalogue's identity and meaning; the composition may evolve.
+Use primary sources to identify the details that make a real subject itself. Translate them into paper without claiming a measured reconstruction. Preserve stable identities for retained artworks; the former catalogue does not constrain new subjects or interpretations.
 
-Review both the image and its place in the collection. A creator's approval is insufficient. Independent review examines the actual pixels and can require another construction, a new composition or rejection. Record disagreements and failed attempts without turning scores into proof of excellence. A wallpaper enters the approved collection only after its exact processed assets pass review, its individual commit is published, and its remote image bytes are verified.
+Review both the image and its place in the collection. A creator's approval is insufficient. Independent review examines the actual pixels and can require another construction, a new composition or rejection. Record disagreements and failed attempts without turning scores into proof of excellence. Record approval, integration and publication separately in the ledger. Publish batches of 5–10 accepted artworks with their exact reviewed assets, then verify the remote image bytes.
 
-The [four-artwork checkpoint](evidence/calibration-four-artworks.json) records the specific evidence behind this direction. The [owner's origami-first direction](ORIGAMI_FIRST_ART_DIRECTION.md) remains controlling.
+The [four-artwork checkpoint](evidence/calibration-four-artworks.json) records historical evidence behind these observations. [YORU-MASTER-004](MASTER_004.md) and current [owner directives](OWNER_DIRECTIVES.md) control; the [origami-first guidance](ORIGAMI_FIRST_ART_DIRECTION.md) applies where consistent with them.
