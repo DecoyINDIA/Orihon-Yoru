@@ -134,9 +134,10 @@ internal object RotationCodec {
                     item.ids("used", maxId), item.optionalString("date")?.let(LocalDate::parse), item.optionalId("scene", maxId))
                 require(rotation.seed == seed) { "Installation seed changed inside saved history" }
                 if (version == 1) {
+                    val lastDate = rotation.lastDate
                     require(366 !in rotation.usedIds || java.time.Year.isLeap(year.toLong())) { "Invalid legacy leap history" }
                     require(rotation.lastSceneId != 366 ||
-                        (rotation.lastDate?.monthValue == 2 && rotation.lastDate.dayOfMonth == 29)) { "Invalid legacy leap date" }
+                        (lastDate?.monthValue == 2 && lastDate.dayOfMonth == 29)) { "Invalid legacy leap date" }
                 }
                 put(year, rotation)
             }

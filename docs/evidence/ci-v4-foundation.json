@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "subject": "Actual hosted Android verification of the YORU-MASTER-004 foundation",
+  "source": "GitHub Actions job status and decoded logs, plus downloaded verification ZIPs checked against GitHub artifact digests. Report hashes are calculated from the extracted bytes.",
+  "attempts": [
+    {
+      "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+      "run_id": 47265423829,
+      "attempt": 1,
+      "build_job_id": 144814734460,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423829/attempts/1",
+      "conclusion": "cancelled",
+      "stopped_at": "Android build interrupted; no successful application compilation result",
+      "finding": "Superseded by receipt commit 9226978; root confirmed the new tools/production evidence path triggered a replacement run.",
+      "exact_log_excerpt": "2026-12-04T04:18:52.9669476Z ##[error]The operation was canceled.",
+      "artifact": {
+        "id": 15809266387,
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423829/artifacts/15809266387",
+        "bytes": 18995,
+        "sha256": "f7b55e8079095bb12c71f57f969157e9269b52cb73d6bad2abb2c1cdb5920f02",
+        "matches_github_digest": true
+      },
+      "reports": {
+        "build/reports/ci/harness-tests.txt": {
+          "bytes": 9939,
+          "sha256": "d227b5a0635bfb3e1577dcca83526f563485708598fcd9ac9fbba35bf2e2e861"
+        },
+        "build/reports/production/validation.json": {
+          "bytes": 12542,
+          "sha256": "ffbb2dfa81fb2b124a2fc34dfb366d2f1e57995852fda71bbf48f65010aff832"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml": {
+          "bytes": 1356,
+          "sha256": "8b4a45c2c14538c28b941ae1fc77980bdc02054ab8daf100d20e2f7457a9cbe4"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml": {
+          "bytes": 2994,
+          "sha256": "d13b67f36fb8dda9fe15dd9156ab748858c474de82f6e1bdc8423221d9b34c10"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml": {
+          "bytes": 1103,
+          "sha256": "ce974c3ca46d85d2000914565a73522a453c7c4651d1e9014b1fce5e19881815"
+        }
+      },
+      "core_junit": {
+        "status": "passed",
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "com.orihon.yoru.core.ImagePlacementTest",
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.RotationTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.ScheduleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ]
+      },
+      "host_harness": {
+        "status": "passed",
+        "tests": 60,
+        "seconds": 17.915
+      },
+      "production_validation": {
+        "approved_count": 14,
+        "provisional_count": 0,
+        "remaining_count": 716,
+        "errors": []
+      },
+      "application_unit_tests": "not_run",
+      "lint": "no_completed_result",
+      "debug_apk_aab": "not_produced",
+      "device_tests": "cancelled before execution"
+    },
+    {
+      "commit": "9226978517bf671a0d426947fd90088d5bd2b53b",
+      "run_id": 47265618919,
+      "attempt": 1,
+      "build_job_id": 144815492917,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265618919/attempts/1",
+      "conclusion": "failure",
+      "stopped_at": "Dependency resolution; source compilation not reached",
+      "finding": "Maven Central returned HTTP 429 three times for the pinned Kotlin JVM plugin 2.4.21 marker. The later plugin-not-found exception does not establish an absent or incompatible version.",
+      "exact_log_excerpt": "2026-12-04T04:20:17.8683588Z Failed to get resource: GET. [HTTP 429: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/2.4.21/org.jetbrains.kotlin.jvm.gradle.plugin-2.4.21.pom)]",
+      "artifact": {
+        "id": 15809035857,
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265618919/artifacts/15809035857",
+        "bytes": 4538,
+        "sha256": "5b2639da405672f12d3f2ff524418861b8cdbbfd1880915221e0125f53608239",
+        "matches_github_digest": true
+      },
+      "reports": {
+        "build/reports/ci/harness-tests.txt": {
+          "bytes": 9939,
+          "sha256": "6653743c874fa3810dda4d6c49a69148fe469634e7c8783e67abc339d45aba3e"
+        },
+        "build/reports/production/validation.json": {
+          "bytes": 12542,
+          "sha256": "4373c8569261711eddf24ceea3077e9cd24d98817dce541f723397533481f34b"
+        }
+      },
+      "core_junit": {
+        "status": "not_run",
+        "tests": 0,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": []
+      },
+      "host_harness": {
+        "status": "passed",
+        "tests": 60,
+        "seconds": 17.764
+      },
+      "production_validation": {
+        "approved_count": 14,
+        "provisional_count": 0,
+        "remaining_count": 716,
+        "errors": []
+      },
+      "application_unit_tests": "not_run",
+      "lint": "no_completed_result",
+      "debug_apk_aab": "not_produced",
+      "device_tests": "skipped"
+    },
+    {
+      "commit": "9226978517bf671a0d426947fd90088d5bd2b53b",
+      "run_id": 47265618919,
+      "attempt": 2,
+      "build_job_id": 144816831483,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265618919/attempts/2",
+      "conclusion": "failure",
+      "stopped_at": ":app:compileDebugKotlin",
+      "finding": "Dependencies resolved after one failed-job retry. Kotlin rejected a smart cast of the nullable cross-module RotationState.lastDate property in RotationStore.kt:139:64.",
+      "exact_log_excerpt": "2026-12-04T04:24:10.5617615Z e: file:///home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/main/java/com/orihon/yoru/data/RotationStore.kt:139:64 Smart cast to 'LocalDate' is impossible, because 'lastDate' is a public API property declared in different module.",
+      "artifact": {
+        "id": 15809267778,
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265618919/artifacts/15809267778",
+        "bytes": 18993,
+        "sha256": "dd807e147d089098f3181a41b772bec3697322edf186f06dd250fdb112c0c797",
+        "matches_github_digest": true
+      },
+      "reports": {
+        "build/reports/ci/harness-tests.txt": {
+          "bytes": 9939,
+          "sha256": "e042fe4c00cbaedf64acc97be896d43656ade2f94c17773b7ff6a28e8a0106d3"
+        },
+        "build/reports/production/validation.json": {
+          "bytes": 12542,
+          "sha256": "4373c8569261711eddf24ceea3077e9cd24d98817dce541f723397533481f34b"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ImagePlacementTest.xml": {
+          "bytes": 1356,
+          "sha256": "4b975959e85ac9eeec605f3739564a4649d1499fc929a969f5aa93ccae684409"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.RotationTest.xml": {
+          "bytes": 2990,
+          "sha256": "c4c10befd071fa61c5d475c6421914e5bf4bde16ca2322989c7dcc80102bf94f"
+        },
+        "core/build/test-results/test/TEST-com.orihon.yoru.core.ScheduleTest.xml": {
+          "bytes": 1101,
+          "sha256": "38e97d09e12ba57b9e82e22021b2bc812487d872bc9b68587bce0169bdc10add"
+        }
+      },
+      "core_junit": {
+        "status": "passed",
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "com.orihon.yoru.core.ImagePlacementTest",
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.RotationTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "com.orihon.yoru.core.ScheduleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ]
+      },
+      "host_harness": {
+        "status": "passed",
+        "tests": 60,
+        "seconds": 18.528
+      },
+      "production_validation": {
+        "approved_count": 14,
+        "provisional_count": 0,
+        "remaining_count": 716,
+        "errors": []
+      },
+      "application_unit_tests": "not_run",
+      "lint": "no_completed_result",
+      "debug_apk_aab": "not_produced",
+      "device_tests": "skipped"
+    }
+  ],
+  "retry_contract": {
+    "failed_job_retry_count": 1,
+    "requested_at_utc": "2026-12-04T04:22:02Z",
+    "reason": "Bounded recovery from the observed Maven HTTP 429 after approximately 100 seconds of backoff. No source or dependency-version changes were made between the two 9226978 attempts."
+  },
+  "scope": {
+    "android_workflow_passed": false,
+    "core_passes_per_completed_core_suite": 31,
+    "unique_core_test_scope": 31,
+    "core_counts_are_not_added_across_attempts": true,
+    "application_unit_tests_completed": false,
+    "lint_completed": false,
+    "installable_debug_artifact_verified": false,
+    "device_execution_completed": false,
+    "production_release_verified": false,
+    "limitations": [
+      "Core and host-test passes do not establish a passing Android build.",
+      "Neither cancelled nor failed jobs establish application UI, wallpaper application, emulator, physical-device, performance or Play asset-pack installation verification.",
+      "Release preparation still requires all 730 approved artworks; these attempts validate a 14-artwork development snapshot."
+    ]
+  },
+  "next_required_validation": "Publish the focused RotationStore cross-module smart-cast correction, then build and test that exact new commit through application tests, lint, debug packaging and the configured ten-method device suite. Preserve all failed attempts as historical evidence.",
+  "source_remediation": {
+    "status": "prepared_for_hosted_compilation",
+    "file": "app/src/main/java/com/orihon/yoru/data/RotationStore.kt",
+    "sha256": "72b79fe3a86c059524d8e834e9b6b692a57e481acb40e1bc87ee6035572111ab",
+    "change": "Capture RotationState.lastDate in a local immutable value before the schema1 leap-date predicate; validation behavior is unchanged.",
+    "review": "Root inspected the focused diff; git diff --check passes.",
+    "local_android_compile": false,
+    "hosted_result": null
+  }
+}
