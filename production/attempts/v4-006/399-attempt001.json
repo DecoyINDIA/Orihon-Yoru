@@ -13,9 +13,9 @@
     1870
   ],
   "native_bytes": 2648880,
-  "status": "ingested_provisional_pending_fresh_independent_review",
-  "accepted_count_contribution": 0,
-  "catalogue_entry_created": false,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
   "original_prompt": {
     "file": "production/research/v4-006-prompts/399-attempt001.txt",
     "sha256": "3a74863b4b4bce513df7fb1c40c2349c18f879e0a1e7c40c278fa900f8678a6b"
@@ -36,11 +36,11 @@
   "external_reference_images_used": [],
   "provenance": {
     "file": "artwork/399/provenance.json",
-    "sha256": "c57a8ed3dcd0e2fbf33007c63dd7f454f6de50fde1c851017b760f960d7fb6ae"
+    "sha256": "aedc7e83669a7e455f7e3f2998bb0dc1b530eb68b6e0b266d2660fceb5cf0bcc"
   },
   "processing": {
     "file": "artwork/399/processing.json",
-    "sha256": "95e394a969b65f6cbaebfa8ad827521a25c0e5d4fca84a6e710ce4e725d1363f"
+    "sha256": "d2d929aff3b74ee8f92963ce976c6cb55ba77c196ed5bf6b4b9a13e75ecfe2bc"
   },
   "creator_review": {
     "file": "artwork/399/creator-review.json",
@@ -49,8 +49,24 @@
   },
   "review": {
     "file": "artwork/399/review.json",
-    "sha256": "01b91a30d42c26ae333887bc69eed1f68d0d27e4ee79c31265d0aad3d26362b4",
-    "status": "fresh_independent_verdict_pending"
+    "sha256": "22b96cf0f4cdebea4ef32e39b45c8bd8f544c590450b87e5cb11c36db23b1329",
+    "status": "approved_with_reservations"
   },
-  "publication_claimed": false
+  "publication_claimed": false,
+  "independent_root_review": {
+    "file": "artwork/399/independent-review-root.json",
+    "sha256": "03276cf61acf3c66eb7b5739cfac5c221a76c5ad698035ff2f3328d62dfc5f76",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_platform_review": {
+    "file": "artwork/399/independent-review-platform.json",
+    "sha256": "c5bce7377213f691977a5005f9e2df51d31790a6f1c3f25ecc1314b44a8a87ef",
+    "verdict": "accept_with_reservations",
+    "source_report": "production/evidence/v4-006-independent-platform-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/399/provisional-records.json",
+    "sha256": "4da5e477b1775c852460aaa21719b5d940325005530bd83c6a3b96547482e924"
+  },
+  "final_metadata_sha256": "f9b96ca566137970925a6d5d7314d42ad4f7311b674d7d6ed973d4e3d4276653"
 }

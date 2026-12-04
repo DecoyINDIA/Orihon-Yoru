@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "399",
+  "attempt": 1,
+  "title": "The Night Changes Shape",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T09:45:19.813391+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Separate direct inspection of the exact native master, actual thumbnail and all three comparison PNGs, followed by file/hash/geometry and decoded pixel-equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2648880,
+      "sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1657408,
+      "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 74050,
+      "sha256": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgb_identical_to_inspected_master": true,
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch006/399-attempt001/report.json",
+    "report_sha256": "5d827e8cfa32c355c5e8f6c849d6199c508785871f23b9f213d136c82f14903f",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch006/399-attempt001/399-9x16-comparison.png",
+        "sha256": "065de37fb4b14aaa2bb98b350a19a7c9cd35de4fe4a51e4e6341b377ac33dd97",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch006/399-attempt001/399-9x20-comparison.png",
+        "sha256": "7ba794e2a9ae43c716ac46c24c02e17bea96085a366db0fbb027de120d36471b",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch006/399-attempt001/399-9x22-comparison.png",
+        "sha256": "dd715d57a574a935edba535775ed54f799cd620e1596cb41df3df804acb1e5af",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "assessment": "The complete descending folded bolt and all principal village buildings remain within9:16,9:20 and9:22. Cropping changes peripheral cloud/foreground extent, not the focal relationship. The bright central line is deliberately active wallpaper content."
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "A continuous sharply returned ivory ribbon translates lightning into folded paper. Broad curved sheets and exposed edges make the surrounding storm material rather than a textured illustration.",
+    "The eye follows the angular descending ribbon from giant clouds to tiny lit houses, giving the image a strong scale relationship and narrative tension.",
+    "Soft grey, mauve and ivory replace the recurring blue-black palette. A few amber windows remain subordinate to the paper storm.",
+    "The continuous bolt and complete village remain legible in the thumbnail and every reviewed crop; the foreground layers add depth without extra decorative objects."
+  ],
+  "reservations": [
+    "The broad silver sheets and ivory lightning are brighter than many night wallpapers and may compete with white icons or large clocks.",
+    "This is theatrical paper weather, not a claim of physically accurate cloud or lightning structure.",
+    "Small warm houses beneath an enormous event are a recurring narrative device; collection comparison must check it against earlier small-city compositions.",
+    "The star opening is small and peripheral. The nocturnal reading also depends on the lit village and storm atmosphere."
+  ],
+  "criteria": {
+    "origami_authenticity": "The main lightning is a folded ribbon with continuous hard turns and returned surfaces.",
+    "overall_composition": "A long descending line links vast clouds to a tiny settled landscape.",
+    "material_craftsmanship": "Fine sheet grain, thin exposed edges and layered shadows are convincing.",
+    "colour_sophistication": "Grey-mauve, ivory and tiny amber accents keep the storm restrained.",
+    "spatial_relationships": "Overlapping storm sheets and small houses create powerful scale contrast.",
+    "emotional_impact": "The village beneath the luminous event conveys vulnerability and awe.",
+    "originality": "The particular continuous-ribbon weather composition is distinctive; global uniqueness is not certified.",
+    "visual_storytelling": "The visual path connects a vast event to inhabited windows.",
+    "after_dark_identity": "Star aperture, lit houses and nocturnal storm tones carry the theme.",
+    "wallpaper_functionality": "Narrative remains intact in crops, with explicit bright-centre icon competition.",
+    "artistic_distinction": "Material continuity between cloud, lightning and terrain is the strongest feature.",
+    "collection_contribution": "Adds theatrical large-scale weather with a lighter night palette."
+  },
+  "collection_condition": "Per-artwork approval only. Final acceptance and count advancement require the batch collection/coherence check, technical validation, catalogue integration and publication verification. This review does not establish global uniqueness.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "Rendered file review is not a physical craft demonstration or a proof of real-world foldability.",
+    "Crop sheets use matching placement geometry with Pillow filtering; they are not Android screenshots or proof of every launcher/OEM crop, icon layout or OLED response.",
+    "No artwork pixel edits or metadata framing changes were made by this review."
+  ]
+}

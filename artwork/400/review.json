@@ -1,0 +1,391 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "400",
+  "scene_title": "A Light No One Lit",
+  "attempt": 2,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after creator self-review, two creation-independent exact-image challenges and separately scoped collection comparisons. Remote publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "b9fd1686b7c1f7b542580ac613501ae37bd95157aa04ddad167ee70672c3dd64"
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "accept_with_reservations",
+      "scope": {
+        "native_images_visually_inspected": 5,
+        "actual_thumbnails_visually_inspected": 5,
+        "crop_comparison_panels_visually_inspected": 15,
+        "ratios": [
+          "9:16",
+          "9:20",
+          "9:22"
+        ],
+        "full_wallpaper_files_separately_visually_opened": false,
+        "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+        "previous_attempts_reviewed": false,
+        "full_collection_pair_review_in_this_pass": false,
+        "actual_android_device_captures_reviewed_in_this_pass": false,
+        "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+        "no_perfect_scores_assigned": true
+      },
+      "independence": {
+        "authored_these_concepts": false,
+        "authored_these_prompts": false,
+        "generated_these_images": false,
+        "read_creator_verdict_or_prompts_before_pixel_review": false,
+        "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+      },
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "7770fe1162af79cfd0b5c4d44f65e8faf5e53178af19e9dc44d9841a98969ed9"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+      "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "2d1581271b46f21643a56ab43cefcef62ff764304a2121cf377be5934374ba7d"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1770978,
+      "sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1169654,
+      "sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 53848,
+      "sha256": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Thin radial accordion gills converge on a continuously turned hollow sheet stem. Faceted cap rims and the visibly open rolled branch make paper engineering fundamental rather than a texture overlay.",
+    "overall_composition": "One large tilted gill canopy is balanced by three smaller caps at varying depths and a rolled branch above. Layered leaves occupy the entire frame while dark gaps provide rest.",
+    "material_craftsmanship": "Pleat spacing, cap thickness and open stem turns are readable at native scale. The second attempt reduces coarse crackle so subtle matte stock and structural edges dominate.",
+    "colour_sophistication": "Pale chartreuse and celadon are restrained to the gills and stems against desaturated violet and near-black leaves. Light is localized without neon outlines or particle decoration.",
+    "spatial_relationships": "Near leaves partly occlude the bases, smaller caps recede and the upper rolled branch crosses behind. Unequal scale and tilt avoid a flat repeated fan display.",
+    "emotional_impact": "The quiet unlit surroundings and weak living green light create private wonder at a small ecological scale. This is an artistic impression, not a measured brightness reconstruction.",
+    "originality": "The fictional mushroom group and paper branch were authored without source photography. Primary text on fungal light informed the premise, not an exact species, habitat or copied composition.",
+    "visual_storytelling": "A world that emits its own local light is shown through illuminated gills and surrounding darkness. No claim of observed spore dispersal, insect behaviour or species physiology is made by the pixels.",
+    "after_dark_identity": "Soft local light emerging from the gills becomes visible against a deeply dark surrounding floor. Night is intrinsic to this visibility relationship rather than supplied by a decorative moon.",
+    "wallpaper_functionality": "All major cap rims and stem relationships remain in all three actual crops after recomposition. The actual thumbnail retains the accordion structure and four-cap hierarchy; distant foliage becomes subdued.",
+    "artistic_distinction": "Fungal gills are interpreted through actual concertina paper logic, with the rolled branch and curling stems making a coherent material ecosystem. The luminous rhythm is quiet rather than fantastical spectacle.",
+    "collection_contribution": "Adds a non-flowering fungal subject, local green biological light and a close view with occupied upper leaves. It still uses dark foliage and violet shadows, which should remain a curatorial consideration."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch006/400-attempt002/report.json",
+    "crop_report_sha256": "54b25b3456ff66db31ac49b70c5c17eff63e45afac42a559fa36832ecf6c2938",
+    "source_sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+    "metadata_sha256_at_render": "dcab47a3dbf48cc9ac137333d01e44d3fe233f6831297ff6e5fb69c5f632ced8",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "400-9x16-comparison.png",
+        "sha256": "7b8e850e88166c6cfb5b164d650c5105e2ddbf69c586912dd93a582b97598a78",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "400-9x20-comparison.png",
+        "sha256": "0950e7823a82fa0b7782ab2c67f3ecdb461370d053339cf87be57310c270dc39",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "400-9x22-comparison.png",
+        "sha256": "2fd60bbcf68863dfad08c8f0fcdbbded1e30a32cae143d862b1dcb01cdd60aa5",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The complete main cap begins near the upper-quarter boundary and all four caps and major stem relations survive. Secondary outer leaves and foreground depth are reduced.",
+      "9:20": "Near-native composition retains full caps, rolled branch opening and layered forest-floor relationships.",
+      "9:22": "All principal cap rims have real side clearance; the first attempt’s clipping risk is resolved. Secondary leaves continue beyond the edges intentionally."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Crop evidence binds provisional metadata. Approval/status text changed at integration; image bytes and focal point remain unchanged."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.104119212962963
+  },
+  "reservations": [
+    "Green light strength and distribution are artistically interpreted, not a quantitative reconstruction of a named species.",
+    "The smoother rear caps and small foliage are less explicitly folded than the main accordion gills and rolled branch.",
+    "Stem bases are partly occluded by leaves as part of the scene; no hidden anatomical or folding construction is certified.",
+    "Fine dark leaves may merge on dim or OLED displays, which have not been tested.",
+    "The upper rolled branch and leaf folds are visually occupied; main gills sit close to the upper-quarter boundary in 9:16.",
+    "Dark foliage and violet shadows recur elsewhere; the fungal gill structure and local light supply the distinctive contribution.",
+    "A large glowing mushroom surrounded by smaller mushrooms is a familiar fantasy composition. Its strong folded anatomy justifies this instance, but a series of similar luminous forest centres would weaken originality.",
+    "The background leaves include naturalistic vein detail and very dark recesses; the folded main subjects carry more craft evidence than every leaf. Some shadow detail may be less visible on dim displays; no actual device/OLED test is claimed.",
+    "A large luminous mushroom surrounded by smaller ones is a familiar fantasy composition; the paper gill engineering is what distinguishes this execution.",
+    "The luminous intensity is an artistic invention, not a claim about a real species or biological light level.",
+    "Some leaves are more naturalistic and softly lit than the clearly constructed gills, stem and rolled branch.",
+    "Very dim background foliage is distinguishable in these files but remains subject to actual OLED/display verification.",
+    "At9:16 the top of the cap approaches the upper-quarter guide; different clock placements or extra device zoom are not certified."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "9e6a83fc6791b3a86757a64f1b44f2597656d850816fe7487008444c757ccb62",
+  "required_next_step": "Root records and publishes the verified art batch. Device/display limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "97ab77ff0c4cd46ca8684850b6f3b18f7c250a27ec4004445b34a9ba560783fe",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "5f8457956b58c09a1cc56292aaabd3baa2d800a0551be476a3bf07a0c3929a5b",
+    "scope": "Original metadata, review, processing, provenance and current-attempt exact text before integration."
+  },
+  "creator_review_reservations": [
+    "Green light strength and distribution are artistically interpreted, not a quantitative reconstruction of a named species.",
+    "The smoother rear caps and small foliage are less explicitly folded than the main accordion gills and rolled branch.",
+    "Stem bases are partly occluded by leaves as part of the scene; no hidden anatomical or folding construction is certified.",
+    "Fine dark leaves may merge on dim or OLED displays, which have not been tested.",
+    "The upper rolled branch and leaf folds are visually occupied; main gills sit close to the upper-quarter boundary in 9:16.",
+    "Dark foliage and violet shadows recur elsewhere; the fungal gill structure and local light supply the distinctive contribution."
+  ],
+  "platform_review_reservations": [
+    "A large glowing mushroom surrounded by smaller mushrooms is a familiar fantasy composition. Its strong folded anatomy justifies this instance, but a series of similar luminous forest centres would weaken originality.",
+    "The background leaves include naturalistic vein detail and very dark recesses; the folded main subjects carry more craft evidence than every leaf. Some shadow detail may be less visible on dim displays; no actual device/OLED test is claimed."
+  ],
+  "root_review_reservations": [
+    "A large luminous mushroom surrounded by smaller ones is a familiar fantasy composition; the paper gill engineering is what distinguishes this execution.",
+    "The luminous intensity is an artistic invention, not a claim about a real species or biological light level.",
+    "Some leaves are more naturalistic and softly lit than the clearly constructed gills, stem and rolled branch.",
+    "Very dim background foliage is distinguishable in these files but remains subject to actual OLED/display verification.",
+    "At9:16 the top of the cap approaches the upper-quarter guide; different clock placements or extra device zoom are not certified."
+  ],
+  "criteria_scope": "The original twelve criterion entries are creator observations. Root provides its own twelve-criterion assessment in its unchanged authored record. Platform’s separate findings are retained in its exact extraction and complete source report; no joint authorship or blind root review is invented.",
+  "collection_review": {
+    "file": "catalogue/v4-batch006-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch006-root-overview.json",
+      "sha256": "9fed571fceff44caa1fe10ec4059465b5a7873e0fe2a67e4b8149b7fd2c90f71"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch006-independent-review.json",
+      "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec"
+    },
+    "scope": "Root inspected four overviews and28pairs; android reviewer inspected four overviews and40pairs. No new sheet inspection is claimed by the integrating creator."
+  }
+}

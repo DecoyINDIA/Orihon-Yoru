@@ -1,0 +1,713 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-04T09:55:15.147874+00:00",
+  "reviewer": "/root/android_recovery_review",
+  "role": "Creation-independent collection challenge; reviewer did not propose or generate 396-400",
+  "non_blind_disclosure": "Reviewer inherited prior collection context and had reviewed some earlier works. This was not a blind review. Current judgments were formed from actual complete-frame pixels; prompts and prior candidate review verdicts were not used to decide this challenge.",
+  "scope": "Exactly 34 approved active artworks plus provisional 396-400. No catalogue, metadata, artwork, ledger, frozen engineering, status promotion or publication changes.",
+  "verdict": "No material compositional duplicate or weak collection contribution requiring rejection/reopening was found among 396-400 in this bounded challenge.",
+  "authority": "Reviewer could reject or request reopening. Passing this collection check does not grant owner approval or replace individual art/crop review.",
+  "counts": {
+    "approved": 34,
+    "provisional": 5,
+    "total": 39,
+    "computed_pairs": 741,
+    "human_targeted_pairs": 40,
+    "overview_sheets_viewed": 4,
+    "pair_sheets_viewed": 10
+  },
+  "scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "067",
+    "259",
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "373",
+    "374",
+    "375",
+    "376",
+    "378",
+    "379",
+    "380",
+    "381",
+    "382",
+    "383",
+    "384",
+    "385",
+    "386",
+    "387",
+    "388",
+    "389",
+    "390",
+    "391",
+    "392",
+    "393",
+    "394",
+    "395",
+    "396",
+    "397",
+    "398",
+    "399",
+    "400"
+  ],
+  "explicitly_excluded": [
+    "401",
+    "402",
+    "403",
+    "404",
+    "405"
+  ],
+  "computational_screen": {
+    "exact_encoded_duplicate_groups": [],
+    "exact_decoded_pixel_duplicate_groups": [],
+    "method": "All 741 pairs computed using the existing review_similarity.py. First two whole-frame and lower-three-quarters neighbors per candidate yielded 16 unique pairs; semantic/formal comparisons selected after overview inspection expanded the human set to 40.",
+    "interpretation": "Hash distances and color-grid differences nominate comparisons; they are not semantic or global originality judgments."
+  },
+  "rendering_scope": "Overview and pair panels are complete processed wallpaper.webp frames uniformly downscaled to at most 180 by 400 pixels, with labels outside the art. They are not app thumbnail.webp images, aspect-ratio crop previews or native master detail views.",
+  "candidate_verdicts": [
+    {
+      "scene_id": "396",
+      "title": "Under the Returning Tide",
+      "verdict": "Pass collection-coherence challenge; no collection-level reopen",
+      "contribution": "A warm, freely suspended octopus within a deep kelp passage adds a distinct marine motion and enclosure. The small star-bearing surface opening provides a different night relationship from the ice-covered whale and isolated jellyfish.",
+      "reservations": "The central colored animal inside cool dark foliage is already a recognizable collection family. Avoid multiplying this framing without a comparably distinct spatial idea. This review does not recheck native tentacle anatomy or aspect-ratio crops."
+    },
+    {
+      "scene_id": "397",
+      "title": "Three Ways Home",
+      "verdict": "Pass collection-coherence challenge; no collection-level reopen",
+      "contribution": "The overhead triad, diagonal crossing bands and human movement add a strong alternative to the recurring low subject beneath open sky. Rain and reflections serve an inhabited street narrative.",
+      "reservations": "Yellow/cream/plum accents echo existing warm domestic objects, while wet amber reflections recur in 369 and 372. The different viewpoint and three-way organization make the recurrence acceptable here."
+    },
+    {
+      "scene_id": "398",
+      "title": "Before the First Knock",
+      "verdict": "Pass collection-coherence challenge; no collection-level reopen",
+      "contribution": "The baker, bread, table and oven introduce purposeful solitary work. This extends the human range beyond dancing and sleeping while retaining the collection's folded architecture and quiet nighttime mood.",
+      "reservations": "Grey-brown rooms with one golden light pool are already familiar, especially 367. The active figure is the decisive contribution; future warm interiors should change more than furnishings."
+    },
+    {
+      "scene_id": "399",
+      "title": "The Night Changes Shape",
+      "verdict": "Pass collection-coherence challenge; no collection-level reopen",
+      "contribution": "The central broken lightning path, opposing storm folds and tiny inhabited horizon produce a new sense of pressure and scale. The dominant pale sky also varies the collection's generally darker full-frame balance.",
+      "reservations": "This is the strongest formal recurrence candidate: large sweeping paper planes relate to 371, 388, 384 and 380. The storm remains distinct, but another oversized folded-sky composition would need a more radical structural departure. The village is necessarily small at overview scale; native and crop readability remain separate reviews."
+    },
+    {
+      "scene_id": "400",
+      "title": "A Light No One Lit",
+      "verdict": "Pass collection-coherence challenge; no collection-level reopen",
+      "contribution": "The low view into luminous green gills, twisting rooted stalk and smaller fungi establishes a distinct forest-floor night scene. The light belongs to the living subject and reorganizes the dark habitat around it.",
+      "reservations": "A bright radial organic subject inside dark surroundings recurs in 368, 259 and 386; dense leaves also recur in 382 and 396. The rooted cluster, low viewpoint and green self-light distinguish this work, but the bright-organism portrait family is now well represented."
+    }
+  ],
+  "collection_reservations": [
+    "Dark habitat plus a bright organic focal point is increasingly common. Future work should vary its viewpoint, spatial hierarchy and human or environmental relationship.",
+    "Sweeping folded natural planes now recur across aurora, wave, terrain and storm. They remain distinguishable here; merely changing weather or hue would not be enough for future additions.",
+    "Warm localized light is a coherent motif but is already well established in urban and interior scenes. Human action in 397 and 398 is a useful expansion.",
+    "The five candidates reduce reliance on the earlier low-subject/open-sky layout through an overhead crossing, densely inhabited frame, interior workspace and full-frame storm."
+  ],
+  "overview_sheets": [
+    {
+      "file": "overview-001.png",
+      "sha256": "2bb32e8ce437d7852aba7ba7c6832023cd988fe8bef976339d031512efd0f11a",
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "c99f4ced0303399417aa4d7d08335622483b0481fde8d49cf4a442f2dd0b1b09",
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "6c803450c7b45cdba01c0e37387420f49541b9f0e54e04fddb8327994095ea4c",
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-004.png",
+      "sha256": "62ece1fac6352c659e5776403b8119b3f2c6cabd2007bc88aee9d8c53ab4acf6",
+      "actually_viewed": true
+    }
+  ],
+  "targeted_sheets": [
+    {
+      "file": "targeted-pairs-001.png",
+      "sha256": "5ada7d907b3f2daa6eda85d81818071a73b40903db569a41c0fbe037ed91a63c",
+      "pairs": [
+        {
+          "a": "379",
+          "b": "396"
+        },
+        {
+          "a": "368",
+          "b": "396"
+        },
+        {
+          "a": "369",
+          "b": "396"
+        },
+        {
+          "a": "375",
+          "b": "396"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-002.png",
+      "sha256": "acd7b6af438e5ea22da8ed0cf222ba465fb07ca9c6878358d318359b47920219",
+      "pairs": [
+        {
+          "a": "385",
+          "b": "397"
+        },
+        {
+          "a": "368",
+          "b": "397"
+        },
+        {
+          "a": "395",
+          "b": "397"
+        },
+        {
+          "a": "378",
+          "b": "398"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-003.png",
+      "sha256": "b4a3879fedb382687a00375a782b7935b9b2b14b38225c81c69abed873e86499",
+      "pairs": [
+        {
+          "a": "394",
+          "b": "398"
+        },
+        {
+          "a": "376",
+          "b": "399"
+        },
+        {
+          "a": "398",
+          "b": "399"
+        },
+        {
+          "a": "037",
+          "b": "399"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-004.png",
+      "sha256": "f721e6fb35a4a5f683c08a7dedeedff0cb67bdb7adec2742718eb0af458db111",
+      "pairs": [
+        {
+          "a": "395",
+          "b": "400"
+        },
+        {
+          "a": "379",
+          "b": "400"
+        },
+        {
+          "a": "385",
+          "b": "400"
+        },
+        {
+          "a": "013",
+          "b": "400"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-005.png",
+      "sha256": "4408f31bd7f8aac60eacab769da2cdd63537e9744cd30b32e6c10061cf25786b",
+      "pairs": [
+        {
+          "a": "373",
+          "b": "396"
+        },
+        {
+          "a": "382",
+          "b": "396"
+        },
+        {
+          "a": "396",
+          "b": "400"
+        },
+        {
+          "a": "385",
+          "b": "396"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-006.png",
+      "sha256": "dece2238f136ae5dc68cd10fc6769df0a52052b26582c6425fd76ac3749d160f",
+      "pairs": [
+        {
+          "a": "376",
+          "b": "396"
+        },
+        {
+          "a": "369",
+          "b": "397"
+        },
+        {
+          "a": "372",
+          "b": "397"
+        },
+        {
+          "a": "394",
+          "b": "397"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-007.png",
+      "sha256": "1f63ac91b67d5e94b14642d1d5525b08325eb5a05fced868cbef0675629cc0c0",
+      "pairs": [
+        {
+          "a": "390",
+          "b": "397"
+        },
+        {
+          "a": "397",
+          "b": "399"
+        },
+        {
+          "a": "367",
+          "b": "398"
+        },
+        {
+          "a": "381",
+          "b": "398"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-008.png",
+      "sha256": "1fc8976481aa376ee25e12e8dd876ddcddedca90de862f8fe1c3f77d87df892b",
+      "pairs": [
+        {
+          "a": "379",
+          "b": "398"
+        },
+        {
+          "a": "390",
+          "b": "398"
+        },
+        {
+          "a": "371",
+          "b": "399"
+        },
+        {
+          "a": "388",
+          "b": "399"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-009.png",
+      "sha256": "6d9d68d238c31055181cb6b6f63426c55406c8618ff036d64e899cbe2028ed08",
+      "pairs": [
+        {
+          "a": "384",
+          "b": "399"
+        },
+        {
+          "a": "380",
+          "b": "399"
+        },
+        {
+          "a": "392",
+          "b": "399"
+        },
+        {
+          "a": "368",
+          "b": "400"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-010.png",
+      "sha256": "dec4847c4494cab6b9efe2c73286b5fb97fb081edcc985e6f9d9353fde1e2e39",
+      "pairs": [
+        {
+          "a": "386",
+          "b": "400"
+        },
+        {
+          "a": "259",
+          "b": "400"
+        },
+        {
+          "a": "382",
+          "b": "400"
+        },
+        {
+          "a": "383",
+          "b": "400"
+        }
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "exact_pairs_actually_viewed": [
+    {
+      "a": "379",
+      "b": "396",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A dancing human pair in a sparse violet room versus a suspended octopus within a dense kelp passage; shared central emphasis is not a repeated composition."
+    },
+    {
+      "a": "368",
+      "b": "396",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both are marine life with radiating appendages. The translucent pink jellyfish portrait and the opaque coral octopus within a deep green habitat differ in material, motion, enclosure and scale."
+    },
+    {
+      "a": "369",
+      "b": "396",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The tram street and underwater corridor both use enclosing side planes, but their route, subject, depth, light and emotional register are distinct."
+    },
+    {
+      "a": "375",
+      "b": "396",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The framed shore inside an envelope is an intimate nested still life; the kelp passage places the viewer directly in an inhabited underwater space."
+    },
+    {
+      "a": "385",
+      "b": "397",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A single pale deer and its reflection occupy horizontal dark water; three umbrellas and visible legs move across diagonal street markings from overhead."
+    },
+    {
+      "a": "368",
+      "b": "397",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A large translucent organic bell is not a repetition of three opaque, separated umbrella canopies within a patterned rainy street."
+    },
+    {
+      "a": "395",
+      "b": "397",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The gecko climbs a vertical house wall toward a warm window; the umbrella trio spreads across an overhead pavement field. Similar light-dark distribution does not preserve the scene structure."
+    },
+    {
+      "a": "378",
+      "b": "398",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The winged red figure above water and the baker at a table have distinct action and spatial construction despite a similar midframe focal zone."
+    },
+    {
+      "a": "394",
+      "b": "398",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "This is the closest lower-region metric pair. Both use grey architecture and warm everyday details, but suspended laundry viewed upward and a working baker viewed into a room tell different stories."
+    },
+    {
+      "a": "376",
+      "b": "399",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "An intimate frog-and-drop encounter under rain differs from a monumental storm split by lightning above a very small village; scale and viewpoint are opposite."
+    },
+    {
+      "a": "398",
+      "b": "399",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both use large curved paper planes overhead. In 398 those planes enclose a human workspace; in 399 they form an overwhelming weather field organized around a broken vertical light path."
+    },
+    {
+      "a": "037",
+      "b": "399",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A foreground lamp-lit paper boat on dark water and a tiny village beneath an immense lightning path have different scale, negative space and meaning."
+    },
+    {
+      "a": "395",
+      "b": "400",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The metric neighbor shares a vertical living subject with a bright focus. A gecko hunting beside an architectural light and a cluster of luminous fungi in leaf litter remain materially distinct."
+    },
+    {
+      "a": "379",
+      "b": "400",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A human dance in open room space and densely enclosed forest-floor fungi share only broad focal placement."
+    },
+    {
+      "a": "385",
+      "b": "400",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The upright white deer in an open watery setting differs from the twisting green stalk and radial gills enclosed by layered leaves."
+    },
+    {
+      "a": "013",
+      "b": "400",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A vertical beacon above water and a luminous mushroom stalk share an elementary upright silhouette; surrounding geometry, source of light and scale are different."
+    },
+    {
+      "a": "373",
+      "b": "396",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both underwater animals are retained as a family. The whale is monumental and cool, suspended under ice in open dark water; the smaller warm octopus moves through an enclosed kelp-and-rock passage."
+    },
+    {
+      "a": "382",
+      "b": "396",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both have warm-colored animals framed by cool foliage. The ant procession is grounded on a diagonal leaf path; the octopus is alone and freely suspended in a deeper underwater corridor."
+    },
+    {
+      "a": "396",
+      "b": "400",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both new works use dense organic framing. The coral octopus moves laterally in open water below a star-bearing surface aperture; the luminous fungi rise vertically from a tightly packed forest floor."
+    },
+    {
+      "a": "385",
+      "b": "396",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A deer standing in shallow reflective water and an octopus suspended inside the water column do not repeat posture, atmosphere or spatial depth."
+    },
+    {
+      "a": "376",
+      "b": "396",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Plant-framed nocturnal wildlife recurs, but the frog waits at a basin edge beneath a poised droplet while the octopus moves through the water. The dominant leaf shapes and color hierarchy differ."
+    },
+    {
+      "a": "369",
+      "b": "397",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Rain and amber urban reflections recur. The receding tram street with one vehicle contrasts with the flattened overhead crossing and three human directions."
+    },
+    {
+      "a": "372",
+      "b": "397",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both show wet paving and warm reflections. Empty closed stalls beneath an enclosing canopy and the inhabited umbrella crossing differ in viewpoint, rhythm and narrative."
+    },
+    {
+      "a": "394",
+      "b": "397",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The yellow/cream everyday objects make a real palette echo. Laundry hanging against upward-facing architecture and umbrellas carried across a downward-facing crossing differ in gravity, movement and composition."
+    },
+    {
+      "a": "390",
+      "b": "397",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "The enclosed radial roof arrangement and the open diagonal crossing provide distinct urban geometries and human presence."
+    },
+    {
+      "a": "397",
+      "b": "399",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both depict weather, but 397 locates human-scale motion within rain while 399 makes a tiny settlement subordinate to an immense sky. Their scale and emotional pressure are different."
+    },
+    {
+      "a": "367",
+      "b": "398",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "This is the strongest warm-interior semantic comparison. Both use folded ceilings and a golden light pool; the library descent and empty chair differ from the clearly legible baker, bread, table and oven."
+    },
+    {
+      "a": "381",
+      "b": "398",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both offer domestic intimacy. The isolated sleeping figure in cool window light and the upright baker engaged in warm-lit work are distinct actions and room structures."
+    },
+    {
+      "a": "379",
+      "b": "398",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both include human activity indoors. The open dance duet and the single worker bound to a table and oven have different gestures, colors, equipment and social meaning."
+    },
+    {
+      "a": "390",
+      "b": "398",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Warm domestic windows recur, but the exterior rooftop enclosure and the inhabited working interior have different scale, viewpoint and focus."
+    },
+    {
+      "a": "371",
+      "b": "399",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Sweeping paper sky planes are a substantial family resemblance. The aurora forms one translucent diagonal veil over reflective water; the storm uses opaque competing folds and a central descending lightning fracture."
+    },
+    {
+      "a": "388",
+      "b": "399",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both make large curved folds dominant. The architectural iris is a stable radial aperture; the storm is an asymmetric layered field with a zigzag light path and a small settlement."
+    },
+    {
+      "a": "384",
+      "b": "399",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A bright zigzag through folded matter recurs. The ember fissure recedes along dark ground while the lightning descends through a pale sky; viewpoint, light balance and inhabited scale distinguish them."
+    },
+    {
+      "a": "380",
+      "b": "399",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Large curved planes embody natural force in both. A single green wave curl and the alternating pale storm folds have distinct silhouette, light and directional rhythm."
+    },
+    {
+      "a": "392",
+      "b": "399",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both place a bright sky event above a small landscape. The warm radial flare with open surrounding space contrasts with the narrow fractured lightning and densely packed storm planes."
+    },
+    {
+      "a": "368",
+      "b": "400",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both glowing-life works have a radial underside and smaller companions. The floating translucent jellyfish and rooted opaque mushroom cluster differ in material, attachment, motion, palette and habitat."
+    },
+    {
+      "a": "386",
+      "b": "400",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 1,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A bright living subject enclosed by dark foliage is a real recurrence. The projecting cream flower and visiting moth differ from the upward green fungi, low viewpoint and self-lit gills."
+    },
+    {
+      "a": "259",
+      "b": "400",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 2,
+      "verdict": "No material compositional duplication observed",
+      "observation": "A radial organic subject on a stem recurs. The isolated white flower against nearly black space and the clustered green fungi embedded in leaf litter have distinct framing, geometry and light behavior."
+    },
+    {
+      "a": "382",
+      "b": "400",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 3,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Dense dark foliage and repeated smaller living forms recur. The ants follow a diagonal route; the fungi create a vertical hierarchy around illuminated radial gills."
+    },
+    {
+      "a": "383",
+      "b": "400",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 4,
+      "verdict": "No material compositional duplication observed",
+      "observation": "Both are close vertical life studies in dark habitats. The cicada emergence along a tree trunk and the rooted mushroom cluster differ in action, silhouette, texture and organization."
+    }
+  ],
+  "validation": {
+    "all_118_original_snapshot_files_still_match": true,
+    "all_overlay_input_files_still_match": true,
+    "pair_sheet_source_panel_matches": 80,
+    "panel_match_method": "Each of the 80 PNG art panels was compared pixel-for-pixel with the bound source WEBP after the documented uniform RGB/Lanczos downscale; all matched."
+  },
+  "bound_artifacts": {
+    "source-snapshot.json": "fa3e96f964f2acae91730b0db19dd5a734ff5d3e9d6b8af0a208aea4018e34f9",
+    "similarity.json": "5eb2ece9ef7764cadc98d57b6db18b04746fcd959d1bb869af36dd8b0158682c",
+    "targeted-pairs.json": "b41db57ba6c8ab3a02706506a1cf771d066d2c2d5a7241e1cd80d8d85ca063fe",
+    "helpers/prepare_overlay.py": "21e8965706dab9b86741c279f95a64cac40e1c0879562300cd9dd7caa62069af",
+    "helpers/prepare_targeted_pairs.py": "dda173a1b93c63bd420efb4f955f3a0885b96549829fe8f6fb4bb3d0647a75e4",
+    "helpers/finalize_review.py": "ede52d2401f6c3fdf808a7c6aa42d9125a3fb07b421bd17f562b202eabf6c162"
+  },
+  "limitations": [
+    "741 pairs were computed, not all individually viewed side by side. Human comparison covered the 40 explicitly listed pairs plus all 39 frames in four overviews.",
+    "No claim of global originality, legal clearance, owner approval, or native-detail reapproval of the 39 works.",
+    "No new thumbnail, phone crop, dark-display, anatomy-at-native-resolution or device wallpaper test was performed in this collection-only review.",
+    "A collection pass does not promote provisional artwork or authorize publication."
+  ]
+}

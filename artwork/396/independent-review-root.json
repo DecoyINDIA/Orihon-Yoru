@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "396",
+  "attempt": 2,
+  "title": "Under the Returning Tide",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T09:45:19.086814+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Separate direct inspection of the exact native master, actual thumbnail and all three comparison PNGs, followed by file/hash/geometry and decoded pixel-equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2251463,
+      "sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1619486,
+      "sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 88914,
+      "sha256": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgb_identical_to_inspected_master": true,
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch006/396-attempt002/report.json",
+    "report_sha256": "cc77e3fafea6748d4100b00ea2493158039b655ea9d7db12624797e96030c58a",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch006/396-attempt002/396-9x16-comparison.png",
+        "sha256": "769c62792af045fe3c4f4609a7f29c0d77f4cb97c23d4f8bba6e9ffe77cbccd8",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch006/396-attempt002/396-9x20-comparison.png",
+        "sha256": "3f5a9e44b150e3a73d465850d43d333b8536a81ab237eb55b810f410be39bc8d",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch006/396-attempt002/396-9x22-comparison.png",
+        "sha256": "9f2119cdb3c8a6b3012670cfbea9591210b8a66d4616ce1169587044ddc68a6f",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "assessment": "All visible orange arm tips and the mantle remain complete at9:16,9:20 and9:22.9:16 removes upper and lower peripheral framing;9:22 trims side kelp and rocks while retaining the primary animal and star/water relationship."
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "The orange octopus reads as a constructed paper animal: folded ribbon arms, returned cream undersides, angular eye surround and a layered faceted mantle.",
+    "Twisting olive kelp creates an enclosing frame and several depth scales; the small receding fronds and descending ravine prevent the subject from floating on an empty backdrop.",
+    "Orange, subdued olive and deep teal establish a controlled complementary relationship. The star opening and folded water boundary make the nocturnal setting explicit.",
+    "The central silhouette and separate curled arm tips remain legible in the actual360x800 thumbnail and complete in all three viewed crops."
+  ],
+  "reservations": [
+    "The mantle and pale suckers are softer and more model-like than the strongly folded arms. Fine branching surface marks recur across the collection.",
+    "The visible star opening from below the water is a theatrical paper-diorama convention, not a physically verified underwater optical view.",
+    "The bright kelp and wave boundary occupy part of the upper field; this is not an identical blank clock zone across display ratios.",
+    "Detailed dark rocks and fine distant kelp remain visible in the rendered review but require eventual OLED/device confirmation."
+  ],
+  "criteria": {
+    "origami_authenticity": "Ribbon folds and returned undersides govern the main animal rather than texture alone.",
+    "overall_composition": "A suspended focal animal sits within a descending kelp-and-rock enclosure.",
+    "material_craftsmanship": "Thin kelp edges, arm folds and layered terrain are convincing; the head and suckers are the softer parts.",
+    "colour_sophistication": "Orange is limited to the animal against olive and deep teal.",
+    "spatial_relationships": "Foreground fronds, middle animal and receding ravine establish distinct scales.",
+    "emotional_impact": "The open arms and enclosing darkness suggest alertness and quiet movement.",
+    "originality": "A distinct current composition; this does not certify global uniqueness.",
+    "visual_storytelling": "The animal crosses an underwater clearing beneath a theatrical star opening.",
+    "after_dark_identity": "Stars, dark water and selective cool illumination carry the night setting.",
+    "wallpaper_functionality": "Main silhouette survives all three actual crop comparisons and the thumbnail.",
+    "artistic_distinction": "Expressive curled paper arms and the enclosed vertical ravine carry the work.",
+    "collection_contribution": "Adds an underwater animal story; recurrent fine veining remains a collection watchpoint."
+  },
+  "collection_condition": "Per-artwork approval only. Final acceptance and count advancement require the batch collection/coherence check, technical validation, catalogue integration and publication verification. This review does not establish global uniqueness.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "Rendered file review is not a physical craft demonstration or a proof of real-world foldability.",
+    "Crop sheets use matching placement geometry with Pillow filtering; they are not Android screenshots or proof of every launcher/OEM crop, icon layout or OLED response.",
+    "No artwork pixel edits or metadata framing changes were made by this review."
+  ]
+}

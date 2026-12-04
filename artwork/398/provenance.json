@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "scene_id": "398",
+  "attempt": 2,
+  "title": "Before the First Knock",
+  "creation_method": "Built-in image_gen edit of the exact creator-rejected attempt1 native using the saved original prompt and any recorded edit prompt. One complete portrait artwork.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-b549e18e-37b0-4c72-86ff-8298a7bf6a17.png",
+    "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2032813,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/398-attempt001.txt",
+    "sha256": "0903479059d99b7b1dde70f3db2f613dd5d4c43b6e9c10e88480bb8db34f4bea"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "b2bbbca3cefb030bc52e050628fd74f9a12c4dabbd22c14e8896868691d78955",
+    "original_record": "production/research/v4-006-prompts/398-attempt002.txt"
+  },
+  "concept": "An origami baker quietly prepares folded loaves in an enclosed paper bakery while a narrow window still holds the night.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only listed source text and explicitly scoped primary-paper search highlights were read. No external photograph, artist image, diagram or asset was opened or copied. Unreferenced concepts are invented.",
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "derivatives": "Full native lossless WebP with exact decoded RGBA equality and quality95 LANCZOS thumbnail. No local native resize, upscale, composition crop or creative pixel edit.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "03977cf714df054fac01c55d4f328b1cef45ef18e3c9633d1ac0f33e10bdfe21",
+  "review_scope": "Creator self-review, separate creation-independent platform/root exact-pixel challenges and separately scoped root/android collection reviews. Root explicitly authorized integration; no human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "limitations": [
+    "Fictional generative folded-paper interpretation; not a physical crease pattern, scientific species certificate or actual event record.",
+    "No human-owner approval or global originality guarantee."
+  ],
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-9e8fa659-ac6e-4cae-b45b-4e834a8b2bde.png",
+    "sha256": "661b6fed3339453d11b14d1ee970ea76d1210e8ea75c39b181aeda5a3ce5aca9",
+    "local_archive": "build/artwork-rejections/398-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-006/398-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native; not external source imagery."
+  },
+  "publication_claimed": false,
+  "owner_directive_check_before_final_integration": {
+    "remote_main_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_text_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-art restrictions; preserve exact013.",
+    "scope": "Read-only refresh before final integration; root owns ledger acknowledgement and publication."
+  },
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "1c298da3556bf2f9ca7f8d8f4b8ca0e4a77b26d58e4a8649511578266f79bbd9",
+    "scope": "Original metadata, review, processing, provenance and current-attempt exact text before integration."
+  },
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "5b8ea3afb00b49295849c9f88cff4e56729fd0968f55ba7876aeff48538d6424",
+      "role": "Historical creator self-review; byte-preserved and not independent."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "6b7c3e69dbc688c3a4c81eea8dfe6e1a31fd6c359076f0fb3c9da470cd8bfe6c",
+      "role": "Exact extraction of the platform reviewer-authored report; original full report is preserved separately."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "7e35d188f7b0f0034c4277b300f86b18f1b30d26a1d466a121adcab499be46bf",
+      "role": "Root-authored creation-independent, explicitly non-blind actual-pixel review; byte-preserved."
+    }
+  ],
+  "collection_challenges": [
+    {
+      "file": "catalogue/v4-batch006-root-overview.json",
+      "sha256": "9fed571fceff44caa1fe10ec4059465b5a7873e0fe2a67e4b8149b7fd2c90f71",
+      "scope": "Root directly displayed all4 full-frame overview sheets and7 targeted sheets containing28distinct pairs. Sheets002–004 were not displayed by root in this pass; the separate creation-independent reviewer inspected all10sheets/40pairs."
+    },
+    {
+      "file": "catalogue/v4-batch006-independent-review.json",
+      "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec",
+      "scope": "Creation-independent, non-blind comparison: four complete-frame overviews and forty selected pairs; no native/crop reapproval."
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "398",
+  "attempt": 2,
+  "title": "Before the First Knock",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and any edit prompts, issued generation, performed deterministic ingestion and reviewed the actual native, thumbnail and all three crop comparisons. This is not independent artistic review.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-b549e18e-37b0-4c72-86ff-8298a7bf6a17.png",
+    "artwork/398/thumbnail.webp",
+    "build/reports/v4-crops/batch006/398-attempt002/398-9x16-comparison.png",
+    "build/reports/v4-crops/batch006/398-attempt002/398-9x20-comparison.png",
+    "build/reports/v4-crops/batch006/398-attempt002/398-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed the native output returned by imagegen; local master subsequently verified byte-identical. No separate whole-wallpaper display is claimed beyond exact equality and its actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2032813,
+      "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1371802,
+      "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 42942,
+      "sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b"
+    }
+  },
+  "metadata_sha256_at_review": "d1d35558731cb1d9c24747ec53d999c5791f22f3eeb8093ac09efe047384f2f2",
+  "criteria": {
+    "origami_authenticity": "Connected shoulder, elbow and cuff folds, angular apron layers, folded cap and simple paper hands make the baker unmistakably paper. Opened loaf slits and turned table edges extend the medium into the working scene.",
+    "overall_composition": "The inclined head, two hands and near loaf make a compact visual triangle, balanced by the oven opening. Large vault folds occupy the upper frame and the quiet floor gives the complete pose room.",
+    "material_craftsmanship": "Thin cuffs, apron flaps, bread layers and table returns are convincing. Some oven and wall planes can still read as masonry or a carefully lit miniature, although the principal figure is clearly constructed from paper.",
+    "colour_sophistication": "Charcoal-grey, slate and ivory now carry most of the scene; restrained oven amber lights hands, bread and floor. Some warm beige remains, but the second version avoids the first attempt’s evenly bright brown studio cast.",
+    "spatial_relationships": "Near floor, freestanding figure and table, recessed oven, shelves and enclosing vault create a compact working interior with real occlusion and contact shadows.",
+    "emotional_impact": "The absorbed pose makes unseen preparatory work feel dignified and intimate. The title evokes a time before customers arrive, without claiming a known real baker or opening schedule.",
+    "originality": "An invented paper baker and bakery composition were authored without external source images or a copied building. No global originality certificate is implied.",
+    "visual_storytelling": "Hands placing or shaping a loaf, a ready peel and an illuminated oven establish work before opening. The sculpture does not prove realistic bread-making technique or functional oven design.",
+    "after_dark_identity": "A black star window, cooler shadowed room and localized oven light establish the night-work atmosphere. The revised spatial lighting improves this beyond a global dark grade.",
+    "wallpaper_functionality": "The actual thumbnail retains the working gesture and three loaves. All three crop panels retain complete baker, both hands, all principal bread and table legs; some secondary right oven/shelf edges continue beyond the narrow crop.",
+    "artistic_distinction": "Craftsmanship is carried by a person performing a small everyday action rather than a decorative architectural object. Large quiet vault bends complement small precise working folds.",
+    "collection_contribution": "Adds a working human and preparation narrative, distinct from the earlier empty reading room and sleeping figure. It remains an enclosed warm-lit interior, so repeated quiet-room motifs should still be monitored."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch006/398-attempt002/report.json",
+    "crop_report_sha256": "6dc161950fb5e54c5d3cade4546acc6778e8fa9e829b1e3d8611b3527f55b0d1",
+    "source_sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+    "metadata_sha256_at_render": "d1d35558731cb1d9c24747ec53d999c5791f22f3eeb8093ac09efe047384f2f2",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "398-9x16-comparison.png",
+        "sha256": "1cf2e5146baeb02f1be104abd848b1a4566c29ecb09dc80d3cd40278bdd6a4fe",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "398-9x20-comparison.png",
+        "sha256": "0577c6f6dc21988eca0f9e7423a16bd427af3158e5b3acee0549575168daa68c",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "398-9x22-comparison.png",
+        "sha256": "7309735b8b11c67aeee8ea715db7d41ccc0af7ec40ec5ab35093d5d1b2c4ea2b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Complete baker, hands, apron, shoes, three loaves and table remain, along with the black star window. Secondary top vault and lower floor are reduced.",
+      "9:20": "Near-native crop retains the whole pose and relationship to the oven, with ample quiet floor below.",
+      "9:22": "The main figure and loaves remain clear of the sides. The right table corner has a modest gap, and some secondary oven and shelf extent is cropped; the star-window opening remains visible."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with these reservations, subject to fresh independent exact-image review and root integration authorization.",
+  "reservations": [
+    "The two stylized paper hands are readable at native size but finger detail simplifies at thumbnail scale; no anatomical or technique certification.",
+    "Oven and wall planes can suggest masonry or a lit maquette, with the figure and cuff/loaf edges carrying the strongest paper reading.",
+    "Warm bounce light is interpreted rather than physically simulated; there is no visible flame or literal luminaire.",
+    "The narrow crop clips secondary architecture and leaves only moderate clearance at the far table corner.",
+    "The window and vault occupy the upper clock region; fine shadow separation is not physically display-tested.",
+    "A warm enclosed interior is a collection recurrence, although the working human story differs materially from earlier quiet rooms."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.2487986111111111
+  },
+  "collection_scope": "Creator contribution considered against the previously inspected 29-work overview, 391–395 individual images and recorded repetition cautions. No new complete collection similarity pass or independent curation approval in this task.",
+  "limitations": [
+    "Technical crop panels use app placement geometry but are not Android screenshots or a bit-identical Canvas render.",
+    "No physical/OEM clock overlay, display sharpness, OLED separation, global originality or physical foldability claim.",
+    "A creator recommendation does not authorize catalogue integration or alter accepted counts."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

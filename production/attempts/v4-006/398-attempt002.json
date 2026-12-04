@@ -13,9 +13,9 @@
     1870
   ],
   "native_bytes": 2032813,
-  "status": "ingested_provisional_pending_fresh_independent_review",
-  "accepted_count_contribution": 0,
-  "catalogue_entry_created": false,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
   "original_prompt": {
     "file": "production/research/v4-006-prompts/398-attempt001.txt",
     "sha256": "0903479059d99b7b1dde70f3db2f613dd5d4c43b6e9c10e88480bb8db34f4bea"
@@ -36,11 +36,11 @@
   "external_reference_images_used": [],
   "provenance": {
     "file": "artwork/398/provenance.json",
-    "sha256": "24d5724775f39fe72d776e7b7a63ccc234c710bd68e88ac8f55cea5c6136a6df"
+    "sha256": "c6e48a1cc9adcf5ed50ca67d02203502e9bf5fbdc38de4c46f9b39b0da01e151"
   },
   "processing": {
     "file": "artwork/398/processing.json",
-    "sha256": "9f91aa37cff2bb1e838b4e6629b656f22101f606a37487f500176b6f6351f113"
+    "sha256": "03977cf714df054fac01c55d4f328b1cef45ef18e3c9633d1ac0f33e10bdfe21"
   },
   "creator_review": {
     "file": "artwork/398/creator-review.json",
@@ -49,8 +49,8 @@
   },
   "review": {
     "file": "artwork/398/review.json",
-    "sha256": "52ba4de06cffd91084487e1f530c557ed073f387a1c60af31f84845605785068",
-    "status": "fresh_independent_verdict_pending"
+    "sha256": "513b113d0c89440132b24fd88513a72cd0332ec5284085bd7f8846ba1a80f36a",
+    "status": "approved_with_reservations"
   },
   "publication_claimed": false,
   "edit_input": {
@@ -62,5 +62,21 @@
     "rejection_record": "production/rejected/v4-006/398-attempt001/disposition.json",
     "image_publication_claimed": false,
     "scope": "Own previously generated and actually inspected rejected native; not external source imagery."
-  }
+  },
+  "independent_root_review": {
+    "file": "artwork/398/independent-review-root.json",
+    "sha256": "7e35d188f7b0f0034c4277b300f86b18f1b30d26a1d466a121adcab499be46bf",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_platform_review": {
+    "file": "artwork/398/independent-review-platform.json",
+    "sha256": "6b7c3e69dbc688c3a4c81eea8dfe6e1a31fd6c359076f0fb3c9da470cd8bfe6c",
+    "verdict": "accept_with_reservations",
+    "source_report": "production/evidence/v4-006-independent-platform-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/398/provisional-records.json",
+    "sha256": "1c298da3556bf2f9ca7f8d8f4b8ca0e4a77b26d58e4a8649511578266f79bbd9"
+  },
+  "final_metadata_sha256": "f4815233c09c43b8eec7ed925996b0dcb351e4813f7cd9a32a313ff8ae30e315"
 }

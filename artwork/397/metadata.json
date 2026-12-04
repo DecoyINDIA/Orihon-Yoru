@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "397",
+  "title": "Three Ways Home",
+  "concept": "From high above, three folded-paper umbrellas share a rain-dark crossing and narrow pools of night light.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T08:47:01.529412+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate platform and root exact-pixel challenges, and distinct collection comparisons; every reservation remains in the review records."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2791227,
+    "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1798816,
+    "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 96238,
+    "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e"
+  }
+}

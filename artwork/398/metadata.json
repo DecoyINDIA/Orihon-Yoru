@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "398",
+  "title": "Before the First Knock",
+  "concept": "An origami baker quietly prepares folded loaves in an enclosed paper bakery while a narrow window still holds the night.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T08:47:01.544720+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate platform and root exact-pixel challenges, and distinct collection comparisons; every reservation remains in the review records."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2032813,
+    "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1371802,
+    "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 42942,
+    "sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b"
+  }
+}

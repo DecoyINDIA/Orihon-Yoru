@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/platform_research",
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "artworks": [
+    {
+      "id": 396,
+      "title": "Under the Returning Tide",
+      "attempt": 2,
+      "decision": "accept_with_reservations",
+      "strengths": [
+        "The spreading ribbon arms, angular underside folds and twisted kelp visibly establish paper construction rather than relying on texture alone.",
+        "The orange subject is clearly separated from teal water and olive kelp; the receding seabed and overhead water surface give meaningful depth.",
+        "Stars seen beyond the folded water surface establish a specifically nocturnal underwater setting, including in the shortest reviewed crop."
+      ],
+      "reservations": [
+        "The broad head is faceted and slightly crumpled; the softly rounded suction-cup details are less visibly folded than the arms. They remain subordinate to the strong paper silhouette.",
+        "The subject suspended in a botanical enclosure is a familiar arrangement, and dense star speckles recur in the wider visual vocabulary. Avoid treating it as a repeatable collection template."
+      ],
+      "crop_and_thumbnail": [
+        "All visible arm tips remain clear of crop edges at all three ratios; no concrete duplicated-limb or missing-tip defect was identified.",
+        "The star band and folded water surface remain visible at 9:16. The central warm silhouette is legible in the actual 360 by 800 thumbnail."
+      ],
+      "contribution": "A deep underwater viewpoint and lively warm animal add variety within this five-work batch.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "wallpaper_decoded_rgb_equal_to_native": true,
+      "files": [
+        {
+          "path": "artwork/396/master.png",
+          "sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+          "bytes": 2251463
+        },
+        {
+          "path": "artwork/396/wallpaper.webp",
+          "sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+          "bytes": 1619486
+        },
+        {
+          "path": "artwork/396/thumbnail.webp",
+          "sha256": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53",
+          "bytes": 88914
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x16-comparison.png",
+          "sha256": "769c62792af045fe3c4f4609a7f29c0d77f4cb97c23d4f8bba6e9ffe77cbccd8",
+          "bytes": 869623
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x20-comparison.png",
+          "sha256": "3f5a9e44b150e3a73d465850d43d333b8536a81ab237eb55b810f410be39bc8d",
+          "bytes": 1076829
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x22-comparison.png",
+          "sha256": "9f2119cdb3c8a6b3012670cfbea9591210b8a66d4616ce1169587044ddc68a6f",
+          "bytes": 1164342
+        }
+      ]
+    },
+    {
+      "id": 397,
+      "title": "Three Ways Home",
+      "attempt": 1,
+      "decision": "accept_with_reservations",
+      "strengths": [
+        "Radial canopy creases, returned umbrella edges, visible underside ribs and folded coat silhouettes communicate deliberate paper construction.",
+        "Three differently coloured umbrellas form a controlled diagonal triangle across the crosswalk. Angular reflections and rain produce an after-dark urban narrative.",
+        "The ivory umbrella shows an underside view, avoiding three identical top views and strengthening spatial relationships."
+      ],
+      "reservations": [
+        "Umbrellas on a rainy crosswalk are a familiar subject; distinction comes from construction, viewpoint and restrained reflections rather than subject novelty alone.",
+        "The anonymous coats and boots are similar, and the fine rain lines and ripple rings are closer to cut-paper illustration than conventional folding. The principal subjects remain unmistakably folded.",
+        "In the 9:16 crop the amber umbrella enters the upper quarter; a large lock-screen clock may overlap it. This is a usability reservation, not a clipped-subject failure."
+      ],
+      "crop_and_thumbnail": [
+        "All umbrellas and feet survive all three crops. The rightmost ivory tip retains a visible margin in the narrow 9:22 panel.",
+        "The actual thumbnail preserves the three-colour hierarchy, underside detail and separated figures."
+      ],
+      "contribution": "A top-down human-scale city scene provides graphic and narrative variety.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "wallpaper_decoded_rgb_equal_to_native": true,
+      "files": [
+        {
+          "path": "artwork/397/master.png",
+          "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+          "bytes": 2791227
+        },
+        {
+          "path": "artwork/397/wallpaper.webp",
+          "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+          "bytes": 1798816
+        },
+        {
+          "path": "artwork/397/thumbnail.webp",
+          "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e",
+          "bytes": 96238
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x16-comparison.png",
+          "sha256": "34a0d5ad00e72f478b56e602d2b313bb698aaf7032b76a6b17e3dc64e40cd6e3",
+          "bytes": 1007867
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x20-comparison.png",
+          "sha256": "5e1fccd4dafe6b83bba0c7603f4de2eb53b28af3e774468db26873d909594683",
+          "bytes": 1234963
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x22-comparison.png",
+          "sha256": "cd4bb57a6be3771e80e5a4fb0b93dfc467aefba5d80257eed405835ef1d10a57",
+          "bytes": 1337940
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "title": "Before the First Knock",
+      "attempt": 2,
+      "decision": "accept_with_reservations",
+      "strengths": [
+        "The baker's collar, cuff, apron returns and folded silhouette, leaf-like bread forms, and large intersecting ceiling folds establish a coherent sculptural scene.",
+        "The eye travels from the architectural folds to the baker's hands and warm oven. The star-window and low warm illumination support intimate work before daylight.",
+        "Warm ochre light within muted charcoal and brown gives a restrained interior alternative to blue night landscapes."
+      ],
+      "reservations": [
+        "The thick tabletop and oven surround can read as solid miniature architecture, especially at thumbnail scale. The person, bread and ceiling carry the stronger folded-paper identity.",
+        "The repeated surface grain and neutral palette are quieter than the strongest colour-led pieces; retain this as an intimate narrative contrast rather than repeat the same room construction."
+      ],
+      "crop_and_thumbnail": [
+        "Baker, hands, bread and complete table silhouette remain intact at all ratios. The star-window remains readable.",
+        "The 9:22 crop trims peripheral room/oven context and brings the window close to the left edge without cutting its principal opening. The actual thumbnail retains the hand-to-oven narrative."
+      ],
+      "contribution": "An inhabited nocturnal craft interior broadens the emotional and subject range.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "wallpaper_decoded_rgb_equal_to_native": true,
+      "files": [
+        {
+          "path": "artwork/398/master.png",
+          "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+          "bytes": 2032813
+        },
+        {
+          "path": "artwork/398/wallpaper.webp",
+          "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+          "bytes": 1371802
+        },
+        {
+          "path": "artwork/398/thumbnail.webp",
+          "sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b",
+          "bytes": 42942
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x16-comparison.png",
+          "sha256": "1cf2e5146baeb02f1be104abd848b1a4566c29ecb09dc80d3cd40278bdd6a4fe",
+          "bytes": 771799
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x20-comparison.png",
+          "sha256": "0577c6f6dc21988eca0f9e7423a16bd427af3158e5b3acee0549575168daa68c",
+          "bytes": 926571
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x22-comparison.png",
+          "sha256": "7309735b8b11c67aeee8ea715db7d41ccc0af7ec40ec5ab35093d5d1b2c4ea2b",
+          "bytes": 1005389
+        }
+      ]
+    },
+    {
+      "id": 399,
+      "title": "The Night Changes Shape",
+      "attempt": 1,
+      "decision": "accept_with_reservations",
+      "strengths": [
+        "A continuous pale zigzag ribbon with alternating fold faces translates lightning into paper structure; large curved sheets build the surrounding storm.",
+        "The scale contrast between the lightning and tiny warm-windowed houses is memorable. Restrained lavender-grey colour and a small star opening give the abstract landscape a night identity.",
+        "The main gesture remains legible at thumbnail size without extra particles or decoration."
+      ],
+      "reservations": [
+        "Broad cloud and hill sheets share similar grain and material; some curved masses read as sculptural paper rather than precise traditional origami. The angular ribbon gives the principal fold evidence.",
+        "The central high-contrast ribbon will compete with a dense home-screen icon grid. The tiny settlement is intentional scale storytelling, not a detailed architectural focal object."
+      ],
+      "crop_and_thumbnail": [
+        "The entire meaningful lightning descent, settlement and night opening remain readable in all reviewed ratios. Cropped outer sheets behave as intentional environmental framing.",
+        "The thumbnail retains both the strong pale gesture and warm-window scale cue."
+      ],
+      "contribution": "An abstract weather event adds a dramatic, almost architectural interpretation of night.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "wallpaper_decoded_rgb_equal_to_native": true,
+      "files": [
+        {
+          "path": "artwork/399/master.png",
+          "sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+          "bytes": 2648880
+        },
+        {
+          "path": "artwork/399/wallpaper.webp",
+          "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+          "bytes": 1657408
+        },
+        {
+          "path": "artwork/399/thumbnail.webp",
+          "sha256": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467",
+          "bytes": 74050
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x16-comparison.png",
+          "sha256": "065de37fb4b14aaa2bb98b350a19a7c9cd35de4fe4a51e4e6341b377ac33dd97",
+          "bytes": 935932
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x20-comparison.png",
+          "sha256": "7ba794e2a9ae43c716ac46c24c02e17bea96085a366db0fbb027de120d36471b",
+          "bytes": 1156903
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x22-comparison.png",
+          "sha256": "dd715d57a574a935edba535775ed54f799cd620e1596cb41df3df804acb1e5af",
+          "bytes": 1247489
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "title": "A Light No One Lit",
+      "attempt": 2,
+      "decision": "accept_with_reservations",
+      "strengths": [
+        "Accordion gills, returned faceted cap edges and open twisted sheet stems give exceptionally clear principal paper construction.",
+        "Scale changes, overlapping leaves and smaller background mushrooms create an immersive low viewpoint. Selective green illumination against muted plum foliage supports a nocturnal ecosystem.",
+        "Light is concentrated in the folded gills; visible paper structure survives in the brightest area."
+      ],
+      "reservations": [
+        "A large glowing mushroom surrounded by smaller mushrooms is a familiar fantasy composition. Its strong folded anatomy justifies this instance, but a series of similar luminous forest centres would weaken originality.",
+        "The background leaves include naturalistic vein detail and very dark recesses; the folded main subjects carry more craft evidence than every leaf. Some shadow detail may be less visible on dim displays; no actual device/OLED test is claimed."
+      ],
+      "crop_and_thumbnail": [
+        "The main cap and stem, supporting mushrooms and rolled branch remain coherent at all ratios. Peripheral leaves are intentionally cut by the frame.",
+        "The actual thumbnail preserves the gill pleats and spiral stems, with a clear central hierarchy."
+      ],
+      "contribution": "A close, low-viewpoint paper ecosystem and green/plum palette add material and colour variety.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "wallpaper_decoded_rgb_equal_to_native": true,
+      "files": [
+        {
+          "path": "artwork/400/master.png",
+          "sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+          "bytes": 1770978
+        },
+        {
+          "path": "artwork/400/wallpaper.webp",
+          "sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+          "bytes": 1169654
+        },
+        {
+          "path": "artwork/400/thumbnail.webp",
+          "sha256": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104",
+          "bytes": 53848
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x16-comparison.png",
+          "sha256": "7b8e850e88166c6cfb5b164d650c5105e2ddbf69c586912dd93a582b97598a78",
+          "bytes": 727495
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x20-comparison.png",
+          "sha256": "0950e7823a82fa0b7782ab2c67f3ecdb461370d053339cf87be57310c270dc39",
+          "bytes": 866477
+        },
+        {
+          "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x22-comparison.png",
+          "sha256": "2fd60bbcf68863dfad08c8f0fcdbbded1e30a32cae143d862b1dcb01cdd60aa5",
+          "bytes": 940031
+        }
+      ]
+    }
+  ],
+  "blocking_findings": [],
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

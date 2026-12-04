@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "397",
+  "attempt": 1,
+  "title": "Three Ways Home",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T09:45:19.369401+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Separate direct inspection of the exact native master, actual thumbnail and all three comparison PNGs, followed by file/hash/geometry and decoded pixel-equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2791227,
+      "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1798816,
+      "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 96238,
+      "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgb_identical_to_inspected_master": true,
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch006/397-attempt001/report.json",
+    "report_sha256": "9a9138812c5a81fe2fc3cc9c45aae4308cb417b58607c8f1be7ca8f76dfce1b9",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch006/397-attempt001/397-9x16-comparison.png",
+        "sha256": "34a0d5ad00e72f478b56e602d2b313bb698aaf7032b76a6b17e3dc64e40cd6e3",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch006/397-attempt001/397-9x20-comparison.png",
+        "sha256": "5e1fccd4dafe6b83bba0c7603f4de2eb53b28af3e774468db26873d909594683",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch006/397-attempt001/397-9x22-comparison.png",
+        "sha256": "cd4bb57a6be3771e80e5a4fb0b93dfc467aefba5d80257eed405835ef1d10a57",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "assessment": "All canopy tips and all three figures remain complete in the three viewed crops.9:16 retains the diagonal crossing story with reduced peripheral pavement;9:22 narrows the margin beside the ivory canopy without clipping it."
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Radial canopy pleats, folded tips and the exposed ivory underside make paper construction unmistakable. Faceted coats and boots support that material language.",
+    "Three walkers form an offset triangular rhythm across diagonal crossing strips; the tilted ivory canopy avoids three identical top views.",
+    "Ochre, ivory and muted plum separate the figures against restrained charcoal, with amber and cold reflected light extending the night narrative.",
+    "Cut-paper rings and fine diagonal rain lines translate wet pavement into a graphic paper scene. All three walkers remain readable at thumbnail scale."
+  ],
+  "reservations": [
+    "Umbrellas in reflected street light are a familiar subject. Distinction comes from construction, view and rhythm rather than unprecedented subject matter.",
+    "The reflected illumination is from off-frame sources; no specific street or lighting arrangement is established.",
+    "The amber canopy enters the upper quarter in the9:16 crop and can compete with some clock layouts.",
+    "The ivory canopy has a modest right margin at9:22. The reviewed fit is acceptable, but additional launcher zoom is not verified.",
+    "The covered figures share related coats and boots; no detailed anatomical or individual-character claim is made."
+  ],
+  "criteria": {
+    "origami_authenticity": "Pleated umbrellas, pointed tips and open underside construction dominate.",
+    "overall_composition": "An offset three-part rhythm is tied together by diagonal crossing strips.",
+    "material_craftsmanship": "Crisp radial folds, layered rims and cut-paper rain rings create tactile detail.",
+    "colour_sophistication": "Three controlled canopy colours sit within charcoal, amber and cold reflection.",
+    "spatial_relationships": "Top-down perspective, overlap and reflected feet give a clear common street plane.",
+    "emotional_impact": "Anonymous parallel journeys make an intimate urban night scene.",
+    "originality": "Familiar rain subject rendered with distinct paper geometry; broader duplicate review remains required.",
+    "visual_storytelling": "Three people move through the same rain while remaining separate.",
+    "after_dark_identity": "Reflected warm and cold artificial light against the dark wet crossing establishes night.",
+    "wallpaper_functionality": "All three subjects survive crops; the9:16 upper amber canopy is a clock consideration.",
+    "artistic_distinction": "The tilted ivory underside and diagonal repetitions provide a strong compositional signature.",
+    "collection_contribution": "Adds a top-down multi-person urban composition rather than another solitary lower focal object."
+  },
+  "collection_condition": "Per-artwork approval only. Final acceptance and count advancement require the batch collection/coherence check, technical validation, catalogue integration and publication verification. This review does not establish global uniqueness.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "Rendered file review is not a physical craft demonstration or a proof of real-world foldability.",
+    "Crop sheets use matching placement geometry with Pillow filtering; they are not Android screenshots or proof of every launcher/OEM crop, icon layout or OLED response.",
+    "No artwork pixel edits or metadata framing changes were made by this review."
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "owner_directive_check": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "review_contract": "All candidates remain provisional after creator review; fresh independent actual-pixel review is required. No accepted count, ledger or catalogue changes authorized.",
+  "candidates": [
+    {
+      "scene_id": "396",
+      "title": "Under the Returning Tide",
+      "concept": "A vermilion folded-paper octopus passes through a kelp-framed tide pool beneath the small dark surface opening of a starry night.",
+      "creator": "art_review_pipeline",
+      "status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-006-prompts/396-attempt001.txt",
+      "primary_text_references": [
+        {
+          "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus",
+          "source_ref": "turn883892773view0",
+          "access": "Official aquarium page text opened and read; no image links opened.",
+          "used": "Eight arms, pale arm undersides, soft body and rocky coastal habitat informed an invented paper octopus. No exact species or nocturnality claim is derived from this page."
+        }
+      ],
+      "external_reference_images_used": [],
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-006-prompts/396-attempt002.txt",
+      "current_prompt_sha256": "fdffbb2f715b51775e42e988bfe8d134cdc4cde7c1f80554749114b44c9f1fce",
+      "original_prompt_sha256": "6c0d1281b6d105830087db62c3a232cdb9b00c67ce0e4ba848154daf8123d924",
+      "native_source_filename": "exec-048d5dac-d769-44b4-9b32-734f6531700c.png",
+      "native_sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-006/396-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-006/396-attempt001/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "397",
+      "title": "Three Ways Home",
+      "concept": "Seen from directly overhead, three folded-paper umbrellas trace separate paths across a rain-dark street, briefly joined by diagonal pools of light.",
+      "creator": "art_review_pipeline",
+      "status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-006-prompts/397-attempt001.txt",
+      "primary_text_references": [],
+      "external_reference_images_used": [],
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-006-prompts/397-attempt001.txt",
+      "current_prompt_sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260",
+      "original_prompt_sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260",
+      "native_source_filename": "exec-b0a28f27-4003-4bc2-aefd-c938acf62804.png",
+      "native_sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-006/397-attempt001.json"
+    },
+    {
+      "scene_id": "398",
+      "title": "Before the First Knock",
+      "concept": "An origami baker quietly prepares folded loaves in an enclosed paper bakery while a narrow window still holds the night.",
+      "creator": "art_review_pipeline",
+      "status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-006-prompts/398-attempt001.txt",
+      "primary_text_references": [],
+      "external_reference_images_used": [],
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-006-prompts/398-attempt002.txt",
+      "current_prompt_sha256": "b2bbbca3cefb030bc52e050628fd74f9a12c4dabbd22c14e8896868691d78955",
+      "original_prompt_sha256": "0903479059d99b7b1dde70f3db2f613dd5d4c43b6e9c10e88480bb8db34f4bea",
+      "native_source_filename": "exec-b549e18e-37b0-4c72-86ff-8298a7bf6a17.png",
+      "native_sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-006/398-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-006/398-attempt001/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "399",
+      "title": "The Night Changes Shape",
+      "concept": "A nocturnal storm becomes an immense layered paper structure, opened by one narrow ivory lightning fold above a small distant settlement.",
+      "creator": "art_review_pipeline",
+      "status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-006-prompts/399-attempt001.txt",
+      "primary_text_references": [],
+      "external_reference_images_used": [],
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-006-prompts/399-attempt001.txt",
+      "current_prompt_sha256": "3a74863b4b4bce513df7fb1c40c2349c18f879e0a1e7c40c278fa900f8678a6b",
+      "original_prompt_sha256": "3a74863b4b4bce513df7fb1c40c2349c18f879e0a1e7c40c278fa900f8678a6b",
+      "native_source_filename": "exec-f4664b74-756e-4004-9e87-f8ab48a10322.png",
+      "native_sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-006/399-attempt001.json"
+    },
+    {
+      "scene_id": "400",
+      "title": "A Light No One Lit",
+      "concept": "A low view among folded mushroom gills reveals a quiet paper ecosystem whose restrained green light becomes visible in the surrounding night.",
+      "creator": "art_review_pipeline",
+      "status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-006-prompts/400-attempt001.txt",
+      "primary_text_references": [
+        {
+          "url": "https://geiselmed.dartmouth.edu/news/2015/researchers-discover-why-some-mushrooms-glow/",
+          "source_ref": "turn911935385view0",
+          "access": "Study authors' university report opened and read as text; no image inspected.",
+          "used": "Green fungal light and circadian control informed a fictional nocturnal mushroom ecosystem; no precise species or ecological mechanism is claimed."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0960982215001608",
+          "source_ref": "turn674223196search3",
+          "access": "Primary paper highlights retrieved in search output; direct open failed. No full-paper or figure inspection claimed.",
+          "used": "The paper's reported circadian regulation and night-peaking light-production system informed nocturnal context only."
+        }
+      ],
+      "external_reference_images_used": [],
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-006-prompts/400-attempt002.txt",
+      "current_prompt_sha256": "e2d90d59219f032a012f748ac989cc23f756ce516ac2bb1be1e075aa2d946f00",
+      "original_prompt_sha256": "a4139294d6c5f7b0135ab759a069348af0e37b0dc90bc8d2bba6ecba81d0e5e0",
+      "native_source_filename": "exec-ae561470-ecce-4adb-a7ae-829ff9290bd1.png",
+      "native_sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-006/400-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-006/400-attempt001/disposition.json"
+        }
+      ]
+    }
+  ]
+}

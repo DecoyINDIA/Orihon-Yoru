@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "scene_id": "399",
+  "attempt": 1,
+  "reviewer": "/root/platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-artwork extraction with original shared scope",
+  "record_basis": "No new visual inspection is claimed by this extraction. Artwork entry and common scope are copied without paraphrase from the reviewer-authored full report.",
+  "source_report": {
+    "file": "production/evidence/v4-006-independent-platform-review.json",
+    "sha256": "2dffcf8e5f813478f0deb64f05633ae3f7ddbdb911df35f69fe67595bde2b103"
+  },
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "artwork": {
+    "id": 399,
+    "title": "The Night Changes Shape",
+    "attempt": 1,
+    "decision": "accept_with_reservations",
+    "strengths": [
+      "A continuous pale zigzag ribbon with alternating fold faces translates lightning into paper structure; large curved sheets build the surrounding storm.",
+      "The scale contrast between the lightning and tiny warm-windowed houses is memorable. Restrained lavender-grey colour and a small star opening give the abstract landscape a night identity.",
+      "The main gesture remains legible at thumbnail size without extra particles or decoration."
+    ],
+    "reservations": [
+      "Broad cloud and hill sheets share similar grain and material; some curved masses read as sculptural paper rather than precise traditional origami. The angular ribbon gives the principal fold evidence.",
+      "The central high-contrast ribbon will compete with a dense home-screen icon grid. The tiny settlement is intentional scale storytelling, not a detailed architectural focal object."
+    ],
+    "crop_and_thumbnail": [
+      "The entire meaningful lightning descent, settlement and night opening remain readable in all reviewed ratios. Cropped outer sheets behave as intentional environmental framing.",
+      "The thumbnail retains both the strong pale gesture and warm-window scale cue."
+    ],
+    "contribution": "An abstract weather event adds a dramatic, almost architectural interpretation of night.",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equal_to_native": true,
+    "files": [
+      {
+        "path": "artwork/399/master.png",
+        "sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+        "bytes": 2648880
+      },
+      {
+        "path": "artwork/399/wallpaper.webp",
+        "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+        "bytes": 1657408
+      },
+      {
+        "path": "artwork/399/thumbnail.webp",
+        "sha256": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467",
+        "bytes": 74050
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x16-comparison.png",
+        "sha256": "065de37fb4b14aaa2bb98b350a19a7c9cd35de4fe4a51e4e6341b377ac33dd97",
+        "bytes": 935932
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x20-comparison.png",
+        "sha256": "7ba794e2a9ae43c716ac46c24c02e17bea96085a366db0fbb027de120d36471b",
+        "bytes": 1156903
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/399-attempt001/399-9x22-comparison.png",
+        "sha256": "dd715d57a574a935edba535775ed54f799cd620e1596cb41df3df804acb1e5af",
+        "bytes": 1247489
+      }
+    ]
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

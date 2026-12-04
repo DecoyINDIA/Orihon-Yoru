@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "scene_id": "398",
+  "attempt": 2,
+  "reviewer": "/root/platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-artwork extraction with original shared scope",
+  "record_basis": "No new visual inspection is claimed by this extraction. Artwork entry and common scope are copied without paraphrase from the reviewer-authored full report.",
+  "source_report": {
+    "file": "production/evidence/v4-006-independent-platform-review.json",
+    "sha256": "2dffcf8e5f813478f0deb64f05633ae3f7ddbdb911df35f69fe67595bde2b103"
+  },
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "artwork": {
+    "id": 398,
+    "title": "Before the First Knock",
+    "attempt": 2,
+    "decision": "accept_with_reservations",
+    "strengths": [
+      "The baker's collar, cuff, apron returns and folded silhouette, leaf-like bread forms, and large intersecting ceiling folds establish a coherent sculptural scene.",
+      "The eye travels from the architectural folds to the baker's hands and warm oven. The star-window and low warm illumination support intimate work before daylight.",
+      "Warm ochre light within muted charcoal and brown gives a restrained interior alternative to blue night landscapes."
+    ],
+    "reservations": [
+      "The thick tabletop and oven surround can read as solid miniature architecture, especially at thumbnail scale. The person, bread and ceiling carry the stronger folded-paper identity.",
+      "The repeated surface grain and neutral palette are quieter than the strongest colour-led pieces; retain this as an intimate narrative contrast rather than repeat the same room construction."
+    ],
+    "crop_and_thumbnail": [
+      "Baker, hands, bread and complete table silhouette remain intact at all ratios. The star-window remains readable.",
+      "The 9:22 crop trims peripheral room/oven context and brings the window close to the left edge without cutting its principal opening. The actual thumbnail retains the hand-to-oven narrative."
+    ],
+    "contribution": "An inhabited nocturnal craft interior broadens the emotional and subject range.",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equal_to_native": true,
+    "files": [
+      {
+        "path": "artwork/398/master.png",
+        "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+        "bytes": 2032813
+      },
+      {
+        "path": "artwork/398/wallpaper.webp",
+        "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+        "bytes": 1371802
+      },
+      {
+        "path": "artwork/398/thumbnail.webp",
+        "sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b",
+        "bytes": 42942
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x16-comparison.png",
+        "sha256": "1cf2e5146baeb02f1be104abd848b1a4566c29ecb09dc80d3cd40278bdd6a4fe",
+        "bytes": 771799
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x20-comparison.png",
+        "sha256": "0577c6f6dc21988eca0f9e7423a16bd427af3158e5b3acee0549575168daa68c",
+        "bytes": 926571
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/398-attempt002/398-9x22-comparison.png",
+        "sha256": "7309735b8b11c67aeee8ea715db7d41ccc0af7ec40ec5ab35093d5d1b2c4ea2b",
+        "bytes": 1005389
+      }
+    ]
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

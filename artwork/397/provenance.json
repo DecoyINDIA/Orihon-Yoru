@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "scene_id": "397",
+  "attempt": 1,
+  "title": "Three Ways Home",
+  "creation_method": "Built-in image_gen original generation using the saved original prompt and any recorded edit prompt. One complete portrait artwork.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-b0a28f27-4003-4bc2-aefd-c938acf62804.png",
+    "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2791227,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/397-attempt001.txt",
+    "sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260",
+    "original_record": "production/research/v4-006-prompts/397-attempt001.txt"
+  },
+  "concept": "From high above, three folded-paper umbrellas share a rain-dark crossing and narrow pools of night light.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only listed source text and explicitly scoped primary-paper search highlights were read. No external photograph, artist image, diagram or asset was opened or copied. Unreferenced concepts are invented.",
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "derivatives": "Full native lossless WebP with exact decoded RGBA equality and quality95 LANCZOS thumbnail. No local native resize, upscale, composition crop or creative pixel edit.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "6f52ca86ece1fea96694d89ad9bc27d54dc756513488b938e190e03b0d64c600",
+  "review_scope": "Creator self-review, separate creation-independent platform/root exact-pixel challenges and separately scoped root/android collection reviews. Root explicitly authorized integration; no human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "limitations": [
+    "Fictional generative folded-paper interpretation; not a physical crease pattern, scientific species certificate or actual event record.",
+    "No human-owner approval or global originality guarantee."
+  ],
+  "publication_claimed": false,
+  "owner_directive_check_before_final_integration": {
+    "remote_main_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_text_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-art restrictions; preserve exact013.",
+    "scope": "Read-only refresh before final integration; root owns ledger acknowledgement and publication."
+  },
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "6f08ed87bd86744713091afe81204b387c6f662f12aa4791c0a4c6ee212ea836",
+    "scope": "Original metadata, review, processing, provenance and current-attempt exact text before integration."
+  },
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "0e00d244e4a2313595b83d0a7d5790c27f75e7e0feb8f4dd14604cc30c1673a5",
+      "role": "Historical creator self-review; byte-preserved and not independent."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "a0095d09e1240383cfa9ff50a53ca6986204c787a4096ab73b9fa77ffb7e3e48",
+      "role": "Exact extraction of the platform reviewer-authored report; original full report is preserved separately."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "36b6ce64a7301d04213245a8eabda9664747298055a5970f2f9e0b217dbd8021",
+      "role": "Root-authored creation-independent, explicitly non-blind actual-pixel review; byte-preserved."
+    }
+  ],
+  "collection_challenges": [
+    {
+      "file": "catalogue/v4-batch006-root-overview.json",
+      "sha256": "9fed571fceff44caa1fe10ec4059465b5a7873e0fe2a67e4b8149b7fd2c90f71",
+      "scope": "Root directly displayed all4 full-frame overview sheets and7 targeted sheets containing28distinct pairs. Sheets002–004 were not displayed by root in this pass; the separate creation-independent reviewer inspected all10sheets/40pairs."
+    },
+    {
+      "file": "catalogue/v4-batch006-independent-review.json",
+      "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec",
+      "scope": "Creation-independent, non-blind comparison: four complete-frame overviews and forty selected pairs; no native/crop reapproval."
+    }
+  ]
+}

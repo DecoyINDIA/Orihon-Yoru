@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "398",
+  "attempt": 2,
+  "title": "Before the First Knock",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T09:45:19.584419+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Separate direct inspection of the exact native master, actual thumbnail and all three comparison PNGs, followed by file/hash/geometry and decoded pixel-equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2032813,
+      "sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1371802,
+      "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 42942,
+      "sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgb_identical_to_inspected_master": true,
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch006/398-attempt002/report.json",
+    "report_sha256": "6dc161950fb5e54c5d3cade4546acc6778e8fa9e829b1e3d8611b3527f55b0d1",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch006/398-attempt002/398-9x16-comparison.png",
+        "sha256": "1cf2e5146baeb02f1be104abd848b1a4566c29ecb09dc80d3cd40278bdd6a4fe",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch006/398-attempt002/398-9x20-comparison.png",
+        "sha256": "0577c6f6dc21988eca0f9e7423a16bd427af3158e5b3acee0549575168daa68c",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch006/398-attempt002/398-9x22-comparison.png",
+        "sha256": "7309735b8b11c67aeee8ea715db7d41ccc0af7ec40ec5ab35093d5d1b2c4ea2b",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "assessment": "All three ratios preserve the complete baker, working hands, loaves and principal oven opening.9:22 trims the outer right surround and shelf extent;9:16 reduces ceiling and floor while retaining the narrative. The upper vault remains comparatively quiet."
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "The baker has readable folded shoulder flaps, cuffs, apron returns and a paper belt; pointed scored loaves and folded bowls extend the medium into the task.",
+    "Broad vault-like paper planes open above the small work area. The bowed figure, hands, bread and oven form a clear quiet narrative.",
+    "Restrained grey-brown paper and amber illumination direct attention without a neon halo. The narrow star window establishes the hour.",
+    "The full figure, working hands and three loaves remain readable in the thumbnail and all three crop comparisons."
+  ],
+  "reservations": [
+    "The thick table top and oven surround read more like a faceted miniature than the thinner paper figure, bowls and ceiling.",
+    "The human hands are simplified folded forms, not a claim of anatomically complete fingers or a reproducible folding model.",
+    "Warm work-light within a dark interior is already present elsewhere in the collection; this work earns its place through the human labour and vaulted structure.",
+    "The9:22 crop trims peripheral right-hand architecture. The main oven opening, figure, hands and loaves remain intact.",
+    "The scene is an invented night bakery, not a documentary location or a technically prescribed baking sequence."
+  ],
+  "criteria": {
+    "origami_authenticity": "Layered folded garments, apron, bread forms and large paper vaults establish the medium.",
+    "overall_composition": "Figure-left and oven-right balance under a broad vaulted canopy.",
+    "material_craftsmanship": "Thin garment returns are strong; table and masonry-like surround remain the least paper-like details.",
+    "colour_sophistication": "A controlled grey-brown field lets amber light define work and warmth.",
+    "spatial_relationships": "Floor, figure, table, oven and high folds form an intelligible room.",
+    "emotional_impact": "Quiet unseen labour before others arrive is a credible emotional centre.",
+    "originality": "A distinct labour narrative, subject to collection similarity review.",
+    "visual_storytelling": "Bowed posture and hands lead to prepared loaves and the lit oven.",
+    "after_dark_identity": "A star window and the isolated oven light establish the night setting.",
+    "wallpaper_functionality": "Main action remains complete with subdued upper and lower space.",
+    "artistic_distinction": "The expansive paper vault contrasts with the scale of a human task.",
+    "collection_contribution": "Introduces a working person and food craft; warm-interior recurrence should be watched."
+  },
+  "collection_condition": "Per-artwork approval only. Final acceptance and count advancement require the batch collection/coherence check, technical validation, catalogue integration and publication verification. This review does not establish global uniqueness.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "Rendered file review is not a physical craft demonstration or a proof of real-world foldability.",
+    "Crop sheets use matching placement geometry with Pillow filtering; they are not Android screenshots or proof of every launcher/OEM crop, icon layout or OLED response.",
+    "No artwork pixel edits or metadata framing changes were made by this review."
+  ]
+}

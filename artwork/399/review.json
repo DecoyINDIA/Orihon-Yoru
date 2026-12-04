@@ -1,0 +1,389 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "399",
+  "scene_title": "The Night Changes Shape",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after creator self-review, two creation-independent exact-image challenges and separately scoped collection comparisons. Remote publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "aee3c498cfc404c4b4f3615e8084f2618c35298cfd30a5cc70d950fe763d5ebc"
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "accept_with_reservations",
+      "scope": {
+        "native_images_visually_inspected": 5,
+        "actual_thumbnails_visually_inspected": 5,
+        "crop_comparison_panels_visually_inspected": 15,
+        "ratios": [
+          "9:16",
+          "9:20",
+          "9:22"
+        ],
+        "full_wallpaper_files_separately_visually_opened": false,
+        "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+        "previous_attempts_reviewed": false,
+        "full_collection_pair_review_in_this_pass": false,
+        "actual_android_device_captures_reviewed_in_this_pass": false,
+        "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+        "no_perfect_scores_assigned": true
+      },
+      "independence": {
+        "authored_these_concepts": false,
+        "authored_these_prompts": false,
+        "generated_these_images": false,
+        "read_creator_verdict_or_prompts_before_pixel_review": false,
+        "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+      },
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "c5bce7377213f691977a5005f9e2df51d31790a6f1c3f25ecc1314b44a8a87ef"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+      "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "03276cf61acf3c66eb7b5739cfac5c221a76c5ad698035ff2f3328d62dfc5f76"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2648880,
+      "sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1657408,
+      "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 74050,
+      "sha256": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Broad continuous cloud sheets curl into thin rims and deep connected folds. One ivory strip bends in a clear zigzag through the layers; the image’s main structure itself is paper.",
+    "overall_composition": "Sweeping upper folds converge around a descending lightning gesture that leads toward a very small settlement. The largest near sheets, quieter middle banks and low fields create an asymmetric hierarchy.",
+    "material_craftsmanship": "Fine matte fibres, smooth broad bends, sharp zigzag corners and exposed thin sheet edges convey a deliberate material. Some large curves can resemble fabric, a reservation moderated by the continuous papery rims.",
+    "colour_sophistication": "Pewter, smoky violet, charcoal and ivory are held close in value, with only tiny amber windows. This creates an atmospheric lighter night palette without saturated blue or neon.",
+    "spatial_relationships": "Overlapping cloud banks dwarf the settlement and receding folded fields. Depth comes from occlusion, sheet turns and scale, not particle effects.",
+    "emotional_impact": "A fragile inhabited place beneath immense gathering folds suggests awe and suspended unease. The image does not document a strike, injury or actual storm.",
+    "originality": "The weather-as-paper-structure composition is original and uses no external reference image. Similarity to known lightning or landscape motifs does not establish global uniqueness.",
+    "visual_storytelling": "The narrow ivory break links turbulent sky to a small cluster of lit houses. It is a symbolic lightning strip, not a physically accurate discharge or branching simulation.",
+    "after_dark_identity": "The small visible star gap and warm window points establish night within otherwise silvery illuminated storm layers. Much of the paper is relatively bright, leaving a theatrical studio-abstraction reading as a reservation.",
+    "wallpaper_functionality": "Actual crops retain the complete visible lightning path and small settlement. The actual thumbnail retains the path and lit windows, though building detail becomes tiny. The top of the bright path can enter the clock region in 9:16.",
+    "artistic_distinction": "The storm is expressed as a single spatial sculpture occupying the frame, with one precise ivory line interrupting it. Large folds and restrained human scale avoid decorative particle spectacle.",
+    "collection_contribution": "Adds expressive abstract weather and an occupied upper composition with smooth broad material. It shares folded landscape and warm-window vocabulary, but changes their scale and emotional role."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch006/399-attempt001/report.json",
+    "crop_report_sha256": "5d827e8cfa32c355c5e8f6c849d6199c508785871f23b9f213d136c82f14903f",
+    "source_sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+    "metadata_sha256_at_render": "7caf9176054502fc44f4547304bbfba60e3cd52320faf3fcc09f52d49c7ccf38",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "399-9x16-comparison.png",
+        "sha256": "065de37fb4b14aaa2bb98b350a19a7c9cd35de4fe4a51e4e6341b377ac33dd97",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "399-9x20-comparison.png",
+        "sha256": "7ba794e2a9ae43c716ac46c24c02e17bea96085a366db0fbb027de120d36471b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "399-9x22-comparison.png",
+        "sha256": "dd715d57a574a935edba535775ed54f799cd620e1596cb41df3df804acb1e5af",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The complete visible lightning path and village remain. Some upper stars and outer cloud sheets are cropped, while a small stellar gap survives; the upper ivory break may compete with clocks.",
+      "9:20": "Near-native layout retains the large upper cloud turns and the full descending path to the small settlement.",
+      "9:22": "The central lightning and all principal settlement forms remain well inside the frame. Outer cloud sheets continue beyond the sides as the immersive environment."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Crop evidence binds provisional metadata. Approval/status text changed at integration; image bytes and focal point remain unchanged."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.195875
+  },
+  "reservations": [
+    "Broad curved sheets can suggest fabric, though thin edges and sharp lightning folds preserve the paper identity.",
+    "The silvery paper is relatively bright for night; stars and tiny lit windows carry explicit context and a studio-abstraction interpretation remains possible.",
+    "Lightning is an intentionally symbolic folded ribbon, not a physical atmospheric model.",
+    "Small houses and windows lose detail at thumbnail scale while preserving the scale cue.",
+    "The upper lightning portion and broad light-grey sheets can compete with clocks or icons, particularly in 9:16.",
+    "No actual atmospheric event, foldability proof or physical OLED/launcher test is claimed.",
+    "Broad cloud and hill sheets share similar grain and material; some curved masses read as sculptural paper rather than precise traditional origami. The angular ribbon gives the principal fold evidence.",
+    "The central high-contrast ribbon will compete with a dense home-screen icon grid. The tiny settlement is intentional scale storytelling, not a detailed architectural focal object.",
+    "The broad silver sheets and ivory lightning are brighter than many night wallpapers and may compete with white icons or large clocks.",
+    "This is theatrical paper weather, not a claim of physically accurate cloud or lightning structure.",
+    "Small warm houses beneath an enormous event are a recurring narrative device; collection comparison must check it against earlier small-city compositions.",
+    "The star opening is small and peripheral. The nocturnal reading also depends on the lit village and storm atmosphere."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "aedc7e83669a7e455f7e3f2998bb0dc1b530eb68b6e0b266d2660fceb5cf0bcc",
+  "required_next_step": "Root records and publishes the verified art batch. Device/display limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "f9b96ca566137970925a6d5d7314d42ad4f7311b674d7d6ed973d4e3d4276653",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "4da5e477b1775c852460aaa21719b5d940325005530bd83c6a3b96547482e924",
+    "scope": "Original metadata, review, processing, provenance and current-attempt exact text before integration."
+  },
+  "creator_review_reservations": [
+    "Broad curved sheets can suggest fabric, though thin edges and sharp lightning folds preserve the paper identity.",
+    "The silvery paper is relatively bright for night; stars and tiny lit windows carry explicit context and a studio-abstraction interpretation remains possible.",
+    "Lightning is an intentionally symbolic folded ribbon, not a physical atmospheric model.",
+    "Small houses and windows lose detail at thumbnail scale while preserving the scale cue.",
+    "The upper lightning portion and broad light-grey sheets can compete with clocks or icons, particularly in 9:16.",
+    "No actual atmospheric event, foldability proof or physical OLED/launcher test is claimed."
+  ],
+  "platform_review_reservations": [
+    "Broad cloud and hill sheets share similar grain and material; some curved masses read as sculptural paper rather than precise traditional origami. The angular ribbon gives the principal fold evidence.",
+    "The central high-contrast ribbon will compete with a dense home-screen icon grid. The tiny settlement is intentional scale storytelling, not a detailed architectural focal object."
+  ],
+  "root_review_reservations": [
+    "The broad silver sheets and ivory lightning are brighter than many night wallpapers and may compete with white icons or large clocks.",
+    "This is theatrical paper weather, not a claim of physically accurate cloud or lightning structure.",
+    "Small warm houses beneath an enormous event are a recurring narrative device; collection comparison must check it against earlier small-city compositions.",
+    "The star opening is small and peripheral. The nocturnal reading also depends on the lit village and storm atmosphere."
+  ],
+  "criteria_scope": "The original twelve criterion entries are creator observations. Root provides its own twelve-criterion assessment in its unchanged authored record. Platform’s separate findings are retained in its exact extraction and complete source report; no joint authorship or blind root review is invented.",
+  "collection_review": {
+    "file": "catalogue/v4-batch006-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch006-root-overview.json",
+      "sha256": "9fed571fceff44caa1fe10ec4059465b5a7873e0fe2a67e4b8149b7fd2c90f71"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch006-independent-review.json",
+      "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec"
+    },
+    "scope": "Root inspected four overviews and28pairs; android reviewer inspected four overviews and40pairs. No new sheet inspection is claimed by the integrating creator."
+  }
+}

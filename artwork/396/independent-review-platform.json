@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "scene_id": "396",
+  "attempt": 2,
+  "reviewer": "/root/platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-artwork extraction with original shared scope",
+  "record_basis": "No new visual inspection is claimed by this extraction. Artwork entry and common scope are copied without paraphrase from the reviewer-authored full report.",
+  "source_report": {
+    "file": "production/evidence/v4-006-independent-platform-review.json",
+    "sha256": "2dffcf8e5f813478f0deb64f05633ae3f7ddbdb911df35f69fe67595bde2b103"
+  },
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "artwork": {
+    "id": 396,
+    "title": "Under the Returning Tide",
+    "attempt": 2,
+    "decision": "accept_with_reservations",
+    "strengths": [
+      "The spreading ribbon arms, angular underside folds and twisted kelp visibly establish paper construction rather than relying on texture alone.",
+      "The orange subject is clearly separated from teal water and olive kelp; the receding seabed and overhead water surface give meaningful depth.",
+      "Stars seen beyond the folded water surface establish a specifically nocturnal underwater setting, including in the shortest reviewed crop."
+    ],
+    "reservations": [
+      "The broad head is faceted and slightly crumpled; the softly rounded suction-cup details are less visibly folded than the arms. They remain subordinate to the strong paper silhouette.",
+      "The subject suspended in a botanical enclosure is a familiar arrangement, and dense star speckles recur in the wider visual vocabulary. Avoid treating it as a repeatable collection template."
+    ],
+    "crop_and_thumbnail": [
+      "All visible arm tips remain clear of crop edges at all three ratios; no concrete duplicated-limb or missing-tip defect was identified.",
+      "The star band and folded water surface remain visible at 9:16. The central warm silhouette is legible in the actual 360 by 800 thumbnail."
+    ],
+    "contribution": "A deep underwater viewpoint and lively warm animal add variety within this five-work batch.",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equal_to_native": true,
+    "files": [
+      {
+        "path": "artwork/396/master.png",
+        "sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+        "bytes": 2251463
+      },
+      {
+        "path": "artwork/396/wallpaper.webp",
+        "sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+        "bytes": 1619486
+      },
+      {
+        "path": "artwork/396/thumbnail.webp",
+        "sha256": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53",
+        "bytes": 88914
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x16-comparison.png",
+        "sha256": "769c62792af045fe3c4f4609a7f29c0d77f4cb97c23d4f8bba6e9ffe77cbccd8",
+        "bytes": 869623
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x20-comparison.png",
+        "sha256": "3f5a9e44b150e3a73d465850d43d333b8536a81ab237eb55b810f410be39bc8d",
+        "bytes": 1076829
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/396-attempt002/396-9x22-comparison.png",
+        "sha256": "9f2119cdb3c8a6b3012670cfbea9591210b8a66d4616ce1169587044ddc68a6f",
+        "bytes": 1164342
+      }
+    ]
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

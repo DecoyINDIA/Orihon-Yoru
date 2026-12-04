@@ -1,0 +1,393 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "397",
+  "scene_title": "Three Ways Home",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after creator self-review, two creation-independent exact-image challenges and separately scoped collection comparisons. Remote publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "0e00d244e4a2313595b83d0a7d5790c27f75e7e0feb8f4dd14604cc30c1673a5"
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "accept_with_reservations",
+      "scope": {
+        "native_images_visually_inspected": 5,
+        "actual_thumbnails_visually_inspected": 5,
+        "crop_comparison_panels_visually_inspected": 15,
+        "ratios": [
+          "9:16",
+          "9:20",
+          "9:22"
+        ],
+        "full_wallpaper_files_separately_visually_opened": false,
+        "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+        "previous_attempts_reviewed": false,
+        "full_collection_pair_review_in_this_pass": false,
+        "actual_android_device_captures_reviewed_in_this_pass": false,
+        "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+        "no_perfect_scores_assigned": true
+      },
+      "independence": {
+        "authored_these_concepts": false,
+        "authored_these_prompts": false,
+        "generated_these_images": false,
+        "read_creator_verdict_or_prompts_before_pixel_review": false,
+        "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+      },
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "a0095d09e1240383cfa9ff50a53ca6986204c787a4096ab73b9fa77ffb7e3e48"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+      "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "36b6ce64a7301d04213245a8eabda9664747298055a5970f2f9e0b217dbd8021"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2791227,
+      "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1798816,
+      "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 96238,
+      "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Three canopies have coherent radial folds, raised sheet ribs, pointed returns and visible thin edges. The tilted ivory canopy exposes a folded underside, while coats and shoes continue the paper language.",
+    "overall_composition": "Three different coloured canopy forms make an offset triangle across diagonal crossing strips and long broken reflections. High oblique framing occupies the entire street surface without a separate blank sky.",
+    "material_craftsmanship": "Canopy folds remain precise at thumbnail size. Thin gutters and raised circular ripples join the street into the paper world; some ground texture and small reflection facets approach a generic geometric treatment.",
+    "colour_sophistication": "Saffron, ivory and aubergine create three controlled colour notes against graphite. Small cool-white and amber reflection strips imply contrasting off-frame night lights without broad neon.",
+    "spatial_relationships": "The tilted canopy exposes depth among otherwise overhead forms. Diagonal crossing strips, rain lines and shallow street folds establish one coherent surface and directional rhythm.",
+    "emotional_impact": "Anonymous sheltered walkers briefly share a lit crossing. The image suggests separate private lives, without inventing visible faces or specific personal narratives.",
+    "originality": "The original high-view street arrangement and distinct canopy orientations were generated without external references or copied assets. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Rain, coats, shoes and broken light reflections suggest movement through a wet city. The visible feet do not prove three different travel directions; the title is an interpretation rather than a literal route map.",
+    "after_dark_identity": "A dark street crossed by narrow cool and warm artificial-light reflections supports a rainy night. The light sources themselves are off-frame, so rainy overcast ambiguity is a reservation for independent review.",
+    "wallpaper_functionality": "All three complete canopies, coat hems and shoe pairs remain in the actual crop panels. The ivory canopy has the smallest 9:22 side gap, approximately 6% of viewport width, while the yellow canopy enters the upper-quarter zone.",
+    "artistic_distinction": "Overhead human absence is expressed through three crafted shelters and the spaces between them. The fold construction, crossing pattern and reflective rhythm integrate subject and street rather than presenting three isolated objects.",
+    "collection_contribution": "Adds a populated graphic street composition and differing canopy states without repeating low reflective animal scenes or brown architectural card. Warm reflections and rain nevertheless recur elsewhere."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch006/397-attempt001/report.json",
+    "crop_report_sha256": "9a9138812c5a81fe2fc3cc9c45aae4308cb417b58607c8f1be7ca8f76dfce1b9",
+    "source_sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+    "metadata_sha256_at_render": "f17b1232c01d7ee1c756680001077a4a299c6b3f575612a5a8e649be4cdc29db",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "397-9x16-comparison.png",
+        "sha256": "34a0d5ad00e72f478b56e602d2b313bb698aaf7032b76a6b17e3dc64e40cd6e3",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "397-9x20-comparison.png",
+        "sha256": "5e1fccd4dafe6b83bba0c7603f4de2eb53b28af3e774468db26873d909594683",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "397-9x22-comparison.png",
+        "sha256": "cd4bb57a6be3771e80e5a4fb0b93dfc467aefba5d80257eed405835ef1d10a57",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Every canopy, coat and shoe pair survives. The saffron canopy partly occupies the upper-quarter region; no actual clock overlay is tested.",
+      "9:20": "Near-native crop keeps the full three-canopy triangle and crossing/reflection rhythm. Bright marks are distributed across the screen rather than concentrated below.",
+      "9:22": "The right ivory tip retains a moderate real gap, roughly 6% of the 540-pixel viewport, and the yellow left edge has slightly more. No extra discretionary zoom is supported."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Crop evidence binds provisional metadata. Approval/status text changed at integration; image bytes and focal point remain unchanged."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.456494212962963
+  },
+  "reservations": [
+    "The rightmost ivory tip has moderate rather than generous clearance in 9:22; avoid extra zoom.",
+    "The yellow canopy overlaps the upper-quarter clock area, especially in the shorter crop.",
+    "The repeated simplified coats and feet are similar; individual anatomy and walking directions are not certified.",
+    "Reflections contain small geometric facets and the street has visible fibrous texture; canopies carry the clearest craft.",
+    "Night lighting is inferred from dark ground and off-frame artificial reflections, leaving some rainy-day ambiguity for a fresh reviewer.",
+    "Distributed bright crossing strips and reflection marks can compete with some icons.",
+    "Umbrellas on a rainy crosswalk are a familiar subject; distinction comes from construction, viewpoint and restrained reflections rather than subject novelty alone.",
+    "The anonymous coats and boots are similar, and the fine rain lines and ripple rings are closer to cut-paper illustration than conventional folding. The principal subjects remain unmistakably folded.",
+    "In the 9:16 crop the amber umbrella enters the upper quarter; a large lock-screen clock may overlap it. This is a usability reservation, not a clipped-subject failure.",
+    "Umbrellas in reflected street light are a familiar subject. Distinction comes from construction, view and rhythm rather than unprecedented subject matter.",
+    "The reflected illumination is from off-frame sources; no specific street or lighting arrangement is established.",
+    "The amber canopy enters the upper quarter in the9:16 crop and can compete with some clock layouts.",
+    "The ivory canopy has a modest right margin at9:22. The reviewed fit is acceptable, but additional launcher zoom is not verified.",
+    "The covered figures share related coats and boots; no detailed anatomical or individual-character claim is made."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "56dfbfd9163151bbd3d63fbcef3958f508e411c62df562d9f718930244fdfa2b",
+  "required_next_step": "Root records and publishes the verified art batch. Device/display limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "e8f647857dafe9dd24e2c9df33084e8c21efd38848b677cf8de68b6c41565abb",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "6f08ed87bd86744713091afe81204b387c6f662f12aa4791c0a4c6ee212ea836",
+    "scope": "Original metadata, review, processing, provenance and current-attempt exact text before integration."
+  },
+  "creator_review_reservations": [
+    "The rightmost ivory tip has moderate rather than generous clearance in 9:22; avoid extra zoom.",
+    "The yellow canopy overlaps the upper-quarter clock area, especially in the shorter crop.",
+    "The repeated simplified coats and feet are similar; individual anatomy and walking directions are not certified.",
+    "Reflections contain small geometric facets and the street has visible fibrous texture; canopies carry the clearest craft.",
+    "Night lighting is inferred from dark ground and off-frame artificial reflections, leaving some rainy-day ambiguity for a fresh reviewer.",
+    "Distributed bright crossing strips and reflection marks can compete with some icons."
+  ],
+  "platform_review_reservations": [
+    "Umbrellas on a rainy crosswalk are a familiar subject; distinction comes from construction, viewpoint and restrained reflections rather than subject novelty alone.",
+    "The anonymous coats and boots are similar, and the fine rain lines and ripple rings are closer to cut-paper illustration than conventional folding. The principal subjects remain unmistakably folded.",
+    "In the 9:16 crop the amber umbrella enters the upper quarter; a large lock-screen clock may overlap it. This is a usability reservation, not a clipped-subject failure."
+  ],
+  "root_review_reservations": [
+    "Umbrellas in reflected street light are a familiar subject. Distinction comes from construction, view and rhythm rather than unprecedented subject matter.",
+    "The reflected illumination is from off-frame sources; no specific street or lighting arrangement is established.",
+    "The amber canopy enters the upper quarter in the9:16 crop and can compete with some clock layouts.",
+    "The ivory canopy has a modest right margin at9:22. The reviewed fit is acceptable, but additional launcher zoom is not verified.",
+    "The covered figures share related coats and boots; no detailed anatomical or individual-character claim is made."
+  ],
+  "criteria_scope": "The original twelve criterion entries are creator observations. Root provides its own twelve-criterion assessment in its unchanged authored record. Platform’s separate findings are retained in its exact extraction and complete source report; no joint authorship or blind root review is invented.",
+  "collection_review": {
+    "file": "catalogue/v4-batch006-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch006-root-overview.json",
+      "sha256": "9fed571fceff44caa1fe10ec4059465b5a7873e0fe2a67e4b8149b7fd2c90f71"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch006-independent-review.json",
+      "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec"
+    },
+    "scope": "Root inspected four overviews and28pairs; android reviewer inspected four overviews and40pairs. No new sheet inspection is claimed by the integrating creator."
+  }
+}

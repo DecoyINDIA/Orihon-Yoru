@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "scene_id": "400",
+  "attempt": 2,
+  "reviewer": "/root/platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-artwork extraction with original shared scope",
+  "record_basis": "No new visual inspection is claimed by this extraction. Artwork entry and common scope are copied without paraphrase from the reviewer-authored full report.",
+  "source_report": {
+    "file": "production/evidence/v4-006-independent-platform-review.json",
+    "sha256": "2dffcf8e5f813478f0deb64f05633ae3f7ddbdb911df35f69fe67595bde2b103"
+  },
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "artwork": {
+    "id": 400,
+    "title": "A Light No One Lit",
+    "attempt": 2,
+    "decision": "accept_with_reservations",
+    "strengths": [
+      "Accordion gills, returned faceted cap edges and open twisted sheet stems give exceptionally clear principal paper construction.",
+      "Scale changes, overlapping leaves and smaller background mushrooms create an immersive low viewpoint. Selective green illumination against muted plum foliage supports a nocturnal ecosystem.",
+      "Light is concentrated in the folded gills; visible paper structure survives in the brightest area."
+    ],
+    "reservations": [
+      "A large glowing mushroom surrounded by smaller mushrooms is a familiar fantasy composition. Its strong folded anatomy justifies this instance, but a series of similar luminous forest centres would weaken originality.",
+      "The background leaves include naturalistic vein detail and very dark recesses; the folded main subjects carry more craft evidence than every leaf. Some shadow detail may be less visible on dim displays; no actual device/OLED test is claimed."
+    ],
+    "crop_and_thumbnail": [
+      "The main cap and stem, supporting mushrooms and rolled branch remain coherent at all ratios. Peripheral leaves are intentionally cut by the frame.",
+      "The actual thumbnail preserves the gill pleats and spiral stems, with a clear central hierarchy."
+    ],
+    "contribution": "A close, low-viewpoint paper ecosystem and green/plum palette add material and colour variety.",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equal_to_native": true,
+    "files": [
+      {
+        "path": "artwork/400/master.png",
+        "sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+        "bytes": 1770978
+      },
+      {
+        "path": "artwork/400/wallpaper.webp",
+        "sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+        "bytes": 1169654
+      },
+      {
+        "path": "artwork/400/thumbnail.webp",
+        "sha256": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104",
+        "bytes": 53848
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x16-comparison.png",
+        "sha256": "7b8e850e88166c6cfb5b164d650c5105e2ddbf69c586912dd93a582b97598a78",
+        "bytes": 727495
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x20-comparison.png",
+        "sha256": "0950e7823a82fa0b7782ab2c67f3ecdb461370d053339cf87be57310c270dc39",
+        "bytes": 866477
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/400-attempt002/400-9x22-comparison.png",
+        "sha256": "2fd60bbcf68863dfad08c8f0fcdbbded1e30a32cae143d862b1dcb01cdd60aa5",
+        "bytes": 940031
+      }
+    ]
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

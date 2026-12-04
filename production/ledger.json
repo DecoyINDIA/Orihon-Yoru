@@ -4,30 +4,31 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-04T10:05:59.777154+00:00",
+  "updated_at_utc": "2026-12-04T10:30:10.816651+00:00",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
-  "record_scope": "Current source-checkpoint and continuation state. Counts for the34-artwork publication are separate from five additional accepted artworks held in the producing workspace. Historical ledger detail remains in Git history; this record contains no local absolute paths or emulator runtime identifiers.",
+  "latest_verified_remote_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "record_scope": "Current39-artwork source checkpoint prepared for publication. Last fetched publication contains34 artworks; five additional accepted originals are selected here and remain pending remote verification. Ten further candidate artworks from batches007–008 are excluded from this source tree and accepted counts.",
   "progress": {
     "target_artwork_count": 730,
-    "accepted_artwork_count": 34,
-    "technically_validated_artwork_count": 34,
-    "integrated_source_artwork_count": 34,
+    "accepted_artwork_count": 39,
+    "technically_validated_artwork_count": 39,
+    "integrated_source_artwork_count": 39,
     "published_artwork_count": 34,
-    "remaining_artwork_count": 696,
+    "remaining_artwork_count": 691,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 28,
+    "new_accepted_artwork_count": 33,
     "new_artwork_count_published": 28,
     "staged_accepted_artwork_count": 5,
     "total_accepted_in_workspace": 39,
     "remaining_in_workspace": 691,
-    "provisional_artwork_count": 5,
-    "new_generated_attempt_count": 63,
-    "new_rejected_attempt_count": 25,
-    "recorded_rejected_attempt_count_all_mandates": 40,
-    "attempt_count_scope": "Completed recorded generation sets through v4-007:63 attempts,33 locally accepted originals,25 rejected attempts and5 provisional candidates. Six retained originals are separate.",
-    "count_scope": "accepted_artwork_count and remaining_artwork_count describe the34-artwork committed catalogue in this engineering checkpoint. total_accepted_in_workspace includes the five accepted but unpublished Batch006 artworks. No provisional candidate contributes to an accepted count."
+    "provisional_artwork_count": 10,
+    "new_generated_attempt_count": 71,
+    "new_rejected_attempt_count": 28,
+    "recorded_rejected_attempt_count_all_mandates": 43,
+    "attempt_count_scope": "Completed recorded generation sets through v4-008:71 attempts =33 accepted new originals +28 rejected attempts +10 candidates awaiting final integration validation or independent review. Six retained originals are separate. Unfinished later generation sets are not included.",
+    "count_scope": "The selected source catalogue has39 accepted artworks. published_artwork_count remains34 until the new remote commit is fetched and verified. The five selected but not yet remotely verified originals are staged_accepted_artwork_count. Candidate batches007–008 contribute zero accepted count here.",
+    "reviewed_candidates_pending_final_validation": 5
   },
   "approved_artworks": [
     "001",
@@ -63,7 +64,12 @@
     "392",
     "393",
     "394",
-    "395"
+    "395",
+    "396",
+    "397",
+    "398",
+    "399",
+    "400"
   ],
   "completed_batch_records": [
     {
@@ -159,7 +165,7 @@
   "latest_completed_artistic_batch": "v4-006",
   "current_batch": {
     "id": "v4-006",
-    "status": "accepted_integrated_locally_pending_publication",
+    "status": "accepted_integrated_pending_remote_verification",
     "accepted_scene_ids": [
       "396",
       "397",
@@ -175,11 +181,13 @@
     "remote_commit": null,
     "local_publication_inventory_sha256": "ef87748e7d68058c80585b9040c3cd772e787d8e092317e5ac52384be066bbed",
     "local_asset_validation_sha256": "8877bb516262948d80431fb03bc5611c860dde8ea3e11c32fdf1508d160c031a",
-    "scope": "All five individual reviews, collection comparison and isolated39-artwork validation passed. These pixels and catalogue additions are not included in this34-artwork engineering commit."
+    "scope": "The exact five-artwork Batch006 package and39-work catalogue are selected for this source commit. Individual, collection and isolated asset checks passed; publication must still be fetched and verified.",
+    "publication_check": "production/evidence/v4-006-publication-check.json",
+    "publication_check_sha256": "11fbbcf9253bc22771b9c9162188336985cd7cc5016a19cf96b1bf6842e0aa4e"
   },
   "next_artwork_batch": {
     "id": "v4-007",
-    "status": "five_provisional_candidates_under_independent_review",
+    "status": "individual_and_collection_reviews_passed_final_integration_validation_pending",
     "candidate_scene_ids": [
       "401",
       "402",
@@ -192,12 +200,14 @@
     "rejected_attempt_count": 6,
     "provisional_count": 5,
     "creator_handoff_sha256": "6e576b9b5d1787a9afd08a25b0ca39709e5d42d617b2166e2e6515d197e5476c",
-    "scope": "Creator packages are complete; independent and root decisions, collection review and validation remain separate gates. No owner approval or acceptance is inferred."
+    "scope": "Five exact images401–405 passed creator, independent and root individual reviews and44-work collection comparison. Artwork405 must adopt independently reviewed focal[0.50,0.42]. Final metadata/catalogue validation and separate publication remain pending; this checkpoint excludes their pixels and review additions.",
+    "root_collection_review_sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1",
+    "independent_collection_review_sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e"
   },
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "last_refreshed_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
     "owner_directives_sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -213,63 +223,59 @@
     ]
   },
   "current_engineering_status": {
-    "status": "source_reviewed_pending_exact_combined_hosted_verification",
+    "status": "exact3db_build_smoke_recovery_passed_live_setup_correction_pending_exact_rerun",
     "rotation": "Persistent full-collection shuffle with calendar-year exclusions. Core simulation exercises730-identity reachability across17,528 dates; missed days do not backfill and manual selections remain separate.",
     "live_policy": "Android14/API34 and later use per-surface ownership, committed scenes and explicit queued requests. Legacy static routing requires confirmed wallpaper IDs; existing unsupported live engines hold an image. Outside replacement or an excluded shared destination pauses automatic change.",
     "persistence": "Schema3 conservatively migrates old state, validates ownership/request fields and preserves crash-journal checks. Preview frames do not consume daily history; failed posts keep requests pending.",
     "interface": "Queued-versus-set feedback, actionable ownership errors, legacy static guidance and onboarding-consent assertions in every Welcome-consuming smoke class are source-reviewed.",
     "delivery": "Two install-time asset packs for Play plus standalone bundled APK routing. Complete730 production artifacts and actual Play installation remain unverified.",
-    "recovery": "The previous hosted run passed strict post-reboot health but failed the expected timezone check. The new recovery emulator startup explicitly controls its timezone without relaxing the scenario assertions.",
+    "recovery": "The exact3db API36 scenario passed same-date timezone relocation, forward civil date, real reboot/prelaunch recovery and rollback. This is one controlled hosted emulator, not physical/OEM or exact-midnight proof.",
     "evidence": [
       "docs/evidence/public-live-milestone/README.md",
       "docs/evidence/public-live-milestone/verification-summary.json",
       "docs/evidence/public-live-milestone/implementation-review-summary.json",
-      "docs/evidence/public-live-milestone/release-readiness-summary.json"
+      "docs/evidence/public-live-milestone/release-readiness-summary.json",
+      "docs/evidence/public-live-milestone/ci-3db2284.json",
+      "docs/evidence/public-live-milestone/independent-lock-setup-review.json"
     ],
     "pending_jobs": [
-      "Exact Gradle build and unit tests",
-      "Lint",
-      "API26 ten-case smoke",
-      "API36 ten-case smoke",
-      "API36 real timezone/reboot recovery",
-      "API36 actual-picker live presentation and outside-replacement probe"
-    ]
+      "Exact updated39-artwork build, unit tests and lint",
+      "Exact updated API26 and API36 smoke",
+      "Corrected API36 actual-picker live presentation and outside-replacement scenario",
+      "Exact updated API36 recovery job"
+    ],
+    "live_probe": "The exact3db real live scenario failed before mutation/picker because fresh Lock identity was not the assumed zero. A separately reviewed source correction establishes a positive independent static Lock via ordinary manual apply, preserves it through Home setup/live selection, and retains all later live assertions. The corrected scenario still requires its exact hosted run."
   },
   "test_results": {
     "latest_completed_hosted_run": {
-      "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
-      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651",
-      "packaged_artwork_count": 29,
+      "commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655",
+      "packaged_artwork_count": 34,
+      "android_workflow_conclusion": "failure_due_to_live_setup_precondition",
       "build": "passed_debug_APK_test_APK_AAB",
       "core_tests_passed": 31,
-      "app_tests_passed": 36,
-      "host_tests_passed": 87,
+      "app_tests_passed": 83,
+      "host_tests_passed": 97,
+      "content_tool_tests_passed": 60,
       "lint_errors": 0,
       "lint_warnings": 22,
       "api26_smoke_passed": 10,
       "api36_smoke_passed": 10,
-      "recovery": "failed_unexpected_timezone_after_real_reboot",
-      "reboot_health_gates": "passed",
-      "reboot_app_verifier_executed": false,
-      "rollback_phase_executed": false,
-      "scope": "Historical run predating this live/schema3/UI/probe revision; no current device success is inferred.",
-      "evidence": "docs/evidence/public-live-milestone/verification-summary.json"
-    },
-    "scoped_current_checks": {
-      "pure_policy_binding_tests_passed": 36,
-      "persistence_robolectric_tests_passed": 31,
-      "legacy_api33_metadata_fixtures_passed": 2,
-      "host_harness_fixtures_passed": 97,
-      "surface_parser_fixture_passed": 1,
-      "observer_interference_reproduction_passed": 1,
-      "root_independent_persistence_compile_and_run": "31passed",
-      "limits": "Scoped API compilation used disclosed build-only wiring stubs. Syntax, host and Robolectric checks are not a full Gradle/Compose or real-device pass.",
-      "evidence": "docs/evidence/public-live-milestone/implementation-review-summary.json"
+      "recovery": "passed_baseline_and_four_verification_phases_including_real_reboot",
+      "recovery_helper_invocations": 5,
+      "recovery_count_scope": "One preparation and four verification invocations of two helper methods.",
+      "live_parser_guard_passed": true,
+      "real_live_scenario_passed": false,
+      "actual_live_picker_executed": false,
+      "actual_presented_live_frames_observed": 0,
+      "scope": "Exact34-artwork development checkpoint. Later five-artwork additions and the independent-Lock fixture correction are outside this run.",
+      "evidence": "docs/evidence/public-live-milestone/ci-3db2284.json"
     },
     "published_asset_validation": {
       "approved": 34,
       "errors": [],
-      "evidence": "production/evidence/v4-005-asset-validation.json"
+      "evidence": "production/evidence/v4-005-asset-validation.json",
+      "scope": "Latest fetched artwork publication before the pending Batch006 push."
     },
     "staged_asset_validation": {
       "approved": 39,
@@ -292,23 +298,36 @@
       "status": "blocked_incomplete_collection",
       "required": 730,
       "committed_approved": 34,
-      "workspace_approved": 39
+      "workspace_approved": 39,
+      "selected_source_approved": 39
     },
     "physical_device": "unavailable",
-    "release_approved": false
+    "release_approved": false,
+    "pending_fixture_patch": {
+      "source_review": "docs/evidence/public-live-milestone/independent-lock-setup-review.json",
+      "scoped_compile_passed": true,
+      "scope": "Actual Android16/pinned test API signature compilation with disclosed build-only wiring stubs; no corrected device pass."
+    },
+    "selected_source_asset_validation": {
+      "approved": 39,
+      "provisional": 0,
+      "errors": [],
+      "evidence": "production/evidence/v4-006-asset-validation.json",
+      "independent_publication_check": "production/evidence/v4-006-publication-check.json"
+    }
   },
   "blockers": [
     {
       "id": "V4-B001",
       "status": "open",
       "scope": "collection",
-      "description": "691 further accepted originals are required beyond the39 accepted locally; only34 are published at this checkpoint."
+      "description": "691 further accepted originals are required beyond the39 selected here. Last fetched publication contains34; five are awaiting publication verification."
     },
     {
       "id": "V4-B002",
       "status": "open",
       "scope": "Android verification",
-      "description": "Exact combined build, smoke, live and amended recovery execution are pending. Local AndroidSDK/adb/emulator are unavailable; hosted execution remains available."
+      "description": "The corrected real live-picker/presentation/destination scenario has not executed. The prior exact3db build, smoke and recovery passed, while live stopped at its setup precondition. Hosted verification remains available; no local SDK/adb/emulator is present."
     },
     {
       "id": "V4-B003",
@@ -346,21 +365,41 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "latest_verified_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
     "latest_artwork_receipt": "production/receipts/v4-005.json",
-    "engineering_publication": "pending",
-    "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished."
+    "engineering_publication": "3db2284_fetched_and_byte_verified",
+    "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
+    "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
+    "live_fixture_correction": "reviewed_and_selected_in_preceding_commit_pending_remote_verification",
+    "current_art_batch": "v4-006_pending_remote_verification"
   },
   "history": {
     "prior_ledger_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Publish and fetch-verify the compact-evidence Android milestone, inspect exact hosted build/smoke/recovery/live results, then publish the verified five-artwork Batch006 checkpoint. Continue401–405 review and further original creation without counting provisional work.",
+  "next_action": "Publish the reviewed independent-Lock fixture commit and the accepted five-artwork Batch006 child commit with a leased main update; fetch and verify both. Inspect exact hosted live results, finalize and validate401–405 with405 focal[0.50,0.42], then publish that five-artwork batch. Continue independent406–410 review and further original creation.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
     "runtime_outage": "previous interruption recovered",
     "resume": "Refresh main and owner directives, inspect publication receipts and current batch status, preserve concurrent work, and continue the next unresolved gate."
+  },
+  "following_artwork_batch": {
+    "id": "v4-008",
+    "status": "five_provisional_candidates_under_fresh_independent_review",
+    "candidate_scene_ids": [
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "generated_attempt_count": 8,
+    "rejected_attempt_count": 3,
+    "provisional_count": 5,
+    "accepted_count": 0,
+    "creator_handoff_sha256": "51c314dfa08bac3e66e6f1ae354cc7a320a9ee5f32443b0d635a9969ad919b64",
+    "scope": "Creator generated and reviewed all five native/thumbnail/crop sets. Independent actual-pixel review is in progress. No candidate is selected for this source checkpoint."
   }
 }

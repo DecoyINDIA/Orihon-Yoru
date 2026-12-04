@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "scene_id": "397",
+  "attempt": 1,
+  "reviewer": "/root/platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-artwork extraction with original shared scope",
+  "record_basis": "No new visual inspection is claimed by this extraction. Artwork entry and common scope are copied without paraphrase from the reviewer-authored full report.",
+  "source_report": {
+    "file": "production/evidence/v4-006-independent-platform-review.json",
+    "sha256": "2dffcf8e5f813478f0deb64f05633ae3f7ddbdb911df35f69fe67595bde2b103"
+  },
+  "review_date": "2026-12-04",
+  "independence": {
+    "authored_these_concepts": false,
+    "authored_these_prompts": false,
+    "generated_these_images": false,
+    "read_creator_verdict_or_prompts_before_pixel_review": false,
+    "authority": "Independent rejection authority; decisions are this reviewer's judgments, not owner approval."
+  },
+  "scope": {
+    "native_images_visually_inspected": 5,
+    "actual_thumbnails_visually_inspected": 5,
+    "crop_comparison_panels_visually_inspected": 15,
+    "ratios": [
+      "9:16",
+      "9:20",
+      "9:22"
+    ],
+    "full_wallpaper_files_separately_visually_opened": false,
+    "wallpaper_coverage": "Every wallpaper was independently decoded and found byte-for-byte equal in RGB pixels and dimensions to its visually inspected native master.",
+    "previous_attempts_reviewed": false,
+    "full_collection_pair_review_in_this_pass": false,
+    "actual_android_device_captures_reviewed_in_this_pass": false,
+    "crop_panels_are": "Technical viewport comparisons, not Android screenshots.",
+    "no_perfect_scores_assigned": true
+  },
+  "artwork": {
+    "id": 397,
+    "title": "Three Ways Home",
+    "attempt": 1,
+    "decision": "accept_with_reservations",
+    "strengths": [
+      "Radial canopy creases, returned umbrella edges, visible underside ribs and folded coat silhouettes communicate deliberate paper construction.",
+      "Three differently coloured umbrellas form a controlled diagonal triangle across the crosswalk. Angular reflections and rain produce an after-dark urban narrative.",
+      "The ivory umbrella shows an underside view, avoiding three identical top views and strengthening spatial relationships."
+    ],
+    "reservations": [
+      "Umbrellas on a rainy crosswalk are a familiar subject; distinction comes from construction, viewpoint and restrained reflections rather than subject novelty alone.",
+      "The anonymous coats and boots are similar, and the fine rain lines and ripple rings are closer to cut-paper illustration than conventional folding. The principal subjects remain unmistakably folded.",
+      "In the 9:16 crop the amber umbrella enters the upper quarter; a large lock-screen clock may overlap it. This is a usability reservation, not a clipped-subject failure."
+    ],
+    "crop_and_thumbnail": [
+      "All umbrellas and feet survive all three crops. The rightmost ivory tip retains a visible margin in the narrow 9:22 panel.",
+      "The actual thumbnail preserves the three-colour hierarchy, underside detail and separated figures."
+    ],
+    "contribution": "A top-down human-scale city scene provides graphic and narrative variety.",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equal_to_native": true,
+    "files": [
+      {
+        "path": "artwork/397/master.png",
+        "sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+        "bytes": 2791227
+      },
+      {
+        "path": "artwork/397/wallpaper.webp",
+        "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+        "bytes": 1798816
+      },
+      {
+        "path": "artwork/397/thumbnail.webp",
+        "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e",
+        "bytes": 96238
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x16-comparison.png",
+        "sha256": "34a0d5ad00e72f478b56e602d2b313bb698aaf7032b76a6b17e3dc64e40cd6e3",
+        "bytes": 1007867
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x20-comparison.png",
+        "sha256": "5e1fccd4dafe6b83bba0c7603f4de2eb53b28af3e774468db26873d909594683",
+        "bytes": 1234963
+      },
+      {
+        "path": "build/reports/v4-crops/batch006/397-attempt001/397-9x22-comparison.png",
+        "sha256": "cd4bb57a6be3771e80e5a4fb0b93dfc467aefba5d80257eed405835ef1d10a57",
+        "bytes": 1337940
+      }
+    ]
+  },
+  "collection_observation": "These five current compositions are distinct from one another in viewpoint, subject, atmosphere and dominant geometry. This is not an exhaustive duplicate search against every accepted artwork. The familiar umbrella and glowing-mushroom motifs are documented curatorial reservations; no material duplication within the five-work set was found.",
+  "integration_authority": "This report does not modify catalogue membership, ledger totals, pixels or publication status."
+}

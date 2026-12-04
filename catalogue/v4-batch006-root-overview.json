@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-04T09:57:02.021337+00:00",
+  "reviewer": "root",
+  "role": "Per-artwork final reviewer and partial collection challenge",
+  "scope": "Root directly displayed all4 full-frame overview sheets and7 targeted sheets containing28distinct pairs. Sheets002–004 were not displayed by root in this pass; the separate creation-independent reviewer inspected all10sheets/40pairs.",
+  "independence": "Root did not generate396–400 but created some earlier works including391; this whole-collection pass is not wholly creation-independent. Prior reviewer summaries were known. The independent android_recovery_review report has its own distinct scope.",
+  "snapshot": {
+    "approved": 34,
+    "provisional": 5,
+    "candidate_scene_ids": [
+      "396",
+      "397",
+      "398",
+      "399",
+      "400"
+    ],
+    "computed_pairs": 741,
+    "similarity_report_sha256": "5eb2ece9ef7764cadc98d57b6db18b04746fcd959d1bb869af36dd8b0158682c",
+    "source_snapshot_sha256": "fa3e96f964f2acae91730b0db19dd5a734ff5d3e9d6b8af0a208aea4018e34f9",
+    "targeted_report_sha256": "b41db57ba6c8ab3a02706506a1cf771d066d2c2d5a7241e1cd80d8d85ca063fe"
+  },
+  "actual_overviews": [
+    {
+      "file": "overview-001.png",
+      "sha256": "2bb32e8ce437d7852aba7ba7c6832023cd988fe8bef976339d031512efd0f11a",
+      "scene_ids": [
+        "001",
+        "013",
+        "037",
+        "061",
+        "067",
+        "259",
+        "367",
+        "368",
+        "369",
+        "370",
+        "371",
+        "372"
+      ]
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "c99f4ced0303399417aa4d7d08335622483b0481fde8d49cf4a442f2dd0b1b09",
+      "scene_ids": [
+        "373",
+        "374",
+        "375",
+        "376",
+        "378",
+        "379",
+        "380",
+        "381",
+        "382",
+        "383",
+        "384",
+        "385"
+      ]
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "6c803450c7b45cdba01c0e37387420f49541b9f0e54e04fddb8327994095ea4c",
+      "scene_ids": [
+        "386",
+        "387",
+        "388",
+        "389",
+        "390",
+        "391",
+        "392",
+        "393",
+        "394",
+        "395",
+        "396",
+        "397"
+      ]
+    },
+    {
+      "file": "overview-004.png",
+      "sha256": "62ece1fac6352c659e5776403b8119b3f2c6cabd2007bc88aee9d8c53ab4acf6",
+      "scene_ids": [
+        "398",
+        "399",
+        "400"
+      ]
+    }
+  ],
+  "actual_targeted_sheets": [
+    {
+      "file": "targeted-pairs-001.png",
+      "sha256": "5ada7d907b3f2daa6eda85d81818071a73b40903db569a41c0fbe037ed91a63c",
+      "pairs": [
+        {
+          "a": "379",
+          "b": "396"
+        },
+        {
+          "a": "368",
+          "b": "396"
+        },
+        {
+          "a": "369",
+          "b": "396"
+        },
+        {
+          "a": "375",
+          "b": "396"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-005.png",
+      "sha256": "4408f31bd7f8aac60eacab769da2cdd63537e9744cd30b32e6c10061cf25786b",
+      "pairs": [
+        {
+          "a": "373",
+          "b": "396"
+        },
+        {
+          "a": "382",
+          "b": "396"
+        },
+        {
+          "a": "396",
+          "b": "400"
+        },
+        {
+          "a": "385",
+          "b": "396"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-006.png",
+      "sha256": "dece2238f136ae5dc68cd10fc6769df0a52052b26582c6425fd76ac3749d160f",
+      "pairs": [
+        {
+          "a": "376",
+          "b": "396"
+        },
+        {
+          "a": "369",
+          "b": "397"
+        },
+        {
+          "a": "372",
+          "b": "397"
+        },
+        {
+          "a": "394",
+          "b": "397"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-007.png",
+      "sha256": "1f63ac91b67d5e94b14642d1d5525b08325eb5a05fced868cbef0675629cc0c0",
+      "pairs": [
+        {
+          "a": "390",
+          "b": "397"
+        },
+        {
+          "a": "397",
+          "b": "399"
+        },
+        {
+          "a": "367",
+          "b": "398"
+        },
+        {
+          "a": "381",
+          "b": "398"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-008.png",
+      "sha256": "1fc8976481aa376ee25e12e8dd876ddcddedca90de862f8fe1c3f77d87df892b",
+      "pairs": [
+        {
+          "a": "379",
+          "b": "398"
+        },
+        {
+          "a": "390",
+          "b": "398"
+        },
+        {
+          "a": "371",
+          "b": "399"
+        },
+        {
+          "a": "388",
+          "b": "399"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-009.png",
+      "sha256": "6d9d68d238c31055181cb6b6f63426c55406c8618ff036d64e899cbe2028ed08",
+      "pairs": [
+        {
+          "a": "384",
+          "b": "399"
+        },
+        {
+          "a": "380",
+          "b": "399"
+        },
+        {
+          "a": "392",
+          "b": "399"
+        },
+        {
+          "a": "368",
+          "b": "400"
+        }
+      ]
+    },
+    {
+      "file": "targeted-pairs-010.png",
+      "sha256": "dec4847c4494cab6b9efe2c73286b5fb97fb081edcc985e6f9d9353fde1e2e39",
+      "pairs": [
+        {
+          "a": "386",
+          "b": "400"
+        },
+        {
+          "a": "259",
+          "b": "400"
+        },
+        {
+          "a": "382",
+          "b": "400"
+        },
+        {
+          "a": "383",
+          "b": "400"
+        }
+      ]
+    }
+  ],
+  "pair_observations": [
+    {
+      "a": "379",
+      "b": "396",
+      "finding": "Two dancers in an open violet room and an octopus within a teal kelp ravine share a centred gesture but differ in figures, setting, depth and action."
+    },
+    {
+      "a": "368",
+      "b": "396",
+      "finding": "The free suspended translucent jellyfish and the opaque ribbon-armed octopus use distinct material systems and environments. The kelp ravine is not the earlier open burgundy field."
+    },
+    {
+      "a": "369",
+      "b": "396",
+      "finding": "Warm tram-in-corridor and warm animal-in-ravine create a descriptor resemblance; rail movement through architecture and suspended marine movement remain distinct whole compositions."
+    },
+    {
+      "a": "375",
+      "b": "396",
+      "finding": "A miniature coast inside an envelope at a window differs from a fully enclosing underwater passage. There is no shared primary silhouette or narrative."
+    },
+    {
+      "a": "373",
+      "b": "396",
+      "finding": "The monumental whale floats beneath a sparse ice ceiling, while the smaller orange octopus crosses a dense kelp-and-rock enclosure. Both are underwater, with different scale and spatial purpose."
+    },
+    {
+      "a": "382",
+      "b": "396",
+      "finding": "Red accents within cool vegetation recur. A leaf-bearing ant procession along a diagonal surface differs from the suspended octopus and deep ravine."
+    },
+    {
+      "a": "396",
+      "b": "400",
+      "finding": "Both enclose a bright organism in foliage; the underwater ravine and star boundary differ from the close rooted fungal cluster and its visible rolled branch."
+    },
+    {
+      "a": "385",
+      "b": "396",
+      "finding": "An upright stag standing in reflective water and an octopus suspended under a star opening have distinct silhouettes, stance and environment."
+    },
+    {
+      "a": "376",
+      "b": "396",
+      "finding": "The frog waits under a droplet beside a surface pool; the octopus opens its arms within a deep marine corridor. Cool framing and an animal are shared, not the complete composition."
+    },
+    {
+      "a": "369",
+      "b": "397",
+      "finding": "Rain and amber street reflections recur, but the enclosing eye-level tram passage differs from the top-down three-person crossing."
+    },
+    {
+      "a": "372",
+      "b": "397",
+      "finding": "The empty market perspective and isolated lantern contrast with the overhead umbrella triad and diagonal pavement stripes. Nighttime street material is related."
+    },
+    {
+      "a": "394",
+      "b": "397",
+      "finding": "Saffron and ivory recur as a pair of accents. Upward hanging laundry between walls and downward-looking pedestrian canopies have different spatial structures and human stories."
+    },
+    {
+      "a": "390",
+      "b": "397",
+      "finding": "Both use elevated viewpoints, but the concentric roof ring and courtyard differ from three separated moving figures on an open diagonal crossing."
+    },
+    {
+      "a": "397",
+      "b": "399",
+      "finding": "Weather is common; a close overhead street rhythm and a vast folded storm above tiny houses have different scale, primary geometry and narrative."
+    },
+    {
+      "a": "367",
+      "b": "398",
+      "finding": "Warm interiors recur. The reading room uses enclosing shelves and sweeping stairs around an empty chair; the bakery centres on a working figure, bread, table and oven beneath a vault."
+    },
+    {
+      "a": "381",
+      "b": "398",
+      "finding": "A sleeping figure wrapped in paper bedding and a standing baker at work offer different human actions and surrounding architecture, despite a quiet room and small window."
+    },
+    {
+      "a": "379",
+      "b": "398",
+      "finding": "Human presence and a dark interior recur, but a dancing pair in open space differs from one person engaged with a specific work surface and oven."
+    },
+    {
+      "a": "390",
+      "b": "398",
+      "finding": "The ring of roofed dwellings is an exterior architectural arrangement; the bakery is a close inhabited workroom. Warm light alone does not make them variants."
+    },
+    {
+      "a": "371",
+      "b": "399",
+      "finding": "Large folded sky phenomena and tiny lower-scale objects recur. The aurora is one diagonal translucent curtain reflected in water; the storm opposes opaque sheets around a descending ivory zigzag and village."
+    },
+    {
+      "a": "388",
+      "b": "399",
+      "finding": "Sweeping paper planes recur, but an enclosing radial aperture directs the eye inward while the lightning descends through an open storm. This is a material family, not an equivalent composition."
+    },
+    {
+      "a": "384",
+      "b": "399",
+      "finding": "An illuminated zigzag recurs. The ember seam recedes along ground toward a volcano; the ivory folded lightning descends from immense cloud sheets toward houses. Distinct structural roles and scale."
+    },
+    {
+      "a": "380",
+      "b": "399",
+      "finding": "Curved layered sheets recur; a large green breaker curls laterally in foreground water while the grey-mauve storm unfolds vertically around a sharp line."
+    },
+    {
+      "a": "392",
+      "b": "399",
+      "finding": "A tiny settlement beneath a large illuminated sky event is a real narrative recurrence. The discrete radial orange burst and falling tail differ from the nearly full-frame opposing clouds and continuous lightning ribbon; avoid repeating this scale formula soon."
+    },
+    {
+      "a": "368",
+      "b": "400",
+      "finding": "Radial undersides and smaller companions recur, but a translucent trailing jellyfish differs from opaque accordion gills, rooted twisting stalks and a leaf enclosure."
+    },
+    {
+      "a": "386",
+      "b": "400",
+      "finding": "A bright organism in dark foliage is the strongest family resemblance. A sideways flower-and-moth encounter differs from the low-view fungal cluster, gill illumination and rolled overhead branch."
+    },
+    {
+      "a": "259",
+      "b": "400",
+      "finding": "The solitary white blossom on a nearly empty field differs from a dense, layered green-lit forest-floor group. The radial organic form is a shared motif."
+    },
+    {
+      "a": "382",
+      "b": "400",
+      "finding": "Dark leaf framing and a concentrated coloured focal subject recur. A lateral ant procession differs from tall rooted gill structures and vertical macro depth."
+    },
+    {
+      "a": "383",
+      "b": "400",
+      "finding": "Both are intimate biological scenes, but a cicada emerging on a trunk has a continuous vertical support and life-stage action; the fungi form an illuminated rooted group among leaves."
+    }
+  ],
+  "decision": "No additional collection-level rejection in the inspected scope; authorize final integration of396–400 after preserving all individual reservations and passing technical validation.",
+  "reservations": [
+    "Dark vegetation around a brightly coloured organism is well represented.396 and400 need their distinct ravine versus rooted macro structure to earn their place.",
+    "399 shares broad sweeping sheet language with371/388/380, a luminous zigzag with384 and small-town scale contrast with392. Its continuous vertical lightning and opposing opaque clouds distinguish it; another similar weather formula would weaken diversity.",
+    "397 reuses saffron/ivory and wet street light, but its overhead three-person rhythm adds a new structure.398 reuses warm interiors but makes human labour central.",
+    "The previously documented061 material reservation remains; these small overviews supply no new native-detail evidence to undo its separately documented review."
+  ],
+  "independent_review": {
+    "file": "catalogue/v4-batch006-independent-review.json",
+    "sha256": "2d62de0836b2fa0c33d68715eed2fe03d326166f100a03ae28950338a45d86ec",
+    "actual_overviews": 4,
+    "actual_pair_sheets": 10,
+    "actual_distinct_pairs": 40
+  },
+  "owner_approval_claimed": false,
+  "numerical_scores": null,
+  "limitations": [
+    "This bounded comparison does not prove worldwide originality or copyright clearance.",
+    "These are uniformly downscaled full frames, not new native-detail certification ofall39 or actual device/OLED screenshots.",
+    "No accepted count, active catalogue or artwork pixel changes are made by this review record."
+  ]
+}

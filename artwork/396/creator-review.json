@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "396",
+  "attempt": 2,
+  "title": "Under the Returning Tide",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and any edit prompts, issued generation, performed deterministic ingestion and reviewed the actual native, thumbnail and all three crop comparisons. This is not independent artistic review.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-048d5dac-d769-44b4-9b32-734f6531700c.png",
+    "artwork/396/thumbnail.webp",
+    "build/reports/v4-crops/batch006/396-attempt002/396-9x16-comparison.png",
+    "build/reports/v4-crops/batch006/396-attempt002/396-9x20-comparison.png",
+    "build/reports/v4-crops/batch006/396-attempt002/396-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed the native output returned by imagegen; local master subsequently verified byte-identical. No separate whole-wallpaper display is claimed beyond exact equality and its actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2251463,
+      "sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1619486,
+      "sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 88914,
+      "sha256": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53"
+    }
+  },
+  "metadata_sha256_at_review": "2a4451a99407a1bc2301ab7135fcda1672aa7e3d86ecd3e1dc532477aa019d42",
+  "criteria": {
+    "origami_authenticity": "Eight tapering arms use connected angular and reverse-fold sheet turns, with pale returned undersides. The faceted mantle, inset paper eye and hanging kelp ribbon folds make craftsmanship structural.",
+    "overall_composition": "The horizontally moving orange animal crosses a deep vertical underwater channel. Its compact middle placement is framed by near kelp above and large open paper-rock forms below, with a distant starry surface opening establishing the larger world.",
+    "material_craftsmanship": "Arm edges, thin pale underside turns and mantle plane continuity carry the paper reading. Some remaining white veining resembles cracked stock and the small sucker forms are less explicitly folded than the arms.",
+    "colour_sophistication": "Vermilion-orange is restrained to the animal against teal depths, olive kelp and pale return edges. It provides a distinct organic colour relationship without a blue-black moonlit template.",
+    "spatial_relationships": "Large near kelp, receding hanging strips, the upper surface boundary and the diminishing channel floor create real layering. The view is an imaginative above-and-below-water paper cutaway, not certified underwater optics.",
+    "emotional_impact": "The small moving animal within a large hidden channel suggests curiosity and a private nocturnal passage. No feeding, capture or harm is shown.",
+    "originality": "An invented eight-arm paper figure is set in an original layered nocturnal channel. The official aquarium text informed general structure only; no source image or exact species portrait was used.",
+    "visual_storytelling": "Curved flowing arms and the channel direction imply movement toward unseen space. The title suggests a returning tide, but one static frame does not demonstrate tidal direction or a measured real event.",
+    "after_dark_identity": "The visible black stellar opening above the folded water boundary, dark underwater depth and selective edge visibility establish night. No claim that all octopus species are nocturnal is derived from the reference.",
+    "wallpaper_functionality": "All eight complete arms, head and night opening survive the actual 9:16, 9:20 and 9:22 crop panels. The actual thumbnail retains the complete silhouette; fine sucker details simplify.",
+    "artistic_distinction": "A supple arm rhythm contrasts with angular kelp and a long vertical chasm. Its second composition gains believable environmental scale rather than using the animal as a nearly edge-to-edge isolated specimen.",
+    "collection_contribution": "Adds eight-arm movement, a red/olive marine palette and an occupied upper canopy. It still uses a centrally isolated animal in darker space, so this is not presented as eliminating every recurring collection device."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch006/396-attempt002/report.json",
+    "crop_report_sha256": "cc77e3fafea6748d4100b00ea2493158039b655ea9d7db12624797e96030c58a",
+    "source_sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+    "metadata_sha256_at_render": "2a4451a99407a1bc2301ab7135fcda1672aa7e3d86ecd3e1dc532477aa019d42",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "396-9x16-comparison.png",
+        "sha256": "769c62792af045fe3c4f4609a7f29c0d77f4cb97c23d4f8bba6e9ffe77cbccd8",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "396-9x20-comparison.png",
+        "sha256": "3f5a9e44b150e3a73d465850d43d333b8536a81ab237eb55b810f410be39bc8d",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "396-9x22-comparison.png",
+        "sha256": "9f2119cdb3c8a6b3012670cfbea9591210b8a66d4616ce1169587044ddc68a6f",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All eight arms and the entire head remain surrounded by visible water. The stellar opening and folded surface survive; only secondary outer kelp and foreground depth are reduced.",
+      "9:20": "Near-native crop preserves the whole channel and complete animal; upper kelp and stars remain active around potential clock space.",
+      "9:22": "The rejected attempt’s side-margin problem is resolved. The complete animal has broad water clearance on both sides; secondary kelp and rock planes continue beyond the crop as environment."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with these reservations, subject to fresh independent exact-image review and root integration authorization.",
+  "reservations": [
+    "The eight-arm body is an artistic interpretation, not a validated species pose or physically foldable crease pattern.",
+    "Some fine mantle and rock veining remains coarse; little sucker forms can look organic rather than folded.",
+    "The split surface view and above-water stars are imaginative paper-diorama optics, not a physical refraction simulation.",
+    "The smaller animal loses fine underside detail at thumbnail size, although all major arm silhouettes remain readable.",
+    "The upper kelp and star opening are visually active for clocks; no universal overlay clearance or OLED visibility claim.",
+    "A central luminous animal in darker space is still a collection motif despite the deeper occupied environment."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.8298402777777778
+  },
+  "collection_scope": "Creator contribution considered against the previously inspected 29-work overview, 391–395 individual images and recorded repetition cautions. No new complete collection similarity pass or independent curation approval in this task.",
+  "limitations": [
+    "Technical crop panels use app placement geometry but are not Android screenshots or a bit-identical Canvas render.",
+    "No physical/OEM clock overlay, display sharpness, OLED separation, global originality or physical foldability claim.",
+    "A creator recommendation does not authorize catalogue integration or alter accepted counts."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

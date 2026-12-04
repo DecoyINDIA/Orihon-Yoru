@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "verdict": "Pass: no material publication binding or dependency finding in the frozen art package.",
+  "base_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "frozen_entries_sha256": "a071aa40db4a1285cd6a3d5cf50fee435cb871bcd1e4c118c66e5ac85032ab8b",
+  "reviewed_inventory_sha256": "ef87748e7d68058c80585b9040c3cd772e787d8e092317e5ac52384be066bbed",
+  "scope": "Read-only review of the frozen 94-entry art package; isolated source-bound technical validation. No new visual approval, remote publication or raw-blob download is claimed.",
+  "files": {
+    "total": 94,
+    "utf8_text": 79,
+    "accepted_images": 15,
+    "payload_bytes": 20181809
+  },
+  "collection": {
+    "unchanged_prior_entries": 34,
+    "newly_admitted": [
+      "396",
+      "397",
+      "398",
+      "399",
+      "400"
+    ],
+    "accepted_total": 39,
+    "provisional": 0,
+    "remaining_to_730": 691
+  },
+  "checks": {
+    "all_paths_sizes_sha256_and_git_blob_ids_match_inventory_and_frozen_content": true,
+    "all_15_binary_upload_receipts_match": true,
+    "required_individual_and_collection_evidence_bindings_verified": 25,
+    "source_and_asset_validation_dependencies_verified": 196,
+    "prior_34_catalogue_entries_and_prior_asset_paths_unchanged": true,
+    "frozen_catalogue_used_without_reading_mutable_catalogue_for_validation": true,
+    "candidates401_to410_excluded": true,
+    "all_rejected_native_images_excluded": true,
+    "exact_isolated_validation_report_matches_retained_report": true,
+    "strict_730_release_report_still_rejects_incomplete_collection": true
+  },
+  "validator": {
+    "source": "tools/production/validate_production.py",
+    "source_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+    "sha256": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30",
+    "errors": [],
+    "seconds": 5.6
+  },
+  "limitations": [
+    "This review did not download the already-uploaded Git blobs; it verified local bytes, Git object IDs and root upload receipts.",
+    "Historical provisional review scopes remain historical and do not change current accepted counts.",
+    "The release-gate report was bound and its exact failure conditions checked; the development validator was re-executed once."
+  ],
+  "changes_made": "Only this private review script, isolated evidence snapshot and result files; no source, art, catalogue, ledger or Git mutation."
+}

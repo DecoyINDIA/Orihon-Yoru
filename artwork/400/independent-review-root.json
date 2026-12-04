@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "400",
+  "attempt": 2,
+  "title": "A Light No One Lit",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T09:45:20.016894+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Separate direct inspection of the exact native master, actual thumbnail and all three comparison PNGs, followed by file/hash/geometry and decoded pixel-equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate this artwork. Root had seen the creator handoff and a summary of the platform reviewer's recommendation before this pixel review; this was not a blinded review. No generation-prompt reading is claimed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master display, one actual thumbnail display and three current-versus-centre9:16/9:20/9:22 technical comparison displays. The earlier truncated396 tool result was not counted;396 was displayed afresh successfully. No separate wallpaper-file display or physical-device inspection is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1770978,
+      "sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1169654,
+      "sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 53848,
+      "sha256": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgb_identical_to_inspected_master": true,
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch006/400-attempt002/report.json",
+    "report_sha256": "54b25b3456ff66db31ac49b70c5c17eff63e45afac42a559fa36832ecf6c2938",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch006/400-attempt002/400-9x16-comparison.png",
+        "sha256": "7b8e850e88166c6cfb5b164d650c5105e2ddbf69c586912dd93a582b97598a78",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch006/400-attempt002/400-9x20-comparison.png",
+        "sha256": "0950e7823a82fa0b7782ab2c67f3ecdb461370d053339cf87be57310c270dc39",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch006/400-attempt002/400-9x22-comparison.png",
+        "sha256": "2fd60bbcf68863dfad08c8f0fcdbbded1e30a32cae143d862b1dcb01cdd60aa5",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "assessment": "The full main cap and twisting stem, together with the three smaller caps, remain complete at9:16,9:20 and9:22. Peripheral foliage is trimmed. The9:16 cap begins close to the upper-quarter guide;9:22 retains comfortable lateral cap margins in the reviewed fit."
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Deep radial accordion gills, a thin folded cap and an openly twisting paper stem make the main mushroom structurally convincing.",
+    "Small distant mushrooms, foreground leaves and a rolled purple branch create a layered macro viewpoint. The branch end visibly exposes the paper roll.",
+    "Localized green light against quiet sage and muted purple provides a different night colour relationship without extra particles or a moon.",
+    "The large cap, stem and three secondary mushrooms survive the actual thumbnail and all three crop comparisons. The gills remain visibly folded at thumbnail scale."
+  ],
+  "reservations": [
+    "A large luminous mushroom surrounded by smaller ones is a familiar fantasy composition; the paper gill engineering is what distinguishes this execution.",
+    "The luminous intensity is an artistic invention, not a claim about a real species or biological light level.",
+    "Some leaves are more naturalistic and softly lit than the clearly constructed gills, stem and rolled branch.",
+    "Very dim background foliage is distinguishable in these files but remains subject to actual OLED/display verification.",
+    "At9:16 the top of the cap approaches the upper-quarter guide; different clock placements or extra device zoom are not certified."
+  ],
+  "criteria": {
+    "origami_authenticity": "Accordion gills and the twisted open sheet stem govern the principal subject.",
+    "overall_composition": "A tall main form is balanced by smaller caps and a layered leaf enclosure.",
+    "material_craftsmanship": "Repeated gill spacing, cap rim and rolled branch end communicate paper engineering.",
+    "colour_sophistication": "Green illumination is localized within sage and muted purple darkness.",
+    "spatial_relationships": "Foreground leaves, sharp main mushroom and smaller softer caps provide macro depth.",
+    "emotional_impact": "The isolated living-light impression suggests a quiet hidden discovery.",
+    "originality": "Familiar fantasy subject with a distinct paper construction; collection-wide comparison remains required.",
+    "visual_storytelling": "An apparently unlit understory reveals its own small luminous forms.",
+    "after_dark_identity": "The dark enclosure and localized gill light are integral to the scene.",
+    "wallpaper_functionality": "All main caps remain complete; lower dark detail and clock interaction need device verification.",
+    "artistic_distinction": "The radial gills visibly turn illumination into folded material.",
+    "collection_contribution": "Adds a macro fungal environment and green night illumination, with a familiar-subject reservation."
+  },
+  "collection_condition": "Per-artwork approval only. Final acceptance and count advancement require the batch collection/coherence check, technical validation, catalogue integration and publication verification. This review does not establish global uniqueness.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "Rendered file review is not a physical craft demonstration or a proof of real-world foldability.",
+    "Crop sheets use matching placement geometry with Pillow filtering; they are not Android screenshots or proof of every launcher/OEM crop, icon layout or OLED response.",
+    "No artwork pixel edits or metadata framing changes were made by this review."
+  ]
+}
