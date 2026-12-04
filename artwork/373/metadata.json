@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "373",
+  "title": "Under the Sleeping Ice",
+  "concept": "A quiet folded-paper whale swims through the dark interval beneath translucent polar ice, its pleated throat catching a narrow trace of night light.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:22:10.498528+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "exact native, lossless derivative, actual thumbnail and crop review passed; two separate reviewers support acceptance with documented reservations"
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1728285,
+    "sha256": "a9032da81cbaab1bd0733e2376962ebf42be2338ccd0e890ffac789deb104ee2"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1152002,
+    "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 28188,
+    "sha256": "275388f50899c68821aaf1e464caeb358061a6d55826bcffaa32708869122fef"
+  }
+}

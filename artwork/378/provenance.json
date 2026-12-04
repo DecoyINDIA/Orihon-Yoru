@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scene_id": "378",
+  "generation_method": "Original built-in image generation followed by one framing edit; native output retained unchanged.",
+  "external_reference": {
+    "url": "https://www.batcon.org/providing-water-for-thirsty-bats/",
+    "publisher": "Bat Conservation International",
+    "accessed_on": "2026-12-04",
+    "scope": "Article text read to verify that bats drink while flying over pooled or slow-moving water.",
+    "images_inspected": false,
+    "external_asset_incorporated": false
+  },
+  "creative_synthesis": "No photograph supplied to generation. Original carmine paper material, asymmetric pleats, plum pool and composition developed for this collection.",
+  "edit_source": {
+    "sha256": "0430ad744dfe74c9a8d2e7cc3a8bdc4e1966b13a7b6e3774643357cd6e5595fb",
+    "attempt": 1,
+    "status": "rejected for unsafe side framing",
+    "record": "production/rejected/v4-002/378-attempt001/disposition.json"
+  },
+  "prior_prompt": "production/rejected/v4-002/378-attempt001/prompt.txt"
+}

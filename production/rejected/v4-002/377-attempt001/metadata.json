@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "scene_id": "377",
+  "title": "A Pocket for Darkness",
+  "concept": "An asymmetric concertina loop of oxblood paper gathers around a deep void, making the held breath and enclosure of night visible through fold tension.",
+  "status": "provisional",
+  "created_at_utc": "2026-12-04T04:19:50.182951+00:00",
+  "focal_point": [
+    0.5,
+    0.48
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "rejected after actual-pixel review; technically valid derivatives do not qualify the image for collection acceptance"
+  },
+  "publication": {
+    "status": "rejected_local_attempt_not_for_collection",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1788033,
+    "sha256": "de7e8a67d9fedd99fee8943a1b7d7c96a63fd5de0adea714a99a63ca1e6b74b0"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1184982,
+    "sha256": "1d216c712617e5ab4b517e5bde72ea837c6f6d032601997ccb8ce3c6f060bdfe"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 18300,
+    "sha256": "fad49a05663510e25f558490240052061d81d0a40ad9f6815fc07588f7dbc5b5"
+  },
+  "review_disposition": {
+    "attempt": 1,
+    "verdict": "rejected",
+    "accepted_count_contribution": 0,
+    "reason": "Insufficient After Dark identity and exceptional emotional distinction; isolated studio-object presentation remains dominant.",
+    "next_action": "Archive the preserved rejected attempt or develop a conceptually different revision before acceptance."
+  }
+}

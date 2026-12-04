@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "381",
+  "title": "The Weight of Sleep",
+  "concept": "A curled adult paper figure rests beneath a rose concertina quilt in the shelter of a dark room, with one restrained trace of midnight light crossing the cheek.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:43:17.409424+00:00",
+  "focal_point": [
+    0.5,
+    0.52
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact derivatives and three app-geometry crops reviewed; creator-independent acceptance and separate concept-independent challenge recorded in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1890026,
+    "sha256": "2fc65926fe3fda6b79db77dcf89014da5abf6252e9fcb7539fb74f3f315cc8a5"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1251822,
+    "sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 20482,
+    "sha256": "d528e6bf6cc1fd2416a182c19cc5f14d7f8f67d7bccb6114bfd0ccd9d235b1e1"
+  }
+}

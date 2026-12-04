@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-002",
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_on": "2026-12-04",
+  "status": "reviewed_validated_pending_publication",
+  "baseline_commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
+  "generated_attempt_count": 11,
+  "accepted_scene_ids": [
+    "373",
+    "378",
+    "379",
+    "380",
+    "381"
+  ],
+  "accepted_count": 5,
+  "rejected_attempt_count": 6,
+  "awaiting_review_count": 0,
+  "attempts": [
+    {
+      "scene_id": "377",
+      "attempt": 1,
+      "source_filename": "exec-cd4978cd-76ab-4b58-bb42-2ad690b6dd08.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "de7e8a67d9fedd99fee8943a1b7d7c96a63fd5de0adea714a99a63ca1e6b74b0",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/377-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "373",
+      "attempt": 2,
+      "source_filename": "exec-d1171e60-3a61-47e7-b363-ce1d80b46e14.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "a9032da81cbaab1bd0733e2376962ebf42be2338ccd0e890ffac789deb104ee2",
+      "status": "accepted_integrated_not_published",
+      "published": false
+    },
+    {
+      "scene_id": "378",
+      "attempt": 1,
+      "source_filename": "exec-8b2d62aa-b21b-4331-ade8-0c97785b8cd1.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "0430ad744dfe74c9a8d2e7cc3a8bdc4e1966b13a7b6e3774643357cd6e5595fb",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/378-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "378",
+      "attempt": 2,
+      "source_filename": "exec-ffa49c05-a53a-4ba7-9377-b628da133b5e.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "92e5dc05ee3eee64f87574a57ed506d0f151b4b753c5f37b0227a2c307abc996",
+      "status": "accepted_integrated_not_published",
+      "published": false
+    },
+    {
+      "scene_id": "379",
+      "attempt": 1,
+      "source_filename": "exec-edac6b2e-bc0e-4abe-8eca-e1dd9b24f7ac.png",
+      "native_dimensions": [
+        862,
+        1824
+      ],
+      "source_sha256": "fd2115fbd582d436e5993048768f1ef7ea6dc2d28145ee321fc1b1af5e35c1c6",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/379-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "376",
+      "attempt": 2,
+      "source_filename": "exec-3ab60340-f42a-4883-8f3b-68c60c67b38f.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/376-attempt002/disposition.json"
+    },
+    {
+      "scene_id": "379",
+      "attempt": 2,
+      "source_filename": "exec-d66b2151-2add-46d8-80cc-cb798a20ecd7.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "88151d35948f9558c7ae829a9008811b08a6d104e20777762492602b03272d84",
+      "status": "accepted_integrated_not_published",
+      "published": false
+    },
+    {
+      "scene_id": "380",
+      "attempt": 1,
+      "source_filename": "exec-47c2b104-2574-4f9d-b3b9-09f2be521f80.png",
+      "native_dimensions": [
+        887,
+        1774
+      ],
+      "source_sha256": "5d700da466f716f2c4e5f49d7cc37406e7903ae951310f9ce9acbef6929bf3a2",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/380-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "380",
+      "attempt": 2,
+      "source_filename": "exec-6a8c507e-5339-4d68-ba37-721f559ffd3f.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "39f05a8bef11702d715e19b7af6e31f4a6ab54b9e1466d35ca894f29b3ee674f",
+      "status": "accepted_integrated_not_published",
+      "published": false
+    },
+    {
+      "scene_id": "381",
+      "attempt": 1,
+      "source_filename": "exec-c561055c-788a-41b4-8d8a-f8b4356db5be.png",
+      "native_dimensions": [
+        1190,
+        1322
+      ],
+      "source_sha256": "4f947a169c918de4e27051f6efbbc00738818456682d8f5ea037f896050a1e2a",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-002/381-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "381",
+      "attempt": 2,
+      "source_filename": "exec-deed7f17-25c3-4f5c-b20c-8f40ee5c91a6.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "2fc65926fe3fda6b79db77dcf89014da5abf6252e9fcb7539fb74f3f315cc8a5",
+      "status": "accepted_integrated_not_published",
+      "published": false
+    }
+  ],
+  "remote_commit": null,
+  "next_action": "Publish and fetch-verify the five accepted artworks, their exact review evidence and collection manifest; then continue Batch 003.",
+  "publication_base_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+  "evidence": [
+    "catalogue/v4-batch002-similarity-review.json",
+    "production/evidence/v4-002-asset-validation.json"
+  ]
+}

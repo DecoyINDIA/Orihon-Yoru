@@ -1,0 +1,176 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "377",
+  "scene_title": "A Pocket for Darkness",
+  "reviewed_at": "2026-12-04",
+  "verdict": "reject",
+  "candidate_verdict": "reject",
+  "processed_verdict": "reject_for_collection",
+  "approved_for_collection_integration": false,
+  "approval_scope": "No collection approval. Exact native and processed assets are retained as a rejected concept attempt; technical crop and encoding findings do not override the artistic rejection.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad initial concept. Initially found the abstraction plausible, then accepted the uninvolved reviewer's contrary judgment.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through final 9:16/9:20/9:22 app-geometry previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Fresh reviewer uninvolved in concept or generation; reviewed the stated three foundations and actual pixels without approval pressure.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "initial377-9x22-comparison.png"
+      ],
+      "verdict": "reject",
+      "findings": [
+        "The folded-paper construction is convincing and the wallpaper crop works.",
+        "The irregular black opening and unequal pleats are intriguing, but the isolated display and cast shadow retain substantial object-photograph character.",
+        "Without the title, the image primarily reads as a burgundy ring or collapsed vessel under subdued studio lighting; After Dark identity and exceptional emotional distinction are insufficient.",
+        "The narrow crop preserves the form, with limited side clearance."
+      ],
+      "crop_comparison_sha256": "72e8324e0d6868b2923772ebe589c5412a69210d332ca53c220ea5246feb545d"
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through final 9:16/9:20/9:22 app-geometry crops"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "de7e8a67d9fedd99fee8943a1b7d7c96a63fd5de0adea714a99a63ca1e6b74b0",
+      "bytes": 1788033,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "1d216c712617e5ab4b517e5bde72ea837c6f6d032601997ccb8ce3c6f060bdfe",
+      "bytes": 1184982,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "fad49a05663510e25f558490240052061d81d0a40ad9f6815fc07588f7dbc5b5",
+      "bytes": 18300,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: coherent accordion pleats expand into broad connected planes and a thin curved wall. Returned edges and sheet thickness make the medium structural rather than an applied texture.",
+    "overall_composition": "Below the acceptance threshold: the asymmetrical aperture and diagonal fold rhythm are effective, but the object is presented largely as an isolated sculpture on a matching studio plane.",
+    "material_craftsmanship": "Pass: visible fibres, fine edge thickness, crease continuity and overlapping folds establish convincing heavy paper. Physical foldability has not been demonstrated.",
+    "colour_sophistication": "Pass: restrained oxblood, plum and a small raspberry return preserve a controlled tonal hierarchy without neon or glossy metallic highlights.",
+    "spatial_relationships": "Pass at the object scale: the open cavity, returned lower edge and cast shadow communicate volume. The surrounding space does little to develop a larger experience.",
+    "emotional_impact": "Insufficient for acceptance: the irregular opening has tension and a slightly unsettling quality, but the result remains more an attractive folding study than an exceptional emotional nocturne.",
+    "originality": "Distinct from the fourteen accepted images, but distinct subject matter alone is insufficient for acceptance. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Concept-dependent: compression and expansion suggest held breath when the concept is explained; the image alone does not strongly establish that experience.",
+    "after_dark_identity": "Fail at the premium threshold: the enclosed void is meaningful, yet an uninvolved reviewer primarily reads a burgundy ring or collapsed vessel under subdued studio lighting. Nocturnal meaning depends too much on the title.",
+    "wallpaper_functionality": "Technical pass: the complete form survives the actual thumbnail and all three inspected app-geometry crops. The 9:22 side clearances are narrow. Focal Y 0.48 improves upper breathing room on 9:16.",
+    "artistic_distinction": "Not accepted: polished paper execution cannot compensate for the unresolved product-shot presentation and insufficient independent nocturnal meaning.",
+    "collection_contribution": "Could broaden abstract expression if conceptually recomposed; this rejected attempt contributes zero accepted artworks."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.48
+    ],
+    "prior_focal_point": [
+      0.5,
+      0.55
+    ],
+    "source_sha256": "1d216c712617e5ab4b517e5bde72ea837c6f6d032601997ccb8ce3c6f060bdfe",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "bad28a8beb6e2f5c6146f2d91dc31a7ed35c5636d7c809a5937553fd3fd34c30",
+        "visible_source_rectangle": [
+          -0.0,
+          150.04444444444428,
+          841.0,
+          1645.1555555555553
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "df9de8216868962017abd8239ace291d64853294655ea5ec24693ffd7568b659",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "232fc90439cff7a5d7981c2240d833ac8421480c4e176fed6f8e598704cb23ce",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "The original focal Y 0.55 brought the upper sculpture into the clock region on 9:16. Focal [0.50,0.48] preserves a calmer upper field without severing the base. The 9:22 crop retains both side edges with little surplus margin. These technical improvements do not resolve the conceptual rejection.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "required_change": "Reconsider the visual concept so darkness changes the paper's behavior or the spatial experience rather than primarily providing subdued studio presentation. A crop adjustment, additional texture, moon or lamp is not a sufficient resolution.",
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and additional launcher/OEM crops remain unverified.",
+    "Technical validation is not artistic acceptance. No perfect score or owner approval is claimed."
+  ],
+  "accepted_count_contribution": 0,
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "exploratory_recomposition_directions": [
+    {
+      "title": "Enter the fold",
+      "proposal": "Move the viewpoint close to the aperture interior, preserving a substantial pleated near edge and an opposite folded return. Remove the supporting surface and product-display shadow through composition; let the viewer experience shelter and limited visibility.",
+      "risk": "Could become a generic cave or unreadable black shape; connected folds and thin paper edges must stay evident."
+    },
+    {
+      "title": "The last visible fold",
+      "proposal": "Use one continuous folded sheet crossing the frame. Let actual fold orientations and occlusions progressively hide its structure, suggesting nightfall as a loss of visual certainty.",
+      "risk": "A simple brightness gradient could remain studio lighting; disappearance must arise from specific fold relationships."
+    }
+  ],
+  "recomposition_advice_source": "377_blind_review; exploratory proposals, no approval of an ungenerated revision"
+}

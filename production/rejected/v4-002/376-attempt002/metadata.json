@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "scene_id": "376",
+  "title": "The Bronze Garden at Two",
+  "concept": "Three folded copper-paper fronds curl over a dark courtyard basin, suspending the quiet moment before a single night-rain droplet reaches the pool.",
+  "status": "provisional",
+  "created_at_utc": "2026-12-04T04:30:28.975289+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "rejected after two separate pixel reviews; paper construction passes but overall artistic acceptance does not"
+  },
+  "publication": {
+    "status": "rejected_local_attempt_not_for_collection",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2098457,
+    "sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1440642,
+    "sha256": "52cceb96d52085532c2e7313e477566c7b7d68583c38953bfe7c4aa4b1ce060d"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 60572,
+    "sha256": "a2c955de3eee9cec2d0bfb2c2416424bbc6a511be62e6612d3ce674ed04e6e81"
+  },
+  "review_disposition": {
+    "attempt": 2,
+    "verdict": "rejected",
+    "accepted_count_contribution": 0,
+    "reason": "Repeated ornamental composition, subordinate nocturnal event and clipped foreground leaf in9:16."
+  }
+}

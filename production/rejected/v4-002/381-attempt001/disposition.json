@@ -1,0 +1,20 @@
+{
+  "scene_id": "381",
+  "title": "The Weight of Sleep",
+  "attempt": 1,
+  "status": "rejected",
+  "reviewer": "root",
+  "review_type": "creator review of actual native pixels and required display geometry",
+  "native_dimensions": [
+    1190,
+    1322
+  ],
+  "source_filename": "exec-c561055c-788a-41b4-8d8a-f8b4356db5be.png",
+  "source_sha256": "4f947a169c918de4e27051f6efbbc00738818456682d8f5ea037f896050a1e2a",
+  "reason": "Native output is nearly square, despite the requested tall portrait format. A9:20 or9:22 wallpaper crop would remove the bed corners and sleeping silhouette. Recompose a genuinely tall native image with more surrounding room; do not upscale or crop away the subject.",
+  "accepted_count_contribution": 0,
+  "source_image_published": false,
+  "local_source_retained": true,
+  "independent_approval": false,
+  "reviewed_on": "2026-12-04"
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "373",
+  "scene_title": "Under the Sleeping Ice",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16/9:20/9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "involvement": "Reviewed and rejected the first attempt for framing; did not issue either generation.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16/9:20/9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Separate reviewer uninvolved in this concept or generation.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "373-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Folded-paper construction, distinct scale and enclosure, and active night-sky lighting meet the three foundations.",
+        "The complete whale survives the thumbnail and narrow crop.",
+        "The distant left formation makes the literal underwater spatial reading ambiguous.",
+        "Some broad surfaces are uniformly crumpled; the upper ice is relatively busy for clock placement."
+      ],
+      "crop_comparison_sha256": "9e31a1f2c15fde605e2d4718b73f29c9c95ed5a2507fac458687511fe888b941"
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "a9032da81cbaab1bd0733e2376962ebf42be2338ccd0e890ffac789deb104ee2",
+      "bytes": 1728285,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+      "bytes": 1152002,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "275388f50899c68821aaf1e464caeb358061a6d55826bcffaa32708869122fef",
+      "bytes": 28188,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the pleated throat, intersecting connected body planes, folded tail and thin fin edges establish a constructed paper whale. The medium remains evident without relying solely on texture.",
+    "overall_composition": "Pass: the immense layered ceiling, open dark interval and gently rising whale create a purposeful relationship between enclosure and movement. A narrow diagonal light path connects the upper opening to the subject.",
+    "material_craftsmanship": "Pass with reservation: the throat folds and returned fins are clear and tactile. Some broad planes carry a uniform wrinkled texture, and the ice is intentionally translucent; neither overwhelms the structural folding.",
+    "colour_sophistication": "Pass: restrained slate, muted blue and pale blue-grey remain within a coherent polar-night palette. The revised canopy avoids the original bright white glare.",
+    "spatial_relationships": "Pass as an imagined scene: a huge near overhead formation, isolated whale and long dark interval create scale. The thin left formation could also read as a surface horizon, so a literal underwater interpretation is not unambiguous.",
+    "emotional_impact": "Pass: the whale has room to move beneath a heavy ceiling, producing hushed scale and solitude rather than a crowded animal display.",
+    "originality": "Pass within the collection: unlike the close translucent jellyfish in 368, this scene uses a complete compact animal and a monumental overhead environment. It is not a colour variant or another accepted version of attempt 1.",
+    "visual_storytelling": "Pass: the whale passes beneath a narrow opening to the night, with its turned tail and gently angled fins suggesting a quiet continuing journey.",
+    "after_dark_identity": "Pass: the visible star field, restrained cold illumination and profound surrounding depth establish night from the pixels. The opening and light actively organise the scene.",
+    "wallpaper_functionality": "Pass: nose, both fins and both tail flukes remain inside all three inspected crops, including 9:22. The actual thumbnail retains the animal and its throat pleats. Upper folded ice is more detailed than the lower field; actual clock-overlay readability remains a device check.",
+    "artistic_distinction": "Pass: the paper whale, pleated underside and oversized translucent ice transform a familiar subject into a coherent, tactile nocturnal encounter.",
+    "collection_contribution": "Pass: introduces polar enclosure and marine scale through a complete moving paper animal. The prior rejected attempt contributes no additional artwork."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected",
+    "master_sha256": "7f7ed4b0b330dc8b383b3f7a08bacf2244c7c31dd84e3675a571ab2e08c8ba6e",
+    "evidence": "../../catalogue/v4-batch001-rejected-attempts.json",
+    "accepted_count_contribution": 0,
+    "resolution": "The regenerated second attempt gives the complete whale visible side clearance and substantially reduces canopy glare; it replaces no accepted artwork."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "6b7e8eff046fe708f70f533c2a3826247fa532598ca89e06fe3af405c86575b7",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "502fc1e6b89ea2239de1b1ac835d7caf5cc4260d43610a751d5ec271e974916c",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "9e31a1f2c15fde605e2d4718b73f29c9c95ed5a2507fac458687511fe888b941",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Centred focal [0.50,0.50] preserves the full whale in 9:16, 9:20 and 9:22. The narrower frame retains visible water at the nose and both tail tips. The shorter frame trims overhead sheets and lower empty water, without severing focal anatomy.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The thin horizontal formation at middle left can resemble a distant surface horizon; the scene is intentionally imagined rather than a literal scientific reconstruction.",
+    "The upper ice retains crease detail and moderately brighter planes, so oversized clocks should be assessed in the actual device preview.",
+    "Some wide paper planes have a uniform wrinkled texture; the clear pleated and returned-edge structure carries the origami identity."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

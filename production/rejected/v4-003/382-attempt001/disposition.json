@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "scene_id": "382",
+  "attempt": 1,
+  "title": "The Scarlet Caravan",
+  "status": "rejected",
+  "reason": "Broad diffuse pale-green illumination and uniformly bright red cargo read as shaded daytime. The left antenna begins around x34 while a centered 9:22 crop begins around x38. The leaf stem appears to emerge from the head instead of a clear mandible grip.",
+  "reviews": [
+    {
+      "reviewer": "root",
+      "role": "creator actual-native review",
+      "verdict": "revise",
+      "actual_native_pixels_inspected": true
+    },
+    {
+      "reviewer": "art_review_pipeline",
+      "role": "Independent of generation; broad concept contributor; actual-native preflight",
+      "verdict": "revise",
+      "actual_native_pixels_inspected": true
+    },
+    {
+      "reviewer": "art_review_pipeline/377_blind_review",
+      "role": "Independent of concept and generation; actual-native preflight",
+      "verdict": "revise",
+      "actual_native_pixels_inspected": true
+    }
+  ],
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "source_filename": "exec-3d410924-6d0e-437b-b1fd-31e717f0bbc8.png",
+  "source_sha256": "547fd674c711a91940b8355b32ac3833c9a7703591a52ff9ade0c659b5463f23",
+  "source_image_published": false,
+  "local_source_retained": true,
+  "counted_as_accepted": false,
+  "mandate": "YORU-MASTER-004 v4"
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "380",
+  "scene_title": "The Green Breaker",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad initial wave concept and provided preflight criticism of attempt 1; did not issue either generation. A reviewer uninvolved in the concept supplied the final challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Reviewer did not propose the original concept or generate the image. Provided preflight criticism of attempt 1, so this is a continuing challenge rather than a wholly fresh blind review.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "380-9x16-comparison.png",
+        "380-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Continuous broad creases, overlapping sheets and thin exposed edges articulate the main crest and foreground; fibers support rather than substitute for construction.",
+        "The huge curl frames a low horizon and creates scale and enclosure; its dark interior supplies tension.",
+        "A few upper-right stars support night, while scarce crest light, nearly lost distant sea and dark clouds create restricted nighttime visibility.",
+        "The rigid downturn is beaklike and nested inner bands somewhat mechanical; distant sea planes approach generic faceted geometry.",
+        "Both supplied crops preserve crest tip, barrel opening, horizon and main folds; small stars and fine internal construction are fragile at thumbnail scale."
+      ],
+      "crop_comparison_sha256": [
+        "bf4dde38694c1bb562e598a7b9c5e984ac91c9bfc84733b59380c77241cae550",
+        "7b0c02655756c3157c10cea1f60ec781ec02ae0b5950fa39600fa3b55ac5741f"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "39f05a8bef11702d715e19b7af6e31f4a6ab54b9e1466d35ca894f29b3ee674f",
+      "bytes": 1746887,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+      "bytes": 1097026,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "a272dc302eb0a96fc4b33c237c28290a42131898b968224b189071b032e72268",
+      "bytes": 25038,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: broad connected crease planes, overlapping paper layers and thin returned edges shape the principal wave. The image reads as constructed sheets rather than a naturalistic liquid surface with added texture; this is sculptural folded paper, not a demonstrated single-sheet model.",
+    "overall_composition": "Pass: an immense left-hand curl encloses a small horizon through its dark opening. The pale crest draws the eye into the barrel, and diagonal foreground sheets return it toward the distance without additional decorative subjects.",
+    "material_craftsmanship": "Pass with reservation: the crest has visible thin edges, overlaps and coherent changes of plane, with restrained fibers beneath. Some distant and foreground facets approach generic polygonal geometry, but the principal form retains structural sheet behavior.",
+    "colour_sophistication": "Pass: deep bottle green, restrained celadon edges and a muted low horizon sustain a narrow tonal range. The monochromatic restraint suits the threatening scale and avoids artificial neon or repetitive blue-black lighting.",
+    "spatial_relationships": "Pass: large near sheets, a cavernous curl and progressively smaller distant sea ridges establish immersive scale. The continuous environment puts the viewer near the wave rather than outside a displayed paper object.",
+    "emotional_impact": "Pass: the barely visible inner barrel and towering crest convey apprehension and vulnerability. The wave feels suspended before an event rather than merely decorative.",
+    "originality": "Pass within the collection: an environmental paper wave with a low enclosed horizon differs from existing underwater creatures, architecture, dunes and folded aurora. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass with qualification: the crest appears poised over a sea that recedes into darkness. Its rigid downturned tip gives an uncanny sculptural presence more readily than natural fluid motion.",
+    "after_dark_identity": "Pass with reservation: scarce light along the crest, a nearly lost horizon and dark cloud cover convey restricted nighttime visibility, supported by several faint stars. Stars are fragile under reduction and the palette alone could suggest a dark storm, so the reading depends on the whole environment.",
+    "wallpaper_functionality": "Pass: the returned crest, barrel opening, low horizon and major folds survive the actual thumbnail and all three inspected crop ratios. Continuous peripheral sea can crop naturally. Fine dark layers remain a device-visibility risk to verify rather than a claimed physical-display pass.",
+    "artistic_distinction": "Pass: the scale of the curling paper enclosure and the deliberately concealed interior make a sustained spatial experience; folded planes direct that experience rather than acting as surface decoration.",
+    "collection_contribution": "Pass: adds elemental force, a restrained green palette and an immersive environmental sculpture, extending the predominantly quiet rooms, habitats and small focal subjects."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected_after_preflight",
+    "master_sha256": "5d700da466f716f2c4e5f49d7cc37406e7903ae951310f9ce9acbef6929bf3a2",
+    "evidence": "../../production/rejected/v4-002/380-attempt001/disposition.json",
+    "accepted_count_contribution": 0,
+    "review_scope": "Both reviewers inspected the earlier native during preflight. Its rejection concerned overbearing fibers, ambiguous construction and night identity, as well as the integrator-recorded 1:2 native ratio.",
+    "resolution_in_current_pixels": "Attempt 2 has broad connected creases, a single returned crest, calmer fibers and stronger separation between limited light and obscured sea; native dimensions are 841×1870. No accepted image is replaced."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "bf4dde38694c1bb562e598a7b9c5e984ac91c9bfc84733b59380c77241cae550",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "c9fe270158a76d38289d98ac601986495cad621982948ec39eb4a61150259add",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "7b0c02655756c3157c10cea1f60ec781ec02ae0b5950fa39600fa3b55ac5741f",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.50] preserves the crest tip, opening, horizon and major foreground folds in all three ratios. Cropped peripheral sea is a continuous field. In 9:16 the faint stars sit near the upper edge; nighttime identity must not rely on those points alone.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The broad downturned crest is rigid and somewhat beaklike; the scene conveys an uncanny sculptural breaker more clearly than fluid motion.",
+    "Several nested interior bands repeat mechanically, while distant facets are less specifically paper than the near crest.",
+    "Faint stars nearly disappear in the thumbnail and sit close to the 9:16 upper edge; a dark storm remains an alternative small-scale reading.",
+    "Fine interior layers merge in deep shadow at thumbnail scale. Actual OLED separation and low-brightness behavior are unverified."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

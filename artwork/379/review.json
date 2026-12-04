@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "379",
+  "scene_title": "After the Last Song",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad dance concept; did not issue either generation. An uninvolved reviewer supplied a separate final challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Separate reviewer uninvolved in concept or generation, with rejection authority.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "379-9x22-comparison.png",
+        "379-9x16-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Overlapping coat panels, articulated trouser folds, strongly pleated skirt and faceted hair establish paper construction; limbs connect coherently.",
+        "Joined arms and the sweeping skirt establish a relationship and movement; the vacant hall and unused chairs give the gesture an after-hours context.",
+        "The dark blue window, subdued hall and isolated illumination support night without the title, although a specific late hour is not established.",
+        "Upturned faces and outward pose are theatrical rather than spontaneous; clasped hands are less resolved than the clothing.",
+        "Complete figures, shoes, skirt, joined hands, window and chairs survive both examined crops; the couple remains legible in the thumbnail."
+      ],
+      "crop_comparison_sha256": [
+        "1e0fdbb2e3ea2ff1b37a5078d1e8a9c4bcf5c8d3a0adec0714c376a33f87f2c2",
+        "1d397a313a312ec70f79f9de0250cb42eb51af40a72970908c64a15d81a3594d"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "88151d35948f9558c7ae829a9008811b08a6d104e20777762492602b03272d84",
+      "bytes": 1900083,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+      "bytes": 1251968,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "f661ef21814ac17839273cc5fd26f0a82e6764c60d92f8e99fcbcc2cf5e55086",
+      "bytes": 30424,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: connected radial skirt pleats, broad overlapping coat panels, trouser folds, angular hair and faceted faces make both principal figures visibly built from paper. This is mixed sculptural papercraft, not a verified single-sheet folding plan.",
+    "overall_composition": "Pass: the joined arms span the gap between two opposing leans; the fuchsia skirt opens toward the lower right while the coat answers it with quieter ivory planes. Vacant wall and floor give the small private gesture room.",
+    "material_craftsmanship": "Pass with qualification: thin skirt edges, layered coat returns and angular limbs are structurally persuasive. Tiny fingers and the clasped hands are less sharply resolved than the clothing, but no blocking duplicated limb or broken connection is visible.",
+    "colour_sophistication": "Pass: a single deep fuchsia focal color is held by muted plum, warm ivory and small olive accents. The narrow dark-blue window is subordinate and avoids a repeated bright lamp or moon.",
+    "spatial_relationships": "Pass: grounded shoes, long contact shadows, small distant folded chairs and the elevated window establish a hall around the figures; the scene has scale without a dense backdrop.",
+    "emotional_impact": "Pass: the shared lean and outspread skirt convey release and companionship after a gathering. Upturned faces and deliberate poses are theatrical, so tired joy is an interpretation rather than a literal facial expression.",
+    "originality": "Pass within the collection: the human relationship and dynamic paired silhouette introduce a distinct subject and narrative. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass: two people continue dancing beside unused chairs in an otherwise vacant room. Their linked gesture is readable even when facial detail disappears at thumbnail scale.",
+    "after_dark_identity": "Pass with reservation: a dark-blue window, low illumination, long soft shadows and the abandoned social setting support a late evening or nighttime reading without the title. The image does not establish an exact hour.",
+    "wallpaper_functionality": "Pass: all shoes, hands, coat, skirt and contextual window remain visible in the actual thumbnail and 9:16, 9:20 and 9:22 crops. Quiet upper wall leaves generous breathing room; large clocks and OEM crops still need device checks.",
+    "artistic_distinction": "Pass: expressive folded clothing carries a human connection within an unusually restrained empty hall. The sweeping pleats are integral to the dance rather than decorative texture on a realistic figure.",
+    "collection_contribution": "Pass: adds human movement, companionship and a saturated yet controlled fuchsia focal color, extending the collection beyond still architecture and solitary wildlife."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected_by_integrator",
+    "master_sha256": "fd2115fbd582d436e5993048768f1ef7ea6dc2d28145ee321fc1b1af5e35c1c6",
+    "evidence": "../../production/rejected/v4-002/379-attempt001/disposition.json",
+    "accepted_count_contribution": 0,
+    "review_scope": "This review inspected attempt 2; the earlier native-ratio and crop rejection is recorded by the integrator.",
+    "resolution_in_current_pixels": "The complete pair is comfortably inside the 9:22 crop and has room above and below at 9:16. No accepted composition is replaced."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "1e0fdbb2e3ea2ff1b37a5078d1e8a9c4bcf5c8d3a0adec0714c376a33f87f2c2",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "7632b46b167da88e146fb8c96e954913b465ce723b06bf499ef2cd20c339eb06",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "1d397a313a312ec70f79f9de0250cb42eb51af40a72970908c64a15d81a3594d",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.50] preserves the complete paired silhouette in all three ratios. The 9:16 crop removes surplus wall and floor; the 9:22 crop retains comfortable side clearance. No focal adjustment was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The compact clasped hands and slim free fingers are less resolved than the sharply pleated clothing; no clear blocking anatomical defect was found.",
+    "Both faces tilt upward rather than toward each other, making the gesture theatrical and wistful more than spontaneously intimate.",
+    "Night is conveyed atmospherically through the window and vacant dim hall; the scene does not prove a particular late hour.",
+    "The large quiet upper wall places most emotional weight on relatively small figures; gesture survives reduction but facial nuance does not."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

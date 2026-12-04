@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "380",
+  "title": "The Green Breaker",
+  "concept": "An immense wave rises from connected green paper sheets under a dark storm edge with a sparse break of stars, its returned crest catching the scarce light of the night ocean.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:40:09.292171+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact derivatives and three app-geometry crops reviewed; creator-independent acceptance and separate concept-independent challenge recorded in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1746887,
+    "sha256": "39f05a8bef11702d715e19b7af6e31f4a6ab54b9e1466d35ca894f29b3ee674f"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1097026,
+    "sha256": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 25038,
+    "sha256": "a272dc302eb0a96fc4b33c237c28290a42131898b968224b189071b032e72268"
+  }
+}

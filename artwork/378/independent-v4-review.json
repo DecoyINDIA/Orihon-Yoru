@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "378",
+  "scene_title": "The Red Skim",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad initial bat concept; did not issue either generation. An uninvolved reviewer supplied a separate final challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Separate reviewer uninvolved in this concept or generation; no acceptance pressure.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "378-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Radiating folds, layered body, ears and pale reverse edges establish structural paper craftsmanship.",
+        "Asymmetric wings resolve at the tiny water-contact point; the reflection extends the gesture.",
+        "Dark-water interaction establishes a nocturnal event beyond a displayed paper model.",
+        "The action could read as a momentary dip or hover; the pointed face approaches a small dragon silhouette.",
+        "Water bands are somewhat repetitive, and the broken reflection is compositionally convincing without precise geometric legibility."
+      ],
+      "crop_comparison_sha256": "400903c02e94cfc6eb1802b8918b12107eb9abe2c7d0903e528a251a1cd0ac66"
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "92e5dc05ee3eee64f87574a57ed506d0f151b4b753c5f37b0227a2c307abc996",
+      "bytes": 1631187,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+      "bytes": 1045684,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "03ae36010627381e1690754cb0c62f2a2a6cc4d9b835bbbd2003b1a9f9d36332",
+      "bytes": 19594,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: radiating wing pleats attach to clear folded joints, while layered body planes, pointed ears and pale reverse edges establish the paper structure. The shaped concave wing outlines belong to mixed folded papercraft rather than a verified strict single-sheet model.",
+    "overall_composition": "Pass: the tall left wing and extended right wing form a distinctive asymmetric gesture that resolves at the small water-contact point. The broken reflection carries the movement downward.",
+    "material_craftsmanship": "Pass: coherent crease directions, thin trailing edges, overlaps and small ivory returns make the wings tactile. The body uses connected layered planes rather than realistic fur or membrane with an added texture.",
+    "colour_sophistication": "Pass: controlled carmine saturation separates the animal from a rich plum field; small pale paper reverses provide restrained accents without neon or artificial glow.",
+    "spatial_relationships": "Pass: the water-contact ripple anchors the animal above a reflective surface. Successive broad paper-water ridges establish a low viewpoint, while quiet upper space supports the silhouette.",
+    "emotional_impact": "Pass: an apparently brief drinking dip gives the image alertness and fragility. The entire event concentrates on a small contact within a broad still pool.",
+    "originality": "Pass within the collection: the asymmetric red wings and contact with water differ from the resting fox, roosting birds and suspended jellyfish. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass with qualification: muzzle, ripple and reflection describe a nocturnal dip. A continuous forward skim is less certain because the ripple is nearly circular and the head points sharply downward.",
+    "after_dark_identity": "Pass: the animal’s apparent drinking or skimming behavior, dark reflective pool and concentrated ripple establish a nocturnal event without requiring a moon or title.",
+    "wallpaper_functionality": "Pass: both wing tips, wrists, muzzle, contact ripple and the meaningful reflection remain visible in the actual thumbnail and all three inspected crops. The narrower frame retains comfortable side clearance.",
+    "artistic_distinction": "Pass: a deliberately unequal wing silhouette and highly concentrated water contact make this more than an isolated folded-animal display.",
+    "collection_contribution": "Pass: adds active wildlife, saturated restrained red and a focused behavioral moment, broadening the existing quiet architectural scenes."
+  },
+  "provenance_record": {
+    "file": "provenance.json",
+    "sha256": "dec5cbc6fcc0429576ba34461bfd9b51ebfb780b14de6c9c714bcb7cc6146112",
+    "review_scope": "Read the retained generation/provenance record; external article inspection is credited to the integrator, not claimed by this pixel reviewer."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected_by_integrator",
+    "master_sha256": "0430ad744dfe74c9a8d2e7cc3a8bdc4e1966b13a7b6e3774643357cd6e5595fb",
+    "evidence": "../../production/rejected/v4-002/378-attempt001/disposition.json",
+    "accepted_count_contribution": 0,
+    "review_scope": "This review inspected attempt 2. The earlier framing rejection is recorded by the integrator.",
+    "resolution_in_current_pixels": "The current whole animal is comfortably inside the narrow crop, including both wing tips and wrists; no accepted composition is replaced."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.48
+    ],
+    "source_sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "1d68c7b54f4ca69692cbb4ec4c9f848a620153c7a8a894945f812e8511fc43a9",
+        "visible_source_rectangle": [
+          -0.0,
+          150.04444444444428,
+          841.0,
+          1645.1555555555553
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "cad1ea748775c037ee1c3dc5cc068865125a3fad7df05b5d3ac3a7596f8f210c",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "400903c02e94cfc6eb1802b8918b12107eb9abe2c7d0903e528a251a1cd0ac66",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.48] preserves the complete animal, ripple and reflection at 9:16, 9:20 and 9:22. The upper field remains quiet and both wings retain ample side margins; no focal adjustment was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The head and circular ripple suggest a momentary dip more clearly than sustained forward travel; the title is an artistic interpretation of that instant.",
+    "The long angular muzzle and elaborate brow approach a dragon-like silhouette, though wings and ears keep the animal recognizably batlike.",
+    "Broad horizontal water bands repeat visibly, and the broken reflection is interpretive rather than a rigorously demonstrated optical reconstruction."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

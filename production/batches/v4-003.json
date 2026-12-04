@@ -1,0 +1,31 @@
+{
+  "batch_id": "v4-003",
+  "status": "preflight_started_while_batch002_publishes",
+  "accepted_count": 0,
+  "attempts": [
+    {
+      "scene_id": "382",
+      "attempt": 1,
+      "source_filename": "exec-3d410924-6d0e-437b-b1fd-31e717f0bbc8.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "547fd674c711a91940b8355b32ac3833c9a7703591a52ff9ade0c659b5463f23",
+      "status": "rejected",
+      "published": false
+    },
+    {
+      "scene_id": "382",
+      "attempt": 2,
+      "source_filename": "exec-8cd9025a-b824-486e-9896-04a6dcb28e87.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "ce2b90c2851e9d7098df60bae4b41b7ad513a180bcc5040df33a2a15ee243426",
+      "status": "generated_awaiting_review",
+      "published": false
+    }
+  ]
+}

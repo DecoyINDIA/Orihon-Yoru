@@ -24,8 +24,13 @@
     "370",
     "371",
     "372",
+    "373",
     "374",
-    "375"
+    "375",
+    "378",
+    "379",
+    "380",
+    "381"
   ],
   "rejected_artworks": [
     {
@@ -173,6 +178,62 @@
       "batch_id": "v4-001",
       "reason": "The bronze/rain atmosphere, repeating spirals and restrained composition are promising. The principal fronds nevertheless read as organic dried leaves: vein networks dominate over folded planes, and curled tips look like natural fiddleheads. The basin and foreground steps read as solid stone with surface creases. Origami authenticity fails despite attractive atmosphere.",
       "evidence": "catalogue/v4-batch001-rejected-attempts.json"
+    },
+    {
+      "scene_id": "377",
+      "attempt": 1,
+      "sha256": "de7e8a67d9fedd99fee8943a1b7d7c96a63fd5de0adea714a99a63ca1e6b74b0",
+      "reason": "Convincing paper construction and usable crops do not compensate for insufficient nocturnal meaning and exceptional emotional distinction. A separate uninvolved reviewer found studio-object presentation dominant.",
+      "historical_records": "production/rejected/v4-002/377-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "378",
+      "attempt": 1,
+      "sha256": "0430ad744dfe74c9a8d2e7cc3a8bdc4e1966b13a7b6e3774643357cd6e5595fb",
+      "reason": "The outer left wing wrist and right wing tip sit too close to the native side boundaries; the narrower9:22 crop would clip principal silhouette geometry. Recompose the animal smaller while retaining the successful fold structure and drinking action.",
+      "historical_records": "production/rejected/v4-002/378-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "379",
+      "attempt": 1,
+      "sha256": "fd2115fbd582d436e5993048768f1ef7ea6dc2d28145ee321fc1b1af5e35c1c6",
+      "reason": "The requested9:20 native framing was not delivered, and the figures occupy nearly the full width. A narrower9:22 crop would clip principal outer-hand, coat and skirt geometry. Recompose with a longer camera distance, correct native ratio and visible side breathing room.",
+      "historical_records": "production/rejected/v4-002/379-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "376",
+      "attempt": 2,
+      "sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2",
+      "reason": "Material reading improved, but the repeated ornamental arrangement, weak emphasis on the nocturnal rain event and 9:16 clipped leaf remain below acceptance.",
+      "historical_records": "production/rejected/v4-002/376-attempt002/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "380",
+      "attempt": 1,
+      "sha256": "5d700da466f716f2c4e5f49d7cc37406e7903ae951310f9ce9acbef6929bf3a2",
+      "reason": "The turned translucent edge establishes some sheet character, but oversized fibrous veining overpowers structural folding and the uniformly green storm lacks differentiated nocturnal light. Native aspect is1:2 instead of the preferred9:20. Recompose construction and illumination together; ratio correction alone is insufficient.",
+      "historical_records": "production/rejected/v4-002/380-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "381",
+      "attempt": 1,
+      "sha256": "4f947a169c918de4e27051f6efbbc00738818456682d8f5ea037f896050a1e2a",
+      "reason": "Native output is nearly square, despite the requested tall portrait format. A9:20 or9:22 wallpaper crop would remove the bed corners and sleeping silhouette. Recompose a genuinely tall native image with more surrounding room; do not upscale or crop away the subject.",
+      "historical_records": "production/rejected/v4-002/381-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "382",
+      "attempt": 1,
+      "sha256": "547fd674c711a91940b8355b32ac3833c9a7703591a52ff9ade0c659b5463f23",
+      "reason": "Broad diffuse pale-green illumination and uniformly bright red cargo read as shaded daytime. The left antenna begins around x34 while a centered 9:22 crop begins around x38. The leaf stem appears to emerge from the head instead of a clear mandible grip.",
+      "historical_records": "production/rejected/v4-003/382-attempt001/disposition.json",
+      "mandate": "YORU-MASTER-004 v4"
     }
   ],
   "tasks": [
@@ -1375,7 +1436,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Continue v4-002 artwork creation/review and exact-commit hosted Android build/device verification. Resolve concrete CI findings, keep the two rejected attempts out of counts, and publish the next 5\u201310 accepted originals with a verified batch receipt.",
+  "next_action": "Publish and fetch-verify Batch002 (five accepted artworks), inspect corrected API36 suite, then continue Batch003 image creation/review and minimum-API/reboot/timezone verification.",
   "owner_directives_acknowledged": {
     "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
@@ -1574,20 +1635,19 @@
     "historical_plan": "catalogue/legacy-366.json",
     "binding_creative_plan": false
   },
-  "latest_verified_remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+  "latest_verified_remote_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
   "active_session": {
     "started_on": "2026-12-04",
     "baseline_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
-    "batch_id": "v4-001",
+    "batch_id": "v4-002",
     "batch_scene_ids": [
-      "367",
-      "368",
-      "369",
-      "370",
-      "371",
-      "372",
-      "374",
-      "375"
+      "373",
+      "376",
+      "377",
+      "378",
+      "379",
+      "380",
+      "381"
     ],
     "native_generation_size_observed": [
       841,
@@ -1598,89 +1658,46 @@
       "373",
       "376"
     ],
-    "status": "batch001_published_continuing",
+    "status": "batch002_publication_and_batch003_preflight",
     "execution_outage_resolved": true,
-    "latest_verified_remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
-    "next_executable_action": "Continue v4-002 artwork creation/review and exact-commit hosted Android build/device verification. Resolve concrete CI findings, keep the two rejected attempts out of counts, and publish the next 5\u201310 accepted originals with a verified batch receipt."
+    "latest_verified_remote_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+    "next_executable_action": "Publish and fetch-verify Batch002 (five accepted artworks), inspect corrected API36 suite, then continue Batch003 image creation/review and minimum-API/reboot/timezone verification."
   },
   "progress": {
     "mandate": "YORU-MASTER-004 v4",
     "target_artwork_count": 730,
-    "accepted_artwork_count": 14,
-    "technically_validated_artwork_count": 14,
+    "accepted_artwork_count": 19,
+    "technically_validated_artwork_count": 19,
     "provisional_artwork_count": 0,
-    "remaining_artwork_count": 716,
+    "remaining_artwork_count": 711,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 8,
-    "new_generated_attempt_count": 10,
-    "new_rejected_attempt_count": 2,
-    "recorded_rejected_attempt_count_all_mandates": 17,
-    "integrated_source_artwork_count": 14,
+    "new_accepted_artwork_count": 13,
+    "new_generated_attempt_count": 23,
+    "new_rejected_attempt_count": 9,
+    "recorded_rejected_attempt_count_all_mandates": 24,
+    "integrated_source_artwork_count": 19,
     "previously_published_artwork_count_at_baseline": 6,
     "new_artwork_count_published": 8,
     "scope": "Accepted counts reflect exact artistic review and technical validation. Source integration is not installation or Android runtime verification. Historical rejected attempts are not new v4 production.",
-    "published_artwork_count": 14
+    "published_artwork_count": 14,
+    "awaiting_artistic_review_count": 1
   },
   "current_batch": {
-    "id": "v4-001",
-    "mandate": "YORU-MASTER-004 v4",
-    "status": "published_verified",
-    "generated_attempt_count": 10,
+    "id": "v4-002",
+    "status": "reviewed_validated_pending_publication",
+    "record": "production/batches/v4-002.json",
     "accepted_scene_ids": [
-      "367",
-      "368",
-      "369",
-      "370",
-      "371",
-      "372",
-      "374",
-      "375"
-    ],
-    "accepted_count": 8,
-    "rejected_scene_ids": [
       "373",
-      "376"
+      "378",
+      "379",
+      "380",
+      "381"
     ],
-    "rejected_attempt_count": 2,
-    "provisional_count": 0,
-    "retained_existing_scene_ids": [
-      "001",
-      "013",
-      "037",
-      "061",
-      "067",
-      "259"
-    ],
-    "integrated_collection_count": 14,
-    "review_completed_on": "2026-12-04",
-    "remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
-    "artwork_statuses": {
-      "367": "published_verified",
-      "368": "published_verified",
-      "369": "published_verified",
-      "370": "published_verified",
-      "371": "published_verified",
-      "372": "published_verified",
-      "374": "published_verified",
-      "375": "published_verified"
-    },
-    "integration_scope": "Approved native masters, lossless wallpapers, thumbnails, metadata and exact visual reviews are in source; the schema2 catalogue and asset preparation include all 14. No v4 Android installation is claimed.",
-    "evidence": [
-      "catalogue/v4-existing-art-review.json",
-      "catalogue/v4-batch001-similarity-review.json",
-      "catalogue/v4-batch001-rejected-attempts.json",
-      "tools/production/evidence/v4-reconnected-verification.json",
-      "artwork/367/review.json",
-      "artwork/368/review.json",
-      "artwork/369/review.json",
-      "artwork/370/review.json",
-      "artwork/371/review.json",
-      "artwork/372/review.json",
-      "artwork/374/review.json",
-      "artwork/375/review.json"
-    ],
-    "publication_note": "Main and its exact tree were fetched. Actual bytes of all 119 changed paths, including all 24 new image files, match the frozen publication inventory; owner-selected 013 remains unchanged.",
-    "remote_receipt": "production/receipts/v4-001.json"
+    "accepted_count": 5,
+    "generated_attempt_count": 11,
+    "rejected_attempt_count": 6,
+    "awaiting_review_count": 0,
+    "remote_commit": null
   },
   "latest_completed_artistic_batch": "v4-001",
   "latest_published_v4_batch": "v4-001",
@@ -1729,25 +1746,36 @@
     }
   ],
   "current_engineering_status": {
-    "status": "implemented_and_host_verified_android_unbuilt",
-    "rotation": "Persistent full-collection shuffled cycle with calendar-year exclusions; all 730 identities are reachable, manual choices do not consume automatic history, underfilled collections wait instead of violating annual no-repeat. Android storage/application integration still requires actual runtime tests.",
-    "catalogue": "Dynamic schema2 catalogue targets730 with 14 actual approved scenes and no date-exclusive entries; the old 366-scene catalogue remains historical.",
-    "gallery": "Full-screen artwork and persistent gallery navigation implemented; reviewed code and new instrumentation cases await hosted Android execution.",
-    "delivery": "Two install-time wallpaper packs and a complete standalone APK path implemented. Python routing/packaging checks passed; no actual AAB size or split-install evidence exists yet.",
-    "reviews": "Independent reviews cover UI, cache/service, ingest and schema validation. Root separately reviewed the complete core rotation and v4 storage/repository diffs; no material issue was found in that scope. Android execution remains pending.",
+    "status": "debug_build_verified_device_test_correction_published",
+    "rotation": "Persistent full-collection shuffled cycle with calendar-year exclusions; all730 identities are reachable. Actual API36 daily apply committed both histories and same-day retry did not draw again. Reboot/timezone background verification remains outstanding.",
+    "catalogue": "Dynamic schema2 catalogue contains19 actual approved artworks toward730; no date-exclusive entries or category quotas.",
+    "gallery": "Actual API36 full-screen restore passed. The collection test verified restored search and saved filter, then failed on a count-matcher error before reset. A localized complete-count test correction is published at6bed3e; its result is pending.",
+    "delivery": "Two install-time packs and complete standalone APK path implemented. Debug APK/AAB with14 artworks built and byte-verified; real production asset-pack installation remains unverified.",
+    "reviews": "Independent source reviews plus actual API36 screenshots and nine passing device cases are recorded. No physical-device or production-release claim.",
     "evidence": [
       "docs/SCHEDULING.md",
       "docs/DELIVERY_IMPLEMENTATION.md",
       "docs/evidence/v4-engineering-review.json",
-      "docs/evidence/v4-root-rotation-review.json"
+      "docs/evidence/v4-root-rotation-review.json",
+      "docs/evidence/ci-v4-development.json"
     ],
     "hosted_android_run": {
-      "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
-      "run_id": 47265423829,
-      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423829",
-      "status_at_recording": "in_progress",
-      "build_result": null,
-      "device_result": null
+      "commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
+      "run_id": 47267388124,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47267388124",
+      "build_result": "passed",
+      "core_tests_passed": 31,
+      "app_tests_passed": 36,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "debug_apk_bytes": 33395109,
+      "debug_aab_bytes": 31544862,
+      "packaged_artwork_count": 14,
+      "device_result": "completed_9_pass_1_test_assertion_failure",
+      "release_ready": false,
+      "device_tests_passed": 9,
+      "device_tests_failed": 1,
+      "evidence": "docs/evidence/ci-v4-development.json"
     },
     "hosted_content_run": {
       "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
@@ -1755,6 +1783,12 @@
       "status": "completed",
       "conclusion": "success",
       "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423772"
+    },
+    "pending_verification": {
+      "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
+      "run_id": 47269220424,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47269220424",
+      "status": "in_progress"
     }
   },
   "test_results": {
@@ -1785,33 +1819,52 @@
       "scope": "Host fixtures for emulator/instrumentation harness; not an emulator run"
     },
     "asset_validation": {
-      "approved_count": 14,
+      "approved_count": 19,
       "provisional_count": 0,
-      "remaining_count": 716,
+      "remaining_count": 711,
       "errors": [],
-      "evidence": "tools/production/evidence/v4-reconnected-verification.json"
+      "evidence": "production/evidence/v4-002-asset-validation.json"
     },
     "collection_similarity": {
-      "scene_count": 14,
-      "compared_pairs": 91,
+      "scene_count": 19,
+      "compared_pairs": 171,
       "exact_encoded_duplicates": 0,
       "exact_decoded_duplicates": 0,
-      "evidence": "catalogue/v4-batch001-similarity-review.json",
-      "limit": "Similarity screening and collection review do not prove worldwide originality."
+      "evidence": "catalogue/v4-batch002-similarity-review.json",
+      "limit": "Similarity screening and human/model visual review do not prove worldwide originality."
     },
     "release_validation": {
       "status": "expected_completeness_gate_rejection",
       "errors": [
-        "Release requires 730 approved artworks; found 14",
-        "Release catalogue must contain all 730 distinct completed identities"
+        "Release requires730 approved artworks; found19",
+        "Release catalogue must contain all730 distinct completed identities"
       ],
-      "evidence": "tools/production/evidence/v4-reconnected-verification.json"
+      "evidence": "catalogue/v4-batch002-similarity-review.json"
     },
-    "android_build": "not_executed_for_v4",
-    "android_unit_tests": "not_executed_for_v4",
-    "instrumentation": "not_executed_for_v4",
+    "android_build": "debug_apk_aab_and_instrumentation_apk_built_at_3bf39bd6",
+    "android_unit_tests": {
+      "passed": 67,
+      "failed": 0,
+      "evidence": "docs/evidence/ci-v4-development.json"
+    },
+    "instrumentation": {
+      "passed": 9,
+      "failed": 1,
+      "skipped": 0,
+      "evidence": "docs/evidence/ci-v4-development.json",
+      "correction_pending_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2"
+    },
     "physical_device": "not_available",
-    "release_approved": false
+    "release_approved": false,
+    "hosted_v4_android": {
+      "commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
+      "core_tests": 31,
+      "app_tests": 36,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "scope": "Actual debug build and unit tests with14 published artworks. Device evidence separately records9 passes and1 test-assertion failure; does not establish complete collection or production release."
+    }
   },
   "review_limits": [
     "The independent visual reviewer inspected exact artwork pixels and relevant processed thumbnails/crops; approval is artistic judgment, not owner approval or a perfect score.",
@@ -1828,5 +1881,75 @@
       "preserved_work": "All local artwork, engineering changes, reviews and task snapshots retained",
       "correction": "Publication helper and per-step state now checkpoint to scratch files; always inspect external state before retrying"
     }
-  ]
+  ],
+  "completed_batch_records": [
+    {
+      "id": "v4-001",
+      "mandate": "YORU-MASTER-004 v4",
+      "status": "published_verified",
+      "generated_attempt_count": 10,
+      "accepted_scene_ids": [
+        "367",
+        "368",
+        "369",
+        "370",
+        "371",
+        "372",
+        "374",
+        "375"
+      ],
+      "accepted_count": 8,
+      "rejected_scene_ids": [
+        "373",
+        "376"
+      ],
+      "rejected_attempt_count": 2,
+      "provisional_count": 0,
+      "retained_existing_scene_ids": [
+        "001",
+        "013",
+        "037",
+        "061",
+        "067",
+        "259"
+      ],
+      "integrated_collection_count": 14,
+      "review_completed_on": "2026-12-04",
+      "remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+      "artwork_statuses": {
+        "367": "published_verified",
+        "368": "published_verified",
+        "369": "published_verified",
+        "370": "published_verified",
+        "371": "published_verified",
+        "372": "published_verified",
+        "374": "published_verified",
+        "375": "published_verified"
+      },
+      "integration_scope": "Approved native masters, lossless wallpapers, thumbnails, metadata and exact visual reviews are in source; the schema2 catalogue and asset preparation include all 14. No v4 Android installation is claimed.",
+      "evidence": [
+        "catalogue/v4-existing-art-review.json",
+        "catalogue/v4-batch001-similarity-review.json",
+        "catalogue/v4-batch001-rejected-attempts.json",
+        "tools/production/evidence/v4-reconnected-verification.json",
+        "artwork/367/review.json",
+        "artwork/368/review.json",
+        "artwork/369/review.json",
+        "artwork/370/review.json",
+        "artwork/371/review.json",
+        "artwork/372/review.json",
+        "artwork/374/review.json",
+        "artwork/375/review.json"
+      ],
+      "publication_note": "Main and its exact tree were fetched. Actual bytes of all 119 changed paths, including all 24 new image files, match the frozen publication inventory; owner-selected 013 remains unchanged.",
+      "remote_receipt": "production/receipts/v4-001.json"
+    }
+  ],
+  "next_batch_preflight": {
+    "record": "production/batches/v4-003.json",
+    "generated_attempt_count": 2,
+    "rejected_attempt_count": 1,
+    "awaiting_review_count": 1,
+    "accepted_count": 0
+  }
 }

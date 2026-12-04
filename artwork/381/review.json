@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "381",
+  "scene_title": "The Weight of Sleep",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad sleeping-figure concept; did not issue either generation. An uninvolved reviewer supplied a separate final challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Reviewer did not propose the concept, issue a generation or edit the candidate. Full rejection authority was retained.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "381-9x16-comparison.png",
+        "381-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Layered hair, faceted face, sleeve, hand and exposed feet establish a coherent curled figure; toes are somewhat fingerlike, without a clear extra limb or broken connection.",
+        "Connected sharp folds, projecting corners and contrasting underside make the covering a sheet wrapping around the body rather than textured fabric.",
+        "Diagonal mat, tucked hand and exposed feet create a vulnerable focus; blue light connects the narrow window to the sleeper.",
+        "Dark opening, localized cold light, subdued room and sleeping behavior jointly support night without requiring an explicit celestial cue.",
+        "The bare floor, thin mat and slitlike window suggest exhaustion or isolation alongside rest; the scene should not be described as uncomplicated comfort.",
+        "Both supplied crops retain the complete sleeper and bedding; the 9:22 window has tight left clearance but remains visible."
+      ],
+      "crop_comparison_sha256": [
+        "54870912946543245a2f4dc58e4791a987bd8e872edfb7daa79eed1d5f9c1bd9",
+        "46cb6d29859191dcb00ae5d6d6a0d1d752b159af8859d765776482714f222365"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "2fc65926fe3fda6b79db77dcf89014da5abf6252e9fcb7539fb74f3f315cc8a5",
+      "bytes": 1890026,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+      "bytes": 1251822,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "d528e6bf6cc1fd2416a182c19cc5f14d7f8f67d7bccb6114bfd0ccd9d235b1e1",
+      "bytes": 20482,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: connected angular quilt folds, visible reverse edges, layered hair, faceted face, sleeve and folded bedding make the whole subject visibly constructed from paper. The covering has sheet geometry rather than cloth drapery with a surface texture.",
+    "overall_composition": "Pass: a diagonal mat holds the curled body in the lower-middle field. A narrow side window and cool trace of light direct attention toward the tucked face while extensive empty room emphasizes isolation and quiet.",
+    "material_craftsmanship": "Pass: projecting blanket corners, contrasting olive underside, layered bed edges and sharp pillow planes are tactile and structurally legible. Fine toes are less resolved than the larger paper forms, with a somewhat fingerlike length.",
+    "colour_sophistication": "Pass: dusty rose, muted olive and warm neutral paper are held within a plum room; a small cool-blue trace is controlled and subordinate. The limited contrast suits an intimate nighttime subject.",
+    "spatial_relationships": "Pass: the mattress and pillow overlap coherently beneath the body, the quilt turns around its volume, and contact shadows ground the mat. The oblique room view gives the small figure a convincing surrounding space.",
+    "emotional_impact": "Pass with qualification: a hand tucked under the face, compact posture and exposed feet convey vulnerability and fatigue. The thin mat, bare room and slitlike window also suggest austerity or isolation; this is not unambiguously cozy shelter.",
+    "originality": "Pass within the collection: a resting human beneath a sculptural paper quilt introduces a distinct bodily gesture and emotional narrative. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass: the closed face, curled posture, bedding and narrow cold-light opening describe a quiet sleep episode. The stiff covering feels protective and weighty while partly hiding the underlying body.",
+    "after_dark_identity": "Pass with reservation: the dark exterior opening, local cold light, dim room and sleeping subject jointly support night without depending on the title. The exterior itself has little detail, so no exact hour or celestial source is asserted.",
+    "wallpaper_functionality": "Pass: the full sleeper, mat, pillow, feet and contextual window remain visible at thumbnail scale and all three crop ratios. The window has tight left clearance at 9:22, requiring later OEM-crop verification, while the figure retains comfortable margins.",
+    "artistic_distinction": "Pass: the contrast between a vulnerable human pose and a rigid paper covering gives the scene character beyond a simple displayed sleeping model. The surrounding emptiness meaningfully shapes its emotional reading.",
+    "collection_contribution": "Pass with curation caution: adds rest, human vulnerability and an intimate bodily subject. It shares plum room and blue-window vocabulary with 379, so collection review must address that recurrence rather than treating the palette as wholly new."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected_by_integrator",
+    "master_sha256": "4f947a169c918de4e27051f6efbbc00738818456682d8f5ea037f896050a1e2a",
+    "evidence": "../../production/rejected/v4-002/381-attempt001/disposition.json",
+    "accepted_count_contribution": 0,
+    "review_scope": "This review inspected attempt 2; the earlier near-square native and destructive portrait-crop risk are recorded by the integrator.",
+    "resolution_in_current_pixels": "The current native is 841×1870 and retains the full mat, curled silhouette and window in all inspected portrait ratios. No accepted composition is replaced."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.52
+    ],
+    "source_sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "54870912946543245a2f4dc58e4791a987bd8e872edfb7daa79eed1d5f9c1bd9",
+        "visible_source_rectangle": [
+          -0.0,
+          224.84444444444446,
+          841.0,
+          1719.9555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "1b52db45ef59ce2446b28b3f8c17d18bca9a66f90cf0b6aeb6953c65ff95f1d4",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "46cb6d29859191dcb00ae5d6d6a0d1d752b159af8859d765776482714f222365",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.52] keeps the complete sleeping subject and mat within all three crops. At 9:22 the contextual window sits only a few displayed pixels from the left edge but remains legible; the current 9:16 crop preserves generous surrounding room.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "Exposed toes are long and narrow, with a fingerlike quality; the complete feet and curled body remain legible without a clear blocking extra-limb defect.",
+    "The bare room, thin mat and narrow window can imply exhaustion or isolation as well as rest; descriptive copy should preserve this emotional ambiguity.",
+    "The stiff paper covering partially obscures the underlying posture and feels protective or weighty rather than soft.",
+    "Fine face, hand and toe detail simplifies at thumbnail scale, while the full sleeping posture remains clear.",
+    "The window has tight left clearance at 9:22; additional launcher/OEM crops remain unverified.",
+    "Plum interior and narrow blue window recur from 379; this relationship is a collection-level curation consideration."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

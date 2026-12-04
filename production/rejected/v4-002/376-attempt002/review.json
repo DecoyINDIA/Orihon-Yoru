@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "376",
+  "scene_title": "The Bronze Garden at Two",
+  "reviewed_at": "2026-12-04",
+  "verdict": "reject",
+  "candidate_verdict": "reject",
+  "processed_verdict": "reject_for_collection",
+  "approved_for_collection_integration": false,
+  "approval_scope": "No collection approval. Material construction improved, but the exact attempt is rejected for composition, nocturnal emphasis and a crop finish defect.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16/9:20/9:22 crop previews"
+      ],
+      "verdict": "reject",
+      "findings": "Material construction now passes. The second challenge confirms that repeated curls dominate the smaller rain event and that the short crop loses an avoidable foreground detail."
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "376-9x16-comparison.png",
+        "376-9x22-comparison.png"
+      ],
+      "verdict": "reject",
+      "findings": [
+        "Leaflets, basin corners and exposed step supports establish strong folded-paper craftsmanship.",
+        "Three nearly repeated curls create an ornamental display rather than an emotionally specific nocturnal encounter.",
+        "Night is suggested, but remains mostly lighting; the small drop/pool event is subordinate.",
+        "Raised elliptical ripple strips weaken the sense of a droplet disturbing water.",
+        "The 9:16 crop cuts the fallen leaf and its stem; 9:22 preserves the important forms."
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2",
+      "bytes": 2098457,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "52cceb96d52085532c2e7313e477566c7b7d68583c38953bfe7c4aa4b1ce060d",
+      "bytes": 1440642,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "a2c955de3eee9cec2d0bfb2c2416424bbc6a511be62e6612d3ce674ed04e6e81",
+      "bytes": 60572,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: principal leaflets now have clear central folds, returned edges and layered planes. The basin rim has sheet thickness and folded corners; exposed accordion supports establish the paper steps.",
+    "overall_composition": "Below threshold: three similar curled gestures repeat at different scales. The rhythm is attractive but feels primarily ornamental; upper curls compete with the foreground curl, droplet and pool event.",
+    "material_craftsmanship": "Pass: the revision resolves the organic-vein and solid-stone reading of attempt 1. Some spiral portions are assembled paper sculpture, an acceptable medium under this mandate.",
+    "colour_sophistication": "Pass: restrained copper and bronze have a coherent relationship with deep midnight blue and warm ochre. Colour alone does not resolve the artistic concerns.",
+    "spatial_relationships": "Partly successful: overlapping fronds, wall, basin and foreground steps establish a courtyard. Their presentation nevertheless remains staged, and the pool surface has limited depth.",
+    "emotional_impact": "Insufficient: the small suspended drop could express a held moment, but its effect is outweighed by the repeated decorative foliage.",
+    "originality": "A distinct idea within the collection, but the new folded-material treatment of a rejected candidate is not a second artwork and does not itself establish exceptional quality.",
+    "visual_storytelling": "Below threshold: the hanging drop and rings suggest quiet rain, yet the rings read as raised elliptical strips on a matte surface, making the intended water event ambiguous.",
+    "after_dark_identity": "Borderline and insufficient for acceptance: sky and warm courtyard illumination suggest night, but the nocturnal experience remains largely a lighting treatment. The small rain event is not prominent enough to carry the concept.",
+    "wallpaper_functionality": "Partial: the thumbnail and 9:22 preserve the curled tips, drop, basin and useful step structure. The 9:16 crop cuts the fallen foreground leaf and stem, removes most exposed supports, and brings the upper curl close to the top.",
+    "artistic_distinction": "Not accepted: convincing folded craft does not overcome the ornamental arrangement and weak emphasis on the nocturnal event.",
+    "collection_contribution": "Potential botanical and material variety remains useful, but this attempt contributes zero accepted artworks."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "master_sha256": "6018e068bfd3ebe37e70af0104f5d1c35dbfa7c0dee6991d6d773b4b57c689f2",
+    "verdict": "rejected_for_material_reading",
+    "evidence": "catalogue/v4-batch001-rejected-attempts.json",
+    "accepted_count_contribution": 0,
+    "material_resolution": "Attempt 2 substantially improves the paper construction but introduces no acceptance by itself."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "52cceb96d52085532c2e7313e477566c7b7d68583c38953bfe7c4aa4b1ce060d",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "fe5be0fb28ccf9c5d7443e551ef6fe9b9ea64c78e473b388813f04482235f2e9",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "dd29778c9faf2cf05497a94901a08bf7c0af1ea247cffa1ea5420bd5feb7f474",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "e21ebef37e1f635aa25941edc64159996dfe2816b7405c9f4b2faaa1512234db",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "9:22 preserves all curled tips, drop and basin event. 9:16 brings the highest curl close to the top and severs the small foreground fallen leaf near the bottom. A focal adjustment alone would not resolve the artistic rejection.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "required_change": "Reconsider the composition around one emotionally specific nocturnal event. Reduce competing repeated curls, make the drop and its effect on a folded water surface readable, and protect complete intentional foreground details across short and narrow crops. Do not treat material compliance alone as artistic acceptance.",
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "No physical-device or OEM crop testing is claimed.",
+    "No numerical score or owner approval is claimed."
+  ],
+  "accepted_count_contribution": 0,
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}
