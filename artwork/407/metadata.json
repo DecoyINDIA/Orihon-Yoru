@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "407",
+  "title": "The Tide Writes Back",
+  "concept": "A folded-paper tide erases a short trail of luminous footprints in deep night.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T10:20:41.381146+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root exact-image challenges, and separately scoped collection comparisons. All reservations and original evidence remain recorded."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2164656,
+    "sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1432316,
+    "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 44356,
+    "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a"
+  }
+}

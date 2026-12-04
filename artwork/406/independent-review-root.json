@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "406",
+  "attempt": 2,
+  "title": "Three Beats After Midnight",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:48:53.522547+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful native, actual thumbnail and three technical crop displays; independent frozen-hash, decode, focal geometry and RGBA checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1769523,
+      "sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1236032,
+      "sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 45428,
+      "sha256": "754f4375ca09fcd6243dcc548212feb772cb72fba24a11b5cd6ce249b681deed",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "74cfd93d94c3e3a68a5a5f826120b8163b71f96a868708210566d054fb305b1e",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch008/406-attempt002/report.json",
+    "report_sha256": "2330c1f05c31b0ecfe6f53e74d98d502768323382ca59ce4226c27224e4ceb90",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch008/406-attempt002/406-9x16-comparison.png",
+        "sha256": "5d8e860c0e8df84a1817df5f9c1bce392c86cc822d93becb2781f87934a724f9",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "All three silhouettes remain complete with clear hand and foot margins; the upper luminous bar remains a clock-area reservation."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch008/406-attempt002/406-9x20-comparison.png",
+        "sha256": "d4fa5ce03b8c0fab4726977c2b4947d4d81f68c48d989e04b0c5a6b31ae518df",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "The near-native frame retains the full ceiling-to-floor relationship and all three poses."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch008/406-attempt002/406-9x22-comparison.png",
+        "sha256": "9d3ba2d3b3233a3c7339cf585c95eccf831c28bb9bf7275ed3eb73af9842b26c",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The narrower crop preserves every principal hand, foot and figure edge; only surrounding venue space is trimmed."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Three folded dancers recede beside a pleated blue wall. Coat lapels, cuffs, trouser folds, faces and shoes make paper construction part of the figures themselves.",
+    "The red, ivory and chartreuse garments separate the poses; diminishing scale and raised arms create a lively diagonal rhythm across a largely empty floor.",
+    "Artificial ceiling bars and isolated floor pools establish an after-hours venue without a star field."
+  ],
+  "reservations": [
+    "The electric-blue wall is a stronger colour accent than the quieter parts of the collection.",
+    "Bright upper fixtures can compete with lock-screen text, particularly in the shorter crop.",
+    "Fine fingers simplify in the thumbnail. The stylized hands are not a certified anatomical or physical folding reconstruction."
+  ],
+  "criteria": {
+    "origami_authenticity": "Garment folds, returned cuffs, angular faces and folded shoes define all three figures.",
+    "overall_composition": "A diminishing triad and alternating arm gestures direct the eye through a clear, asymmetrical space.",
+    "material_craftsmanship": "Visible lapels and edge shadows distinguish paper layers; distant fine fingers simplify.",
+    "colour_sophistication": "Red, ivory and chartreuse are clearly separated against deep blue, although the blue is vivid.",
+    "spatial_relationships": "The wall, ceiling and successive figure scales provide recession without a cluttered background.",
+    "emotional_impact": "The gestures convey shared energy and informal late-night movement.",
+    "originality": "A distinct current three-person composition; related dance subjects require collection comparison.",
+    "visual_storytelling": "The simultaneous gestures imply a brief shared moment in an otherwise empty venue.",
+    "after_dark_identity": "Artificial overhead lighting, black ceiling and dark floor establish an enclosed night setting.",
+    "wallpaper_functionality": "All three complete figures, hands and feet survive each crop; the thumbnail retains the major poses.",
+    "artistic_distinction": "Folded clothing carries movement rather than serving only as surface decoration.",
+    "collection_contribution": "Adds active human movement; comparison with the earlier dance and performance-space works remains required."
+  },
+  "collection_condition": "Individual-artwork approval only. Count advancement requires collection comparison, technical validation and catalogue integration. Publication is a separate verified state.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or demonstrated physical folding sequence.",
+    "Technical comparisons use Pillow filtering and matching crop geometry; they are not Android screenshots or proof of every launcher, OLED response or clock layout.",
+    "This record changes no artwork pixels, metadata or catalogue status."
+  ]
+}

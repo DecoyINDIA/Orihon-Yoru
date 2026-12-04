@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "410",
+  "title": "A Road Small Enough",
+  "concept": "Two folded-paper salamander-inspired animals cross a dark rain-soaked road within a bounded roadside light.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T10:21:44.741902+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 3,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root exact-image challenges, and separately scoped collection comparisons. All reservations and original evidence remain recorded."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1995576,
+    "sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1310354,
+    "sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 61006,
+    "sha256": "3a5344ea737fcb00d9d8f6ff84213d41f6dd385799d042ad7c6e422e98b6ba3c"
+  }
+}

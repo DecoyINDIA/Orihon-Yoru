@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "408",
+  "attempt": 1,
+  "title": "The Crossing Between Hours",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and any edit prompts, issued generation, performed deterministic ingestion and reviewed the actual native output, actual thumbnail and all three crop comparisons. This is not independent artistic review.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-f70b78dd-367d-4ef1-8498-9d5406a40e30.png",
+    "artwork/408/thumbnail.webp",
+    "build/reports/v4-crops/batch008/408-attempt001/408-9x16-comparison.png",
+    "build/reports/v4-crops/batch008/408-attempt001/408-9x20-comparison.png",
+    "build/reports/v4-crops/batch008/408-attempt001/408-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed each native imagegen output or its byte-identical local master. The local masters are verified byte-identical to the generated sources. No separate whole-wallpaper display is claimed beyond decoded equality and the actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2172823,
+      "sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1419744,
+      "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61994,
+      "sha256": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac"
+    }
+  },
+  "metadata_sha256_at_review": "46368abd90c062d54ced7c2148fed0511a50471548093ee96cd4a0dd7def9387",
+  "criteria": {
+    "origami_authenticity": "Open coat collars, returned cuffs and trouser hems, angular folded shoes and blank geometric faces make the two travellers unmistakable paper figures. The pleated light and open roof structure support the same medium.",
+    "overall_composition": "A close seated pair is enclosed by a receding overhead canopy, rail and bench, with one head leaning onto the other's shoulder. The dark sea separates their silhouettes from the surrounding structure.",
+    "material_craftsmanship": "Fine grey, dusty plum and sage stock retains folds and thin edges. Large roof and support planes can still suggest a maquette, while garment returns and the hollow bag preserve clear sheet construction.",
+    "colour_sophistication": "Quiet grey and sage are paired with a muted plum coat under a cool white deck light. The colour relationship is subdued and avoids warm window punctuation.",
+    "spatial_relationships": "Large near roof fins and deck planes recede toward repeated supports; the seated pair occupies the middle depth with a broad dark sea beyond.",
+    "emotional_impact": "The resting head and parallel still hands suggest trust and tired companionship during a crossing. No particular identity, age beyond adulthood or personal biography is attributed to the invented figures.",
+    "originality": "The imagined ferry, clothing and resting arrangement were generated without external photographs, real ferry design or recognizable people.",
+    "visual_storytelling": "A complete folded travel bag, shared bench and open night water give the quiet posture a journey context. The scene does not claim a specific route or time.",
+    "after_dark_identity": "A visible overhead artificial light illuminates the travellers while the sea and distant deck remain almost unlit. Night is a meaningful contrast between sheltered company and the open water.",
+    "wallpaper_functionality": "Both full seated figures, their shoes, visible hands and the travel bag survive the selected crops. The slightly left focal point retains the bag at 9:22 while the principal pair keeps real side clearance.",
+    "artistic_distinction": "The emotion is carried by a small bodily contact inside an inhabited paper-built space, rather than by an isolated luminous object or dramatic sky.",
+    "collection_contribution": "Adds intimate companionship and a close covered-deck viewpoint. Muted plum and architecture have appeared before, and the quiet upper dark opening remains a broader collection trait."
+  },
+  "framing": {
+    "focal_point": [
+      0.45,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch008/408-attempt001/report.json",
+    "crop_report_sha256": "3f4ab5b829d934e6303655579bb5e379ec933e9efe29a92016dc9fa8d7428040",
+    "source_sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+    "metadata_sha256_at_render": "46368abd90c062d54ced7c2148fed0511a50471548093ee96cd4a0dd7def9387",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "408-9x16-comparison.png",
+        "sha256": "ffccd7c59b90966d9aef3242dcc3b42880b651978a39b18cdf67eade7302342d",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.45,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "408-9x20-comparison.png",
+        "sha256": "d48bffad5cf5e009e611960f5cb109707c714dc39e3c86da2b1cdcc91ee6d244",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.45,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "408-9x22-comparison.png",
+        "sha256": "577928801fc2aec42b7676198dc3efc0abb09e2d9224ad858b5e9e19902249ee",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.45,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              765.0,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 76.0,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The full pair, bag and overhead light remain. Secondary roof and near floor are reduced, bringing the bright light farther into the upper clock region.",
+      "9:20": "Near-native framing preserves the complete travellers, deck depth, bag and broad sea opening; the horizontal focal setting does not materially change this ratio.",
+      "9:22": "The selected 0.45 horizontal focal point keeps the whole bag, unlike the centred comparison's small left-edge loss. Both people and shoes remain inside the crop; the right architectural post is partly cropped as continuing environment."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail retains the leaning-head relationship, open coat folds, four visible shoes, travel bag and folded overhead light. Tiny fingers simplify, while distant sea highlights remain subdued.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with these reservations, subject to fresh independent exact-image review and root integration authorization.",
+  "reservations": [
+    "The broad bright overhead light can compete with clocks, particularly in 9:16.",
+    "The travel bag has modest left clearance in the narrow crop; further discretionary zoom is not justified.",
+    "The sea is less explicitly folded than the people and covered deck.",
+    "Faces are deliberately reduced to folded planes, and hidden anatomy is not certified.",
+    "Some large support and bench planes can read as a scale model; the garment returns provide the clearest paper evidence.",
+    "Muted plum and enclosed architecture recur elsewhere; no fresh whole-collection duplicate verdict or physical device test is claimed."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.0940555555555556
+  },
+  "collection_scope": "Creator contribution considered against previously inspected collection work and the current recurrence cautions supplied by root. No new complete collection similarity pass or independent curation approval is claimed in this task.",
+  "limitations": [
+    "Technical crop panels use app placement geometry but are not Android screenshots or a bit-identical Canvas render.",
+    "No physical/OEM clock overlay, display sharpness, OLED separation, global originality or physical foldability claim.",
+    "A creator recommendation does not authorize catalogue integration or alter accepted counts."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

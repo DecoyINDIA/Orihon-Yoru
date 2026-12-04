@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "scene_id": "410",
+  "attempt": 3,
+  "title": "A Road Small Enough",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-f3369008-e4b8-47c3-bb19-e8bbdc0b1443.png",
+  "native_sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 1995576,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "original_prompt": {
+    "file": "production/research/v4-008-prompts/410-attempt001.txt",
+    "sha256": "e09b2ec7493415495d09aa47847f78bc7d18d9b1f59a762abd3d27d6cd393ca3"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "a4832a07394af27ae8312432f6ef9abcb02135b331067cce75df204373f7802f",
+    "original_record": "production/research/v4-008-prompts/410-attempt003.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-008",
+    "scene_ids": [
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "remote_main_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 controls730 originals and5–10 accepted-art batches; protected013 unchanged.",
+    "recording_scope": "New provisional406–410 only. Root owns ledger acknowledgement and publication."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/410/provenance.json",
+    "sha256": "fef835c966d89008407e5d5bfa89e5e7cfcc1680913dd5584b194e1c9925b690"
+  },
+  "processing": {
+    "file": "artwork/410/processing.json",
+    "sha256": "af3f6d349e9a85c5afb1a2eaa813d1dbe6fae879035eb747e94869d12258d9c5"
+  },
+  "creator_review": {
+    "file": "artwork/410/creator-review.json",
+    "sha256": "fa795ea66cdcdd9d8024c5ea0622f54069413f1b332c6f69a92ff9cd05973590",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/410/review.json",
+    "sha256": "83c4a168250dcb7f786f37f681d1c0fe96e5e3cecd6c5b69ed914c389e60b8eb",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "direct_edit_input": {
+    "attempt": 2,
+    "source_filename": "exec-863d9ffc-c704-4a6e-8ff3-7e1323d95f40.png",
+    "sha256": "29ec3dca4500d328230fd4e4b7b8fdf92a77e94762c022b990ba07016e2da036",
+    "dimensions": [
+      813,
+      1935
+    ],
+    "bytes": 2019409,
+    "local_archive": "build/artwork-rejections/410-attempt002/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-008/410-attempt002/disposition.json",
+    "rejection_record_sha256": "a4bc32d13811b22b0e6147c8340f26a7de28121d2844e0dfb92c6a9a6f3ff953",
+    "prompt": "production/research/v4-008-prompts/410-attempt002.txt",
+    "prompt_sha256": "3a8a268911304179d132cce76563aa8874588a866a6b73013bb914af9d5affff",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+  },
+  "prior_rejected_attempts": [
+    {
+      "attempt": 1,
+      "source_filename": "exec-c7746453-1f57-4eed-b2a5-4afcd925da82.png",
+      "sha256": "f25835462904d88da829016e1d5db7a8ba9a1c69b46eea3565d1017f11dd82b6",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 2203414,
+      "local_archive": "build/artwork-rejections/410-attempt001/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-008/410-attempt001/disposition.json",
+      "rejection_record_sha256": "c7a478e64b1bfb6c86c943f350433c08ab11cb1b20a0df683bb70eaf46853653",
+      "prompt": "production/research/v4-008-prompts/410-attempt001.txt",
+      "prompt_sha256": "e09b2ec7493415495d09aa47847f78bc7d18d9b1f59a762abd3d27d6cd393ca3",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    },
+    {
+      "attempt": 2,
+      "source_filename": "exec-863d9ffc-c704-4a6e-8ff3-7e1323d95f40.png",
+      "sha256": "29ec3dca4500d328230fd4e4b7b8fdf92a77e94762c022b990ba07016e2da036",
+      "dimensions": [
+        813,
+        1935
+      ],
+      "bytes": 2019409,
+      "local_archive": "build/artwork-rejections/410-attempt002/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-008/410-attempt002/disposition.json",
+      "rejection_record_sha256": "a4bc32d13811b22b0e6147c8340f26a7de28121d2844e0dfb92c6a9a6f3ff953",
+      "prompt": "production/research/v4-008-prompts/410-attempt002.txt",
+      "prompt_sha256": "3a8a268911304179d132cce76563aa8874588a866a6b73013bb914af9d5affff",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    }
+  ],
+  "independent_root_review": {
+    "file": "artwork/410/independent-review-root.json",
+    "sha256": "0c7661c38b589ed3e2b2df1044c692a2f4b03aab1d436dc9f896f9249b53b2d7",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_android_review": {
+    "file": "artwork/410/independent-review-android.json",
+    "sha256": "b94dfa3559181d29f7c93240dd77a5c62920557586775413a0f1680b08dc8c36",
+    "verdict": "pass_with_reservations",
+    "source_report": "production/evidence/v4-008-independent-android-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/410/provisional-records.json",
+    "sha256": "f3b4b935f9ebd1239fc8c76dd2fc6967efe5a390e734fcca05f0777dedb4fe04"
+  },
+  "final_metadata_sha256": "2bde10553bed75ab90b31c5e72c2a578ab80379d2d1c713127bdcb4d0f051375"
+}

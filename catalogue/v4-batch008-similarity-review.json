@@ -1,0 +1,1569 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "recorded_at_utc": "2026-12-04T11:04:20.860023+00:00",
+  "recorded_by": "android_recovery_review",
+  "recording_role": "Creation-independent individual and collection reviewer, now deterministic integrator. Prior reports and root/creator records are byte-preserved; this integration is not independently approved by its own author.",
+  "decision": "Integrate 406–410 following creator checks, separate root/android exact-image challenges, separately scoped collection challenges and successful isolated 49-work technical validation.",
+  "counts": {
+    "target": 730,
+    "historical_visual_snapshot_approved": 44,
+    "historical_visual_snapshot_provisional": 5,
+    "final_local_approved": 49,
+    "remaining_to_target": 681,
+    "newly_accepted_scene_ids": [
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "excluded_later_scene_ids": [
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "416",
+      "417",
+      "418",
+      "419",
+      "420"
+    ]
+  },
+  "status_history": "The full-frame visual comparison remains a historical 44-approved plus five-provisional snapshot. All reviewed image bytes and all focal points are unchanged; subsequent approval and preceding publication receipt fields are recorded separately.",
+  "integration_authority": "Root explicitly authorized final integration after independently reviewing all five individuals and the collection, and after fetched verification of a2563af.",
+  "owner_directive_refresh_before_integration": {
+    "schema_version": 1,
+    "batch": "v4-008",
+    "recorded_by": "android_recovery_review",
+    "remote_main_commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_text_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "retrieval_scope": "Fetched main document and exact-commit document through the repository connector; git ls-remote independently returned the stated main commit. No remote mutation.",
+    "governing_rule": "YORU-MASTER-004: 730 unique accepted original After Dark folded-paper artworks, no quotas or date-exclusive artwork, exact 013 preservation, genuine independent review and honest evidence."
+  },
+  "preceding_batch_publication_dependency": {
+    "commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+    "receipt": "production/receipts/v4-007.json",
+    "receipt_sha256": "ea78474fb66e9d930a77532fcf9d87c1a26764bbf0c64a0311a1da965f99aee0",
+    "scope": "Root performed fetched-byte verification. This integrator binds the local receipt and all five updated metadata dependencies; it does not claim another remote image download. These five post-publication metadata updates are required external dependencies, not art-whitelist entries.",
+    "metadata_sha256": {
+      "artwork/401/metadata.json": "3fe8d1c632b3c2cb0f71e73707c3e30ccfd46c46459a20dae6737cee69b9e263",
+      "artwork/402/metadata.json": "37dea095528d5206c39a0ed557af77358699389dff2c76dd100ae9736343d596",
+      "artwork/403/metadata.json": "0ffa801140cc2ce951594b0e95f7a51b6c5c4187a9bf6659fba89d0b8b943e33",
+      "artwork/404/metadata.json": "732f4bf9013d21fc0986f7bd89a26f6caa91e9f23421759b4763fc55bee90543",
+      "artwork/405/metadata.json": "c452a18898bf73bc2c6907bdebeb3a84942395772e4cbf79f7e9655b47c8e453"
+    }
+  },
+  "exact_individual_review_evidence": {
+    "406": {
+      "creator": "36b0c1652676db2973ff8826784ca6471a1e90b253202370edeef4e24840409f",
+      "android_extract": "17e3af80c46a68183bdb1fc506b780575bc32a99a933553a5a79ee7884f9ee49",
+      "root": "429b206da40721dccb40404cc1b39510768ccc38f7eb69d91eba2f9b1c72a644",
+      "final_review": "8e102bdde6166a5fd461c11efe2077db15259e5ab9429dd9115dec05f0c360ce",
+      "provisional_records": "e448e7a579ca435dfd169321818e9079950a59359388e97a6b28f479ee796e1c"
+    },
+    "407": {
+      "creator": "90d9a331df1bcc9bafef9819df674624cf153d220ca36f82d2c7db567fe479ae",
+      "android_extract": "dfff5d876199cf81365e62f66f789a9e3989682d946dc2c910722a01906919bd",
+      "root": "6c5abb32758f14284beb071b452b13702e04a97a47655b960f54a3b9e6c11d4f",
+      "final_review": "8ecae6eb6f6d9e97ff4bd7499b08d91548e1ca671f90e15afd980864050e4a75",
+      "provisional_records": "9f222471b701e799ea8563501177b0812acfa3b5ed1ed1f8324103b5b9b34c94"
+    },
+    "408": {
+      "creator": "348d6bf900730b48306b2f69ee711380112d964a1bf25626d167f8e1c2c5445f",
+      "android_extract": "a613c8cdb25be3d1a6e671988f69adb308c003eca9249bf78daa796d5e9cfa79",
+      "root": "7cad4f4540345cd384ed5a3a1b3fa689ef1bfd2552b3abc6d5fdb398dfcba02b",
+      "final_review": "c912d9de3487fd3f36e23b6a0df0a0fb1bb833681384d3cc04e23250cb09db84",
+      "provisional_records": "758c4184284aa03707938d52b45005aa4b11a43c75ad003b151eadf76c853ead"
+    },
+    "409": {
+      "creator": "7ec373924f54fd851b92ce2a7be4715d5d51a68b74fca80ff19553444bb664ee",
+      "android_extract": "2342cda285e18836069c34f357707411710eb1033946198576c04d0632763abe",
+      "root": "b4f40638c8d52f768dc718c63f9638c0916bc13fcf96c96a04bc6b36c47d0c2a",
+      "final_review": "3502d85cec1b868cc03ce00a76a453305adea540864d50516790c173c5b8ea59",
+      "provisional_records": "423923db04f1f4ab5a55deaf60ebdb50287abd846fb56afe4568dd24e100335e"
+    },
+    "410": {
+      "creator": "fa795ea66cdcdd9d8024c5ea0622f54069413f1b332c6f69a92ff9cd05973590",
+      "android_extract": "b94dfa3559181d29f7c93240dd77a5c62920557586775413a0f1680b08dc8c36",
+      "root": "0c7661c38b589ed3e2b2df1044c692a2f4b03aab1d436dc9f896f9249b53b2d7",
+      "final_review": "83c4a168250dcb7f786f37f681d1c0fe96e5e3cecd6c5b69ed914c389e60b8eb",
+      "provisional_records": "f3b4b935f9ebd1239fc8c76dd2fc6967efe5a390e734fcca05f0777dedb4fe04"
+    }
+  },
+  "individual_android_report": {
+    "file": "production/evidence/v4-008-independent-android-review.json",
+    "sha256": "1e96de2b4e8f4324db2efce61330ead0b0aae0c08feca17a68bba4809c3f2ec2",
+    "preservation": "Exact complete authored report; per-artwork records extract candidate and shared fields without expanding scope.",
+    "actual_scope": {
+      "native_masters": 5,
+      "actual_thumbnail_webps": 5,
+      "technical_crop_comparison_pngs": 15,
+      "total_distinct_images_directly_viewed": 25,
+      "method": "Each native, actual thumbnail and each 9:16, 9:20 and 9:22 comparison was directly opened with view_image, one image at a time. Both comparison panels were inspected. The 406 9:22 call that was initially truncated was repeated successfully before any candidate verdict was finalized.",
+      "technical_crop_status": "Technical Pillow views with the application's placement geometry; not Android screenshots or physical-device previews.",
+      "native_dimensions_all": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions_all": [
+        360,
+        800
+      ]
+    },
+    "independence": {
+      "created_or_generated_candidates": false,
+      "proposed_their_concepts": false,
+      "edited_their_pixels_or_focal_points": false,
+      "read_prompts_or_creator_assessments_before_judgment": false,
+      "read_prompts_or_creator_assessments_at_any_point_in_this_review": false,
+      "prior_attempts_viewed": false,
+      "blind_review": false,
+      "known_context": "The reviewer knows the Yoru mandate and earlier collection reviews. The judgment-free handoff exposed candidate IDs, titles, attempt numbers and geometry. Neither creator verdicts nor prompts were supplied or inspected. These exact candidates had not previously been reviewed by this reviewer.",
+      "rejection_authority": true,
+      "acceptance_quota": false
+    }
+  },
+  "collection_review_records": [
+    {
+      "file": "catalogue/v4-batch008-root-overview.json",
+      "sha256": "0ad49382d7a122cde52a5d88085ffdc273b8b476099a3f7626593d24360bb306",
+      "scope": "Exact44 accepted works plus five provisional candidates406–410. Root directly displayed all five overview sheets and targeted sheets005–012, covering30 unique pairs. Sheets001–004 and the other1,146 computed pairs were not directly compared by root in this pass.",
+      "independence": "Root did not conceive or generate406–410. Prior creator and peer summaries were known, so this is not blind. Root contributed to some older collection work, including391, and is not an independent author of the entire collection.",
+      "counts": {
+        "approved": 44,
+        "provisional": 5,
+        "total": 49,
+        "computed_pairs": 1176,
+        "root_overview_sheets_viewed": 5,
+        "root_pair_sheets_viewed": 8,
+        "root_pairs_viewed": 30
+      },
+      "verdict": "No collection-level rejection for406–410. Proceed to final technical integration after the preceding five-artwork publication; provisional status is unchanged by this review.",
+      "observations": [
+        "The new five broaden after-dark meaning through performance, luminous tide, companionship, ordinary work and exposed small wildlife without depending on stars.",
+        "Human interiors with strongly folded ceilings and overhead lights are the clearest emerging recurrence.406 and408 remain materially different in action, scale and emotional premise, but future work should explore other spatial arrangements.",
+        "407 adds trace and erasure, and410 adds roadway scale; neither merely recolours a previous water or animal composition.",
+        "The collection retains repeated layered ground and isolated bright subjects; material, perspective and narrative variety need continuing challenge.",
+        "061 retains the known model-like material reservation at overview scale. This pass supplies no fresh native-detail adjudication and does not silently replace or reopen it."
+      ]
+    },
+    {
+      "file": "catalogue/v4-batch008-independent-review.json",
+      "sha256": "35953a2e48ee651aa57d8b32122ae7ad987391bc6aaf9726e07ed246e30eeead",
+      "scope": "Full-frame overview and targeted-pair comparison of the exact 44-work approved catalogue plus provisional 406-410. This is not a new native-detail reapproval of the full collection.",
+      "independence": "Creation-independent, not blind: the reviewer did not propose or create 406-410, but has completed their exact individual visual reviews and knows the earlier collection. The current collection challenge retained authority to reject or reopen any candidate despite those individual passes.",
+      "counts": {
+        "approved": 44,
+        "provisional": 5,
+        "total": 49,
+        "computed_pairs": 1176,
+        "human_targeted_pairs": 46,
+        "overview_sheets_viewed": 5,
+        "pair_sheets_viewed": 12
+      },
+      "verdict": "No collection-level rejection or reopening for exact candidates 406-410. Each makes a materially distinct contribution on the reviewed full-frame pixels, with the stated motif/layout reservations.",
+      "candidate_verdicts": [
+        {
+          "scene_id": "406",
+          "verdict": "No collection-level rejection or reopening",
+          "contribution": "Extroverted group movement and saturated cobalt room lighting add a distinct performance expression. The receding trio is materially different from 379's linked duet and 403's empty theatre.",
+          "reservation": "The large folded ceiling, low human grouping and bright fixtures share a layout family with 408 and, more loosely, 398. The group choreography, figure scale and lighting currently provide enough distinction."
+        },
+        {
+          "scene_id": "407",
+          "verdict": "No collection-level rejection or reopening",
+          "contribution": "Negative footprint relief makes absence and erasure the organizing idea. It differs from 402's incidental paw trail, 380's isolated wave, 384's glowing fissure and 405's boat-led channel.",
+          "reservation": "Dark folded ground and a narrow luminous route are recurring devices. The footprints' dominant scale, close viewpoint and tide action supply the distinction; the far prints remain subtle in reduced views."
+        },
+        {
+          "scene_id": "408",
+          "verdict": "No collection-level rejection or reopening",
+          "contribution": "Close human companionship and rest add a different emotional role from dancing, solitary sleep, work or distant vehicle travel. The joined heads, large figures, bag and sea context carry that distinction.",
+          "reservation": "Muted human figures beneath a conspicuous paper roof and motivated light recur in 398/406. Retain awareness of that family; the different roof geometry, posture, intimacy and occupied scale are material differences here."
+        },
+        {
+          "scene_id": "409",
+          "verdict": "No collection-level rejection or reopening",
+          "contribution": "A large courier, pale paper bicycle, cargo and lime cape create a human-powered delivery expression distinct from the tram, umbrella crossing, small boat, empty market and hanging laundry.",
+          "reservation": "Night travel, shutters and artificial light already form a substantial collection family. The larger rider and wheel structure distinguish this work. Its individual 9:22 secondary-lamp crop reservation remains unchanged by this full-frame review."
+        },
+        {
+          "scene_id": "410",
+          "verdict": "No collection-level rejection or reopening",
+          "contribution": "A near-ground wildlife crossing on a graphic road stripe introduces exposure to a human environment. It differs from sheltered frog/badger scenes, vertical gecko/cicada subjects, the reflected deer and enclosing kelp habitat.",
+          "reservation": "Small animals, diagonal paths, rain and broad dark upper fields recur. Here the open road, low paired bodies, single stripe and cool reflected beam materially alter their relationship. The more naturalistic wet sheen remains the individual material reservation."
+        }
+      ],
+      "observations": [
+        "The new batch expands night meaning through performance lighting, luminous tide, sheltered human travel, street work and rain-exposed wildlife. None needs a star field to establish its principal nocturnal relationship.",
+        "Repeated motifs are present and explicitly challenged: folded roofs around people, artificial lights near the upper frame, a dark quiet field over smaller subjects, diagonal routes, rain and animal habitats. They are not treated as automatic originality or automatic duplication.",
+        "The clearest shared formal family is 398/406/408: humans, a conspicuous folded ceiling and localized light. Current differences in ceiling geometry, figure scale, group relationship, action and palette are substantial enough to retain each. Future work should continue to vary that organization rather than relying on a new subject alone.",
+        "409 and 410 both use an upper-right artificial light and a road. The rider's built street and hard shadow versus the animals' open wet plane and stripe provide different scale and emotion; the common light placement remains visible as a batch-level watchpoint.",
+        "Computational neighbors often connect unrelated silhouettes or tonal fields, such as a wheel and footprints or a bloom and dancers. All first-two candidate neighbors were actually compared, and semantic/structural comparisons were added rather than treating the rankings as decisions."
+      ]
+    }
+  ],
+  "computed_screening": {
+    "report": "build/reports/collection-similarity-v4-batch008-provisional49/similarity.json",
+    "sha256": "ea0944d203cbbe9f5d3d32c895861c10566596d80e139639354a5a71839d8d6b",
+    "source_snapshot": "build/reports/collection-similarity-v4-batch008-provisional49/source-snapshot.json",
+    "source_snapshot_sha256": "4dd60ba34197d0aeda636373b7597357e965727154070101d35c1e578934d843",
+    "targeted_manifest": "build/reports/collection-similarity-v4-batch008-provisional49/targeted-pairs.json",
+    "targeted_manifest_sha256": "79701b8f4eb89eb3d6306a16673e5c68e348e919214d72f53c8e70fda2ab20b5",
+    "computed_pairs": 1176,
+    "distinct_pairs_visually_compared_by_android": 46,
+    "distinct_pairs_visually_compared_by_root": 30,
+    "exact_encoded_duplicate_groups": [],
+    "exact_decoded_pixel_duplicate_groups": [],
+    "method": {
+      "version": "yoru-dct63-v1",
+      "whole_frame": "32x32 grayscale DCT, median 63 AC bits",
+      "lower_three_quarters": "Same descriptor after removing upper 25%; not subject recognition",
+      "color_context": "8x16 lower-region RGB-grid mean absolute byte difference",
+      "ranking": "Separate whole/lower Hamming rankings with the other Hamming and RGB distance as tie breakers; no quality threshold",
+      "overview_layout": "Up to 10 full-frame artworks per sheet, 4 columns; 5 sheets for 49 works"
+    },
+    "limitations": [
+      "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+      "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+      "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+      "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+      "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+      "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review.",
+      "Exactly the current 44 approved works plus provisional 406-410; all others are excluded.",
+      "All review panels are complete processed wallpaper frames uniformly downscaled to at most 180x400, not actual app thumbnails.",
+      "No global originality, native-detail recertification, owner approval, physical/OEM test, promotion or release claim."
+    ]
+  },
+  "reviewed_artifact_bindings": {
+    "overview_sheets": [
+      {
+        "file": "overview-001.png",
+        "sha256": "14ca6a7cff01ca8592e0db6d0393829ee88310375f52eba713e9ef3ccec5abb8",
+        "scene_ids": [
+          "001",
+          "013",
+          "037",
+          "061",
+          "067",
+          "259",
+          "367",
+          "368",
+          "369",
+          "370"
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "overview-002.png",
+        "sha256": "815b5931b75ef80d53a097a53dd1258114e76398bad51beb24207f781ee070b3",
+        "scene_ids": [
+          "371",
+          "372",
+          "373",
+          "374",
+          "375",
+          "376",
+          "378",
+          "379",
+          "380",
+          "381"
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "overview-003.png",
+        "sha256": "63eefbf5beb12a144ccd0db808fbf98affa741077085e9b9d6d122b3229f1642",
+        "scene_ids": [
+          "382",
+          "383",
+          "384",
+          "385",
+          "386",
+          "387",
+          "388",
+          "389",
+          "390",
+          "391"
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "overview-004.png",
+        "sha256": "e716726d6036fb2a0d16d7669a102e19f314a3d7115febc2178468e96f11b894",
+        "scene_ids": [
+          "392",
+          "393",
+          "394",
+          "395",
+          "396",
+          "397",
+          "398",
+          "399",
+          "400",
+          "401"
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "overview-005.png",
+        "sha256": "495f2fa4304ecaae5da0a1e9e5f98412b5a34daee3c4b4ffdff74b9103840c8e",
+        "scene_ids": [
+          "402",
+          "403",
+          "404",
+          "405",
+          "406",
+          "407",
+          "408",
+          "409",
+          "410"
+        ],
+        "actually_viewed": true
+      }
+    ],
+    "targeted_pair_sheets": [
+      {
+        "file": "targeted-pairs-001.png",
+        "sha256": "befd9c190d49013a4564a1dd07d28cdd97bcc4c57a803c8e59498643f2fa23a5",
+        "pairs": [
+          {
+            "a": "259",
+            "b": "406"
+          },
+          {
+            "a": "399",
+            "b": "406"
+          },
+          {
+            "a": "397",
+            "b": "406"
+          },
+          {
+            "a": "061",
+            "b": "407"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-002.png",
+        "sha256": "78ac5d3db4e31bcb3a85eed78466caa6520ae326b33e4904cb3a7b1b975ef5c2",
+        "pairs": [
+          {
+            "a": "369",
+            "b": "407"
+          },
+          {
+            "a": "367",
+            "b": "407"
+          },
+          {
+            "a": "388",
+            "b": "408"
+          },
+          {
+            "a": "367",
+            "b": "408"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-003.png",
+        "sha256": "7deeec6ccc24d9001c408771ef68a086a8512dd541cd8d38f043af989d54d5e5",
+        "pairs": [
+          {
+            "a": "382",
+            "b": "408"
+          },
+          {
+            "a": "379",
+            "b": "408"
+          },
+          {
+            "a": "382",
+            "b": "409"
+          },
+          {
+            "a": "380",
+            "b": "409"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-004.png",
+        "sha256": "5fed2b2f421967f739912be9aa823a22c9474d9538eb85e13546ec4060265d43",
+        "pairs": [
+          {
+            "a": "394",
+            "b": "410"
+          },
+          {
+            "a": "001",
+            "b": "410"
+          },
+          {
+            "a": "383",
+            "b": "410"
+          },
+          {
+            "a": "389",
+            "b": "410"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-005.png",
+        "sha256": "013091ef7766ad0704144251a24f65969ca884eb7beb84f875db7775070e33ac",
+        "pairs": [
+          {
+            "a": "379",
+            "b": "406"
+          },
+          {
+            "a": "403",
+            "b": "406"
+          },
+          {
+            "a": "398",
+            "b": "406"
+          },
+          {
+            "a": "406",
+            "b": "408"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-006.png",
+        "sha256": "908ec7e86e6e00865eb6351c911e2db434a9e271a743993df80b25ebe2c9c7dd",
+        "pairs": [
+          {
+            "a": "402",
+            "b": "407"
+          },
+          {
+            "a": "380",
+            "b": "407"
+          },
+          {
+            "a": "384",
+            "b": "407"
+          },
+          {
+            "a": "405",
+            "b": "407"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-007.png",
+        "sha256": "813db0e06af8889181a9fd86c480c28b69377303d855c80dbeab7a57a9fc2db7",
+        "pairs": [
+          {
+            "a": "407",
+            "b": "410"
+          },
+          {
+            "a": "381",
+            "b": "408"
+          },
+          {
+            "a": "369",
+            "b": "408"
+          },
+          {
+            "a": "397",
+            "b": "408"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-008.png",
+        "sha256": "0befacb8a71105544e368033f6b314a4f5d79fdcf34db7a20396444a6a02d612",
+        "pairs": [
+          {
+            "a": "398",
+            "b": "408"
+          },
+          {
+            "a": "405",
+            "b": "408"
+          },
+          {
+            "a": "408",
+            "b": "409"
+          },
+          {
+            "a": "369",
+            "b": "409"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-009.png",
+        "sha256": "87b9b3d5a2358975d3c0007d0bae3d6f36e33a13183723f80bdef89e6c2b3be5",
+        "pairs": [
+          {
+            "a": "397",
+            "b": "409"
+          },
+          {
+            "a": "405",
+            "b": "409"
+          },
+          {
+            "a": "372",
+            "b": "409"
+          },
+          {
+            "a": "061",
+            "b": "409"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-010.png",
+        "sha256": "30587d923f0551fa4adba321238325165a272730d14c8ce7a0cc235d15618b56",
+        "pairs": [
+          {
+            "a": "394",
+            "b": "409"
+          },
+          {
+            "a": "376",
+            "b": "410"
+          },
+          {
+            "a": "385",
+            "b": "410"
+          },
+          {
+            "a": "382",
+            "b": "410"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-011.png",
+        "sha256": "ddcf2dbe0e0ec1c7ce3737096d8f2c09b748f7c52242299917a8ee58a718fd16",
+        "pairs": [
+          {
+            "a": "396",
+            "b": "410"
+          },
+          {
+            "a": "402",
+            "b": "410"
+          },
+          {
+            "a": "395",
+            "b": "410"
+          },
+          {
+            "a": "370",
+            "b": "410"
+          }
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "targeted-pairs-012.png",
+        "sha256": "6a33e2d82f25b25817f01b6f767a6801e0a9f416f5d65ca010276fac1fce9910",
+        "pairs": [
+          {
+            "a": "397",
+            "b": "410"
+          },
+          {
+            "a": "409",
+            "b": "410"
+          }
+        ],
+        "actually_viewed": true
+      }
+    ],
+    "android_exact_pairs_actually_viewed": [
+      {
+        "a": "259",
+        "b": "406",
+        "sheet": "targeted-pairs-001.png",
+        "row_one_based": 1,
+        "observation": "The pale flower and dancers both make a bright cluster within a dark portrait, which explains a coarse neighbor relation. A single radial bloom with an isolated stem differs clearly from three receding bodies, lit floor pools and a constructed performance room.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "399",
+        "b": "406",
+        "sheet": "targeted-pairs-001.png",
+        "row_one_based": 2,
+        "observation": "Large folded planes occupy much of both frames. 399 organizes curved storm folds around a vertical lightning path and tiny distant buildings; 406 uses repeated ceiling/wall pleats and rectangular lights to stage a human trio. Their scale, light source and action differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "397",
+        "b": "406",
+        "sheet": "targeted-pairs-001.png",
+        "row_one_based": 3,
+        "observation": "Both use three coloured human presences in a diagonal arrangement. 397 shows overhead umbrellas and separate walkers on wet road markings; 406 exposes full bodies performing coordinated gestures in a frontal room. The three-beat rhythm is a real shared device, but the expression is distinct.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "061",
+        "b": "407",
+        "sheet": "targeted-pairs-001.png",
+        "row_one_based": 4,
+        "observation": "The low grayscale distance does not imply a shared subject or composition. The fixed radial chariot wheel within a facade differs from a diagonal series of concave footprints at an advancing water edge. The cyan erasure narrative has no wheel counterpart.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "369",
+        "b": "407",
+        "sheet": "targeted-pairs-002.png",
+        "row_one_based": 1,
+        "observation": "Both have a receding curved route and a concentrated light. The tram occupies an enclosed warm urban street, whereas 407 is a close view of negative footprint relief and a cool tide with no building or vehicle. The full-frame shapes and stories remain distinct.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "367",
+        "b": "407",
+        "sheet": "targeted-pairs-002.png",
+        "row_one_based": 2,
+        "observation": "Repeated edges and a curved progression occur in the library steps and shoreline planes. 367 leads toward an empty chair and warm reading light inside architecture; 407 follows fading bodily traces in sand beside cyan water. The low lower-region hash is not an artistic duplicate.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "388",
+        "b": "408",
+        "sheet": "targeted-pairs-002.png",
+        "row_one_based": 3,
+        "observation": "Both surround dark space with paper architecture. 388 turns interlocking planes around a radial sky opening; 408 uses linear canopy/posts and an open sea behind large joined human figures. The dominant geometry and emotional subject differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "367",
+        "b": "408",
+        "sheet": "targeted-pairs-002.png",
+        "row_one_based": 4,
+        "observation": "Quiet seating and folded interiors form a shared family. The library's small empty chair and warm descending shelves emphasize absence, while 408's close occupied bench, cool sea and leaning heads emphasize companionship. Their focal scale and spatial paths differ materially.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "382",
+        "b": "408",
+        "sheet": "targeted-pairs-003.png",
+        "row_one_based": 1,
+        "observation": "Diagonal paper structure and a grouped focal zone produce a computational neighbor, but a receding ant procession on leaves is unlike a large seated pair beneath a canopy. Subject, scale, palette and human contact distinguish 408.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "379",
+        "b": "408",
+        "sheet": "targeted-pairs-003.png",
+        "row_one_based": 2,
+        "observation": "Both portray a pale/plum human pair. In 379, separated bodies join by extended hands during a dance in open floor space; in 408, bodies sit closely together and one head rests on a shoulder beside a travel bag. The shift in pose, scale, enclosure and emotion is substantial, not a recolouring.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "382",
+        "b": "409",
+        "sheet": "targeted-pairs-003.png",
+        "row_one_based": 3,
+        "observation": "Both can be read as carrying something along a route, and both have a sharply coloured folded form. Ants carrying red leaf pieces in a dark macro habitat differ from a large green-cloaked cyclist carrying parcels through shuttered architecture. Their bodies, paths and spatial scales are distinct.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "380",
+        "b": "409",
+        "sheet": "targeted-pairs-003.png",
+        "row_one_based": 4,
+        "observation": "The wave and courier contain angular green forms in darker fields. A single curling water mass with an open upper field is structurally unlike the pale bicycle, rider, boxes and built street. This is a coarse descriptor neighbor without a corresponding repeated expression.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "394",
+        "b": "410",
+        "sheet": "targeted-pairs-004.png",
+        "row_one_based": 1,
+        "observation": "Yellow/pale elements within a dark vertical field are the main coarse similarity. The upward view of billowing laundry between walls differs from a low wet-road view of two animals and a diagonal stripe. The air/ground relationship and viewpoints are opposite.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "001",
+        "b": "410",
+        "sheet": "targeted-pairs-004.png",
+        "row_one_based": 2,
+        "observation": "Both place a journey within a large dark setting. A warm locomotive on a curving hillside rail and two small animals crossing a straight road marking have different scale, geometry and stakes. The recurring quieter upper field is a composition-family watchpoint, not evidence of a variant.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "383",
+        "b": "410",
+        "sheet": "targeted-pairs-004.png",
+        "row_one_based": 3,
+        "observation": "Both concern small creatures at night, but 383 is a close vertical emergence from a shell on a trunk. 410 places two horizontal animal silhouettes across an exposed wet road. The axes, habitat and narrative event differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "389",
+        "b": "410",
+        "sheet": "targeted-pairs-004.png",
+        "row_one_based": 4,
+        "observation": "Animal movement is shared, but a large bat sweeping through an enclosing forest arc is not repeated by two grounded animals on a bare road. Purple vegetation, wing silhouette and flight depth differ from black rain, a pale stripe and low bodies.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "379",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "row_one_based": 1,
+        "observation": "Direct dance-family challenge: 379 has a linked duet, a broad skirt and a restrained purple room; 406 has three separate tailored figures receding through cobalt light with different raised limbs. Private shared contact and energetic group choreography produce different compositions and emotions.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "403",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "row_one_based": 2,
+        "observation": "The performance setting is shared. 403 is an empty circular theatre organized by red seating bands and an open sky, while 406 is an occupied linear room organized by bodies, wall pleats and blue fixtures. Presence versus aftermath and circular versus receding geometry distinguish them.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "398",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "row_one_based": 3,
+        "observation": "Both place people beneath conspicuous folded ceilings. The baker's single task, warm oven and fan-like vault differ from the trio's poses, long parallel room and saturated blue lights. The architectural paper vocabulary is a recurring family, but the action and geometry are materially different.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "406",
+        "b": "408",
+        "sheet": "targeted-pairs-005.png",
+        "row_one_based": 4,
+        "observation": "This is the closest new formal family: folded overhead architecture, bright fixtures, people below and a foreground floor. 406 uses three smaller separated moving bodies and cobalt pools; 408 uses a much closer joined pair, one white hanging light, a bag and an open sea. Motion versus rest and different figure scale justify retaining both, while the shared layout remains a specific watchpoint.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "402",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "row_one_based": 1,
+        "observation": "Both contain tracks, but 402's small paw trail leads to a present animal framed by a warm burrow. In 407, larger human-like footprints are the primary subject and the walker is absent while water erases the marks. Relief, scale and narrative role differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "380",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "row_one_based": 2,
+        "observation": "Folded water is shared. 380 isolates a tall curling green breaker below an open field; 407 flattens the action into a shore edge crossing sand and concave prints throughout the frame. The water's role changes from dominant natural form to an agent of erasure.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "384",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "row_one_based": 3,
+        "observation": "A luminous route through dark folded ground recurs. 384's red fissure zigzags from a distant volcanic horizon through angular terrain; 407's cyan light follows a close shore and repeated footprints without a sky horizon. It is not a colour variant because the relief, scale and human trace reorganize the picture.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "405",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "row_one_based": 4,
+        "observation": "Both use folded water and a diagonal route. 405 is a blue urban channel with a small positive red boat and converging walls; 407 is a sand/water boundary whose negative footprints carry the story. Shape, colour hierarchy and viewpoint remain distinct.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "407",
+        "b": "410",
+        "sheet": "targeted-pairs-007.png",
+        "row_one_based": 1,
+        "observation": "Both examine wet ground and a journey close to the surface. 407 follows an absent walker's fading marks along a cyan shoreline, while 410 shows present animals crossing a pale road stripe under rain. The main diagonals, light source and presence/absence relationship differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "381",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "row_one_based": 2,
+        "observation": "Rest is shared, but 381 isolates one curled sleeper on a low bed in a nearly empty room. 408 enlarges a seated pair and makes shoulder contact, shelter and shared travel the focus. The emotional relationship and framing are not interchangeable.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "369",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "row_one_based": 3,
+        "observation": "Both suggest night travel. The tram is viewed externally within a warm street recession; the seated pair is close inside an illuminated shelter with dark water beyond. Vehicle-led distance and human-led intimacy create different contributions.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "397",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "row_one_based": 4,
+        "observation": "Both involve people on a journey. Overhead umbrellas conceal three separate walkers in 397, while the close heads and hands of two resting companions define 408. Viewpoint, number, posture and contact differ despite some related muted clothing colours.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "398",
+        "b": "408",
+        "sheet": "targeted-pairs-008.png",
+        "row_one_based": 1,
+        "observation": "Muted people, a large folded roof and a pool of light recur. 398's standing baker works across a table toward a warm oven; 408's larger seated pair rests beneath a linear canopy beside the sea. The shared interior family is visible, but task, posture, roof geometry and relational emotion are different.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "405",
+        "b": "408",
+        "sheet": "targeted-pairs-008.png",
+        "row_one_based": 2,
+        "observation": "Dark-water crossing connects the narratives, but 405's small red boat is dwarfed by a folded city channel. In 408, the occupants are large, close and still, with a water horizon as context. The picture is reorganized around human contact rather than vessel passage.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "408",
+        "b": "409",
+        "sheet": "targeted-pairs-008.png",
+        "row_one_based": 3,
+        "observation": "Both new works use pale constructed objects, grey surroundings and motivated overhead lighting. A close grey/plum seated pair and shelter differs from a lone lime-cloaked rider, pale wheels and shuttered street. Still companionship and active delivery provide distinct expressions, though spotlighted human scenes are a recurring batch family.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "369",
+        "b": "409",
+        "sheet": "targeted-pairs-008.png",
+        "row_one_based": 4,
+        "observation": "A single vehicle traversing an otherwise quiet city is a direct shared motif. The small warm tram on a curved rain street differs from the larger side-view rider, green cape, parcels and exposed wheel structure in 409. The visible 409 pavement/light reads more matte and shadow-driven; no active rain is assumed merely from the comparison theme.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "397",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "row_one_based": 1,
+        "observation": "397 uses an overhead view, three umbrellas and repeated crossing stripes; 409 uses a lower side view and one large courier/bicycle against shopfronts. Human night travel recurs, but the silhouettes, scale and geometry differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "405",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "row_one_based": 2,
+        "observation": "A coloured moving focal object sits within a receding urban route in both. The red boat is small within dominant blue folded water and walls; the green rider and pale bike occupy much more of the frame and cast a strong street shadow. This is not a vehicle substitution within an otherwise repeated composition.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "372",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "row_one_based": 3,
+        "observation": "Closed shop rhythms and concentrated artificial light recur. 372's empty wet market centers a small warm kettle/light and its reflection; 409's street contains a large moving courier with cargo and a white lamp casting hard shadows. Presence, light temperature, surface and focal scale differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "061",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "row_one_based": 4,
+        "observation": "Radial paper wheels are shared structural vocabulary. The chariot wheel is a large stationary architectural subject, while two much thinner bicycle wheels support a complete rider/cargo action. The surrounding construction, wheel treatment and composition differ; no asset-reuse claim is inferred.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "394",
+        "b": "409",
+        "sheet": "targeted-pairs-010.png",
+        "row_one_based": 1,
+        "observation": "Bright folded clothing against shuttered architecture recurs. 394 suspends yellow/white garments in a tall upward view and lets wind imply absent occupants; 409 attaches the lime cape to a visible rider moving across a lower street view. The clothing has a different scale and narrative role.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "376",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "row_one_based": 2,
+        "observation": "This is a meaningful rain/animal-family comparison. The frog waits beneath a leaf and drop beside a basin; 410 exposes two long-tailed creatures crossing a road stripe under an overhead beam. Shelter and waiting differ from exposed passage, and the basin/leaf framing differs from the open diagonal road.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "385",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "row_one_based": 3,
+        "observation": "Animal movement over a reflective dark surface is shared. 385's tall solitary pale deer and mirrored body form a vertical composition; 410 uses two low yellow/charcoal bodies, long tails and a diagonal stripe, without a dominating animal reflection. Scale and organization differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "382",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "row_one_based": 4,
+        "observation": "Both show multiple small animals progressing in depth. The red-leaf ant procession is enclosed by large vegetation, whereas the two road animals are exposed on a broad human-made surface. Different silhouettes, habitat, route geometry and light preserve distinct expression despite the shared procession idea.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "396",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "row_one_based": 1,
+        "observation": "Both place an animal in a wet environment. The orange octopus is centrally suspended within a dense green kelp corridor and sky opening; 410 keeps two low bodies on a sparse black road. Enclosure, orientation, palette and environmental relation differ substantially.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "402",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "row_one_based": 2,
+        "observation": "A low animal view at a boundary is shared. The single badger is protected by a warm circular den and looks outward; the two road creatures cross a hard pale marking in cold rain without enclosure. Protected threshold and exposed movement are different visual narratives.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "395",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "row_one_based": 3,
+        "observation": "Both feature small long-tailed creatures near human structures and artificial light. The gecko climbs vertical wall panels toward a lit window/insect; 410 uses two horizontal animals crossing a road. Tail arrangement, viewpoint, colour accents and the animals' interaction with the setting differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "370",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "row_one_based": 4,
+        "observation": "A small animal below a broad quiet field is a shared layout family. The solitary large-eared desert animal is upright on warm folded sand; 410 has two low moving bodies, cold wet reflections and a graphic road stripe. The repeated quiet-upper-space device is acknowledged, but the full expressions are distinct.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "397",
+        "b": "410",
+        "sheet": "targeted-pairs-012.png",
+        "row_one_based": 1,
+        "observation": "Rain, pale road markings and a crossing are shared. 397 looks down on three umbrellas amid several stripes and warm reflections; 410 lowers the viewpoint to two small animals at one large stripe under cool light. Subject scale and exposed vulnerability change the composition and emotion.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      },
+      {
+        "a": "409",
+        "b": "410",
+        "sheet": "targeted-pairs-012.png",
+        "row_one_based": 2,
+        "observation": "Both new works place a journey beneath an upper-right artificial light. 409 gives a large human rider architectural context and long opaque shadows; 410 removes the buildings, reduces the subjects and makes rain, rings and a bright stripe dominant. The lamp/road motif repeats, but the entire setting, viewpoint emphasis and stakes differ.",
+        "verdict": "No material repeated expression requiring collection-level rejection"
+      }
+    ],
+    "root_exact_pairs_actually_viewed": [
+      {
+        "a": "379",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "observation": "The linked duet379 uses broad empty plum space and a single hand connection;406 uses three separated, ascending gestures and receding blue venue planes."
+      },
+      {
+        "a": "403",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "observation": "403 is an empty curved auditorium with a stage and programme;406 is occupied, linear and driven by bodies in movement."
+      },
+      {
+        "a": "398",
+        "b": "406",
+        "sheet": "targeted-pairs-005.png",
+        "observation": "398 and406 share a conspicuous folded ceiling, but solitary work around a warm oven differs from a receding energetic trio in cool light."
+      },
+      {
+        "a": "406",
+        "b": "408",
+        "sheet": "targeted-pairs-005.png",
+        "observation": "406 and408 share overhead folds and bright fixtures. Their posture, figure scale, intimacy, palette and enclosure differ; the ceiling/light family should not become a default."
+      },
+      {
+        "a": "402",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "observation": "402 contains an animal and small paw trail within a warm tunnel;407 shows human impressions with the walker absent and a tide erasing the path."
+      },
+      {
+        "a": "380",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "observation": "380 makes a single breaking wave the principal sculpture;407 is an oblique shoreline whose footprint trail supplies the narrative."
+      },
+      {
+        "a": "384",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "observation": "384 uses a red fissure through distant layered terrain;407 uses cyan tide edges and repeated recessed prints across a near surface."
+      },
+      {
+        "a": "405",
+        "b": "407",
+        "sheet": "targeted-pairs-006.png",
+        "observation": "405 follows a small boat through a strongly bounded channel;407 is an open shore with a trace instead of a vessel."
+      },
+      {
+        "a": "407",
+        "b": "410",
+        "sheet": "targeted-pairs-007.png",
+        "observation": "407 and410 share diagonal ground movement, but erasing footprints and two visible animals crossing a road differ in subject, viewpoint and light."
+      },
+      {
+        "a": "381",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "observation": "381 isolates a sleeping body beneath bedding and a window;408 gives two clothed travellers a shared bench and visible sea context."
+      },
+      {
+        "a": "369",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "observation": "369 observes a tram from outside along warm curving streets;408 stays close to passengers resting inside a cool sheltered crossing."
+      },
+      {
+        "a": "397",
+        "b": "408",
+        "sheet": "targeted-pairs-007.png",
+        "observation": "397 uses three overhead umbrellas and stripes in rain;408 uses two large seated figures beneath a horizontal fixture."
+      },
+      {
+        "a": "398",
+        "b": "408",
+        "sheet": "targeted-pairs-008.png",
+        "observation": "398 and408 share pale folded human clothing and ceiling structure. Work at an oven versus shoulder-to-shoulder rest changes gesture, composition and emotional premise."
+      },
+      {
+        "a": "405",
+        "b": "408",
+        "sheet": "targeted-pairs-008.png",
+        "observation": "405 is a small red boat within a sweeping channel;408 depicts people within transport, with a bench and bag as dominant forms."
+      },
+      {
+        "a": "408",
+        "b": "409",
+        "sheet": "targeted-pairs-008.png",
+        "observation": "408 and409 both use overhead artificial light and folded coats, but a seated pair and lone moving cyclist have different silhouettes, scale and actions."
+      },
+      {
+        "a": "369",
+        "b": "409",
+        "sheet": "targeted-pairs-008.png",
+        "observation": "369 and409 both depict urban transport after dark. The former recedes along a curved tramway; the latter presents a large side-on rider, wheels and long shadow."
+      },
+      {
+        "a": "397",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "observation": "397 and409 share ordinary travel and colored paper, but overhead umbrellas across stripes differ from a side-on bicycle before closed shops."
+      },
+      {
+        "a": "405",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "observation": "405 and409 both have directional motion; channel and small red boat differ from a lamp-lit street, chartreuse cape and large wheels."
+      },
+      {
+        "a": "372",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "observation": "372 uses closed market shutters and a warm kettle with no people;409 turns a related sleeping-city setting into a delivery narrative with rider and parcels."
+      },
+      {
+        "a": "061",
+        "b": "409",
+        "sheet": "targeted-pairs-009.png",
+        "observation": "061 and409 share circular spokes only. A monumental chariot-wheel facade differs from a complete small bicycle and human journey; this downscale is not a fresh material approval of061."
+      },
+      {
+        "a": "394",
+        "b": "409",
+        "sheet": "targeted-pairs-010.png",
+        "observation": "394 suspends empty clothing between buildings;409 puts folded clothing into a purposeful riding posture. Fabric movement is a related material motif, not a repeated composition."
+      },
+      {
+        "a": "376",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "observation": "376 is a frog beneath a held droplet and foliage;410 shows two elongated animals on a broad exposed road in falling rain."
+      },
+      {
+        "a": "385",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "observation": "385 places one pale deer against still water and its reflection;410 makes two small dark bodies cross an artificial stripe in weather."
+      },
+      {
+        "a": "382",
+        "b": "410",
+        "sheet": "targeted-pairs-010.png",
+        "observation": "382 depicts a leaf-carrying insect procession inside foliage;410 uses paired vertebrate forms and an exposed wet-road perspective."
+      },
+      {
+        "a": "396",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "observation": "396 encloses a red octopus with kelp;410 has no enclosing vegetation and uses a broad open road with a diagonal stripe."
+      },
+      {
+        "a": "402",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "observation": "402 shelters one mammal in layered earth;410 exposes two small animals to road and weather, with different scale and palette."
+      },
+      {
+        "a": "395",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "observation": "395 is a vertical wall-climbing gecko beside a warm window;410 crosses a horizontal road through cool rain with two curved-strip bodies."
+      },
+      {
+        "a": "370",
+        "b": "410",
+        "sheet": "targeted-pairs-011.png",
+        "observation": "370 places a small fox beneath angular desert dunes;410 replaces the enclosing landform with an open wet surface and a paired crossing."
+      },
+      {
+        "a": "397",
+        "b": "410",
+        "sheet": "targeted-pairs-012.png",
+        "observation": "397 and410 both use rain and diagonal road markings; the viewpoint, human umbrella rhythm and low animal-scale passage remain distinct."
+      },
+      {
+        "a": "409",
+        "b": "410",
+        "sheet": "targeted-pairs-012.png",
+        "observation": "409 and410 share an artificially lit street context, but large lone cyclist and tiny paired animals invert the scale and emotional emphasis."
+      }
+    ],
+    "scope": "Five complete-frame overviews; android viewed all 12 targeted sheets/46 pairs, root viewed sheets 005–012/30 pairs. These are downscales, not new native-detail recertification of all 49."
+  },
+  "final_local_integration": {
+    "catalogue_before_sha256": "3dc9680a7a0b2158bbd90e83fb64fd825de1eeaddc216df5ddf6b4c3c3c693ea",
+    "catalogue_after_sha256": "c4ff4f27bdf679013971d532583051bc359caa0ec2245394f0d2e97ea04a0146",
+    "source_input_sha256": {
+      "catalogue/catalogue.json": "c4ff4f27bdf679013971d532583051bc359caa0ec2245394f0d2e97ea04a0146",
+      "artwork/001/metadata.json": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+      "artwork/001/review.json": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25",
+      "artwork/001/master.png": "50a71c95ec8479a3cbf0479f64d82d0c05f9c64dd8c0285cf471d97452f4eef2",
+      "artwork/001/wallpaper.webp": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "artwork/001/thumbnail.webp": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714",
+      "artwork/013/metadata.json": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+      "artwork/013/review.json": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab",
+      "artwork/013/master.png": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+      "artwork/013/wallpaper.webp": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "artwork/013/thumbnail.webp": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056",
+      "artwork/037/metadata.json": "b1306d112dd939e2a5f1c0cbdb66cd3a74b8a5f9523016dc13e082507205b43c",
+      "artwork/037/review.json": "6cc11a3c6f7a612adc665c03f630815c868eeecb85c4269704e20f96b404df55",
+      "artwork/037/master.png": "b8f91c4bb0b7e0dd2d9b8e543959bd2216d419cb19806597e598d72fba45c435",
+      "artwork/037/wallpaper.webp": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "artwork/037/thumbnail.webp": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96",
+      "artwork/037/source-native.png": "5d985f7b1ccaf9fd72e1b8e5743005850c00fcc88359d5cc814b76bbada3376a",
+      "artwork/061/metadata.json": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+      "artwork/061/review.json": "b7b1e9bbdeec6b9a4a501a45ec889a88bd0b31852c0b0c32578c1f6e01d8aabd",
+      "artwork/061/master.png": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "artwork/061/wallpaper.webp": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "artwork/061/thumbnail.webp": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+      "artwork/067/metadata.json": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+      "artwork/067/review.json": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c",
+      "artwork/067/master.png": "9fd4072390929e14c3dc9165974926789aeaf0f0673a432217994865b66397e0",
+      "artwork/067/wallpaper.webp": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "artwork/067/thumbnail.webp": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5",
+      "artwork/259/metadata.json": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+      "artwork/259/review.json": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2",
+      "artwork/259/master.png": "9de8be81856c3e7aaa77462f0855e27fccbe03f186646d47ff614ec13b32cf41",
+      "artwork/259/wallpaper.webp": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "artwork/259/thumbnail.webp": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0",
+      "artwork/367/metadata.json": "6888344c0c7c119fba9a76c6fb145271beb86c6ac6c46e2bef5b47838b6f5453",
+      "artwork/367/review.json": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4",
+      "artwork/367/master.png": "0b5f8fdfa399739b4553f40aa0f961cbd9d86ac6bd17d12589491c12f90cdd2c",
+      "artwork/367/wallpaper.webp": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+      "artwork/367/thumbnail.webp": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600",
+      "artwork/368/metadata.json": "55fdb607a8bc624bf2a40f6e608347e20105e408986ca411cd9732a196837cad",
+      "artwork/368/review.json": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2",
+      "artwork/368/master.png": "0ac3361063fe676a0f3679b8df3537404870e8e0870de920c9ca3ef0663e32d4",
+      "artwork/368/wallpaper.webp": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+      "artwork/368/thumbnail.webp": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624",
+      "artwork/369/metadata.json": "4506746dd4e803580861a74b5d17963ba345ae86cf05a779ace95b767cd68acc",
+      "artwork/369/review.json": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24",
+      "artwork/369/master.png": "29b55cca0e6cc473401bde04e4a088688724e761e3e956f25f942eaffcc01df8",
+      "artwork/369/wallpaper.webp": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+      "artwork/369/thumbnail.webp": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3",
+      "artwork/370/metadata.json": "b49b60d7403f61d6d66165eecb18b489707e3d41fbaf91edab580ef0de3bb743",
+      "artwork/370/review.json": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a",
+      "artwork/370/master.png": "a3c5eef69450cd2f3deb55b5191af6ae94ac46267b577e8470d2fffb30cde092",
+      "artwork/370/wallpaper.webp": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+      "artwork/370/thumbnail.webp": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6",
+      "artwork/371/metadata.json": "8078bffc3db1af140ab4df83d98a7828cad6ed105ace881afde57fc4de8090fa",
+      "artwork/371/review.json": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be",
+      "artwork/371/master.png": "f14b533b092a8e4a8fa2475fff87b6f98a069341f906140ad03345241ef3712c",
+      "artwork/371/wallpaper.webp": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+      "artwork/371/thumbnail.webp": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff",
+      "artwork/372/metadata.json": "0cf831418552c6309d50fabcef69262fc0428879bd27503a6d6922e44ea2a0ff",
+      "artwork/372/review.json": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe",
+      "artwork/372/master.png": "a504092d1be1b77edc31eda44bc098e8be6c5897bc55579c3037d0d1beffb764",
+      "artwork/372/wallpaper.webp": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+      "artwork/372/thumbnail.webp": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca",
+      "artwork/373/metadata.json": "30b70de556d9f2483dcda632a69a8dc28302786f0cca7b92f651afeaddb85b70",
+      "artwork/373/review.json": "aada9fbcc7969000aeb341e591ff2720f14a113bbff4d17bfd4f8936c65571fe",
+      "artwork/373/master.png": "a9032da81cbaab1bd0733e2376962ebf42be2338ccd0e890ffac789deb104ee2",
+      "artwork/373/wallpaper.webp": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+      "artwork/373/thumbnail.webp": "275388f50899c68821aaf1e464caeb358061a6d55826bcffaa32708869122fef",
+      "artwork/374/metadata.json": "3cf1d6a0eb8c38714973d5bc24506a968e91587c0aeb3611d96ef8dd1214b37f",
+      "artwork/374/review.json": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be",
+      "artwork/374/master.png": "12c321a49fc2fb00f077035b353571bcd4585880526ed098f4f2ba94e2b08b2d",
+      "artwork/374/wallpaper.webp": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+      "artwork/374/thumbnail.webp": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1",
+      "artwork/375/metadata.json": "e22160fa5ec5939a156cfce17affc891375fdfcad42e2f8a65b7e3a1baf4cb3a",
+      "artwork/375/review.json": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd",
+      "artwork/375/master.png": "df61ec41672e23dd2c81c4c535de4a68e98c14a2a9d15dd8d3640e2203207895",
+      "artwork/375/wallpaper.webp": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+      "artwork/375/thumbnail.webp": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde",
+      "artwork/376/metadata.json": "12b88667bd4f6b1a13c7627ead56dd6d10e196a7aa0543d28c36cdc81940b9c0",
+      "artwork/376/review.json": "ad279e89df537037b86204dd2b864efed5c7480310c94f46a716650dad920fa3",
+      "artwork/376/master.png": "f8dacdda878b39768bb8ad92dccd4a3d87174c208fd2134f24ae10f95dae6d27",
+      "artwork/376/wallpaper.webp": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+      "artwork/376/thumbnail.webp": "bfc6f56740d9f0151d8fd14180a4f2ab838de868c9355bb5152896262e7220e2",
+      "artwork/378/metadata.json": "2ae8d24fbf40c392da94736583fb83e07346ff339e34aa8729de7dd438fcbb39",
+      "artwork/378/review.json": "4cd0d42d61f006fd01b8e72b1c80576db3d8f927d452dcbba21c4f643887debd",
+      "artwork/378/master.png": "92e5dc05ee3eee64f87574a57ed506d0f151b4b753c5f37b0227a2c307abc996",
+      "artwork/378/wallpaper.webp": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+      "artwork/378/thumbnail.webp": "03ae36010627381e1690754cb0c62f2a2a6cc4d9b835bbbd2003b1a9f9d36332",
+      "artwork/379/metadata.json": "7b2856428bf067f071234b6c633ee2a35af6dbd7a1202feb5dfb25fa9ea8acdd",
+      "artwork/379/review.json": "0b7f2fe288fd8994f9404d550b06e7baa13b1ee403568d04c3700d51a433ce15",
+      "artwork/379/master.png": "88151d35948f9558c7ae829a9008811b08a6d104e20777762492602b03272d84",
+      "artwork/379/wallpaper.webp": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+      "artwork/379/thumbnail.webp": "f661ef21814ac17839273cc5fd26f0a82e6764c60d92f8e99fcbcc2cf5e55086",
+      "artwork/380/metadata.json": "cae9311178c70f5e07b6acab8f54942450f8ed1937aab7ba58b21b312096a711",
+      "artwork/380/review.json": "dc04846a8700e89d68ae8559ddffce44f5ff0b5b574025a771ebf2e95255b995",
+      "artwork/380/master.png": "39f05a8bef11702d715e19b7af6e31f4a6ab54b9e1466d35ca894f29b3ee674f",
+      "artwork/380/wallpaper.webp": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+      "artwork/380/thumbnail.webp": "a272dc302eb0a96fc4b33c237c28290a42131898b968224b189071b032e72268",
+      "artwork/381/metadata.json": "47058a5aae85b18fb6ba9270ac8fbec83b36310fd8054a144bb220ad47907b4e",
+      "artwork/381/review.json": "e2d982b34f4179f39788c0416050e4bda3b78c1f1eed7d997aef00576533d87e",
+      "artwork/381/master.png": "2fc65926fe3fda6b79db77dcf89014da5abf6252e9fcb7539fb74f3f315cc8a5",
+      "artwork/381/wallpaper.webp": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+      "artwork/381/thumbnail.webp": "d528e6bf6cc1fd2416a182c19cc5f14d7f8f67d7bccb6114bfd0ccd9d235b1e1",
+      "artwork/382/metadata.json": "df37e05303171650518a1a0fe76146ead773a56a8ff72cbb2536ee76be1e40cb",
+      "artwork/382/review.json": "4dec5d55b6f9797be18fc3813d007d362875738efa850070212bf590b8f51f12",
+      "artwork/382/master.png": "ce2b90c2851e9d7098df60bae4b41b7ad513a180bcc5040df33a2a15ee243426",
+      "artwork/382/wallpaper.webp": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+      "artwork/382/thumbnail.webp": "8d8d30dd3e598de8751f01a825f860572e207a8f705b1fa16baf85b6d7282955",
+      "artwork/383/metadata.json": "1d5654632f74904f2e1c2683f82de8b57d047dbc8531476c2fa188b0a9aa856e",
+      "artwork/383/review.json": "7e069320227ae2f74c798884041d541921ab6cd9e745967e802d01e46f7cabc5",
+      "artwork/383/master.png": "d8ebd56f655b30cc56786819b7c65ac0a0c29825ddc9e0635bcd1719c6e97884",
+      "artwork/383/wallpaper.webp": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+      "artwork/383/thumbnail.webp": "9f483fa0c09bd43c0a059b43dcb0ff9af31e28d92503e770ce265f153b9bb215",
+      "artwork/384/metadata.json": "404c53d8ac73f95e50335a5eb4c7437248a2bbb32423f36f515b1b3f62b60dc1",
+      "artwork/384/review.json": "e4d6b200a17ae6e05c9ee68e4b846aeb702b50d4af848d3c6d1b3545cc9ba787",
+      "artwork/384/master.png": "82135d8a8dee76bab2a91cbb5c6be1da7fa5c35ff378d8e3c8e1284821571b60",
+      "artwork/384/wallpaper.webp": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+      "artwork/384/thumbnail.webp": "1fba58c492ea28cb4c8043f894444dbd8d55252db57dfba89e2e8b3b586c5d11",
+      "artwork/385/metadata.json": "52344fd59a3ee841159988063c5f6b073e24e6e4e7dcda9b10ce05032763b9a2",
+      "artwork/385/review.json": "cb1544b1fdf6e179343310e00ecf8447b585a09f0c1462d186fcf5beb4e3a678",
+      "artwork/385/master.png": "d2a66a00bb9c35308592f1919d5a2844cdb73cb3e8d681290d6c57a015f755e7",
+      "artwork/385/wallpaper.webp": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+      "artwork/385/thumbnail.webp": "a3f6ea5c97262d84a4ac033ee3b4a3c4a17bc1f626cd765cf6e93bf7131e08af",
+      "artwork/386/metadata.json": "eed3d7103fc5b02878e70150e7bb405f6103cb8eb5b310cef3785d42ad121002",
+      "artwork/386/review.json": "8e22df90ed782cc28f1904acc69d17059318a4c248d1790943c334a4b7c7cea2",
+      "artwork/386/master.png": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93",
+      "artwork/386/wallpaper.webp": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+      "artwork/386/thumbnail.webp": "cf6c188ef5f24cea7f0c0935a07c3eba636d9683addf8bd3f5543bab1fe28ce5",
+      "artwork/387/metadata.json": "6f782d3caf1a870a84a1c1ee985ae8d090742d940631320686956a2f0d7b3842",
+      "artwork/387/review.json": "1eee013ef24145b52ffbbdd0c2db1fca587e028d12829f7aeded6eb8639fd3f5",
+      "artwork/387/master.png": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e",
+      "artwork/387/wallpaper.webp": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+      "artwork/387/thumbnail.webp": "4c47bb23b96963f427743a73ea829eaaf7792889a37b958256a187299fb77a48",
+      "artwork/388/metadata.json": "157408d1b42d12c747b98a8670bf9e69dee27f3079466643fd848919f3f18c9b",
+      "artwork/388/review.json": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6",
+      "artwork/388/master.png": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+      "artwork/388/wallpaper.webp": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+      "artwork/388/thumbnail.webp": "22db38cf9e3e00bcc29f31403cb44784af21103c176b99eb9f42341cd4b667f4",
+      "artwork/389/metadata.json": "d5cbdf5c209772a586dab605239a902a759bac4233b905d9c541e0ac5aeece31",
+      "artwork/389/review.json": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a",
+      "artwork/389/master.png": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "artwork/389/wallpaper.webp": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "artwork/389/thumbnail.webp": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315",
+      "artwork/390/metadata.json": "1bbd7ac58cf281498b343f45a552416a0b1c69315915dadc19049106263bcdfd",
+      "artwork/390/review.json": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc",
+      "artwork/390/master.png": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "artwork/390/wallpaper.webp": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "artwork/390/thumbnail.webp": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190",
+      "artwork/391/metadata.json": "36ef40d97bdbf038d43721d61034036f99de39a33d3c1cb54ff1fb11294bb930",
+      "artwork/391/review.json": "95cb79aaf0e448393df0584859fb9b2ae016fe470570dd1fe5571b3c23e05402",
+      "artwork/391/master.png": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+      "artwork/391/wallpaper.webp": "3cbf8be8823d7773cfded1aed54b63a7dff8e5bf6214015f9618e128f86d10fc",
+      "artwork/391/thumbnail.webp": "b6176422b92d9abe6892068af11ae69c7d7a18aa1a0f3bf56d1ffb7d218cdd91",
+      "artwork/392/metadata.json": "262feb39d73f3fb14af7430dd01d8940397d02556b3dedf82d24e2b8bfa4d71f",
+      "artwork/392/review.json": "1cb9ccde4e174033a41bf711f6005baac2845557db87f76e3d25f10bc17c1dca",
+      "artwork/392/master.png": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae",
+      "artwork/392/wallpaper.webp": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f",
+      "artwork/392/thumbnail.webp": "397abdabdb73af9bc4a6481e4b4b0d26f70d9ff6c69d63f38224e233b29fbad3",
+      "artwork/393/metadata.json": "095d92f11500c0aa97be105a7b0e87d045c47b56c7feb3f6780a77c5be561e4a",
+      "artwork/393/review.json": "138b0d115684da73761f78fc029cec85d71c7e8848048eca641926fff1cdade6",
+      "artwork/393/master.png": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d",
+      "artwork/393/wallpaper.webp": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9",
+      "artwork/393/thumbnail.webp": "0ddffdb83212eedab5697666ad8086ed77de39ed8cda9e88d9e458a91654794d",
+      "artwork/394/metadata.json": "7556f34040f6cd7a113e16969d1018f38cf70e13365f5de21e0c2842287fec6f",
+      "artwork/394/review.json": "b484cb09b3980bab5fe6fc92fb2b2cb304f1539f7eed591d6f21cd57a72c160d",
+      "artwork/394/master.png": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe",
+      "artwork/394/wallpaper.webp": "624fbcfba8d14078fe29c71889fc44fc3638985edfb826db92044fa9dcb3e963",
+      "artwork/394/thumbnail.webp": "03ef76cc6157a99a9a915ea993ce73031d3e302235b50ae236499d04c0e2717f",
+      "artwork/395/metadata.json": "4f127d4e0345070f4adadecaf72d7649b538442b56a8104b0e2857d7afccbb3b",
+      "artwork/395/review.json": "cfc54ebdb70bc5673563c846517f76d073a75e9368cf70ad432715c4f4102111",
+      "artwork/395/master.png": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f",
+      "artwork/395/wallpaper.webp": "21b2416120f75f62f725fd401e53e1aee449ce320409dd2e57224ddcc6ba1537",
+      "artwork/395/thumbnail.webp": "799caa7f1b89e483a8b4a175c907301d27deb61e83ed0e115b6279f780fb30bf",
+      "artwork/396/metadata.json": "ce733ab36aadcfc1c51852020aaf0c3f63be7b17dcf6db9ee3c80b5aaf766ec5",
+      "artwork/396/review.json": "be11a7894bbbb7634e91cf1643788ddd8e73741b7c44c201313ff931f6b1cdbd",
+      "artwork/396/master.png": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+      "artwork/396/wallpaper.webp": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+      "artwork/396/thumbnail.webp": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53",
+      "artwork/397/metadata.json": "776b61ea4b615981f0f03ffd37faf632b8364f3c49fd06b27920cd33c2cd18a4",
+      "artwork/397/review.json": "2b220fdba1fb258786e615dd4599a2f8916f32f4ce2ed97f77b0c3b85eea15a7",
+      "artwork/397/master.png": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+      "artwork/397/wallpaper.webp": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+      "artwork/397/thumbnail.webp": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e",
+      "artwork/398/metadata.json": "80877fd3688eeff4171c4c15f507c37b2d334d1267515dfa5698e12a4e1c45b6",
+      "artwork/398/review.json": "513b113d0c89440132b24fd88513a72cd0332ec5284085bd7f8846ba1a80f36a",
+      "artwork/398/master.png": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+      "artwork/398/wallpaper.webp": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+      "artwork/398/thumbnail.webp": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b",
+      "artwork/399/metadata.json": "d2105752a6779d59e166dd6c97c91469ce89c8316e0bd3348f2677e37232a1fa",
+      "artwork/399/review.json": "22b96cf0f4cdebea4ef32e39b45c8bd8f544c590450b87e5cb11c36db23b1329",
+      "artwork/399/master.png": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+      "artwork/399/wallpaper.webp": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+      "artwork/399/thumbnail.webp": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467",
+      "artwork/400/metadata.json": "c44108a6b3a9eba45028ab93ae184a0686bfa4234fa4a2fe72d5b02d8373753e",
+      "artwork/400/review.json": "21160aa7f941a05a4c7928bdb6fc3cfb720ca502762f673bff9e7938492720e2",
+      "artwork/400/master.png": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+      "artwork/400/wallpaper.webp": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+      "artwork/400/thumbnail.webp": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104",
+      "artwork/401/metadata.json": "3fe8d1c632b3c2cb0f71e73707c3e30ccfd46c46459a20dae6737cee69b9e263",
+      "artwork/401/review.json": "ef7952b4035396cf50f93dcfc14dd1bdfd3fe662b9044a21120bfc892ec80e89",
+      "artwork/401/master.png": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+      "artwork/401/wallpaper.webp": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+      "artwork/401/thumbnail.webp": "d469b5468d35d979c4df6fa70dd84d214c7b98613efdcab036bf709ee1badd06",
+      "artwork/402/metadata.json": "37dea095528d5206c39a0ed557af77358699389dff2c76dd100ae9736343d596",
+      "artwork/402/review.json": "6951773d5789a47def0184812ca21a3684021895b0fab95ae4436c85b9636034",
+      "artwork/402/master.png": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+      "artwork/402/wallpaper.webp": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+      "artwork/402/thumbnail.webp": "3a0b09ecd3816bb1ba47601848c6851f2041f6c5704382241adaaba054a622c8",
+      "artwork/403/metadata.json": "0ffa801140cc2ce951594b0e95f7a51b6c5c4187a9bf6659fba89d0b8b943e33",
+      "artwork/403/review.json": "f8f0aa33a05f162a13376dd27fd4a6b297e30df7861f18d8df0195c5959671ec",
+      "artwork/403/master.png": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+      "artwork/403/wallpaper.webp": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+      "artwork/403/thumbnail.webp": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94",
+      "artwork/404/metadata.json": "732f4bf9013d21fc0986f7bd89a26f6caa91e9f23421759b4763fc55bee90543",
+      "artwork/404/review.json": "4bdbbdee1e6d3612a98320d6d8e5f825731c8a3f3059637f758ba0ca4b57eb49",
+      "artwork/404/master.png": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+      "artwork/404/wallpaper.webp": "23d05f19652373f20d8f9d81173d1ddf6204cbef37001dcc13f6856a7879f3db",
+      "artwork/404/thumbnail.webp": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9",
+      "artwork/405/metadata.json": "c452a18898bf73bc2c6907bdebeb3a84942395772e4cbf79f7e9655b47c8e453",
+      "artwork/405/review.json": "a0e20480e21a1b40ac59fda24a9e2f2389a95ac36c3ea524943eb8831a9c8f1c",
+      "artwork/405/master.png": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "artwork/405/wallpaper.webp": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+      "artwork/405/thumbnail.webp": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df",
+      "artwork/406/metadata.json": "57d0ae0deb317285fe35ec5b562cf8584ca3762c1c6fecb03a0ee583646c5964",
+      "artwork/406/review.json": "8e102bdde6166a5fd461c11efe2077db15259e5ab9429dd9115dec05f0c360ce",
+      "artwork/406/master.png": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421",
+      "artwork/406/wallpaper.webp": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b",
+      "artwork/406/thumbnail.webp": "754f4375ca09fcd6243dcc548212feb772cb72fba24a11b5cd6ce249b681deed",
+      "artwork/407/metadata.json": "7f0f17b62e8009fdbcb3c2280b85c2cec884ba0fde7e30cfb955d28c12e899ab",
+      "artwork/407/review.json": "8ecae6eb6f6d9e97ff4bd7499b08d91548e1ca671f90e15afd980864050e4a75",
+      "artwork/407/master.png": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+      "artwork/407/wallpaper.webp": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+      "artwork/407/thumbnail.webp": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a",
+      "artwork/408/metadata.json": "ffc9fe12e66636188abf497e6d47e0f74dda406d93005df26cf2589006515874",
+      "artwork/408/review.json": "c912d9de3487fd3f36e23b6a0df0a0fb1bb833681384d3cc04e23250cb09db84",
+      "artwork/408/master.png": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+      "artwork/408/wallpaper.webp": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+      "artwork/408/thumbnail.webp": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac",
+      "artwork/409/metadata.json": "7d21ff6cddbd4d7e64753c616a80206988587cd6b02a8e945dd2b1fe822ed09f",
+      "artwork/409/review.json": "3502d85cec1b868cc03ce00a76a453305adea540864d50516790c173c5b8ea59",
+      "artwork/409/master.png": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9",
+      "artwork/409/wallpaper.webp": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d",
+      "artwork/409/thumbnail.webp": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8",
+      "artwork/410/metadata.json": "2bde10553bed75ab90b31c5e72c2a578ab80379d2d1c713127bdcb4d0f051375",
+      "artwork/410/review.json": "83c4a168250dcb7f786f37f681d1c0fe96e5e3cecd6c5b69ed914c389e60b8eb",
+      "artwork/410/master.png": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+      "artwork/410/wallpaper.webp": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a",
+      "artwork/410/thumbnail.webp": "3a5344ea737fcb00d9d8f6ff84213d41f6dd385799d042ad7c6e422e98b6ba3c"
+    },
+    "all_reviewed_image_assets_unchanged_scene_ids": [
+      "001",
+      "013",
+      "037",
+      "061",
+      "067",
+      "259",
+      "367",
+      "368",
+      "369",
+      "370",
+      "371",
+      "372",
+      "373",
+      "374",
+      "375",
+      "376",
+      "378",
+      "379",
+      "380",
+      "381",
+      "382",
+      "383",
+      "384",
+      "385",
+      "386",
+      "387",
+      "388",
+      "389",
+      "390",
+      "391",
+      "392",
+      "393",
+      "394",
+      "395",
+      "396",
+      "397",
+      "398",
+      "399",
+      "400",
+      "401",
+      "402",
+      "403",
+      "404",
+      "405",
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "changed_focal_scene_ids": [],
+    "metadata_changes_since_historical_visual_snapshot": [
+      {
+        "scene_id": "401",
+        "changed_top_level_keys": [
+          "publication"
+        ]
+      },
+      {
+        "scene_id": "402",
+        "changed_top_level_keys": [
+          "publication"
+        ]
+      },
+      {
+        "scene_id": "403",
+        "changed_top_level_keys": [
+          "publication"
+        ]
+      },
+      {
+        "scene_id": "404",
+        "changed_top_level_keys": [
+          "publication"
+        ]
+      },
+      {
+        "scene_id": "405",
+        "changed_top_level_keys": [
+          "publication"
+        ]
+      },
+      {
+        "scene_id": "406",
+        "changed_top_level_keys": [
+          "encoding",
+          "status"
+        ]
+      },
+      {
+        "scene_id": "407",
+        "changed_top_level_keys": [
+          "encoding",
+          "status"
+        ]
+      },
+      {
+        "scene_id": "408",
+        "changed_top_level_keys": [
+          "encoding",
+          "status"
+        ]
+      },
+      {
+        "scene_id": "409",
+        "changed_top_level_keys": [
+          "encoding",
+          "status"
+        ]
+      },
+      {
+        "scene_id": "410",
+        "changed_top_level_keys": [
+          "encoding",
+          "status"
+        ]
+      }
+    ],
+    "validation_snapshot": "build/review-overlays/v4-batch008-final49"
+  },
+  "validation": {
+    "accepted_snapshot": {
+      "file": "production/evidence/v4-008-asset-validation.json",
+      "sha256": "e97099ed043d785dcc1839a5e693bcabde205ebae1e879bd2e660de4cc1dcc4e",
+      "approved_count": 49,
+      "provisional_count": 0,
+      "errors": []
+    },
+    "release_gate": {
+      "file": "production/evidence/v4-008-release-gate.json",
+      "sha256": "7c04f17e7625183dabcf769788d8f843696f3774954993d1d2f5863537d7ae47",
+      "expected_failure": true,
+      "errors": [
+        "Release requires 730 approved artworks; found 49",
+        "Release catalogue must contain all 730 distinct completed identities"
+      ]
+    },
+    "scope": "Exact isolated 49-work accepted snapshot. All later candidate directories are excluded; no active-workspace validation over concurrent creation is claimed.",
+    "validator_sha256": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30",
+    "seconds_for_both_modes": 13.991
+  },
+  "protected_lighthouse_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "unchanged_authored_root_individual_reviews": {
+    "406": "429b206da40721dccb40404cc1b39510768ccc38f7eb69d91eba2f9b1c72a644",
+    "407": "6c5abb32758f14284beb071b452b13702e04a97a47655b960f54a3b9e6c11d4f",
+    "408": "7cad4f4540345cd384ed5a3a1b3fa689ef1bfd2552b3abc6d5fdb398dfcba02b",
+    "409": "b4f40638c8d52f768dc718c63f9638c0916bc13fcf96c96a04bc6b36c47d0c2a",
+    "410": "0c7661c38b589ed3e2b2df1044c692a2f4b03aab1d436dc9f896f9249b53b2d7"
+  },
+  "publication_claimed": false,
+  "owner_approval_claimed": false,
+  "numerical_art_scores_assigned": false,
+  "limitations": [
+    "1,176 computed comparisons are not 1,176 human pair inspections. No global originality or physically foldable crease-pattern claim.",
+    "No new physical/OEM display, OLED, launcher/clock or native-detail recertification of all 49 is claimed.",
+    "The known 061 reservation and 409 secondary lamp corner framing reservation remain in their exact prior review scopes.",
+    "The original historical snapshots and authored evidence remain unchanged. No older artwork, ledger, root batch, receipt, engineering or Git mutation occurs here.",
+    "Root owns independent package review and publication. The 730-artwork release gate remains unmet."
+  ]
+}

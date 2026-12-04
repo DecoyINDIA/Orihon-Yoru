@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "409",
+  "title": "Before the City Wakes",
+  "concept": "A folded-paper delivery cyclist crosses a closed street beneath a broad night streetlight.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T10:20:45.919149+00:00",
+  "focal_point": [
+    0.49,
+    0.4
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root exact-image challenges, and separately scoped collection comparisons. All reservations and original evidence remain recorded."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2781358,
+    "sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1776654,
+    "sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 85912,
+    "sha256": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8"
+  }
+}

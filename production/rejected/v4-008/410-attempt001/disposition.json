@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "scene_id": "410",
+  "attempt": 1,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-c7746453-1f57-4eed-b2a5-4afcd925da82.png",
+  "native_sha256": "f25835462904d88da829016e1d5db7a8ba9a1c69b46eea3565d1017f11dd82b6",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2203414,
+  "reason": "Creator native-pixel preflight rejects the framing: the nearest salamander-inspired animal has a curved tail nearly touching the left edge, and the smaller animal also begins close to that boundary. A narrow cover crop would clip or crowd the principal tail. The scene has clear nighttime light and coherent layered bodies, but needs smaller complete animals with real side clearance. Wet-looking road highlights and bead-like eyes are additional material reservations to improve. No actual thumbnail or crop panel was inspected for this rejected attempt.",
+  "local_native_archive": "build/artwork-rejections/410-attempt001/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt002 edit of the actually inspected native and review it afresh."
+}

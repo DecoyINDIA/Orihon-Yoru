@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "407",
+  "attempt": 1,
+  "title": "The Tide Writes Back",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:48:53.737740+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful native, actual thumbnail and three technical crop displays; independent frozen-hash, decode, focal geometry and RGBA checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2164656,
+      "sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1432316,
+      "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 44356,
+      "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "6b05054279e12dc5c6d20b4d13c72b4407ab9bd624349377c008b3759a6975e2",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch008/407-attempt001/report.json",
+    "report_sha256": "f9a2a94fe8d86fb29fd709d7bb99d987037b8df6933b09a622e94b520e71922f",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch008/407-attempt001/407-9x16-comparison.png",
+        "sha256": "9924ffe34c32bc7c8410a32ddc63ae7a6acef6ee76780e2af318c379c1b26a7b",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The nearest heel, all main footprints and the advancing wave boundary remain intact with a usable lower margin."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch008/407-attempt001/407-9x20-comparison.png",
+        "sha256": "b35c903112fa2ea18a1b4f6d645fff5e614a6fd414b6d12f8231df963d723da6",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "The near-native view retains the full diagonal trace and broad dark-water field."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch008/407-attempt001/407-9x22-comparison.png",
+        "sha256": "02cc2ab8612b929116753221ec3012833c26e74ec59c2f2087abb9aa55852bfd",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The narrowed view preserves the complete principal impressions; side shore and water remain environmental extensions."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Receding human footprint recesses and layered teal wave edges turn an empty shore into a narrative of passage and erasure.",
+    "Cut recesses, thin layered shore planes and folded wave crests make this a paper relief rather than a texture-only beach.",
+    "The restrained cyan edges and low-key water convey a luminous nocturnal tide without adding a moon or stars."
+  ],
+  "reservations": [
+    "Some soft water sheets can read as cloth; the main craft is layered and cut-paper relief rather than a demonstrated traditional fold.",
+    "The farthest toes and upper water folds fade in the actual thumbnail, while the main prints remain legible.",
+    "Very dark upper water needs eventual physical OLED assessment. No scientifically specific bioluminescence or footprint-anatomy accuracy is claimed."
+  ],
+  "criteria": {
+    "origami_authenticity": "Layered shoreline sheets and cut footprint recesses visibly establish paper construction.",
+    "overall_composition": "A diagonal chain of impressions meets an advancing, oblique wave boundary.",
+    "material_craftsmanship": "Thin crest edges and recessed print walls have separation and contact shadows; soft sheets are more sculptural than angular.",
+    "colour_sophistication": "Limited grey-brown land, deep teal water and cyan edges remain restrained.",
+    "spatial_relationships": "Diminishing prints and overlapping water sheets create a receding surface.",
+    "emotional_impact": "An absent walker and encroaching tide convey transience and quiet solitude.",
+    "originality": "A distinct current shoreline-trace composition; footprint and wave motifs are not globally novel.",
+    "visual_storytelling": "The tide begins to erase evidence of an unseen person.",
+    "after_dark_identity": "Subdued shore and selectively luminous water provide a specifically nocturnal interpretation.",
+    "wallpaper_functionality": "The main prints and wave boundary survive all crops; far fine detail simplifies at thumbnail size.",
+    "artistic_distinction": "The subject is an absence recorded in cut paper, rather than another illuminated central object.",
+    "collection_contribution": "Adds a human trace without a visible person; compare animal tracks and existing paper-wave works."
+  },
+  "collection_condition": "Individual-artwork approval only. Count advancement requires collection comparison, technical validation and catalogue integration. Publication is a separate verified state.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or demonstrated physical folding sequence.",
+    "Technical comparisons use Pillow filtering and matching crop geometry; they are not Android screenshots or proof of every launcher, OLED response or clock layout.",
+    "This record changes no artwork pixels, metadata or catalogue status."
+  ]
+}

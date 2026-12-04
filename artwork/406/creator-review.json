@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "406",
+  "attempt": 2,
+  "title": "Three Beats After Midnight",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and any edit prompts, issued generation, performed deterministic ingestion and reviewed the actual native output, actual thumbnail and all three crop comparisons. This is not independent artistic review.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-3bde0d88-0941-401f-9fc8-856ca6f8e81e.png",
+    "artwork/406/thumbnail.webp",
+    "build/reports/v4-crops/batch008/406-attempt002/406-9x16-comparison.png",
+    "build/reports/v4-crops/batch008/406-attempt002/406-9x20-comparison.png",
+    "build/reports/v4-crops/batch008/406-attempt002/406-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed each native imagegen output or its byte-identical local master. The local masters are verified byte-identical to the generated sources. No separate whole-wallpaper display is claimed beyond decoded equality and the actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1769523,
+      "sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1236032,
+      "sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 45428,
+      "sha256": "754f4375ca09fcd6243dcc548212feb772cb72fba24a11b5cd6ce249b681deed"
+    }
+  },
+  "metadata_sha256_at_review": "74cfd93d94c3e3a68a5a5f826120b8163b71f96a868708210566d054fb305b1e",
+  "criteria": {
+    "origami_authenticity": "Thin jacket laps, open cuffs, angular trouser knees, shoe returns and deliberately folded faces make the three figures visibly paper-built. The concertina wall and hollow ceiling turns reinforce that construction.",
+    "overall_composition": "A staggered rising diagonal connects three different poses beneath the long receding wall fins. Broad ceiling and floor planes give the group space to move rather than presenting isolated dolls in a row.",
+    "material_craftsmanship": "Fine matte stock, exposed garment undersides and separated limbs retain sheet thickness. The smaller scale softens tiny hand details, so no precise anatomical or foldability certificate is implied.",
+    "colour_sophistication": "Cobalt light across charcoal paper is countered by controlled vermilion, ivory and muted chartreuse clothing. The white light slots are intentionally the brightest elements.",
+    "spatial_relationships": "Diminishing wall fins, two receding overhead slots, staggered dancers and distinct contact shadows establish a convincing interior volume.",
+    "emotional_impact": "The open gestures and lifted feet suggest shared, poised enjoyment. The image offers an active communal mood rather than another solitary nocturnal encounter.",
+    "originality": "This imagined paper club and three-figure arrangement were generated from an original prompt without external photographs, venue designs or character references.",
+    "visual_storytelling": "Different gestures occupy successive pools of artificial light. No named dance, real event, exact choreography or photographed people are represented.",
+    "after_dark_identity": "Bounded cobalt-white light, nearly unlit recesses and the enclosed club setting establish an after-hours atmosphere without a star patch, moon or outdoor sky.",
+    "wallpaper_functionality": "Every visible hand, head, coat edge and shoe survives all three actual crops with substantial side margins. The actual thumbnail preserves the three poses and their paper garment structure.",
+    "artistic_distinction": "The architectural rhythm and three coloured human gestures create an energetic, spatial image. The expanded framing fixes the initial hands-at-the-edges defect while retaining the scene's intention.",
+    "collection_contribution": "Adds a group, movement and cool artificial light in occupied upper architecture. Human dance exists elsewhere in the collection, and blue-black lighting remains a familiar palette; a later whole-collection comparison is still required."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch008/406-attempt002/report.json",
+    "crop_report_sha256": "2330c1f05c31b0ecfe6f53e74d98d502768323382ca59ce4226c27224e4ceb90",
+    "source_sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b",
+    "metadata_sha256_at_render": "74cfd93d94c3e3a68a5a5f826120b8163b71f96a868708210566d054fb305b1e",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "406-9x16-comparison.png",
+        "sha256": "5d8e860c0e8df84a1817df5f9c1bce392c86cc822d93becb2781f87934a724f9",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "406-9x20-comparison.png",
+        "sha256": "d4fa5ce03b8c0fab4726977c2b4947d4d81f68c48d989e04b0c5a6b31ae518df",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "406-9x22-comparison.png",
+        "sha256": "9d3ba2d3b3233a3c7339cf585c95eccf831c28bb9bf7275ed3eb73af9842b26c",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The entire three-dancer group and both light slots remain; only continuing ceiling and floor are reduced. The nearest bright light crosses the upper-quarter clock region.",
+      "9:20": "Near-native framing preserves all figures and the long receding wall, with substantial foreground and upper ceiling extent.",
+      "9:22": "Every raised fingertip, coat edge and foot retains generous side clearance. Secondary light and wall structures continue outside the frame as environment."
+    },
+    "actual_thumbnail_finding": "All three separate bodies, raised arms, lifted feet and clothing colours are clear in the actual 360x800 thumbnail. Tiny fingers and facial folds become simple marks, while wall pleats and ceiling turns remain legible.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with these reservations, subject to fresh independent exact-image review and root integration authorization.",
+  "reservations": [
+    "Two figures share a lifted-leg gesture; their different scale, clothing and arm poses prevent a literal repeat, but choreographic variety is limited.",
+    "The pullback makes small hand and face folds less distinct at thumbnail scale.",
+    "The bright upper light slot can compete with a lock-screen clock, especially at 9:16.",
+    "Cobalt illumination and a dark architectural field remain familiar nighttime conventions.",
+    "A club can operate at other times; night is a contextual artistic reading from activity and selective light, not a clock-verified event.",
+    "No physical crease pattern, anatomical certification, actual device overlay or OLED measurement is claimed."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.3289560185185183
+  },
+  "collection_scope": "Creator contribution considered against previously inspected collection work and the current recurrence cautions supplied by root. No new complete collection similarity pass or independent curation approval is claimed in this task.",
+  "limitations": [
+    "Technical crop panels use app placement geometry but are not Android screenshots or a bit-identical Canvas render.",
+    "No physical/OEM clock overlay, display sharpness, OLED separation, global originality or physical foldability claim.",
+    "A creator recommendation does not authorize catalogue integration or alter accepted counts."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

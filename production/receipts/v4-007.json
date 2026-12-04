@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "batch": "v4-007",
+  "status": "published_verified",
+  "commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+  "parent_commit": "833dfcf67d3700fe3ebb69166227ec7b45b949a3",
+  "tree": "c02d93b166225e2e0434f2ac8399a47b48a017b9",
+  "recorded_at_utc": "2026-12-04T11:00:05.025444+00:00",
+  "accepted_scene_ids": [
+    "401",
+    "402",
+    "403",
+    "404",
+    "405"
+  ],
+  "accepted_artwork_count_in_batch": 5,
+  "published_collection_count": 44,
+  "verification": {
+    "exact_changed_paths_and_bytes_verified": 123,
+    "all_selected_art_entries_verified": 112,
+    "all_selected_validation_dependencies_verified": 221,
+    "new_images_fetched_decoded_and_hash_matched": 15,
+    "protected013_unchanged": true
+  },
+  "publication_manifest_sha256": "911cbee571eaabcbede1d1865874e2384adea89cdaf7c3793c50e6ba9517f71c",
+  "private_full_verification_sha256": "bfa94c50565d29823f38d709f0e88381697e605f3da9e5473108ea4feed66aa0",
+  "scope": "Exact Git objects fetched after a leased main update. Fifteen image files represent five artworks. No new Android device run or full release completion is claimed."
+}

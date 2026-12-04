@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+  "reviewer": "root",
+  "scope": "Direct actual-capture review separate from the implementation author and from instrumentation pass counts.",
+  "ci_summary": "docs/evidence/public-live-milestone/ci-a2563af.json",
+  "ci_summary_sha256": "21d62c2cac68df8e96e2564d054096a632a06e795bf91a4ff7ebdd8eb5754896",
+  "actual_visual_scope": {
+    "api26_affected_app_captures": 3,
+    "api36_distinct_live_and_picker_images": 8,
+    "additional_observation_captures_verified_byte_identical_to_reviewed_images": 3,
+    "remaining18_api26_captures_reviewed_by_root": false,
+    "api36_smoke_visual_result": false
+  },
+  "ui_findings": [
+    "Home feedback is below the complete action row and above navigation, correcting the observed overlap.",
+    "The initial 2x landscape apply dialog shows all three destinations and the confirmation action; a later capture shows Both selected.",
+    "Explanatory text remains in a bounded scroll area; full simultaneous text visibility is not claimed."
+  ],
+  "live_findings": [
+    "The real system preview and destination dialog are visible.",
+    "Home displays the train scene after live setup and remains on that scene in the manual and automatic Lock-phase captures.",
+    "An explicit Today-phase capture shows the umbrella scene on Home.",
+    "The final outside-replacement phase captures show foreground onboarding. They do not visually establish replacement-wallpaper pixels; the separate protocol and ownership checks supply that scenario evidence."
+  ],
+  "no_new_visual_blocking_findings_in_reviewed_scope": true,
+  "limitations": [
+    "The three byte-identical observation captures were checked by exact bytes, without claiming three additional independent visual judgments.",
+    "Screenshots do not prove invisible Lock pixels, history, ownership or fresh surface presentation; refer to the exact instrumented and integrity-verified evidence.",
+    "No automated expected-artwork pixel match, physical-device, OEM or universal-layout claim.",
+    "API36 smoke failed before installation; this review does not convert it to a pass.",
+    "Raw captures, private paths and detailed diagnostic inventories remain outside this public summary."
+  ]
+}

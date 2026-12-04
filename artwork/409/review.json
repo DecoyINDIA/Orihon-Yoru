@@ -1,0 +1,394 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "409",
+  "scene_title": "Before the City Wakes",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after authorized individual and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "7ec373924f54fd851b92ce2a7be4715d5d51a68b74fca80ff19553444bb664ee"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "native_masters": 5,
+        "actual_thumbnail_webps": 5,
+        "technical_crop_comparison_pngs": 15,
+        "total_distinct_images_directly_viewed": 25,
+        "method": "Each native, actual thumbnail and each 9:16, 9:20 and 9:22 comparison was directly opened with view_image, one image at a time. Both comparison panels were inspected. The 406 9:22 call that was initially truncated was repeated successfully before any candidate verdict was finalized.",
+        "technical_crop_status": "Technical Pillow views with the application's placement geometry; not Android screenshots or physical-device previews.",
+        "native_dimensions_all": [
+          841,
+          1870
+        ],
+        "thumbnail_dimensions_all": [
+          360,
+          800
+        ]
+      },
+      "independence": {
+        "created_or_generated_candidates": false,
+        "proposed_their_concepts": false,
+        "edited_their_pixels_or_focal_points": false,
+        "read_prompts_or_creator_assessments_before_judgment": false,
+        "read_prompts_or_creator_assessments_at_any_point_in_this_review": false,
+        "prior_attempts_viewed": false,
+        "blind_review": false,
+        "known_context": "The reviewer knows the Yoru mandate and earlier collection reviews. The judgment-free handoff exposed candidate IDs, titles, attempt numbers and geometry. Neither creator verdicts nor prompts were supplied or inspected. These exact candidates had not previously been reviewed by this reviewer.",
+        "rejection_authority": true,
+        "acceptance_quota": false
+      },
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "2342cda285e18836069c34f357707411710eb1033946198576c04d0632763abe"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+      "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "b4f40638c8d52f768dc718c63f9638c0916bc13fcf96c96a04bc6b36c47d0c2a"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2781358,
+      "sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1776654,
+      "sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 85912,
+      "sha256": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "The connected hood and cape folds, thin carton returns, angular bicycle frame, layered paper wheel rims and radial strips make the rider and bicycle recognizably paper-engineered.",
+    "overall_composition": "A complete cyclist moves across an oblique closed street beneath one visible lamp. Receding shutters occupy the upper field while the cape and cast shadow establish direction through the frame.",
+    "material_craftsmanship": "Paper wheel strips and folded cartons avoid metal or plastic dominance; thin garment turns remain clear. Small handles, joints and a few long frame members are more miniature-like than fold-explicit.",
+    "colour_sophistication": "One clear leaf-green cape stands against cream paper mechanics, charcoal street and restrained red wall strips. Cool white illumination replaces the familiar warm-window accent.",
+    "spatial_relationships": "Large near shutters recede to a dark street, while the bicycle and long diagonal shadow occupy the foreground. The scene has a usable depth axis instead of a flat product backdrop.",
+    "emotional_impact": "The solitary delivery route suggests purpose and ordinary work while the city is quiet. The feeling follows the invented scene rather than identifying a real worker or working condition.",
+    "originality": "The delivery cyclist, invented streetscape and paper construction were generated without photographs, brand marks or a copied bicycle product design.",
+    "visual_storytelling": "Two folded packages in the rear carrier, a wind-lifted cape and closed shutters imply a task before the street becomes active. Exact motion, time and mechanical operability are not asserted.",
+    "after_dark_identity": "The visible lamp's bounded light and strong cast shadow contrast with deep closed-shop recesses. Preserving the whole fixture in 9:16 helps the night reading without any stars or sky patch.",
+    "wallpaper_functionality": "The entire rider, both wheels and the package carrier survive all three crops. The selected upper focal position preserves the lamp in 9:16 at the cost of secondary foreground shadow extent.",
+    "artistic_distinction": "The familiar bicycle is expressed through conspicuous layered rims and paper spokes, while the cape adds one animated plane against a repeated shutter rhythm.",
+    "collection_contribution": "Adds purposeful human motion, a paper mechanism and green clothing within occupied upper architecture. A single lower foreground subject and a lit city setting remain familiar compositional devices."
+  },
+  "framing": {
+    "focal_point": [
+      0.49,
+      0.4
+    ],
+    "crop_report": "build/reports/v4-crops/batch008/409-attempt001/report.json",
+    "crop_report_sha256": "3791c1fb48cc656abf8150d28923ea305b43a79d6d1b4713f4490eb5e9c6e359",
+    "source_sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d",
+    "metadata_sha256_at_render": "934fc9c2f5cba47f11fa743473d93263a27a1d34f4c98a89dbf95142dd1fe5f1",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "409-9x16-comparison.png",
+        "sha256": "bd7e3060178ca6efba63323227f7b92852662aadbb3cd8890e193d85c2af0ba0",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.49,
+              0.4
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.28537455410224766,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.4444444444444265,
+              841.0,
+              1495.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.4444444444444265,
+              "right": 0.0,
+              "bottom": 374.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "409-9x20-comparison.png",
+        "sha256": "241a5c04a0415370a5489547124f6f95271a3f0b5048e452fe0f74920bb115f4",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.49,
+              0.4
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1868.888888888889
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 1.1111111111110858
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "409-9x22-comparison.png",
+        "sha256": "cfb0417b8334168c21a97ca5ed7d0d6aaaee37ffee4de7021d049e5e4c0436b3",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.49,
+              0.4
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -20.887058823529458,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              29.590000000000064,
+              -0.0,
+              794.59,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 29.590000000000064,
+              "top": 0.0,
+              "right": 46.40999999999997,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Focal [0.49,0.40] preserves the entire overhead fixture, rider, bicycle and carrier. The centred comparison clips much of the lamp; the chosen crop removes only more secondary foreground and shadow.",
+      "9:20": "Near-native framing preserves the whole cyclist and light with the receding street. Only approximately one native bottom row differs from the centre comparison.",
+      "9:22": "The full bicycle, rider and carrier remain with modest but real side margins. The secondary lamp's rightmost rim is cropped as part of continuing architecture; its illuminated source and beam remain obvious."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail keeps both complete wheels, carrier packages, rider and green cape clearly legible. Wheel spokes and fingers become fine lines; the visible streetlamp remains a strong night cue.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Historical provisional crop metadata; final approval text changes, while all image bytes and the reviewed focal point remain identical."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.3196759259259259
+  },
+  "reservations": [
+    "The narrow crop gives the outer bicycle and carrier modest side clearance; no additional zoom should be assumed safe.",
+    "The secondary lamp rim is partly clipped at 9:22, though its source and nighttime function remain visible.",
+    "The large lit shutter and upper lamp can compete with a clock or icons.",
+    "Fine wheel strips and frame joints can resemble miniature engineering; a functional bicycle or physical crease pattern is not claimed.",
+    "Only visible anatomy is reviewed; the far leg and some mechanical connections are partly occluded.",
+    "The time-before-dawn title is narrative, not a verified time; no actual street, worker, device crop or display measurement is represented.",
+    "9:22 trims the outer right corner of the secondary streetlamp. I judge this nonblocking environmental framing because the complete primary action and coherent light remain; a claim that every scene object is uncut would be false.",
+    "The lamp tip is close to the right edge even in native/9:20 framing.",
+    "Bright upper lighting, shutters and spokes can compete with some UI layouts.",
+    "The road and broad architectural planes are less explicitly folded than the rider and bicycle.",
+    "The upper lamp competes with clock placement; its outer right corner is trimmed in9:22, while the lamp, bracket and beam relationship remains legible.",
+    "The small spokes and hand folds simplify at thumbnail size. This is not a mechanically certified bicycle or an anatomical reconstruction."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "ed754840973ef3844c8fff717445df017085996bfb8ed6610926c19c1d44a074",
+  "required_next_step": "Root independently checks and publishes the validated art batch. Physical-device limitations and the 730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "7d21ff6cddbd4d7e64753c616a80206988587cd6b02a8e945dd2b1fe822ed09f",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "423923db04f1f4ab5a55deaf60ebdb50287abd846fb56afe4568dd24e100335e",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The narrow crop gives the outer bicycle and carrier modest side clearance; no additional zoom should be assumed safe.",
+    "The secondary lamp rim is partly clipped at 9:22, though its source and nighttime function remain visible.",
+    "The large lit shutter and upper lamp can compete with a clock or icons.",
+    "Fine wheel strips and frame joints can resemble miniature engineering; a functional bicycle or physical crease pattern is not claimed.",
+    "Only visible anatomy is reviewed; the far leg and some mechanical connections are partly occluded.",
+    "The time-before-dawn title is narrative, not a verified time; no actual street, worker, device crop or display measurement is represented."
+  ],
+  "android_review_reservations": [
+    "9:22 trims the outer right corner of the secondary streetlamp. I judge this nonblocking environmental framing because the complete primary action and coherent light remain; a claim that every scene object is uncut would be false.",
+    "The lamp tip is close to the right edge even in native/9:20 framing.",
+    "Bright upper lighting, shutters and spokes can compete with some UI layouts."
+  ],
+  "root_review_reservations": [
+    "The road and broad architectural planes are less explicitly folded than the rider and bicycle.",
+    "The upper lamp competes with clock placement; its outer right corner is trimmed in9:22, while the lamp, bracket and beam relationship remains legible.",
+    "The small spokes and hand folds simplify at thumbnail size. This is not a mechanically certified bicycle or an anatomical reconstruction."
+  ],
+  "criteria_scope": "Original twelve criterion entries remain creator observations. Separate root and android assessments are retained in their unchanged authored records. Integration adds no new visual approval.",
+  "collection_review": {
+    "file": "catalogue/v4-batch008-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch008-root-overview.json",
+      "sha256": "0ad49382d7a122cde52a5d88085ffdc273b8b476099a3f7626593d24360bb306"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch008-independent-review.json",
+      "sha256": "35953a2e48ee651aa57d8b32122ae7ad987391bc6aaf9726e07ed246e30eeead"
+    },
+    "scope": "Root inspected five overviews and 30 selected pairs; android inspected five overviews and 46 selected pairs. These remain historical full-frame reviews, not new native-detail approval of all 49."
+  }
+}

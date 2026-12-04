@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "scene_id": "410",
+  "attempt": 2,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-863d9ffc-c704-4a6e-8ff3-7e1323d95f40.png",
+  "native_sha256": "29ec3dca4500d328230fd4e4b7b8fdf92a77e94762c022b990ba07016e2da036",
+  "native_dimensions": [
+    813,
+    1935
+  ],
+  "native_bytes": 2019409,
+  "reason": "The substantive pullback gives both complete animals clear side margins, but the generator returned native 813x1935 (ratio 0.420155), outside the current native 9:20 ingestion tolerance. Preserve the artwork bytes and generate a true 9:20 recomposition; do not resize or misreport dimensions. Wet-looking road and small bead-like eyes remain review reservations. No thumbnail or crop panel was created for this rejected attempt.",
+  "local_native_archive": "build/artwork-rejections/410-attempt002/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "edit_input": {
+    "source_filename": "exec-c7746453-1f57-4eed-b2a5-4afcd925da82.png",
+    "sha256": "f25835462904d88da829016e1d5db7a8ba9a1c69b46eea3565d1017f11dd82b6",
+    "actually_inspected_before_edit": true
+  },
+  "next_action": "Generate saved attempt003 9:20 recomposition using this actually inspected native."
+}

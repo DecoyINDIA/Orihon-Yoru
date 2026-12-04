@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "scene_id": "406",
+  "attempt": 1,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-b7cdec77-d54e-4e29-9099-e561670d5ca4.png",
+  "native_sha256": "dbe59016e861f1b371a6b5a34ec190b58f4667c4534bcb5e1a59c307a2ec9ae1",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 1958404,
+  "reason": "Creator native-pixel preflight rejects the framing: the foreground left hand and coat and the distant right raised hand approach the native side edges. Their available clearance is insufficient for a normal 9:22 cover crop. The folded garments, separated figures and selectively lit club are promising, but the group needs a substantive camera pullback. No actual thumbnail or crop panel was inspected for this rejected attempt.",
+  "local_native_archive": "build/artwork-rejections/406-attempt001/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt002 edit of the actually inspected native and review it afresh."
+}

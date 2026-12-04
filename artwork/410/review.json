@@ -1,0 +1,394 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "410",
+  "scene_title": "A Road Small Enough",
+  "attempt": 3,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after authorized individual and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "fa795ea66cdcdd9d8024c5ea0622f54069413f1b332c6f69a92ff9cd05973590"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "native_masters": 5,
+        "actual_thumbnail_webps": 5,
+        "technical_crop_comparison_pngs": 15,
+        "total_distinct_images_directly_viewed": 25,
+        "method": "Each native, actual thumbnail and each 9:16, 9:20 and 9:22 comparison was directly opened with view_image, one image at a time. Both comparison panels were inspected. The 406 9:22 call that was initially truncated was repeated successfully before any candidate verdict was finalized.",
+        "technical_crop_status": "Technical Pillow views with the application's placement geometry; not Android screenshots or physical-device previews.",
+        "native_dimensions_all": [
+          841,
+          1870
+        ],
+        "thumbnail_dimensions_all": [
+          360,
+          800
+        ]
+      },
+      "independence": {
+        "created_or_generated_candidates": false,
+        "proposed_their_concepts": false,
+        "edited_their_pixels_or_focal_points": false,
+        "read_prompts_or_creator_assessments_before_judgment": false,
+        "read_prompts_or_creator_assessments_at_any_point_in_this_review": false,
+        "prior_attempts_viewed": false,
+        "blind_review": false,
+        "known_context": "The reviewer knows the Yoru mandate and earlier collection reviews. The judgment-free handoff exposed candidate IDs, titles, attempt numbers and geometry. Neither creator verdicts nor prompts were supplied or inspected. These exact candidates had not previously been reviewed by this reviewer.",
+        "rejection_authority": true,
+        "acceptance_quota": false
+      },
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "b94dfa3559181d29f7c93240dd77a5c62920557586775413a0f1680b08dc8c36"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+      "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "0c7661c38b589ed3e2b2df1044c692a2f4b03aab1d436dc9f896f9249b53b2d7"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1995576,
+      "sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1310354,
+      "sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61006,
+      "sha256": "3a5344ea737fcb00d9d8f6ff84213d41f6dd385799d042ad7c6e422e98b6ba3c"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Open layered tails, thin pale undersides, folded mustard patches and connected angular legs make both animals clear paper constructions. The raised road stripe and dark overlapping sheet ripples extend the medium to the setting.",
+    "overall_composition": "A strong diagonal road stripe leads between two different animal scales and through restricted light. The near curved tail answers the surrounding ripple rings without touching a frame edge.",
+    "material_craftsmanship": "Layer separation and broad thin body turns remain tactile; the heads and tiny eyes are smoother and more miniature-like than the body sheets. The wet road can look resin-coated despite visible sheet boundaries.",
+    "colour_sophistication": "Small mustard paper areas and one ivory stripe sit against charcoal road and cool rain light. The palette avoids a luminous organism or a saturated foliage surround.",
+    "spatial_relationships": "Two animal scales, a receding stripe and diminishing ripples create a low roadside depth. The far animal remains a separate readable shape in the actual thumbnail.",
+    "emotional_impact": "The small crossing bodies against an oversized road suggest vulnerability and quiet persistence without showing a vehicle, injury or staged danger.",
+    "originality": "The fictional composition uses only a broad rainy-night salamander-crossing premise from official National Park Service text. No reference images, exact species portrait or real site design were used.",
+    "visual_storytelling": "Both animals face along related crossing directions while rain is caught by a bounded roadside beam. This is an imagined animal encounter, not a validated migration diagram or scientific gait reconstruction.",
+    "after_dark_identity": "The visible rain within a narrow artificial light field, almost unlit road beyond and restrained reflection make night intrinsic without stars, a moon or a small sky window.",
+    "wallpaper_functionality": "Both complete visible animal silhouettes, long tails and feet remain inside all actual crops with generous margins. The bright stripe and mustard layers keep the main crossing legible at thumbnail size.",
+    "artistic_distinction": "The ordinary stripe becomes a monumental paper form at animal scale, turning a simple road into an intimate temporary passage.",
+    "collection_contribution": "Adds two terrestrial amphibian-inspired forms, a low road viewpoint and a strong graphic stripe without a foliage frame. Dark upper space and lower subjects still recur, and the rainy road remains a familiar night setting."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch008/410-attempt003/report.json",
+    "crop_report_sha256": "fcdbc1acd097e04566e190d48078098b571bd5ac808dd2fed89ab375afa13609",
+    "source_sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a",
+    "metadata_sha256_at_render": "7670366da359357f5101948f5dcc90e38e1e38306b9627969a4a5980115ec0fd",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "410-9x16-comparison.png",
+        "sha256": "76a3bc5186d4b723532debfeccbe0150be239d3e0bca03bae98a9821d91260ac",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "410-9x20-comparison.png",
+        "sha256": "4df6a14d18470def86e49e6d9ee7c877e4a4d3d0ec7385dad58ed2b948bec3e8",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "410-9x22-comparison.png",
+        "sha256": "a4d5117f4dd8d6e10f050fbeb366a5ba921b8dd5aaab0c4ad317f7285611cea6",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Both entire visible animals and their tails stay comfortably within the crop. The light fixture itself is removed, but the bounded beam and illuminated rain remain strong night cues; continuing foreground road is reduced.",
+      "9:20": "Near-native framing retains the tiny upper-right source, full crossing pair, diagonal stripe and several paper ripple rings.",
+      "9:22": "The full animals and tails retain substantial side clearance. A secondary part of the upper-right light is cropped, while its beam, rain and dark surroundings remain visible."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail preserves both animals, the complete near tail, mustard layers and long ivory stripe. Small toes and eye folds simplify; the restricted rain light remains legible despite dark road detail.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Historical provisional crop metadata; final approval text changes, while all image bytes and the reviewed focal point remain identical."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.1482627314814815
+  },
+  "reservations": [
+    "The small eyes and broad head surfaces are more miniature-like than the open layered bodies.",
+    "Wet highlights can make the road resemble resin, although its thin overlapping sheet boundaries remain visible.",
+    "The two animals share a related walking orientation; variation comes mainly from scale, tail shape and placement.",
+    "Dark upper space with lower subjects is still a broader collection recurrence, even with the strong diagonal stripe.",
+    "Visible limbs appear coherent, but occluded anatomy, exact species, real migration timing and physical paper buildability are not certified.",
+    "Dim-display detail, actual OEM cropping and icon overlap remain untested on physical devices.",
+    "The distant animal's toes and small body details disappear in the actual thumbnail.",
+    "Wet sheen and rain are more naturalistic than the folded animals/road, although the structural paper identity remains visible.",
+    "The strip-like body curves are smoother than the angular limbs; dark detail and reflection brightness have not been checked on a physical display.",
+    "Rain and wet sheen are more naturalistic than the paper animals; this is a mixed paper-diorama interpretation.",
+    "The far animal loses fine toe detail in the actual thumbnail, though its direction and body remain visible.",
+    "Repeated embossed road texture and ripple rings are stylized. Species-level anatomy and physical wet-paper durability are not certified."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "fef835c966d89008407e5d5bfa89e5e7cfcc1680913dd5584b194e1c9925b690",
+  "required_next_step": "Root independently checks and publishes the validated art batch. Physical-device limitations and the 730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "2bde10553bed75ab90b31c5e72c2a578ab80379d2d1c713127bdcb4d0f051375",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "f3b4b935f9ebd1239fc8c76dd2fc6967efe5a390e734fcca05f0777dedb4fe04",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The small eyes and broad head surfaces are more miniature-like than the open layered bodies.",
+    "Wet highlights can make the road resemble resin, although its thin overlapping sheet boundaries remain visible.",
+    "The two animals share a related walking orientation; variation comes mainly from scale, tail shape and placement.",
+    "Dark upper space with lower subjects is still a broader collection recurrence, even with the strong diagonal stripe.",
+    "Visible limbs appear coherent, but occluded anatomy, exact species, real migration timing and physical paper buildability are not certified.",
+    "Dim-display detail, actual OEM cropping and icon overlap remain untested on physical devices."
+  ],
+  "android_review_reservations": [
+    "The distant animal's toes and small body details disappear in the actual thumbnail.",
+    "Wet sheen and rain are more naturalistic than the folded animals/road, although the structural paper identity remains visible.",
+    "The strip-like body curves are smoother than the angular limbs; dark detail and reflection brightness have not been checked on a physical display."
+  ],
+  "root_review_reservations": [
+    "Rain and wet sheen are more naturalistic than the paper animals; this is a mixed paper-diorama interpretation.",
+    "The far animal loses fine toe detail in the actual thumbnail, though its direction and body remain visible.",
+    "Repeated embossed road texture and ripple rings are stylized. Species-level anatomy and physical wet-paper durability are not certified."
+  ],
+  "criteria_scope": "Original twelve criterion entries remain creator observations. Separate root and android assessments are retained in their unchanged authored records. Integration adds no new visual approval.",
+  "collection_review": {
+    "file": "catalogue/v4-batch008-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch008-root-overview.json",
+      "sha256": "0ad49382d7a122cde52a5d88085ffdc273b8b476099a3f7626593d24360bb306"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch008-independent-review.json",
+      "sha256": "35953a2e48ee651aa57d8b32122ae7ad987391bc6aaf9726e07ed246e30eeead"
+    },
+    "scope": "Root inspected five overviews and 30 selected pairs; android inspected five overviews and 46 selected pairs. These remain historical full-frame reviews, not new native-detail approval of all 49."
+  }
+}

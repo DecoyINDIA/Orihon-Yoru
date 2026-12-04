@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "batch": "v4-008",
+  "reviewer": "root",
+  "recorded_at_utc": "2026-12-04T11:10:56.061941+00:00",
+  "scope": "Independent package check after android_recovery_review performed deterministic integration. Root had previously reviewed the five candidate artworks and selected collection views; this package check adds no visual-inspection claims.",
+  "independent_of_integration": true,
+  "art_inventory_sha256": "b9d2d5528ff095f825d3dd4749b3cae1cf4ce90967eeb66480840bbe49ab59c4",
+  "frozen_art_entries_sha256": "b8f8dbc29ee932d75bbd9648c1af966cd834bb296fe45f9f977048172e04f770",
+  "files_checked": 96,
+  "image_files_decoded_and_hash_checked": 15,
+  "text_records_frozen": 81,
+  "validated_source_dependencies": 247,
+  "unchanged_protected_inputs_checked": 705,
+  "bound_review_provenance_and_archive_files": 25,
+  "source_dependency_scope": "Catalogue plus metadata/review/master/wallpaper/thumbnail for all49 and the inherited037 source-native image. Five preceding publication metadata annotations are explicit required additions outside this art-only whitelist.",
+  "source_dependencies_preserved": true,
+  "root_and_creator_authored_evidence_preserved": true,
+  "new_wallpapers_pixel_identical_to_masters": true,
+  "isolated_validation": {
+    "approved": 49,
+    "provisional": 0,
+    "errors": [],
+    "matches_retained_report_exactly": true,
+    "report": "production/evidence/v4-008-asset-validation.json",
+    "sha256": "e97099ed043d785dcc1839a5e693bcabde205ebae1e879bd2e660de4cc1dcc4e",
+    "both_modes_seconds": 13.086
+  },
+  "strict_release_validation": {
+    "required": 730,
+    "approved": 49,
+    "remaining": 681,
+    "errors": [
+      "Release requires 730 approved artworks; found 49",
+      "Release catalogue must contain all 730 distinct completed identities"
+    ],
+    "only_collection_completeness_failed": true
+  },
+  "attempts": {
+    "total": 8,
+    "accepted_originals": 5,
+    "rejected": 3,
+    "rejected_native_images_excluded_from_publication": true
+  },
+  "protected_lighthouse_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "blocking_findings": [],
+  "publication_state": "Frozen locally; no remote upload, tree, commit or publication is claimed by this check.",
+  "limitations": [
+    "No new device, physical-display, global-originality or native-detail recertification of the previous collection.",
+    "Root additions, exact publication tree, remote branch refresh and fetched-byte verification remain necessary."
+  ]
+}

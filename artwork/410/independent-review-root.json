@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "410",
+  "attempt": 3,
+  "title": "A Road Small Enough",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:48:54.453103+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful native, actual thumbnail and three technical crop displays; independent frozen-hash, decode, focal geometry and RGBA checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1995576,
+      "sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1310354,
+      "sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61006,
+      "sha256": "3a5344ea737fcb00d9d8f6ff84213d41f6dd385799d042ad7c6e422e98b6ba3c",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "7670366da359357f5101948f5dcc90e38e1e38306b9627969a4a5980115ec0fd",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch008/410-attempt003/report.json",
+    "report_sha256": "fcdbc1acd097e04566e190d48078098b571bd5ac808dd2fed89ab375afa13609",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch008/410-attempt003/410-9x16-comparison.png",
+        "sha256": "76a3bc5186d4b723532debfeccbe0150be239d3e0bca03bae98a9821d91260ac",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "Both animals and complete tails remain within the view. The lamp itself leaves the frame, but the rain beam and reflection retain night context."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch008/410-attempt003/410-9x20-comparison.png",
+        "sha256": "4df6a14d18470def86e49e6d9ee7c877e4a4d3d0ec7385dad58ed2b948bec3e8",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "Near-native framing preserves the animals, long stripe and partial edge-entering light source."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch008/410-attempt003/410-9x22-comparison.png",
+        "sha256": "a4d5117f4dd8d6e10f050fbeb366a5ba921b8dd5aaab0c4ad317f7285611cea6",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "Both animals remain complete after side trimming. The stripe continues beyond the frame intentionally, with its crossing relationship intact."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Two small dark-and-ochre amphibian forms cross a broad ivory road stripe. Their scale against the roadway makes a modest passage feel consequential.",
+    "Their bodies are built from curved, layered paper strips, with thin returned tails and separate folded legs and toes; the road is also assembled from overlapping sheets.",
+    "Rain, lamp reflection and a broad dark upper field express nocturnal weather while the diagonal stripe guides the eye through the animals."
+  ],
+  "reservations": [
+    "Rain and wet sheen are more naturalistic than the paper animals; this is a mixed paper-diorama interpretation.",
+    "The far animal loses fine toe detail in the actual thumbnail, though its direction and body remain visible.",
+    "Repeated embossed road texture and ripple rings are stylized. Species-level anatomy and physical wet-paper durability are not certified."
+  ],
+  "criteria": {
+    "origami_authenticity": "Layered curved strips, returned tail edges and separate folded feet define both animals.",
+    "overall_composition": "A broad diagonal stripe links the nearer animal to a smaller companion and leaves an extensive dark field above.",
+    "material_craftsmanship": "Thin edges and overlapping body bands provide material separation, while wet lighting emphasizes the sheet road.",
+    "colour_sophistication": "Ochre markings and an ivory stripe are restrained accents within charcoal rain.",
+    "spatial_relationships": "Animal scale change, receding stripe and distant reflection provide depth without a mountain or aperture.",
+    "emotional_impact": "Small bodies crossing a vast wet road suggest vulnerability and persistence.",
+    "originality": "A distinct current two-animal road crossing; the theme of nocturnal animal movement is shared with earlier works.",
+    "visual_storytelling": "The aligned animals, stripe and rain imply a crossing in progress.",
+    "after_dark_identity": "Overhead artificial illumination, black surroundings and wet reflections make night explicit.",
+    "wallpaper_functionality": "Both animals and their tails remain complete in every crop; the distant fine toes simplify in the thumbnail.",
+    "artistic_distinction": "Soft curved paper construction provides a different animal vocabulary from sharply faceted creatures.",
+    "collection_contribution": "Adds a close roadway ecosystem and understated motion; compare existing animals, habitats and diagonal ground planes."
+  },
+  "collection_condition": "Individual-artwork approval only. Count advancement requires collection comparison, technical validation and catalogue integration. Publication is a separate verified state.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or demonstrated physical folding sequence.",
+    "Technical comparisons use Pillow filtering and matching crop geometry; they are not Android screenshots or proof of every launcher, OLED response or clock layout.",
+    "This record changes no artwork pixels, metadata or catalogue status."
+  ]
+}

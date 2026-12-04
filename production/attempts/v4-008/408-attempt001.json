@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-008",
+  "scene_id": "408",
+  "attempt": 1,
+  "title": "The Crossing Between Hours",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-f70b78dd-367d-4ef1-8498-9d5406a40e30.png",
+  "native_sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2172823,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "original_prompt": {
+    "file": "production/research/v4-008-prompts/408-attempt001.txt",
+    "sha256": "a955f752c9a7735ee6677a14d3dd2b33c4f2d5ab4d19d56db5f508e2a72119f3"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "a955f752c9a7735ee6677a14d3dd2b33c4f2d5ab4d19d56db5f508e2a72119f3",
+    "original_record": "production/research/v4-008-prompts/408-attempt001.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-008",
+    "scene_ids": [
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "remote_main_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 controls730 originals and5–10 accepted-art batches; protected013 unchanged.",
+    "recording_scope": "New provisional406–410 only. Root owns ledger acknowledgement and publication."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/408/provenance.json",
+    "sha256": "8e4a2a7dc61ea212aba054445c1aa2f9b518d70e3f53d9f8114438be3074aa70"
+  },
+  "processing": {
+    "file": "artwork/408/processing.json",
+    "sha256": "08c1710b57c1e8cb1083bc42e054d00fba7bebd21c57068d0edbd380d898c7f0"
+  },
+  "creator_review": {
+    "file": "artwork/408/creator-review.json",
+    "sha256": "348d6bf900730b48306b2f69ee711380112d964a1bf25626d167f8e1c2c5445f",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/408/review.json",
+    "sha256": "c912d9de3487fd3f36e23b6a0df0a0fb1bb833681384d3cc04e23250cb09db84",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "independent_root_review": {
+    "file": "artwork/408/independent-review-root.json",
+    "sha256": "7cad4f4540345cd384ed5a3a1b3fa689ef1bfd2552b3abc6d5fdb398dfcba02b",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_android_review": {
+    "file": "artwork/408/independent-review-android.json",
+    "sha256": "a613c8cdb25be3d1a6e671988f69adb308c003eca9249bf78daa796d5e9cfa79",
+    "verdict": "pass_with_reservations",
+    "source_report": "production/evidence/v4-008-independent-android-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/408/provisional-records.json",
+    "sha256": "758c4184284aa03707938d52b45005aa4b11a43c75ad003b151eadf76c853ead"
+  },
+  "final_metadata_sha256": "ffc9fe12e66636188abf497e6d47e0f74dda406d93005df26cf2589006515874"
+}

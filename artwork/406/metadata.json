@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "406",
+  "title": "Three Beats After Midnight",
+  "concept": "Three folded-paper dancers inhabit a selectively lit subterranean dance floor.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T10:20:38.450373+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root exact-image challenges, and separately scoped collection comparisons. All reservations and original evidence remain recorded."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1769523,
+    "sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1236032,
+    "sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 45428,
+    "sha256": "754f4375ca09fcd6243dcc548212feb772cb72fba24a11b5cd6ce249b681deed"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "409",
+  "attempt": 1,
+  "title": "Before the City Wakes",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:48:54.199956+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful native, actual thumbnail and three technical crop displays; independent frozen-hash, decode, focal geometry and RGBA checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2781358,
+      "sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1776654,
+      "sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 85912,
+      "sha256": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "934fc9c2f5cba47f11fa743473d93263a27a1d34f4c98a89dbf95142dd1fe5f1",
+  "framing": {
+    "focal_point": [
+      0.49,
+      0.4
+    ],
+    "report": "build/reports/v4-crops/batch008/409-attempt001/report.json",
+    "report_sha256": "3791c1fb48cc656abf8150d28923ea305b43a79d6d1b4713f4490eb5e9c6e359",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch008/409-attempt001/409-9x16-comparison.png",
+        "sha256": "bd7e3060178ca6efba63323227f7b92852662aadbb3cd8890e193d85c2af0ba0",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.49,
+            0.4
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.28537455410224766,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.4444444444444265,
+            841.0,
+            1495.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.4444444444444265,
+            "right": 0.0,
+            "bottom": 374.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The y0.40 framing retains the whole lamp and bracket while keeping both wheels, cape and parcels inside the frame. The centre comparison cuts the top lamp."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch008/409-attempt001/409-9x20-comparison.png",
+        "sha256": "241a5c04a0415370a5489547124f6f95271a3f0b5048e452fe0f74920bb115f4",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.49,
+            0.4
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            841.0,
+            1868.888888888889
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 1.1111111111110858
+          },
+          "upscaled": false
+        },
+        "assessment": "Near-native framing retains the whole principal subject, lamp and long lower shadow."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch008/409-attempt001/409-9x22-comparison.png",
+        "sha256": "cfb0417b8334168c21a97ca5ed7d0d6aaaee37ffee4de7021d049e5e4c0436b3",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.49,
+            0.4
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -20.887058823529458,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            29.590000000000064,
+            -0.0,
+            794.59,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 29.590000000000064,
+            "top": 0.0,
+            "right": 46.40999999999997,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The complete rider and bicycle remain clear of the side crop. The lamp outer right corner is clipped; the luminous source and beam remain recognizable, a nonblocking secondary-edge reservation."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "A chartreuse folded cape gives a lone delivery rider a strong silhouette against closed grey and red shopfronts.",
+    "The rider has clear hood, sleeve and trouser folds; the bicycle uses layered paper strips, folded rims and angular framing, with two folded parcels in a rear tray.",
+    "The bright overhead lamp, shut storefronts and long projected bicycle shadow create a credible before-opening urban narrative."
+  ],
+  "reservations": [
+    "The road and broad architectural planes are less explicitly folded than the rider and bicycle.",
+    "The upper lamp competes with clock placement; its outer right corner is trimmed in9:22, while the lamp, bracket and beam relationship remains legible.",
+    "The small spokes and hand folds simplify at thumbnail size. This is not a mechanically certified bicycle or an anatomical reconstruction."
+  ],
+  "criteria": {
+    "origami_authenticity": "The cape, hood, limbs, parcels and layered strip-built bicycle carry clear paper construction.",
+    "overall_composition": "A strong diagonal cape and bicycle silhouette sit below receding shutters, with a long shadow extending into open foreground.",
+    "material_craftsmanship": "Folded rims, thin frame strips and parcel flaps are visible; road texture is more representational.",
+    "colour_sophistication": "Chartreuse supplies one strong accent against charcoal, ivory and restrained red masonry.",
+    "spatial_relationships": "The nearest rider, diminishing shop bays and projected shadow establish depth and scale.",
+    "emotional_impact": "The lone working figure suggests an early, quiet journey before the city opens.",
+    "originality": "A distinct current bicycle-delivery scene; related urban travel works require comparison.",
+    "visual_storytelling": "Two parcels, closed shutters and the forward riding pose explain the scene without text.",
+    "after_dark_identity": "An isolated street lamp and deeply shadowed unopened street support the after-dark reading.",
+    "wallpaper_functionality": "Rider, cape, parcels and both wheels remain complete in every crop; secondary lamp clipping is acknowledged.",
+    "artistic_distinction": "Delicate paper wheel construction and a moving cape provide complementary forms of craft.",
+    "collection_contribution": "Adds ordinary night work and cycling; compare prior rainy streets, transport routes and folded clothing."
+  },
+  "collection_condition": "Individual-artwork approval only. Count advancement requires collection comparison, technical validation and catalogue integration. Publication is a separate verified state.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or demonstrated physical folding sequence.",
+    "Technical comparisons use Pillow filtering and matching crop geometry; they are not Android screenshots or proof of every launcher, OLED response or clock layout.",
+    "This record changes no artwork pixels, metadata or catalogue status."
+  ]
+}

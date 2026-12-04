@@ -1,0 +1,895 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-04T10:51:53.243876+00:00",
+  "reviewer": "/root/android_recovery_review",
+  "independence": "Creation-independent, not blind: the reviewer did not propose or create 406-410, but has completed their exact individual visual reviews and knows the earlier collection. The current collection challenge retained authority to reject or reopen any candidate despite those individual passes.",
+  "scope": "Full-frame overview and targeted-pair comparison of the exact 44-work approved catalogue plus provisional 406-410. This is not a new native-detail reapproval of the full collection.",
+  "verdict": "No collection-level rejection or reopening for exact candidates 406-410. Each makes a materially distinct contribution on the reviewed full-frame pixels, with the stated motif/layout reservations.",
+  "authority_and_limits": "Rejection authority remained available. The individual passes did not determine this collection verdict. This report does not promote provisional status, establish owner approval or authorize publication.",
+  "counts": {
+    "approved": 44,
+    "provisional": 5,
+    "total": 49,
+    "computed_pairs": 1176,
+    "human_targeted_pairs": 46,
+    "overview_sheets_viewed": 5,
+    "pair_sheets_viewed": 12
+  },
+  "scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "067",
+    "259",
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "373",
+    "374",
+    "375",
+    "376",
+    "378",
+    "379",
+    "380",
+    "381",
+    "382",
+    "383",
+    "384",
+    "385",
+    "386",
+    "387",
+    "388",
+    "389",
+    "390",
+    "391",
+    "392",
+    "393",
+    "394",
+    "395",
+    "396",
+    "397",
+    "398",
+    "399",
+    "400",
+    "401",
+    "402",
+    "403",
+    "404",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410"
+  ],
+  "source_active_catalogue_sha256": "3dc9680a7a0b2158bbd90e83fb64fd825de1eeaddc216df5ddf6b4c3c3c693ea",
+  "exclude_all_nonselected_scene_ids": true,
+  "later_creation_scope_explicitly_excluded": [
+    "411",
+    "412",
+    "413",
+    "414",
+    "415"
+  ],
+  "computational_screen": {
+    "exact_encoded_duplicate_groups": [],
+    "exact_decoded_pixel_duplicate_groups": [],
+    "selection": "Every first-two whole-frame and lower-three-quarters neighbor for each candidate (16 unique pairs), plus 30 distinct structural/semantic comparisons selected after all five overview sheets were viewed.",
+    "all_pairs": {
+      "file": "all-pairs.json",
+      "sha256": "8eaa0ed3ec359eb24398d70be330eb4f24f6c2efedadc41a5fa73ea5dd95b091",
+      "count": 1176
+    },
+    "interpretation": "1,176 computed comparisons nominate neighbors and check exact matches. The reviewer viewed all 49 works in overview and the 46 named pairs side by side, not every computed pair. Rankings and absent exact matches are not global originality proof."
+  },
+  "rendering_scope": "Complete processed wallpaper frames uniformly downscaled to a maximum 180x400, with labels outside the art. These are not actual app thumbnails, phone crops or new native-detail examinations of every work.",
+  "candidate_verdicts": [
+    {
+      "scene_id": "406",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "Extroverted group movement and saturated cobalt room lighting add a distinct performance expression. The receding trio is materially different from 379's linked duet and 403's empty theatre.",
+      "reservation": "The large folded ceiling, low human grouping and bright fixtures share a layout family with 408 and, more loosely, 398. The group choreography, figure scale and lighting currently provide enough distinction."
+    },
+    {
+      "scene_id": "407",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "Negative footprint relief makes absence and erasure the organizing idea. It differs from 402's incidental paw trail, 380's isolated wave, 384's glowing fissure and 405's boat-led channel.",
+      "reservation": "Dark folded ground and a narrow luminous route are recurring devices. The footprints' dominant scale, close viewpoint and tide action supply the distinction; the far prints remain subtle in reduced views."
+    },
+    {
+      "scene_id": "408",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "Close human companionship and rest add a different emotional role from dancing, solitary sleep, work or distant vehicle travel. The joined heads, large figures, bag and sea context carry that distinction.",
+      "reservation": "Muted human figures beneath a conspicuous paper roof and motivated light recur in 398/406. Retain awareness of that family; the different roof geometry, posture, intimacy and occupied scale are material differences here."
+    },
+    {
+      "scene_id": "409",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "A large courier, pale paper bicycle, cargo and lime cape create a human-powered delivery expression distinct from the tram, umbrella crossing, small boat, empty market and hanging laundry.",
+      "reservation": "Night travel, shutters and artificial light already form a substantial collection family. The larger rider and wheel structure distinguish this work. Its individual 9:22 secondary-lamp crop reservation remains unchanged by this full-frame review."
+    },
+    {
+      "scene_id": "410",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "A near-ground wildlife crossing on a graphic road stripe introduces exposure to a human environment. It differs from sheltered frog/badger scenes, vertical gecko/cicada subjects, the reflected deer and enclosing kelp habitat.",
+      "reservation": "Small animals, diagonal paths, rain and broad dark upper fields recur. Here the open road, low paired bodies, single stripe and cool reflected beam materially alter their relationship. The more naturalistic wet sheen remains the individual material reservation."
+    }
+  ],
+  "collection_observations": [
+    "The new batch expands night meaning through performance lighting, luminous tide, sheltered human travel, street work and rain-exposed wildlife. None needs a star field to establish its principal nocturnal relationship.",
+    "Repeated motifs are present and explicitly challenged: folded roofs around people, artificial lights near the upper frame, a dark quiet field over smaller subjects, diagonal routes, rain and animal habitats. They are not treated as automatic originality or automatic duplication.",
+    "The clearest shared formal family is 398/406/408: humans, a conspicuous folded ceiling and localized light. Current differences in ceiling geometry, figure scale, group relationship, action and palette are substantial enough to retain each. Future work should continue to vary that organization rather than relying on a new subject alone.",
+    "409 and 410 both use an upper-right artificial light and a road. The rider's built street and hard shadow versus the animals' open wet plane and stripe provide different scale and emotion; the common light placement remains visible as a batch-level watchpoint.",
+    "Computational neighbors often connect unrelated silhouettes or tonal fields, such as a wheel and footprints or a bloom and dancers. All first-two candidate neighbors were actually compared, and semantic/structural comparisons were added rather than treating the rankings as decisions."
+  ],
+  "overview_sheets": [
+    {
+      "file": "overview-001.png",
+      "sha256": "14ca6a7cff01ca8592e0db6d0393829ee88310375f52eba713e9ef3ccec5abb8",
+      "scene_ids": [
+        "001",
+        "013",
+        "037",
+        "061",
+        "067",
+        "259",
+        "367",
+        "368",
+        "369",
+        "370"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "815b5931b75ef80d53a097a53dd1258114e76398bad51beb24207f781ee070b3",
+      "scene_ids": [
+        "371",
+        "372",
+        "373",
+        "374",
+        "375",
+        "376",
+        "378",
+        "379",
+        "380",
+        "381"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "63eefbf5beb12a144ccd0db808fbf98affa741077085e9b9d6d122b3229f1642",
+      "scene_ids": [
+        "382",
+        "383",
+        "384",
+        "385",
+        "386",
+        "387",
+        "388",
+        "389",
+        "390",
+        "391"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-004.png",
+      "sha256": "e716726d6036fb2a0d16d7669a102e19f314a3d7115febc2178468e96f11b894",
+      "scene_ids": [
+        "392",
+        "393",
+        "394",
+        "395",
+        "396",
+        "397",
+        "398",
+        "399",
+        "400",
+        "401"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-005.png",
+      "sha256": "495f2fa4304ecaae5da0a1e9e5f98412b5a34daee3c4b4ffdff74b9103840c8e",
+      "scene_ids": [
+        "402",
+        "403",
+        "404",
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410"
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "targeted_sheets": [
+    {
+      "file": "targeted-pairs-001.png",
+      "sha256": "befd9c190d49013a4564a1dd07d28cdd97bcc4c57a803c8e59498643f2fa23a5",
+      "pairs": [
+        {
+          "a": "259",
+          "b": "406"
+        },
+        {
+          "a": "399",
+          "b": "406"
+        },
+        {
+          "a": "397",
+          "b": "406"
+        },
+        {
+          "a": "061",
+          "b": "407"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-002.png",
+      "sha256": "78ac5d3db4e31bcb3a85eed78466caa6520ae326b33e4904cb3a7b1b975ef5c2",
+      "pairs": [
+        {
+          "a": "369",
+          "b": "407"
+        },
+        {
+          "a": "367",
+          "b": "407"
+        },
+        {
+          "a": "388",
+          "b": "408"
+        },
+        {
+          "a": "367",
+          "b": "408"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-003.png",
+      "sha256": "7deeec6ccc24d9001c408771ef68a086a8512dd541cd8d38f043af989d54d5e5",
+      "pairs": [
+        {
+          "a": "382",
+          "b": "408"
+        },
+        {
+          "a": "379",
+          "b": "408"
+        },
+        {
+          "a": "382",
+          "b": "409"
+        },
+        {
+          "a": "380",
+          "b": "409"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-004.png",
+      "sha256": "5fed2b2f421967f739912be9aa823a22c9474d9538eb85e13546ec4060265d43",
+      "pairs": [
+        {
+          "a": "394",
+          "b": "410"
+        },
+        {
+          "a": "001",
+          "b": "410"
+        },
+        {
+          "a": "383",
+          "b": "410"
+        },
+        {
+          "a": "389",
+          "b": "410"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-005.png",
+      "sha256": "013091ef7766ad0704144251a24f65969ca884eb7beb84f875db7775070e33ac",
+      "pairs": [
+        {
+          "a": "379",
+          "b": "406"
+        },
+        {
+          "a": "403",
+          "b": "406"
+        },
+        {
+          "a": "398",
+          "b": "406"
+        },
+        {
+          "a": "406",
+          "b": "408"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-006.png",
+      "sha256": "908ec7e86e6e00865eb6351c911e2db434a9e271a743993df80b25ebe2c9c7dd",
+      "pairs": [
+        {
+          "a": "402",
+          "b": "407"
+        },
+        {
+          "a": "380",
+          "b": "407"
+        },
+        {
+          "a": "384",
+          "b": "407"
+        },
+        {
+          "a": "405",
+          "b": "407"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-007.png",
+      "sha256": "813db0e06af8889181a9fd86c480c28b69377303d855c80dbeab7a57a9fc2db7",
+      "pairs": [
+        {
+          "a": "407",
+          "b": "410"
+        },
+        {
+          "a": "381",
+          "b": "408"
+        },
+        {
+          "a": "369",
+          "b": "408"
+        },
+        {
+          "a": "397",
+          "b": "408"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-008.png",
+      "sha256": "0befacb8a71105544e368033f6b314a4f5d79fdcf34db7a20396444a6a02d612",
+      "pairs": [
+        {
+          "a": "398",
+          "b": "408"
+        },
+        {
+          "a": "405",
+          "b": "408"
+        },
+        {
+          "a": "408",
+          "b": "409"
+        },
+        {
+          "a": "369",
+          "b": "409"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-009.png",
+      "sha256": "87b9b3d5a2358975d3c0007d0bae3d6f36e33a13183723f80bdef89e6c2b3be5",
+      "pairs": [
+        {
+          "a": "397",
+          "b": "409"
+        },
+        {
+          "a": "405",
+          "b": "409"
+        },
+        {
+          "a": "372",
+          "b": "409"
+        },
+        {
+          "a": "061",
+          "b": "409"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-010.png",
+      "sha256": "30587d923f0551fa4adba321238325165a272730d14c8ce7a0cc235d15618b56",
+      "pairs": [
+        {
+          "a": "394",
+          "b": "409"
+        },
+        {
+          "a": "376",
+          "b": "410"
+        },
+        {
+          "a": "385",
+          "b": "410"
+        },
+        {
+          "a": "382",
+          "b": "410"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-011.png",
+      "sha256": "ddcf2dbe0e0ec1c7ce3737096d8f2c09b748f7c52242299917a8ee58a718fd16",
+      "pairs": [
+        {
+          "a": "396",
+          "b": "410"
+        },
+        {
+          "a": "402",
+          "b": "410"
+        },
+        {
+          "a": "395",
+          "b": "410"
+        },
+        {
+          "a": "370",
+          "b": "410"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-012.png",
+      "sha256": "6a33e2d82f25b25817f01b6f767a6801e0a9f416f5d65ca010276fac1fce9910",
+      "pairs": [
+        {
+          "a": "397",
+          "b": "410"
+        },
+        {
+          "a": "409",
+          "b": "410"
+        }
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "exact_pairs_actually_viewed": [
+    {
+      "a": "259",
+      "b": "406",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 1,
+      "observation": "The pale flower and dancers both make a bright cluster within a dark portrait, which explains a coarse neighbor relation. A single radial bloom with an isolated stem differs clearly from three receding bodies, lit floor pools and a constructed performance room.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "399",
+      "b": "406",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 2,
+      "observation": "Large folded planes occupy much of both frames. 399 organizes curved storm folds around a vertical lightning path and tiny distant buildings; 406 uses repeated ceiling/wall pleats and rectangular lights to stage a human trio. Their scale, light source and action differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "397",
+      "b": "406",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 3,
+      "observation": "Both use three coloured human presences in a diagonal arrangement. 397 shows overhead umbrellas and separate walkers on wet road markings; 406 exposes full bodies performing coordinated gestures in a frontal room. The three-beat rhythm is a real shared device, but the expression is distinct.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "061",
+      "b": "407",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 4,
+      "observation": "The low grayscale distance does not imply a shared subject or composition. The fixed radial chariot wheel within a facade differs from a diagonal series of concave footprints at an advancing water edge. The cyan erasure narrative has no wheel counterpart.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "369",
+      "b": "407",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 1,
+      "observation": "Both have a receding curved route and a concentrated light. The tram occupies an enclosed warm urban street, whereas 407 is a close view of negative footprint relief and a cool tide with no building or vehicle. The full-frame shapes and stories remain distinct.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "367",
+      "b": "407",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 2,
+      "observation": "Repeated edges and a curved progression occur in the library steps and shoreline planes. 367 leads toward an empty chair and warm reading light inside architecture; 407 follows fading bodily traces in sand beside cyan water. The low lower-region hash is not an artistic duplicate.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "388",
+      "b": "408",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 3,
+      "observation": "Both surround dark space with paper architecture. 388 turns interlocking planes around a radial sky opening; 408 uses linear canopy/posts and an open sea behind large joined human figures. The dominant geometry and emotional subject differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "367",
+      "b": "408",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 4,
+      "observation": "Quiet seating and folded interiors form a shared family. The library's small empty chair and warm descending shelves emphasize absence, while 408's close occupied bench, cool sea and leaning heads emphasize companionship. Their focal scale and spatial paths differ materially.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "382",
+      "b": "408",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 1,
+      "observation": "Diagonal paper structure and a grouped focal zone produce a computational neighbor, but a receding ant procession on leaves is unlike a large seated pair beneath a canopy. Subject, scale, palette and human contact distinguish 408.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "379",
+      "b": "408",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 2,
+      "observation": "Both portray a pale/plum human pair. In 379, separated bodies join by extended hands during a dance in open floor space; in 408, bodies sit closely together and one head rests on a shoulder beside a travel bag. The shift in pose, scale, enclosure and emotion is substantial, not a recolouring.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "382",
+      "b": "409",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 3,
+      "observation": "Both can be read as carrying something along a route, and both have a sharply coloured folded form. Ants carrying red leaf pieces in a dark macro habitat differ from a large green-cloaked cyclist carrying parcels through shuttered architecture. Their bodies, paths and spatial scales are distinct.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "380",
+      "b": "409",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 4,
+      "observation": "The wave and courier contain angular green forms in darker fields. A single curling water mass with an open upper field is structurally unlike the pale bicycle, rider, boxes and built street. This is a coarse descriptor neighbor without a corresponding repeated expression.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "394",
+      "b": "410",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 1,
+      "observation": "Yellow/pale elements within a dark vertical field are the main coarse similarity. The upward view of billowing laundry between walls differs from a low wet-road view of two animals and a diagonal stripe. The air/ground relationship and viewpoints are opposite.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "001",
+      "b": "410",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 2,
+      "observation": "Both place a journey within a large dark setting. A warm locomotive on a curving hillside rail and two small animals crossing a straight road marking have different scale, geometry and stakes. The recurring quieter upper field is a composition-family watchpoint, not evidence of a variant.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "383",
+      "b": "410",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 3,
+      "observation": "Both concern small creatures at night, but 383 is a close vertical emergence from a shell on a trunk. 410 places two horizontal animal silhouettes across an exposed wet road. The axes, habitat and narrative event differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "389",
+      "b": "410",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 4,
+      "observation": "Animal movement is shared, but a large bat sweeping through an enclosing forest arc is not repeated by two grounded animals on a bare road. Purple vegetation, wing silhouette and flight depth differ from black rain, a pale stripe and low bodies.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "379",
+      "b": "406",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 1,
+      "observation": "Direct dance-family challenge: 379 has a linked duet, a broad skirt and a restrained purple room; 406 has three separate tailored figures receding through cobalt light with different raised limbs. Private shared contact and energetic group choreography produce different compositions and emotions.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "403",
+      "b": "406",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 2,
+      "observation": "The performance setting is shared. 403 is an empty circular theatre organized by red seating bands and an open sky, while 406 is an occupied linear room organized by bodies, wall pleats and blue fixtures. Presence versus aftermath and circular versus receding geometry distinguish them.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "398",
+      "b": "406",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 3,
+      "observation": "Both place people beneath conspicuous folded ceilings. The baker's single task, warm oven and fan-like vault differ from the trio's poses, long parallel room and saturated blue lights. The architectural paper vocabulary is a recurring family, but the action and geometry are materially different.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "406",
+      "b": "408",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 4,
+      "observation": "This is the closest new formal family: folded overhead architecture, bright fixtures, people below and a foreground floor. 406 uses three smaller separated moving bodies and cobalt pools; 408 uses a much closer joined pair, one white hanging light, a bag and an open sea. Motion versus rest and different figure scale justify retaining both, while the shared layout remains a specific watchpoint.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "402",
+      "b": "407",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 1,
+      "observation": "Both contain tracks, but 402's small paw trail leads to a present animal framed by a warm burrow. In 407, larger human-like footprints are the primary subject and the walker is absent while water erases the marks. Relief, scale and narrative role differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "380",
+      "b": "407",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 2,
+      "observation": "Folded water is shared. 380 isolates a tall curling green breaker below an open field; 407 flattens the action into a shore edge crossing sand and concave prints throughout the frame. The water's role changes from dominant natural form to an agent of erasure.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "384",
+      "b": "407",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 3,
+      "observation": "A luminous route through dark folded ground recurs. 384's red fissure zigzags from a distant volcanic horizon through angular terrain; 407's cyan light follows a close shore and repeated footprints without a sky horizon. It is not a colour variant because the relief, scale and human trace reorganize the picture.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "405",
+      "b": "407",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 4,
+      "observation": "Both use folded water and a diagonal route. 405 is a blue urban channel with a small positive red boat and converging walls; 407 is a sand/water boundary whose negative footprints carry the story. Shape, colour hierarchy and viewpoint remain distinct.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "407",
+      "b": "410",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 1,
+      "observation": "Both examine wet ground and a journey close to the surface. 407 follows an absent walker's fading marks along a cyan shoreline, while 410 shows present animals crossing a pale road stripe under rain. The main diagonals, light source and presence/absence relationship differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "381",
+      "b": "408",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 2,
+      "observation": "Rest is shared, but 381 isolates one curled sleeper on a low bed in a nearly empty room. 408 enlarges a seated pair and makes shoulder contact, shelter and shared travel the focus. The emotional relationship and framing are not interchangeable.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "369",
+      "b": "408",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 3,
+      "observation": "Both suggest night travel. The tram is viewed externally within a warm street recession; the seated pair is close inside an illuminated shelter with dark water beyond. Vehicle-led distance and human-led intimacy create different contributions.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "397",
+      "b": "408",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 4,
+      "observation": "Both involve people on a journey. Overhead umbrellas conceal three separate walkers in 397, while the close heads and hands of two resting companions define 408. Viewpoint, number, posture and contact differ despite some related muted clothing colours.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "398",
+      "b": "408",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 1,
+      "observation": "Muted people, a large folded roof and a pool of light recur. 398's standing baker works across a table toward a warm oven; 408's larger seated pair rests beneath a linear canopy beside the sea. The shared interior family is visible, but task, posture, roof geometry and relational emotion are different.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "405",
+      "b": "408",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 2,
+      "observation": "Dark-water crossing connects the narratives, but 405's small red boat is dwarfed by a folded city channel. In 408, the occupants are large, close and still, with a water horizon as context. The picture is reorganized around human contact rather than vessel passage.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "408",
+      "b": "409",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 3,
+      "observation": "Both new works use pale constructed objects, grey surroundings and motivated overhead lighting. A close grey/plum seated pair and shelter differs from a lone lime-cloaked rider, pale wheels and shuttered street. Still companionship and active delivery provide distinct expressions, though spotlighted human scenes are a recurring batch family.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "369",
+      "b": "409",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 4,
+      "observation": "A single vehicle traversing an otherwise quiet city is a direct shared motif. The small warm tram on a curved rain street differs from the larger side-view rider, green cape, parcels and exposed wheel structure in 409. The visible 409 pavement/light reads more matte and shadow-driven; no active rain is assumed merely from the comparison theme.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "397",
+      "b": "409",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 1,
+      "observation": "397 uses an overhead view, three umbrellas and repeated crossing stripes; 409 uses a lower side view and one large courier/bicycle against shopfronts. Human night travel recurs, but the silhouettes, scale and geometry differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "405",
+      "b": "409",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 2,
+      "observation": "A coloured moving focal object sits within a receding urban route in both. The red boat is small within dominant blue folded water and walls; the green rider and pale bike occupy much more of the frame and cast a strong street shadow. This is not a vehicle substitution within an otherwise repeated composition.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "372",
+      "b": "409",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 3,
+      "observation": "Closed shop rhythms and concentrated artificial light recur. 372's empty wet market centers a small warm kettle/light and its reflection; 409's street contains a large moving courier with cargo and a white lamp casting hard shadows. Presence, light temperature, surface and focal scale differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "061",
+      "b": "409",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 4,
+      "observation": "Radial paper wheels are shared structural vocabulary. The chariot wheel is a large stationary architectural subject, while two much thinner bicycle wheels support a complete rider/cargo action. The surrounding construction, wheel treatment and composition differ; no asset-reuse claim is inferred.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "394",
+      "b": "409",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 1,
+      "observation": "Bright folded clothing against shuttered architecture recurs. 394 suspends yellow/white garments in a tall upward view and lets wind imply absent occupants; 409 attaches the lime cape to a visible rider moving across a lower street view. The clothing has a different scale and narrative role.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "376",
+      "b": "410",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 2,
+      "observation": "This is a meaningful rain/animal-family comparison. The frog waits beneath a leaf and drop beside a basin; 410 exposes two long-tailed creatures crossing a road stripe under an overhead beam. Shelter and waiting differ from exposed passage, and the basin/leaf framing differs from the open diagonal road.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "385",
+      "b": "410",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 3,
+      "observation": "Animal movement over a reflective dark surface is shared. 385's tall solitary pale deer and mirrored body form a vertical composition; 410 uses two low yellow/charcoal bodies, long tails and a diagonal stripe, without a dominating animal reflection. Scale and organization differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "382",
+      "b": "410",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 4,
+      "observation": "Both show multiple small animals progressing in depth. The red-leaf ant procession is enclosed by large vegetation, whereas the two road animals are exposed on a broad human-made surface. Different silhouettes, habitat, route geometry and light preserve distinct expression despite the shared procession idea.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "396",
+      "b": "410",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 1,
+      "observation": "Both place an animal in a wet environment. The orange octopus is centrally suspended within a dense green kelp corridor and sky opening; 410 keeps two low bodies on a sparse black road. Enclosure, orientation, palette and environmental relation differ substantially.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "402",
+      "b": "410",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 2,
+      "observation": "A low animal view at a boundary is shared. The single badger is protected by a warm circular den and looks outward; the two road creatures cross a hard pale marking in cold rain without enclosure. Protected threshold and exposed movement are different visual narratives.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "395",
+      "b": "410",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 3,
+      "observation": "Both feature small long-tailed creatures near human structures and artificial light. The gecko climbs vertical wall panels toward a lit window/insect; 410 uses two horizontal animals crossing a road. Tail arrangement, viewpoint, colour accents and the animals' interaction with the setting differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "370",
+      "b": "410",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 4,
+      "observation": "A small animal below a broad quiet field is a shared layout family. The solitary large-eared desert animal is upright on warm folded sand; 410 has two low moving bodies, cold wet reflections and a graphic road stripe. The repeated quiet-upper-space device is acknowledged, but the full expressions are distinct.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "397",
+      "b": "410",
+      "sheet": "targeted-pairs-012.png",
+      "row_one_based": 1,
+      "observation": "Rain, pale road markings and a crossing are shared. 397 looks down on three umbrellas amid several stripes and warm reflections; 410 lowers the viewpoint to two small animals at one large stripe under cool light. Subject scale and exposed vulnerability change the composition and emotion.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    },
+    {
+      "a": "409",
+      "b": "410",
+      "sheet": "targeted-pairs-012.png",
+      "row_one_based": 2,
+      "observation": "Both new works place a journey beneath an upper-right artificial light. 409 gives a large human rider architectural context and long opaque shadows; 410 removes the buildings, reduces the subjects and makes rain, rings and a bright stripe dominant. The lamp/road motif repeats, but the entire setting, viewpoint emphasis and stakes differ.",
+      "verdict": "No material repeated expression requiring collection-level rejection"
+    }
+  ],
+  "validation": {
+    "source_snapshot_input_files_unchanged_at_completion": 158,
+    "overlay_input_files_hash_verified": 148,
+    "previous_44_wallpaper_hashes_all_match": true,
+    "candidate_input_hashes_match_frozen_individual_review": 40,
+    "overview_art_panels_pixel_matched_to_bound_source": 49,
+    "pair_art_panels_pixel_matched_to_bound_source": 92,
+    "total_art_panels_pixel_matched": 141,
+    "panel_verification_method": "RGB pixel equality against the bound WEBP after opaque-night backing where needed and the documented uniform Lanczos downscale to at most 180x400; no crop or upscale."
+  },
+  "individual_review_binding": {
+    "path": "build/reports/v4-crops/batch008/independent-android-review-406-410.json",
+    "sha256": "1e96de2b4e8f4324db2efce61330ead0b0aae0c08feca17a68bba4809c3f2ec2"
+  },
+  "technical_review_binding": {
+    "path": "build/reports/v4-crops/batch008/independent-android-technical-406-410.json",
+    "sha256": "055f327e138a5ea8ead485f0800cb9a8d2e12efaadf24eb236679ef0d0a2e5d1"
+  },
+  "source_snapshot_binding": {
+    "path": "build/reports/collection-similarity-v4-batch008-provisional49/source-snapshot.json",
+    "sha256": "4dd60ba34197d0aeda636373b7597357e965727154070101d35c1e578934d843"
+  },
+  "bound_artifacts": {
+    "source-snapshot.json": "4dd60ba34197d0aeda636373b7597357e965727154070101d35c1e578934d843",
+    "similarity.json": "ea0944d203cbbe9f5d3d32c895861c10566596d80e139639354a5a71839d8d6b",
+    "all-pairs.json": "8eaa0ed3ec359eb24398d70be330eb4f24f6c2efedadc41a5fa73ea5dd95b091",
+    "targeted-pairs.json": "79701b8f4eb89eb3d6306a16673e5c68e348e919214d72f53c8e70fda2ab20b5",
+    "visual-observations.json": "2ecdcf08f8cda6330515165ae71f78348d03fe049c716fb8e549a21effadc57a",
+    "helpers/prepare_overlay.py": "d9b0adfb192234aeee1fc7653169fffc190e7362427d720a30036c3030893809",
+    "helpers/prepare_targeted_pairs.py": "987bb73351e83dc73c7d40164042dd8df468236268f5e3b3d5a0dfc9a219f86e",
+    "helpers/finalize_review.py": "c17d92003cc80dad5f8af0afe03dcf70f89142b360c622e0a52fac2fba276d8d"
+  },
+  "limitations": [
+    "The other 1,130 computed pairs were not individually inspected side by side in this task.",
+    "No global originality, legal clearance, owner approval or release certification is claimed.",
+    "No new native-detail reapproval of all 49 artworks, app thumbnail review, launcher/OEM crop or physical-device execution is claimed by this collection-only review.",
+    "The exact individual candidate review remains separate and bound, including 409's secondary-lamp crop reservation and each candidate's dark-detail/material/UI limitations.",
+    "406-410 remain provisional in source and overlay. Root's separately written individual review files do not alter this snapshot or imply a status promotion by this reviewer.",
+    "No original metadata, image, catalogue, ledger, batch, source code or previous review snapshot was edited. Only the new assigned build overlay/report trees were written."
+  ]
+}

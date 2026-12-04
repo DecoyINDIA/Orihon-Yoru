@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "batch": "v4-008",
+  "mandate": "YORU-MASTER-004 v4.0",
+  "creator": "art_review_pipeline",
+  "status": "five_current_candidates_creator_reviewed_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "directive_refresh_record": "production/research/v4-008-directive-refresh.json",
+  "directive_refresh_sha256": "117eb366b099f3f4b40b05727a22d60c488689e589e4fcf38a85ac71d071b456",
+  "curatorial_intent": "Expand human connection, purposeful motion and close nocturnal processes; avoid default bright organisms in foliage, giant sky sheets, tiny settlements beneath huge events and solitary lower subjects. These are cautions, not quotas.",
+  "candidates": [
+    {
+      "scene_id": "406",
+      "title": "Three Beats After Midnight",
+      "concept": "Three folded-paper dancers inhabit a selectively lit subterranean dance floor.",
+      "critical_traps": "Connected folded human anatomy, separated silhouettes and clear club-night atmosphere; avoid a studio doll lineup.",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-008-prompts/406-attempt001.txt",
+      "prompt_sha256": "b31bd9a3a300d8edef6a2780f1c9c086ab535d06c186190a1a95d5c599a46e71",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-008-prompts/406-attempt002.txt",
+      "current_prompt_sha256": "585a3a2ca491ddf098dc1e868019983224d5160695a6faede0db5d184d0178a2",
+      "original_prompt_sha256": "b31bd9a3a300d8edef6a2780f1c9c086ab535d06c186190a1a95d5c599a46e71",
+      "native_source_filename": "exec-3bde0d88-0941-401f-9fc8-856ca6f8e81e.png",
+      "native_sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-008/406-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-008/406-attempt001/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "407",
+      "title": "The Tide Writes Back",
+      "concept": "A folded-paper tide erases a short trail of luminous footprints in deep night.",
+      "critical_traps": "Water and impressions must be constructed sheets, not a neon illustration; nighttime visibility must survive thumbnail scale.",
+      "references": [
+        {
+          "url": "https://latzlab.ucsd.edu/bioluminescence/dinoflagellates/dinoflagellate-bioluminescence/",
+          "title": "Dinoflagellate Bioluminescence — Latz Laboratory, Scripps Institution of Oceanography",
+          "source_ref": "turn979277676view0",
+          "scope": "Primary laboratory text opened and read: sufficient mechanical stress from water movement can trigger dinoflagellate light visible at night. No photographs, videos or diagrams viewed or copied. The artwork is a fictional paper interpretation, not a measured light level, exact species or real event."
+        }
+      ],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-008-prompts/407-attempt001.txt",
+      "prompt_sha256": "705af8082fde57c196a324b71cdeed3d44cde0f25e08c49c773155e7e62a4344",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-008-prompts/407-attempt001.txt",
+      "current_prompt_sha256": "705af8082fde57c196a324b71cdeed3d44cde0f25e08c49c773155e7e62a4344",
+      "original_prompt_sha256": "705af8082fde57c196a324b71cdeed3d44cde0f25e08c49c773155e7e62a4344",
+      "native_source_filename": "exec-06e5b217-9247-456b-889f-b2f6aba81909.png",
+      "native_sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-008/407-attempt001.json",
+      "rejected_attempts": []
+    },
+    {
+      "scene_id": "408",
+      "title": "The Crossing Between Hours",
+      "concept": "Two paper travellers share a quiet moment on the covered deck of an overnight ferry.",
+      "critical_traps": "Convincing folded figures and bench returns, full silhouettes, exterior darkness and motivated deck light.",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-008-prompts/408-attempt001.txt",
+      "prompt_sha256": "a955f752c9a7735ee6677a14d3dd2b33c4f2d5ab4d19d56db5f508e2a72119f3",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-008-prompts/408-attempt001.txt",
+      "current_prompt_sha256": "a955f752c9a7735ee6677a14d3dd2b33c4f2d5ab4d19d56db5f508e2a72119f3",
+      "original_prompt_sha256": "a955f752c9a7735ee6677a14d3dd2b33c4f2d5ab4d19d56db5f508e2a72119f3",
+      "native_source_filename": "exec-f70b78dd-367d-4ef1-8498-9d5406a40e30.png",
+      "native_sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-008/408-attempt001.json",
+      "rejected_attempts": []
+    },
+    {
+      "scene_id": "409",
+      "title": "Before the City Wakes",
+      "concept": "A folded-paper delivery cyclist crosses a selectively lit closed street before daylight.",
+      "critical_traps": "Paper-engineered wheels and frame, coherent rider anatomy and broad full-bicycle margins; avoid metal miniature reading.",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-008-prompts/409-attempt001.txt",
+      "prompt_sha256": "727e056ea7faab7c6ff88de92bf2f218572c47d03cffd44ad6c2d1f124d9a236",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-008-prompts/409-attempt001.txt",
+      "current_prompt_sha256": "727e056ea7faab7c6ff88de92bf2f218572c47d03cffd44ad6c2d1f124d9a236",
+      "original_prompt_sha256": "727e056ea7faab7c6ff88de92bf2f218572c47d03cffd44ad6c2d1f124d9a236",
+      "native_source_filename": "exec-58ba7c62-f801-4936-a82f-7b436c368740.png",
+      "native_sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-008/409-attempt001.json",
+      "rejected_attempts": []
+    },
+    {
+      "scene_id": "410",
+      "title": "A Road Small Enough",
+      "concept": "Two folded-paper salamander-inspired animals cross a dark rain-soaked road.",
+      "critical_traps": "Four coherent legs and complete tails per animal; clear night illumination without foliage frame or glossy skin.",
+      "references": [
+        {
+          "url": "https://www.nps.gov/places/salamander-crossing.htm",
+          "title": "Salamander Crossing — U.S. National Park Service",
+          "source_ref": "turn979277676view1",
+          "scope": "Official page text opened and read: a local salamander migration may be witnessed on a rainy March night. No linked image or video opened. Only the rainy-night crossing premise informed this invented scene; no exact species, site or migration timing is asserted."
+        }
+      ],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-008-prompts/410-attempt001.txt",
+      "prompt_sha256": "e09b2ec7493415495d09aa47847f78bc7d18d9b1f59a762abd3d27d6cd393ca3",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 3,
+      "current_prompt": "production/research/v4-008-prompts/410-attempt003.txt",
+      "current_prompt_sha256": "a4832a07394af27ae8312432f6ef9abcb02135b331067cce75df204373f7802f",
+      "original_prompt_sha256": "e09b2ec7493415495d09aa47847f78bc7d18d9b1f59a762abd3d27d6cd393ca3",
+      "native_source_filename": "exec-f3369008-e4b8-47c3-bb19-e8bbdc0b1443.png",
+      "native_sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-008/410-attempt003.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-008/410-attempt001/disposition.json"
+        },
+        {
+          "attempt": 2,
+          "record": "production/rejected/v4-008/410-attempt002/disposition.json"
+        }
+      ]
+    }
+  ],
+  "generated_attempts_in_this_task": 8,
+  "self_rejected_attempts": 3,
+  "provisional_candidates": 5
+}

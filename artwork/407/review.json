@@ -1,0 +1,394 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "407",
+  "scene_title": "The Tide Writes Back",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after authorized individual and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "90d9a331df1bcc9bafef9819df674624cf153d220ca36f82d2c7db567fe479ae"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "native_masters": 5,
+        "actual_thumbnail_webps": 5,
+        "technical_crop_comparison_pngs": 15,
+        "total_distinct_images_directly_viewed": 25,
+        "method": "Each native, actual thumbnail and each 9:16, 9:20 and 9:22 comparison was directly opened with view_image, one image at a time. Both comparison panels were inspected. The 406 9:22 call that was initially truncated was repeated successfully before any candidate verdict was finalized.",
+        "technical_crop_status": "Technical Pillow views with the application's placement geometry; not Android screenshots or physical-device previews.",
+        "native_dimensions_all": [
+          841,
+          1870
+        ],
+        "thumbnail_dimensions_all": [
+          360,
+          800
+        ]
+      },
+      "independence": {
+        "created_or_generated_candidates": false,
+        "proposed_their_concepts": false,
+        "edited_their_pixels_or_focal_points": false,
+        "read_prompts_or_creator_assessments_before_judgment": false,
+        "read_prompts_or_creator_assessments_at_any_point_in_this_review": false,
+        "prior_attempts_viewed": false,
+        "blind_review": false,
+        "known_context": "The reviewer knows the Yoru mandate and earlier collection reviews. The judgment-free handoff exposed candidate IDs, titles, attempt numbers and geometry. Neither creator verdicts nor prompts were supplied or inspected. These exact candidates had not previously been reviewed by this reviewer.",
+        "rejection_authority": true,
+        "acceptance_quota": false
+      },
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "dfff5d876199cf81365e62f66f789a9e3989682d946dc2c910722a01906919bd"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+      "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "6c5abb32758f14284beb071b452b13702e04a97a47655b960f54a3b9e6c11d4f"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2164656,
+      "sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1432316,
+      "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 44356,
+      "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Broad connected sand folds, thin overlapping water turns and faceted concave footprint cavities form a coherent paper relief. It reads as mixed folded and sculpted sheet work, not a verified single-sheet traditional model.",
+    "overall_composition": "Five diminishing alternating impressions follow a diagonal shoreline while the incoming water repeatedly interrupts their outlines. The image is an edge-to-edge spatial field rather than an object on a pedestal.",
+    "material_craftsmanship": "Raised paper rims and narrow returned wave edges give the surface depth. Some translucent water turns approach gauze, and the rounded toe cavities can read embossed rather than strictly folded.",
+    "colour_sophistication": "Muted warm-grey land is balanced by almost black green water and very limited cyan along active edges. The restrained light avoids a uniformly glowing sea.",
+    "spatial_relationships": "Decreasing footprint sizes, overlapping wave sheets and large near ground folds create a recession without a horizon or distant settlement.",
+    "emotional_impact": "The absent walker and partly erased trail suggest impermanence and a fleeting encounter. This is an interpretation of the visible arrangement, not a factual event record.",
+    "originality": "An original fictional paper shoreline uses a general mechanism described in primary laboratory text: water movement can stimulate dinoflagellate light. No source photographs, real beach composition or external asset was used.",
+    "visual_storytelling": "The wave erases upper impressions while tracing the lower ones with a narrow cyan edge. The actual output has five visible impressions, despite the original prompt requesting four; metadata describes the observed short trail.",
+    "after_dark_identity": "Localized bioluminescence-inspired cyan becomes legible against deep unlit water, making nighttime part of the event rather than a tiny decorative sky cue.",
+    "wallpaper_functionality": "All five visible impressions and their erasure relationship survive the actual crops. The actual thumbnail retains the trail and restrained cyan edges, although dark upper water loses subtle fold separation.",
+    "artistic_distinction": "Human absence is represented through cavities in folded matter rather than a figure. The repeated interruption of the trail gives a simple shoreline a specific temporal narrative.",
+    "collection_contribution": "Adds an oblique close surface, negative footprints and restrained green-cyan light. Folded water and translucent bands recur in prior work, so this is not presented as a wholly new material vocabulary."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch008/407-attempt001/report.json",
+    "crop_report_sha256": "f9a2a94fe8d86fb29fd709d7bb99d987037b8df6933b09a622e94b520e71922f",
+    "source_sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+    "metadata_sha256_at_render": "6b05054279e12dc5c6d20b4d13c72b4407ab9bd624349377c008b3759a6975e2",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "407-9x16-comparison.png",
+        "sha256": "9924ffe34c32bc7c8410a32ddc63ae7a6acef6ee76780e2af318c379c1b26a7b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "407-9x20-comparison.png",
+        "sha256": "b35c903112fa2ea18a1b4f6d645fff5e614a6fd414b6d12f8231df963d723da6",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "407-9x22-comparison.png",
+        "sha256": "02cc2ab8612b929116753221ec3012833c26e74ec59c2f2087abb9aa55852bfd",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All five impressions remain complete as visible in the native, including the partly erased upper one and the entire large lower print. Only secondary ground and upper water extent are reduced.",
+      "9:20": "Near-native framing retains the full trail, large near ground folds and broad dark-water field.",
+      "9:22": "The full visible trail remains with clear side margins. Outer water and sand sheets continue beyond the crop without removing a principal print."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail preserves five receding impressions, the diagonal shore and thin cyan traces. The first, partly submerged impression and upper water folds are subtle; physical dim-display separation is untested.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Historical provisional crop metadata; final approval text changes, while all image bytes and the reviewed focal point remain identical."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.2015717592592592
+  },
+  "reservations": [
+    "The cyan effect is an artistic bioluminescence interpretation, not a measured light intensity, exact species or scientifically reconstructed event.",
+    "Rounded toe cavities suggest embossing or paper relief; the surrounding connected folds carry much of the origami identity.",
+    "Some thin water turns approach translucent fabric, a known collection material risk.",
+    "Very dark upper water may lose more separation on a dim or uncalibrated physical display.",
+    "The footprint anatomy and stride are stylized; the five impressions are not a biomechanical reconstruction.",
+    "No actual OEM crop, screen overlay, global originality proof or physical folding plan is claimed.",
+    "The farthest impressions lose fine detail in the actual thumbnail.",
+    "Low teal folds near black are sensitive to display brightness and calibration.",
+    "The craft is strongest as folded/scored relief; the footprint hollows themselves are less sharply creased than the surrounding terrain.",
+    "Some soft water sheets can read as cloth; the main craft is layered and cut-paper relief rather than a demonstrated traditional fold.",
+    "The farthest toes and upper water folds fade in the actual thumbnail, while the main prints remain legible.",
+    "Very dark upper water needs eventual physical OLED assessment. No scientifically specific bioluminescence or footprint-anatomy accuracy is claimed."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "1e3a620c26ad1d5000a2e0bcc427e06f5b86adc58c5dcfa288bf7bb60fedb493",
+  "required_next_step": "Root independently checks and publishes the validated art batch. Physical-device limitations and the 730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "7f0f17b62e8009fdbcb3c2280b85c2cec884ba0fde7e30cfb955d28c12e899ab",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "9f222471b701e799ea8563501177b0812acfa3b5ed1ed1f8324103b5b9b34c94",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The cyan effect is an artistic bioluminescence interpretation, not a measured light intensity, exact species or scientifically reconstructed event.",
+    "Rounded toe cavities suggest embossing or paper relief; the surrounding connected folds carry much of the origami identity.",
+    "Some thin water turns approach translucent fabric, a known collection material risk.",
+    "Very dark upper water may lose more separation on a dim or uncalibrated physical display.",
+    "The footprint anatomy and stride are stylized; the five impressions are not a biomechanical reconstruction.",
+    "No actual OEM crop, screen overlay, global originality proof or physical folding plan is claimed."
+  ],
+  "android_review_reservations": [
+    "The farthest impressions lose fine detail in the actual thumbnail.",
+    "Low teal folds near black are sensitive to display brightness and calibration.",
+    "The craft is strongest as folded/scored relief; the footprint hollows themselves are less sharply creased than the surrounding terrain."
+  ],
+  "root_review_reservations": [
+    "Some soft water sheets can read as cloth; the main craft is layered and cut-paper relief rather than a demonstrated traditional fold.",
+    "The farthest toes and upper water folds fade in the actual thumbnail, while the main prints remain legible.",
+    "Very dark upper water needs eventual physical OLED assessment. No scientifically specific bioluminescence or footprint-anatomy accuracy is claimed."
+  ],
+  "criteria_scope": "Original twelve criterion entries remain creator observations. Separate root and android assessments are retained in their unchanged authored records. Integration adds no new visual approval.",
+  "collection_review": {
+    "file": "catalogue/v4-batch008-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch008-root-overview.json",
+      "sha256": "0ad49382d7a122cde52a5d88085ffdc273b8b476099a3f7626593d24360bb306"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch008-independent-review.json",
+      "sha256": "35953a2e48ee651aa57d8b32122ae7ad987391bc6aaf9726e07ed246e30eeead"
+    },
+    "scope": "Root inspected five overviews and 30 selected pairs; android inspected five overviews and 46 selected pairs. These remain historical full-frame reviews, not new native-detail approval of all 49."
+  }
+}

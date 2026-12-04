@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "408",
+  "attempt": 1,
+  "title": "The Crossing Between Hours",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:48:53.967616+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful native, actual thumbnail and three technical crop displays; independent frozen-hash, decode, focal geometry and RGBA checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator and peer summaries were known, so this review was not blind. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and all three9:16/9:20/9:22 technical comparisons were directly displayed per artwork. The truncated4089:16 result was excluded and that exact comparison was successfully redisplayed. Full wallpaper-file display and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2172823,
+      "sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1419744,
+      "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61994,
+      "sha256": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "46368abd90c062d54ced7c2148fed0511a50471548093ee96cd4a0dd7def9387",
+  "framing": {
+    "focal_point": [
+      0.45,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch008/408-attempt001/report.json",
+    "report_sha256": "3f4ab5b829d934e6303655579bb5e379ec933e9efe29a92016dc9fa8d7428040",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch008/408-attempt001/408-9x16-comparison.png",
+        "sha256": "ffccd7c59b90966d9aef3242dcc3b42880b651978a39b18cdf67eade7302342d",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.45,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "Both figures, all shoes and the whole bag are visible. The shortened frame retains enough roof and floor to place them in the ferry."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch008/408-attempt001/408-9x20-comparison.png",
+        "sha256": "d48bffad5cf5e009e611960f5cb109707c714dc39e3c86da2b1cdcc91ee6d244",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.45,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "The near-native view retains the complete pair, bag, overhead fixture and long floor foreground."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch008/408-attempt001/408-9x22-comparison.png",
+        "sha256": "577928801fc2aec42b7676198dc3efc0abb09e2d9224ad858b5e9e19902249ee",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.45,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            765.0,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 76.0,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The selected x0.45 view preserves the bag at the left edge; the centre comparison cuts its left side. Both figures remain complete in the selected view."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Two folded travellers lean together on a green bench, with one head resting on the other shoulder. Their posture supplies an intimate narrative without rendered facial detail.",
+    "Coat lapels, sleeves, trouser legs, shoes and the folded handbag are persuasive paper structures; the bag has a visibly returned rim and handle.",
+    "Muted plum, grey and green surround a bright pleated fixture and black water, making the night crossing feel quiet and inhabited."
+  ],
+  "reservations": [
+    "The large upper fixture can compete with a lock-screen clock.",
+    "Sea crests are more naturalistic than the figures and bag; some large structural beams read as model construction.",
+    "Tiny fingers are simplified at thumbnail size. The figures are stylized and do not demonstrate a physically realizable folding sequence."
+  ],
+  "criteria": {
+    "origami_authenticity": "Folded garments, shoes, hair planes and a structurally folded handbag define the principal subjects.",
+    "overall_composition": "The seated pair forms a single intimate mass beneath strong overhead diagonals, balanced by open black water.",
+    "material_craftsmanship": "Returned garment edges, bag panels and fixture pleats are tangible; large beams are plainer model-like elements.",
+    "colour_sophistication": "Muted plum, grey and green allow the ivory light to remain the brightest accent.",
+    "spatial_relationships": "Bench, figures, railings and dark sea create distinct spatial layers.",
+    "emotional_impact": "The resting head and close shoulders convey fatigue, trust and companionship.",
+    "originality": "A distinct current paired-traveller scene; no global uniqueness certification follows.",
+    "visual_storytelling": "The bag and sheltered bench suggest a journey continuing through the night.",
+    "after_dark_identity": "The enclosed artificial fixture and black water make the nocturnal context explicit without stars.",
+    "wallpaper_functionality": "All feet, heads and the bag survive the selected crops; the x0.45 framing protects the bag in9:22.",
+    "artistic_distinction": "Emotional detail emerges from folded posture and clothing, not ornate scenery.",
+    "collection_contribution": "Adds an intimate shared journey; compare prior pairs, interiors and transport settings."
+  },
+  "collection_condition": "Individual-artwork approval only. Count advancement requires collection comparison, technical validation and catalogue integration. Publication is a separate verified state.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or demonstrated physical folding sequence.",
+    "Technical comparisons use Pillow filtering and matching crop geometry; they are not Android screenshots or proof of every launcher, OLED response or clock layout.",
+    "This record changes no artwork pixels, metadata or catalogue status."
+  ]
+}

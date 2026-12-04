@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "408",
+  "title": "The Crossing Between Hours",
+  "concept": "Two paper travellers rest together beneath a folded deck light above the dark sea.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T10:20:43.774070+00:00",
+  "focal_point": [
+    0.45,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root exact-image challenges, and separately scoped collection comparisons. All reservations and original evidence remain recorded."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2172823,
+    "sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1419744,
+    "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 61994,
+    "sha256": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac"
+  }
+}

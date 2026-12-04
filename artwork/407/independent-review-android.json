@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "scene_id": "407",
+  "attempt": 1,
+  "recorded_by": "android_recovery_review",
+  "record_kind": "Exact per-candidate extraction with original shared review scope",
+  "record_basis": "Copies the earlier reviewer-authored candidate entry and shared fields exactly. The same reviewer now performs deterministic integration; this is not a new independent approval of that integration.",
+  "source_report": {
+    "file": "production/evidence/v4-008-independent-android-review.json",
+    "sha256": "1e96de2b4e8f4324db2efce61330ead0b0aae0c08feca17a68bba4809c3f2ec2"
+  },
+  "shared_review_fields": {
+    "schema_version": 1,
+    "reviewer": "/root/android_recovery_review",
+    "review_type": "Creation-independent actual-pixel challenge of five provisional artworks",
+    "recorded_at_utc": "2026-12-04T10:35:49.941537+00:00",
+    "input_manifest": {
+      "path": "build/reports/v4-crops/batch008/candidate-review-inputs-406-410.json",
+      "sha256": "ebc59151e0afc97e960036bedb9e3474823902298b1a1735d38ad6d35584f5a8"
+    },
+    "technical_evidence": {
+      "path": "build/reports/v4-crops/batch008/independent-android-technical-406-410.json",
+      "sha256": "055f327e138a5ea8ead485f0800cb9a8d2e12efaadf24eb236679ef0d0a2e5d1",
+      "actual_checks": {
+        "frozen_input_files": 40,
+        "master_wallpaper_decoded_rgba_equal_pairs": 5,
+        "crop_png_files": 15,
+        "independently_calculated_and_actual_pixel_matched_crop_variants": 30,
+        "upscaled_crop_variants": 0
+      }
+    },
+    "reviewer_independence": {
+      "created_or_generated_candidates": false,
+      "proposed_their_concepts": false,
+      "edited_their_pixels_or_focal_points": false,
+      "read_prompts_or_creator_assessments_before_judgment": false,
+      "read_prompts_or_creator_assessments_at_any_point_in_this_review": false,
+      "prior_attempts_viewed": false,
+      "blind_review": false,
+      "known_context": "The reviewer knows the Yoru mandate and earlier collection reviews. The judgment-free handoff exposed candidate IDs, titles, attempt numbers and geometry. Neither creator verdicts nor prompts were supplied or inspected. These exact candidates had not previously been reviewed by this reviewer.",
+      "rejection_authority": true,
+      "acceptance_quota": false
+    },
+    "actual_visual_scope": {
+      "native_masters": 5,
+      "actual_thumbnail_webps": 5,
+      "technical_crop_comparison_pngs": 15,
+      "total_distinct_images_directly_viewed": 25,
+      "method": "Each native, actual thumbnail and each 9:16, 9:20 and 9:22 comparison was directly opened with view_image, one image at a time. Both comparison panels were inspected. The 406 9:22 call that was initially truncated was repeated successfully before any candidate verdict was finalized.",
+      "technical_crop_status": "Technical Pillow views with the application's placement geometry; not Android screenshots or physical-device previews.",
+      "native_dimensions_all": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions_all": [
+        360,
+        800
+      ]
+    },
+    "governing_standard": {
+      "source": "docs/MASTER_004.md",
+      "three_foundations": [
+        "Recognizable structural folded-paper craftsmanship",
+        "Exceptional whole composition and expressive distinction",
+        "Meaningful After Dark identity"
+      ],
+      "all_twelve_criteria_assessed_per_candidate": [
+        "origami_authenticity",
+        "composition",
+        "material_craft",
+        "colour",
+        "spatial_relationships",
+        "emotion",
+        "originality",
+        "storytelling",
+        "nocturnal_identity",
+        "wallpaper_usability",
+        "artistic_distinction",
+        "collection_contribution"
+      ],
+      "scoring": "Qualitative observations and explicit reservations; no perfect numerical scores or averaged score used to waive a foundation.",
+      "source_sha256": "ceb4e2574d98cda2985b46ad3e15e3b207ca3599d434094e47904c5946eb3b56"
+    },
+    "overall_verdict": "All five exact candidates pass this individual visual challenge with the reservations below. This is a reviewer recommendation, not catalogue promotion, publication or owner approval.",
+    "blocking_findings": [],
+    "limits": [
+      "This is individual artwork review of five exact source sets. It does not reapprove older native artwork or provide a new collection-wide comparison.",
+      "No global originality, copyright clearance or absence-of-reference-source claim follows from the visual review.",
+      "Digital folded-paper appearance does not certify a physically foldable single-sheet model or mechanical construction.",
+      "Only the stated native images, actual thumbnails and technical crop PNGs were visually inspected. No launcher, lock-screen, OEM crop, calibrated display or physical-device run is claimed.",
+      "No earlier rejected attempt, prompt or creator assessment was used to reach these verdicts.",
+      "No owner approval, status promotion, catalogue/ledger edit, new artwork count or publication was performed."
+    ],
+    "files_changed_by_this_review": [
+      "build/reports/v4-crops/batch008/verify-independent-android-inputs-406-410.py",
+      "build/reports/v4-crops/batch008/independent-android-technical-406-410.json",
+      "build/reports/v4-crops/batch008/independent-android-review-406-410.json"
+    ],
+    "source_status_catalogue_ledger_or_production_edits": false,
+    "owner_approval_claimed": false,
+    "publication_performed": false,
+    "final_input_hash_check": "All 40 frozen inputs and the handoff manifest still match at report finalization."
+  },
+  "candidate": {
+    "scene_id": "407",
+    "attempt": 1,
+    "title": "The Tide Writes Back",
+    "verdict": "pass_with_reservations",
+    "three_foundations_met": true,
+    "criteria": {
+      "origami_authenticity": "Meets the foundation through creased footprint relief, broad angular sand planes and returning layers at the water's edge. The footprint depressions are smoother than the surrounding folds, but the construction remains structurally paper-like.",
+      "composition": "Strong. Five progressively smaller impressions lead along a diagonal meeting of sand and dark water. The advancing folded edge interrupts the marks and gives the whole image a clear visual action.",
+      "material_craft": "Strong. Grain, broad scored planes and concave toe/heel relief support the sand; thin overlapping water folds carry the cyan edge. The image has tactile depth at native size.",
+      "colour": "Restrained and effective. Muted grey-brown sand and almost black teal water make the narrow cyan light meaningful without requiring a large bright object.",
+      "spatial_relationships": "Strong. Decreasing footprint scale and a continuous shore edge establish recession. The glow follows the meeting of water and footprint hollows instead of floating independently over the scene.",
+      "emotion": "Strong. The absent walker and partial erasure suggest transience, solitude and a quiet passage of time.",
+      "originality": "The visible expression combines negative footprint relief with a tide that changes those marks. This is distinct from a generic water reflection in the collection context known to this reviewer; no global novelty claim is made.",
+      "storytelling": "Strong. Near marks remain legible while distant ones are partly overtaken. That difference conveys an event and its aftermath through the image itself.",
+      "nocturnal_identity": "Meets the foundation without sky or stars. The low ambient exposure and narrow bioluminescent-looking cyan edge make the water's light a nocturnal phenomenon that reveals the erasure.",
+      "wallpaper_usability": "All five impressions remain within all three crops, including the nearest heel. The muted palette is usable, but the farthest marks and dark water folds are intentionally low contrast.",
+      "artistic_distinction": "Strong whole composition. The paper relief makes a human absence visible, while the folded water actively changes that trace. The restrained lighting supports the emotion.",
+      "collection_contribution": "Adds a close, oblique footprint narrative without a figure, building or horizon. It shares water and cyan light with prior works but uses erasure and negative relief as its organizing idea. This assessment draws on prior collection context, not a new collection-wide comparison."
+    },
+    "anatomy_and_geometry": "The nearer complete impressions have separate toe hollows and readable heel/arch contours. More distant marks are partly covered by the tide. No conspicuous extra toe or disconnected footprint fragment was observed; these are stylized relief marks, not forensic anatomy.",
+    "thumbnail": "The three nearest impressions and cyan shoreline remain recognizable. The two farther impressions fade and their precise toe relief is reduced; that loss is compatible with the erasure narrative but limits small-scale detail.",
+    "crops": {
+      "9:16": "All impressions survive. The nearest heel retains a clear lower margin after the top/bottom crop, and the shore diagonal remains continuous.",
+      "9:20": "Near-native framing keeps the full diagonal sequence and dark water field.",
+      "9:22": "Side trimming preserves complete foreground prints and the farther receding marks, with no material silhouette cut."
+    },
+    "dark_detail_and_long_term_use": "The nearest relief and cyan edge are legible in the actual images. The far water is close to black and could lose detail on a dim or differently calibrated display; no physical-display visibility test was performed. The restrained palette and absence of a glaring point light support extended viewing.",
+    "reservations": [
+      "The farthest impressions lose fine detail in the actual thumbnail.",
+      "Low teal folds near black are sensitive to display brightness and calibration.",
+      "The craft is strongest as folded/scored relief; the footprint hollows themselves are less sharply creased than the surrounding terrain."
+    ],
+    "required_rework": null,
+    "exact_inputs": {
+      "metadata_path": "artwork/407/metadata.json",
+      "metadata_sha256": "6b05054279e12dc5c6d20b4d13c72b4407ab9bd624349377c008b3759a6975e2",
+      "status_at_review": "provisional",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "assets": [
+        {
+          "path": "artwork/407/master.png",
+          "sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+          "bytes": 2164656,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "decoded_rgba_sha256": "02ba73809530297b4bed7224282eedd49bea6b56cf8547cda882050c038967be"
+        },
+        {
+          "path": "artwork/407/wallpaper.webp",
+          "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+          "bytes": 1432316,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "decoded_rgba_sha256": "02ba73809530297b4bed7224282eedd49bea6b56cf8547cda882050c038967be"
+        },
+        {
+          "path": "artwork/407/thumbnail.webp",
+          "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a",
+          "bytes": 44356,
+          "dimensions": [
+            360,
+            800
+          ],
+          "decoded_rgba_sha256": "6f78676f42fc37ae17ae540da5eaca55aa76319653798995f23b00ef323aeba7"
+        }
+      ],
+      "crop_report": {
+        "path": "build/reports/v4-crops/batch008/407-attempt001/report.json",
+        "sha256": "f9a2a94fe8d86fb29fd709d7bb99d987037b8df6933b09a622e94b520e71922f"
+      },
+      "master_wallpaper_rgba_equal": true,
+      "actual_images_directly_viewed": [
+        {
+          "path": "artwork/407/master.png",
+          "sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25"
+        },
+        {
+          "path": "artwork/407/thumbnail.webp",
+          "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a"
+        },
+        {
+          "path": "build/reports/v4-crops/batch008/407-attempt001/407-9x16-comparison.png",
+          "sha256": "9924ffe34c32bc7c8410a32ddc63ae7a6acef6ee76780e2af318c379c1b26a7b"
+        },
+        {
+          "path": "build/reports/v4-crops/batch008/407-attempt001/407-9x20-comparison.png",
+          "sha256": "b35c903112fa2ea18a1b4f6d645fff5e614a6fd414b6d12f8231df963d723da6"
+        },
+        {
+          "path": "build/reports/v4-crops/batch008/407-attempt001/407-9x22-comparison.png",
+          "sha256": "02cc2ab8612b929116753221ec3012833c26e74ec59c2f2087abb9aa55852bfd"
+        }
+      ]
+    }
+  }
+}

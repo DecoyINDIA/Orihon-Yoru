@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+  "scope": "Exact hosted development verification; 44 approved artworks in the committed input. No production release or completeness claim.",
+  "workflows": {
+    "android": {
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417",
+      "conclusion": "failure",
+      "reason": "API36 smoke emulator was rejected before app installation for a Launcher ANR."
+    },
+    "content": {
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051392",
+      "conclusion": "success"
+    }
+  },
+  "collection": {
+    "approved_and_packaged": 44,
+    "provisional_packaged": 0,
+    "target": 730,
+    "remaining_to_target": 686,
+    "images_per_apk_and_aab_hash_verified_and_decoded": 88,
+    "runtime_catalogue_sha256": "fa640a4945e00b46187f913549e27bf79cb4f6c448a4d92b53bcc46123172842"
+  },
+  "hosted_build": {
+    "core_unit_tests": 31,
+    "app_unit_tests": 83,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "host_guard_tests": 97,
+    "production_tool_tests": 60,
+    "lint_errors": 0,
+    "lint_warnings": 22,
+    "debug_apk_built": true,
+    "debug_test_apk_built": true,
+    "debug_aab_built": true,
+    "production_signed_release": false
+  },
+  "api26_smoke": {
+    "tests_started": 10,
+    "tests_passed": 10,
+    "failures": 0,
+    "skips": 0,
+    "protocol_reparsed_equal_to_saved_report": true,
+    "exact_apk_and_test_plan_binding_verified": true,
+    "preflight_and_postrun_health_passed": true,
+    "amended_ui_geometry_assertions_executed": true,
+    "actual_app_captures_retained": 21
+  },
+  "api36_smoke": {
+    "tests_started": 0,
+    "tests_passed": 0,
+    "app_installed": false,
+    "phase": "preflight",
+    "result": "environment_rejected_before_install",
+    "diagnosis": "Quickstep/Launcher input-dispatch ANR: the application did not have a focused window. An error dialog and platform ANR events were preserved. Package absence was observed.",
+    "amended_ui_verification_complete": false,
+    "health_gates_relaxed": false,
+    "retry_performed": false
+  },
+  "api36_live": {
+    "tests_started": 2,
+    "tests_passed": 2,
+    "failures": 0,
+    "skips": 0,
+    "case_scope": [
+      "One actual picker, frame, destination and outside-replacement end-to-end scenario.",
+      "One surface-evidence parser guard case."
+    ],
+    "protocol_reparsed_equal_to_saved_report": true,
+    "exact_apk_and_test_plan_binding_verified": true,
+    "preflight_and_postrun_health_passed": true,
+    "retained_live_asset_integrity_verifier_rerun_passed": true,
+    "state_observations": 11,
+    "recorded_surface_observations": 6,
+    "accepted_fresh_presentations": 4,
+    "presentation_phases": [
+      "picker preview",
+      "manual Lock change with Home held",
+      "automatic Lock rotation with Home held",
+      "explicit Home Today request"
+    ],
+    "observed_contract": [
+      "Independent static Lock established through the public API before Home baseline.",
+      "Actual Android picker installed the Yoru Home live component.",
+      "Preview presentation left durable rotation history unchanged.",
+      "Confirmed Home presentation and excluded-surface holds were observed.",
+      "Explicit Today request reached a confirmed Home presentation.",
+      "Outside wallpaper replacement was followed by the actual daily worker, which paused without an unwanted overwrite or extra history draw."
+    ],
+    "topology_scope": "Explicitly established separate Home and Lock surfaces; default/shared topology is not established.",
+    "actual_picker_and_live_captures_retained": 11
+  },
+  "api36_recovery": {
+    "passed": true,
+    "helper_invocations": 5,
+    "distinct_helper_methods": 2,
+    "verified_phases": 4,
+    "real_timezone_changes": true,
+    "same_date_deadline_relocation_verified": true,
+    "date_advance_and_rollback_verified": true,
+    "actual_reboot_verified": true,
+    "prelaunch_history_and_os_work_identity_bound_to_helper": true,
+    "prelaunch_schedule_deadlines_verified": true,
+    "healthy_boot_segments": 2,
+    "timezone_settings_restored": true,
+    "baseline_cycle_draws": 1,
+    "final_cycle_draws": 2,
+    "raw_protocols_reparsed_equal_to_saved_reports": true
+  },
+  "binary_artifacts": [
+    {
+      "path": "apk/debug/app-debug.apk",
+      "bytes": 75499301,
+      "sha256": "7fdf3f6bf2e249a0f2ed6e3fde6d80aa991002cfd7d896bc2e9d61e4d2a9cbac"
+    },
+    {
+      "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1226376,
+      "sha256": "7447956b5997bb3cba8207d181823b954749a4b1fc053a5c408a8bd65381257e"
+    },
+    {
+      "path": "bundle/debug/app-debug.aab",
+      "bytes": 73421653,
+      "sha256": "24e6c77964cb1f30bf95383d818c4f07b122dfd82efedd52b12a2e98db75e50c"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "content",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051392/artifacts/15833876808",
+      "bytes": 8577,
+      "sha256": "c3c2057a98247293938e309b3b16525ae2ceb3ae23e7ba3318c0f1307ac8b8f2",
+      "download_digest_verified": true
+    },
+    {
+      "name": "verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15833416874",
+      "bytes": 98194,
+      "sha256": "ea97456352e708f8274d4421a98b91102ee7e7b9bb6fbe39ddc3e946c0996a0b",
+      "download_digest_verified": true
+    },
+    {
+      "name": "debug",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15832787898",
+      "bytes": 150150822,
+      "sha256": "8b0bc4ed604aa813d9e3b09ffd4e1140b2fda4fff085587ffe3b48e84b69dd2d",
+      "download_digest_verified": true
+    },
+    {
+      "name": "device-api26",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15835155098",
+      "bytes": 13221377,
+      "sha256": "f75ea6cb0730af1b30e936c4603fba0f8f06b25017864b663f649a75601c7805",
+      "download_digest_verified": true
+    },
+    {
+      "name": "device-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15834087331",
+      "bytes": 2565053,
+      "sha256": "2d3e6a71e5a3e90e215c9a9a4ac184b1ec2faf7621da910b09e8508309c709f6",
+      "download_digest_verified": true
+    },
+    {
+      "name": "live-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15834386693",
+      "bytes": 22079279,
+      "sha256": "bc2ed1245fe943aee1f3b2bba68459cdd63849fc76f4d96108c7cc475caa70e2",
+      "download_digest_verified": true
+    },
+    {
+      "name": "recovery-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47321051417/artifacts/15834316050",
+      "bytes": 28575469,
+      "sha256": "f6304bf76664d815ac112567a1809950ffe0db55d19a75980a9bfa960c0db1c0",
+      "download_digest_verified": true
+    }
+  ],
+  "source_hashes": {
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "b47618982aed0d246f6eaf426da0fa872ad2a26148b1d996c5ecd0bb23db40a5",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "57ac5d5503236f6a584790e54a09c068c11e9b5edf8ecae2de28ee49ba977550",
+    "app/src/androidTest/java/com/orihon/yoru/YoruLiveWallpaperProbeTest.kt": "2978a1009d646f2e83dc6b1a8754e25c767f109b3c657b805326c28c29ec1306"
+  },
+  "limitations": [
+    "This is a debug, underfilled 44-artwork checkpoint; 730-artwork and production release gates remain unsatisfied.",
+    "API36 smoke has no current application result because the emulator failed before installation.",
+    "Successful API26 geometry assertions are interaction evidence; captures need direct visual review before any visual verdict.",
+    "No physical-device, OEM, full-collection performance, production PAD, Play delivery/update or signing claim.",
+    "The separate delivery probe is uncommitted development work and was not built or executed in this run.",
+    "Detailed diagnostics and capture inventories remain private workflow/local build artifacts; this summary contains no runtime identities or machine fingerprints."
+  ]
+}

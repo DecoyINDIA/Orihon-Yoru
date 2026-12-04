@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-008",
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_at_utc": "2026-12-04T11:15:45.721025+00:00",
+  "status": "local_accepted_frozen_awaiting_publication",
+  "accepted_scene_ids": [
+    "406",
+    "407",
+    "408",
+    "409",
+    "410"
+  ],
+  "accepted_count": 5,
+  "generated_attempt_count": 8,
+  "rejected_attempt_count": 3,
+  "provisional_count": 0,
+  "accepted_collection_count": 49,
+  "remaining_artwork_count": 681,
+  "remote_commit": null,
+  "scope": "Five accepted original artworks with preserved native masters, lossless wallpaper encodings and actual-pixel reviews. The exact49-work source snapshot passed separate validation. Remote publication remains pending.",
+  "attempt_records": [
+    "production/attempts/v4-008/406-attempt001.json",
+    "production/attempts/v4-008/406-attempt002.json",
+    "production/attempts/v4-008/407-attempt001.json",
+    "production/attempts/v4-008/408-attempt001.json",
+    "production/attempts/v4-008/409-attempt001.json",
+    "production/attempts/v4-008/410-attempt001.json",
+    "production/attempts/v4-008/410-attempt002.json",
+    "production/attempts/v4-008/410-attempt003.json"
+  ],
+  "attempt_status_scope": "Three rejected attempts contribute zero. Five final originals contribute one each; rejected native binaries remain outside this package.",
+  "artworks": [
+    {
+      "scene_id": "406",
+      "title": "Three Beats After Midnight",
+      "master_sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421",
+      "root_review_sha256": "429b206da40721dccb40404cc1b39510768ccc38f7eb69d91eba2f9b1c72a644"
+    },
+    {
+      "scene_id": "407",
+      "title": "The Tide Writes Back",
+      "master_sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+      "root_review_sha256": "6c5abb32758f14284beb071b452b13702e04a97a47655b960f54a3b9e6c11d4f"
+    },
+    {
+      "scene_id": "408",
+      "title": "The Crossing Between Hours",
+      "master_sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+      "root_review_sha256": "7cad4f4540345cd384ed5a3a1b3fa689ef1bfd2552b3abc6d5fdb398dfcba02b"
+    },
+    {
+      "scene_id": "409",
+      "title": "Before the City Wakes",
+      "master_sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9",
+      "root_review_sha256": "b4f40638c8d52f768dc718c63f9638c0916bc13fcf96c96a04bc6b36c47d0c2a"
+    },
+    {
+      "scene_id": "410",
+      "title": "A Road Small Enough",
+      "master_sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+      "root_review_sha256": "0c7661c38b589ed3e2b2df1044c692a2f4b03aab1d436dc9f896f9249b53b2d7"
+    }
+  ],
+  "review_scope": {
+    "creator_and_independent_actual_native_thumbnail_and_crop_views": true,
+    "root_actual_image_displays": 25,
+    "collection_computed_pairs": 1176,
+    "independent_overview_sheets": 5,
+    "independent_selected_pairs": 46,
+    "root_overview_sheets": 5,
+    "root_selected_pairs": 30,
+    "limitations": "Full-frame downscales and selected pairs do not recertify every native detail or establish global originality. No owner approval or perfect score is claimed."
+  },
+  "focal_changes": [],
+  "evidence": {
+    "asset_validation": "production/evidence/v4-008-asset-validation.json",
+    "asset_validation_sha256": "e97099ed043d785dcc1839a5e693bcabde205ebae1e879bd2e660de4cc1dcc4e",
+    "collection_review_sha256": "b31bcd7dfed5d5a9c89a9bb928b580e363d47b429f85b5b39099e0ac4bd9d640",
+    "root_collection_review": "catalogue/v4-batch008-root-overview.json",
+    "root_collection_review_sha256": "0ad49382d7a122cde52a5d88085ffdc273b8b476099a3f7626593d24360bb306",
+    "publication_inventory_sha256": "b9d2d5528ff095f825d3dd4749b3cae1cf4ce90967eeb66480840bbe49ab59c4",
+    "publication_check": "production/evidence/v4-008-publication-check.json",
+    "publication_check_sha256": "c0852684978da39baef41ae4a116067b502e83b551566a7b3f82dc2b5813dfc4"
+  },
+  "strict_release_gate": "Still fails collection completeness:49 of730. No production release is claimed.",
+  "next_action": "Publish and fetch-verify this five-artwork package, then resolve the54-work collection challenge for411–415."
+}

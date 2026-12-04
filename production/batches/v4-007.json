@@ -3,7 +3,7 @@
   "batch_id": "v4-007",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_at_utc": "2026-12-04T10:49:51.156187+00:00",
-  "status": "accepted_integrated_pending_remote_verification",
+  "status": "published_verified",
   "accepted_scene_ids": [
     "401",
     "402",
@@ -17,8 +17,8 @@
   "provisional_count": 0,
   "accepted_collection_count": 44,
   "remaining_artwork_count": 686,
-  "remote_commit": null,
-  "scope": "Five original artworks passed creator, separate reviewer and root individual review, collection comparison and isolated44-work technical validation. Publication is not yet claimed.",
+  "remote_commit": "a2563af95052e7647056fa8ff625dd3a72ff65bd",
+  "scope": "Five accepted originals and the44-work source catalogue were published and fetched-byte verified. All15 new image files decoded and matched their frozen hashes.",
   "attempt_records": [
     "production/attempts/v4-007/401-attempt001.json",
     "production/attempts/v4-007/401-attempt002.json",
@@ -100,5 +100,7 @@
     "publication_check_sha256": "dfd04b234feff2593b1c9ffbb9e7f9df02ff1244b19472f95bb209a15f21e54b"
   },
   "strict_release_gate": "Still fails collection completeness:44 of730. No production release is claimed.",
-  "next_action": "Publish and fetch-verify this five-artwork package, then finish406–410 review and integration."
+  "next_action": "The following406–410 batch is accepted and awaiting its own verified publication.",
+  "remote_receipt": "production/receipts/v4-007.json",
+  "published_and_fetch_verified_at_utc": "2026-12-04T11:00:05.025444+00:00"
 }

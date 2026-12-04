@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "scope": "Creator generation/processing/review handoff only, not acceptance, ledger or batch publication state.",
+  "creator": "art_review_pipeline",
+  "owner_directive_check": {
+    "schema_version": 1,
+    "batch": "v4-008",
+    "scene_ids": [
+      "406",
+      "407",
+      "408",
+      "409",
+      "410"
+    ],
+    "remote_main_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 controls730 originals and5–10 accepted-art batches; protected013 unchanged.",
+    "recording_scope": "New provisional406–410 only. Root owns ledger acknowledgement and publication."
+  },
+  "candidates": [
+    {
+      "id": "406",
+      "title": "Three Beats After Midnight",
+      "attempt": 2,
+      "master_sha256": "454b725a753384c831e4570b845e07b6c9c9c7c684e96bf16074478ab07e2421",
+      "wallpaper_sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b",
+      "thumbnail_sha256": "754f4375ca09fcd6243dcc548212feb772cb72fba24a11b5cd6ce249b681deed",
+      "crop_directory": "build/reports/v4-crops/batch008/406-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.3289560185185183,
+      "review_sha256": "ca55f59ca06393ee103ab2b63ebfdf436262fc134a6a622abc3b9f3ab832f93f",
+      "status": "provisional",
+      "creator_reservations": [
+        "Two figures share a lifted-leg gesture; their different scale, clothing and arm poses prevent a literal repeat, but choreographic variety is limited.",
+        "The pullback makes small hand and face folds less distinct at thumbnail scale.",
+        "The bright upper light slot can compete with a lock-screen clock, especially at 9:16.",
+        "Cobalt illumination and a dark architectural field remain familiar nighttime conventions.",
+        "A club can operate at other times; night is a contextual artistic reading from activity and selective light, not a clock-verified event.",
+        "No physical crease pattern, anatomical certification, actual device overlay or OLED measurement is claimed."
+      ]
+    },
+    {
+      "id": "407",
+      "title": "The Tide Writes Back",
+      "attempt": 1,
+      "master_sha256": "49b5d7cd58788c9d6cf237161b7b52c91e400daa432ba615c944706387c48c25",
+      "wallpaper_sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+      "thumbnail_sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a",
+      "crop_directory": "build/reports/v4-crops/batch008/407-attempt001",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.2015717592592592,
+      "review_sha256": "c2589bed97d0acb9be89fe6be7c6bdeb7fe895ca017502d21b7d577e86c8438f",
+      "status": "provisional",
+      "creator_reservations": [
+        "The cyan effect is an artistic bioluminescence interpretation, not a measured light intensity, exact species or scientifically reconstructed event.",
+        "Rounded toe cavities suggest embossing or paper relief; the surrounding connected folds carry much of the origami identity.",
+        "Some thin water turns approach translucent fabric, a known collection material risk.",
+        "Very dark upper water may lose more separation on a dim or uncalibrated physical display.",
+        "The footprint anatomy and stride are stylized; the five impressions are not a biomechanical reconstruction.",
+        "No actual OEM crop, screen overlay, global originality proof or physical folding plan is claimed."
+      ]
+    },
+    {
+      "id": "408",
+      "title": "The Crossing Between Hours",
+      "attempt": 1,
+      "master_sha256": "48067f77e988aa3399521d17b5dd6bc1503cd3b91539247b4ebe60f0022edf3c",
+      "wallpaper_sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+      "thumbnail_sha256": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac",
+      "crop_directory": "build/reports/v4-crops/batch008/408-attempt001",
+      "focal_point": [
+        0.45,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.0940555555555556,
+      "review_sha256": "3d813a1d42c1a5d4c213a31b62bc973ccc01f0369f7e36308b4d78c8b88e98cd",
+      "status": "provisional",
+      "creator_reservations": [
+        "The broad bright overhead light can compete with clocks, particularly in 9:16.",
+        "The travel bag has modest left clearance in the narrow crop; further discretionary zoom is not justified.",
+        "The sea is less explicitly folded than the people and covered deck.",
+        "Faces are deliberately reduced to folded planes, and hidden anatomy is not certified.",
+        "Some large support and bench planes can read as a scale model; the garment returns provide the clearest paper evidence.",
+        "Muted plum and enclosed architecture recur elsewhere; no fresh whole-collection duplicate verdict or physical device test is claimed."
+      ]
+    },
+    {
+      "id": "409",
+      "title": "Before the City Wakes",
+      "attempt": 1,
+      "master_sha256": "d9a7a15d97ecb54c160939422cff141a82696b169de152f6ea4a545f2b4301c9",
+      "wallpaper_sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d",
+      "thumbnail_sha256": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8",
+      "crop_directory": "build/reports/v4-crops/batch008/409-attempt001",
+      "focal_point": [
+        0.49,
+        0.4
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.3196759259259259,
+      "review_sha256": "8bb1e23a01035696078e3928af00724f1d4064a81ebc1fd7969a274b4d7b56ad",
+      "status": "provisional",
+      "creator_reservations": [
+        "The narrow crop gives the outer bicycle and carrier modest side clearance; no additional zoom should be assumed safe.",
+        "The secondary lamp rim is partly clipped at 9:22, though its source and nighttime function remain visible.",
+        "The large lit shutter and upper lamp can compete with a clock or icons.",
+        "Fine wheel strips and frame joints can resemble miniature engineering; a functional bicycle or physical crease pattern is not claimed.",
+        "Only visible anatomy is reviewed; the far leg and some mechanical connections are partly occluded.",
+        "The time-before-dawn title is narrative, not a verified time; no actual street, worker, device crop or display measurement is represented."
+      ]
+    },
+    {
+      "id": "410",
+      "title": "A Road Small Enough",
+      "attempt": 3,
+      "master_sha256": "5736f36f23f7dac2d31607090097d5c80d19c80410589da979a879453062accc",
+      "wallpaper_sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a",
+      "thumbnail_sha256": "3a5344ea737fcb00d9d8f6ff84213d41f6dd385799d042ad7c6e422e98b6ba3c",
+      "crop_directory": "build/reports/v4-crops/batch008/410-attempt003",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.1482627314814815,
+      "review_sha256": "d33fa646ba894c4ecd54a7550600d18e0aee1886eb387c761009e4c5720ffc63",
+      "status": "provisional",
+      "creator_reservations": [
+        "The small eyes and broad head surfaces are more miniature-like than the open layered bodies.",
+        "Wet highlights can make the road resemble resin, although its thin overlapping sheet boundaries remain visible.",
+        "The two animals share a related walking orientation; variation comes mainly from scale, tail shape and placement.",
+        "Dark upper space with lower subjects is still a broader collection recurrence, even with the strong diagonal stripe.",
+        "Visible limbs appear coherent, but occluded anatomy, exact species, real migration timing and physical paper buildability are not certified.",
+        "Dim-display detail, actual OEM cropping and icon overlap remain untested on physical devices."
+      ]
+    }
+  ],
+  "generated_attempts_in_this_task": 8,
+  "self_rejected_attempts": 3,
+  "provisional_candidates": 5,
+  "accepted_count_contribution": 0,
+  "fresh_independent_review_status": "Required; no independent verdict is claimed by this record.",
+  "rejected_native_storage": "Exact local archives under build/artwork-rejections and original generated_images. Only text rejection records are publication candidates.",
+  "all_current_native_masters_byte_identical_to_generated_sources": true,
+  "all_current_lossless_wallpaper_decodes_equal_native": true,
+  "all_current_thumbnails_and_15_crop_comparison_panels_actually_creator_reviewed": true
+}
