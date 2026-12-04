@@ -1,0 +1,12 @@
+2026-12-04T05:20:07.0395046Z Android Lint: Reusing lint classloader 32.4.1_3e32d6234b20c27cd2fff7e4dc2963af_true
+2026-12-04T05:20:07.0396415Z Wrote HTML report to file:///home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build/reports/lint-results-debug.html
+2026-12-04T05:20:07.0397770Z Wrote SARIF report to file:///home/runner/work/Orihon-Yoru/Orihon-Yoru/app/build/reports/lint-results-debug.sarif
+2026-12-04T05:20:07.0398765Z Lint found 1 error and 22 warnings. First failure:
+2026-12-04T05:20:07.0422564Z ##[error]/home/runner/work/Orihon-Yoru/Orihon-Yoru/app/src/androidTest/java/com/orihon/yoru/YoruRecoveryProbeTest.kt:37: Error: Don't use @RequiresApi from tests; use @SdkSuppress on YoruRecoveryProbeTest instead [UseSdkSuppress]
+2026-12-04T05:20:07.0431781Z This issue has been automatically fixed.
+2026-12-04T05:20:07.0432499Z @RequiresApi(36)
+2026-12-04T05:20:07.0433086Z ~~~~~~~~~~~~~~~~
+2026-12-04T05:20:07.0433311Z 
+2026-12-04T05:20:07.0433782Z Resolve mutations for :app:lintDebug (Thread[#55,Execution worker,5,main]) started.
+2026-12-04T05:20:07.0434575Z :app:lintDebug (Thread[#55,Execution worker,5,main]) started.
+2026-12-04T05:20:07.0434926Z 

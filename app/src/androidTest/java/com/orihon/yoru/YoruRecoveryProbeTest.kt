@@ -5,8 +5,8 @@ import android.app.job.JobInfo
 import android.app.job.JobScheduler
 import android.os.Build
 import android.os.SystemClock
-import androidx.annotation.RequiresApi
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.filters.SdkSuppress
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
@@ -34,7 +34,7 @@ import org.junit.runner.RunWith
  * missing background recovery and turn it into a passing observation.
  */
 @RunWith(AndroidJUnit4::class)
-@RequiresApi(36)
+@SdkSuppress(minSdkVersion = 36, maxSdkVersion = 36)
 class YoruRecoveryProbeTest {
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
     private val arguments get() = InstrumentationRegistry.getArguments()

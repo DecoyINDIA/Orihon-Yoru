@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "attempts": [
+    {
+      "commit": "d2e7d792e268ab69c40682a13cf2eb9654848777",
+      "workflow_run_id": 47272810551,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47272810551",
+      "attempt": 1,
+      "conclusion": "failure",
+      "build_job_id": 144839260161,
+      "failed_task": ":app:lintDebug",
+      "failure": {
+        "issue": "UseSdkSuppress",
+        "path": "app/src/androidTest/java/com/orihon/yoru/YoruRecoveryProbeTest.kt",
+        "line": 37,
+        "message": "Android tests require @SdkSuppress instead of @RequiresApi.",
+        "errors": 1,
+        "warnings": 22
+      },
+      "verification_artifact": {
+        "id": 15811729455,
+        "bytes": 85374,
+        "sha256": "6712b85a392f3448823150df43278c4a7c041030e7386c49ae837d1c02833e17",
+        "downloaded_bytes_verified": true
+      },
+      "completed_checks": {
+        "core_tests_passed": 31,
+        "app_unit_tests_passed": 36,
+        "host_harness_tests_passed": 80,
+        "host_harness_duration_seconds": 19.113,
+        "suite_reports": [
+          {
+            "suite": "com.orihon.yoru.data.CatalogueReaderTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "a9c9577bd2221c6d2f868f28ef426d76786439c81ec9abf4a661cc091bf70316"
+          },
+          {
+            "suite": "com.orihon.yoru.data.RotationStoreTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "79caa93160b46d7372afb8f14ad89a2750cf379f709a9f2054a6594401c74c73"
+          },
+          {
+            "suite": "com.orihon.yoru.data.WallpaperOwnershipTest",
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "8fc8bc1c10400feb2ba98bdc2bc5cbd70cfe29e7bde90abd87acda6198ff1946"
+          },
+          {
+            "suite": "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+            "tests": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "c47773d99b1352bae329c6f09c956b4ee13e4e4bd2627e47e1b7d92f8dd2a874"
+          },
+          {
+            "suite": "com.orihon.yoru.ui.ArtworkCacheTest",
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "6ec26416be8a56375bfbcada4a3ed3a9f95c1300a7e9f0e6d7a34b9a9b829fc5"
+          },
+          {
+            "suite": "com.orihon.yoru.core.ImagePlacementTest",
+            "tests": 7,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "c4f0c74d6977332d7a382f4dbbe0eb7faef6decd24ed7352686b2f2eddd2f842"
+          },
+          {
+            "suite": "com.orihon.yoru.core.RotationTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "8eb34bca800fe92928edc482dadfa0cb18cdb389118e9b68a8483e3da3205bfd"
+          },
+          {
+            "suite": "com.orihon.yoru.core.ScheduleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report_sha256": "4be1b06ff921c2d61e57c8fd7ba753fd5e89a49dbfe7548f490d7c0b78931ac2"
+          }
+        ],
+        "application_and_unit_test_kotlin_compiled": true
+      },
+      "incomplete_checks": {
+        "android_test_kotlin_compile": "No compileDebugAndroidTestKotlin task was observed before lint stopped the build.",
+        "debug_artifact_upload": "Skipped after failed Gradle step; no exported APK/AAB/test-APK artifact.",
+        "api26_smoke": "not run; downstream matrix job skipped",
+        "api36_smoke": "not run; downstream matrix job skipped",
+        "api36_recovery": "not run; downstream job144840273116 skipped"
+      },
+      "retained_evidence": [
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/app-unit/TEST-com.orihon.yoru.data.CatalogueReaderTest.xml",
+          "bytes": 1178,
+          "sha256": "a9c9577bd2221c6d2f868f28ef426d76786439c81ec9abf4a661cc091bf70316"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/app-unit/TEST-com.orihon.yoru.data.RotationStoreTest.xml",
+          "bytes": 2797,
+          "sha256": "79caa93160b46d7372afb8f14ad89a2750cf379f709a9f2054a6594401c74c73"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/app-unit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml",
+          "bytes": 960,
+          "sha256": "8fc8bc1c10400feb2ba98bdc2bc5cbd70cfe29e7bde90abd87acda6198ff1946"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/app-unit/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml",
+          "bytes": 805,
+          "sha256": "c47773d99b1352bae329c6f09c956b4ee13e4e4bd2627e47e1b7d92f8dd2a874"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/app-unit/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml",
+          "bytes": 1004,
+          "sha256": "6ec26416be8a56375bfbcada4a3ed3a9f95c1300a7e9f0e6d7a34b9a9b829fc5"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/core-unit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml",
+          "bytes": 1353,
+          "sha256": "c4f0c74d6977332d7a382f4dbbe0eb7faef6decd24ed7352686b2f2eddd2f842"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/core-unit/TEST-com.orihon.yoru.core.RotationTest.xml",
+          "bytes": 2995,
+          "sha256": "8eb34bca800fe92928edc482dadfa0cb18cdb389118e9b68a8483e3da3205bfd"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/core-unit/TEST-com.orihon.yoru.core.ScheduleTest.xml",
+          "bytes": 1104,
+          "sha256": "4be1b06ff921c2d61e57c8fd7ba753fd5e89a49dbfe7548f490d7c0b78931ac2"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/lint-results-debug.xml",
+          "bytes": 26158,
+          "sha256": "9359f45e67502158188a6fe9c520af078b81aa8763ae1f3582e4b9d28ba1d169"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/harness-tests.txt",
+          "bytes": 13766,
+          "sha256": "e61a97f487f0188ca5d5e24546b808c1d3da2554623750d319d4cf48ace7a783"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/production-validation.json",
+          "bytes": 16872,
+          "sha256": "644f419208a0452d4c6db561e0b147ce11882fefdba654ff567ec2b1b2b9a039"
+        },
+        {
+          "path": "docs/evidence/ci-v4-recovery/d2e7d79/lint-failure-excerpt.txt",
+          "bytes": 1162,
+          "sha256": "6a3dce862ad02dd2ff943a2d516c476d8d749fbb9805f537736b7dad027d5291"
+        }
+      ],
+      "focused_correction": {
+        "status": "implemented_locally_pending_publication_and_hosted_verification",
+        "change": "Replace the helper class @RequiresApi(36) with @SdkSuppress(minSdkVersion = 36, maxSdkVersion = 36).",
+        "guards_preserved": [
+          "The helper still asserts actual API36 and isolated emulator opt-in.",
+          "The normal ten-test smoke selector remains unchanged.",
+          "Skipped tests remain failures of the expected protocol contract.",
+          "No lint issue is disabled or added to a baseline."
+        ]
+      }
+    }
+  ]
+}
