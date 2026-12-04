@@ -83,19 +83,27 @@ class YoruLiveWallpaperProbeTest {
             assertEquals(0, initial.getJSONObject("live_scenes").length())
             assertTrue(initial.isNull("live_request") && initial.isNull("pause_reason"))
             assertTrue(manager.isWallpaperSupported && manager.isSetWallpaperAllowed)
-            assertEquals("This fresh AOSP configuration must retain its separate default Lock record", 0,
-                manager.getWallpaperId(WallpaperManager.FLAG_LOCK))
 
             val installed = repository.state.value.scenes.filter { it.available }
             assertTrue("Three distinct accepted artworks are required", installed.size >= 3)
             sceneA = requireNotNull(repository.state.value.currentScene).id
             sceneB = installed.first { it.id != sceneA }.id
             sceneC = installed.first { it.id != sceneA && it.id != sceneB }.id
+            // Establish two independent surfaces through ordinary manual applies;
+            // fresh emulator defaults do not guarantee a separate Lock record.
+            runBlocking { repository.applyScene(sceneA, WallpaperTarget.LOCK).getOrThrow() }
+            val staticLockId = manager.getWallpaperId(WallpaperManager.FLAG_LOCK)
+            assertTrue("Manual Lock setup must establish a positive platform identity", staticLockId > 0)
+            assertEquals(staticLockId, payload().getJSONObject("wallpaper_ids").getInt("lock"))
+            assertNotEquals(component, manager.getWallpaperInfo(WallpaperManager.FLAG_LOCK)?.component)
             runBlocking {
                 repository.setTarget(WallpaperTarget.HOME).getOrThrow()
                 repository.applyScene(sceneB, WallpaperTarget.HOME).getOrThrow()
             }
-            assertEquals(0, manager.getWallpaperId(WallpaperManager.FLAG_LOCK))
+            assertEquals("Manual Home setup must preserve the established Lock", staticLockId,
+                manager.getWallpaperId(WallpaperManager.FLAG_LOCK))
+            assertEquals(staticLockId, payload().getJSONObject("wallpaper_ids").getInt("lock"))
+            assertDailyCount(0)
             val beforePicker = bytes()
             val staticHomeId = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
             capture("01-before-picker")
@@ -137,8 +145,9 @@ class YoruLiveWallpaperProbeTest {
             }
             awaitLauncher()
             assertDailyCount(0)
-            assertEquals("Selecting live Home must preserve the separate default Lock", 0,
+            assertEquals("Selecting live Home must preserve the established Lock", staticLockId,
                 manager.getWallpaperId(WallpaperManager.FLAG_LOCK))
+            assertEquals(staticLockId, payload().getJSONObject("wallpaper_ids").getInt("lock"))
             val liveHomeId = manager.getWallpaperId(WallpaperManager.FLAG_SYSTEM)
             assertTrue(liveHomeId > 0)
             assertTrue(payload().getJSONArray("live_owned").toStrings().contains("home"))

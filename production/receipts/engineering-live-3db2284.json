@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "kind": "engineering_publication",
+  "commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "tree": "828ef50bd2e3bdd9dd23e81f5136bf46c6812bdd",
+  "parent": "03ee0c20a402777db04218a3cad4dd0223c964c2",
+  "verified_at_utc": "2026-12-04T10:12:09.705022+00:00",
+  "remote_url": "https://github.com/DecoyINDIA/Orihon-Yoru/commit/3db2284063a018de6ad837f8b10fa330a497b73a",
+  "changed_path_count": 52,
+  "changed_payload_bytes": 566676,
+  "verification": {
+    "fetched_commit_parent_and_tree_match": true,
+    "exact_changed_path_set_matches": true,
+    "all_changed_bytes_and_sha256_match": true,
+    "manifest_sha256": "823ef76524790fe422929aecc24003718c8130acd2fe5ab3f4fedd4f4acc055b",
+    "full_local_audit_sha256": "fc1d02fe9138e07f979956af5efff47d88d167ea0b4b4ccec62e930db05bbbfc"
+  },
+  "committed_artwork_count": 34,
+  "additional_locally_accepted_artworks": 5,
+  "protected013_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "current_hosted_verification": "pending",
+  "release_ready": false,
+  "scope": "Source publication and fetched-byte integrity only. Current hosted build and device results remain separate gates. Detailed emulator diagnostics are excluded."
+}

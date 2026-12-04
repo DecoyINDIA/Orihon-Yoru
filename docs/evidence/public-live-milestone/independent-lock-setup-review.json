@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "reviewer": "root",
+  "reviewed_at_utc": "2026-12-04T10:28:12.533310+00:00",
+  "source_base_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "role": "Independent of patch authorship; prior failure report and fixture recommendation were known. Root read the complete two-file diff and actual scoped-compile record.",
+  "observed_problem": "The actual API36 scenario stopped before wallpaper mutation or picker launch because the fresh emulator did not have the assumed separate default Lock record.",
+  "decision": "Approve the explicit independent-surface fixture correction for an exact hosted rerun. No new device success is claimed.",
+  "files": [
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruLiveWallpaperProbeTest.kt",
+      "before_sha256": "fb992dbb84902e7de8a91dc125099ebbefa9daf41f6ae3157ccd09af6bb5aaef",
+      "after_sha256": "2978a1009d646f2e83dc6b1a8754e25c767f109b3c657b805326c28c29ec1306"
+    },
+    {
+      "path": "docs/LIVE_DEVICE_VERIFICATION.md",
+      "before_sha256": "a3e7cb21053943bf997ea423fa728062934199b953eee54cdc38ffc654bb28d6",
+      "after_sha256": "2df5d15f7bd1569e076fd3147b9a0f61bd4ff4ad6f3c4b0a4a850623fc5adc67"
+    }
+  ],
+  "review_findings": [
+    "Ordinary repository manual apply establishes sceneA on Lock, then checks positive platform identity and matching persisted ownership.",
+    "Applying distinct sceneB to Home must preserve the exact Lock identity. The same Lock checks remain after Home-only live selection.",
+    "assertDailyCount(0) checks empty cycle use and empty annual records after fixture setup.",
+    "The preview/history/frame block and all operations from installed liveHomeId onward were independently compared byte-for-byte with the failing source and are unchanged.",
+    "The later sceneC manual Lock transition, enabled automatic Lock hold, explicit Today Home request and outside replacement retain their original assertions.",
+    "Documentation explicitly excludes default/zero-ID/shared topology from the corrected independent-surface scenario."
+  ],
+  "validation": {
+    "scoped_compile_exit_code": 0,
+    "compile_record_sha256": "9c122e2e061df27b599b1807380a0d7d2b7058fb6fa8d0058cd135a291d695cf",
+    "compile_scope": "Actual Android16/pinned test API signature compilation with disclosed build-only app/MainActivity wiring stubs. Root checked the recorded result and source bindings; did not rerun the compiler.",
+    "new_gradle_or_device_pass": false
+  },
+  "limitations": [
+    "The real public API fixture and downstream live scenario still require the exact published test to run.",
+    "This correction does not establish fresh-default Lock behavior, shared live engines or physical/OEM behavior."
+  ],
+  "material_findings_remaining_in_patch": []
+}

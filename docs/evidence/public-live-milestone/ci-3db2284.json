@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "source_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "source_tree": "828ef50bd2e3bdd9dd23e81f5136bf46c6812bdd",
+  "scope": "Observed results for this exact development checkpoint. Later artwork and the proposed live setup correction are outside this run.",
+  "workflows": [
+    {
+      "label": "Android development verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655",
+      "conclusion": "failure",
+      "reason": "The real live scenario failed its initial separate-default-Lock assertion before any wallpaper mutation or picker launch. Other Android jobs succeeded."
+    },
+    {
+      "label": "Catalogue and artwork verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600633",
+      "conclusion": "success"
+    }
+  ],
+  "build": {
+    "conclusion": "success",
+    "core_unit_tests": {
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app_unit_tests": {
+      "tests": 83,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "host_protocol_and_artifact_guard_tests": {
+      "passed": 97,
+      "failed": 0
+    },
+    "lint": {
+      "errors": 0,
+      "warnings": 22
+    },
+    "outputs": [
+      {
+        "label": "Development APK",
+        "bytes": 60352465,
+        "sha256": "e90cb2022231ac9ca65f26327ea0caa9489afbd8d65ad5955c112e4bf9180c4d"
+      },
+      {
+        "label": "Instrumentation APK",
+        "bytes": 1225344,
+        "sha256": "7da91a87733cbb503677cf059f87a91406e7dff0500b904cf5cfef26d40099c0"
+      },
+      {
+        "label": "Development Android App Bundle",
+        "bytes": 58317078,
+        "sha256": "9f4dcb2e68e43f6dad092fcc01b540bb8b2397626aab83d12d17f14a52fb9077"
+      }
+    ],
+    "release_status": "Debug development artifacts only; no production-signed standalone APK or release AAB was built."
+  },
+  "collection": {
+    "approved_in_this_commit_and_build": 34,
+    "provisional_in_this_commit_and_build": 0,
+    "target": 730,
+    "remaining_at_this_commit": 696,
+    "content_tool_tests_passed": 60,
+    "validator_errors": 0,
+    "release_completeness_check": false,
+    "runtime_catalogue_sha256": "873f4a4f1dbe675866e4d94834c78f4652d70c2001c1ed8cbd1d012bcef1baa2",
+    "packaged_integrity": "All 68 referenced wallpaper and thumbnail images exist, decode, match manifest SHA-256 values and match the debug AAB bytes. APK and AAB runtime catalogues are byte-identical. No artwork is reserved exclusively for February 29."
+  },
+  "device_smoke": [
+    {
+      "api": 26,
+      "conclusion": "success",
+      "started": 10,
+      "completed": 10,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "pre_install_and_post_run_health": "passed"
+    },
+    {
+      "api": 36,
+      "conclusion": "success",
+      "started": 10,
+      "completed": 10,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "pre_install_and_post_run_health": "passed"
+    }
+  ],
+  "api36_recovery": {
+    "conclusion": "success",
+    "helper_invocations_passed": 5,
+    "scope_of_count": "One preparation invocation plus four verification invocations; these are two helper test methods, not five distinct product scenarios.",
+    "observed_phases": [
+      "A same-civil-date timezone change moved the next UTC midnight deadline without consuming a draw.",
+      "A forward civil-date change committed exactly one new annual and collection-cycle selection.",
+      "A real emulator reboot preserved history and recovered future work before verifier launch.",
+      "Timezone rollback preserved the existing annual and collection-cycle state without an extra draw."
+    ],
+    "bindings_verified": "Committed checksummed schema-3 history, positive future OS remaining runtime, WorkSpec identity/generation and next-midnight deadline were bound before verifier launch and matched the helper observations.",
+    "health": "Both intentional boot segments passed strict before/after health checks; actual boot identity changed.",
+    "cleanup": "Timezone settings restored; final verification disabled automatic rotation on the disposable device.",
+    "limits": "One hosted API 36 emulator. No physical-device, OEM, Doze, exact-midnight execution or broader calendar-boundary guarantee."
+  },
+  "api36_live": {
+    "conclusion": "failure",
+    "started": 2,
+    "completed": 2,
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0,
+    "passed_scope": "The pure SurfaceFlinger identity/frame parser guard passed on the instrumented runtime. It is not a live wallpaper scenario.",
+    "failed_scope": "The real scenario asserted a separate default Lock record, but the actual fresh emulator reported no independent Lock wallpaper. Failure occurred before scene assignment, wallpaper mutation or picker launch.",
+    "actual_picker_executed": false,
+    "actual_presented_frame_observations": 0,
+    "live_destination_or_ownership_behavior_verified": false,
+    "pre_install_and_post_run_health": "passed",
+    "evidence_gate": "Not reached because the instrumentation scenario failed.",
+    "failed_test_source_sha256": "fb992dbb84902e7de8a91dc125099ebbefa9daf41f6ae3157ccd09af6bb5aaef",
+    "next_verification": "Establish independent static Lock and Home wallpapers with ordinary public APIs, preserve all later assertions, then run the corrected scenario at its exact published commit."
+  },
+  "artifact_integrity": {
+    "downloaded_archives": [
+      {
+        "label": "content",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600633/artifacts/15829534581",
+        "bytes": 7213,
+        "sha256": "eb2780df11c243c7d4434d2c320b8f81f5fe4ea425afdd2ffbdbf9c4a1e8128f",
+        "github_digest_matches": true
+      },
+      {
+        "label": "debug",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15830003962",
+        "bytes": 119898379,
+        "sha256": "00875f8fc3e55ac96ffc5a746414ecffd6a72503c079abdb85dc505a7e2a0d30",
+        "github_digest_matches": true
+      },
+      {
+        "label": "verification",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15829517785",
+        "bytes": 96871,
+        "sha256": "b54f5c3d4220694320fa5c872bf16f23a76619185f3873bf5702c86a7147907b",
+        "github_digest_matches": true
+      },
+      {
+        "label": "live-api36",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15831090132",
+        "bytes": 10427581,
+        "sha256": "10906a8f219369ec8ed36ba3e5a8ffddcaaffe5a13bfdbc6b76f062a578d8f0b",
+        "github_digest_matches": true
+      },
+      {
+        "label": "recovery-api36",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15831120419",
+        "bytes": 23426917,
+        "sha256": "05c82d873d7f2e1e4151a72dfd54f284c8edd7356cd67342706f52bbadda6cd2",
+        "github_digest_matches": true
+      },
+      {
+        "label": "device-api26",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15831175937",
+        "bytes": 13899806,
+        "sha256": "a69bb09153bd99ad262b0a6660872b78cdd4304170636be1d1ef38cdcdb9947d",
+        "github_digest_matches": true
+      },
+      {
+        "label": "device-api36",
+        "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47313600655/artifacts/15830059592",
+        "bytes": 18143738,
+        "sha256": "356cb2edbd7f19a3843c4e857bdea319c3998d2bb7d4b53505255eadf5fce3e4",
+        "github_digest_matches": true
+      }
+    ],
+    "verification": "All seven downloaded archive SHA-256 values match GitHub artifact digests. Binary sizes/hashes were rechecked. Every device job used the same exact APK pair and committed test plan. Raw instrumentation streams were independently reparsed and matched their reports; recovery history and pre-launch job/deadline bindings were rechecked offline.",
+    "offline_report_sha256": "61c80981728605fa35a9b9b153fc3c0917dbb6196b87dbeefe4437295fe9c0d5"
+  },
+  "remaining_release_limits": [
+    "The 730-artwork release gate is incomplete; this run packages 34 accepted works.",
+    "The real live picker, installed-frame, destination-hold and outside-replacement scenario remains unverified.",
+    "Release asset-pack delivery, production signing, Play distribution and physical-device verification remain outside this development run.",
+    "Test counts and health records do not establish performance benchmarks or a new visual review of all device screenshots."
+  ]
+}

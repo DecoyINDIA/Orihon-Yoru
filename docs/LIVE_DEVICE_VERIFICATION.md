@@ -14,13 +14,13 @@ Android's ordinary live picker performs the component installation. The test use
 
 ## Scenario
 
-Three distinct, available catalogue artworks establish different daily, held-Home and manual-Lock identities. No generated test artwork is installed. The small solid bitmap used for the final outside replacement represents an external platform change and is not collection content.
+Three distinct, available catalogue artworks establish different daily, held-Home and manual-Lock identities. The probe first applies the daily artwork manually to Lock, requires a positive platform ID and matching persisted ownership, and then applies the distinct held artwork to Home. That exact Lock ID must survive Home setup and Home-only live selection. Both setup actions use the ordinary manual apply path and consume no annual or cycle draws. No generated test artwork is installed. The small solid bitmap used for the final outside replacement represents an external platform change and is not collection content.
 
 | Observation | Required evidence |
 | --- | --- |
-| Before picker | Fresh annual/cycle state, explicit static Home selection, separate default Lock ID zero |
+| Before picker | Fresh annual/cycle state; explicitly established static Lock and Home; positive Lock ID matches persisted ownership and survives Home setup; zero daily draws |
 | Picker preview and destination dialog | Actual screenshots and hierarchy; a fresh Yoru preview buffer is presented while the prior static Home ID/component remain installed, then preview leaves history bytes unchanged |
-| Installed Home live wallpaper | Own Home component, real post-confirmed held scene, no pending journal, zero daily draws, separate default Lock preserved |
+| Installed Home live wallpaper | Own Home component, real post-confirmed held scene, no pending journal, zero daily draws, exact independently established Lock ID and persisted ownership preserved |
 | Manual Lock change | Accepted Lock ID; live Home retains its distinct scene after a newly presented buffer |
 | Automatic daily Lock rotation | Static Lock receives the daily scene, then enabled rotation reaches a future OS-backed request; live Home still holds its earlier scene after a newly presented buffer while automatic rotation remains enabled; exactly one annual/cycle draw |
 | Explicit Today applied to live Home | Real post commits the daily scene and consumes the pending request; no extra annual draw |
@@ -58,7 +58,7 @@ On failure, the job uploads the observations reached so far, raw logs, final scr
 
 ## Scope still requiring separate evidence
 
-This scenario does not establish physical-device or OEM behavior, API 34/35 execution, two independent live engines, a shared Home/Lock live engine, midnight scheduling, reboot recovery, release performance or the complete 730-artwork release. The separate recovery suite retains its own timezone/reboot requirements. API 26–33 compatibility rendering remains distinct from supported API 34+ daily live rotation.
+This scenario starts with explicitly established independent static surfaces. It does not establish fresh-default or zero-ID Lock behavior, physical-device or OEM behavior, API 34/35 execution, two independent live engines, a shared Home/Lock live engine, midnight scheduling, reboot recovery, release performance or the complete 730-artwork release. The separate recovery suite retains its own timezone/reboot requirements. API 26–33 compatibility rendering remains distinct from supported API 34+ daily live rotation.
 
 ## Primary references
 
