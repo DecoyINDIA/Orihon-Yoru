@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "scene_id": "395",
+  "attempt": 2,
+  "title": "Small Hours on the Wall",
+  "creation_method": "Built-in image_gen edit of the creator’s exact rejected attempt 1 native, using the saved attempt 2 prompt. One complete original portrait composition; not a collage.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-baeae8a3-1259-411e-8eac-dea5ba787a1c.png",
+    "sha256": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2193405,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-be954048-e0b3-4893-9be6-7ee537b2225e.png",
+    "sha256": "172af8e018807fba256650d2ac5370d379e8b62dc1498a15bddc4c8178c0ad75",
+    "local_archive": "build/artwork-rejections/395-attempt001/master.png",
+    "archive_byte_identical_to_input": true,
+    "rejection_record": "production/rejected/v4-005/395-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected image; no external image reference."
+  },
+  "original_prompt": {
+    "file": "production/research/v4-005-prompts/395-attempt001.txt",
+    "sha256": "3a790f783dc72e3b1d71df6624dfcd962340cd239f1ff632a13e0cc6875aeefd"
+  },
+  "edit_prompt": {
+    "file": "prompt.txt",
+    "sha256": "9a881676c81052bf17b8234ff154db7be802d47682112c8335b87efdb7e9adaf",
+    "original_record": "production/research/v4-005-prompts/395-attempt002.txt"
+  },
+  "concept": "A folded blue-grey gecko waits beside a lit shutter, poised toward a small paper beetle while the house sleeps.",
+  "references": [
+    {
+      "url": "https://nhm.org/community-science-nhm/geckowatch/finding-and-photographing-geckos",
+      "title": "Finding and Photographing Geckos",
+      "access": "Primary museum page text opened and read; no photographs opened",
+      "source_ref": "turn576180547view1",
+      "used": "Nighttime lights and windows can attract insects and geckos. This informed the quiet wall-side waiting scene."
+    },
+    {
+      "url": "https://nationalzoo.si.edu/animals/tokay-gecko",
+      "title": "Tokay gecko",
+      "access": "Primary zoo page text opened and read; no photographs opened",
+      "source_ref": "turn576180547view2",
+      "used": "Nocturnal sit-and-wait hunting, blue-grey and reddish spotting, and climbing feet informed an invented paper gecko. The artwork is not a scientific species depiction; unrelated numerical/medical/legal facts were not used."
+    }
+  ],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only the listed primary text pages were opened and read. No external photographs, artist images, diagrams or assets were inspected or copied. Entries with no references are fictional original concepts.",
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "v4 overrides historical366/quota/individual-art-commit restrictions"
+  },
+  "derivatives": "Lossless full-native WebP and 360x800 quality95 thumbnail; decoded equality and thumbnail correspondence verified. No native resizing, upscale or local creative pixel alteration.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "7a7e94d84be3cce543798c66afaba3d55f5a91291c7695c817401d1586b2d181",
+  "review_scope": "Creator self-review and separate uninvolved platform and root actual-pixel challenges are preserved as distinct records. Root authorized final integration after the collection comparison; no human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "limitations": [
+    "Generative artistic interpretation, not a physical folding plan, scientific species proof or documented real event.",
+    "No global originality guarantee or human-owner approval claimed."
+  ],
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "101d6a341a84e53b721211dca604c33e16df8149d6d913da7f826e25af583c3f",
+      "role": "Creator self-review; historical provisional recommendation remains byte-preserved."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "f9dec934af829b4fb671c1e370a46815b5d9c8106c3c96c5f375cf23a4d025ca",
+      "role": "Creation-independent exact-pixel challenge with independently checked native-to-wallpaper RGB equality."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "6cf17b96a0ce951dbd20f05ecdef5774a496d0cf154e3e790e84529c915d27a7",
+      "role": "Fresh creation-independent actual-pixel challenge; root assistant is not the human owner."
+    }
+  ],
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "655dddf1ea4f4e4ec44efb6742246a1557776a48cccad2470921c22b44649632",
+    "scope": "Original metadata, review, processing and provenance exact text and hashes before status integration."
+  },
+  "publication_claimed": false
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scene_id": "391",
+  "attempt": 1,
+  "title": "A Last Length of Silence",
+  "creation_method": "Original built-in image_gen generation, concept and prompt authored and generation issued by root. No external source imagery was used according to the creator record.",
+  "creator": "root",
+  "deterministic_processor": "art_review_pipeline",
+  "reviewer_creative_role": "Did not author this concept or prompt and did not issue the generation. Independently inspected the native before reading the prompt; prepared deterministic derivatives and then reviewed them. Independent of creation, not independent of derivative processing.",
+  "native_output": {
+    "source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
+    "sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2077022,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "prompt": {
+    "file": "prompt.txt",
+    "sha256": "4c59b05220a3748ca1a8003af816d1c0a96bbf3bcb56da6aa5ff48273bb65f4b",
+    "original_record": "production/research/v4-005-prompts/391-attempt001.txt"
+  },
+  "concept": "An empty folded-paper outdoor swimming pool after closing, with an ivory diving structure above still jade paper water.",
+  "references": [],
+  "external_reference_images_used": [],
+  "reference_scope": "Root records this as an invented place with no external asset or existing building composition used. This reviewer inspected the exact generated native and project records only; no external reference image was copied or inspected in this task.",
+  "owner_directive_check": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "content_read_at_exact_remote_commit": true
+  },
+  "derivatives": "Lossless WebP wallpaper with independently rechecked decoded RGBA equality to the native, and a LANCZOS-fit quality95 thumbnail. No master resize, composition edit or upscale. Derivatives do not count as new artworks.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "209ee154a9a4ce2451c3cef53353d203212ebeb623c252d29d003821eba6bb8f",
+  "status": "Locally accepted and integrated after exact creation-independent reviews and creator final crop review. No remote publication claim is made here.",
+  "external_asset_incorporation": false,
+  "accepted_count_contribution": 1,
+  "review_records": [
+    {
+      "file": "independent-review-art-review-pipeline.json",
+      "sha256": "c7a2162ebaee5e6465cb7b79270a35755f0b08130485b090adae4c36766dd887",
+      "role": "Creation-independent original provisional review, byte-preserved; performed deterministic processing, not a separate processor audit."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "0c97732c8ac5a0883cedf24aa37ee5c49e86e2891b4b53c5d903b9f9f1f0dcc0",
+      "role": "Creation- and processing-independent actual-pixel challenge."
+    },
+    {
+      "file": "root-creator-review.json",
+      "sha256": "b3020f7d5a5ba52f810bb9bea901ff9411f67bbf2b8d0aeca720f06f386f5d39",
+      "role": "Creator self-review and final integration decision; not human-owner approval."
+    }
+  ],
+  "historical_record_scope": "The preserved original provisional review binds the then-current provisional metadata and provenance. Later status-only metadata and review/provenance updates do not alter native pixels, derivatives, focal point or the inspected crop artifacts."
+}

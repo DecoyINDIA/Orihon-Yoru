@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "394",
+  "attempt": 2,
+  "title": "What the Night Air Carries",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and edit prompts, issued image generation, rejected attempt 1, prepared deterministic derivatives and reviewed exact native output, thumbnail and crop pixels. This assessment is not independent of creation.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-d50f237c-39c7-4d1a-9337-239b2f929265.png",
+    "artwork/394/thumbnail.webp",
+    "build/reports/v4-crops/batch005/394-attempt002/394-9x16-comparison.png",
+    "build/reports/v4-crops/batch005/394-attempt002/394-9x20-comparison.png",
+    "build/reports/v4-crops/batch005/394-attempt002/394-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed the generated attempt 2 native returned by imagegen. The preserved master was subsequently verified byte-identical; no separate whole-wallpaper-file display is claimed beyond its exact equality and actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2201845,
+      "sha256": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1503460,
+      "sha256": "624fbcfba8d14078fe29c71889fc44fc3638985edfb826db92044fa9dcb3e963"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 57272,
+      "sha256": "03ef76cc6157a99a9a915ea993ce73031d3e302235b50ae236499d04c0e2717f"
+    }
+  },
+  "metadata_sha256_at_review": "c160ea635c113b36ea62d93a5bbfff8e0c4d3376c1e5989a575f95c001f438b5",
+  "criteria": {
+    "origami_authenticity": "The saffron shirt has a folded collar, connected angular sleeves, open cuffs and a hollow turned hem. The suspended ivory sheet uses repeated pleats rather than a flat textile texture.",
+    "overall_composition": "A large shirt and quieter ivory sheet counterbalance across fine clotheslines, with a small cobalt garment deeper below. Angular courtyard walls frame the space above and around them.",
+    "material_craftsmanship": "Thin edges, opened sleeve shapes and the hem return make the near garment visibly paper. The translucent sheet can still read as fabric, a meaningful ambiguity for a paper interpretation of laundry.",
+    "colour_sophistication": "Saffron yellow, chalk, cool grey and one small cobalt note broaden the recent plum and brown palette. Warm lower illumination is limited rather than an overall orange wash.",
+    "spatial_relationships": "Garment scale, crossing lines and offset courtyard walls create near, middle and distant layers in a compact inhabited space.",
+    "emotional_impact": "The image gives ordinary care and human absence a quiet dignity. Empty sleeves and a gently lifted hem suggest a person indirectly rather than showing a miniature figure.",
+    "originality": "An invented domestic courtyard and paper laundry arrangement form an original composition without external reference imagery. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Clothes left to dry, closed shutters and light from below suggest a night continuing around everyday routines. Wind is inferred from the lifted folds; no actual motion or physical line mechanism is verified.",
+    "after_dark_identity": "Dark sky between the buildings, a small visible star grouping and warm light from below support the domestic nocturnal setting. The even warm fill can appear theatrical if the sky context is ignored.",
+    "wallpaper_functionality": "The actual thumbnail preserves the shirt, sheet and small cobalt garment. All three crops retain the complete main garment silhouettes; 9:16 removes one secondary top star while preserving the night opening.",
+    "artistic_distinction": "The folded collar and empty sleeve gesture turn a routine object into an expressive nearby sculpture. Contrasting open cloth-like volume and enclosing angular walls give it a clear visual idea.",
+    "collection_contribution": "Adds a humane domestic outdoor scene and saffron contrast, with architectural occupation of the upper field. It still includes a patch of quiet starry sky and should not be described as eliminating that device entirely."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/394-attempt002/report.json",
+    "crop_report_sha256": "a892c1f4c3e1fd6de529bf791cee90b342e421481e8456c445e5348f1a8392ea",
+    "source_sha256": "624fbcfba8d14078fe29c71889fc44fc3638985edfb826db92044fa9dcb3e963",
+    "metadata_sha256_at_render": "c160ea635c113b36ea62d93a5bbfff8e0c4d3376c1e5989a575f95c001f438b5",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "394-9x16-comparison.png",
+        "sha256": "50f9210b9b032c4ec1e86d80cf54c960671ed0bcdf0457b08aad1c726351bf55",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "394-9x20-comparison.png",
+        "sha256": "247ee862e073b6310aa625b2694b35f976ca1410defc45fcb0ebb724d8677479",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "394-9x22-comparison.png",
+        "sha256": "0949ced167d8d829c9029f82c5bed7704e31d34dc9490cdb2aee3fc43ba60240",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All principal clothes and the small cobalt garment survive. The uppermost of three stars is cropped, but two stars, dark sky and surrounding shutters retain the nocturnal story.",
+      "9:20": "Near-native arrangement preserves the full collar, sleeves, hem, sheet and small garment plus the enclosing courtyard.",
+      "9:22": "Principal shirt and sheet retain generous side clearance of roughly 80 to 90 pixels in the 540-pixel viewport. Secondary architecture may continue off-frame intentionally."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with stated reservations, subject to a fresh root exact-image verdict. This creator record does not authorize integration.",
+  "reservations": [
+    "The translucent pleated sheet can read as fabric; the shirt collar, open cuffs and returned hem carry the strongest paper identity.",
+    "Warm fill can feel theatrical or daylight-like in isolation; the dark stellar opening and closed courtyard context are necessary to the night reading.",
+    "Three stars are somewhat schematic, and the uppermost is intentionally lost in 9:16.",
+    "Thin lines and clips are small details, not a certified physically functional suspension system.",
+    "The upper architecture and bright clothing can compete with some clocks and icon layouts; no universal overlay clearance is claimed."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.4643344907407407
+  },
+  "collection_scope": "Individual contribution considered against the previously inspected 29-work overview and documented repetition risks; no new all-candidate similarity run or collection-wide approval in this pass.",
+  "limitations": [
+    "Diagnostic crop geometry is not an Android screenshot or physical OEM overlay test.",
+    "No physical-device sharpness, OLED contrast or universal clock/icon clearance claim.",
+    "No physical foldability, scientific anatomy, worldwide originality or perfect-score certification."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

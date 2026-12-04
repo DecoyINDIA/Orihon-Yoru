@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "398",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_native_preflight",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "source_filename": "exec-9e8fa659-ac6e-4cae-b45b-4e834a8b2bde.png",
+  "native_sha256": "661b6fed3339453d11b14d1ee970ea76d1210e8ea75c39b181aeda5a3ce5aca9",
+  "native_dimensions": [
+    887,
+    1774
+  ],
+  "native_bytes": 2586727,
+  "actual_native_pixels_inspected": true,
+  "thumbnail_inspected": false,
+  "crop_panels_inspected": false,
+  "reason": "Native887x1774 is1:2, not target9:20. Baker apron and rightmost loaf approach opposite edges; a forced narrow crop risks principal clipping. Even bright beige lighting weakens the night-work reading despite the star window. Recompose framing and selective light, preserving strong connected figure construction.",
+  "local_archive": "build/artwork-rejections/398-attempt001",
+  "archive_byte_identical_to_source": true,
+  "image_publication_claimed": false,
+  "prompt_sha256": "0903479059d99b7b1dde70f3db2f613dd5d4c43b6e9c10e88480bb8db34f4bea",
+  "next_action": "Generate a substantive attempt002 framing correction through built-in imagegen; no upscale, native crop or count inflation."
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "scene_id": "400",
+  "attempt": 2,
+  "title": "A Light No One Lit",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-ae561470-ecce-4adb-a7ae-829ff9290bd1.png",
+  "native_sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 1770978,
+  "status": "ingested_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/400-attempt001.txt",
+    "sha256": "a4139294d6c5f7b0135ab759a069348af0e37b0dc90bc8d2bba6ecba81d0e5e0"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "e2d90d59219f032a012f748ac989cc23f756ce516ac2bb1be1e075aa2d946f00",
+    "original_record": "production/research/v4-006-prompts/400-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/400/provenance.json",
+    "sha256": "a86239a039cd5499bacd27b5b393bccb4827df4a7739d1ae233e07fccabc0719"
+  },
+  "processing": {
+    "file": "artwork/400/processing.json",
+    "sha256": "e87231186769bb96f5051e31556d42de5cf685e0c54329282535f862a5c09914"
+  },
+  "creator_review": {
+    "file": "artwork/400/creator-review.json",
+    "sha256": "b9fd1686b7c1f7b542580ac613501ae37bd95157aa04ddad167ee70672c3dd64",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/400/review.json",
+    "sha256": "b37f553ed1eb7581081053068c4d68bd3b52964176f52ba74a21cc3a10141db3",
+    "status": "fresh_independent_verdict_pending"
+  },
+  "publication_claimed": false,
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-4171e0ee-a108-44be-b45a-56abead521c0.png",
+    "sha256": "cfca5f46cf8059ac9f2682b7c926156cf9abb3a9a933f50f5de3e68e33a0aa9b",
+    "local_archive": "build/artwork-rejections/400-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-006/400-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native; not external source imagery."
+  }
+}

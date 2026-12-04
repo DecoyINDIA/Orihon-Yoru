@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "scene_id": "398",
+  "attempt": 2,
+  "title": "Before the First Knock",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-b549e18e-37b0-4c72-86ff-8298a7bf6a17.png",
+  "native_sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2032813,
+  "status": "ingested_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/398-attempt001.txt",
+    "sha256": "0903479059d99b7b1dde70f3db2f613dd5d4c43b6e9c10e88480bb8db34f4bea"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "b2bbbca3cefb030bc52e050628fd74f9a12c4dabbd22c14e8896868691d78955",
+    "original_record": "production/research/v4-006-prompts/398-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/398/provenance.json",
+    "sha256": "24d5724775f39fe72d776e7b7a63ccc234c710bd68e88ac8f55cea5c6136a6df"
+  },
+  "processing": {
+    "file": "artwork/398/processing.json",
+    "sha256": "9f91aa37cff2bb1e838b4e6629b656f22101f606a37487f500176b6f6351f113"
+  },
+  "creator_review": {
+    "file": "artwork/398/creator-review.json",
+    "sha256": "5b8ea3afb00b49295849c9f88cff4e56729fd0968f55ba7876aeff48538d6424",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/398/review.json",
+    "sha256": "52ba4de06cffd91084487e1f530c557ed073f387a1c60af31f84845605785068",
+    "status": "fresh_independent_verdict_pending"
+  },
+  "publication_claimed": false,
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-9e8fa659-ac6e-4cae-b45b-4e834a8b2bde.png",
+    "sha256": "661b6fed3339453d11b14d1ee970ea76d1210e8ea75c39b181aeda5a3ce5aca9",
+    "local_archive": "build/artwork-rejections/398-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-006/398-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native; not external source imagery."
+  }
+}

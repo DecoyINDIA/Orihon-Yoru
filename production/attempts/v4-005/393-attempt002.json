@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "393",
+  "attempt": 2,
+  "title": "A Route Without Roads",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-23cddc96-258b-4ff6-9b42-0949d4db9043.png",
+  "native_sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 1914444,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-46e5e5aa-de21-4cd3-95d3-7a87580ccd9f.png",
+    "sha256": "052869f481e1564c59b5e62a4fd59c75659e97a5464dbd8e44ac07a5866b14de",
+    "local_archive": "build/artwork-rejections/393-attempt001/master.png",
+    "archive_byte_identical_to_input": true,
+    "rejection_record": "production/rejected/v4-005/393-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected image; no external image reference."
+  },
+  "original_prompt": {
+    "file": "production/research/v4-005-prompts/393-attempt001.txt",
+    "sha256": "14e52d46dd9156ee48fe226f8be5efe93072867bb9abad3f79ad1f1f6f35402c"
+  },
+  "edit_prompt": {
+    "file": "prompt.txt",
+    "sha256": "62b40a364b29f2e0f4ffb106c6ae09dfd9273bc9764ad736e6cf5988ecfdeaca",
+    "original_record": "production/research/v4-005-prompts/393-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "v4 overrides historical366/quota/individual-art-commit restrictions"
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/393/provenance.json",
+    "sha256": "c04e9506fc33664fde412647fa30696c2a4f2c7c32d4defe6115e6bcb6d7349f"
+  },
+  "processing": {
+    "file": "artwork/393/processing.json",
+    "sha256": "c3472733a68b56f84a197737316789c85e0467cace6751275609f50d080309e3"
+  },
+  "creator_review": {
+    "file": "artwork/393/creator-review.json",
+    "sha256": "b2e1fea3013553445706cbb0655a3391e4040ae32f3bd378fa9139c153ca4870",
+    "independent": false
+  },
+  "independent_platform_review": {
+    "file": "artwork/393/independent-review-platform.json",
+    "sha256": "6500508d58d25a4a576788f121dd0f130cc2f63b7854e1620317906cae023fa7",
+    "verdict": "approve_with_reservations"
+  },
+  "final_review": {
+    "file": "artwork/393/review.json",
+    "sha256": "138b0d115684da73761f78fc029cec85d71c7e8848048eca641926fff1cdade6",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "independent_root_review": {
+    "file": "artwork/393/independent-review-root.json",
+    "sha256": "1c51d5822ceb3dbdf27406a1ba409a57dd5a2cd3a91805ab86322dad2b97eb15",
+    "verdict": "approve_with_reservations"
+  },
+  "final_metadata_sha256": "8eda8c5117fa994d82b143d7698d29ae9f5ebfe9efcdd529de1bf583a3474017",
+  "historical_provisional_records": {
+    "file": "artwork/393/provisional-records.json",
+    "sha256": "c02c72de47f70a822d7b3402222ae8c4ef67469955631fa9b21bc209dfefe209"
+  }
+}

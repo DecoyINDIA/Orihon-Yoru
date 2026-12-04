@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "scope": "Creator generation/processing/review handoff only, not acceptance, ledger or batch publication state.",
+  "creator": "art_review_pipeline",
+  "owner_directive_check": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "candidates": [
+    {
+      "id": "396",
+      "title": "Under the Returning Tide",
+      "attempt": 2,
+      "master_sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+      "wallpaper_sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+      "thumbnail_sha256": "0944288b2812ee5743b058d9af1df3e0d6e780710a8cd7b976641d687ba23f53",
+      "crop_directory": "build/reports/v4-crops/batch006/396-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "thumbnail_mae": 1.8298402777777778,
+      "review_sha256": "a9b808b7b2fd64ed6c8034de8c34e72f077a627f8f377f1d6e989bad5bdea8e2",
+      "status": "provisional"
+    },
+    {
+      "id": "397",
+      "title": "Three Ways Home",
+      "attempt": 1,
+      "master_sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+      "wallpaper_sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+      "thumbnail_sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e",
+      "crop_directory": "build/reports/v4-crops/batch006/397-attempt001",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "thumbnail_mae": 1.456494212962963,
+      "review_sha256": "9791fe638e5694d3685ab31e3293877488ef75b246a2a889db23baf43b0d9af6",
+      "status": "provisional"
+    },
+    {
+      "id": "398",
+      "title": "Before the First Knock",
+      "attempt": 2,
+      "master_sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+      "wallpaper_sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+      "thumbnail_sha256": "36e2471eba10a5b2ef9e5a7f5581e13e222b6021f7a37ca4fbb9e71591d0b76b",
+      "crop_directory": "build/reports/v4-crops/batch006/398-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "thumbnail_mae": 1.2487986111111111,
+      "review_sha256": "52ba4de06cffd91084487e1f530c557ed073f387a1c60af31f84845605785068",
+      "status": "provisional"
+    },
+    {
+      "id": "399",
+      "title": "The Night Changes Shape",
+      "attempt": 1,
+      "master_sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+      "wallpaper_sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+      "thumbnail_sha256": "120a06dbb2b02c86ff6c211ba3d0b3d0590b00edbaec169c21f88243d4e91467",
+      "crop_directory": "build/reports/v4-crops/batch006/399-attempt001",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "thumbnail_mae": 1.195875,
+      "review_sha256": "01b91a30d42c26ae333887bc69eed1f68d0d27e4ee79c31265d0aad3d26362b4",
+      "status": "provisional"
+    },
+    {
+      "id": "400",
+      "title": "A Light No One Lit",
+      "attempt": 2,
+      "master_sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+      "wallpaper_sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+      "thumbnail_sha256": "86c4536b17e52d8d502f750d15980112fdb1ed24af738efc99576a6bc7063104",
+      "crop_directory": "build/reports/v4-crops/batch006/400-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "thumbnail_mae": 1.104119212962963,
+      "review_sha256": "b37f553ed1eb7581081053068c4d68bd3b52964176f52ba74a21cc3a10141db3",
+      "status": "provisional"
+    }
+  ],
+  "generated_attempts_in_this_task": 8,
+  "self_rejected_attempts": 3,
+  "provisional_candidates": 5,
+  "accepted_count_contribution": 0
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "392",
+  "attempt": 1,
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_review": false,
+  "actual_scope": "Actual native pixels inspected; no application derivative, thumbnail or crop panels created for this rejected preflight. Framing risks are native-image judgments and aspect geometry, not claimed actual-crop inspection.",
+  "source_filename": "exec-d4d3ece3-1616-4eff-a88c-9c2da85976ed.png",
+  "sha256": "c1288182cf3c6804ef77484e3d71b1f9b1e43ed1ab868ffadcb7a547a3b27935",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2387141,
+  "decision": "reject_for_recomposition",
+  "reasons": [
+    "The principal firework strands approach both native side edges; the observed span leaves insufficient room for a9:22 crop.",
+    "The main burst begins high and its long trail leads to a very low town band; a shorter9:16 view risks losing either principal folds or the environmental scale cue.",
+    "Paper construction and expressive colour are promising, but the complete composition needs a genuine pullback and more compact vertical relationship."
+  ],
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "local_master_archive": "build/artwork-rejections/392-attempt001/master.png",
+  "original_source_retained": true,
+  "original_and_archive_bytes_equal": true,
+  "rejected_image_publication_claimed": false,
+  "record_scope": "Durable text evidence only; rejected image remains local in ignored build archive and generated_images.",
+  "prompt_sha256": "312a421b5a99b31690b0cbcd0ea7ae4d7123709b366ea5616ed734afaeb408aa"
+}

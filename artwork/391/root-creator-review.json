@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "391",
+  "attempt": 1,
+  "title": "A Last Length of Silence",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "root",
+  "recorded_by": "art_review_pipeline",
+  "record_basis": "Root direct final exact-image verdict after its stated actual inspections.",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "actual_pixels_inspected": true,
+  "role_disclosure": "Root is the creative author and generator of this candidate and the lead assistant, not the human owner. This review is not independent of creation.",
+  "verdict": "approve_with_reservations",
+  "scope": "Actually viewed generated native output, actual thumbnail and all three actual crop comparison PNGs. No physical clock, OEM display or functional architecture claim.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2077022,
+      "sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1380856,
+      "sha256": "3cbf8be8823d7773cfded1aed54b63a7dff8e5bf6214015f9618e128f86d10fc"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 45076,
+      "sha256": "b6176422b92d9abe6892068af11ae69c7d7a18aa1a0f3bf56d1ffb7d218cdd91"
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.53,
+      0.1
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/391-attempt001/report.json",
+    "crop_report_sha256": "299f2f0b125cc18e58497dced38b2c145f0777c7bee16e726abdbbc4d5e7ddf9",
+    "actual_crop_records": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "391-9x16-comparison.png",
+        "sha256": "fa746cbd8423e6f1e9d196d8134b924c5baa035303bc93ae4aa5f24c4c8f68f1",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.53,
+              0.1
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1495.111111111111
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 374.8888888888889
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "391-9x20-comparison.png",
+        "sha256": "be96479531fbcbef160b298abbb9a54066451069e952ae73d9e6d04b344216da",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.53,
+              0.1
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1868.888888888889
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 1.1111111111110858
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "391-9x22-comparison.png",
+        "sha256": "682ab31bc48cd5558298d99a643fdc1c397651ed8d226aec9c173f3b73ae7cb2",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.53,
+              0.1
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -44.63294117647064,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              63.23000000000007,
+              -0.0,
+              828.23,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 63.23000000000007,
+              "top": 0.0,
+              "right": 12.769999999999982,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "9:16": "The current focal keeps the native top and puts the upper platform below the25% guide, retaining both tips and all stairs. Centered cropping brings the board into the upper quarter. The current crop discards374.9 native pixels from the bottom, reducing secondary foreground coping rather than the focal structure.",
+    "9:20": "The near-full native composition survives with no meaningful focal-versus-center difference. The upper platform slightly enters the upper-quarter region; the no-crop geometry cannot lower it.",
+    "9:22": "Current horizontal focal0.53 retains both projecting tips and increases clearance beside the rightmost stair base compared with center. The full-height image still places the top board near the upper-quarter boundary. No additional zoom is supported by this inspection.",
+    "full_primary_silhouette_retained": true,
+    "actual_android_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "findings": [
+    "Both diving boards and the stair remain inside all reviewed crops. Preserve focal [0.53,0.10].",
+    "The 9:16 top anchor protects platform headroom at the cost of secondary foreground; 9:22 retains real margin.",
+    "Triangular water can read as geometric mesh, but the continuous ivory folded support and returned coping dominate the paper reading.",
+    "Slight upper-quarter platform overlap remains in full-height views; no actual clock or OEM physical claim."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

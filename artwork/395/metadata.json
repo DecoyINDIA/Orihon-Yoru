@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "395",
+  "title": "Small Hours on the Wall",
+  "concept": "A folded blue-grey gecko waits beside a lit shutter, poised toward a small paper beetle while the house sleeps.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T06:13:43.077123+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review and separate platform and root actual-pixel challenges, followed by collection comparison; all reservations retained in review.json."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2193405,
+    "sha256": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1463122,
+    "sha256": "21b2416120f75f62f725fd401e53e1aee449ce320409dd2e57224ddcc6ba1537"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 46330,
+    "sha256": "799caa7f1b89e483a8b4a175c907301d27deb61e83ed0e115b6279f780fb30bf"
+  }
+}

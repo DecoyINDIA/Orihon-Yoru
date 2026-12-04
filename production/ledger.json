@@ -40,7 +40,12 @@
     "387",
     "388",
     "389",
-    "390"
+    "390",
+    "391",
+    "392",
+    "393",
+    "394",
+    "395"
   ],
   "rejected_artworks": [
     {
@@ -268,6 +273,69 @@
       "reason": "Both actual-pixel reviewers reject current 9:22 framing: the complete sharply pointed sail is visually wedged between the sides, leaving about 10-12 pixels per edge in a 540-pixel-wide preview. The three artistic foundations and thumbnail pass. A focal-only adjustment cannot add total side clearance; a wider genuine recomposition is required.",
       "historical_records": "production/rejected/v4-004/387-attempt001/disposition.json",
       "mandate": "YORU-MASTER-004 v4"
+    },
+    {
+      "scene_id": "392",
+      "attempt": 1,
+      "sha256": "c1288182cf3c6804ef77484e3d71b1f9b1e43ed1ab868ffadcb7a547a3b27935",
+      "reason": "The principal firework strands approach both native side edges; the observed span leaves insufficient room for a9:22 crop. The main burst begins high and its long trail leads to a very low town band; a shorter9:16 view risks losing either principal folds or the environmental scale cue. Paper construction and expressive colour are promising, but the complete composition needs a genuine pullback and more compact vertical relationship.",
+      "historical_records": "production/attempts/v4-005/392-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "393",
+      "attempt": 1,
+      "sha256": "052869f481e1564c59b5e62a4fd59c75659e97a5464dbd8e44ac07a5866b14de",
+      "reason": "Actual native887x1774 is1:2, outside the preferred9:20 production format. The nearest bird spans most of the native width, risking narrow-crop wing clipping. Its strongly raised-one-wing hero pose also repeats the bat/bird gesture flagged in the collection review; revise the nearest wingbeat while preserving group flight.",
+      "historical_records": "production/attempts/v4-005/393-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "394",
+      "attempt": 1,
+      "sha256": "cbea3e52b31a33e73d3a0bca0135d99c48c27d53dec213e6bf3e88c710476ca7",
+      "reason": "The near shirt and large sheet approach opposite side edges; a9:22 crop risks cutting their primary silhouettes. Folded collars, hems, concertina sheet and courtyard depth are promising; move the viewing position back so the complete encounter has breathing room.",
+      "historical_records": "production/attempts/v4-005/394-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "395",
+      "attempt": 1,
+      "sha256": "172af8e018807fba256650d2ac5370d379e8b62dc1498a15bddc4c8178c0ad75",
+      "reason": "The rear-left foot has very little native side clearance, and the long tail lies low enough to require a careful short-crop tradeoff. The connected tail, pleated toe fans and gaze-to-beetle relation are promising, but an actual smaller subject with more surrounding wall is preferable to relying on extreme focal shifts.",
+      "historical_records": "production/attempts/v4-005/395-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "396",
+      "attempt": 1,
+      "sha256": "86d17c7e32242be1da9e732a6d7955a72c82710b3b643c910f280890d9f0d63d",
+      "reason": "Principal arms fill almost the entire native width, leaving materially insufficient 9:22 breathing room. Eight-arm construction and nocturnal environment are promising; recompose smaller before ingestion.",
+      "historical_records": "production/attempts/v4-006/396-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "398",
+      "attempt": 1,
+      "sha256": "661b6fed3339453d11b14d1ee970ea76d1210e8ea75c39b181aeda5a3ce5aca9",
+      "reason": "Native887x1774 is1:2, not target9:20. Baker apron and rightmost loaf approach opposite edges; a forced narrow crop risks principal clipping. Even bright beige lighting weakens the night-work reading despite the star window. Recompose framing and selective light, preserving strong connected figure construction.",
+      "historical_records": "production/attempts/v4-006/398-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
+    },
+    {
+      "scene_id": "400",
+      "attempt": 1,
+      "sha256": "cfca5f46cf8059ac9f2682b7c926156cf9abb3a9a933f50f5de3e68e33a0aa9b",
+      "reason": "Principal cap spans nearly the whole native width and the near left cap is also close to the side. A9:22 crop would clip principal rims or leave no breathing room. Accordion gill construction and soft nocturnal light are strong, but frame needs substantial camera pullback. Coarse surface veining should be reduced to let sheet structure dominate.",
+      "historical_records": "production/attempts/v4-006/400-attempt001.json",
+      "mandate": "YORU-MASTER-004 v4",
+      "native_publication_claimed": false
     }
   ],
   "tasks": [
@@ -1432,21 +1500,21 @@
     {
       "id": "V4-B001",
       "status": "open",
-      "description": "29 of730 originals are accepted/integrated in the producing workspace;701 remain.29 are fetched-byte verified onmain. Batch005 candidates remain excluded until their acceptance/publication gates.",
+      "description": "34 of730 originals are accepted and validated;696 remain.29 are published/fetched-byte verified; five accepted Batch005 works await this publication, and five Batch006 candidates remain provisional.",
       "scope": "collection and production release",
-      "evidence": "production/evidence/v4-004-asset-validation.json"
+      "evidence": "production/evidence/v4-005-asset-validation.json"
     },
     {
       "id": "V4-B002",
       "status": "open",
-      "description": "Local javac, AndroidSDK, adb and usable emulator remain unavailable. Exact hosted42d0817 compilation,67 unit tests,zero-error lint and two10-test smoke matrices passed. Real timezone phases passed, but the recovery probe stopped at strict health readiness after real reboot; actual reboot recovery and rollback remain unverified.",
+      "description": "Local AndroidSDK/adb/emulator remain unavailable. Hosted67ae675 build,67 unit tests,zero-error lint and both10-case smoke suites passed. Real reboot passed strict health, then recovery stopped because emulator startup reset the requested timezone toUTC; app reboot/rollback acceptance remains unverified.",
       "scope": "Android device verification and local toolchain availability",
-      "next_action": "Publish the reviewed bounded-readiness correction, then inspect exact hosted recovery evidence without weakening health or app assertions."
+      "next_action": "Apply the documented recovery-only emulator startup timezone and execute the exact coherent engineering checkpoint."
     },
     {
       "id": "V4-B003",
       "status": "open",
-      "description": "Actual development APK/AAB/testAPK exist with24 originals at42d0817. Complete730 standalone production artifacts, offline install-time pack installation and physical/OEM performance remain unverified.",
+      "description": "Development APK/AAB/testAPK built with29 originals at67ae675. Complete730 standalone production artifacts, Play asset-pack installation and physical/OEM performance remain unverified.",
       "scope": "release artifacts, Android behavior and delivery"
     },
     {
@@ -1472,11 +1540,11 @@
       "id": "V4-B004",
       "status": "open",
       "scope": "live-to-external wallpaper ownership",
-      "description": "Surface-aware live ownership/destination implementation is under independent review. A blocking Android13 public-metadata restriction was verified against exact AOSP source: current no-broad-permission app cannot treat null getWallpaperInfo as static/unowned. A permission-preserving repair and real picker/ownership test are required before this production change can publish; the existing published live defect remains open."
+      "description": "Live ownership/destination/schema3 implementation is source-reviewed but unpublished and not exact-device verified. Optional daily live mode is bounded toAPI34+; legacy static routing requires confirmed IDs and existing legacy engines hold a compatibility image. New actual-picker/presentation/worker test is source-reviewed; production completion remains blocked until exact hosted integration and relevant device gates pass."
     }
   ],
   "release_ready": false,
-  "next_action": "Publish the independently reviewed readiness correction and inspect its exact hosted recovery run. Resolve the independently identified Android13 live metadata restriction without broad permissions; complete live-state review and real picker/ownership tests. Continue independently reviewed Batch005 creation.",
+  "next_action": "Publish and fetch-verify Batch005. Publish the reviewed live production/UI/harness milestone with the narrow recovery timezone setup correction, then inspect its exact hosted build,smoke,recovery and live results. Independently review396–400 and continue original artwork production.",
   "owner_directives_acknowledged": {
     "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
@@ -1507,9 +1575,9 @@
         "publication": "published_verified_in_7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3"
       }
     ],
-    "latest_verified_remote_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "latest_verified_remote_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
     "latest_refresh": {
-      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
       "path": "docs/OWNER_DIRECTIVES.md",
       "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
       "content_read_at_exact_remote_commit": true,
@@ -1552,14 +1620,20 @@
       "commit": "3f8c25f67e5c38e37c5baa676934ac54f38a3e3e"
     }
   ],
-  "provisional_artworks": [],
+  "provisional_artworks": [
+    "396",
+    "397",
+    "398",
+    "399",
+    "400"
+  ],
   "calibration": {
     "state": "Superseded by unrestricted YORU-MASTER-004. The old fixed 12-scene calibration and individual-artwork publication sequence are historical, not current gates.",
     "historical_record": "historical_calibration_before_master_004",
-    "current_accepted_count": 26,
+    "current_accepted_count": 34,
     "current_evidence": [
       "catalogue/v4-existing-art-review.json",
-      "catalogue/v4-batch003-similarity-review.json"
+      "catalogue/v4-batch005-similarity-review.json"
     ],
     "accepted_benchmark": {
       "scene_id": "013",
@@ -1567,7 +1641,7 @@
       "master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
     },
     "scoring_policy": "No manufactured perfect scores or owner approval. Independent artistic judgment does not establish physical foldability, universal originality or device quality.",
-    "next_artwork": "Continue Batch004; no fixed category or subject quotas apply."
+    "next_artwork": "Review provisional396–400; no fixed subject/category quotas."
   },
   "owner_feedback_correction": {
     "directive_commit": "57afa1f7345e0acebb148f1fde315fbca68e569a",
@@ -1682,7 +1756,7 @@
     "historical_plan": "catalogue/legacy-366.json",
     "binding_creative_plan": false
   },
-  "latest_verified_remote_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+  "latest_verified_remote_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
   "active_session": {
     "started_on": "2026-12-04",
     "baseline_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
@@ -1700,46 +1774,54 @@
     ],
     "background_execution_claimed": false,
     "batch_rejected_scene_ids": [
-      "386",
-      "387"
+      "392",
+      "393",
+      "394",
+      "395"
     ],
-    "status": "batch004_published_readiness_correction_publishing_live_api33_repair_and_review",
+    "status": "batch005_accepted_publishing_live_engineering_prepared_and_next5_provisional",
     "execution_outage_resolved": true,
-    "latest_verified_remote_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
-    "next_executable_action": "Publish the independently reviewed readiness correction and inspect its exact hosted recovery run. Resolve the independently identified Android13 live metadata restriction without broad permissions; complete live-state review and real picker/ownership tests. Continue independently reviewed Batch005 creation."
+    "latest_verified_remote_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "next_executable_action": "Publish and fetch-verify Batch005. Publish the reviewed live production/UI/harness milestone with the narrow recovery timezone setup correction, then inspect its exact hosted build,smoke,recovery and live results. Independently review396–400 and continue original artwork production."
   },
   "progress": {
     "mandate": "YORU-MASTER-004 v4",
     "target_artwork_count": 730,
-    "accepted_artwork_count": 29,
-    "technically_validated_artwork_count": 29,
-    "provisional_artwork_count": 1,
-    "remaining_artwork_count": 701,
+    "accepted_artwork_count": 34,
+    "technically_validated_artwork_count": 34,
+    "provisional_artwork_count": 5,
+    "remaining_artwork_count": 696,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 23,
-    "new_generated_attempt_count": 36,
-    "new_rejected_attempt_count": 12,
-    "recorded_rejected_attempt_count_all_mandates": 27,
-    "integrated_source_artwork_count": 29,
+    "new_accepted_artwork_count": 28,
+    "new_generated_attempt_count": 52,
+    "new_rejected_attempt_count": 19,
+    "recorded_rejected_attempt_count_all_mandates": 34,
+    "integrated_source_artwork_count": 34,
     "previously_published_artwork_count_at_baseline": 6,
     "new_artwork_count_published": 23,
-    "scope": "Producing-workspace snapshot has29 accepted integrated originals and1 provisional candidates;29 published originals were fetched and every changed byte verified in558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f. This readiness-only engineering publication still packages29 artwork identities. Unpublished Batch005 artwork/catalogue changes are excluded, and no source count implies full release or device verification.",
+    "scope": "Producing workspace: 34 accepted and technically validated originals, five provisional next-batch candidates. This artwork publication packages34 accepted identities; 29 were already fetched-byte verified onmain at the last receipt. The newfive are not called published until the new commit is fetched and verified. Unpublished live engineering changes and396–400 images are excluded.",
     "published_artwork_count": 29,
-    "awaiting_artistic_review_count": 0,
-    "reviewed_pending_integration_count": 1
+    "awaiting_artistic_review_count": 5,
+    "reviewed_pending_integration_count": 0
   },
   "current_batch": {
-    "status": "in_progress",
-    "accepted_scene_ids": [],
-    "accepted_count": 0,
-    "generated_attempt_count": 1,
-    "rejected_attempt_count": 0,
+    "status": "accepted_integrated_pending_publication",
+    "accepted_scene_ids": [
+      "391",
+      "392",
+      "393",
+      "394",
+      "395"
+    ],
+    "accepted_count": 5,
+    "generated_attempt_count": 9,
+    "rejected_attempt_count": 4,
     "remote_commit": null,
+    "awaiting_review_count": 0,
     "id": "v4-005",
-    "record": "production/batches/v4-005.json",
-    "awaiting_review_count": 1
+    "record": "production/batches/v4-005.json"
   },
-  "latest_completed_artistic_batch": "v4-004",
+  "latest_completed_artistic_batch": "v4-005",
   "latest_published_v4_batch": "v4-004",
   "historical_calibration_before_master_004": {
     "state": "Six scene identities approved and remotely verified.001/013/037/067 lossless delivery verified;061 encoding revision remains open. Full12-scene calibration is incomplete.",
@@ -1786,12 +1868,12 @@
     }
   ],
   "current_engineering_status": {
-    "status": "readiness_correction_reviewed_publishing_live_api33_blocker_under_repair",
+    "status": "live_policy_and_harness_source_reviewed_pending_coherent_publication_and_hosted_verification",
     "rotation": "Persistent full-collection shuffled cycle with calendar-year exclusions; all730 identities are reachable. Actual API36 daily apply committed both histories and same-day retry did not draw again. Reboot/timezone background verification remains outstanding.",
-    "catalogue": "29 accepted originals in the producing workspace;29 published onmain. Readiness-only commit packages29; exact42d0817 device evidence packages24.",
-    "gallery": "Actual exact42d0817 API26 andAPI36 smoke matrices each passed10 tests, including gallery reset/navigation, fitted full-screen restoration, static destinations and large-type checks.",
-    "delivery": "Exact42d0817 development APK/AAB/test APK built with24 artworks. Complete730 production pack installation and physical/OEM performance remain unverified.",
-    "reviews": "Readiness correction:87 implementer host fixtures and13 independently executed focused fixtures passed; actual corrected recovery execution is pending. Surface-aware live implementation remains unpublished: public API review found Android13 null metadata under current permissions and is requiring a permission-preserving correction. Dedicated live test uses the actual Android picker; no broad app permission or fake success callback.",
+    "catalogue": "34 accepted source identities;29 previously published. This artwork commit contains34, with fetched-byte verification still required.",
+    "gallery": "Exact67ae675 API26 andAPI36 each passed10 smoke cases with29 artworks. New queued-feedback and legacy setup UI is locally reviewed but awaits exact hosted verification.",
+    "delivery": "Exact67ae675 development APK/AAB/testAPK built with29 originals. Complete730 production signing/delivery and physical/OEM quality remain outstanding.",
+    "reviews": "Surface-aware live implementation and dedicated actual-picker test passed independent source review. API34 daily-live boundary replaces the rejected API33 attachment-ID guess; older static daily changes require matching confirmed IDs. Root freshly compiled/ran31 persistence fixtures; scoped checks do not establish full app/device success.",
     "evidence": [
       "docs/SCHEDULING.md",
       "docs/DELIVERY_IMPLEMENTATION.md",
@@ -1849,11 +1931,16 @@
       "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423772"
     },
     "pending_platform_coverage": {
-      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
-      "run_id": 47275810654,
-      "status": "real_reboot_recovery_and_rollback_not_yet_verified",
-      "scope": "Both supported-API smoke suites passed; reboot readiness prevented the subsequent recovery assertions. Host fixtures are not device proof."
-    }
+      "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+      "run_id": 47305189651,
+      "status": "reboot_zone_environment_fix_and_new_live_scenario_await_exact_hosted_execution",
+      "scope": "Strict readiness succeeded after real reboot. Emulator startup resetKiritimati to hostUTC; add documented startup zone without weakening assertions. Live/schema3 sources are not in67ae675."
+    },
+    "pending_local_evidence": [
+      "docs/evidence/live-root-review.json",
+      "docs/evidence/live-platform-review.json",
+      "docs/evidence/live-device-probe-preflight.json"
+    ]
   },
   "test_results": {
     "verified_on": "2026-12-04",
@@ -1883,30 +1970,28 @@
       "scope": "Actual full host fixture run for the frozen readiness source; not Android recovery proof."
     },
     "asset_validation": {
-      "approved_count": 29,
+      "approved_count": 34,
       "provisional_count": 0,
-      "remaining_count": 701,
+      "remaining_count": 696,
       "errors": [],
-      "evidence": "production/evidence/v4-004-asset-validation.json",
-      "scope": "Frozen29-artwork snapshot before391 ingestion. The separate next-batch candidate remains unapproved and is excluded from this publication."
+      "evidence": "production/evidence/v4-005-asset-validation.json",
+      "scope": "Exact accepted34 isolated source snapshot; five unlisted local provisional candidates are excluded, not silently approved."
     },
     "collection_similarity": {
-      "scene_count": 29,
-      "compared_pairs": 406,
-      "visually_inspected_neighbor_pairs": 37,
-      "root_inspected_neighbor_pairs": 17,
+      "scene_count": 34,
+      "compared_pairs": 561,
+      "visually_inspected_neighbor_pairs": 26,
+      "root_inspected_neighbor_pairs": 26,
       "exact_encoded_duplicates": 0,
       "exact_decoded_duplicates": 0,
-      "evidence": "catalogue/v4-batch004-similarity-review.json",
-      "independent_overview_appendix": "catalogue/v4-batch004-independent-overview-appendix.json",
-      "targeted_native_recheck": "catalogue/v4-061-material-recheck.json",
-      "limit": "All actual review roles/scopes are disclosed; similarity screening does not prove worldwide originality."
+      "evidence": "catalogue/v4-batch005-similarity-review.json",
+      "limit": "Three actual overview sheets and26 targeted pairs were inspected by root and curator. Creator roles are disclosed; the remaining computed pairs were not all visually inspected and worldwide originality is not proved."
     },
     "release_validation": {
       "status": "expected_completeness_gate_rejection",
-      "evidence": "production/evidence/v4-004-release-gate.json",
+      "evidence": "production/evidence/v4-005-release-gate.json",
       "errors": [
-        "Release requires 730 approved artworks; found 29",
+        "Release requires 730 approved artworks; found 34",
         "Release catalogue must contain all 730 distinct completed identities"
       ]
     },
@@ -1982,8 +2067,8 @@
       "implementer_host_fixtures_passed": 87,
       "independent_root_focused_fixtures_passed": 13,
       "new_android_recovery_execution_verified": false,
-      "scope": "Reviewed unpublished harness source, excluded from this artwork commit.",
-      "status": "publishing_independently_reviewed_frozen_correction"
+      "scope": "Published harness correction. Actual67ae675 reboot passed both strict health gates, then the recovery test rejected an emulator timezone reset to hostUTC. App reboot/rollback contract still not fully verified.",
+      "status": "published_verified_67ae675"
     },
     "readiness_independent_review": {
       "passed": 13,
@@ -1991,6 +2076,24 @@
       "seconds": 11.922,
       "evidence": "docs/evidence/v4-readiness-root-review.json",
       "new_android_recovery_execution_verified": false
+    },
+    "latest_hosted_run_observed": {
+      "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+      "run_id": 47305189651,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47305189651",
+      "build_result": "success",
+      "core_tests_passed": 31,
+      "app_tests_passed": 36,
+      "host_tests_passed": 87,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "api26_smoke_passed": 10,
+      "api36_smoke_passed": 10,
+      "packaged_artwork_count": 29,
+      "recovery_result": "failed_unexpected_os_timezone_after_reboot",
+      "reboot_health_gates_passed": true,
+      "reboot_recovery_verified": false,
+      "scope": "Exact source-bound reports/logs inspected locally; durable full run report is being prepared for the next engineering publication. Historical42d0817 evidence remains intact."
     }
   },
   "review_limits": [
@@ -2007,6 +2110,15 @@
       "remote_inspection": "Remote main contains owner commits through a9a5f97; the restoration had not been pushed",
       "preserved_work": "All local artwork, engineering changes, reviews and task snapshots retained",
       "correction": "Publication helper and per-step state now checkpoint to scratch files; always inspect external state before retrying"
+    },
+    {
+      "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
+      "status": "resolved",
+      "cause": "Runtime replaced during final readiness screenshot blob upload; agents observed environment_offline409.",
+      "recovery": "Reconnected; main still558a0dc and frozen125-file snapshot remained exact. Recreated only the immutable uncertain blob, published67ae675 and fetched/verified all125changed paths plus protected013.",
+      "last_verified_remote_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+      "receipt": "production/receipts/engineering-readiness-67ae675.json",
+      "background_execution_claimed": false
     }
   ],
   "completed_batch_records": [
@@ -2106,42 +2218,153 @@
       "integrated_collection_count": 24,
       "remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
       "remote_receipt": "production/receipts/v4-003.json"
+    },
+    {
+      "id": "v4-004",
+      "status": "published_verified",
+      "record": "production/batches/v4-004.json",
+      "accepted_scene_ids": [
+        "386",
+        "387",
+        "388",
+        "389",
+        "390"
+      ],
+      "accepted_count": 5,
+      "generated_attempt_count": 7,
+      "rejected_attempt_count": 2,
+      "integrated_collection_count": 29,
+      "remote_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+      "remote_receipt": "production/receipts/v4-004.json"
     }
   ],
-  "updated_at_utc": "2026-12-04T06:11:40.552395+00:00",
+  "updated_at_utc": "2026-12-04T09:30:50.941957+00:00",
   "next_artwork_batch": {
     "schema_version": 1,
-    "batch_id": "v4-005",
+    "batch_id": "v4-006",
     "mandate": "YORU-MASTER-004 v4",
-    "recorded_at_utc": "2026-12-04T06:11:40.550347+00:00",
-    "status": "in_progress",
+    "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
+    "status": "provisional_pending_root_visual_review",
     "accepted_scene_ids": [],
     "accepted_count": 0,
-    "generated_attempt_count": 1,
-    "rejected_attempt_count": 0,
+    "generated_attempt_count": 8,
+    "rejected_attempt_count": 3,
     "provisional_scene_ids": [
-      "391"
+      "396",
+      "397",
+      "398",
+      "399",
+      "400"
     ],
-    "awaiting_final_record_scene_ids": [
-      "391"
-    ],
+    "awaiting_review_count": 5,
     "attempts": [
       {
-        "scene_id": "391",
+        "scene_id": "396",
         "attempt": 1,
-        "title": "A Last Length of Silence",
-        "source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
-        "native_sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+        "source_filename": "exec-4d0eb6e9-0d5e-43f4-91cd-7ba7f201ddef.png",
+        "native_sha256": "86d17c7e32242be1da9e732a6d7955a72c82710b3b643c910f280890d9f0d63d",
         "native_dimensions": [
           841,
           1870
         ],
-        "status": "ingested_provisional_pending_root_final_crop_review",
-        "accepted_count_contribution": 0
+        "status": "rejected",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/396-attempt001.json"
+      },
+      {
+        "scene_id": "396",
+        "attempt": 2,
+        "source_filename": "exec-048d5dac-d769-44b4-9b32-734f6531700c.png",
+        "native_sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "provisional_pending_root_visual_review",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/396-attempt002.json"
+      },
+      {
+        "scene_id": "397",
+        "attempt": 1,
+        "source_filename": "exec-b0a28f27-4003-4bc2-aefd-c938acf62804.png",
+        "native_sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "provisional_pending_root_visual_review",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/397-attempt001.json"
+      },
+      {
+        "scene_id": "398",
+        "attempt": 1,
+        "source_filename": "exec-9e8fa659-ac6e-4cae-b45b-4e834a8b2bde.png",
+        "native_sha256": "661b6fed3339453d11b14d1ee970ea76d1210e8ea75c39b181aeda5a3ce5aca9",
+        "native_dimensions": [
+          887,
+          1774
+        ],
+        "status": "rejected",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/398-attempt001.json"
+      },
+      {
+        "scene_id": "398",
+        "attempt": 2,
+        "source_filename": "exec-b549e18e-37b0-4c72-86ff-8298a7bf6a17.png",
+        "native_sha256": "de46021126933afe90be6872212958c7a064b14f2a98b60a2e98da018fb19d17",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "provisional_pending_root_visual_review",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/398-attempt002.json"
+      },
+      {
+        "scene_id": "399",
+        "attempt": 1,
+        "source_filename": "exec-f4664b74-756e-4004-9e87-f8ab48a10322.png",
+        "native_sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "provisional_pending_root_visual_review",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/399-attempt001.json"
+      },
+      {
+        "scene_id": "400",
+        "attempt": 1,
+        "source_filename": "exec-4171e0ee-a108-44be-b45a-56abead521c0.png",
+        "native_sha256": "cfca5f46cf8059ac9f2682b7c926156cf9abb3a9a933f50f5de3e68e33a0aa9b",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "rejected",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/400-attempt001.json"
+      },
+      {
+        "scene_id": "400",
+        "attempt": 2,
+        "source_filename": "exec-ae561470-ecce-4adb-a7ae-829ff9290bd1.png",
+        "native_sha256": "dc75167803e24e05c666cfbd24737f5284fb036b8f9526bc8cf4b6cf94b0017d",
+        "native_dimensions": [
+          841,
+          1870
+        ],
+        "status": "provisional_pending_root_visual_review",
+        "accepted_count_contribution": 0,
+        "record": "production/attempts/v4-006/400-attempt002.json"
       }
     ],
     "remote_commit": null,
-    "scope": "Work-in-progress attempt checkpoint only. No new Batch005 image is included in the readiness engineering publication.",
-    "next_action": "Finalize391 and independently inspect392–395. Publish the next batch only after at least five distinct originals pass all acceptance gates."
+    "scope": "Local next-batch state only. Creator and platform reviews exist; root final actual-pixel review is pending. No next-batch image is included in the Batch005 publication.",
+    "next_action": "Inspect each native, actual thumbnail and 9:16/20/22 crop, retain rejection authority, then perform the collection/integrity gates."
   }
 }

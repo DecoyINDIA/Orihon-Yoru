@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scene_id": "393",
+  "attempt": 2,
+  "processor": "art_review_pipeline",
+  "creative_author": "art_review_pipeline",
+  "source_filename": "exec-23cddc96-258b-4ff6-9b42-0949d4db9043.png",
+  "source_sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d",
+  "master_is_exact_source_bytes": true,
+  "master_resized_or_upscaled": false,
+  "local_creative_pixel_edit": false,
+  "ingestion_tool": "tools/artwork/ingest_candidate.py",
+  "ingestion_tool_sha256": "3433188dc3e2c33f7af35784b3ed84b28918f2363d308a7718ceb67ba78fd2fa",
+  "metadata_sha256_at_provisional_ingestion": "bcce550958da9fdc27b2178ff9d935d4fd1276417786fec250baaa881dbde0b6",
+  "prompt_sha256": "62b40a364b29f2e0f4ffb106c6ae09dfd9273bc9764ad736e6cf5988ecfdeaca",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1914444,
+      "sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1323196,
+      "sha256": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 44714,
+      "sha256": "0ddffdb83212eedab5697666ad8086ed77de39ed8cda9e88d9e458a91654794d"
+    }
+  },
+  "wallpaper_decoded_rgba_equals_master": true,
+  "decoded_rgba_sha256": "75f7265efd07ee2613714202c0b239a3e0912a84bf37438704f5a6273af811b8",
+  "thumbnail_comparison": {
+    "recipe": "Native fitted within 360x800 with LANCZOS, then quality95 WebP",
+    "decoded_rgb_mean_absolute_difference": 1.0642384259259259,
+    "role": "Encoding and correspondence diagnostic; not an artistic score."
+  },
+  "crop_report": "build/reports/v4-crops/batch005/393-attempt002/report.json",
+  "crop_report_sha256": "72451376aa7b659bd866b46a37e9bd96d7d1a52b4259738514fc65b872cf2ac3",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "approval": "Historical deterministic ingestion record; processing grants no artistic approval. Current decision is recorded separately in review.json.",
+  "catalogue_entry_added_at_ingestion": false
+}

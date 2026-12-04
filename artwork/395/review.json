@@ -1,0 +1,338 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "395",
+  "scene_title": "Small Hours on the Wall",
+  "attempt": 2,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after two generation-independent exact-pixel reviews plus creator self-review. Collection comparison found no blocking duplication; remote publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "101d6a341a84e53b721211dca604c33e16df8149d6d913da7f826e25af583c3f"
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "f9dec934af829b4fb671c1e370a46815b5d9c8106c3c96c5f375cf23a4d025ca"
+    },
+    {
+      "id": "root",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "Exact native master, actual application thumbnail and all three current-versus-centre 9:16, 9:20 and 9:22 crop comparison PNGs. No separate full wallpaper-file display or physical device inspection is claimed.",
+      "role_disclosure": "The lead assistant delegated the production task but did not author this candidate concept or its prompts or generate its pixels. It is not the human owner and its verdict is not owner approval.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "6cf17b96a0ce951dbd20f05ecdef5774a496d0cf154e3e790e84529c915d27a7"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2193405,
+      "sha256": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1463122,
+      "sha256": "21b2416120f75f62f725fd401e53e1aee449ce320409dd2e57224ddcc6ba1537"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 46330,
+      "sha256": "799caa7f1b89e483a8b4a175c907301d27deb61e83ed0e115b6279f780fb30bf"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Four fan-pleated toe pads, layered head planes and the continuous reverse-fold S-tail make sheet construction structural. Red inner-paper seams accent the body turns.",
+    "overall_composition": "The gecko curves upward toward one beetle beside a narrow warm shutter opening. Strong folded wall diagonals and repeated shutter blades occupy the upper frame rather than leaving it as empty sky.",
+    "material_craftsmanship": "Thin toe fans, turned body layers and a continuous folded tail remain legible at native scale. Dense small body facets and the round eye approach miniature or low-poly readings in places.",
+    "colour_sophistication": "Cool celadon and grey are punctuated by restrained red inner seams, a small red beetle and a narrow amber light gap. This does not extend the recent brown and plum hero palette.",
+    "spatial_relationships": "A close wall encounter gains depth from the projecting shutters, layered trim and a small dark star opening. The wall remains a continuous folded environment around the animal.",
+    "emotional_impact": "The still gap between the gecko and beetle creates anticipation on an ordinary inhabited wall. No capture or harm is depicted.",
+    "originality": "An invented paper gecko and shutter encounter synthesizes primary text about nocturnal geckos near lights. No reference photography or external asset was used; this is not an exact tokay species illustration.",
+    "visual_storytelling": "The head direction, light-attracted beetle and nearly closed shutters make a coherent waiting moment. Hunting intent is inferred; no observed scientific behaviour sequence is claimed.",
+    "after_dark_identity": "A dark star opening and light escaping the nearly closed shutters establish nocturnal restricted visibility and the small wall-side encounter.",
+    "wallpaper_functionality": "The actual thumbnail preserves all four feet, the continuous tail and the beetle relation. All three crop comparisons retain the full principal silhouette with real margin; the upper shutter pattern is not uniformly icon-neutral.",
+    "artistic_distinction": "Fan-fold climbing pads and red reverse-paper seams turn anatomy into expressive paper engineering, while the wall and shutter join the subject into one crafted scene.",
+    "collection_contribution": "Adds a close vertical animal encounter and occupied upper architectural planes. The lower wall is intentionally quieter, but the principal interaction is integrated into the setting rather than isolated over reflective water."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/395-attempt002/report.json",
+    "crop_report_sha256": "640420ac66516ebae73580e6f72c103609e53b8942aaa304400d8b7096dbc11a",
+    "source_sha256": "21b2416120f75f62f725fd401e53e1aee449ce320409dd2e57224ddcc6ba1537",
+    "metadata_sha256_at_render": "3ed9c7b7602b455e8fa8492b0522d84d7c0c82565ffd478bc9c8dd20c5d0e928",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "395-9x16-comparison.png",
+        "sha256": "159ddb725f2d110787d7d6458b232210376ce4bb97c53fa2fcda247730e10ab1",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "395-9x20-comparison.png",
+        "sha256": "34e0c3efe32da7fa18e5974e80c5d44c0071206865f29437bbbba3c209758762",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "395-9x22-comparison.png",
+        "sha256": "14a8db65938c05ef4511e8c7966450d6563da87bba810f24e4a533776fa4effe",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All four feet, complete tail, head, beetle, warm shutter opening and the small night star remain. Secondary upper and lower architecture is cropped.",
+      "9:20": "Near-native crop retains the full gecko and all toe pads, the complete curved tail and beetle. Angular upper architecture remains visually active.",
+      "9:22": "All feet, tail tip and beetle survive with substantial side margin. The folded shutter extends beyond the secondary right edge intentionally; no principal anatomy is clipped."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "The crop report binds provisional metadata. Only approval/status text changed later; exact image bytes and focal point remain unchanged."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.3160868055555557
+  },
+  "reservations": [
+    "Many small triangular body planes approach generic low-poly; toe pleats, layered head and continuous tail are essential to the stronger folded-paper reading.",
+    "The small rounded eye is more miniature-like than paper, although it remains subordinate and relatively matte.",
+    "Wall grain is visible; it must not substitute for the connected sheet turns and returned shutter edges.",
+    "Fine toe and beetle detail softens at thumbnail size; the four-foot silhouette and head-to-beetle relationship remain readable.",
+    "Upper shutter diagonals are less neutral for icons, and the lower wall remains quiet.",
+    "The red seams and body form are fictional paper interpretation, not verified tokay anatomy, a crease pattern or a physically engineered model."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "b5ebf0c4b2ed3a63bf0a6c7df90ba35b576db5fd3b66c768525b8c41e1e4a9d1",
+  "required_next_step": "Root records the accepted batch and publication receipt. Physical-device limitations and the 730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "3698892d3027c6c506c9c0db539e8b42956e5bc31459b48e50f66c505f2873ec",
+  "root_review_reservations": [
+    "The eye is comparatively realistic and glossy and the tiny insect less explicitly folded.",
+    "The upper shutter is detailed and bright for some clock placements.",
+    "No species-perfect anatomy or physically buildable model is claimed."
+  ],
+  "criteria_scope": "The twelve criterion observations originate in the creator self-review; two separately recorded generation-independent reviewers challenged the exact images. Their separate reservations and scopes are retained, not replaced by a claimed joint authorship.",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "655dddf1ea4f4e4ec44efb6742246a1557776a48cccad2470921c22b44649632",
+    "scope": "Original metadata, review, processing and provenance exact text and hashes before status integration."
+  },
+  "collection_review": {
+    "file": "catalogue/v4-batch005-similarity-review.json",
+    "scope": "Three complete-frame overviews and 26 targeted pair comparisons; not a new native-detail review of every older artwork. Curator authored this candidate and other disclosed works."
+  }
+}

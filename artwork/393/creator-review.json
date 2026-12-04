@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "393",
+  "attempt": 2,
+  "title": "A Route Without Roads",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and edit prompts, issued image generation, rejected attempt 1, prepared deterministic derivatives and reviewed exact native output, thumbnail and crop pixels. This assessment is not independent of creation.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-23cddc96-258b-4ff6-9b42-0949d4db9043.png",
+    "artwork/393/thumbnail.webp",
+    "build/reports/v4-crops/batch005/393-attempt002/393-9x16-comparison.png",
+    "build/reports/v4-crops/batch005/393-attempt002/393-9x20-comparison.png",
+    "build/reports/v4-crops/batch005/393-attempt002/393-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed the generated attempt 2 native returned by imagegen. The preserved master was subsequently verified byte-identical; no separate whole-wallpaper-file display is claimed beyond its exact equality and actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1914444,
+      "sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1323196,
+      "sha256": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 44714,
+      "sha256": "0ddffdb83212eedab5697666ad8086ed77de39ed8cda9e88d9e458a91654794d"
+    }
+  },
+  "metadata_sha256_at_review": "bcce550958da9fdc27b2178ff9d935d4fd1276417786fec250baaa881dbde0b6",
+  "criteria": {
+    "origami_authenticity": "Four birds have folded chests, angular tails and fan-fold wing edges. The nearest broad shallow-V silhouette reads as a layered paper construction rather than a textured live bird.",
+    "overall_composition": "Four decreasing flight scales make a diagonal route from the large nearer bird to the small distant bird. Different wing phases prevent a simple duplicated silhouette rhythm.",
+    "material_craftsmanship": "Ivory edge layers, narrow wing folds and dark contact creases keep the craft visible. The blue-grey translucent cloud bands are the least literal paper elements.",
+    "colour_sophistication": "Ivory silhouettes against cool charcoal-blue and a restrained fine star field provide clear value separation. This is intentionally calmer than 392 but uses a familiar night palette.",
+    "spatial_relationships": "Scale diminution and layered cloud bands establish a shared airspace and distance without a low foreground reflection or ground horizon.",
+    "emotional_impact": "The four travellers imply companionship and a route that is felt rather than mapped. That emotional reading is inferred from their arrangement.",
+    "originality": "The four-scale procession and broad shallow-V near wing differ from the earlier solitary raised-wing bat and bird. The group is invented, with no exact species, flock formation or migration route certified.",
+    "visual_storytelling": "The repeated forward direction and changes of scale suggest continuous passage through the night. Static silhouettes do not establish an observed flight sequence.",
+    "after_dark_identity": "A visible stellar field, dark air and pale silhouettes in restricted light make the night setting clear. Primary text on nocturnal migration informed the concept, without supplying imagery.",
+    "wallpaper_functionality": "All four birds remain complete in the actual three crop comparisons. The near bird has a real but moderate side gap at 9:22; the smallest bird and its fine anatomy simplify in the actual thumbnail.",
+    "artistic_distinction": "The group reads as a connected journey through layered air rather than a single decorative bird placed against a dark backdrop. It is nevertheless the most conventional subject and palette of this set.",
+    "collection_contribution": "Adds collective movement and broad wing rhythms. The cool starry sky remains a recurring collection device, so this is not presented as a total departure from existing night vocabulary."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/393-attempt002/report.json",
+    "crop_report_sha256": "72451376aa7b659bd866b46a37e9bd96d7d1a52b4259738514fc65b872cf2ac3",
+    "source_sha256": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9",
+    "metadata_sha256_at_render": "bcce550958da9fdc27b2178ff9d935d4fd1276417786fec250baaa881dbde0b6",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "393-9x16-comparison.png",
+        "sha256": "411879dfb0320023e18ace1370e305908e9f1d43760140aac4319b9d3134ce32",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "393-9x20-comparison.png",
+        "sha256": "2c52c9543f10653e62b204328dd6cb060f76552bf15c6d89696a6d808d327d10",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "393-9x22-comparison.png",
+        "sha256": "1386998c13cc9de0e633e09b44a3d031cc89a86ef8491c76af954ad50406f14d",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All four birds remain visible and separate. The distant upper bird is near the clock region; the nearest complete wings and tail remain inside the frame.",
+      "9:20": "Near-native crop retains the diagonal four-scale relationship and the intervening cloud layers.",
+      "9:22": "All birds remain complete. The nearest bird has approximately 9% side clearance at the tightest principal tips in the 540-pixel diagnostic viewport; additional zoom is unsupported."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with stated reservations, subject to a fresh root exact-image verdict. This creator record does not authorize integration.",
+  "reservations": [
+    "This is the most familiar subject and blue-night palette of the four candidates, although the collective flight arrangement adds a distinct relation.",
+    "Translucent cloud bands can look like fabric and the fine distant bird detail softens at thumbnail scale.",
+    "The nearest wings retain moderate, rather than extravagant, side clearance in 9:22; avoid extra discretionary zoom.",
+    "The distant upper bird may compete with some clocks in 9:16.",
+    "The bill and wing anatomy are artistic interpretations, not an exact scientific species or migration formation."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.0642384259259259
+  },
+  "collection_scope": "Individual contribution considered against the previously inspected 29-work overview and documented repetition risks; no new all-candidate similarity run or collection-wide approval in this pass.",
+  "limitations": [
+    "Diagnostic crop geometry is not an Android screenshot or physical OEM overlay test.",
+    "No physical-device sharpness, OLED contrast or universal clock/icon clearance claim.",
+    "No physical foldability, scientific anatomy, worldwide originality or perfect-score certification."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

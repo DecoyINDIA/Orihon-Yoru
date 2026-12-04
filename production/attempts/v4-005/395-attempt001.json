@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "395",
+  "attempt": 1,
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_review": false,
+  "actual_scope": "Actual native pixels inspected; no application derivative, thumbnail or crop panels created for this rejected preflight. Framing risks are native-image judgments and aspect geometry, not claimed actual-crop inspection.",
+  "source_filename": "exec-be954048-e0b3-4893-9be6-7ee537b2225e.png",
+  "sha256": "172af8e018807fba256650d2ac5370d379e8b62dc1498a15bddc4c8178c0ad75",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2519335,
+  "decision": "reject_for_recomposition",
+  "reasons": [
+    "The rear-left foot has very little native side clearance, and the long tail lies low enough to require a careful short-crop tradeoff.",
+    "The connected tail, pleated toe fans and gaze-to-beetle relation are promising, but an actual smaller subject with more surrounding wall is preferable to relying on extreme focal shifts."
+  ],
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "local_master_archive": "build/artwork-rejections/395-attempt001/master.png",
+  "original_source_retained": true,
+  "original_and_archive_bytes_equal": true,
+  "rejected_image_publication_claimed": false,
+  "record_scope": "Durable text evidence only; rejected image remains local in ignored build archive and generated_images.",
+  "prompt_sha256": "3a790f783dc72e3b1d71df6624dfcd962340cd239f1ff632a13e0cc6875aeefd"
+}

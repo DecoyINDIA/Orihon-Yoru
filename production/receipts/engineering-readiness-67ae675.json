@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "engineering_publication_receipt",
+  "commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+  "parent": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+  "tree": "148aa95ccfb9f81cacba1a118eed4fe52ced95f6",
+  "verified_at_utc": "2026-12-04T09:18:34.923884+00:00",
+  "verification": "Public Git fetch; actual fetched bytes of every changed path compared with the frozen publication snapshot.",
+  "verified_changed_paths": 125,
+  "packaged_accepted_artwork_count": 29,
+  "protected_013_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "limitations": [
+    "New hosted Android results are pending; this receipt verifies publication integrity only.",
+    "Live policy, new live test harness, schema3 and locally accepted391/provisional392\u2013400 are excluded."
+  ],
+  "detailed_local_verification_inventory_sha256": "c762612aa2807579ee59ab2a000e1ed2102384937a96fb62f495352ef692a5d5",
+  "publication_scope": "Commit, tree, count and integrity summary for an already published engineering checkpoint. The detailed local fetched-byte inventory is omitted from this public receipt."
+}

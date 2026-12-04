@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "392",
+  "attempt": 2,
+  "title": "When the Sky Exhales",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "platform_research",
+  "recorded_by": "art_review_pipeline",
+  "record_basis": "Separate reviewer’s direct collaboration verdict, transcribed with exact inspected artifact bindings.",
+  "review_kind": "independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "approve_with_reservations",
+  "scope": "Actual native master, actual 360x800 thumbnail and all three current-versus-centre 9:16/9:20/9:22 comparison PNGs inspected. Prompts and creator reviews were not read before judgment.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2047647,
+      "sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1417528,
+      "sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 49196,
+      "sha256": "397abdabdb73af9bc4a6481e4b4b0d26f70d9ff6c69d63f38224e233b29fbad3"
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/392-attempt002/report.json",
+    "crop_report_sha256": "d02cf83b7738dc1c1ffe140f4599708322e4c6a3867c9c6d09e5e0cffc37aec8",
+    "source_sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f",
+    "metadata_sha256_at_render": "acdfbec6e8f6e7afd4b0f7210881f08f6163ef88aa68445eba6eee994c0d3a9d",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "392-9x16-comparison.png",
+        "sha256": "9b5a60fc418c503cf826a5db451a286ef4816287b8fcd8980ba49cfccb352cb3",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "392-9x20-comparison.png",
+        "sha256": "a043fe64b39bcbd2e0c848898bf46ccd6777fa2b4df1fe673b720535eda7c7fd",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "392-9x22-comparison.png",
+        "sha256": "1a64015281881e8ce18338a944827f84b7fc9f08546cd84115ea6ad80be05f1b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Complete principal burst, curled trail and roof horizon remain. Some upper bright strips enter the clock region; the horizon is still visible after the secondary top and bottom sky are cropped.",
+      "9:20": "Near-native composition preserves the whole sculptural burst and its long descending path. Top smoke fills part of the otherwise quiet sky.",
+      "9:22": "Pulled-back attempt 2 gives real side clearance to all principal folded strips and retains the full tail and town. No further discretionary zoom was tested."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "findings": [
+    "Clear folded radial paper firework, controlled copper and cream over plum night, with a roof horizon anchoring scale.",
+    "Upper firework tips enter the clock area on 9:16, but the full principal silhouette, tail and roofline survive.",
+    "Veil texture risks a repeated fibrous motif; this does not warrant rejection of the exact candidate."
+  ],
+  "independent_integrity": {
+    "id": 392,
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "wallpaper_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "master_equals_wallpaper_decoded_RGB": true,
+    "files": {
+      "artwork/392/master.png": {
+        "bytes": 2047647,
+        "sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae"
+      },
+      "artwork/392/wallpaper.webp": {
+        "bytes": 1417528,
+        "sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f"
+      },
+      "artwork/392/thumbnail.webp": {
+        "bytes": 49196,
+        "sha256": "397abdabdb73af9bc4a6481e4b4b0d26f70d9ff6c69d63f38224e233b29fbad3"
+      },
+      "build/reports/v4-crops/batch005/392-attempt002/392-9x16-comparison.png": {
+        "bytes": 783662,
+        "sha256": "9b5a60fc418c503cf826a5db451a286ef4816287b8fcd8980ba49cfccb352cb3"
+      },
+      "build/reports/v4-crops/batch005/392-attempt002/392-9x20-comparison.png": {
+        "bytes": 948186,
+        "sha256": "a043fe64b39bcbd2e0c848898bf46ccd6777fa2b4df1fe673b720535eda7c7fd"
+      },
+      "build/reports/v4-crops/batch005/392-attempt002/392-9x22-comparison.png": {
+        "bytes": 1033196,
+        "sha256": "1a64015281881e8ce18338a944827f84b7fc9f08546cd84115ea6ad80be05f1b"
+      }
+    }
+  },
+  "independent_integrity_original_file": "build/reports/v4-crops/batch005/independent-platform-review-integrity.json",
+  "independent_integrity_original_sha256": "a84b60cbe21d246b168de179b593dea5a5f70bb5df6d1c2fdde41b98b85e4114",
+  "wallpaper_decoded_rgb_equality_independently_verified": true,
+  "scope_limits": [
+    "No whole-collection similarity review, external-provenance audit, physical-display or OLED test claimed in this pass.",
+    "No pixels, metadata, catalogue or ledger were edited by the reviewer.",
+    "Acceptance is the reviewer’s visual judgment, not human-owner approval or physical foldability certification."
+  ],
+  "integration_authorization": "Hold for root final exact-image judgment; this record alone does not change candidate metadata or counts.",
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

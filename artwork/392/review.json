@@ -1,0 +1,337 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "392",
+  "scene_title": "When the Sky Exhales",
+  "attempt": 2,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after two generation-independent exact-pixel reviews plus creator self-review. Collection comparison found no blocking duplication; remote publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "ca8f39bbf87fbf3969377012661226947fc589995e3ae05c0e3e4e973627d14a"
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "ba4b56002eefb8c4474b92756655b8d41c0bd948014e73f5026e4971ab1207f5"
+    },
+    {
+      "id": "root",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "Exact native master, actual application thumbnail and all three current-versus-centre 9:16, 9:20 and 9:22 crop comparison PNGs. No separate full wallpaper-file display or physical device inspection is claimed.",
+      "role_disclosure": "The lead assistant delegated the production task but did not author this candidate concept or its prompts or generate its pixels. It is not the human owner and its verdict is not owner approval.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "2ca49a3a3293135587b3577f06625dc19d0ed9a68228ee3bd9501ad7558497f6"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2047647,
+      "sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1417528,
+      "sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 49196,
+      "sha256": "397abdabdb73af9bc4a6481e4b4b0d26f70d9ff6c69d63f38224e233b29fbad3"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Connected pleated ribbons, thin returned edges and a compact radial fold junction make the principal burst a paper sculpture rather than a luminous particle effect.",
+    "overall_composition": "An asymmetric coral and ivory burst leads through a long descending curled trail to a tiny roof band. The pulled-back second attempt retains that complete vertical relationship.",
+    "material_craftsmanship": "Fine sheet edges and alternating light and dark pleat faces remain legible in the thumbnail. The broad translucent smoke-like veils are less unequivocally paper and can resemble fabric.",
+    "colour_sophistication": "Persimmon, coral and pale ivory carry controlled saturation against plum and muted umber. This broadens the hero palette, although the background continues a recent plum material family.",
+    "spatial_relationships": "The large burst, lower miniature roof band and intervening translucent veils establish an expansive sky and a deliberately small human scale.",
+    "emotional_impact": "The frozen opening gesture suggests one final shared celebration and its falling quiet. This is a creator interpretation of the visible form, not an observed real event.",
+    "originality": "The interpretation combines a connected sculptural ribbon burst with a descending fold and a low town horizon. No external artwork was used and no worldwide originality guarantee is claimed.",
+    "visual_storytelling": "The descending tail links the explosive upper form to the town. A paper firework is an artistic abstraction; real combustion, physical deployment and motion are not demonstrated.",
+    "after_dark_identity": "The small sleeping town, restricted roof lights, dark expansive sky and elevated firework gesture provide a nocturnal event rather than a daytime object recoloured black.",
+    "wallpaper_functionality": "The actual thumbnail and all three crop comparisons retain the burst, complete curled trail and meaningful rooftop context. The top bright folds enter the upper-quarter region in 9:16 and may compete with a clock.",
+    "artistic_distinction": "The many folded strips make one controlled directional gesture rather than a symmetrical decorative rosette. Flower-like or ornamental associations remain possible in this abstract subject.",
+    "collection_contribution": "Introduces a vivid aerial celebratory sculpture and a multi-scale connection to a town. Translucent veils and plum tones recur elsewhere and should not become a default treatment."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch005/392-attempt002/report.json",
+    "crop_report_sha256": "d02cf83b7738dc1c1ffe140f4599708322e4c6a3867c9c6d09e5e0cffc37aec8",
+    "source_sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f",
+    "metadata_sha256_at_render": "acdfbec6e8f6e7afd4b0f7210881f08f6163ef88aa68445eba6eee994c0d3a9d",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "392-9x16-comparison.png",
+        "sha256": "9b5a60fc418c503cf826a5db451a286ef4816287b8fcd8980ba49cfccb352cb3",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "392-9x20-comparison.png",
+        "sha256": "a043fe64b39bcbd2e0c848898bf46ccd6777fa2b4df1fe673b720535eda7c7fd",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "392-9x22-comparison.png",
+        "sha256": "1a64015281881e8ce18338a944827f84b7fc9f08546cd84115ea6ad80be05f1b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Complete principal burst, curled trail and roof horizon remain. Some upper bright strips enter the clock region; the horizon is still visible after the secondary top and bottom sky are cropped.",
+      "9:20": "Near-native composition preserves the whole sculptural burst and its long descending path. Top smoke fills part of the otherwise quiet sky.",
+      "9:22": "Pulled-back attempt 2 gives real side clearance to all principal folded strips and retains the full tail and town. No further discretionary zoom was tested."
+    },
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "The crop report binds provisional metadata. Only approval/status text changed later; exact image bytes and focal point remain unchanged."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.629164351851852
+  },
+  "reservations": [
+    "A paper firework can also suggest a flower or ornamental rosette; the long falling trail and small town carry the intended scale and narrative.",
+    "The broad translucent veils can resemble fabric and contain visible fibrous veining; this material device already recurs in the collection.",
+    "The plum and umber surrounding field partly repeats a recent palette despite the stronger coral hero colour.",
+    "Fine town detail softens in the thumbnail, and the upper burst can compete with clocks in 9:16.",
+    "No physical mechanism, combustion behaviour or actual night-event documentation is claimed."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "ae4b09234e00da98bce2b0e2214b031ab86e42548073ae7d219fb20e25a9b148",
+  "required_next_step": "Root records the accepted batch and publication receipt. Physical-device limitations and the 730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "49bf5547ace15fdc17ccffc2a0101eaac1b4988461e6db508642064816ab57b1",
+  "root_review_reservations": [
+    "Ghosted translucent smoke adds depth but can read as veined fabric, so the principal pleats carry paper authenticity.",
+    "Top extensions enter the clock region, particularly in 9:16; the dense central burst may compete with icons.",
+    "The image is an artistic fireworks interpretation, not a realistic reconstruction of pyrotechnic physics."
+  ],
+  "criteria_scope": "The twelve criterion observations originate in the creator self-review; two separately recorded generation-independent reviewers challenged the exact images. Their separate reservations and scopes are retained, not replaced by a claimed joint authorship.",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "a850b1668e300994305cee13a5deca2281da3a958c804016d8fad5875a59d316",
+    "scope": "Original metadata, review, processing and provenance exact text and hashes before status integration."
+  },
+  "collection_review": {
+    "file": "catalogue/v4-batch005-similarity-review.json",
+    "scope": "Three complete-frame overviews and 26 targeted pair comparisons; not a new native-detail review of every older artwork. Curator authored this candidate and other disclosed works."
+  }
+}

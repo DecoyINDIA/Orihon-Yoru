@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "394",
+  "attempt": 1,
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_review": false,
+  "actual_scope": "Actual native pixels inspected; no application derivative, thumbnail or crop panels created for this rejected preflight. Framing risks are native-image judgments and aspect geometry, not claimed actual-crop inspection.",
+  "source_filename": "exec-30a04fd4-9923-43f9-a9ab-96089ad7f69d.png",
+  "sha256": "cbea3e52b31a33e73d3a0bca0135d99c48c27d53dec213e6bf3e88c710476ca7",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2467662,
+  "decision": "reject_for_recomposition",
+  "reasons": [
+    "The near shirt and large sheet approach opposite side edges; a9:22 crop risks cutting their primary silhouettes.",
+    "Folded collars, hems, concertina sheet and courtyard depth are promising; move the viewing position back so the complete encounter has breathing room."
+  ],
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "local_master_archive": "build/artwork-rejections/394-attempt001/master.png",
+  "original_source_retained": true,
+  "original_and_archive_bytes_equal": true,
+  "rejected_image_publication_claimed": false,
+  "record_scope": "Durable text evidence only; rejected image remains local in ignored build archive and generated_images.",
+  "prompt_sha256": "65b86e0b297359c25a2d0550d4dacaf080e59b70ac918df0c501662f7a3b9036"
+}

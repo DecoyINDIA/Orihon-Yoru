@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "394",
+  "title": "What the Night Air Carries",
+  "concept": "A folded saffron shirt and pleated ivory sheet lift above a sleeping courtyard, preserving traces of everyday care in the night air.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T06:13:43.683240+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review and separate platform and root actual-pixel challenges, followed by collection comparison; all reservations retained in review.json."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2201845,
+    "sha256": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1503460,
+    "sha256": "624fbcfba8d14078fe29c71889fc44fc3638985edfb826db92044fa9dcb3e963"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 57272,
+    "sha256": "03ef76cc6157a99a9a915ea993ce73031d3e302235b50ae236499d04c0e2717f"
+  }
+}

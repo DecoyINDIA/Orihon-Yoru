@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "scene_id": "392",
+  "attempt": 2,
+  "title": "When the Sky Exhales",
+  "creation_method": "Built-in image_gen edit of the creator’s exact rejected attempt 1 native, using the saved attempt 2 prompt. One complete original portrait composition; not a collage.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-dc870bf2-e047-4ab6-b17e-7da16d366672.png",
+    "sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2047647,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-d4d3ece3-1616-4eff-a88c-9c2da85976ed.png",
+    "sha256": "c1288182cf3c6804ef77484e3d71b1f9b1e43ed1ab868ffadcb7a547a3b27935",
+    "local_archive": "build/artwork-rejections/392-attempt001/master.png",
+    "archive_byte_identical_to_input": true,
+    "rejection_record": "production/rejected/v4-005/392-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected image; no external image reference."
+  },
+  "original_prompt": {
+    "file": "production/research/v4-005-prompts/392-attempt001.txt",
+    "sha256": "312a421b5a99b31690b0cbcd0ea7ae4d7123709b366ea5616ed734afaeb408aa"
+  },
+  "edit_prompt": {
+    "file": "prompt.txt",
+    "sha256": "9b343f31ed7e15a3d06ad4724c3e8d24d466eb6f0b7d96716e6f387096e65a17",
+    "original_record": "production/research/v4-005-prompts/392-attempt002.txt"
+  },
+  "concept": "A final firework becomes an asymmetrical sculpture of persimmon and ivory folded ribbons above a small sleeping paper town.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only the listed primary text pages were opened and read. No external photographs, artist images, diagrams or assets were inspected or copied. Entries with no references are fictional original concepts.",
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "v4 overrides historical366/quota/individual-art-commit restrictions"
+  },
+  "derivatives": "Lossless full-native WebP and 360x800 quality95 thumbnail; decoded equality and thumbnail correspondence verified. No native resizing, upscale or local creative pixel alteration.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "542184eda9225bfe83d1a1538bccebc909c10747f833cf5aae187b89d6add91b",
+  "review_scope": "Creator self-review and separate uninvolved platform and root actual-pixel challenges are preserved as distinct records. Root authorized final integration after the collection comparison; no human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "limitations": [
+    "Generative artistic interpretation, not a physical folding plan, scientific species proof or documented real event.",
+    "No global originality guarantee or human-owner approval claimed."
+  ],
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "ca8f39bbf87fbf3969377012661226947fc589995e3ae05c0e3e4e973627d14a",
+      "role": "Creator self-review; historical provisional recommendation remains byte-preserved."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "ba4b56002eefb8c4474b92756655b8d41c0bd948014e73f5026e4971ab1207f5",
+      "role": "Creation-independent exact-pixel challenge with independently checked native-to-wallpaper RGB equality."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "2ca49a3a3293135587b3577f06625dc19d0ed9a68228ee3bd9501ad7558497f6",
+      "role": "Fresh creation-independent actual-pixel challenge; root assistant is not the human owner."
+    }
+  ],
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "a850b1668e300994305cee13a5deca2281da3a958c804016d8fad5875a59d316",
+    "scope": "Original metadata, review, processing and provenance exact text and hashes before status integration."
+  },
+  "publication_claimed": false
+}

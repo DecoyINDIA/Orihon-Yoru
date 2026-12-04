@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "scene_id": "396",
+  "attempt": 2,
+  "title": "Under the Returning Tide",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-048d5dac-d769-44b4-9b32-734f6531700c.png",
+  "native_sha256": "1ccea08135e8cfe4bf0236d8d8202e93d3b90609c0c863b1ff92c83d028ed742",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2251463,
+  "status": "ingested_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/396-attempt001.txt",
+    "sha256": "6c0d1281b6d105830087db62c3a232cdb9b00c67ce0e4ba848154daf8123d924"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "fdffbb2f715b51775e42e988bfe8d134cdc4cde7c1f80554749114b44c9f1fce",
+    "original_record": "production/research/v4-006-prompts/396-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/396/provenance.json",
+    "sha256": "eb21ad73ae51667d7acc87c6ed1094fe2f58d89192a0509ad587363171a8a961"
+  },
+  "processing": {
+    "file": "artwork/396/processing.json",
+    "sha256": "b8a0c90ee08ccaa888209d44a61ad431fd757d48cbcc496a41e85b6b05a43e62"
+  },
+  "creator_review": {
+    "file": "artwork/396/creator-review.json",
+    "sha256": "7c32a63ecf8af6dd0f4e208b03a106261da309366f2497476328385081ddba5e",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/396/review.json",
+    "sha256": "a9b808b7b2fd64ed6c8034de8c34e72f077a627f8f377f1d6e989bad5bdea8e2",
+    "status": "fresh_independent_verdict_pending"
+  },
+  "publication_claimed": false,
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-4d0eb6e9-0d5e-43f4-91cd-7ba7f201ddef.png",
+    "sha256": "86d17c7e32242be1da9e732a6d7955a72c82710b3b643c910f280890d9f0d63d",
+    "local_archive": "build/artwork-rejections/396-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-006/396-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native; not external source imagery."
+  }
+}

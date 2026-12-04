@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "scene_id": "399",
+  "attempt": 1,
+  "title": "The Night Changes Shape",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-f4664b74-756e-4004-9e87-f8ab48a10322.png",
+  "native_sha256": "edf63d8b226ce66f0259d6f80df355e0c16d8f2dba6cf4686b7c844506ad7801",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2648880,
+  "status": "ingested_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/399-attempt001.txt",
+    "sha256": "3a74863b4b4bce513df7fb1c40c2349c18f879e0a1e7c40c278fa900f8678a6b"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "3a74863b4b4bce513df7fb1c40c2349c18f879e0a1e7c40c278fa900f8678a6b",
+    "original_record": "production/research/v4-006-prompts/399-attempt001.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/399/provenance.json",
+    "sha256": "c57a8ed3dcd0e2fbf33007c63dd7f454f6de50fde1c851017b760f960d7fb6ae"
+  },
+  "processing": {
+    "file": "artwork/399/processing.json",
+    "sha256": "95e394a969b65f6cbaebfa8ad827521a25c0e5d4fca84a6e710ce4e725d1363f"
+  },
+  "creator_review": {
+    "file": "artwork/399/creator-review.json",
+    "sha256": "aee3c498cfc404c4b4f3615e8084f2618c35298cfd30a5cc70d950fe763d5ebc",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/399/review.json",
+    "sha256": "01b91a30d42c26ae333887bc69eed1f68d0d27e4ee79c31265d0aad3d26362b4",
+    "status": "fresh_independent_verdict_pending"
+  },
+  "publication_claimed": false
+}

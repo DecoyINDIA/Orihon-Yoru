@@ -2,34 +2,144 @@
   "schema_version": 1,
   "batch_id": "v4-005",
   "mandate": "YORU-MASTER-004 v4",
-  "recorded_at_utc": "2026-12-04T06:11:40.550347+00:00",
-  "status": "in_progress",
-  "accepted_scene_ids": [],
-  "accepted_count": 0,
-  "generated_attempt_count": 1,
-  "rejected_attempt_count": 0,
-  "provisional_scene_ids": [
-    "391"
+  "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
+  "status": "accepted_integrated_pending_publication",
+  "accepted_scene_ids": [
+    "391",
+    "392",
+    "393",
+    "394",
+    "395"
   ],
-  "awaiting_final_record_scene_ids": [
-    "391"
-  ],
+  "accepted_count": 5,
+  "generated_attempt_count": 9,
+  "rejected_attempt_count": 4,
+  "provisional_scene_ids": [],
+  "awaiting_review_count": 0,
+  "reviewed_pending_integration_count": 0,
   "attempts": [
     {
       "scene_id": "391",
       "attempt": 1,
-      "title": "A Last Length of Silence",
       "source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
       "native_sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
       "native_dimensions": [
         841,
         1870
       ],
-      "status": "ingested_provisional_pending_root_final_crop_review",
-      "accepted_count_contribution": 0
+      "status": "accepted_integrated_pending_publication",
+      "accepted_count_contribution": 1,
+      "record": "production/attempts/v4-005/391-attempt001.json"
+    },
+    {
+      "scene_id": "392",
+      "attempt": 1,
+      "source_filename": "exec-d4d3ece3-1616-4eff-a88c-9c2da85976ed.png",
+      "native_sha256": "c1288182cf3c6804ef77484e3d71b1f9b1e43ed1ab868ffadcb7a547a3b27935",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "rejected",
+      "accepted_count_contribution": 0,
+      "record": "production/attempts/v4-005/392-attempt001.json"
+    },
+    {
+      "scene_id": "392",
+      "attempt": 2,
+      "source_filename": "exec-dc870bf2-e047-4ab6-b17e-7da16d366672.png",
+      "native_sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "accepted_integrated_pending_publication",
+      "accepted_count_contribution": 1,
+      "record": "production/attempts/v4-005/392-attempt002.json"
+    },
+    {
+      "scene_id": "393",
+      "attempt": 1,
+      "source_filename": "exec-46e5e5aa-de21-4cd3-95d3-7a87580ccd9f.png",
+      "native_sha256": "052869f481e1564c59b5e62a4fd59c75659e97a5464dbd8e44ac07a5866b14de",
+      "native_dimensions": [
+        887,
+        1774
+      ],
+      "status": "rejected",
+      "accepted_count_contribution": 0,
+      "record": "production/attempts/v4-005/393-attempt001.json"
+    },
+    {
+      "scene_id": "393",
+      "attempt": 2,
+      "source_filename": "exec-23cddc96-258b-4ff6-9b42-0949d4db9043.png",
+      "native_sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "accepted_integrated_pending_publication",
+      "accepted_count_contribution": 1,
+      "record": "production/attempts/v4-005/393-attempt002.json"
+    },
+    {
+      "scene_id": "394",
+      "attempt": 1,
+      "source_filename": "exec-30a04fd4-9923-43f9-a9ab-96089ad7f69d.png",
+      "native_sha256": "cbea3e52b31a33e73d3a0bca0135d99c48c27d53dec213e6bf3e88c710476ca7",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "rejected",
+      "accepted_count_contribution": 0,
+      "record": "production/attempts/v4-005/394-attempt001.json"
+    },
+    {
+      "scene_id": "394",
+      "attempt": 2,
+      "source_filename": "exec-d50f237c-39c7-4d1a-9337-239b2f929265.png",
+      "native_sha256": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "accepted_integrated_pending_publication",
+      "accepted_count_contribution": 1,
+      "record": "production/attempts/v4-005/394-attempt002.json"
+    },
+    {
+      "scene_id": "395",
+      "attempt": 1,
+      "source_filename": "exec-be954048-e0b3-4893-9be6-7ee537b2225e.png",
+      "native_sha256": "172af8e018807fba256650d2ac5370d379e8b62dc1498a15bddc4c8178c0ad75",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "rejected",
+      "accepted_count_contribution": 0,
+      "record": "production/attempts/v4-005/395-attempt001.json"
+    },
+    {
+      "scene_id": "395",
+      "attempt": 2,
+      "source_filename": "exec-baeae8a3-1259-411e-8eac-dea5ba787a1c.png",
+      "native_sha256": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "status": "accepted_integrated_pending_publication",
+      "accepted_count_contribution": 1,
+      "record": "production/attempts/v4-005/395-attempt002.json"
     }
   ],
+  "asset_validation": "production/evidence/v4-005-asset-validation.json",
+  "release_gate": "production/evidence/v4-005-release-gate.json",
+  "collection_review": "catalogue/v4-batch005-similarity-review.json",
   "remote_commit": null,
-  "scope": "Work-in-progress attempt checkpoint only. No new Batch005 image is included in the readiness engineering publication.",
-  "next_action": "Finalize391 and independently inspect392–395. Publish the next batch only after at least five distinct originals pass all acceptance gates."
+  "scope": "Five distinct originals accepted after actual native, thumbnail and crop reviews; 34 accepted originals in the publication snapshot. No production-release or device-verification implication.",
+  "next_action": "Publish this verified five-artwork batch, fetch it and verify every changed byte."
 }

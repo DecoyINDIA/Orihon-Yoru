@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "391",
+  "attempt": 1,
+  "title": "A Last Length of Silence",
+  "creator": "root",
+  "source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
+  "native_sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2077022,
+  "status": "accepted_and_integrated_locally_pending_batch_review_and_publication",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "prompt": "production/research/v4-005-prompts/391-attempt001.txt",
+  "owner_directive_check": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "content_read_at_exact_remote_commit": true
+  },
+  "external_reference_images_used": [],
+  "original_concept": "An invented folded-paper outdoor swimming pool after closing, with a spare ivory diving structure above still jade water. No external asset or existing building composition was used.",
+  "creator_review_scope": "Actually viewed generated native output, actual thumbnail and all three actual crop comparison PNGs. No physical clock, OEM display or functional architecture claim. Creator self-review, not independent of generation.",
+  "creator_initial_observations": [
+    "Returned ivory platform edges, folded triangular support and broad pleated pool surface communicate paper construction.",
+    "The ivory/sea-glass/charcoal palette adds material and colour diversity after three brown/plum works.",
+    "Warm lower-platform light and an empty dark pool carry the after-hours atmosphere.",
+    "The upper platform lies near the upper-quarter boundary; short-display clock competition and narrow-display stair margin require actual crop review.",
+    "The pool reflection is somewhat liquid-like and the upper platform is not connected by an obvious usable stair; no real architectural-feasibility claim is intended."
+  ],
+  "ingestion": {
+    "directory": "artwork/391",
+    "processing_record": "artwork/391/processing.json",
+    "processing_sha256": "209ee154a9a4ce2451c3cef53353d203212ebeb623c252d29d003821eba6bb8f",
+    "native_preserved_exactly": true,
+    "focal_point": [
+      0.53,
+      0.1
+    ],
+    "derivatives": {
+      "wallpaper": {
+        "file": "wallpaper.webp",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 1380856,
+        "sha256": "3cbf8be8823d7773cfded1aed54b63a7dff8e5bf6214015f9618e128f86d10fc"
+      },
+      "thumbnail": {
+        "file": "thumbnail.webp",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 45076,
+        "sha256": "b6176422b92d9abe6892068af11ae69c7d7a18aa1a0f3bf56d1ffb7d218cdd91"
+      }
+    },
+    "metadata_sha256_at_provisional_ingestion": "9951e78b7add72cbf3b75cfa5f5d4302cf6029b731a3f66d382c41900ccfecf5"
+  },
+  "independent_provisional_review": {
+    "file": "artwork/391/independent-review-art-review-pipeline.json",
+    "sha256": "c7a2162ebaee5e6465cb7b79270a35755f0b08130485b090adae4c36766dd887",
+    "reviewer": "art_review_pipeline",
+    "independent_of_generation_and_concept": true,
+    "independent_of_derivative_processing": false,
+    "recommendation": "accept_with_reservations_pending_root_final_crop_judgment",
+    "final_acceptance_claimed": false
+  },
+  "final_metadata_sha256": "0adf731f38964f57ce9e572698d3b9c32a1694c4b3de5355a56b20c6b2c1156b",
+  "final_review": {
+    "file": "artwork/391/review.json",
+    "sha256": "95cb79aaf0e448393df0584859fb9b2ae016fe470570dd1fe5571b3c23e05402",
+    "approved_for_collection_integration": true
+  },
+  "independent_platform_review": {
+    "file": "artwork/391/independent-review-platform.json",
+    "sha256": "0c97732c8ac5a0883cedf24aa37ee5c49e86e2891b4b53c5d903b9f9f1f0dcc0",
+    "verdict": "approve_with_reservations"
+  },
+  "creator_final_review": {
+    "file": "artwork/391/root-creator-review.json",
+    "sha256": "b3020f7d5a5ba52f810bb9bea901ff9411f67bbf2b8d0aeca720f06f386f5d39",
+    "independent": false
+  },
+  "publication_claimed": false
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "396",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_native_preflight",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "source_filename": "exec-4d0eb6e9-0d5e-43f4-91cd-7ba7f201ddef.png",
+  "native_sha256": "86d17c7e32242be1da9e732a6d7955a72c82710b3b643c910f280890d9f0d63d",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2546704,
+  "actual_native_pixels_inspected": true,
+  "thumbnail_inspected": false,
+  "crop_panels_inspected": false,
+  "reason": "Principal arms fill almost the entire native width, leaving materially insufficient 9:22 breathing room. Eight-arm construction and nocturnal environment are promising; recompose smaller before ingestion.",
+  "local_archive": "build/artwork-rejections/396-attempt001",
+  "archive_byte_identical_to_source": true,
+  "image_publication_claimed": false,
+  "prompt_sha256": "6c0d1281b6d105830087db62c3a232cdb9b00c67ce0e4ba848154daf8123d924",
+  "next_action": "Generate a substantive attempt002 framing correction through built-in imagegen; no upscale, native crop or count inflation."
+}

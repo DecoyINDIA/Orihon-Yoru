@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "400",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_native_preflight",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "source_filename": "exec-4171e0ee-a108-44be-b45a-56abead521c0.png",
+  "native_sha256": "cfca5f46cf8059ac9f2682b7c926156cf9abb3a9a933f50f5de3e68e33a0aa9b",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2176053,
+  "actual_native_pixels_inspected": true,
+  "thumbnail_inspected": false,
+  "crop_panels_inspected": false,
+  "reason": "Principal cap spans nearly the whole native width and the near left cap is also close to the side. A9:22 crop would clip principal rims or leave no breathing room. Accordion gill construction and soft nocturnal light are strong, but frame needs substantial camera pullback. Coarse surface veining should be reduced to let sheet structure dominate.",
+  "local_archive": "build/artwork-rejections/400-attempt001",
+  "archive_byte_identical_to_source": true,
+  "image_publication_claimed": false,
+  "prompt_sha256": "a4139294d6c5f7b0135ab759a069348af0e37b0dc90bc8d2bba6ecba81d0e5e0",
+  "next_action": "Regenerate wider environmental composition through imagegen edit; no crop/upscale and no accepted count."
+}

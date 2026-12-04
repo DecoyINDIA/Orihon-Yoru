@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "scene_id": "393",
+  "attempt": 1,
+  "creator": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_review": false,
+  "actual_scope": "Actual native pixels inspected; no application derivative, thumbnail or crop panels created for this rejected preflight. Framing risks are native-image judgments and aspect geometry, not claimed actual-crop inspection.",
+  "source_filename": "exec-46e5e5aa-de21-4cd3-95d3-7a87580ccd9f.png",
+  "sha256": "052869f481e1564c59b5e62a4fd59c75659e97a5464dbd8e44ac07a5866b14de",
+  "native_dimensions": [
+    887,
+    1774
+  ],
+  "native_bytes": 2166029,
+  "decision": "reject_for_recomposition",
+  "reasons": [
+    "Actual native887x1774 is1:2, outside the preferred9:20 production format.",
+    "The nearest bird spans most of the native width, risking narrow-crop wing clipping.",
+    "Its strongly raised-one-wing hero pose also repeats the bat/bird gesture flagged in the collection review; revise the nearest wingbeat while preserving group flight."
+  ],
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "local_master_archive": "build/artwork-rejections/393-attempt001/master.png",
+  "original_source_retained": true,
+  "original_and_archive_bytes_equal": true,
+  "rejected_image_publication_claimed": false,
+  "record_scope": "Durable text evidence only; rejected image remains local in ignored build archive and generated_images.",
+  "prompt_sha256": "14e52d46dd9156ee48fe226f8be5efe93072867bb9abad3f79ad1f1f6f35402c"
+}

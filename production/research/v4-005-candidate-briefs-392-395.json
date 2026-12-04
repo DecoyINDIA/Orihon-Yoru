@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-005",
+  "candidate_ids": [
+    "392",
+    "393",
+    "394",
+    "395"
+  ],
+  "owner_directive_check": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "v4 overrides historical366/quota/individual-art-commit restrictions"
+  },
+  "collection_response": "Explore expansive aerial abstraction, group flight, nearby suspended domestic forms and a close vertical nocturnal animal rather than repeating solitary low subjects or coarse brown/plum material. These are creative decisions, not permanent catalogue quotas.",
+  "candidates": [
+    {
+      "scene_id": "392",
+      "title": "When the Sky Exhales",
+      "creator": "art_review_pipeline",
+      "status": "attempt001_rejected; attempt002_ingested_provisional_pending_root_final_exact_image_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-005-prompts/392-attempt001.txt",
+      "prompt_sha256": "312a421b5a99b31690b0cbcd0ea7ae4d7123709b366ea5616ed734afaeb408aa",
+      "primary_text_references": [],
+      "external_reference_images_used": [],
+      "review_contract": "Creator self-review is non-independent; root/platform will make fresh actual-pixel judgments with rejection authority before any integration.",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-005/392-attempt001/disposition.json"
+        }
+      ],
+      "current_attempt": 2,
+      "active_prompt": "production/research/v4-005-prompts/392-attempt002.txt",
+      "active_prompt_sha256": "9b343f31ed7e15a3d06ad4724c3e8d24d466eb6f0b7d96716e6f387096e65a17",
+      "native_sha256": "0fbd7f324d8e666c2feaa81973f00a1d44c2fdc0a0b84051fba94b1f6d6af1ae",
+      "current_attempt_record": "production/attempts/v4-005/392-attempt002.json",
+      "platform_independent_verdict": "approve_with_reservations; root verdict pending"
+    },
+    {
+      "scene_id": "393",
+      "title": "A Route Without Roads",
+      "creator": "art_review_pipeline",
+      "status": "attempt001_rejected; attempt002_ingested_provisional_pending_root_final_exact_image_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-005-prompts/393-attempt001.txt",
+      "prompt_sha256": "14e52d46dd9156ee48fe226f8be5efe93072867bb9abad3f79ad1f1f6f35402c",
+      "primary_text_references": [
+        {
+          "url": "https://nationalzoo.si.edu/migratory-birds/neotropical-migratory-bird-faqs",
+          "title": "Neotropical Migratory Bird FAQs",
+          "access": "Primary page text opened and read; no page images opened",
+          "source_ref": "turn576180547view0",
+          "used": "Most long-distance songbirds and shorebirds, and some waterfowl, migrate at night. This informed a fictional shorebird-like night journey; no exact species, route, flock formation or scientific pose claim."
+        }
+      ],
+      "external_reference_images_used": [],
+      "review_contract": "Creator self-review is non-independent; root/platform will make fresh actual-pixel judgments with rejection authority before any integration.",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-005/393-attempt001/disposition.json"
+        }
+      ],
+      "current_attempt": 2,
+      "active_prompt": "production/research/v4-005-prompts/393-attempt002.txt",
+      "active_prompt_sha256": "62b40a364b29f2e0f4ffb106c6ae09dfd9273bc9764ad736e6cf5988ecfdeaca",
+      "native_sha256": "fd164f4a8e49f5f618d28dad999760426abb3302b36b414add37ef3ed985ce4d",
+      "current_attempt_record": "production/attempts/v4-005/393-attempt002.json",
+      "platform_independent_verdict": "approve_with_reservations; root verdict pending"
+    },
+    {
+      "scene_id": "394",
+      "title": "What the Night Air Carries",
+      "creator": "art_review_pipeline",
+      "status": "attempt001_rejected; attempt002_ingested_provisional_pending_root_final_exact_image_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-005-prompts/394-attempt001.txt",
+      "prompt_sha256": "65b86e0b297359c25a2d0550d4dacaf080e59b70ac918df0c501662f7a3b9036",
+      "primary_text_references": [],
+      "external_reference_images_used": [],
+      "review_contract": "Creator self-review is non-independent; root/platform will make fresh actual-pixel judgments with rejection authority before any integration.",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-005/394-attempt001/disposition.json"
+        }
+      ],
+      "current_attempt": 2,
+      "active_prompt": "production/research/v4-005-prompts/394-attempt002.txt",
+      "active_prompt_sha256": "1154c2d550d08a1b7594db3db02b45cd4838b90210ac23b5edeebbce290c1da2",
+      "native_sha256": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe",
+      "current_attempt_record": "production/attempts/v4-005/394-attempt002.json",
+      "platform_independent_verdict": "approve_with_reservations; root verdict pending"
+    },
+    {
+      "scene_id": "395",
+      "title": "Small Hours on the Wall",
+      "creator": "art_review_pipeline",
+      "status": "attempt001_rejected; attempt002_ingested_provisional_pending_root_final_exact_image_review",
+      "accepted_count_contribution": 0,
+      "prompt": "production/research/v4-005-prompts/395-attempt001.txt",
+      "prompt_sha256": "3a790f783dc72e3b1d71df6624dfcd962340cd239f1ff632a13e0cc6875aeefd",
+      "primary_text_references": [
+        {
+          "url": "https://nhm.org/community-science-nhm/geckowatch/finding-and-photographing-geckos",
+          "title": "Finding and Photographing Geckos",
+          "access": "Primary museum page text opened and read; no photographs opened",
+          "source_ref": "turn576180547view1",
+          "used": "Nighttime lights and windows can attract insects and geckos. This informed the quiet wall-side waiting scene."
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/tokay-gecko",
+          "title": "Tokay gecko",
+          "access": "Primary zoo page text opened and read; no photographs opened",
+          "source_ref": "turn576180547view2",
+          "used": "Nocturnal sit-and-wait hunting, blue-grey and reddish spotting, and climbing feet informed an invented paper gecko. The artwork is not a scientific species depiction; unrelated numerical/medical/legal facts were not used."
+        }
+      ],
+      "external_reference_images_used": [],
+      "review_contract": "Creator self-review is non-independent; root/platform will make fresh actual-pixel judgments with rejection authority before any integration.",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-005/395-attempt001/disposition.json"
+        }
+      ],
+      "current_attempt": 2,
+      "active_prompt": "production/research/v4-005-prompts/395-attempt002.txt",
+      "active_prompt_sha256": "9a881676c81052bf17b8234ff154db7be802d47682112c8335b87efdb7e9adaf",
+      "native_sha256": "201f555bf439c1dd342deceafe0904eafda0af50e23adc8fba383e1fa9b95f1f",
+      "current_attempt_record": "production/attempts/v4-005/395-attempt002.json",
+      "platform_independent_verdict": "approve_with_reservations; root verdict pending"
+    }
+  ]
+}

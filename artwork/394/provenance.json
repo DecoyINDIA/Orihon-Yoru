@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "scene_id": "394",
+  "attempt": 2,
+  "title": "What the Night Air Carries",
+  "creation_method": "Built-in image_gen edit of the creator’s exact rejected attempt 1 native, using the saved attempt 2 prompt. One complete original portrait composition; not a collage.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-d50f237c-39c7-4d1a-9337-239b2f929265.png",
+    "sha256": "df5bca2643b19463b80fde5c96341ab25f01045697b95a009277c6633b5133fe",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2201845,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-30a04fd4-9923-43f9-a9ab-96089ad7f69d.png",
+    "sha256": "cbea3e52b31a33e73d3a0bca0135d99c48c27d53dec213e6bf3e88c710476ca7",
+    "local_archive": "build/artwork-rejections/394-attempt001/master.png",
+    "archive_byte_identical_to_input": true,
+    "rejection_record": "production/rejected/v4-005/394-attempt001/disposition.json",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected image; no external image reference."
+  },
+  "original_prompt": {
+    "file": "production/research/v4-005-prompts/394-attempt001.txt",
+    "sha256": "65b86e0b297359c25a2d0550d4dacaf080e59b70ac918df0c501662f7a3b9036"
+  },
+  "edit_prompt": {
+    "file": "prompt.txt",
+    "sha256": "1154c2d550d08a1b7594db3db02b45cd4838b90210ac23b5edeebbce290c1da2",
+    "original_record": "production/research/v4-005-prompts/394-attempt002.txt"
+  },
+  "concept": "A folded saffron shirt and pleated ivory sheet lift above a sleeping courtyard, preserving traces of everyday care in the night air.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only the listed primary text pages were opened and read. No external photographs, artist images, diagrams or assets were inspected or copied. Entries with no references are fictional original concepts.",
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "v4 overrides historical366/quota/individual-art-commit restrictions"
+  },
+  "derivatives": "Lossless full-native WebP and 360x800 quality95 thumbnail; decoded equality and thumbnail correspondence verified. No native resizing, upscale or local creative pixel alteration.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "febb08f1e7d53863cd9b539b04534fff40561c767f3f18336a3f7edc91a96919",
+  "review_scope": "Creator self-review and separate uninvolved platform and root actual-pixel challenges are preserved as distinct records. Root authorized final integration after the collection comparison; no human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "limitations": [
+    "Generative artistic interpretation, not a physical folding plan, scientific species proof or documented real event.",
+    "No global originality guarantee or human-owner approval claimed."
+  ],
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "27b09644e965879d03c79c882d66640e99df6abe3db670e855042fd2186aa7c6",
+      "role": "Creator self-review; historical provisional recommendation remains byte-preserved."
+    },
+    {
+      "file": "independent-review-platform.json",
+      "sha256": "c3e44c1039ee1ce26980dcef8794f2b9ee6e0270fc14b5117df8d86033af1875",
+      "role": "Creation-independent exact-pixel challenge with independently checked native-to-wallpaper RGB equality."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "3fa59960b1d91dcd8873cb38fdae48ea2ba416fc552f099728b89766e57eb1e2",
+      "role": "Fresh creation-independent actual-pixel challenge; root assistant is not the human owner."
+    }
+  ],
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "ba10a262dc7032ffef8d948521e2b7997ceafa0ccbe3f9450e528ff7fff85002",
+    "scope": "Original metadata, review, processing and provenance exact text and hashes before status integration."
+  },
+  "publication_claimed": false
+}

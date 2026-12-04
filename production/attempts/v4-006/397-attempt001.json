@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-006",
+  "scene_id": "397",
+  "attempt": 1,
+  "title": "Three Ways Home",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-b0a28f27-4003-4bc2-aefd-c938acf62804.png",
+  "native_sha256": "b44023a307823a831332f13caa4c016ce0309ce2c897b66ce4df7b31251bef4a",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2791227,
+  "status": "ingested_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "original_prompt": {
+    "file": "production/research/v4-006-prompts/397-attempt001.txt",
+    "sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "b6bcf61c4c0e63f9e016f8b58520a60a9b919d74ad66337c573c0f19e40c4260",
+    "original_record": "production/research/v4-006-prompts/397-attempt001.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "remote_main_commit": "558a0dc2d585015ff24d1bc3f0c0dfea2fe2405f",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "remote_content_read": true,
+    "content_matches_local": true,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical 366 quotas and per-artwork commit restrictions."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/397/provenance.json",
+    "sha256": "153cd0837d5316a637b1d2c3a21ad880cdd9c29c7aadece829fd9c2623d3f688"
+  },
+  "processing": {
+    "file": "artwork/397/processing.json",
+    "sha256": "56b17a2f14e87236d2e061450d233cade94b693a200a887e00dbd1ff9b32a543"
+  },
+  "creator_review": {
+    "file": "artwork/397/creator-review.json",
+    "sha256": "0e00d244e4a2313595b83d0a7d5790c27f75e7e0feb8f4dd14604cc30c1673a5",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/397/review.json",
+    "sha256": "9791fe638e5694d3685ab31e3293877488ef75b246a2a889db23baf43b0d9af6",
+    "status": "fresh_independent_verdict_pending"
+  },
+  "publication_claimed": false
+}
