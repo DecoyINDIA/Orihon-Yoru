@@ -1260,7 +1260,8 @@
       "generation_calls_added": 0,
       "approved_scene_count_unchanged": 6,
       "historical_approval_records_preserved": true,
-      "physical_device_validation_claimed": false
+      "physical_device_validation_claimed": false,
+      "publication_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3"
     },
     {
       "id": "V4-T001",
@@ -1374,7 +1375,7 @@
     }
   ],
   "release_ready": false,
-  "next_action": "Refresh main and owner directives; publish v4-001 with 8 accepted originals and verified engineering changes, then verify the remote commit and actual asset bytes and update publication receipts. Run hosted Android build/unit/device checks on that exact commit, repair findings, and continue the next 5\u201310-artwork batch without waiting for routine approval.",
+  "next_action": "Continue v4-002 artwork creation/review and exact-commit hosted Android build/device verification. Resolve concrete CI findings, keep the two rejected attempts out of counts, and publish the next 5\u201310 accepted originals with a verified batch receipt.",
   "owner_directives_acknowledged": {
     "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
@@ -1510,14 +1511,15 @@
     "recovery": "Workspace access returned. Source/artwork preservation and 31 core, 60 production and 60 harness tests were verified after reconnection.",
     "remote_state_at_checkpoint": "No production commit or recovery note was published during the interruption; main remains at the verified baseline.",
     "last_verified_remote_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
-    "binary_upload_state": "Integrator resumed successful Git blob uploads; branch publication and fetched-byte verification are still pending.",
+    "binary_upload_state": "Resolved: all 24 new image blobs were published and their fetched bytes verified in 7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
     "preserved_evidence": [
       "docs/evidence/v4-rotation-tests.json",
       "docs/evidence/v4-engineering-review.json",
       "tools/production/evidence/v4-reconnected-verification.json"
     ],
     "background_execution_claimed": false,
-    "recovery_instructions": "Refresh remote main and owner directives before any retry. Preserve concurrent work, inspect already-created remote objects, and verify the branch commit and actual asset bytes after publication. Do not treat an uploaded object as a published batch."
+    "recovery_instructions": "Refresh remote main and owner directives before any retry. Preserve concurrent work, inspect already-created remote objects, and verify the branch commit and actual asset bytes after publication. Do not treat an uploaded object as a published batch.",
+    "publication_verified_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3"
   },
   "artwork_studies": [
     {
@@ -1572,7 +1574,7 @@
     "historical_plan": "catalogue/legacy-366.json",
     "binding_creative_plan": false
   },
-  "latest_verified_remote_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
+  "latest_verified_remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
   "active_session": {
     "started_on": "2026-12-04",
     "baseline_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
@@ -1596,10 +1598,10 @@
       "373",
       "376"
     ],
-    "status": "integrated_not_published",
+    "status": "batch001_published_continuing",
     "execution_outage_resolved": true,
-    "latest_verified_remote_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
-    "next_executable_action": "Refresh main and owner directives; publish v4-001 with 8 accepted originals and verified engineering changes, then verify the remote commit and actual asset bytes and update publication receipts. Run hosted Android build/unit/device checks on that exact commit, repair findings, and continue the next 5\u201310-artwork batch without waiting for routine approval."
+    "latest_verified_remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+    "next_executable_action": "Continue v4-002 artwork creation/review and exact-commit hosted Android build/device verification. Resolve concrete CI findings, keep the two rejected attempts out of counts, and publish the next 5\u201310 accepted originals with a verified batch receipt."
   },
   "progress": {
     "mandate": "YORU-MASTER-004 v4",
@@ -1615,13 +1617,14 @@
     "recorded_rejected_attempt_count_all_mandates": 17,
     "integrated_source_artwork_count": 14,
     "previously_published_artwork_count_at_baseline": 6,
-    "new_artwork_count_published": 0,
-    "scope": "Accepted counts reflect exact artistic review and technical validation. Source integration is not installation or Android runtime verification. Historical rejected attempts are not new v4 production."
+    "new_artwork_count_published": 8,
+    "scope": "Accepted counts reflect exact artistic review and technical validation. Source integration is not installation or Android runtime verification. Historical rejected attempts are not new v4 production.",
+    "published_artwork_count": 14
   },
   "current_batch": {
     "id": "v4-001",
     "mandate": "YORU-MASTER-004 v4",
-    "status": "integrated_not_published",
+    "status": "published_verified",
     "generated_attempt_count": 10,
     "accepted_scene_ids": [
       "367",
@@ -1650,16 +1653,16 @@
     ],
     "integrated_collection_count": 14,
     "review_completed_on": "2026-12-04",
-    "remote_commit": null,
+    "remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
     "artwork_statuses": {
-      "367": "integrated_not_published",
-      "368": "integrated_not_published",
-      "369": "integrated_not_published",
-      "370": "integrated_not_published",
-      "371": "integrated_not_published",
-      "372": "integrated_not_published",
-      "374": "integrated_not_published",
-      "375": "integrated_not_published"
+      "367": "published_verified",
+      "368": "published_verified",
+      "369": "published_verified",
+      "370": "published_verified",
+      "371": "published_verified",
+      "372": "published_verified",
+      "374": "published_verified",
+      "375": "published_verified"
     },
     "integration_scope": "Approved native masters, lossless wallpapers, thumbnails, metadata and exact visual reviews are in source; the schema2 catalogue and asset preparation include all 14. No v4 Android installation is claimed.",
     "evidence": [
@@ -1676,10 +1679,11 @@
       "artwork/374/review.json",
       "artwork/375/review.json"
     ],
-    "publication_note": "The integrator is uploading Git objects. An uploaded blob is not a published branch commit. Keep this status until main and remote image integrity are verified."
+    "publication_note": "Main and its exact tree were fetched. Actual bytes of all 119 changed paths, including all 24 new image files, match the frozen publication inventory; owner-selected 013 remains unchanged.",
+    "remote_receipt": "production/receipts/v4-001.json"
   },
   "latest_completed_artistic_batch": "v4-001",
-  "latest_published_v4_batch": null,
+  "latest_published_v4_batch": "v4-001",
   "historical_calibration_before_master_004": {
     "state": "Six scene identities approved and remotely verified.001/013/037/067 lossless delivery verified;061 encoding revision remains open. Full12-scene calibration is incomplete.",
     "new_scene_production": "Continue the remaining planned calibration scenes, each through independent exact-asset review and individual remote verification",
@@ -1736,7 +1740,22 @@
       "docs/DELIVERY_IMPLEMENTATION.md",
       "docs/evidence/v4-engineering-review.json",
       "docs/evidence/v4-root-rotation-review.json"
-    ]
+    ],
+    "hosted_android_run": {
+      "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+      "run_id": 47265423829,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423829",
+      "status_at_recording": "in_progress",
+      "build_result": null,
+      "device_result": null
+    },
+    "hosted_content_run": {
+      "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+      "run_id": 47265423772,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423772"
+    }
   },
   "test_results": {
     "verified_on": "2026-12-04",

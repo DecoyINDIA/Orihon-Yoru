@@ -28,8 +28,10 @@
     "artistic_approval": "independent exact native, derivative, thumbnail and crop review passed; see review.json"
   },
   "publication": {
-    "status": "accepted_local_pending_batch",
-    "remote_commit": null
+    "status": "published_verified",
+    "remote_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+    "remote_receipt": "production/receipts/v4-001.json",
+    "verified_on": "2026-12-04"
   },
   "master": {
     "file": "master.png",

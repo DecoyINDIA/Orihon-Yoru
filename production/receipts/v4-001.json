@@ -1,0 +1,851 @@
+{
+  "schema_version": 1,
+  "batch": "v4-001",
+  "verified_on": "2026-12-04",
+  "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+  "tree": "1c87356ba01e0f4c96304126ce2d3dede4f5f336",
+  "verification": "Fetched the published Git commit and compared the actual bytes of every changed file to the frozen publication inventory. All SHA-256 values and lengths match. Both deletions verified. Original owner-selected013 master hash preserved.",
+  "changed_paths_verified": 119,
+  "new_image_files_verified": 24,
+  "accepted_scene_ids": [
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "374",
+    "375"
+  ],
+  "approved_collection_count": 14,
+  "files": [
+    {
+      "path": ".github/workflows/android.yml",
+      "mode": "100644",
+      "sha": "a6b0ea13abdae814976c4298864b3cfaaec555cf",
+      "bytes": 6855,
+      "sha256": "9858d163439c7ef2c6628d1d3abe442c25c1ac370f4e293ca0060b37b353bab0"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "sha": "0ac9b82bd0cea3f0d3ff7960b4422517b8184d4b",
+      "bytes": 2365,
+      "sha256": "07a43e71824d9e2c931a4657ecf0ebaf7bf82f2db124e728b31d219b9ff57678"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "sha": "2ab5b61bc6bebd67053331aaab702918dc6791ee",
+      "bytes": 3121,
+      "sha256": "2ad495b4e0b203c6102876f235d0a83e41d9962044910fee71015b0e313d2dca"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "mode": "100644",
+      "sha": "d52ed3affe38218ecf58f27bc87a9b2dc2139616",
+      "bytes": 7588,
+      "sha256": "1721ed5824737d2eb35b400595c85cec8c773a64abef05b2f4b8e53b89c596f4"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "mode": "100644",
+      "sha": "b12119a74c1cb559890bf0996dacf5d62b5a326d",
+      "bytes": 59209,
+      "sha256": "407259c68d798efeecc09b0cde655f68844d3506ad95626454dba24225c74ee3"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt",
+      "mode": "100644",
+      "sha": "5deb333f939eb0cf7cd84e3c01c1eeac42163f34",
+      "bytes": 5988,
+      "sha256": "7f9af1ec404a2f47d9338a7b8289bf599a4a3556a8cd599b4c9e3058291df724"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/data/CatalogueReader.kt",
+      "mode": "100644",
+      "sha": "98c23d552fd3d249dae491c279ee42cbf9c21124",
+      "bytes": 2749,
+      "sha256": "03b3612717feccd42c0a450d204f4d9283cf19200a9f22d973d512e2dd35e1b9"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/data/LeapOwnership.kt",
+      "deleted": true
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/data/RotationStore.kt",
+      "mode": "100644",
+      "sha": "bfe4e054ffb2c68216b18fd93f43ad27e95f0b15",
+      "bytes": 10431,
+      "sha256": "6a6a62114966136fb9a96e9a1c00f3a99258a92a4970abccdb5ce6a5bf16f0cf"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt",
+      "mode": "100644",
+      "sha": "d5cf90b547ea9cdff960af7c346cdbf820bcef0c",
+      "bytes": 15798,
+      "sha256": "62b40b61ca6970bd118d7417ccf8ba2577d63dcc8e28dde40c2345d655ce3027"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt",
+      "mode": "100644",
+      "sha": "4bae8657e69d2caaf9db04a54e989061b25c6657",
+      "bytes": 1730,
+      "sha256": "bead52e1570b592eed4c70db7c34c265512b9b66b60034ec6a4fdd044b0e9504"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/FullScreenArtwork.kt",
+      "mode": "100644",
+      "sha": "af11a6741f6759dde093a169ce23107a2ddfaf37",
+      "bytes": 4631,
+      "sha256": "e244b7addb2bacb5351744f699adf47748248863c11246192e14381349bbeba2"
+    },
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "mode": "100644",
+      "sha": "ef68df19699375674e2b6a309556722992e4a322",
+      "bytes": 48348,
+      "sha256": "134fc6f8d876ae4b8820cac7073f3cfb51946bc1ef571e52f786a74509d9a234"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "mode": "100644",
+      "sha": "c912521b687e415d23d707dc3e7577e6ab8b5d0e",
+      "bytes": 8734,
+      "sha256": "4d2af7fa09fbd9d0adc3b091b7303390f108a78ffa18eda774900db286bad973"
+    },
+    {
+      "path": "app/src/test/java/com/orihon/yoru/data/CatalogueReaderTest.kt",
+      "mode": "100644",
+      "sha": "a74bd11bc15e9aa35dafee10721f08f4e4d52a25",
+      "bytes": 3470,
+      "sha256": "d72642a613e4f8dba7a3b0f7ece75d54b2c3284fd57124a648b7173203022afa"
+    },
+    {
+      "path": "app/src/test/java/com/orihon/yoru/data/LeapOwnershipTest.kt",
+      "deleted": true
+    },
+    {
+      "path": "app/src/test/java/com/orihon/yoru/data/RotationStoreTest.kt",
+      "mode": "100644",
+      "sha": "74e623611eeaad80dce3b40741dd420ccb5bef47",
+      "bytes": 9806,
+      "sha256": "806acd5e31c888b8d9030d441b98d6e7b80b8d04d6b73d1d03a4992d09f14d51"
+    },
+    {
+      "path": "app/src/test/java/com/orihon/yoru/ui/ArtworkCacheTest.kt",
+      "mode": "100644",
+      "sha": "65d4edcff7154771c0a63c6b1a7f62ee5f8165be",
+      "bytes": 3370,
+      "sha256": "27cd8cd65ca59b76dc3a852eae842503ca88f70a9fa81e47cc898e3334435a18"
+    },
+    {
+      "path": "artwork/367/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "2d44c1df13e657c888965568aad9315e2daf6a5c",
+      "bytes": 6577,
+      "sha256": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4"
+    },
+    {
+      "path": "artwork/367/master.png",
+      "mode": "100644",
+      "sha": "8eccebc2b2a29931526f37d9cbc048ffa94bcf2d",
+      "bytes": 2303637,
+      "sha256": "0b5f8fdfa399739b4553f40aa0f961cbd9d86ac6bd17d12589491c12f90cdd2c"
+    },
+    {
+      "path": "artwork/367/metadata.json",
+      "mode": "100644",
+      "sha": "fea0acefd3e0763e60da5802347d535485e1def0",
+      "bytes": 1695,
+      "sha256": "0ba8147d0c02aec3728479224a2c6f8951a8a270e557ce289f57d80d93019456"
+    },
+    {
+      "path": "artwork/367/prompt.txt",
+      "mode": "100644",
+      "sha": "e48c2468eae7ac4e2805f665f9b993fc73edc624",
+      "bytes": 2214,
+      "sha256": "1dd8960e26237f87f8183e0f19374839624132f14dc36092409c313185d8c48a"
+    },
+    {
+      "path": "artwork/367/review.json",
+      "mode": "100644",
+      "sha": "2d44c1df13e657c888965568aad9315e2daf6a5c",
+      "bytes": 6577,
+      "sha256": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4"
+    },
+    {
+      "path": "artwork/367/thumbnail.webp",
+      "mode": "100644",
+      "sha": "afb916f98c935226047f2c8cd397b5a176929af0",
+      "bytes": 73260,
+      "sha256": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600"
+    },
+    {
+      "path": "artwork/367/wallpaper.webp",
+      "mode": "100644",
+      "sha": "b272687db5330aef67e438bbe5a420a3211da0ce",
+      "bytes": 1570782,
+      "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963"
+    },
+    {
+      "path": "artwork/368/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "fe11bdde1acf2bf083834286c1c5054fc2f07f33",
+      "bytes": 5560,
+      "sha256": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2"
+    },
+    {
+      "path": "artwork/368/master.png",
+      "mode": "100644",
+      "sha": "0458748e4f4b005f1d4d91a54742942d621b1006",
+      "bytes": 2174547,
+      "sha256": "0ac3361063fe676a0f3679b8df3537404870e8e0870de920c9ca3ef0663e32d4"
+    },
+    {
+      "path": "artwork/368/metadata.json",
+      "mode": "100644",
+      "sha": "ceeb6fcc91fb77e5d3ed61f23c43e12601f137d7",
+      "bytes": 1656,
+      "sha256": "3580025f6ef123ad4e56b3a7a13e62ed506a496238e23ac89f06b17eb414dcf5"
+    },
+    {
+      "path": "artwork/368/prompt.txt",
+      "mode": "100644",
+      "sha": "7f70504a113f78721dcfee1e8e9e846304affa64",
+      "bytes": 2004,
+      "sha256": "8bc478c755ba31688755f49a3e442dad1eacb02af29bbec89c96b46f9b54e54d"
+    },
+    {
+      "path": "artwork/368/review.json",
+      "mode": "100644",
+      "sha": "fe11bdde1acf2bf083834286c1c5054fc2f07f33",
+      "bytes": 5560,
+      "sha256": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2"
+    },
+    {
+      "path": "artwork/368/thumbnail.webp",
+      "mode": "100644",
+      "sha": "151360946a0a68fbaf595f9b0e52e77feca4fecf",
+      "bytes": 56144,
+      "sha256": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624"
+    },
+    {
+      "path": "artwork/368/wallpaper.webp",
+      "mode": "100644",
+      "sha": "9a56fbe8a2dbe6cf138171d5252decf2419c7270",
+      "bytes": 1465856,
+      "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8"
+    },
+    {
+      "path": "artwork/369/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "85ab544ffdc4a10a73ee152a8260441e542f7be4",
+      "bytes": 5692,
+      "sha256": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24"
+    },
+    {
+      "path": "artwork/369/master.png",
+      "mode": "100644",
+      "sha": "87479c98dcfb223bd531dc0efe027de9cba9ca51",
+      "bytes": 2354853,
+      "sha256": "29b55cca0e6cc473401bde04e4a088688724e761e3e956f25f942eaffcc01df8"
+    },
+    {
+      "path": "artwork/369/metadata.json",
+      "mode": "100644",
+      "sha": "7d871c39e3909a929e288416f47ef0279f9ead4f",
+      "bytes": 1664,
+      "sha256": "7fd14f2460b517d6a2b2c07dcf2216f023b3b153b8eb57f1bcfbca2c75a31d99"
+    },
+    {
+      "path": "artwork/369/prompt.txt",
+      "mode": "100644",
+      "sha": "56be12623148da4749106e61aac1e3ef57093799",
+      "bytes": 2095,
+      "sha256": "c9422e331ec2cb484ca64dc5dd7410a91c9f544004dfd9546e6d0bb4405dea1d"
+    },
+    {
+      "path": "artwork/369/review.json",
+      "mode": "100644",
+      "sha": "85ab544ffdc4a10a73ee152a8260441e542f7be4",
+      "bytes": 5692,
+      "sha256": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24"
+    },
+    {
+      "path": "artwork/369/thumbnail.webp",
+      "mode": "100644",
+      "sha": "7b784d6704b763a37af369eec7cb293c55dc3746",
+      "bytes": 78148,
+      "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+    },
+    {
+      "path": "artwork/369/wallpaper.webp",
+      "mode": "100644",
+      "sha": "65ad73157cab1e8ac51f80d85621a18afc25c3df",
+      "bytes": 1603976,
+      "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d"
+    },
+    {
+      "path": "artwork/370/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "c5f141d9633a2aa4009e1a097a618c1034699b0e",
+      "bytes": 5543,
+      "sha256": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a"
+    },
+    {
+      "path": "artwork/370/master.png",
+      "mode": "100644",
+      "sha": "d4eab1c3db14dd48d1a13e4c6e2c3310d4fa3d52",
+      "bytes": 2015614,
+      "sha256": "a3c5eef69450cd2f3deb55b5191af6ae94ac46267b577e8470d2fffb30cde092"
+    },
+    {
+      "path": "artwork/370/metadata.json",
+      "mode": "100644",
+      "sha": "a69ec231be66404baeedc4e1201aa572ef8eb84a",
+      "bytes": 1671,
+      "sha256": "3f10c22ae747bacc1edaaf9e430dc66b74d766aea5acb1eee7db07eee78f27f7"
+    },
+    {
+      "path": "artwork/370/prompt.txt",
+      "mode": "100644",
+      "sha": "ab5076c7dd19a32e018298251f3c44a2bffed01b",
+      "bytes": 2028,
+      "sha256": "3ba648069088adeea1d3e993eea57ec17db50b6ba900eb6fbfd5e7fe187059a6"
+    },
+    {
+      "path": "artwork/370/review.json",
+      "mode": "100644",
+      "sha": "c5f141d9633a2aa4009e1a097a618c1034699b0e",
+      "bytes": 5543,
+      "sha256": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a"
+    },
+    {
+      "path": "artwork/370/thumbnail.webp",
+      "mode": "100644",
+      "sha": "7ecfc6a47fc0014332b9f76c870abd6a5586528a",
+      "bytes": 38260,
+      "sha256": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6"
+    },
+    {
+      "path": "artwork/370/wallpaper.webp",
+      "mode": "100644",
+      "sha": "41d7cdbede7f220ef54b20d185967d0697a3d025",
+      "bytes": 1341154,
+      "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9"
+    },
+    {
+      "path": "artwork/371/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "afd5fc81ceaf9baa9df922a568c2378e54929fe6",
+      "bytes": 5699,
+      "sha256": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be"
+    },
+    {
+      "path": "artwork/371/master.png",
+      "mode": "100644",
+      "sha": "509e8b484bee8e60685760fad00a3f61125bac83",
+      "bytes": 2322005,
+      "sha256": "f14b533b092a8e4a8fa2475fff87b6f98a069341f906140ad03345241ef3712c"
+    },
+    {
+      "path": "artwork/371/metadata.json",
+      "mode": "100644",
+      "sha": "a418c427e90ccf01caa44b4a253001c96352b76d",
+      "bytes": 1674,
+      "sha256": "67321a39592e3d4c06bc5f9f14c1419dfaf05421764c3cf39c382382ef3116be"
+    },
+    {
+      "path": "artwork/371/prompt.txt",
+      "mode": "100644",
+      "sha": "b3d86d05ec2263fa1707f1e265185726f7fe66b4",
+      "bytes": 2154,
+      "sha256": "5cbb82a225c5d1d573cb98a9142afef2295bd546407f71bef51ea55fa327e395"
+    },
+    {
+      "path": "artwork/371/review.json",
+      "mode": "100644",
+      "sha": "afd5fc81ceaf9baa9df922a568c2378e54929fe6",
+      "bytes": 5699,
+      "sha256": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be"
+    },
+    {
+      "path": "artwork/371/thumbnail.webp",
+      "mode": "100644",
+      "sha": "290bce430c75a97b34b6b5ad8659affb042586eb",
+      "bytes": 57328,
+      "sha256": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff"
+    },
+    {
+      "path": "artwork/371/wallpaper.webp",
+      "mode": "100644",
+      "sha": "e88ccac0a3b50d439c3164c74364faaa360dea10",
+      "bytes": 1525386,
+      "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2"
+    },
+    {
+      "path": "artwork/372/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "340b991fc8efa0c6dbad222cc1c8f6b84b2aac30",
+      "bytes": 6051,
+      "sha256": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe"
+    },
+    {
+      "path": "artwork/372/master.png",
+      "mode": "100644",
+      "sha": "16b5a8fbb56b981fba2c7daa66ccc4a2ed0d1311",
+      "bytes": 2378587,
+      "sha256": "a504092d1be1b77edc31eda44bc098e8be6c5897bc55579c3037d0d1beffb764"
+    },
+    {
+      "path": "artwork/372/metadata.json",
+      "mode": "100644",
+      "sha": "4c4313ec0d7f56f25581b04f83b906420b6d9a0d",
+      "bytes": 1628,
+      "sha256": "386c71d68d780ee1c8e7b57cb5a386a88306af7a4f4105687592e69cbc55ca6b"
+    },
+    {
+      "path": "artwork/372/prompt.txt",
+      "mode": "100644",
+      "sha": "0ac7bd3a747281337a90b02ad4b179da8e7342f5",
+      "bytes": 1808,
+      "sha256": "89dfbe8e5615ebbe3c40459d0bf32248993f4e110f7fdc59fd4ef107ff4d184a"
+    },
+    {
+      "path": "artwork/372/review.json",
+      "mode": "100644",
+      "sha": "340b991fc8efa0c6dbad222cc1c8f6b84b2aac30",
+      "bytes": 6051,
+      "sha256": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe"
+    },
+    {
+      "path": "artwork/372/thumbnail.webp",
+      "mode": "100644",
+      "sha": "d30c8d33cc1628e34f1fe1768af680d38830f0c0",
+      "bytes": 79878,
+      "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca"
+    },
+    {
+      "path": "artwork/372/wallpaper.webp",
+      "mode": "100644",
+      "sha": "167e1bb489580e2cfe96db7da46cc29705301657",
+      "bytes": 1614528,
+      "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb"
+    },
+    {
+      "path": "artwork/374/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "1261af25c39f6292bace958dbc54b4f10255257c",
+      "bytes": 6104,
+      "sha256": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be"
+    },
+    {
+      "path": "artwork/374/master.png",
+      "mode": "100644",
+      "sha": "fd90ae61468033df061ff1b9846f920b458026b2",
+      "bytes": 2151717,
+      "sha256": "12c321a49fc2fb00f077035b353571bcd4585880526ed098f4f2ba94e2b08b2d"
+    },
+    {
+      "path": "artwork/374/metadata.json",
+      "mode": "100644",
+      "sha": "96124a93af61d643a5532373acaa093305efd199",
+      "bytes": 1642,
+      "sha256": "76a5e99bbf5eb85f8e617576b93b63b61ed8a60f7d81098f0132be5e8c08f7b6"
+    },
+    {
+      "path": "artwork/374/prompt.txt",
+      "mode": "100644",
+      "sha": "487a149576d39e7c75354c849a6685dc7ddd9893",
+      "bytes": 1873,
+      "sha256": "bbf80fb1bbbbd96a991ae7a5d3040d1b9b882b8f0328f48f01c910ea3b56a907"
+    },
+    {
+      "path": "artwork/374/review.json",
+      "mode": "100644",
+      "sha": "1261af25c39f6292bace958dbc54b4f10255257c",
+      "bytes": 6104,
+      "sha256": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be"
+    },
+    {
+      "path": "artwork/374/thumbnail.webp",
+      "mode": "100644",
+      "sha": "3109ad2f9cbf85d813a9097f34ce5f0f01c0a20d",
+      "bytes": 57762,
+      "sha256": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1"
+    },
+    {
+      "path": "artwork/374/wallpaper.webp",
+      "mode": "100644",
+      "sha": "365e1533f2177bbfbfec3f30defdc44fda3ecffe",
+      "bytes": 1399366,
+      "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5"
+    },
+    {
+      "path": "artwork/375/independent-v4-review.json",
+      "mode": "100644",
+      "sha": "7486a9ed68307df4b1c393f9d198d239a29ff3ba",
+      "bytes": 6081,
+      "sha256": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd"
+    },
+    {
+      "path": "artwork/375/master.png",
+      "mode": "100644",
+      "sha": "d38236d91878a7d518688f26871dc223d8db958d",
+      "bytes": 2425164,
+      "sha256": "df61ec41672e23dd2c81c4c535de4a68e98c14a2a9d15dd8d3640e2203207895"
+    },
+    {
+      "path": "artwork/375/metadata.json",
+      "mode": "100644",
+      "sha": "b74b457162f0bcedab92ce66d562df49565e72c1",
+      "bytes": 1623,
+      "sha256": "0b2be9f1c584a94d6727f2dcdfc8aa228ec59e28906043653501e5ee2c2839cf"
+    },
+    {
+      "path": "artwork/375/prompt.txt",
+      "mode": "100644",
+      "sha": "f8508293984f5e812cfe4ca890138612983d270a",
+      "bytes": 1865,
+      "sha256": "32e912833a61ccdb062d18c461ea18829b24cf0cc740d7e53980edeb6bf24a4a"
+    },
+    {
+      "path": "artwork/375/review.json",
+      "mode": "100644",
+      "sha": "7486a9ed68307df4b1c393f9d198d239a29ff3ba",
+      "bytes": 6081,
+      "sha256": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd"
+    },
+    {
+      "path": "artwork/375/thumbnail.webp",
+      "mode": "100644",
+      "sha": "e84c0d6fc8dc03209fa1ee8cf3ccfb766e6feae5",
+      "bytes": 74972,
+      "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde"
+    },
+    {
+      "path": "artwork/375/wallpaper.webp",
+      "mode": "100644",
+      "sha": "ba2330744423e28eb47249bdf5b149184c4228f4",
+      "bytes": 1571036,
+      "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000"
+    },
+    {
+      "path": "assetpacks/evidence/delivery-preview-11.json",
+      "mode": "100644",
+      "sha": "ce0dcaabdf2146ac0e97e2cc2030d13769db75f4",
+      "bytes": 1627,
+      "sha256": "d2dfe70f8f361bc7488c53922c9f368f42fad8e7acbcbb1d8cab8fd5be2e9459"
+    },
+    {
+      "path": "assetpacks/yoru_first/.gitignore",
+      "mode": "100644",
+      "sha": "37ec5ef26187246af8f96e4edc7b3bdec73c2e45",
+      "bytes": 26,
+      "sha256": "c4a8de0ba126d4070c12fc73e47c51e5f9d8b879f41d42ee98bae7fd8f2d2b75"
+    },
+    {
+      "path": "assetpacks/yoru_first/build.gradle.kts",
+      "mode": "100644",
+      "sha": "bdb347928b1d320d7b1e20218201e913e9880a2c",
+      "bytes": 420,
+      "sha256": "b0569e9b79a45b9e0c0cbee8743e3913cb7b13c4e559f082910f789dbd318c7d"
+    },
+    {
+      "path": "assetpacks/yoru_second/.gitignore",
+      "mode": "100644",
+      "sha": "37ec5ef26187246af8f96e4edc7b3bdec73c2e45",
+      "bytes": 26,
+      "sha256": "c4a8de0ba126d4070c12fc73e47c51e5f9d8b879f41d42ee98bae7fd8f2d2b75"
+    },
+    {
+      "path": "assetpacks/yoru_second/build.gradle.kts",
+      "mode": "100644",
+      "sha": "f60a0dd930aabf3c5e58132d0dce01e14c71b327",
+      "bytes": 264,
+      "sha256": "ec25530f789f4ae8d3c2a4289045dfc1d1d30d4b2d2dbb8c5c26fd7a58df78b1"
+    },
+    {
+      "path": "build.gradle.kts",
+      "mode": "100644",
+      "sha": "80b3d08cf12e521ad98bf0a76b92c9ead33328f9",
+      "bytes": 1779,
+      "sha256": "fb41cb32a790932ace94a6d60353b8256ca7c4c9adfa858bbff09732b84eaeac"
+    },
+    {
+      "path": "catalogue/catalogue.json",
+      "mode": "100644",
+      "sha": "c1dfdabe256c0da21fd069483063e5d675c4d1a4",
+      "bytes": 10319,
+      "sha256": "d76d6e0a7afcb3920d9447f9948643779f41c43e65f81f4a6c71dd4c61e9d88f"
+    },
+    {
+      "path": "catalogue/legacy-366.json",
+      "mode": "100644",
+      "sha": "3825c5805c901b5f0a31d60b4ccd0578463f4a24",
+      "bytes": 269571,
+      "sha256": "82856f9b657920d971e2b7e701f9e45fa4be8673a1a776bb2c7aac06ef9f6753"
+    },
+    {
+      "path": "catalogue/v4-batch001-rejected-attempts.json",
+      "mode": "100644",
+      "sha": "9eee04f6a6abefd85f6a650e2f0b1b5be42b0938",
+      "bytes": 2982,
+      "sha256": "bdd6deb0e370330aeaecabd46366a69851f6cf80c10f8c3bf3a5dd6f8cfcceb2"
+    },
+    {
+      "path": "catalogue/v4-batch001-similarity-review.json",
+      "mode": "100644",
+      "sha": "102b129800b19ae1016b962e3ba825bb6b6a7c45",
+      "bytes": 14053,
+      "sha256": "5e22514af4b963855a036dfb1083f4f765737a9c5630d14923fc956a6fc62989"
+    },
+    {
+      "path": "catalogue/v4-existing-art-review.json",
+      "mode": "100644",
+      "sha": "9d68dc52e38ff32d66e9babfa47cb25cb18bd74a",
+      "bytes": 20963,
+      "sha256": "ef3b4d9c4c7337bc19030c51d3517d386d5f845c29fdfa68e1d28eb77c546ec2"
+    },
+    {
+      "path": "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt",
+      "mode": "100644",
+      "sha": "83253457cae669af1f35578b16d17a4b4666fcc3",
+      "bytes": 7053,
+      "sha256": "8bfbe443a917610648df0e60a5f98486092414a75b475416d05bdbbf35d4fa62"
+    },
+    {
+      "path": "core/src/test/kotlin/com/orihon/yoru/core/RotationTest.kt",
+      "mode": "100644",
+      "sha": "b585d649aa8c266055302c5f5b2533763b7b4ace",
+      "bytes": 12215,
+      "sha256": "4d1681add375506b92fb874c7edc7a32f026afc7cdad762b94d42c17b3d2b216"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "mode": "100644",
+      "sha": "b222019c3ee5733a001a439263b788b74c00a2e6",
+      "bytes": 9736,
+      "sha256": "2e44af674d9517116af63a47cd8fb3ceb030448b710e286f322f84a13d7e617c"
+    },
+    {
+      "path": "docs/ARTISTIC_SIGNATURE.md",
+      "mode": "100644",
+      "sha": "8483fd60dea9348760cf3eebafb967955c439b53",
+      "bytes": 5093,
+      "sha256": "0084ed47bf885b8759a2cce25667d4d05a7dc1f332d2f08844fbec3f1b2a57dd"
+    },
+    {
+      "path": "docs/ASSET_STORAGE.md",
+      "mode": "100644",
+      "sha": "2c7a569577649fa456bb1262a536f3661b54680a",
+      "bytes": 10114,
+      "sha256": "75357c47dd620fdb562f743d4c7366539bfbbf269e6e5b063d41dc8c0484eb62"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "mode": "100644",
+      "sha": "4973d0290165eb7ae8019c52a1588f0725aaa8db",
+      "bytes": 9132,
+      "sha256": "7eeda460f1aed5902c2e6d897cecb13f5614bdc0d6940aa92532c9f3f6a5eb37"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "mode": "100644",
+      "sha": "800eef3f5f78e9754e27ae215e6dd9dfd77f1473",
+      "bytes": 2526,
+      "sha256": "071dcb29d2a677c7959ac7906081c273c5d1e80800a2c3feca378129832eed1b"
+    },
+    {
+      "path": "docs/DELIVERY_IMPLEMENTATION.md",
+      "mode": "100644",
+      "sha": "7cd0b23e457b6c34ec2ba153272a5249be78eafc",
+      "bytes": 9274,
+      "sha256": "b5fde26a6b03e2d6506aaf14ff0b526b83758ed8c9ba07e29db8467aa7b02f32"
+    },
+    {
+      "path": "docs/MASTER_004.md",
+      "mode": "100644",
+      "sha": "3a34a591961240018465d6607670fb39440aa8be",
+      "bytes": 5955,
+      "sha256": "ceb4e2574d98cda2985b46ad3e15e3b207ca3599d434094e47904c5946eb3b56"
+    },
+    {
+      "path": "docs/ORIGAMI_FIRST_ART_DIRECTION.md",
+      "mode": "100644",
+      "sha": "1b2d43fd77d11aceb211365a03a74b46b519f9a9",
+      "bytes": 3541,
+      "sha256": "eb250f3557bdbea206748c83daa6c0509a9a92047d5de029b30b9d2ee9f1dae6"
+    },
+    {
+      "path": "docs/OWNER_DIRECTIVES.md",
+      "mode": "100644",
+      "sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+      "bytes": 8126,
+      "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794"
+    },
+    {
+      "path": "docs/SCHEDULING.md",
+      "mode": "100644",
+      "sha": "190c5e11f3d04cbd3d3f8b13d9924f4fb9443335",
+      "bytes": 8260,
+      "sha256": "f1eb02323ec154e5c7eafaee21fb7f9dbb0dc23935349e45ec53c15853b7de77"
+    },
+    {
+      "path": "docs/evidence/v4-creative-references.json",
+      "mode": "100644",
+      "sha": "3da9cdb66074405aecc7434c604130ef43227ea0",
+      "bytes": 3112,
+      "sha256": "6b73c8fefd86f5f68c904d3dc919df58ba8296ca4acb15989c589d5e8eb2200e"
+    },
+    {
+      "path": "docs/evidence/v4-engineering-review.json",
+      "mode": "100644",
+      "sha": "75c3f04f4a134e80cd64e42ba266b821adf2f442",
+      "bytes": 19923,
+      "sha256": "b685afda7e4a42670365267b9e51e2fcb49f6df9e4d6adfdc435476cbb023fab"
+    },
+    {
+      "path": "docs/evidence/v4-root-rotation-review.json",
+      "mode": "100644",
+      "sha": "25d85274ccf7c0f439b9c91abeb6d958c50626b7",
+      "bytes": 2242,
+      "sha256": "ffad7b1dad5a6f300361d8c251c428526f95abbcf32334f39309436ba78190d6"
+    },
+    {
+      "path": "docs/evidence/v4-rotation-tests.json",
+      "mode": "100644",
+      "sha": "9cfa2821bd0f2f81820a963be110d624bb3cb76f",
+      "bytes": 5083,
+      "sha256": "2b9e11a1d1621f1ce6d9b197f4bb5995979ad7f89ed39601ac34ad19b130bb28"
+    },
+    {
+      "path": "production/ledger.json",
+      "mode": "100644",
+      "sha": "f72f2b362a35b47165d41124ec03654e9e8ebb6a",
+      "bytes": 92711,
+      "sha256": "4a3c5a0c12363a3e2ff7dd6ad19bbb09d83d38540fd17672d8d229258f5d9015"
+    },
+    {
+      "path": "release/PLAY_DECLARATIONS.md",
+      "mode": "100644",
+      "sha": "36127389d96afd0a9915e90c042f95104524d9a6",
+      "bytes": 10535,
+      "sha256": "548bf34f6362041e6326e65d780427098f8dc3adcecbe06f7bc842e238599cd1"
+    },
+    {
+      "path": "release/RELEASE_CHECKLIST.md",
+      "mode": "100644",
+      "sha": "1db0e57adff03cd6baa4df054ca8537c77093b5e",
+      "bytes": 8756,
+      "sha256": "327412763748aed15c40419fd686b8237e43785757059209bd71fc5deff318a8"
+    },
+    {
+      "path": "release/google-play/listing/copy-review.json",
+      "mode": "100644",
+      "sha": "866dcfb72f1c140c96dbd0a199cb7a87545d5e44",
+      "bytes": 1448,
+      "sha256": "bb55e292b1270cc4cd5e670eddc6c8f511cace1eb04c76c81a55a6c242f56e4e"
+    },
+    {
+      "path": "release/google-play/listing/full-description.txt",
+      "mode": "100644",
+      "sha": "f23f015c02a7d207caa2d4d758c27b60aea5eb1b",
+      "bytes": 1926,
+      "sha256": "a6813da624600530f22ddb57e4d956ae05bf5c1c3358ca83e6d7b111717eed3d"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "mode": "100644",
+      "sha": "c107b164086ec570547d3ba70091e8924c0936e3",
+      "bytes": 466,
+      "sha256": "fd6aabd8c5030839258c6eb534185eb532a4fed6411703d75cb9d97a6f2e0a33"
+    },
+    {
+      "path": "tools/artwork/ingest_candidate.py",
+      "mode": "100644",
+      "sha": "3ee776df2f91f09242d8c56677fa5c8fd823fce1",
+      "bytes": 6570,
+      "sha256": "3433188dc3e2c33f7af35784b3ed84b28918f2363d308a7718ceb67ba78fd2fa"
+    },
+    {
+      "path": "tools/ci/device-test-plan.json",
+      "mode": "100644",
+      "sha": "c4a284c23a2c90efbe705108d68ec05e943093ad",
+      "bytes": 1532,
+      "sha256": "7e81e268ddab52509bb27ddd4d8709c19b03d137a819da9d1f1f9f3d3b3d522a"
+    },
+    {
+      "path": "tools/ci/test_device_health.py",
+      "mode": "100644",
+      "sha": "c97f0f7808a3998ca23b8fb7cae05f265c79d5d0",
+      "bytes": 25307,
+      "sha256": "e70287182128c58465025fd1ec7228d63a096b26cb919459dac79a0ae0098eec"
+    },
+    {
+      "path": "tools/production/COLLECTION_SCHEMA.md",
+      "mode": "100644",
+      "sha": "2ead44a6ec59d2b01ed30805cfaee53a5fe0e2ac",
+      "bytes": 4247,
+      "sha256": "cbffaa7573bb43de12bace8ec445a5b070a27a18c6d98ebfc3df85c4306cd3fa"
+    },
+    {
+      "path": "tools/production/delivery_layout.py",
+      "mode": "100644",
+      "sha": "2521a095f572f921cba3ab52d2d9de395de441d5",
+      "bytes": 5543,
+      "sha256": "053fee34f8b5b99141b937bbd37d4ee1169d0a50737666452060279f1d9ad58b"
+    },
+    {
+      "path": "tools/production/evidence/v4-reconnected-verification.json",
+      "mode": "100644",
+      "sha": "850189957e2c7fe8f0cabaa52ed9d210dd5253d4",
+      "bytes": 16062,
+      "sha256": "7cbbe6995c316929097baf133e4f469f95a13207df12cde2cdcf782d899ada5c"
+    },
+    {
+      "path": "tools/production/import_catalogue.py",
+      "mode": "100644",
+      "sha": "04f3501708684b0e51b70923a5f43f21facc7a02",
+      "bytes": 5179,
+      "sha256": "12051ec6e1866336758023e9d17d2333c2739d1949bd6d0dfaf2ef403866859d"
+    },
+    {
+      "path": "tools/production/prepare_app_assets.py",
+      "mode": "100644",
+      "sha": "6915b8e85b22f652c9621321a60849f104c85dd3",
+      "bytes": 9716,
+      "sha256": "bff24ec4cd76839ad0833ab3e619ac4e56028e183bb1cee8a59d3e06d7b9dfbb"
+    },
+    {
+      "path": "tools/production/preview_crops.py",
+      "mode": "100644",
+      "sha": "cca308c71b3ae4d65e7beeb32c71a3294775e087",
+      "bytes": 11942,
+      "sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09"
+    },
+    {
+      "path": "tools/production/test_delivery.py",
+      "mode": "100644",
+      "sha": "c2376e028fe735a61c363985ab466202d8a99534",
+      "bytes": 4398,
+      "sha256": "45589fefd65b9e3f41a0770c95e53f75761bf254ef8977c5cf6f555d120bd9ae"
+    },
+    {
+      "path": "tools/production/test_production.py",
+      "mode": "100644",
+      "sha": "a37f961a493f3ba472c0087c874480aec8843a02",
+      "bytes": 27578,
+      "sha256": "757ee57240333343633826a7b0fb012a2c458ef4246fd21787fbc7ad74bf2316"
+    },
+    {
+      "path": "tools/production/validate_production.py",
+      "mode": "100644",
+      "sha": "418adae7c91bfd88fd636f2d710e2ae218e62af6",
+      "bytes": 14671,
+      "sha256": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30"
+    }
+  ],
+  "release_ready": false
+}

@@ -548,5 +548,7 @@
     "Only 14 accepted artworks exist; production release still requires 730.",
     "No new artistic acceptance is inferred from technical tests; prior exact-pixel reviews remain authoritative.",
     "Android compilation, device behavior, OLED quality and extra launcher/OEM crops are outside this verification."
-  ]
+  ],
+  "snapshot_published_in_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
+  "subsequent_metadata_note": "Per-artwork publication fields were updated after the exact remote-byte check; this host-verification inventory describes the original tested snapshot in the pinned commit."
 }
