@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "382",
+  "scene_title": "The Scarlet Caravan",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after Batch 002 publication was confirmed; local Batch 003 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and all three inspected final app-geometry crops at [0.51,0.51]. Concept-independent challenge covered unchanged artwork and earlier [0.50,0.51] framing; the small final shift was checked by art_review_pipeline with exact crop-pixel comparisons. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Proposed the broad Scarlet Caravan concept and reviewed attempt 1; did not issue either generation. A concept-independent reviewer supplied a separate continuing challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews",
+        "native-pixel detail crops of principal grip and trailing ant",
+        "hypothetical 9:22 crop at focal [0.51,0.51]",
+        "382-final/382-9x16-comparison.png, 382-9x20-comparison.png and 382-9x22-comparison.png"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Continuing challenge after reviewing attempt 1; did not propose the original concept or generate either image.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "382-9x16-comparison.png",
+        "382-9x22-comparison.png",
+        "enlarged regions from the inspected files for grip and trailing-ant margin"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Distinct body sections, articulated legs, folded antennae, pleated cargo and a folded pathway establish paper construction; overlapping legs limit tracing every attachment but no clear extra limb is visible.",
+        "The principal petiole continues down in front of the face and meets the mouthparts. Distant grips are too defocused to verify to the same standard.",
+        "Diminishing carriers and enclosing foliage create collective effort, depth and direction; the large leaf strengthens the sense of a carried burden.",
+        "A dark-blue sky opening with stars and restricted cold light through substantially darker foliage establish night more clearly than the earlier diffuse green scene.",
+        "The primary antennae and middle carrier remain framed. The last ant’s body and cargo remain inside 9:22, but blurred rear limbs have limited surrounding space.",
+        "The thumbnail retains the procession; small stars are fragile and the 9:16 crop trims most of their opening, leaving lighting to carry the nighttime reading."
+      ],
+      "crop_comparison_sha256": [
+        "6cc48b2a6b717ded10b7c2fc662ea5670572c5520d6fdcbe671ed1b73d1c6b1e",
+        "26e6dbf482af76bba50d17a57339ed823576a0468f29bb93d9848174c4843332"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "ce2b90c2851e9d7098df60bae4b41b7ad513a180bcc5040df33a2a15ee243426",
+      "bytes": 1644213,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+      "bytes": 1075962,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "8d8d30dd3e598de8751f01a825f860572e207a8f705b1fa16baf85b6d7282955",
+      "bytes": 29944,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: pleated red cargo, segmented angular bodies, jointed strip legs, slender folded antennae and a visibly hollow folded pathway form a coherent paper world. Major folds and edges establish the medium independently of texture.",
+    "overall_composition": "Pass: a diagonal route connects three diminishing carriers beneath enclosing foliage. The large near leaf gives a clear asymmetric focal shape, with the small carriers extending its movement into the distance.",
+    "material_craftsmanship": "Pass with reservation: thin leaf edges, folded leg joints, body overlaps and the open pathway seam are legible. Foreground environmental fibers are more pronounced than the smoother ant paper; distant ants are intentionally defocused and cannot support detailed construction claims.",
+    "colour_sophistication": "Pass: controlled scarlet and terracotta stand against dark teal foliage, with cool selective light on the nearest cargo and route. Bright color is confined to the carried fragments rather than spread through the whole forest.",
+    "spatial_relationships": "Pass: large enclosing leaves, the diagonal raised route, three shrinking ants and selective depth of field establish miniature scale and a dark hollow below. This is an environment around an action, not a specimen display.",
+    "emotional_impact": "Pass: the small carrier beneath an oversized leaf and the trailing procession convey burden, persistence and collective effort within an obscured forest.",
+    "originality": "Pass within the collection: an active multi-animal procession with large carried paper fragments introduces a distinct relationship and rhythm. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass with qualification: the principal leaf petiole reaches the mouthparts, making carrying more credible than the first attempt. Distant grips are blurred; no claim of fully verified biological anatomy or species-specific accuracy is made.",
+    "after_dark_identity": "Pass: a star-bearing opening, restricted cool canopy light and deeply receding foliage establish a nocturnal environment. The narrow 9:16 framing and thumbnail rely mainly on limited visibility and lighting because most star detail is lost.",
+    "wallpaper_functionality": "Pass with reservation: the principal antennae, ant, cargo and visible feet survive all three final crops, and the procession remains clear in the actual thumbnail. Final focal [0.51,0.51] improves the trailing ant’s right clearance; its body and cargo remain within 9:22 but blurred rear limbs retain modest breathing room.",
+    "artistic_distinction": "Pass: the contrast between large pleated burdens and small articulated carriers makes the shared journey meaningful. The composition uses depth, scale and darkness to express the action rather than relying on an isolated folded insect.",
+    "collection_contribution": "Pass: adds collective labor, layered macro-scale foliage and repeated figures with purposeful scale recession, broadening the quieter singular subjects and room scenes."
+  },
+  "prior_attempt": {
+    "attempt": 1,
+    "verdict": "rejected_after_preflight",
+    "master_sha256": "547fd674c711a91940b8355b32ac3833c9a7703591a52ff9ade0c659b5463f23",
+    "evidence": "../../production/rejected/v4-003/382-attempt001/disposition.json",
+    "accepted_count_contribution": 0,
+    "review_scope": "Both current reviewers inspected the earlier native. The broad concept contributor was independent of generation, not of the concept; the separate reviewer was concept-independent.",
+    "resolution_in_current_pixels": "Restricted cool lighting replaces diffuse green illumination; the primary antennae have greater clearance; the petiole now reaches the mouthparts. No accepted artwork is replaced."
+  },
+  "framing": {
+    "focal_point": [
+      0.51,
+      0.51
+    ],
+    "source_sha256": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "b339bf9047c368d924d5b0741970e81ba2079430a59c974b995f567123b6d43c",
+        "visible_source_rectangle": [
+          -0.0,
+          206.14444444444433,
+          841.0,
+          1701.2555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "e8bd3a15294d8477fe9c056838a71135753a739c5a28ed20f327d9687ff01ae6",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "70196e19d519ab60be4f90c854747b70c494a724f958da6e621cec912ccfb576",
+        "visible_source_rectangle": [
+          46.41000000000001,
+          -0.0,
+          811.41,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Final focal [0.51,0.51] preserves the principal antennae, ant, cargo and feet while gaining 8.41 native pixels of right-side clearance at 9:22. The last ant still has modest clearance and blurred fine endpoints. The 9:16 and 9:20 artwork pixels are unchanged by the clamped horizontal shift.",
+    "device_screenshots": false,
+    "recommended_adjustment": {
+      "focal_point": [
+        0.51,
+        0.51
+      ],
+      "applied": true,
+      "reason": "Move the 9:22 source rectangle 8.41 native pixels right, gaining rear-ant clearance while the primary antenna retains approximately 24 native pixels on the left. At 9:16 and 9:20 horizontal positioning is clamped to the full-width image and therefore unchanged.",
+      "actual_preview_inspected_by": [
+        "art_review_pipeline"
+      ],
+      "preview_file": "hypothetical-9x22-focal051.png",
+      "preview_sha256": "8ea0d012dddbca7655419ccbc19ceeb90ea8c73851fee7275bfe39158008804f",
+      "visible_source_rectangle": [
+        46.41000000000001,
+        -0.0,
+        811.41,
+        1870.0
+      ],
+      "applied_after": "Batch 002 publication confirmed at a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
+    },
+    "pre_adjustment_previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "6cc48b2a6b717ded10b7c2fc662ea5670572c5520d6fdcbe671ed1b73d1c6b1e",
+        "visible_source_rectangle": [
+          -0.0,
+          206.14444444444433,
+          841.0,
+          1701.2555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "93d477d82a77f626c99b793c3bcb093f56dd63b1e8c8fd2e9fb758dd7221ff3d",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "26e6dbf482af76bba50d17a57339ed823576a0468f29bb93d9848174c4843332",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "final_crop_review": {
+      "reviewer": "art_review_pipeline",
+      "actual_pixels_inspected": true,
+      "scope": "All three final comparison images viewed; 9:16 and 9:20 art regions verified pixel-identical to earlier approved crops; final 9:22 art region verified pixel-identical to the previously inspected hypothetical preview.",
+      "new_concept_independent_review": false,
+      "independent_followup_limitation": "Additional follow-up to the separate reviewer returned agent thread limit reached. Prior separate review approved the exact unchanged artwork and original framing with reservations; no fresh independent final-crop inspection is claimed.",
+      "pixel_equivalence": {
+        "9:16_art_region_unchanged": true,
+        "9:20_art_region_unchanged": true,
+        "9:22_equals_inspected_hypothetical": true
+      },
+      "verdict": "approve_with_retained_reservations"
+    }
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "Rear ants are deliberately defocused; exact limb endpoints and mandible grips cannot be certified as strongly as the principal carrier.",
+    "The trailing ant remains close to the right of the narrow crop despite the small inspected focal adjustment; blurred fine rear-limb endpoints retain modest clearance.",
+    "Overlapping principal legs prevent a completely independent trace of every joint; no clear extra-limb defect was observed.",
+    "The lead leaf is visually dominant, which supports the burden narrative but makes the small carrier secondary.",
+    "The 9:16 crop trims most of the star opening; at thumbnail size nocturnal identity rests mainly on selective cold light and disappearing foliage."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof, biological certification or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

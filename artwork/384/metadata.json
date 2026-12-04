@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "384",
+  "title": "The Ember Field",
+  "concept": "A narrow seam of ember light winds through a midnight landscape of dark folded sheets toward a quiet distant volcanic opening.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:59:35.944697+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact derivatives and all three app-geometry crops reviewed; concept and generation involvement, reviewer scope and reservations are preserved in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1847782,
+    "sha256": "82135d8a8dee76bab2a91cbb5c6be1da7fa5c35ff378d8e3c8e1284821571b60"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1266180,
+    "sha256": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 24966,
+    "sha256": "1fba58c492ea28cb4c8043f894444dbd8d55252db57dfba89e2e8b3b586c5d11"
+  }
+}

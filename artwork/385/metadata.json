@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "385",
+  "title": "The White Crossing",
+  "concept": "An ivory folded stag crosses a dark marsh channel, its complete silhouette briefly revealed above a fragmented reflection and low paper mist.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:07:22.041820+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native, derivatives and three app-geometry crops passed two actual-pixel reviews, including a fresh uninvolved challenger; all limitations preserved in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1854573,
+    "sha256": "d2a66a00bb9c35308592f1919d5a2844cdb73cb3e8d681290d6c57a015f755e7"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1221694,
+    "sha256": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 35774,
+    "sha256": "a3f6ea5c97262d84a4ac033ee3b4a3c4a17bc1f626cd765cf6e93bf7131e08af"
+  }
+}

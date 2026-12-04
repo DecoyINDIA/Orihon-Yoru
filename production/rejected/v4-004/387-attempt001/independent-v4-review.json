@@ -1,0 +1,183 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "387",
+  "scene_title": "A Kite Above the Night",
+  "attempt": 1,
+  "reviewed_at": "2026-12-04",
+  "verdict": "reject",
+  "candidate_verdict": "reject",
+  "processed_verdict": "reject",
+  "approved_for_collection_integration": false,
+  "integration_state": "Rejected current framing. No catalogue entry or accepted count. Exact candidate bytes remain at the active path temporarily for coordinated recomposition/archival; metadata has not been promoted.",
+  "approval_scope": "No acceptance. This review concerns the exact native, lossless wallpaper, actual thumbnail and supplied three app-geometry crops. The concept and three artistic foundations pass, but wallpaper framing fails.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "No role in the concept or generation. Read metadata before inspecting actual pixels.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "387-9x16-comparison.png",
+        "387-9x20-comparison.png",
+        "387-9x22-comparison.png"
+      ],
+      "verdict": "reject_current_framing",
+      "finding": "The narrow crop leaves the two sharply pointed sail corners almost touching both sides. A focal shift only redistributes that small total margin. The strong paper craft and nocturnal planet cannot compensate for materially cramped wallpaper framing."
+    },
+    {
+      "id": "android_recovery_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "No role in concept or generation. Independently inspected exact images and every supplied crop before returning the framing rejection.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "387-9x16-comparison.png",
+        "387-9x20-comparison.png",
+        "387-9x22-comparison.png"
+      ],
+      "verdict": "reject_current_framing",
+      "findings": [
+        "The three foundations pass: large tessellated planes and layered fan folds are convincing, the diagonal sail and suspended payload are dramatic, and the dark orbital planet, blue rim, stars and warm city lights make night unmistakable.",
+        "The actual thumbnail preserves the concept. No obvious doubled or fused structural artifact was observed; physical engineering validity is not certified.",
+        "The current 9:16 focal genuinely protects the upper tip, with about 96 pixels above it in the 960-pixel preview. The centred alternative touching the edge is not the reason for rejection.",
+        "In 9:22 both main sail corners sit about 10-12 pixels from the sides of a 540-pixel frame, approximately 2%. The outline is intact but visually wedged; breathing room is materially insufficient for a floating sharply pointed subject.",
+        "Focal-only shifting cannot create more total side clearance. Reduce the subject size or recompose surrounding space, then repeat crop review.",
+        "Bright upper facets compete with clock/icons, and dark payload planes soften at thumbnail size. These are secondary reservations."
+      ],
+      "crop_comparison_sha256": [
+        "7e6766187dad08801495f13e4793a957ddb677635c25b35f42665a367ebcd9cd",
+        "2bb09eee552644da2e21f1484b0b141743c3b8269b26221b549a82e7ff0cdc86",
+        "5f471261fa5e8999c6256ba36ff1fb258aa633369864544d30a1d87da30dfd8f"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through all three crop comparison images"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "f491f4d389e5b8bb2760f9198ccfc91720ff3b398ba4b29a1107d85bea1e7b86",
+      "bytes": 1943468,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "72dfd53f2b4c6be4ca93852cda00de546dce6e7edbf78856eb5467ccb1ff4c4a",
+      "bytes": 1276926,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "198fb4724c44f1454e529c50669153883655aeb5770094e8481cfe538753b793",
+      "bytes": 39020,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: broad coherent tessellated sheet planes, a thin returned outer rim and layered fan folds create recognizable engineered paper structure. The suspended dark payload also exposes layered angular folds.",
+    "overall_composition": "Concept passes, crop execution fails: the large rising diagonal and curved dark world create a memorable scale relationship, but the narrow viewport wedges the sharp sail corners against both sides. The intended floating quality needs surrounding space.",
+    "material_craftsmanship": "Pass: alternating light/shadow follows continuous sheet changes, and the layered fan edge has visible thickness and occlusion. The support members are slender rolled-paper-like structures. Physical deployability or load-bearing behavior is not claimed.",
+    "colour_sophistication": "Pass: a warm ivory sail, dark graphite payload, restrained blue planetary rim and tiny amber ground lights form a controlled palette without excessive glow.",
+    "spatial_relationships": "Pass in the complete scene: a clean dark interval separates the small suspended payload from the large curved planet. Thin cloud-like sheets overlap the planet and light clusters establish an inhabited night side. The sail needs more lateral breathing room in the narrow crop.",
+    "emotional_impact": "Pass: a fragile kite-like structure above a vast sleeping world conveys quiet exploration and vulnerability. The scale contrast is stronger than a simple object on a black backdrop.",
+    "originality": "Pass within the current collection: the fictional sailcraft, pleated deployment geometry and inhabited paper planet introduce a new spatial and mechanical premise. No worldwide uniqueness or fidelity to a real spacecraft is claimed.",
+    "visual_storytelling": "Pass: a suspended craft above city-like points of light suggests travel above sleeping inhabitants. The image does not demonstrate motion, a real orbit or a certified working mechanism.",
+    "after_dark_identity": "Pass: stars, the dark planetary surface, small concentrated settlements and a narrow cool rim clearly establish a night-side encounter. The planet is an environment with meaningful darkness, not merely a background color.",
+    "wallpaper_functionality": "Fail for current framing: at 9:22 both principal sail corners have only about 10-12 pixels of visible side space in a 540-pixel-wide preview. They remain intact but are materially cramped. A horizontal focal change cannot increase total side clearance. The high focal fixes 9:16 top clipping, but that does not solve narrow framing.",
+    "artistic_distinction": "Pass in concept and native detail: large repeating crease geometry, an asymmetric fan edge and the delicate payload contrast with the broad planetary curve. Preserve these strengths in a genuine wider recomposition.",
+    "collection_contribution": "Promising but not accepted: adds an upper-weighted spatial composition and fictional paper engineering above a nocturnal world. Current crop failure prevents integration or counting."
+  },
+  "framing": {
+    "focal_point": [
+      0.49,
+      0.42
+    ],
+    "source_sha256": "72dfd53f2b4c6be4ca93852cda00de546dce6e7edbf78856eb5467ccb1ff4c4a",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "7e6766187dad08801495f13e4793a957ddb677635c25b35f42665a367ebcd9cd",
+        "visible_source_rectangle": [
+          -0.0,
+          37.844444444444385,
+          841.0,
+          1532.9555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "2bb09eee552644da2e21f1484b0b141743c3b8269b26221b549a82e7ff0cdc86",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "5f471261fa5e8999c6256ba36ff1fb258aa633369864544d30a1d87da30dfd8f",
+        "visible_source_rectangle": [
+          29.590000000000064,
+          -0.0,
+          794.59,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "findings": "At supplied focal [0.49,0.42], 9:16 retains the upper tip with meaningful top clearance. 9:20 retains the native silhouette. 9:22 retains both tips but leaves only about 10-12 visible pixels per side at 540px width; those margins are visual estimates from exact inspected previews. A lateral shift moves the nearly full-width silhouette without reducing its span, so a focal-only repair is inadequate.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "blocking_findings": [
+    "Insufficient 9:22 lateral breathing room around the two primary sail corners despite intact outlines.",
+    "The total horizontal clearance is too small to fix through focal adjustment alone."
+  ],
+  "nonblocking_reservations": [
+    "The large bright upper sail competes with clocks and icons; actual system overlays remain untested.",
+    "Fine dark payload folds lose separation at thumbnail scale.",
+    "Planetary city dots and sheet clouds are artistic suggestions, not verified cartography or atmospheric physics."
+  ],
+  "recomposition_guidance": "Keep the distinctive tessellated sail, fan edge, delicate payload and upper-weighted relationship to the curved night planet. Genuinely pull back or reduce the sail span by roughly 15-20% while composing more surrounding scene; do not pad, resize or upscale this native. The new exact image must pass native, thumbnail and all crop gates before acceptance.",
+  "preservation": "Original candidate bytes and prompt must be retained in the rejection archive; this rejection does not authorize deleting the strong attempt.",
+  "reference_scope": "The parent reports structural inspiration from NASA/JPL origami-deployment text without external image use or a copied real mission design. These reviewers did not independently open those sources in this review and make no engineering-certification claim.",
+  "limitations": [
+    "Native 841x1870 with no resize or upscale.",
+    "The crop panels reproduce app placement geometry, not actual Android screenshots or every launcher/OEM behavior.",
+    "No owner approval, perfect score, physical crease-pattern proof or worldwide originality guarantee is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "383",
+  "scene_title": "Between Shell and Sky",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after Batch 002 publication was confirmed; local Batch 003 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Did not propose this cicada concept or issue the generation. Read primary biological background text after inspecting the generated image; no external imagery was inspected or incorporated.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "No involvement in this concept or generation; supplied an independent actual-pixel challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "383-9x16-comparison.png",
+        "383-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Segmented abdomen, angular head, articulated legs and overlapping translucent wing planes establish paper; opaque folded plates and curled edges distinguish the brown casing.",
+        "The pale insect grips the opened brown structure and touches the trunk. A cavity and peeled side support an emptied shell, though the substantial central volume can resemble a second insect.",
+        "Heavy brown casing against pale delicate wings conveys vulnerability and transformation; hanging wings counterweight the hooked upper legs.",
+        "The dark blue foliage opening, subdued forest depth and limited cool bark highlights support night from visible context, with late twilight also a reasonable reading.",
+        "The adult is already separate from the shell, so the scene conveys aftermath more clearly than the act of emerging. No anatomically verified instant is established.",
+        "Both supplied crops preserve the upper leg tips, contacts, abdomen and both wing tips; thumbnail reduction weakens the shell cavity and fine grip."
+      ],
+      "crop_comparison_sha256": [
+        "060436cc7cda76d2a1f8df75d96732cd0c799dd5d1e42c8c7168eb1d72822869",
+        "48fb82431c8806306074af4646cfee7c8a35df85b949a60fd1516de90be4c7a8"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "d8ebd56f655b30cc56786819b7c65ac0a0c29825ddc9e0635bcd1719c6e97884",
+      "bytes": 1929540,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+      "bytes": 1272722,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "9f483fa0c09bd43c0a059b43dcb0ff9af31e28d92503e770ce265f153b9bb215",
+      "bytes": 43168,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: overlapping segmented body plates, angular head, articulated paper limbs and layered translucent wings make the insect constructed rather than realistically skinned. The shell and trunk extend the same paper language across the scene.",
+    "overall_composition": "Pass: the dark right-side trunk supports a vertical relationship between the heavier bronze casing and long pale wings. Quiet forest depth to the left provides scale and space around the intimate transformation.",
+    "material_craftsmanship": "Pass with reservation: opaque curled shell edges, translucent wing overlaps and folded bark planes differentiate materials convincingly. Some rounded joints read as rolled paper and the branching wing fibers are prominent; connected planes keep the primary construction legible.",
+    "colour_sophistication": "Pass: ivory, pale sage and muted bronze separate the two stages against deep plum bark and shadowed foliage. Restrained cool highlights and a small blue opening support the environment without decorative glow.",
+    "spatial_relationships": "Pass: visible leg contacts anchor the forms to the trunk, overlapping shell edges indicate a hollow side, and receding foliage situates the close scene within a forest. The pale body remains spatially separate from the older casing.",
+    "emotional_impact": "Pass: the pale wings and hanging posture convey vulnerability beside a heavier discarded form. The contrast suggests change, fragility and a pause before independent movement.",
+    "originality": "Pass within the collection: a relationship between a new paper body and an opened older casing adds a specific transformation narrative rather than another isolated insect display. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass with qualification: cavity, peeled casing and pale adult support an after-emergence reading. The adult is already separate and the shell remains substantial, so a viewer unfamiliar with molting may first see two insects; no exact biological instant is claimed.",
+    "after_dark_identity": "Pass with reservation: low forest visibility, a dark-blue opening and selective cool edge light establish an after-dark or late-twilight atmosphere. This judgment rests on the image; biological background alone does not establish the depicted time.",
+    "wallpaper_functionality": "Pass: the full interaction, upper shell appendages, antennae, pale contacts, abdomen and both long wing tips survive the actual thumbnail and all three crops. Fine hollow-shell detail diminishes at thumbnail size, while the major forms remain legible.",
+    "artistic_distinction": "Pass: opaque weight and translucent delicacy communicate two related stages of one life through material contrast. The visible environment and contact relationships keep the subject from becoming an isolated specimen.",
+    "collection_contribution": "Pass: introduces transformation, pale translucent wings and a close vertical biological relationship. Although another insect follows 382, its stillness, scale organization and narrative differ from the diagonal collective procession."
+  },
+  "background_research": {
+    "reviewed_after_generation": true,
+    "reader": "art_review_pipeline",
+    "source_title": "General Periodical Cicada Information — University of Connecticut Biodiversity Research Collections",
+    "url": "https://cicadas.uconn.edu/",
+    "accessed_on": "2026-12-04",
+    "scope": "Text only; no source images inspected or used. The reviewer independently read the emergence passage after viewing the generated candidate.",
+    "relevant_paraphrase": "The UConn passage describes periodical-cicada nymphs usually leaving after sunset to molt on nearby vegetation, and new adults initially appearing mostly white.",
+    "limits": "Supports the broad biological premise only. It does not certify the depicted species, exact pose, limb arrangement or stage of emergence, and it is not a substitute for visible nighttime atmosphere."
+  },
+  "framing": {
+    "focal_point": [
+      0.55,
+      0.52
+    ],
+    "source_sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "060436cc7cda76d2a1f8df75d96732cd0c799dd5d1e42c8c7168eb1d72822869",
+        "visible_source_rectangle": [
+          -0.0,
+          224.84444444444446,
+          841.0,
+          1719.9555555555555
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "1a844262e570ff77d68c5fcb554d3a770d518a0e8b046997a5bee5d486659d0f",
+        "visible_source_rectangle": [
+          -0.0,
+          1.1111111111109333,
+          841.0,
+          1869.9999999999998
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "48fb82431c8806306074af4646cfee7c8a35df85b949a60fd1516de90be4c7a8",
+        "visible_source_rectangle": [
+          75.99999999999997,
+          -0.0,
+          841.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.55,0.52] preserves both forms and all principal appendage endpoints at 9:16, 9:20 and 9:22. The shorter crop retains the environmental blue opening and enough surrounding trunk. No adjustment was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The substantial central casing can initially resemble a second brown insect; its hollow side is clearer in the native than in the thumbnail.",
+    "The scene depicts the aftermath of transformation more clearly than an active emergence; descriptive copy should avoid claiming an anatomically verified instant.",
+    "Broad pointed wing planes and branching fibers have a leaflike quality, though their body attachment preserves the insect reading.",
+    "The nighttime atmosphere is subdued and can also suggest late twilight; no precise hour or light source is established.",
+    "Fine shell openings and grip details diminish at thumbnail scale."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof, biological certification or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

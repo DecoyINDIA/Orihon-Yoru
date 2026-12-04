@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "scene_id": "376",
+  "title": "A Drop Held Back",
+  "concept": "A small celadon paper frog watches a suspended vellum raindrop beneath a copper folded branch beside a dark garden basin.",
+  "status": "provisional",
+  "created_at_utc": "2026-12-04T04:56:53.087016+00:00",
+  "focal_point": [
+    0.51,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 3,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "pending independent exact-derivative review"
+  },
+  "publication": {
+    "status": "rejected_local_attempt_not_for_collection",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1712018,
+    "sha256": "17ae383dd71b6c0130dde6c02a8ae114b888191631c26ae6f15d472ebf744a29"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1101752,
+    "sha256": "a13b727a8e8a15df249da5180498b16a7c06d0e295904f3a075713f023f1a904"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 32948,
+    "sha256": "9d37ba59536ac381b247161dca3578288daa04d95dbef6a86c8a8337b8ef9bb6"
+  },
+  "review_disposition": {
+    "verdict": "rejected",
+    "accepted_count_contribution": 0,
+    "reason": "After Dark identity below acceptance threshold; exact review records preserve strengths and defects."
+  }
+}

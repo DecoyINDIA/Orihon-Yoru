@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "376",
+  "title": "A Drop Held Back",
+  "concept": "A celadon folded frog watches a suspended vellum drop in a rain-filled midnight garden, with distant reeds and a small clouded crescent beyond the basin.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:07:22.192391+00:00",
+  "focal_point": [
+    0.51,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 4,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact native, derivatives and three app-geometry crops passed two actual-pixel reviews, including a fresh uninvolved challenger; all limitations preserved in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2009450,
+    "sha256": "f8dacdda878b39768bb8ad92dccd4a3d87174c208fd2134f24ae10f95dae6d27"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1373376,
+    "sha256": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 61768,
+    "sha256": "bfc6f56740d9f0151d8fd14180a4f2ab838de868c9355bb5152896262e7220e2"
+  }
+}

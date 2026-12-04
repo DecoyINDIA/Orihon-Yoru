@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "384",
+  "scene_title": "The Ember Field",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after Batch 002 publication was confirmed; local Batch 003 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM acceptance remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Did not propose the concept or issue the generation.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ]
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "No involvement in the concept or generation; supplied an independent actual-pixel challenge.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "384-9x16-comparison.png",
+        "384-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Broad foreground surfaces bend, overlap and expose thin edges above glowing openings; continuing ridges establish folded sheets independently of grain.",
+        "A winding orange opening organizes the scene while a small distant crater establishes scale. Dark planes contain the heat and form an ominous environment.",
+        "Sparse stars support night, while fissure-concentrated light makes darkness functionally important to the landscape.",
+        "Distant terrain approaches generic faceting; angular lava-like planes can read as static illuminated paper lining.",
+        "The bright channel is not visibly continuous all the way to the crater, and deep lower-left cavities lose internal structure when reduced.",
+        "Both supplied crops preserve crater, main fissure bends and defining folds; the thumbnail retains the principal orange route and sheet hierarchy."
+      ],
+      "crop_comparison_sha256": [
+        "eca3478f1075ea5cab3ab22112e10d295f5ef70c4dc1a912653be59227b1be1c",
+        "4127a02af3e8ab97b0d82e939dec5dddeec451ac03134110302a276ee8939eed"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "82135d8a8dee76bab2a91cbb5c6be1da7fa5c35ff378d8e3c8e1284821571b60",
+      "bytes": 1847782,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+      "bytes": 1266180,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "1fba58c492ea28cb4c8043f894444dbd8d55252db57dfba89e2e8b3b586c5d11",
+      "bytes": 24966,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: broad sheets bend, lift and overlap with visible thin edges above the orange gaps. Continuous ridge changes and layered separation distinguish the principal landscape from a generic polygonal surface with paper texture.",
+    "overall_composition": "Pass: a winding luminous opening carries the eye through large dark foreground sheets toward a small distant crater. Scale changes and alternating diagonals organize a restrained landscape without added decorative objects.",
+    "material_craftsmanship": "Pass with reservation: matte fibrous surfaces, lifted edges, shadowed gaps and connected bends make the near sheets tactile. Distant hills have simpler faceted geometry and less specific paper-edge evidence.",
+    "colour_sophistication": "Pass: charcoal, muted plum and small concentrated ember-orange passages maintain controlled contrast. Warm saturation is restricted to the gaps and crater rather than diffused into excessive glow.",
+    "spatial_relationships": "Pass: large foreground folds, narrowing openings, smaller middle ridges and the far crater establish depth. The horizon remains separate from the near illuminated lining, with dark overlaps preserving layer order.",
+    "emotional_impact": "Pass: contained heat beneath heavy dark sheets conveys tension, quiet force and a sense of unseen energy. The scene is restrained rather than explosively spectacular.",
+    "originality": "Pass within the collection: a landscape structured around light emerging between dark sheets introduces a different material and spatial premise from rooms, wildlife and the green wave. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass with qualification: the foreground fissure and far crater suggest a shared volcanic landscape, but an uninterrupted glowing flow between them is not visible. The angular inner planes read as constructed ember lining more than moving liquid.",
+    "after_dark_identity": "Pass: sparse visible stars and subdued exterior terrain support night, while the concentrated internal light makes otherwise concealed gaps the central visual event. Darkness actively controls visibility rather than merely surrounding a displayed object.",
+    "wallpaper_functionality": "Pass: crater, main channel bends and large sheet boundaries remain legible in the actual thumbnail and all three crops. Continuous terrain can naturally extend beyond the frame. Deepest cavities lose fine detail at small scale and require later physical-display assessment.",
+    "artistic_distinction": "Pass: a quiet far crater and a narrow path of contained heat supply scale and tension within broad folded surfaces. The light is structurally integrated into openings rather than applied as decorative particles or outlines.",
+    "collection_contribution": "Pass with curation caution: adds restrained elemental energy, dark sheet architecture and subterranean illumination. It retains the collection’s recurring quiet upper field, which should not become an automatic compositional template."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "eca3478f1075ea5cab3ab22112e10d295f5ef70c4dc1a912653be59227b1be1c",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "2a0eb3450e713b3a37cafab2d2d9807400d8b972ec648c197f8262db5c8a9e4e",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "4127a02af3e8ab97b0d82e939dec5dddeec451ac03134110302a276ee8939eed",
+        "visible_source_rectangle": [
+          37.999999999999986,
+          -0.0,
+          803.0,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.50] preserves crater, channel bends and defining foreground folds in 9:16, 9:20 and 9:22. The shorter crop removes surplus sky and foreground; the lateral continuation of the extended terrain remains natural. No adjustment was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "Distant hills have less visible sheet-edge construction and can read as a polygonal landscape.",
+    "The ember material is angular and static, resembling illuminated paper lining rather than flowing molten liquid; this is coherent stylization, not a geological simulation.",
+    "The foreground opening is not visibly continuous all the way to the crater, so copy should avoid claiming an unbroken lava flow.",
+    "Deep lower-left cavities lose internal detail at thumbnail scale; no physical OLED or low-brightness visibility pass is claimed.",
+    "Sparse stars become faint when reduced, so the localized ground light must carry most of the nocturnal atmosphere.",
+    "The large quiet upper field repeats a common collection layout; future curation should continue seeking varied spatial organizations."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

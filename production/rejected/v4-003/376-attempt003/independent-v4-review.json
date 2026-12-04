@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "376",
+  "scene_title": "A Drop Held Back",
+  "attempt": 3,
+  "reviewed_at": "2026-12-04",
+  "verdict": "reject",
+  "candidate_verdict": "reject",
+  "processed_verdict": "reject",
+  "approved_for_collection_integration": false,
+  "accepted_count_contribution": 0,
+  "rejection_reason": "The rebuilt frog/drop narrative and folded construction pass, but the visible environment does not establish a sufficiently distinctive After Dark experience. Darkness is chiefly a backdrop to warmly lit garden objects; rain is weakly integrated into the basin and surfaces.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Reviewed earlier attempts and their defects; root devised and generated the new frog/drop composition. This is a continuing review, not a fresh blind comparison.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 9:16, 9:20 and 9:22 crop previews"
+      ],
+      "verdict": "reject",
+      "adversarial_reconsideration": "Initial inspection favored the stronger composition and plausible night-garden lighting. The separate challenge showed that the nighttime claim rested too heavily on a dark field, warm illumination and a general rain scene. Final judgment upholds that rejection; improved craft cannot replace the third foundation."
+    },
+    {
+      "id": "377_blind_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Continuing challenge after rejecting attempt 2; did not propose or generate the rebuilt concept.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "376-9x16-comparison.png",
+        "376-9x22-comparison.png"
+      ],
+      "verdict": "reject",
+      "findings": [
+        "Thin leaf edges, central folds, connected frog planes, articulated toes, segmented basin rim and folded ledges pass paper construction.",
+        "The single descending branch resolves ornamental repetition; the frog’s upward orientation, suspended drop and basin form a coherent anticipatory relationship.",
+        "Warm lit foliage, rain and a frog do not independently establish night. The background contains little environmental information beyond darkness, which does not sufficiently shape the event or visibility.",
+        "The folded drop is narratively useful but somewhat pendant-like. Rain streaks have little visible effect on the calm reflective basin or exposed surfaces, so weather feels applied.",
+        "Both supplied crops and the actual thumbnail retain the complete frog, drop, supporting leaf tip and principal relationship."
+      ],
+      "crop_comparison_sha256": [
+        "12d8a610b3c49d04343924bfbe70f3b354bd6104898d166d4f90657ffd55b886",
+        "9099778bcb436e42657807ef4320d6dadee5182a88135500ec7e7c9cbb2e78e0"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "17ae383dd71b6c0130dde6c02a8ae114b888191631c26ae6f15d472ebf744a29",
+      "bytes": 1712018,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "a13b727a8e8a15df249da5180498b16a7c06d0e295904f3a075713f023f1a904",
+      "bytes": 1101752,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "9d37ba59536ac381b247161dca3578288daa04d95dbef6a86c8a8337b8ef9bb6",
+      "bytes": 32948,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the frog has coherent folded body planes, articulated limbs, folded toes and a constructed hind leg; broad leaves have central folds and thin edges.",
+    "overall_composition": "Pass: the single branch descends toward a suspended drop, answered by the frog’s upward gaze and the basin beneath. This creates a clear relationship rather than the earlier repeated ornamental display.",
+    "material_craftsmanship": "Pass with reservations: rim segmentation, panel seams and turned ledge surfaces sustain the paper environment. Warm leaf sheen can suggest copper at first glance, but thin folded construction remains visible.",
+    "colour_sophistication": "Pass: muted celadon and restrained copper-brown separate the animal, branch and basin. The scheme is controlled, though warmth alone does not establish nocturnal light.",
+    "spatial_relationships": "Pass: toe contacts, reflection, overlapping branch and basin rim locate the frog and drop coherently. Peripheral branch and basin edges continue beyond the frame naturally.",
+    "emotional_impact": "Pass: the frog’s orientation and the held drop create anticipation and a quiet pause. The new narrative is substantially stronger than the earlier three-curl arrangement.",
+    "originality": "Pass within the reviewed collection at concept level: the waiting frog and folded suspended drop form a distinct relationship. No worldwide originality guarantee is claimed; originality does not override the night-identity failure.",
+    "visual_storytelling": "Pass with reservation: drop, gaze and basin establish a potential fall, but diagonal rain and an almost undisturbed reflective surface have a weak causal relationship.",
+    "after_dark_identity": "Below threshold: the picture communicates a warmly lit garden in rain, with darkness serving mostly as a backdrop. Little visible environmental information establishes a distinctive night experience, and the action would read similarly in shaded daytime.",
+    "wallpaper_functionality": "Pass: the complete frog, visible toes, droplet and supporting leaf tip survive the actual thumbnail and all three crop ratios. No blocking cutoff was found.",
+    "artistic_distinction": "Promising but not accepted for this collection: the sculptural droplet and anticipatory gaze are meaningful. The intended nocturnal context and weather interaction need stronger visual substance.",
+    "collection_contribution": "Not admitted: the new narrative could broaden the collection, but this exact candidate does not satisfy all three foundations and contributes zero accepted artworks."
+  },
+  "framing": {
+    "focal_point": [
+      0.51,
+      0.5
+    ],
+    "source_sha256": "a13b727a8e8a15df249da5180498b16a7c06d0e295904f3a075713f023f1a904",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "12d8a610b3c49d04343924bfbe70f3b354bd6104898d166d4f90657ffd55b886",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "4dc68721fa8c4d389e2785418ff10c6aff21ae44a1b6f84ee3aca0365cec48ed",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "9099778bcb436e42657807ef4320d6dadee5182a88135500ec7e7c9cbb2e78e0",
+        "visible_source_rectangle": [
+          46.41000000000001,
+          -0.0,
+          811.41,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "All three technical crops preserve the frog/drop interaction and meaningful supporting geometry. This is a successful framing repair relative to the rejected previous attempt, but it does not resolve the artistic theme failure.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "prior_attempts": [
+    {
+      "attempt": 1,
+      "evidence": "../../catalogue/v4-batch001-rejected-attempts.json",
+      "accepted_count_contribution": 0
+    },
+    {
+      "attempt": 2,
+      "evidence": "../../production/rejected/v4-002/376-attempt002/disposition.json",
+      "master_sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2",
+      "accepted_count_contribution": 0
+    }
+  ],
+  "reservations": [
+    "The rigid faceted drop can resemble a suspended pendant, although its placement has genuine narrative function.",
+    "The dark block eye gives the otherwise folded frog a mechanical expression.",
+    "Broad planar divisions in the paper water compete with the reflective reading.",
+    "No environmental context beyond darkness convincingly distinguishes night; adding decorative celestial symbols alone would not address the relational weakness."
+  ],
+  "limitations": [
+    "Native 841×1870; no resize or upscale.",
+    "This is a visual artistic decision, not physical-device testing, biological certification or owner approval."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

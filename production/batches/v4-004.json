@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-004",
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_on": "2026-12-04",
+  "status": "preflight_started_while_batch003_publishes",
+  "accepted_count": 0,
+  "generated_attempt_count": 4,
+  "rejected_attempt_count": 2,
+  "awaiting_review_count": 1,
+  "attempts": [
+    {
+      "scene_id": "386",
+      "attempt": 1,
+      "source_filename": "exec-b0ce7c8b-fe4e-4ea5-91d0-e821d727bcb6.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "39c2421bfe0f8ffe371b48cc165da352f831f4414352df6194e72950cde0baf5",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-004/386-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "386",
+      "attempt": 2,
+      "source_filename": "exec-b4fb61ed-e864-4ea2-947e-13d117d55a48.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93",
+      "status": "visually_reviewed_pending_integration",
+      "published": false,
+      "accepted_count_contribution": 0,
+      "review_sha256": "45e2f85b9af23c8cb95314a8c7be2bb9bb6fbd52839c98fd6d6d9a85a76302f0",
+      "note": "Two actual-pixel reviews pass with recorded reservations. Catalogue integration is held until Batch003 publication."
+    },
+    {
+      "scene_id": "387",
+      "attempt": 1,
+      "source_filename": "exec-096e5008-1b0b-4e3f-a7a4-497f0b6db5c0.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "f491f4d389e5b8bb2760f9198ccfc91720ff3b398ba4b29a1107d85bea1e7b86",
+      "status": "rejected",
+      "published": false,
+      "rejection_record": "production/rejected/v4-004/387-attempt001/disposition.json"
+    },
+    {
+      "scene_id": "387",
+      "attempt": 2,
+      "source_filename": "exec-bf7b087b-7c92-4d18-89ff-84c323efada6.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e",
+      "status": "awaiting_artistic_review",
+      "published": false,
+      "accepted_count_contribution": 0
+    }
+  ],
+  "recorded_at_utc": "2026-12-04T05:32:14.208157+00:00",
+  "reviewed_pending_integration_count": 1,
+  "next_action": "Complete exact native/thumbnail/crop review of 387 attempt2; integrate 386 only after Batch003 is published, then continue a diverse five-to-ten-work batch."
+}

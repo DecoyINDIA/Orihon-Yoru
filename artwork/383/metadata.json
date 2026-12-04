@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "383",
+  "title": "Between Shell and Sky",
+  "concept": "A newly emerged ivory cicada hangs beneath its empty bronze shell in a dark forest, unfolding translucent paper wings into the night.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:55:06.878102+00:00",
+  "focal_point": [
+    0.55,
+    0.52
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact derivatives and all three app-geometry crops reviewed; concept and generation involvement, reviewer scope and reservations are preserved in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1929540,
+    "sha256": "d8ebd56f655b30cc56786819b7c65ac0a0c29825ddc9e0635bcd1719c6e97884"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1272722,
+    "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 43168,
+    "sha256": "9f483fa0c09bd43c0a059b43dcb0ff9af31e28d92503e770ce265f153b9bb215"
+  }
+}

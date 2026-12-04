@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-04T05:25:58.027152+00:00",
+  "purpose": "Technical current-focal versus centre crop comparison; not artwork or device screenshots",
+  "artistic_approval": "None. Existing studies may be previewed regardless of approval status; production packaging gates are unchanged.",
+  "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+  "pillow_version": "13.0.0",
+  "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+  "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+  "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+  "limitations": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled.",
+  "scenes": [
+    {
+      "scene_id": "387",
+      "title": "A Kite Above the Night",
+      "processed_source": "artwork/387/wallpaper.webp",
+      "source_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "72dfd53f2b4c6be4ca93852cda00de546dce6e7edbf78856eb5467ccb1ff4c4a",
+      "metadata_sha256": "ba8bb2d5a2a92bddc1966bb0345059a27314d659bd20c43a2afaa244342650dc",
+      "metadata_status_at_render": "provisional",
+      "current_focal_point": [
+        0.49,
+        0.42
+      ],
+      "comparisons": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "file": "387-9x16-comparison.png",
+          "sha256": "7e6766187dad08801495f13e4793a957ddb677635c25b35f42665a367ebcd9cd",
+          "variants": {
+            "current": {
+              "focal_point": [
+                0.49,
+                0.42
+              ],
+              "placement": {
+                "scale": 0.6420927467300832,
+                "left": 0.0,
+                "top": -24.299643281807334,
+                "width": 540.0,
+                "height": 1200.7134363852556
+              },
+              "visible_source_rectangle": [
+                -0.0,
+                37.844444444444385,
+                841.0,
+                1532.9555555555555
+              ],
+              "native_pixels_clipped": {
+                "left": 0.0,
+                "top": 37.844444444444385,
+                "right": 0.0,
+                "bottom": 337.0444444444445
+              },
+              "upscaled": false
+            },
+            "centre": {
+              "focal_point": [
+                0.5,
+                0.5
+              ],
+              "placement": {
+                "scale": 0.6420927467300832,
+                "left": 0.0,
+                "top": -120.3567181926278,
+                "width": 540.0,
+                "height": 1200.7134363852556
+              },
+              "visible_source_rectangle": [
+                -0.0,
+                187.4444444444444,
+                841.0,
+                1682.5555555555554
+              ],
+              "native_pixels_clipped": {
+                "left": 0.0,
+                "top": 187.4444444444444,
+                "right": 0.0,
+                "bottom": 187.44444444444457
+              },
+              "upscaled": false
+            }
+          }
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "file": "387-9x20-comparison.png",
+          "sha256": "2bb09eee552644da2e21f1484b0b141743c3b8269b26221b549a82e7ff0cdc86",
+          "variants": {
+            "current": {
+              "focal_point": [
+                0.49,
+                0.42
+              ],
+              "placement": {
+                "scale": 0.6420927467300832,
+                "left": 0.0,
+                "top": 0.0,
+                "width": 540.0,
+                "height": 1200.7134363852556
+              },
+              "visible_source_rectangle": [
+                -0.0,
+                -0.0,
+                841.0,
+                1868.888888888889
+              ],
+              "native_pixels_clipped": {
+                "left": 0.0,
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 1.1111111111110858
+              },
+              "upscaled": false
+            },
+            "centre": {
+              "focal_point": [
+                0.5,
+                0.5
+              ],
+              "placement": {
+                "scale": 0.6420927467300832,
+                "left": 0.0,
+                "top": -0.35671819262779536,
+                "width": 540.0,
+                "height": 1200.7134363852556
+              },
+              "visible_source_rectangle": [
+                -0.0,
+                0.555555555555511,
+                841.0,
+                1869.4444444444443
+              ],
+              "native_pixels_clipped": {
+                "left": 0.0,
+                "top": 0.555555555555511,
+                "right": 0.0,
+                "bottom": 0.5555555555556566
+              },
+              "upscaled": false
+            }
+          }
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "file": "387-9x22-comparison.png",
+          "sha256": "5f471261fa5e8999c6256ba36ff1fb258aa633369864544d30a1d87da30dfd8f",
+          "variants": {
+            "current": {
+              "focal_point": [
+                0.49,
+                0.42
+              ],
+              "placement": {
+                "scale": 0.7058823529411765,
+                "left": -20.887058823529458,
+                "top": 0.0,
+                "width": 593.6470588235295,
+                "height": 1320.0
+              },
+              "visible_source_rectangle": [
+                29.590000000000064,
+                -0.0,
+                794.59,
+                1869.9999999999998
+              ],
+              "native_pixels_clipped": {
+                "left": 29.590000000000064,
+                "top": 0.0,
+                "right": 46.40999999999997,
+                "bottom": 2.2737367544323206e-13
+              },
+              "upscaled": false
+            },
+            "centre": {
+              "focal_point": [
+                0.5,
+                0.5
+              ],
+              "placement": {
+                "scale": 0.7058823529411765,
+                "left": -26.823529411764753,
+                "top": 0.0,
+                "width": 593.6470588235295,
+                "height": 1320.0
+              },
+              "visible_source_rectangle": [
+                38.000000000000064,
+                -0.0,
+                803.0000000000001,
+                1869.9999999999998
+              ],
+              "native_pixels_clipped": {
+                "left": 38.000000000000064,
+                "top": 0.0,
+                "right": 37.999999999999886,
+                "bottom": 2.2737367544323206e-13
+              },
+              "upscaled": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "387",
+  "attempt": 1,
+  "title": "A Kite Above the Night",
+  "disposition": "rejected",
+  "accepted_count_contribution": 0,
+  "catalogue_entry_created": false,
+  "reason": "Both actual-pixel reviewers reject current 9:22 framing: the complete sharply pointed sail is visually wedged between the sides, leaving about 10-12 pixels per edge in a 540-pixel-wide preview. The three artistic foundations and thumbnail pass. A focal-only adjustment cannot add total side clearance; a wider genuine recomposition is required.",
+  "local_image_archive": "build/artwork-rejections/387-attempt001",
+  "published_image_claim": false,
+  "repository_record_scope": "Text records only. Every original candidate file is retained byte-for-byte in the local ignored archive; rejected image bytes are not claimed as published images.",
+  "original_files": {
+    "independent-v4-review.json": {
+      "sha256": "7d45c8ed148af390d5b5fe27e49b8f52c0f0276dfeb93ccc50684d00bd5a227a",
+      "bytes": 11221
+    },
+    "master.png": {
+      "sha256": "f491f4d389e5b8bb2760f9198ccfc91720ff3b398ba4b29a1107d85bea1e7b86",
+      "bytes": 1943468
+    },
+    "metadata.json": {
+      "sha256": "ba8bb2d5a2a92bddc1966bb0345059a27314d659bd20c43a2afaa244342650dc",
+      "bytes": 1637
+    },
+    "prompt.txt": {
+      "sha256": "86e57b9bea12071fed0d26368980c9d0dcf50fc35d95e3f8b8db730ea30818ea",
+      "bytes": 3385
+    },
+    "review.json": {
+      "sha256": "7d45c8ed148af390d5b5fe27e49b8f52c0f0276dfeb93ccc50684d00bd5a227a",
+      "bytes": 11221
+    },
+    "thumbnail.webp": {
+      "sha256": "198fb4724c44f1454e529c50669153883655aeb5770094e8481cfe538753b793",
+      "bytes": 39020
+    },
+    "wallpaper.webp": {
+      "sha256": "72dfd53f2b4c6be4ca93852cda00de546dce6e7edbf78856eb5467ccb1ff4c4a",
+      "bytes": 1276926
+    }
+  },
+  "archival_verification": {
+    "file_count": 7,
+    "all_original_sha256_and_lengths_match": true,
+    "active_artwork_directory_removed": true
+  },
+  "record_state_note": "Prompt, metadata and both review files are exact pre-archive copies. The original metadata therefore retains its captured provisional status, and the exact reviews describe the then-pending archival step. This disposition records the completed archive and final rejection; the attempt has never contributed to accepted catalogue counts.",
+  "auxiliary_evidence": {
+    "crop-report.json": {
+      "source": "build/reports/v4-crops/batch004/387-attempt001/report.json",
+      "sha256": "064de7715afef47df9b09ce7e7f5b926c0955f2e04af6fa06a07f47a7524e402",
+      "bytes": 6998,
+      "scope": "Exact technical placement report; comparison images remain local diagnostic evidence and are not wallpaper or device screenshots."
+    }
+  },
+  "next_action": "Generate a genuine wider recomposition preserving the tessellated sail, fan edge, suspended payload and night planet. Re-ingest as a new attempt and independently inspect native pixels, actual thumbnail and all three crops. Do not approve through focal-only metadata changes."
+}

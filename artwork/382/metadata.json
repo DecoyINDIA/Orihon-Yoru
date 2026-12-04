@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "382",
+  "title": "The Scarlet Caravan",
+  "concept": "Three folded leafcutters carry scarlet fragments across a sheltered forest path, briefly revealed where night light reaches the canopy.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T04:52:31.045924+00:00",
+  "focal_point": [
+    0.51,
+    0.51
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Exact derivatives and all three app-geometry crops reviewed; concept and generation involvement, reviewer scope and reservations are preserved in review.json."
+  },
+  "publication": {
+    "status": "accepted_local_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1644213,
+    "sha256": "ce2b90c2851e9d7098df60bae4b41b7ad513a180bcc5040df33a2a15ee243426"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1075962,
+    "sha256": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 29944,
+    "sha256": "8d8d30dd3e598de8751f01a825f860572e207a8f705b1fa16baf85b6d7282955"
+  }
+}

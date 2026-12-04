@@ -3,7 +3,7 @@
   "batch_id": "v4-002",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_on": "2026-12-04",
-  "status": "reviewed_validated_pending_publication",
+  "status": "published_verified",
   "baseline_commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
   "generated_attempt_count": 11,
   "accepted_scene_ids": [
@@ -39,8 +39,9 @@
         1870
       ],
       "source_sha256": "a9032da81cbaab1bd0733e2376962ebf42be2338ccd0e890ffac789deb104ee2",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "accepted_integrated_published_verified",
+      "published": true,
+      "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
     },
     {
       "scene_id": "378",
@@ -64,8 +65,9 @@
         1870
       ],
       "source_sha256": "92e5dc05ee3eee64f87574a57ed506d0f151b4b753c5f37b0227a2c307abc996",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "accepted_integrated_published_verified",
+      "published": true,
+      "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
     },
     {
       "scene_id": "379",
@@ -102,8 +104,9 @@
         1870
       ],
       "source_sha256": "88151d35948f9558c7ae829a9008811b08a6d104e20777762492602b03272d84",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "accepted_integrated_published_verified",
+      "published": true,
+      "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
     },
     {
       "scene_id": "380",
@@ -127,8 +130,9 @@
         1870
       ],
       "source_sha256": "39f05a8bef11702d715e19b7af6e31f4a6ab54b9e1466d35ca894f29b3ee674f",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "accepted_integrated_published_verified",
+      "published": true,
+      "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
     },
     {
       "scene_id": "381",
@@ -152,15 +156,17 @@
         1870
       ],
       "source_sha256": "2fc65926fe3fda6b79db77dcf89014da5abf6252e9fcb7539fb74f3f315cc8a5",
-      "status": "accepted_integrated_not_published",
-      "published": false
+      "status": "accepted_integrated_published_verified",
+      "published": true,
+      "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177"
     }
   ],
-  "remote_commit": null,
-  "next_action": "Publish and fetch-verify the five accepted artworks, their exact review evidence and collection manifest; then continue Batch 003.",
+  "remote_commit": "a2ab32b0aa5f264eddefcc028c9c59d5fbc77177",
+  "next_action": "Continue Batch003 and independent platform verification.",
   "publication_base_commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
   "evidence": [
     "catalogue/v4-batch002-similarity-review.json",
     "production/evidence/v4-002-asset-validation.json"
-  ]
+  ],
+  "remote_receipt": "production/receipts/v4-002.json"
 }

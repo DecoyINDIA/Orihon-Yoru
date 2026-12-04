@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "376",
+  "scene_title": "A Drop Held Back",
+  "attempt": 4,
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after two actual-pixel reviews; local Batch 003 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360×800 thumbnail and all three inspected app-geometry crops. Physical/OEM and actual system-overlay acceptance remain open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Continuing review of root-created garden concept after earlier rejections. Did not propose or generate this scene; root supplied the substantive environmental rebuild.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "376-9x16-comparison.png",
+        "376-9x20-comparison.png",
+        "376-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations"
+    },
+    {
+      "id": "android_recovery_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Fresh uninvolved visual challenger. Formed pixel judgments before reading metadata and independently confirmed native dimensions and master hash. No owner approval or physical foldability claim.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "376-9x16-comparison.png",
+        "376-9x20-comparison.png",
+        "376-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Angular frog chest/back planes, folded haunch and articulated feet are convincing; leaf ridges/undersides and faceted basin form a coherent paper world.",
+        "The gaze-to-drop relationship is clear; amber canopy against cold rain, layered reeds and moonlit distance establishes a nocturnal environment.",
+        "Small angular ripple disturbances and a subdued frog reflection integrate water response into the scene.",
+        "All three crops retain the frog, drop, leaf-tip relationship and basin arc; the actual thumbnail preserves the story.",
+        "The oversized translucent drop can read as a pendant; lower steps and reeds lose separation in the thumbnail; 9:16 places the crescent close to the upper edge."
+      ],
+      "crop_comparison_sha256": [
+        "acbcb299db5946111de12b9aa87974145f20a3553ec4f884e7484a99889cb2c7",
+        "bb6dcc79e228c5d0c439b39fe09322b2bb98a34c2a01e963e63abc8324e8c538",
+        "bcb9ffa8a10d88d762b0c66092ec6c0b0dfb8a8baa52f305089eb2f4ad24432f"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through all three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "f8dacdda878b39768bb8ad92dccd4a3d87174c208fd2134f24ae10f95dae6d27",
+      "bytes": 2009450,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+      "bytes": 1373376,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "bfc6f56740d9f0151d8fd14180a4f2ab838de868c9355bb5152896262e7220e2",
+      "bytes": 61768,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: angular frog body planes, a folded hind leg, articulated feet, central leaf folds and thin turned edges make the principal forms structurally paper. Basin seams and ledge folds extend the construction into the setting.",
+    "overall_composition": "Pass: the diagonal copper branch leads to the suspended drop, while the upward frog gaze and basin arc create a clear anticipatory relationship. Receding reeds and water place this relation within a garden rather than an isolated display.",
+    "material_craftsmanship": "Pass with reservations: visible leaf undersides, frog overlaps, folded toes and segmented basin edges give tactile specificity. The oversized faceted drop can resemble a paper/glass pendant, and the dark lower surfaces offer less small-scale detail.",
+    "colour_sophistication": "Pass: muted celadon, copper-brown and cold indigo-green are distinct but restrained. Warm foreground paper contrasts with the colder distant garden without requiring broad artificial glow.",
+    "spatial_relationships": "Pass: foreground basin and steps, the frog/drop pair, layered reeds and distant clouded sky establish several depths. Water disturbances and a subdued reflection place the animal above a wet surface.",
+    "emotional_impact": "Pass: the frog’s upward posture and the apparently delayed drop create anticipation and stillness within rainfall. Shelter and exposure coexist in the scene.",
+    "originality": "Pass within the collection: the frog’s attention to a suspended paper droplet is a distinct relationship. Earlier rejected revisions are not separate accepted works. No worldwide originality guarantee is claimed.",
+    "visual_storytelling": "Pass: frog, drop, supporting leaf and basin describe a potential fall while surrounding rain visibly disturbs water. This resolves the prior version’s weak connection between weather and surfaces.",
+    "after_dark_identity": "Pass: distant dark reeds, a small clouded crescent, cold limited illumination and dark rain-disturbed water establish an exterior nocturnal garden. The wider environment and visibility relationships supply the theme, rather than a dark backdrop alone.",
+    "wallpaper_functionality": "Pass with reservations: frog, visible toes, droplet, supporting tip and basin relationship survive the actual thumbnail and all three crops. The crescent is close to the 9:16 top edge, while lower steps/reeds lose separation at small size; no physical OLED or system-overlay pass is claimed.",
+    "artistic_distinction": "Pass: a simple anticipatory gesture is given material and environmental substance through a folded droplet, copper canopy and active night rain. It is a substantive narrative and spatial rebuild of the rejected ornamental studies.",
+    "collection_contribution": "Pass: adds a small moment of attention in an outdoor rain garden, balancing active wildlife and elemental landscapes. The new scene broadens weather interaction while retaining recognizable folded-paper craft."
+  },
+  "framing": {
+    "focal_point": [
+      0.51,
+      0.5
+    ],
+    "source_sha256": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          360,
+          640
+        ],
+        "comparison_sha256": "acbcb299db5946111de12b9aa87974145f20a3553ec4f884e7484a99889cb2c7",
+        "visible_source_rectangle": [
+          -0.0,
+          187.44444444444437,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          360,
+          800
+        ],
+        "comparison_sha256": "bb6dcc79e228c5d0c439b39fe09322b2bb98a34c2a01e963e63abc8324e8c538",
+        "visible_source_rectangle": [
+          -0.0,
+          0.5555555555554667,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          360,
+          880
+        ],
+        "comparison_sha256": "bcb9ffa8a10d88d762b0c66092ec6c0b0dfb8a8baa52f305089eb2f4ad24432f",
+        "visible_source_rectangle": [
+          46.41000000000001,
+          -0.0,
+          811.41,
+          1870.0
+        ]
+      }
+    ],
+    "findings": "Focal [0.51,0.50] retains the complete frog, drop and supporting leaf tip at 9:16, 9:20 and 9:22. Peripheral branch/basin geometry continues beyond the frame naturally. The shorter crop puts the small crescent near the upper edge but retains the principal narrative.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true
+  },
+  "reservations": [
+    "The large faceted translucent drop can read as a pendant as well as a stylized raindrop.",
+    "Lower steps, reeds and dark fold layers lose separation in the actual thumbnail; physical low-brightness behavior remains unverified.",
+    "The small crescent sits near the upper edge/system area in 9:16, though the garden’s night context does not depend on that cue alone.",
+    "The dense rain and surrounding foliage are visually busier than the earlier rejected version; the frog/drop relationship remains the hierarchy."
+  ],
+  "limitations": [
+    "Native 841×1870, with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, worldwide originality guarantee, physical crease-pattern proof, biological certification or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "prior_attempts": [
+    {
+      "attempt": 1,
+      "master_sha256": "6018e068bfd3ebe37e70af0104f5d1c35dbfa7c0dee6991d6d773b4b57c689f2",
+      "evidence": "../../catalogue/v4-batch001-rejected-attempts.json",
+      "accepted_count_contribution": 0
+    },
+    {
+      "attempt": 2,
+      "master_sha256": "c2e25378edfccb2d28e3ce238aa20909e0eb5e65b2319c46d3a2bac59d2b38a2",
+      "evidence": "../../production/rejected/v4-002/376-attempt002/disposition.json",
+      "accepted_count_contribution": 0
+    },
+    {
+      "attempt": 3,
+      "master_sha256": "17ae383dd71b6c0130dde6c02a8ae114b888191631c26ae6f15d472ebf744a29",
+      "evidence": "../../production/rejected/v4-003/376-attempt003/disposition.json",
+      "accepted_count_contribution": 0,
+      "resolution_in_current_pixels": "The isolated dark backdrop is replaced with a legible exterior garden, receding reeds and distant sky; rain now has visible water disturbances and weathered surface relationships. Prior rejected bytes remain archived."
+    }
+  ]
+}
