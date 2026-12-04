@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "404",
+  "attempt": 1,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-0fb05db4-391e-4b82-acc9-2b247a7b2f55.png",
+  "native_sha256": "3ba5058cb051075e10b0e8f49fe5d5e0e4f4bd9034929ea2b5e47c2b07220c4e",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2444669,
+  "reason": "Large closed wall and step masses read as solid extruded architecture with paper grain. Sky gaps and angular rhythm are promising, but unmistakably thin returned sheet edges and hollow fold ends must replace the solid-block reading before a production candidate is prepared.",
+  "local_native_archive": "build/artwork-rejections/404-attempt001/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt002 recomposition and review it afresh."
+}

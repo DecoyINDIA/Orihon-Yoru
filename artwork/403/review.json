@@ -1,0 +1,392 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "403",
+  "scene_title": "After the Applause",
+  "attempt": 3,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after explicitly authorized individual, framing and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "1a21304eedfc0b18193ba640df6dfef15de75c5e49c9dddbb3a55ed2173b4a84"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "scene_ids": [
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "attempts": [
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "native_images_directly_viewed": 5,
+        "actual_thumbnails_directly_viewed": 5,
+        "crop_comparison_pngs_directly_viewed": 15,
+        "total_directly_viewed_image_files": 25,
+        "source_or_status_changes_made": false,
+        "prompts_read": false,
+        "creator_assessments_read": false
+      },
+      "independence": "Reviewer did not propose, generate, edit or perform creator review of 401–405, and did not inspect their earlier attempts. Prior collection context is inherited, so this is creation-independent rather than blind. Native images, actual thumbnails and every required crop were inspected before prompts or creator assessments; neither was subsequently needed.",
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "2a8498efdd2ab5e8a82e127f35a872f06e585426342649e8892f9c8d498127a7"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+      "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "dbe6781e4463fc22b3b6208581c5cd5fc1d3be3933eaeb7591e4272bd7cb2ffe",
+      "independent_of_concept": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1957484,
+      "sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1382268,
+      "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 46758,
+      "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Open triangular seat backs, thin returned chair lips, folded balcony faces and large canopy creases make the theatre visibly built from paper sheets.",
+    "overall_composition": "Concentric carmine rows lead to a complete dark oval stage, while an angled aisle and close chair backs lead from the foreground. The upper-left canopy interrupts the stellar opening.",
+    "material_craftsmanship": "Seat edges and hollow backs remain thin and matte. The stage face is more solid-looking than the seats, so the rows and balcony supply the clearest construction evidence.",
+    "colour_sophistication": "Muted carmine against cool graphite creates a restrained theatrical palette without a glowing lamp or gold highlight. Cool residual stage light stays local.",
+    "spatial_relationships": "Very large near chair backs, curving middle rows, the stage and distant dim tiers create a strong scale gradient and oblique interior viewpoint.",
+    "emotional_impact": "An empty theatre and one abandoned blank folded programme evoke the quiet after a communal event. The scene is fictional and does not record an actual performance.",
+    "originality": "An original imagined open-air theatre was generated without architectural reference photographs, copied venue design or a named cultural location.",
+    "visual_storytelling": "The still lit stage, empty rows and single blank programme suggest aftermath through absence. No roof motion, functioning theatre system or exact event chronology is asserted.",
+    "after_dark_identity": "A dark open stellar sky, dim rear rows and cooler localized stage light establish night after activity. This is more than a uniformly dark material grade.",
+    "wallpaper_functionality": "The entire oval stage, programme and surrounding seating relationships survive all actual crops. The actual thumbnail preserves the curved composition and programme as a small pale fold.",
+    "artistic_distinction": "Repeated chair folds create a human-scale rhythm around an empty centre. The viewpoint lets the viewer occupy the absent audience rather than look at an isolated object.",
+    "collection_contribution": "Adds a public performance space, strong carmine seating rhythm and occupied foreground. It still contains a quiet stellar upper area and an architectural setting, which remain broader collection motifs."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch007/403-attempt003/report.json",
+    "crop_report_sha256": "4a5ae69f7e0c975abd823f368546c2787b19427d8881ebafa7b655821182af38",
+    "source_sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+    "metadata_sha256_at_render": "7aa04d3683aa38edd8478c01a97ea4dd5fa7ffe1580ff4d1fe1cfe43ecfcdf6b",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "403-9x16-comparison.png",
+        "sha256": "d27b35c3595c8b7350229b39aeb2c060574cf3a303231c6c125a50b70c720d6b",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "403-9x20-comparison.png",
+        "sha256": "1dd776a03440a97152bc5c04e5bb434dd091cef36e82179326fde2fc618f8ccd",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "403-9x22-comparison.png",
+        "sha256": "0de383b72bd03e3455bca3ca64e01afea26d6dc2f61b2f0712a4c5ee25e661d4",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The full stage oval and blank programme survive with clear lateral space. Secondary canopy extent and the nearest chair backs are cropped as continuing architecture, not a principal silhouette defect.",
+      "9:20": "Near-native framing retains the complete stage and long foreground aisle, with close seat backs and canopy intentionally continuing outside the frame.",
+      "9:22": "The whole oval stage remains inside the sides with visible breathing room, resolving the first attempt’s clipping issue. The programme and key curved seating rows remain readable."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail keeps the complete oval stage, recognizable folded chair rows, upper balcony and a small blank pale programme. Remote seats merge into a deliberate dark band.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Historical provisional crop report; only approval text changes, with identical artwork bytes and focal point."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.3497905092592593
+  },
+  "reservations": [
+    "The cylindrical stage face can read as a solid card maquette; the thin seats and balcony carry stronger paper evidence.",
+    "The programme is a small secondary pale mark at thumbnail size and has no text.",
+    "Dense lower chair rows can compete with some icon arrangements.",
+    "Dark rear rows may merge on a dim display; no OLED or physical screen measurement was made.",
+    "The off-frame stage illumination is implied, not a physically validated lighting setup.",
+    "A quiet star field still occupies much of the upper frame despite the asymmetrical canopy.",
+    "The programme is deliberately a small detail and may not be identified immediately in a gallery grid.",
+    "Repeated seats make the lower region visually busy, and some foreground units read as continuous folded ribbons.",
+    "The darkest distant rows lose construction detail at small size, though the overall room geometry remains readable.",
+    "The circular stage surface is more solid and model-like than the strongly folded seating; paper identity is carried primarily by seats and overhead planes.",
+    "The lower seating pattern is active for home-screen icons. The little programme is secondary and small at thumbnail scale.",
+    "Dark far seats merge at thumbnail scale, while the closest foreground seats intentionally continue beyond the frame.",
+    "An open amphitheatre and stars are an invented setting, not a claim about a specific building or event."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "7c517b054443add45d34767fb82077e1919e9a5043264aab0dddaf07d380b216",
+  "required_next_step": "Root publishes the validated art batch. Physical-device limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "9ecf632986e0103a1570cd6dcc82d033aff352fe0ac4a09a99cd2dc36600b408",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "143de03cfd612376611471e7e6db970795a26dc1a1fa91523623ab940c4e9f6c",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The cylindrical stage face can read as a solid card maquette; the thin seats and balcony carry stronger paper evidence.",
+    "The programme is a small secondary pale mark at thumbnail size and has no text.",
+    "Dense lower chair rows can compete with some icon arrangements.",
+    "Dark rear rows may merge on a dim display; no OLED or physical screen measurement was made.",
+    "The off-frame stage illumination is implied, not a physically validated lighting setup.",
+    "A quiet star field still occupies much of the upper frame despite the asymmetrical canopy."
+  ],
+  "android_review_reservations": [
+    "The programme is deliberately a small detail and may not be identified immediately in a gallery grid.",
+    "Repeated seats make the lower region visually busy, and some foreground units read as continuous folded ribbons.",
+    "The darkest distant rows lose construction detail at small size, though the overall room geometry remains readable."
+  ],
+  "root_review_reservations": [
+    "The circular stage surface is more solid and model-like than the strongly folded seating; paper identity is carried primarily by seats and overhead planes.",
+    "The lower seating pattern is active for home-screen icons. The little programme is secondary and small at thumbnail scale.",
+    "Dark far seats merge at thumbnail scale, while the closest foreground seats intentionally continue beyond the frame.",
+    "An open amphitheatre and stars are an invented setting, not a claim about a specific building or event."
+  ],
+  "criteria_scope": "The original twelve criterion entries are historical creator observations. Root and android retain separately authored assessments in unchanged source records. For405, the final higher framing supersedes the centred layout only; earlier observations are not rewritten as if that framing had been inspected originally.",
+  "collection_review": {
+    "file": "catalogue/v4-batch007-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch007-root-overview.json",
+      "sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch007-independent-review.json",
+      "sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e"
+    },
+    "scope": "Root inspected four overviews and32selected pairs; the creation-independent android reviewer inspected four overviews and44pairs. No new sheet viewing is claimed by this integrator."
+  }
+}

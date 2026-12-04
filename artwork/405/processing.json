@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "scene_id": "405",
+  "attempt": 1,
+  "processor": "art_review_pipeline",
+  "creative_author": "art_review_pipeline",
+  "source_filename": "exec-e46657ed-e1f2-42df-9839-db79155b8eb2.png",
+  "source_sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+  "master_is_exact_source_bytes": true,
+  "master_resized_or_upscaled": false,
+  "local_creative_pixel_edit": false,
+  "ingestion_tool": "tools/artwork/ingest_candidate.py",
+  "ingestion_tool_sha256": "3433188dc3e2c33f7af35784b3ed84b28918f2363d308a7718ceb67ba78fd2fa",
+  "metadata_sha256_at_provisional_ingestion": "7f6b0de96b8ab8a00151f61c5bde1502219c6965ece34bd20ce4da85359f94ae",
+  "prompt_sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1972346,
+      "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1318074,
+      "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 63548,
+      "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df"
+    }
+  },
+  "wallpaper_decoded_rgba_equals_master": true,
+  "decoded_rgba_sha256": "72616b8a271625c20063b179cc8cdce189f8cb8715e40c2dfa4ed675ea4d90e3",
+  "thumbnail_comparison": {
+    "recipe": "Native fitted within 360x800 using LANCZOS, then quality95 WebP",
+    "decoded_rgb_mean_absolute_difference": 1.2092858796296297,
+    "role": "Correspondence and encoding diagnostic, not an artistic score."
+  },
+  "crop_report": "build/reports/v4-crops/batch007/405-attempt001/report.json",
+  "crop_report_sha256": "e6004444f56d1a8d831b45d1f1939089627fecdf4522bb74680bf4b678973369",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "approval": "Historical deterministic ingestion record. Processing does not grant artistic approval; review.json records the current authorized decision.",
+  "catalogue_entry_added_at_ingestion": false,
+  "authorized_focal_adjustment_after_ingestion": {
+    "previous_focal_point": [
+      0.5,
+      0.5
+    ],
+    "approved_focal_point": [
+      0.5,
+      0.42
+    ],
+    "image_bytes_changed": false,
+    "decision_by": "root",
+    "independent_framing_challenger": "android_recovery_review",
+    "trial_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+    "trial_report_sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb",
+    "root_evidence": {
+      "file": "independent-review-root.json",
+      "sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890"
+    },
+    "independent_evidence": {
+      "file": "independent-framing-review.json",
+      "sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52"
+    },
+    "scope": "Only the app viewport focal point changes. The inspected master, wallpaper, thumbnail and historical centred evidence remain byte-identical."
+  }
+}

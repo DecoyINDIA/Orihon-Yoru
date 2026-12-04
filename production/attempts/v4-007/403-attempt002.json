@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "403",
+  "attempt": 2,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-ed8315ae-027f-4087-b528-660f99bb6a7c.png",
+  "native_sha256": "61899798b48426a981151eeb914a9d1be3960aac89d96bde34db8773cbca0aa8",
+  "native_dimensions": [
+    1164,
+    1351
+  ],
+  "native_bytes": 2072443,
+  "reason": "The revised subject/framing and more selective lighting improve the concept, but the actual generated canvas is near square rather than9:20. Preserve the improvement and recompose a genuinely tall native; no forced crop, stretch or upscale.",
+  "local_native_archive": "build/artwork-rejections/403-attempt002/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt003 tall-native recomposition and inspect afresh."
+}

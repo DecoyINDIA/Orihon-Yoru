@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "scene_id": "403",
+  "attempt": 3,
+  "recorded_by": "art_review_pipeline",
+  "record_kind": "Exact per-candidate extraction with original shared review scope",
+  "record_basis": "Copied without paraphrasing the candidate entry or shared reviewer fields. This extraction claims no new visual inspection.",
+  "source_report": {
+    "file": "production/evidence/v4-007-independent-android-review.json",
+    "sha256": "56a2bad4157cf9693c6b448d308c17b97bc2e752bb26e59a1d144ab4981ccbbf"
+  },
+  "shared_review_fields": {
+    "schema_version": 1,
+    "completed_at_utc": "2026-12-04T10:04:27.585485+00:00",
+    "reviewer": "/root/android_recovery_review",
+    "role": "Creation-independent actual-pixel reviewer with genuine rejection authority",
+    "independence": "Reviewer did not propose, generate, edit or perform creator review of 401–405, and did not inspect their earlier attempts. Prior collection context is inherited, so this is creation-independent rather than blind. Native images, actual thumbnails and every required crop were inspected before prompts or creator assessments; neither was subsequently needed.",
+    "inspection_order": [
+      "401 master, thumbnail, 9:16, 9:20, 9:22",
+      "402 master, thumbnail, 9:16, 9:20, 9:22",
+      "403 master, thumbnail, 9:16, 9:20, 9:22",
+      "404 master, thumbnail, 9:16, 9:20, 9:22",
+      "405 master, thumbnail, 9:16, 9:20, 9:22"
+    ],
+    "verdict_definition": "Pass means this reviewer found the three visual foundations and practical crop/thumbnail use adequate in the exact inspected version. It is an independent visual opinion with rejection authority, not owner approval, a status promotion, physical-device evidence or a claim of global originality.",
+    "overall_verdict": "All five exact candidate versions pass this independent visual review with the recorded reservations; no mandatory source or focal-point change identified.",
+    "scope": {
+      "scene_ids": [
+        "401",
+        "402",
+        "403",
+        "404",
+        "405"
+      ],
+      "attempts": [
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      "native_images_directly_viewed": 5,
+      "actual_thumbnails_directly_viewed": 5,
+      "crop_comparison_pngs_directly_viewed": 15,
+      "total_directly_viewed_image_files": 25,
+      "source_or_status_changes_made": false,
+      "prompts_read": false,
+      "creator_assessments_read": false
+    },
+    "foundations_reviewed": [
+      "Structural folded-paper craft",
+      "Whole composition and emotional distinction",
+      "Meaningful After Dark identity"
+    ],
+    "additional_review_scope": [
+      "Anatomy or geometry",
+      "9:16, 9:20 and 9:22 crop viability",
+      "Actual thumbnail readability",
+      "Displayed dark detail",
+      "Long-term wallpaper composition",
+      "Distinct expression within inherited collection context"
+    ],
+    "input_handoff": {
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/candidate-review-inputs-401-405.json",
+      "sha256": "63d3256ef1c91f5fe8cde6bfcc7d1133c51f97db81668ea9fa53d97554f9a7fd"
+    },
+    "supporting_visual_notes": {
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/independent-android-review-401-405-notes.json",
+      "sha256": "a72e0993557e706e9dd76ce486d42aaa673cdae16931042efb11e92e15298ee8"
+    },
+    "technical_checks": {
+      "frozen_image_and_crop_report_hashes_verified": 35,
+      "additional_metadata_hashes_verified": 5,
+      "all_native_dimensions": [
+        841,
+        1870
+      ],
+      "all_actual_thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "all_master_wallpaper_decoded_rgba_pairs_equal": true,
+      "all_current_focal_points": [
+        0.5,
+        0.5
+      ],
+      "all_15_crop_rectangles_match_independent_center_crop_calculation": true,
+      "all_15_current_center_image_panel_pairs_pixel_identical": true,
+      "all_crop_render_scales_below_one": true,
+      "limitation": "These checks bind the inspected assets and technical crops. They do not prove an original generation pipeline or execute Android Canvas/OEM wallpaper rendering."
+    },
+    "cross_candidate_reservations": [
+      "404 has the most understated After Dark signal: sparse stars in narrow gaps remain visible but are less immediate in the thumbnail.",
+      "405 loses much of its small sky opening in 9:16; the cool shadowed rain setting still reads coherently, with a weaker explicit sky cue.",
+      "These five contain repeated edge rhythms, stars, roots, seats or water folds. That is part of their paper language, but potential UI text/icon competition varies by image."
+    ],
+    "limits": [
+      "No owner approval, metadata promotion, catalogue integration, ledger change or publication is made by this review.",
+      "No global originality or legal-clearance claim. This is not a new all-collection pairwise similarity audit.",
+      "The displayed crops are technical Pillow comparisons, not Android screenshots; no device, launcher, clock, icon, OEM crop or physical dark-display test was executed.",
+      "The review assesses visual anatomy and construction, not biological precision, functional radio engineering, physical venue design or single-sheet foldability.",
+      "Passing with reservations is not a perfect-quality score. Further independent or owner review may disagree."
+    ]
+  },
+  "candidate": {
+    "scene_id": "403",
+    "attempt": 3,
+    "title_observed_on_crop": "After the Applause",
+    "verdict": "pass_with_reservations",
+    "required_changes": [],
+    "folded_paper": "The angular folded seats, thin illuminated edges, pleated balcony structure and large bent roof planes establish a constructed paper environment. Repeated modules have enough visible folds and thickness to avoid reading as a merely faceted texture.",
+    "composition_and_emotion": "Concentric red seating directs attention to an empty blue stage; the small pale programme on one seat provides a restrained human trace. The absence of performers and audience gives this architectural scene an effective after-event stillness.",
+    "after_dark": "The open star-filled sky and cool light on the unoccupied stage establish a clear nighttime setting. Night supports the scene's silence and emptiness.",
+    "anatomy_or_geometry": "The stage ellipse, surrounding aisle and successive seat rows remain spatially legible. Some foreground seats read as long joined folded modules, but there is no material tear, detached structure or broken focal shape. This is not a physical venue-plan certification.",
+    "thumbnail": "The actual thumbnail preserves the empty stage, circular red seating and pale programme. The programme is small but visible as a light object; its specific identity is subtler than the main theatre silhouette.",
+    "crops": {
+      "9:16": "The full stage ellipse, programme, approach aisle and clear night opening remain. Cropped foreground seats and outer roof are intentional frame-spanning architecture.",
+      "9:20": "The native spatial sequence from foreground seats through the empty stage to sky is preserved.",
+      "9:22": "The central stage and programme retain margin. Side clipping affects only peripheral rows and architecture, without cutting the focal ellipse."
+    },
+    "dark_detail_and_wallpaper": "The displayed thumbnail retains separation between red seats, blue aisle and stage. Distant seat rows become darker and less distinct; the upper sky is comparatively quiet.",
+    "reservations": [
+      "The programme is deliberately a small detail and may not be identified immediately in a gallery grid.",
+      "Repeated seats make the lower region visually busy, and some foreground units read as continuous folded ribbons.",
+      "The darkest distant rows lose construction detail at small size, though the overall room geometry remains readable."
+    ],
+    "exact_image_bindings": [
+      {
+        "kind": "master.png",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/master.png",
+        "sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+        "bytes": 1957484,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": true,
+        "pixel_coverage": "Direct actual-pixel visual inspection"
+      },
+      {
+        "kind": "wallpaper.webp",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/wallpaper.webp",
+        "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+        "bytes": 1382268,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": false,
+        "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+      },
+      {
+        "kind": "thumbnail.webp",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/thumbnail.webp",
+        "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94",
+        "bytes": 46758,
+        "dimensions": [
+          360,
+          800
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": true,
+        "pixel_coverage": "Direct actual-pixel visual inspection"
+      },
+      {
+        "kind": "9:16 comparison",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x16-comparison.png",
+        "sha256": "d27b35c3595c8b7350229b39aeb2c060574cf3a303231c6c125a50b70c720d6b",
+        "bytes": 741530,
+        "dimensions": [
+          1140,
+          1144
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": true,
+        "pixel_coverage": "Direct actual-pixel visual inspection"
+      },
+      {
+        "kind": "9:20 comparison",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x20-comparison.png",
+        "sha256": "1dd776a03440a97152bc5c04e5bb434dd091cef36e82179326fde2fc618f8ccd",
+        "bytes": 913250,
+        "dimensions": [
+          1140,
+          1384
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": true,
+        "pixel_coverage": "Direct actual-pixel visual inspection"
+      },
+      {
+        "kind": "9:22 comparison",
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x22-comparison.png",
+        "sha256": "0de383b72bd03e3455bca3ca64e01afea26d6dc2f61b2f0712a4c5ee25e661d4",
+        "bytes": 982552,
+        "dimensions": [
+          1140,
+          1504
+        ],
+        "mode": "RGB",
+        "actually_viewed_as_image": true,
+        "pixel_coverage": "Direct actual-pixel visual inspection"
+      }
+    ],
+    "master_wallpaper_decoded_rgba_equal": true,
+    "master_and_wallpaper_decoded_rgba_sha256": "9280620bdb372d2488f8e8c43aaaec11d3591e0488030a7dae3394740b9bf82b",
+    "metadata_hash_checked_without_reading_prompt": "7aa04d3683aa38edd8478c01a97ea4dd5fa7ffe1580ff4d1fe1cfe43ecfcdf6b",
+    "crop_report_binding": {
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/report.json",
+      "sha256": "4a5ae69f7e0c975abd823f368546c2787b19427d8881ebafa7b655821182af38"
+    },
+    "crop_geometry_checks": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "source_rectangle_independently_checked": [
+          0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555557
+        ],
+        "scale": 0.6420927467300832,
+        "upscaled": false,
+        "current_and_center_image_panels_pixel_identical": true
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "source_rectangle_independently_checked": [
+          0.0,
+          0.5555555555555,
+          841.0,
+          1869.4444444444443
+        ],
+        "scale": 0.6420927467300832,
+        "upscaled": false,
+        "current_and_center_image_panels_pixel_identical": true
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "source_rectangle_independently_checked": [
+          38.0,
+          0.0,
+          803.0,
+          1870.0
+        ],
+        "scale": 0.7058823529411765,
+        "upscaled": false,
+        "current_and_center_image_panels_pixel_identical": true
+      }
+    ],
+    "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+  }
+}

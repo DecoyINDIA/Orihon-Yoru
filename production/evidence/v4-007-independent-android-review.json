@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-04T10:04:27.585485+00:00",
+  "reviewer": "/root/android_recovery_review",
+  "role": "Creation-independent actual-pixel reviewer with genuine rejection authority",
+  "independence": "Reviewer did not propose, generate, edit or perform creator review of 401\u2013405, and did not inspect their earlier attempts. Prior collection context is inherited, so this is creation-independent rather than blind. Native images, actual thumbnails and every required crop were inspected before prompts or creator assessments; neither was subsequently needed.",
+  "inspection_order": [
+    "401 master, thumbnail, 9:16, 9:20, 9:22",
+    "402 master, thumbnail, 9:16, 9:20, 9:22",
+    "403 master, thumbnail, 9:16, 9:20, 9:22",
+    "404 master, thumbnail, 9:16, 9:20, 9:22",
+    "405 master, thumbnail, 9:16, 9:20, 9:22"
+  ],
+  "verdict_definition": "Pass means this reviewer found the three visual foundations and practical crop/thumbnail use adequate in the exact inspected version. It is an independent visual opinion with rejection authority, not owner approval, a status promotion, physical-device evidence or a claim of global originality.",
+  "overall_verdict": "All five exact candidate versions pass this independent visual review with the recorded reservations; no mandatory source or focal-point change identified.",
+  "scope": {
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "attempts": [
+      2,
+      3,
+      3,
+      2,
+      1
+    ],
+    "native_images_directly_viewed": 5,
+    "actual_thumbnails_directly_viewed": 5,
+    "crop_comparison_pngs_directly_viewed": 15,
+    "total_directly_viewed_image_files": 25,
+    "source_or_status_changes_made": false,
+    "prompts_read": false,
+    "creator_assessments_read": false
+  },
+  "foundations_reviewed": [
+    "Structural folded-paper craft",
+    "Whole composition and emotional distinction",
+    "Meaningful After Dark identity"
+  ],
+  "additional_review_scope": [
+    "Anatomy or geometry",
+    "9:16, 9:20 and 9:22 crop viability",
+    "Actual thumbnail readability",
+    "Displayed dark detail",
+    "Long-term wallpaper composition",
+    "Distinct expression within inherited collection context"
+  ],
+  "input_handoff": {
+    "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/candidate-review-inputs-401-405.json",
+    "sha256": "63d3256ef1c91f5fe8cde6bfcc7d1133c51f97db81668ea9fa53d97554f9a7fd"
+  },
+  "supporting_visual_notes": {
+    "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/independent-android-review-401-405-notes.json",
+    "sha256": "a72e0993557e706e9dd76ce486d42aaa673cdae16931042efb11e92e15298ee8"
+  },
+  "technical_checks": {
+    "frozen_image_and_crop_report_hashes_verified": 35,
+    "additional_metadata_hashes_verified": 5,
+    "all_native_dimensions": [
+      841,
+      1870
+    ],
+    "all_actual_thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "all_master_wallpaper_decoded_rgba_pairs_equal": true,
+    "all_current_focal_points": [
+      0.5,
+      0.5
+    ],
+    "all_15_crop_rectangles_match_independent_center_crop_calculation": true,
+    "all_15_current_center_image_panel_pairs_pixel_identical": true,
+    "all_crop_render_scales_below_one": true,
+    "limitation": "These checks bind the inspected assets and technical crops. They do not prove an original generation pipeline or execute Android Canvas/OEM wallpaper rendering."
+  },
+  "candidates": [
+    {
+      "scene_id": "401",
+      "attempt": 2,
+      "title_observed_on_crop": "The Listening Plain",
+      "verdict": "pass_with_reservations",
+      "required_changes": [],
+      "folded_paper": "The radial dish pleats, layered rim, triangular receiver and open folded supports make the material structural. The blue landscape also consists of visibly bent matte planes rather than a photographic ground with a paper object inserted.",
+      "composition_and_emotion": "Three progressively smaller dishes create depth and a quiet act of listening beneath a large night sky. The cream focal structure is controlled against the blue field; the retreating pair gives the scene more purpose than a single isolated instrument.",
+      "after_dark": "The broad star field and dark blue land make the night relationship explicit. The dishes face the sky, so that sky has a direct compositional and conceptual role.",
+      "anatomy_or_geometry": "The main dish, supporting planes and receiver remain legible and connected. The distant dishes are intentionally simplified. No material detached-part or broken-silhouette artifact was observed; no claim is made about functional radio engineering.",
+      "thumbnail": "The actual 360\u00d7800 thumbnail retains the cream radial structure and the three-step scale rhythm. The smallest dish becomes a small symbol and its fine construction is no longer inspectable at that size.",
+      "crops": {
+        "9:16": "All three dishes, the complete foreground support and sufficient star field remain. The shorter frame trims only sky and foreground planes, with comfortable subject margins.",
+        "9:20": "Near-native framing preserves the whole array and both the upper sky and lower paper-plane rhythm.",
+        "9:22": "The side reduction leaves the primary dish, support and both distant dishes intact. No sail-like tip or thin support approaches the crop edge critically."
+      },
+      "dark_detail_and_wallpaper": "Blue facets remain separated in the displayed native and thumbnail. Large ground planes provide calmer regions, while the upper sky remains more textured than a plain clock field.",
+      "reservations": [
+        "The dense star field may compete with small upper-screen text; no clock or launcher overlay was executed.",
+        "The low focal subject beneath a large sky is a familiar collection arrangement, though the listening array provides a distinct subject and recession.",
+        "The smallest dish is legible as a distant instrument but cannot carry much construction detail in the thumbnail."
+      ],
+      "exact_image_bindings": [
+        {
+          "kind": "master.png",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/401/master.png",
+          "sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+          "bytes": 2127084,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "wallpaper.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/401/wallpaper.webp",
+          "sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+          "bytes": 1486686,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": false,
+          "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+        },
+        {
+          "kind": "thumbnail.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/401/thumbnail.webp",
+          "sha256": "d469b5468d35d979c4df6fa70dd84d214c7b98613efdcab036bf709ee1badd06",
+          "bytes": 48678,
+          "dimensions": [
+            360,
+            800
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:16 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/401-attempt002/401-9x16-comparison.png",
+          "sha256": "de295d9fec46c0eec2ad314ac0d03ba50fb3beabc4d60bc79df99a1f4e0310a6",
+          "bytes": 794182,
+          "dimensions": [
+            1140,
+            1144
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:20 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/401-attempt002/401-9x20-comparison.png",
+          "sha256": "8016b192d7c670216e3c01b706db1bbb625905bdd3c71262b269efde6d7c00b4",
+          "bytes": 963596,
+          "dimensions": [
+            1140,
+            1384
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:22 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/401-attempt002/401-9x22-comparison.png",
+          "sha256": "cfef84ddfae4c0e1be8229e68997051e6e429f6424ae464969360325544c3358",
+          "bytes": 1047378,
+          "dimensions": [
+            1140,
+            1504
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        }
+      ],
+      "master_wallpaper_decoded_rgba_equal": true,
+      "master_and_wallpaper_decoded_rgba_sha256": "02417db70971d1b7ebe5cceea6abb7d2c48a6494bbfca199c944e42a9e6e3083",
+      "metadata_hash_checked_without_reading_prompt": "bf557f5a1be7fce8737debfd1a88160b9c0c626f477da970e3d7431684779997",
+      "crop_report_binding": {
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/401-attempt002/report.json",
+        "sha256": "a1270ea7a162746cbf610417eb153a75863013d2f13f60632a6a00416c72555f"
+      },
+      "crop_geometry_checks": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555557
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            0.5555555555555,
+            841.0,
+            1869.4444444444443
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "source_rectangle_independently_checked": [
+            38.0,
+            0.0,
+            803.0,
+            1870.0
+          ],
+          "scale": 0.7058823529411765,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        }
+      ],
+      "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+    },
+    {
+      "scene_id": "402",
+      "attempt": 3,
+      "title_observed_on_crop": "A Door Beneath the Grass",
+      "verdict": "pass_with_reservations",
+      "required_changes": [],
+      "folded_paper": "The badger is built from overlapping folded body planes, a sharply folded masked head and small pointed feet. The den walls, dangling roots and ground are equally structural paper, with visible thickness, creases and matte texture.",
+      "composition_and_emotion": "The view from within the burrow makes the animal's pause at the threshold the emotional event. Layered earth and the paw trail guide the eye toward the blue opening without crowding the complete body.",
+      "after_dark": "Stars in the exterior opening, the dark distant grass and the cool light crossing the threshold establish night despite the warm brown interior. The animal's outward attention gives that contrast narrative purpose.",
+      "anatomy_or_geometry": "The broad body, short visible legs, masked head, snout and tail read coherently as a stylized badger. No detached or visibly extra limb was observed. Far-side anatomy is partly occluded, and the claw/print shapes are stylized rather than a scientific gait illustration.",
+      "thumbnail": "The actual thumbnail preserves the head mask, whole body, paw trail and dark blue exterior opening. Individual claws and root tips simplify, but the threshold story survives.",
+      "crops": {
+        "9:16": "The whole badger, all three visible paw impressions and the star-bearing exterior opening remain. The trimmed upper/lower layers still form a coherent den.",
+        "9:20": "The complete native composition is effectively preserved, including roots and the foreground trail.",
+        "9:22": "The side reduction leaves clear space around the tail, snout, feet and opening. Peripheral den folds continue beyond the border intentionally."
+      },
+      "dark_detail_and_wallpaper": "The animal and blue threshold remain distinct from the darker cavity. The broad brown planes are moderately lit rather than near-black; upper folds add texture around potential clock areas.",
+      "reservations": [
+        "The three paw impressions have a regular, almost stamped quality. They work as a stylized trail but are not a precise natural gait.",
+        "Warm layered framing occupies much of the image; the cool exterior opening is important to preserving the night reading.",
+        "Fine claws, roots and distant grass lose detail at thumbnail size, while the primary silhouette remains clear."
+      ],
+      "exact_image_bindings": [
+        {
+          "kind": "master.png",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/402/master.png",
+          "sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+          "bytes": 2019999,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "wallpaper.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/402/wallpaper.webp",
+          "sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+          "bytes": 1381184,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": false,
+          "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+        },
+        {
+          "kind": "thumbnail.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/402/thumbnail.webp",
+          "sha256": "3a0b09ecd3816bb1ba47601848c6851f2041f6c5704382241adaaba054a622c8",
+          "bytes": 57042,
+          "dimensions": [
+            360,
+            800
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:16 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/402-attempt003/402-9x16-comparison.png",
+          "sha256": "86eb926ab4d44e1e20ede7e80a8b20d08b5a49b8b9bb1517dbf3091a6d5af85c",
+          "bytes": 786485,
+          "dimensions": [
+            1140,
+            1144
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:20 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/402-attempt003/402-9x20-comparison.png",
+          "sha256": "fcd54149aa7265d1bcaf8cd92047b9dbaff9728daa146cdca841e923ccabc2f9",
+          "bytes": 939385,
+          "dimensions": [
+            1140,
+            1384
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:22 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/402-attempt003/402-9x22-comparison.png",
+          "sha256": "6f2275e6ff6e629f57502be09a9795a53586528c5799be92c03d64f9012b50f9",
+          "bytes": 1022170,
+          "dimensions": [
+            1140,
+            1504
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        }
+      ],
+      "master_wallpaper_decoded_rgba_equal": true,
+      "master_and_wallpaper_decoded_rgba_sha256": "e1dc2f6fa80c7696fc8bb51c1776ab887d824bef0d0c95a9a4fe4444cd65526a",
+      "metadata_hash_checked_without_reading_prompt": "7a2ac311f3814ed1324aebd6ccd9430f490c57f62b47f2bcad1398ab82754004",
+      "crop_report_binding": {
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/402-attempt003/report.json",
+        "sha256": "60633be3a0e0b3607f755540c411d4fc8e48819e51e8450d8f1b1a0667527398"
+      },
+      "crop_geometry_checks": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555557
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            0.5555555555555,
+            841.0,
+            1869.4444444444443
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "source_rectangle_independently_checked": [
+            38.0,
+            0.0,
+            803.0,
+            1870.0
+          ],
+          "scale": 0.7058823529411765,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        }
+      ],
+      "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+    },
+    {
+      "scene_id": "403",
+      "attempt": 3,
+      "title_observed_on_crop": "After the Applause",
+      "verdict": "pass_with_reservations",
+      "required_changes": [],
+      "folded_paper": "The angular folded seats, thin illuminated edges, pleated balcony structure and large bent roof planes establish a constructed paper environment. Repeated modules have enough visible folds and thickness to avoid reading as a merely faceted texture.",
+      "composition_and_emotion": "Concentric red seating directs attention to an empty blue stage; the small pale programme on one seat provides a restrained human trace. The absence of performers and audience gives this architectural scene an effective after-event stillness.",
+      "after_dark": "The open star-filled sky and cool light on the unoccupied stage establish a clear nighttime setting. Night supports the scene's silence and emptiness.",
+      "anatomy_or_geometry": "The stage ellipse, surrounding aisle and successive seat rows remain spatially legible. Some foreground seats read as long joined folded modules, but there is no material tear, detached structure or broken focal shape. This is not a physical venue-plan certification.",
+      "thumbnail": "The actual thumbnail preserves the empty stage, circular red seating and pale programme. The programme is small but visible as a light object; its specific identity is subtler than the main theatre silhouette.",
+      "crops": {
+        "9:16": "The full stage ellipse, programme, approach aisle and clear night opening remain. Cropped foreground seats and outer roof are intentional frame-spanning architecture.",
+        "9:20": "The native spatial sequence from foreground seats through the empty stage to sky is preserved.",
+        "9:22": "The central stage and programme retain margin. Side clipping affects only peripheral rows and architecture, without cutting the focal ellipse."
+      },
+      "dark_detail_and_wallpaper": "The displayed thumbnail retains separation between red seats, blue aisle and stage. Distant seat rows become darker and less distinct; the upper sky is comparatively quiet.",
+      "reservations": [
+        "The programme is deliberately a small detail and may not be identified immediately in a gallery grid.",
+        "Repeated seats make the lower region visually busy, and some foreground units read as continuous folded ribbons.",
+        "The darkest distant rows lose construction detail at small size, though the overall room geometry remains readable."
+      ],
+      "exact_image_bindings": [
+        {
+          "kind": "master.png",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/master.png",
+          "sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+          "bytes": 1957484,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "wallpaper.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/wallpaper.webp",
+          "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+          "bytes": 1382268,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": false,
+          "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+        },
+        {
+          "kind": "thumbnail.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/403/thumbnail.webp",
+          "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94",
+          "bytes": 46758,
+          "dimensions": [
+            360,
+            800
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:16 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x16-comparison.png",
+          "sha256": "d27b35c3595c8b7350229b39aeb2c060574cf3a303231c6c125a50b70c720d6b",
+          "bytes": 741530,
+          "dimensions": [
+            1140,
+            1144
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:20 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x20-comparison.png",
+          "sha256": "1dd776a03440a97152bc5c04e5bb434dd091cef36e82179326fde2fc618f8ccd",
+          "bytes": 913250,
+          "dimensions": [
+            1140,
+            1384
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:22 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/403-9x22-comparison.png",
+          "sha256": "0de383b72bd03e3455bca3ca64e01afea26d6dc2f61b2f0712a4c5ee25e661d4",
+          "bytes": 982552,
+          "dimensions": [
+            1140,
+            1504
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        }
+      ],
+      "master_wallpaper_decoded_rgba_equal": true,
+      "master_and_wallpaper_decoded_rgba_sha256": "9280620bdb372d2488f8e8c43aaaec11d3591e0488030a7dae3394740b9bf82b",
+      "metadata_hash_checked_without_reading_prompt": "7aa04d3683aa38edd8478c01a97ea4dd5fa7ffe1580ff4d1fe1cfe43ecfcdf6b",
+      "crop_report_binding": {
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/403-attempt003/report.json",
+        "sha256": "4a5ae69f7e0c975abd823f368546c2787b19427d8881ebafa7b655821182af38"
+      },
+      "crop_geometry_checks": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555557
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            0.5555555555555,
+            841.0,
+            1869.4444444444443
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "source_rectangle_independently_checked": [
+            38.0,
+            0.0,
+            803.0,
+            1870.0
+          ],
+          "scale": 0.7058823529411765,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        }
+      ],
+      "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+    },
+    {
+      "scene_id": "404",
+      "attempt": 2,
+      "title_observed_on_crop": "The Night Between the Folds",
+      "verdict": "pass_with_reservations",
+      "required_changes": [],
+      "folded_paper": "Thin pale edges, visible folded returns, gentle bend radii and matte grain make the grey structures read as paper/card sheets. Their overlapping depth and the long foreground turn are the subject itself.",
+      "composition_and_emotion": "The alternating planes create a controlled abstract passage through light edges and deep gaps. Its restraint and absence of a literal hero subject add a different register to the collection. The visual path remains coherent without the title.",
+      "after_dark": "Night occupies the narrow negative spaces between the folds, with distinct stars visible through those openings. The folds shape access to that dark space, giving the sky a compositional role. This is the most understated night identity of the five, and it relies on those apertures remaining visible.",
+      "anatomy_or_geometry": "The interleaved bands, folded returns and alternating front/back surfaces remain visually coherent as an abstract construction. No single-sheet foldability or physical architectural feasibility is claimed.",
+      "thumbnail": "The actual thumbnail preserves the main turns and thin paper edges. The tiny stars are less assertive at this size, so the image reads first as a grey folded structure and only then as a night-space abstraction.",
+      "crops": {
+        "9:16": "The central star-bearing opening, smaller lower gaps and long foreground turn all remain. The crop reduces peripheral planes rather than removing the composition's organizing path.",
+        "9:20": "The full sequence of folds and dark apertures is effectively unchanged.",
+        "9:22": "Some frame-spanning left return edges are cropped, but the main zigzag depth and star openings survive. There is no discrete hero silhouette requiring a complete outer boundary."
+      },
+      "dark_detail_and_wallpaper": "Subtle grey surface differences remain visible in the displayed files, with bright paper edges providing depth. Several strong light/dark boundaries cross potential text and icon regions.",
+      "reservations": [
+        "The night reading is quiet and less immediate in the thumbnail; it depends on sparse stars in narrow openings rather than a broad night landscape.",
+        "The grey palette can suggest an architectural model at first glance. Thin white edges and matte fibre-like texture establish the paper reading at native size.",
+        "Bright folds traverse possible UI areas; these technical crops do not prove universal clock or icon contrast."
+      ],
+      "exact_image_bindings": [
+        {
+          "kind": "master.png",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/404/master.png",
+          "sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+          "bytes": 2057261,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "wallpaper.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/404/wallpaper.webp",
+          "sha256": "23d05f19652373f20d8f9d81173d1ddf6204cbef37001dcc13f6856a7879f3db",
+          "bytes": 1349678,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": false,
+          "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+        },
+        {
+          "kind": "thumbnail.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/404/thumbnail.webp",
+          "sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9",
+          "bytes": 35034,
+          "dimensions": [
+            360,
+            800
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:16 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/404-attempt002/404-9x16-comparison.png",
+          "sha256": "fe87e352cd788714b1b7e525b8ed7967cc9fa49d70488fdb182853d72f3a51a4",
+          "bytes": 760445,
+          "dimensions": [
+            1140,
+            1144
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:20 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/404-attempt002/404-9x20-comparison.png",
+          "sha256": "7cc2717903fcb7e956c746b0fbad592d25155c11eac81cda8d33a7391228b895",
+          "bytes": 938171,
+          "dimensions": [
+            1140,
+            1384
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:22 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/404-attempt002/404-9x22-comparison.png",
+          "sha256": "d136410303c01ed73f6a0d43595ebb9d3b9c91dce330f87af5a9372342ee151c",
+          "bytes": 1009612,
+          "dimensions": [
+            1140,
+            1504
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        }
+      ],
+      "master_wallpaper_decoded_rgba_equal": true,
+      "master_and_wallpaper_decoded_rgba_sha256": "a4d0d0a7856f65b7c541c605fdb6c3f85a975a17f531aac4a44ff4dd541ab1e8",
+      "metadata_hash_checked_without_reading_prompt": "4b2ac100f64b49c80284e891e823fb0e35f19896efa0fe0917e999cc5a4d54d1",
+      "crop_report_binding": {
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/404-attempt002/report.json",
+        "sha256": "966c7df752f406470d87061c46d8c0ae534f319ac90d7679507675b4568617b0"
+      },
+      "crop_geometry_checks": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555557
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            0.5555555555555,
+            841.0,
+            1869.4444444444443
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "source_rectangle_independently_checked": [
+            38.0,
+            0.0,
+            803.0,
+            1870.0
+          ],
+          "scale": 0.7058823529411765,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        }
+      ],
+      "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+    },
+    {
+      "scene_id": "405",
+      "attempt": 1,
+      "title_observed_on_crop": "A Smaller Kind of Voyage",
+      "verdict": "pass_with_reservations",
+      "required_changes": [],
+      "folded_paper": "The boat's doubled rim, triangular centre and crisp hull are explicit folded paper. The channel, walls and repeated water crests continue that material language, with wet edge highlights linking the scene.",
+      "composition_and_emotion": "A single red boat carries the color emphasis through a cool, curving urban channel. The receding bend, large foreground folds and rain create a small, vulnerable journey rather than a static object portrait.",
+      "after_dark": "The dark narrow sky, deeply shadowed walls and cool wet highlights read as a nocturnal rain scene. In the shortest crop the sky becomes much smaller, so night rests more heavily on the whole alley's tonal and lighting treatment.",
+      "anatomy_or_geometry": "The boat remains a coherent continuous folded form with intact tips and rim. The angular water is a deliberate paper metaphor, not a fluid simulation; no broken hull or material contact artifact was observed.",
+      "thumbnail": "The actual thumbnail preserves the red boat, curved route and strong paper-water rhythm. The finest rain marks and distant sky points diminish, while the main scene remains immediately recognizable.",
+      "crops": {
+        "9:16": "The entire boat has comfortable margins and the channel's bend remains. Much of the already small upper sky is removed, leaving a short dark opening; this is the principal crop reservation, although the cool shadowed rain setting remains coherent.",
+        "9:20": "The near-native framing retains the full sky slit, boat and long foreground channel.",
+        "9:22": "The boat's tips and hull remain well within the side boundaries. The taller channel and overhead walls maintain the same recession and mood."
+      },
+      "dark_detail_and_wallpaper": "The red hull separates strongly from the blue channel in native and thumbnail. The far walls become very dark, while repeated bright crests make the lower image more textured than the upper corridor.",
+      "reservations": [
+        "The 9:16 crop weakens the explicit sky cue; its night identity depends more on the shadowed cool environment than on visible stars.",
+        "The small red paper boat is a familiar motif. Its specific folded channel, rain and curved urban viewpoint provide the distinct expression here.",
+        "The repeated bright water edges can compete with lower-screen icons, and the finest rain detail is reduced in the thumbnail."
+      ],
+      "exact_image_bindings": [
+        {
+          "kind": "master.png",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/master.png",
+          "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+          "bytes": 1972346,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "wallpaper.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/wallpaper.webp",
+          "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+          "bytes": 1318074,
+          "dimensions": [
+            841,
+            1870
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": false,
+          "pixel_coverage": "Decoded RGBA equality with the directly inspected native master; not separately displayed"
+        },
+        {
+          "kind": "thumbnail.webp",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/thumbnail.webp",
+          "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df",
+          "bytes": 63548,
+          "dimensions": [
+            360,
+            800
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:16 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001/405-9x16-comparison.png",
+          "sha256": "31b5de19bc464c7e465aa5fa19f7f07ca516a593ab620f6cef3fb048b0f6d3f7",
+          "bytes": 791508,
+          "dimensions": [
+            1140,
+            1144
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:20 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001/405-9x20-comparison.png",
+          "sha256": "f254a3c01f8860ab0bb4e8ee990b83eff24bb0a41e987259ef49ddcc454c8380",
+          "bytes": 940931,
+          "dimensions": [
+            1140,
+            1384
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        },
+        {
+          "kind": "9:22 comparison",
+          "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001/405-9x22-comparison.png",
+          "sha256": "ad3e27355b890a833ab66b0f155fdab38a56def68324aa58d64b6d308add3722",
+          "bytes": 1014977,
+          "dimensions": [
+            1140,
+            1504
+          ],
+          "mode": "RGB",
+          "actually_viewed_as_image": true,
+          "pixel_coverage": "Direct actual-pixel visual inspection"
+        }
+      ],
+      "master_wallpaper_decoded_rgba_equal": true,
+      "master_and_wallpaper_decoded_rgba_sha256": "72616b8a271625c20063b179cc8cdce189f8cb8715e40c2dfa4ed675ea4d90e3",
+      "metadata_hash_checked_without_reading_prompt": "7f6b0de96b8ab8a00151f61c5bde1502219c6965ece34bd20ce4da85359f94ae",
+      "crop_report_binding": {
+        "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001/report.json",
+        "sha256": "e6004444f56d1a8d831b45d1f1939089627fecdf4522bb74680bf4b678973369"
+      },
+      "crop_geometry_checks": [
+        {
+          "aspect_ratio": "9:16",
+          "viewport": [
+            540,
+            960
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555557
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:20",
+          "viewport": [
+            540,
+            1200
+          ],
+          "source_rectangle_independently_checked": [
+            0.0,
+            0.5555555555555,
+            841.0,
+            1869.4444444444443
+          ],
+          "scale": 0.6420927467300832,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        },
+        {
+          "aspect_ratio": "9:22",
+          "viewport": [
+            540,
+            1320
+          ],
+          "source_rectangle_independently_checked": [
+            38.0,
+            0.0,
+            803.0,
+            1870.0
+          ],
+          "scale": 0.7058823529411765,
+          "upscaled": false,
+          "current_and_center_image_panels_pixel_identical": true
+        }
+      ],
+      "crop_renderer_limitation": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "crop_device_limitation": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled."
+    }
+  ],
+  "cross_candidate_reservations": [
+    "404 has the most understated After Dark signal: sparse stars in narrow gaps remain visible but are less immediate in the thumbnail.",
+    "405 loses much of its small sky opening in 9:16; the cool shadowed rain setting still reads coherently, with a weaker explicit sky cue.",
+    "These five contain repeated edge rhythms, stars, roots, seats or water folds. That is part of their paper language, but potential UI text/icon competition varies by image."
+  ],
+  "limits": [
+    "No owner approval, metadata promotion, catalogue integration, ledger change or publication is made by this review.",
+    "No global originality or legal-clearance claim. This is not a new all-collection pairwise similarity audit.",
+    "The displayed crops are technical Pillow comparisons, not Android screenshots; no device, launcher, clock, icon, OEM crop or physical dark-display test was executed.",
+    "The review assesses visual anatomy and construction, not biological precision, functional radio engineering, physical venue design or single-sheet foldability.",
+    "Passing with reservations is not a perfect-quality score. Further independent or owner review may disagree."
+  ]
+}

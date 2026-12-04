@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-006",
+  "status": "published_verified",
+  "remote_commit": "0083532efff4e57418427df7fe4bd19657db3a2a",
+  "parent": "ae6521593bf72e0bc63c60579a241caad2514f9e",
+  "tree": "b091ce43c93c1ff66dacd5e75d1336d47d423790",
+  "remote_url": "https://github.com/DecoyINDIA/Orihon-Yoru/commit/0083532efff4e57418427df7fe4bd19657db3a2a",
+  "verified_at_utc": "2026-12-04T10:35:55.137826+00:00",
+  "accepted_scene_ids": [
+    "396",
+    "397",
+    "398",
+    "399",
+    "400"
+  ],
+  "accepted_in_batch": 5,
+  "accepted_collection_count": 39,
+  "remaining_to730": 691,
+  "changed_paths_verified": 84,
+  "selected_paths_verified": 97,
+  "selected_paths_already_present_unchanged": 13,
+  "changed_image_files_verified_and_decoded": 15,
+  "prior34_catalogue_entries_unchanged": true,
+  "manifest_sha256": "837101336c4be658280cefee7cf7decfd7539d3baebf2f8e40b24871a5ae0d1f",
+  "full_local_fetch_audit_sha256": "e1d4ff09f867f850c817635f69640f82e4e473ec688df98f59303dc1ba3dbcd4",
+  "integrity": "Fetched commit/tree/parent and exact changed path set match the frozen publication. All changed bytes and SHA-256 values, all94 selected art inventory entries and all15 decoded images match.",
+  "protected013_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "production_release_ready": false,
+  "current_39_artwork_device_verification": "pending"
+}

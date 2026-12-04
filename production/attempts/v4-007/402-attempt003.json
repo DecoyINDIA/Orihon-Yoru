@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "402",
+  "attempt": 3,
+  "title": "A Door Beneath the Grass",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-ef73db29-5eca-4e5a-95ad-fa580fb6a3aa.png",
+  "native_sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2019999,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "original_prompt": {
+    "file": "production/research/v4-007-prompts/402-attempt001.txt",
+    "sha256": "034e0be7e9781c3b7cde509a4ae3ee5a4c8687844a5807bceafda80b128161ad"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "0b2ee924042c4fe04db21237edd7adfa2fbc968b20a263b5bf6bfeeafc2782d3",
+    "original_record": "production/research/v4-007-prompts/402-attempt003.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/402/provenance.json",
+    "sha256": "f0ba94f8af350b357a83ed69c3c536d6f8445efa3fecc037446ceba73322a1e7"
+  },
+  "processing": {
+    "file": "artwork/402/processing.json",
+    "sha256": "9b9a13222befaf6cf0bdb19dc2ccf20cb692f8fa28ff095acc498ff99256101e"
+  },
+  "creator_review": {
+    "file": "artwork/402/creator-review.json",
+    "sha256": "d2792f8e5445c1a232eef1b4e657271cea84467132e151b7e4e9207ac72e9018",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/402/review.json",
+    "sha256": "6951773d5789a47def0184812ca21a3684021895b0fab95ae4436c85b9636034",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "direct_edit_input": {
+    "attempt": 2,
+    "source_filename": "exec-93375940-b8de-4bac-9904-e2693b64a9d0.png",
+    "sha256": "071f78b35cbe9db2e9dc1d027c4c30317f0cdcd9fd03419e1c3d8eb3f2fc2cfc",
+    "dimensions": [
+      1167,
+      1347
+    ],
+    "bytes": 2126288,
+    "local_archive": "build/artwork-rejections/402-attempt002/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-007/402-attempt002/disposition.json",
+    "rejection_record_sha256": "ba3867030d9c9178dee620cd8cf63d8b6c0d408925f0ffe4bc641c517e4345ef",
+    "prompt": "production/research/v4-007-prompts/402-attempt002.txt",
+    "prompt_sha256": "43ff2e5a6d6ef04dd501186b3c818298eed3c9607ab07fd5221533d47cd1b84a",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+  },
+  "prior_rejected_attempts": [
+    {
+      "attempt": 1,
+      "source_filename": "exec-d60c5ffd-2e8e-48e9-893c-9c32de977a5a.png",
+      "sha256": "444d5e6f0d2e9e77bdae6fb371ecb1376c61a846c5370c530762e77c16c7374d",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 2810291,
+      "local_archive": "build/artwork-rejections/402-attempt001/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/402-attempt001/disposition.json",
+      "rejection_record_sha256": "749b765e8f0a636277c86dffefbe0e01d7c587cd83a7e3e6f5fded35b5c5f842",
+      "prompt": "production/research/v4-007-prompts/402-attempt001.txt",
+      "prompt_sha256": "034e0be7e9781c3b7cde509a4ae3ee5a4c8687844a5807bceafda80b128161ad",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    },
+    {
+      "attempt": 2,
+      "source_filename": "exec-93375940-b8de-4bac-9904-e2693b64a9d0.png",
+      "sha256": "071f78b35cbe9db2e9dc1d027c4c30317f0cdcd9fd03419e1c3d8eb3f2fc2cfc",
+      "dimensions": [
+        1167,
+        1347
+      ],
+      "bytes": 2126288,
+      "local_archive": "build/artwork-rejections/402-attempt002/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/402-attempt002/disposition.json",
+      "rejection_record_sha256": "ba3867030d9c9178dee620cd8cf63d8b6c0d408925f0ffe4bc641c517e4345ef",
+      "prompt": "production/research/v4-007-prompts/402-attempt002.txt",
+      "prompt_sha256": "43ff2e5a6d6ef04dd501186b3c818298eed3c9607ab07fd5221533d47cd1b84a",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    }
+  ],
+  "independent_root_review": {
+    "file": "artwork/402/independent-review-root.json",
+    "sha256": "7646f3ec10360b4ec313db8a9b6dea9cdef49a682832498eb33ce3a020f5143d",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_android_review": {
+    "file": "artwork/402/independent-review-android.json",
+    "sha256": "50ba5ef5986b8d968cbaf0880bdb61bf34636f9008e2db1ce5789380e3bac04c",
+    "verdict": "pass_with_reservations",
+    "source_report": "production/evidence/v4-007-independent-android-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/402/provisional-records.json",
+    "sha256": "fe4ba387e33980d8e367134fd882885b207f94636dab3345ecc925d59d422ac4"
+  },
+  "final_metadata_sha256": "53c495d6d06b5c578aa85c68912498781a7d6c513601ed5f31554a3f39902da1"
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "batch": "v4-007",
+  "mandate": "YORU-MASTER-004 v4.0",
+  "creator": "art_review_pipeline",
+  "status": "five_current_candidates_creator_reviewed_provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "directive_refresh_record": "production/research/v4-007-directive-refresh.json",
+  "directive_refresh_sha256": "450447d9f9977a273b599013dde81dcc9e34046d4b35feccf641e0e6190d96fd",
+  "curatorial_intent": "Varied scale and spatial viewpoints; smoother paper and structural continuity; no required category quotas. Avoid veined veils, generic low figures beneath empty dark upper fields and routine tiny warm lamps.",
+  "candidates": [
+    {
+      "scene_id": "401",
+      "title": "The Listening Plain",
+      "concept": "Three folded-paper radio dishes listen across an imagined midnight plain.",
+      "critical_traps": "Radial continuous folds and hollow paper trestles; prohibit realistic metal miniature reading.",
+      "references": [
+        {
+          "url": "https://www.gb.nrao.edu/GBTopsdocs/primer/so_what_s_a_radio_telescope.htme",
+          "title": "So What’s a Radio Telescope?",
+          "source_ref": "turn942675052view0",
+          "scope": "NRAO primary text opened and read: parabolic reflectors gather radiation toward a focus, and arrays combine signals. No page images or diagrams opened; no exact real observatory, current station count, radio-night-only claim or physically functional model asserted."
+        }
+      ],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-007-prompts/401-attempt001.txt",
+      "prompt_sha256": "debab40e8147a2ba11fc30991666ccc18051a681636af95f2bf56314250926e2",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-007-prompts/401-attempt002.txt",
+      "current_prompt_sha256": "48b59173aff1380e7be3e4831a130df7c2b0a669ec73175497ea5a253b59a191",
+      "original_prompt_sha256": "debab40e8147a2ba11fc30991666ccc18051a681636af95f2bf56314250926e2",
+      "native_source_filename": "exec-6854a937-886d-4aaf-a19b-7332b7b7a6e9.png",
+      "native_sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-007/401-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-007/401-attempt001/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "402",
+      "title": "A Door Beneath the Grass",
+      "concept": "A paper badger pauses within a root-lined burrow before stepping toward a starry grassland night.",
+      "critical_traps": "Connected body and visible folded face/feet; keep night opening explicit and full animal within crop margins.",
+      "references": [
+        {
+          "url": "https://www.nps.gov/wica/learn/nature/american-badger-taxidea-taxus.htm",
+          "title": "American badger (Taxidea taxus)",
+          "source_ref": "turn942675052view1",
+          "scope": "National Park Service primary page text opened and read: grassland burrows, broad low body, short legs and primarily nocturnal activity. No photographs opened; no exact species pose, reproduction statistics, hunting sequence or quantitative claim used."
+        }
+      ],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-007-prompts/402-attempt001.txt",
+      "prompt_sha256": "034e0be7e9781c3b7cde509a4ae3ee5a4c8687844a5807bceafda80b128161ad",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 3,
+      "current_prompt": "production/research/v4-007-prompts/402-attempt003.txt",
+      "current_prompt_sha256": "0b2ee924042c4fe04db21237edd7adfa2fbc968b20a263b5bf6bfeeafc2782d3",
+      "original_prompt_sha256": "034e0be7e9781c3b7cde509a4ae3ee5a4c8687844a5807bceafda80b128161ad",
+      "native_source_filename": "exec-ef73db29-5eca-4e5a-95ad-fa580fb6a3aa.png",
+      "native_sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-007/402-attempt003.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-007/402-attempt001/disposition.json"
+        },
+        {
+          "attempt": 2,
+          "record": "production/rejected/v4-007/402-attempt002/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "403",
+      "title": "After the Applause",
+      "concept": "Empty folded carmine seats curve around a quiet open-air stage after a performance.",
+      "critical_traps": "Paper sheet chairs and open platform returns; no upholstered/solid miniature substitution; nighttime gap must remain. ",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-007-prompts/403-attempt001.txt",
+      "prompt_sha256": "8e12ed483ce402b2ba7d8e5102f9ccd8ece0e9ba9f567698dfd5c2736f88f212",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 3,
+      "current_prompt": "production/research/v4-007-prompts/403-attempt003.txt",
+      "current_prompt_sha256": "b1853664b7a0a1bebc6978e37b568a3da6543a16556284f04e5f724ea835242e",
+      "original_prompt_sha256": "8e12ed483ce402b2ba7d8e5102f9ccd8ece0e9ba9f567698dfd5c2736f88f212",
+      "native_source_filename": "exec-c2fd12cc-2b23-4c3d-be87-c8f2786e496e.png",
+      "native_sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-007/403-attempt003.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-007/403-attempt001/disposition.json"
+        },
+        {
+          "attempt": 2,
+          "record": "production/rejected/v4-007/403-attempt002/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "404",
+      "title": "The Night Between the Folds",
+      "concept": "A continuous rectilinear folded landscape opens into three deep pockets of starry night.",
+      "critical_traps": "Test meaningful nocturnal abstraction rather than a studio object; avoid iris/spiral recurrence and metallic low-poly material.",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-007-prompts/404-attempt001.txt",
+      "prompt_sha256": "d002db2a5f41a7cb78af48ec96ed4f4d16b05d9dd7e73dbedcfa7f1db4bac5bf",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 2,
+      "current_prompt": "production/research/v4-007-prompts/404-attempt002.txt",
+      "current_prompt_sha256": "c2b32085d06da2dfa32d3dacf6f10a1d139cace8246d2af0acc384b1b02a6fcd",
+      "original_prompt_sha256": "d002db2a5f41a7cb78af48ec96ed4f4d16b05d9dd7e73dbedcfa7f1db4bac5bf",
+      "native_source_filename": "exec-7b36f3e4-c065-47bc-b520-d8ba6cbe123d.png",
+      "native_sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-007/404-attempt002.json",
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "record": "production/rejected/v4-007/404-attempt001/disposition.json"
+        }
+      ]
+    },
+    {
+      "scene_id": "405",
+      "title": "A Smaller Kind of Voyage",
+      "concept": "A small vermilion paper boat passes through a monumental folded rain channel after midnight.",
+      "critical_traps": "All surroundings and shallow water must read as structured paper; avoid generic boat-on-black-water and full reflection formula.",
+      "references": [],
+      "external_reference_images_used": [],
+      "prompt": "production/research/v4-007-prompts/405-attempt001.txt",
+      "prompt_sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8",
+      "proposed_attempt": 1,
+      "production_status": "ingested_provisional_creator_reviews_complete_pending_independent_review",
+      "approved": false,
+      "current_attempt": 1,
+      "current_prompt": "production/research/v4-007-prompts/405-attempt001.txt",
+      "current_prompt_sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8",
+      "original_prompt_sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8",
+      "native_source_filename": "exec-e46657ed-e1f2-42df-9839-db79155b8eb2.png",
+      "native_sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "current_attempt_record": "production/attempts/v4-007/405-attempt001.json",
+      "rejected_attempts": []
+    }
+  ],
+  "generated_attempts_in_this_task": 11,
+  "self_rejected_attempts": 6,
+  "provisional_candidates": 5
+}

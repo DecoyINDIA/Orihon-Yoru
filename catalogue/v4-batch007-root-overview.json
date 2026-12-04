@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "reviewer": "root",
+  "recorded_at_utc": "2026-12-04T10:25:32.959734+00:00",
+  "scope": "39 accepted works plus five exact provisional candidates401–405. Full-frame uniform downscales and selected pairs;406–410 excluded. This record does not re-certify native detail of all44.",
+  "role_disclosure": "Root did not create401–405 but created some older collection work, including391. This is independent of the five new image concepts/generations, not independent of every item in the collection. Peer recommendations and prior collection context were known. Root proposed405 framing separately.",
+  "counts_at_snapshot": {
+    "accepted": 39,
+    "provisional": 5,
+    "total": 44,
+    "computed_pairs": 946,
+    "root_overviews_actually_viewed": 4,
+    "root_pairs_actually_viewed": 32,
+    "peer_pairs_actually_viewed": 44,
+    "exact_encoded_duplicate_groups": 0,
+    "exact_decoded_duplicate_groups": 0
+  },
+  "verdict": "No collection-level duplicate or coherence rejection for401–405. Authorize integration of the five exact candidate images after405 adopts the independently reviewed[0.50,0.42] focal point and the final44-work metadata/catalogue validation passes.",
+  "accepted_count_promoted_by_this_record": false,
+  "overview_sheets": [
+    {
+      "file": "overview-001.png",
+      "sha256": "66ef04f0fa57558fd9d1bdc722ff9bc2537b543276933ccc11a98f948dd68c7d",
+      "scene_ids": [
+        "001",
+        "013",
+        "037",
+        "061",
+        "067",
+        "259",
+        "367",
+        "368",
+        "369",
+        "370",
+        "371",
+        "372"
+      ],
+      "actually_viewed": true,
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "47bdced8ef01664e2c855c1491350f86067703243deb520f43a21423d193e12d",
+      "scene_ids": [
+        "373",
+        "374",
+        "375",
+        "376",
+        "378",
+        "379",
+        "380",
+        "381",
+        "382",
+        "383",
+        "384",
+        "385"
+      ],
+      "actually_viewed": true,
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "4144e29204e4477fa2ed1a2ea57808bbdb18e7fe47e32b64200983478f40ee61",
+      "scene_ids": [
+        "386",
+        "387",
+        "388",
+        "389",
+        "390",
+        "391",
+        "392",
+        "393",
+        "394",
+        "395",
+        "396",
+        "397"
+      ],
+      "actually_viewed": true,
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "overview-004.png",
+      "sha256": "7b78daaa993336be7833dd1ec57044f05aa07ff870307e7171ce10efa8a152b3",
+      "scene_ids": [
+        "398",
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404",
+        "405"
+      ],
+      "actually_viewed": true,
+      "actually_viewed_by_root": true
+    }
+  ],
+  "targeted_sheets": [
+    {
+      "file": "targeted-pairs-001.png",
+      "sha256": "f7d34897069188b9e423ed1e208db199884e53f5622469af56496b29b3e5869d",
+      "pairs": [
+        {
+          "a": "398",
+          "b": "401"
+        },
+        {
+          "a": "399",
+          "b": "401"
+        },
+        {
+          "a": "394",
+          "b": "401"
+        },
+        {
+          "a": "037",
+          "b": "402"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-005.png",
+      "sha256": "fb82d24a1920b645db8b2e107a89e143b5383f89d724201cb86956598d9e27fb",
+      "pairs": [
+        {
+          "a": "061",
+          "b": "401"
+        },
+        {
+          "a": "391",
+          "b": "401"
+        },
+        {
+          "a": "393",
+          "b": "401"
+        },
+        {
+          "a": "370",
+          "b": "401"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-006.png",
+      "sha256": "4fcf818cde9f71692b28e86839fe682a876e4b1249a877ecfcecfa68b63176ae",
+      "pairs": [
+        {
+          "a": "370",
+          "b": "402"
+        },
+        {
+          "a": "376",
+          "b": "402"
+        },
+        {
+          "a": "383",
+          "b": "402"
+        },
+        {
+          "a": "396",
+          "b": "402"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-007.png",
+      "sha256": "8b86724be4ec810f7e0fd1f0bbe8c2fcf357569422edfae43ab829a14beb8225",
+      "pairs": [
+        {
+          "a": "398",
+          "b": "402"
+        },
+        {
+          "a": "388",
+          "b": "402"
+        },
+        {
+          "a": "367",
+          "b": "403"
+        },
+        {
+          "a": "390",
+          "b": "403"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-008.png",
+      "sha256": "27edead4e317fbea070bd35d949361ce2da73948eb5379cdd1aaab8c86e2cc4e",
+      "pairs": [
+        {
+          "a": "391",
+          "b": "403"
+        },
+        {
+          "a": "067",
+          "b": "403"
+        },
+        {
+          "a": "379",
+          "b": "403"
+        },
+        {
+          "a": "388",
+          "b": "404"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-009.png",
+      "sha256": "5b22f9b85428e516b583733230bed8d7fede260eafb15fb39127ac0c8b9b8d27",
+      "pairs": [
+        {
+          "a": "399",
+          "b": "404"
+        },
+        {
+          "a": "391",
+          "b": "404"
+        },
+        {
+          "a": "384",
+          "b": "404"
+        },
+        {
+          "a": "380",
+          "b": "404"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-010.png",
+      "sha256": "1db2af7157e9d023c3c8c5ea96dc2f891c6aa4a2447522b5198b900e5c7917f6",
+      "pairs": [
+        {
+          "a": "037",
+          "b": "405"
+        },
+        {
+          "a": "375",
+          "b": "405"
+        },
+        {
+          "a": "371",
+          "b": "405"
+        },
+        {
+          "a": "380",
+          "b": "405"
+        }
+      ],
+      "actually_viewed_by_root": true
+    },
+    {
+      "file": "targeted-pairs-011.png",
+      "sha256": "8fcad563ba79860da8c9981fb7ae82c33089c9ade68e7a6d8fc30de129c1e25e",
+      "pairs": [
+        {
+          "a": "369",
+          "b": "405"
+        },
+        {
+          "a": "372",
+          "b": "405"
+        },
+        {
+          "a": "397",
+          "b": "405"
+        },
+        {
+          "a": "378",
+          "b": "405"
+        }
+      ],
+      "actually_viewed_by_root": true
+    }
+  ],
+  "pair_scope": "Only sheets001,005,006,007,008,009,010,011 were opened by root in this pass. Root does not claim to have opened sheets002–004 or visually compared all946 pairs.",
+  "candidate_findings": {
+    "401": "The three grounded dishes differ from the wheel, pool structure, receding birds and solitary fox through their function, pleated shape and ordered scale progression. A low subject under a broad blue field remains a shared arrangement.",
+    "402": "A grounded animal at an inside-looking-out burrow threshold differs from the exposed fox, frog, emerging insect and suspended octopus. Folded enclosures and small outside apertures are recurring devices to watch.",
+    "403": "The oblique empty stage and visible seat folds differ from390’s overhead rooftop ring,367’s warm reading room,067’s deep axial descent and379’s active dancers. Quiet public places after use form a coherent family without these being variants.",
+    "404": "Its rigid interleaving zigzags and dark negative gaps differ from399’s flowing storm and bright bolt,388’s radial opening,384’s landscape fissure and380’s curl. Sweeping sheet planes remain a shared vocabulary.",
+    "405": "A red vessel inside a narrow cold rain channel differs in scale and setting from037’s ritual boat,375’s nested shore,371’s tiny boats under sky and380’s dominant wave. The rainy street and market works use different subjects and spatial rhythms."
+  },
+  "collection_watchpoints": [
+    "Dense stars or small star-bearing apertures recur in all five new concepts. Future concepts should establish nocturnal meaning through a wider range of behavior, atmosphere and lighting.",
+    "Solitary focal subjects inside folded enclosures, thin surface veining and broad sweeping planes remain recurring habits.",
+    "The existing061 carved/model-like material reservation remains visible in downscale. This pass does not erase its prior material recheck or claim a fresh native-detail adjudication.",
+    "The abstract404 night cue remains subtler at thumbnail scale;405 requires its separately reviewed higher crop."
+  ],
+  "source_bindings_verified": 143,
+  "bound_artifacts": {
+    "build/reports/collection-similarity-v4-batch007-provisional44/source-snapshot.json": "9daf412715a10dafe633446adf99184f3b9cb4b22240e5a060c926026a149d41",
+    "build/reports/collection-similarity-v4-batch007-provisional44/similarity.json": "82a895c731c98c0ea3b8080d5f45c7961751ca624cbeb025dadcff2d6066cc59",
+    "build/reports/collection-similarity-v4-batch007-provisional44/targeted-pairs.json": "91c3d9e999e3000b69d2a05f906abf5c78602bc3b888b497ca85d5e42fc60dd8",
+    "build/reports/collection-similarity-v4-batch007-provisional44/review.json": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e"
+  },
+  "individual_root_review_sha256": {
+    "401": "2819d20db32799b2ddab9aeb8e0c8d10113eaa7e561d425939408cb2c067f37e",
+    "402": "7646f3ec10360b4ec313db8a9b6dea9cdef49a682832498eb33ce3a020f5143d",
+    "403": "dbe6781e4463fc22b3b6208581c5cd5fc1d3be3933eaeb7591e4272bd7cb2ffe",
+    "404": "33fa7124e577eef541564d9c97ea1dc4ea4b4071468c7e53d1afc20900bcc05f",
+    "405": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890"
+  },
+  "limitations": [
+    "No claim of global originality or absence of every possible visual similarity.",
+    "No physical-device, OEM crop or OLED test is inferred from these sheets.",
+    "Historical approved status in the overlay is a source snapshot, not a new owner approval."
+  ],
+  "next_action": "Preserve original provisional records; integrate the exact five candidates with reviewed405 framing, run complete asset validation and freeze an explicit five-artwork publication package."
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "404",
+  "attempt": 2,
+  "title": "The Night Between the Folds",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-7b36f3e4-c065-47bc-b520-d8ba6cbe123d.png",
+  "native_sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2057261,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "original_prompt": {
+    "file": "production/research/v4-007-prompts/404-attempt001.txt",
+    "sha256": "d002db2a5f41a7cb78af48ec96ed4f4d16b05d9dd7e73dbedcfa7f1db4bac5bf"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "c2b32085d06da2dfa32d3dacf6f10a1d139cace8246d2af0acc384b1b02a6fcd",
+    "original_record": "production/research/v4-007-prompts/404-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/404/provenance.json",
+    "sha256": "423e75b766b4d31aaa50d226309ea8d465d2670169bf49e1dd57c5da158b122c"
+  },
+  "processing": {
+    "file": "artwork/404/processing.json",
+    "sha256": "b791bbc6f0e6320793f598dd47a33011c1929991f35ca675449b8213834dcf6d"
+  },
+  "creator_review": {
+    "file": "artwork/404/creator-review.json",
+    "sha256": "54f5d879eca5078fd1d2a18d8adfe2c8b32b359db2b819db3d8d0e09d379d5ea",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/404/review.json",
+    "sha256": "4bdbbdee1e6d3612a98320d6d8e5f825731c8a3f3059637f758ba0ca4b57eb49",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "direct_edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-0fb05db4-391e-4b82-acc9-2b247a7b2f55.png",
+    "sha256": "3ba5058cb051075e10b0e8f49fe5d5e0e4f4bd9034929ea2b5e47c2b07220c4e",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2444669,
+    "local_archive": "build/artwork-rejections/404-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-007/404-attempt001/disposition.json",
+    "rejection_record_sha256": "d547abaa9c98b292b6dcdc6bbd6827680297de5c1d5b0aee09d0518a110963ed",
+    "prompt": "production/research/v4-007-prompts/404-attempt001.txt",
+    "prompt_sha256": "d002db2a5f41a7cb78af48ec96ed4f4d16b05d9dd7e73dbedcfa7f1db4bac5bf",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+  },
+  "prior_rejected_attempts": [
+    {
+      "attempt": 1,
+      "source_filename": "exec-0fb05db4-391e-4b82-acc9-2b247a7b2f55.png",
+      "sha256": "3ba5058cb051075e10b0e8f49fe5d5e0e4f4bd9034929ea2b5e47c2b07220c4e",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 2444669,
+      "local_archive": "build/artwork-rejections/404-attempt001/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/404-attempt001/disposition.json",
+      "rejection_record_sha256": "d547abaa9c98b292b6dcdc6bbd6827680297de5c1d5b0aee09d0518a110963ed",
+      "prompt": "production/research/v4-007-prompts/404-attempt001.txt",
+      "prompt_sha256": "d002db2a5f41a7cb78af48ec96ed4f4d16b05d9dd7e73dbedcfa7f1db4bac5bf",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    }
+  ],
+  "independent_root_review": {
+    "file": "artwork/404/independent-review-root.json",
+    "sha256": "33fa7124e577eef541564d9c97ea1dc4ea4b4071468c7e53d1afc20900bcc05f",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_android_review": {
+    "file": "artwork/404/independent-review-android.json",
+    "sha256": "db6b63e8a318076c9757a41e052a8256d91ec70789b680f32dc5948ee0186344",
+    "verdict": "pass_with_reservations",
+    "source_report": "production/evidence/v4-007-independent-android-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/404/provisional-records.json",
+    "sha256": "19ebcdfcbf559e1fe6844d6c8270df117bc0976b60c836042ed39e88aaa181e9"
+  },
+  "final_metadata_sha256": "237bb37229387264356b1ca7714399e3eaec2cc437128d4b5f1a48ecd57e20d0"
+}

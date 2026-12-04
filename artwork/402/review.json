@@ -1,0 +1,392 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "402",
+  "scene_title": "A Door Beneath the Grass",
+  "attempt": 3,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after explicitly authorized individual, framing and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "d2792f8e5445c1a232eef1b4e657271cea84467132e151b7e4e9207ac72e9018"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "scene_ids": [
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "attempts": [
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "native_images_directly_viewed": 5,
+        "actual_thumbnails_directly_viewed": 5,
+        "crop_comparison_pngs_directly_viewed": 15,
+        "total_directly_viewed_image_files": 25,
+        "source_or_status_changes_made": false,
+        "prompts_read": false,
+        "creator_assessments_read": false
+      },
+      "independence": "Reviewer did not propose, generate, edit or perform creator review of 401–405, and did not inspect their earlier attempts. Prior collection context is inherited, so this is creation-independent rather than blind. Native images, actual thumbnails and every required crop were inspected before prompts or creator assessments; neither was subsequently needed.",
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "50ba5ef5986b8d968cbaf0880bdb61bf34636f9008e2db1ce5789380e3bac04c"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+      "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "7646f3ec10360b4ec313db8a9b6dea9cdef49a682832498eb33ce3a020f5143d",
+      "independent_of_concept": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2019999,
+      "sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1381184,
+      "sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 57042,
+      "sha256": "3a0b09ecd3816bb1ba47601848c6851f2041f6c5704382241adaaba054a622c8"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Overlapping back and chest layers, angular face and ear folds, separated claw tabs and visible hollow root ends make the animal and shelter a coherent paper construction.",
+    "overall_composition": "A large enclosing arch directs the eye through a small complete animal to the cool triangular exterior opening, while three paw impressions lead upward from the near floor.",
+    "material_craftsmanship": "Thin body flaps and open root tubes give convincing sheet structure; broad russet ground layers retain connected bends and crease continuity rather than a superficial fur or earth texture.",
+    "colour_sophistication": "Russet earth, charcoal body, ivory face and a limited cool blue entrance make a clear warm-to-cool transition. Brown enclosing paper nevertheless recurs in earlier works.",
+    "spatial_relationships": "Large near folds, hanging roots, the animal on a middle threshold and distant grassland create a convincing view from inside a small shelter toward a larger world.",
+    "emotional_impact": "The raised face and still body suggest a cautious pause before emerging. No exact emotion or behaviour of a real animal is asserted.",
+    "originality": "This invented badger-inspired paper animal and burrow were generated from an original composition. Primary National Park Service text informed broad habitat and activity ideas, without reference photographs.",
+    "visual_storytelling": "The animal faces the night opening with a short trail of angular paw impressions behind it. These are narrative marks rather than validated badger tracks or a scientific pose reconstruction.",
+    "after_dark_identity": "Stars above distant dark grassland and a cool localized threshold establish an exterior night beyond the warm paper interior. The broadly lit russet interior remains a studio-lighting reservation.",
+    "wallpaper_functionality": "The complete visible animal, tail, nose, feet and all three paw impressions survive the three actual crops. Thumbnail scale retains the face direction, large body flaps and the blue night opening.",
+    "artistic_distinction": "A sheltered interior perspective makes the small act of emergence more important than a zoological specimen display. Open folded roots connect the arch to the animal’s paper vocabulary.",
+    "collection_contribution": "Adds a burrow threshold and low terrestrial animal rather than another open-water or flying subject. The framing arch and brown material should not become a repeated template."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch007/402-attempt003/report.json",
+    "crop_report_sha256": "60633be3a0e0b3607f755540c411d4fc8e48819e51e8450d8f1b1a0667527398",
+    "source_sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+    "metadata_sha256_at_render": "7a2ac311f3814ed1324aebd6ccd9430f490c57f62b47f2bcad1398ab82754004",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "402-9x16-comparison.png",
+        "sha256": "86eb926ab4d44e1e20ede7e80a8b20d08b5a49b8b9bb1517dbf3091a6d5af85c",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "402-9x20-comparison.png",
+        "sha256": "fcd54149aa7265d1bcaf8cd92047b9dbaff9728daa146cdca841e923ccabc2f9",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "402-9x22-comparison.png",
+        "sha256": "6f2275e6ff6e629f57502be09a9795a53586528c5799be92c03d64f9012b50f9",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "All visible animal parts and all three paw impressions remain; the top and bottom continuing earth folds are reduced. The full star opening and upper root arch are retained.",
+      "9:20": "Near-native framing preserves broad shelter depth, complete animal and distant grassland. Most upper-frame space is occupied by large, relatively low-detail folds.",
+      "9:22": "The complete tail-to-nose silhouette, visible feet and paw marks retain clear side margins; outer arch and grass tips continue beyond the crop as environment."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail retains the whole animal, raised ivory muzzle, blue opening, hanging root silhouettes and three paw marks. Small claws and individual stars lose definition.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "Historical provisional crop report; only approval text changes, with identical artwork bytes and focal point."
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.3139444444444444
+  },
+  "reservations": [
+    "The facial bands are stylized and may suggest a raccoon-like mask; the work is badger-inspired rather than an exact species portrait.",
+    "Three legs are visible and the far side is occluded; hidden anatomy is not certified.",
+    "The broad warm interior illumination can resemble a lit diorama despite the clearly starry exterior.",
+    "Paw impressions are decorative narrative shapes, not a correct track identification aid.",
+    "Brown enclosing folds and a central opening recur elsewhere in the collection.",
+    "Fine roots, claws and small stars simplify at thumbnail scale; dim physical display behaviour is untested.",
+    "The three paw impressions have a regular, almost stamped quality. They work as a stylized trail but are not a precise natural gait.",
+    "Warm layered framing occupies much of the image; the cool exterior opening is important to preserving the night reading.",
+    "Fine claws, roots and distant grass lose detail at thumbnail size, while the primary silhouette remains clear.",
+    "The three paw impressions are conspicuously regular and stamped; they are a designed narrative device, not a natural track reconstruction.",
+    "The stacked back flaps can suggest armour, and fine claws and root turns lose detail at thumbnail size.",
+    "Warm illumination inside the den is theatrical; no physically verified lighting or species anatomy is claimed.",
+    "The enclosing aperture and solitary animal are familiar devices in the wider collection and require comparison rather than automatic approval."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "f0ba94f8af350b357a83ed69c3c536d6f8445efa3fecc037446ceba73322a1e7",
+  "required_next_step": "Root publishes the validated art batch. Physical-device limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "53c495d6d06b5c578aa85c68912498781a7d6c513601ed5f31554a3f39902da1",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "fe4ba387e33980d8e367134fd882885b207f94636dab3345ecc925d59d422ac4",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The facial bands are stylized and may suggest a raccoon-like mask; the work is badger-inspired rather than an exact species portrait.",
+    "Three legs are visible and the far side is occluded; hidden anatomy is not certified.",
+    "The broad warm interior illumination can resemble a lit diorama despite the clearly starry exterior.",
+    "Paw impressions are decorative narrative shapes, not a correct track identification aid.",
+    "Brown enclosing folds and a central opening recur elsewhere in the collection.",
+    "Fine roots, claws and small stars simplify at thumbnail scale; dim physical display behaviour is untested."
+  ],
+  "android_review_reservations": [
+    "The three paw impressions have a regular, almost stamped quality. They work as a stylized trail but are not a precise natural gait.",
+    "Warm layered framing occupies much of the image; the cool exterior opening is important to preserving the night reading.",
+    "Fine claws, roots and distant grass lose detail at thumbnail size, while the primary silhouette remains clear."
+  ],
+  "root_review_reservations": [
+    "The three paw impressions are conspicuously regular and stamped; they are a designed narrative device, not a natural track reconstruction.",
+    "The stacked back flaps can suggest armour, and fine claws and root turns lose detail at thumbnail size.",
+    "Warm illumination inside the den is theatrical; no physically verified lighting or species anatomy is claimed.",
+    "The enclosing aperture and solitary animal are familiar devices in the wider collection and require comparison rather than automatic approval."
+  ],
+  "criteria_scope": "The original twelve criterion entries are historical creator observations. Root and android retain separately authored assessments in unchanged source records. For405, the final higher framing supersedes the centred layout only; earlier observations are not rewritten as if that framing had been inspected originally.",
+  "collection_review": {
+    "file": "catalogue/v4-batch007-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch007-root-overview.json",
+      "sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch007-independent-review.json",
+      "sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e"
+    },
+    "scope": "Root inspected four overviews and32selected pairs; the creation-independent android reviewer inspected four overviews and44pairs. No new sheet viewing is claimed by this integrator."
+  }
+}

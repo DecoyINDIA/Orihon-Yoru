@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "scope": "Creator generation/processing/review handoff only, not acceptance, ledger or batch publication state.",
+  "creator": "art_review_pipeline",
+  "owner_directive_check": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "candidates": [
+    {
+      "id": "401",
+      "title": "The Listening Plain",
+      "attempt": 2,
+      "master_sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+      "wallpaper_sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+      "thumbnail_sha256": "d469b5468d35d979c4df6fa70dd84d214c7b98613efdcab036bf709ee1badd06",
+      "crop_directory": "build/reports/v4-crops/batch007/401-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.2570416666666666,
+      "review_sha256": "69ccfbf6fe9ba750c6452d152516dc654daa97c22bdfd9cd9785adf2f6b3ed9d",
+      "status": "provisional",
+      "creator_reservations": [
+        "A large quiet upper sky above a compact lower ensemble is a known collection recurrence.",
+        "Ivory on lapis and the stellar field are a familiar nocturnal visual vocabulary.",
+        "The farthest receiver and trestle simplify considerably at thumbnail size.",
+        "No functional antenna, engineering feasibility, accurate real array or physical crease pattern is claimed.",
+        "The bright main dish may compete with central icons, while fine stars can add texture behind a clock.",
+        "No physical display, OLED shadow separation or OEM wallpaper crop was tested."
+      ]
+    },
+    {
+      "id": "402",
+      "title": "A Door Beneath the Grass",
+      "attempt": 3,
+      "master_sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+      "wallpaper_sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+      "thumbnail_sha256": "3a0b09ecd3816bb1ba47601848c6851f2041f6c5704382241adaaba054a622c8",
+      "crop_directory": "build/reports/v4-crops/batch007/402-attempt003",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.3139444444444444,
+      "review_sha256": "569ccf7dfdb07376ca73f4af68f629f52e6e3ccf28163437b18eb840609b1806",
+      "status": "provisional",
+      "creator_reservations": [
+        "The facial bands are stylized and may suggest a raccoon-like mask; the work is badger-inspired rather than an exact species portrait.",
+        "Three legs are visible and the far side is occluded; hidden anatomy is not certified.",
+        "The broad warm interior illumination can resemble a lit diorama despite the clearly starry exterior.",
+        "Paw impressions are decorative narrative shapes, not a correct track identification aid.",
+        "Brown enclosing folds and a central opening recur elsewhere in the collection.",
+        "Fine roots, claws and small stars simplify at thumbnail scale; dim physical display behaviour is untested."
+      ]
+    },
+    {
+      "id": "403",
+      "title": "After the Applause",
+      "attempt": 3,
+      "master_sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+      "wallpaper_sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+      "thumbnail_sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94",
+      "crop_directory": "build/reports/v4-crops/batch007/403-attempt003",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.3497905092592593,
+      "review_sha256": "123db1b0e008eda15562d0704b44fc4add099304790345a66d00474c7889f078",
+      "status": "provisional",
+      "creator_reservations": [
+        "The cylindrical stage face can read as a solid card maquette; the thin seats and balcony carry stronger paper evidence.",
+        "The programme is a small secondary pale mark at thumbnail size and has no text.",
+        "Dense lower chair rows can compete with some icon arrangements.",
+        "Dark rear rows may merge on a dim display; no OLED or physical screen measurement was made.",
+        "The off-frame stage illumination is implied, not a physically validated lighting setup.",
+        "A quiet star field still occupies much of the upper frame despite the asymmetrical canopy."
+      ]
+    },
+    {
+      "id": "404",
+      "title": "The Night Between the Folds",
+      "attempt": 2,
+      "master_sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+      "wallpaper_sha256": "23d05f19652373f20d8f9d81173d1ddf6204cbef37001dcc13f6856a7879f3db",
+      "thumbnail_sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9",
+      "crop_directory": "build/reports/v4-crops/batch007/404-attempt002",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.0632939814814815,
+      "review_sha256": "4fa01ae4858b416e0eb449a9d14f0e70c8bce34ae685ae118602d7112132ee00",
+      "status": "provisional",
+      "creator_reservations": [
+        "Night identity depends on sparse stars and deep gaps; at thumbnail size it can be read first as a grey architectural study.",
+        "The broad lit grey surfaces can suggest a studio paper sculpture, so independent After Dark review is particularly important.",
+        "Pale sharp rims can briefly resemble metal, although matte grain and open sheet turns support paper.",
+        "The narrow crop brings the large right fold bend close to the side; no additional zoom is justified.",
+        "The work is an imagined continuous fold landscape, not a validated crease pattern or buildable architectural plan.",
+        "Bright diagonal edges occupy icon regions and the large opening partly enters the clock area; no universal overlay compatibility claim."
+      ]
+    },
+    {
+      "id": "405",
+      "title": "A Smaller Kind of Voyage",
+      "attempt": 1,
+      "master_sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "wallpaper_sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+      "thumbnail_sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df",
+      "crop_directory": "build/reports/v4-crops/batch007/405-attempt001",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "thumbnail_dimensions": [
+        360,
+        800
+      ],
+      "thumbnail_mae": 1.2092858796296297,
+      "review_sha256": "80b9b4f80441928695edb024a71e26ead94b0592031bc978792c9228ae4d2f53",
+      "status": "provisional",
+      "creator_reservations": [
+        "The traditional boat is a familiar motif; originality rests on the imagined setting and composition rather than a new fold design.",
+        "Night is less explicit at thumbnail scale and in the shorter crop, where the small stellar gap is reduced.",
+        "Some angular water facets and white wet-edge marks can suggest generic low-poly scenery; the principal boat and connected sheet ripples carry the strongest craft.",
+        "The upper architecture is occupied and rain-streaked, which may compete with a clock.",
+        "The strong red central boat and long bright channel edges can compete with some icons.",
+        "No physical flotation, weather event, real location or OLED dark-detail validation is claimed."
+      ]
+    }
+  ],
+  "generated_attempts_in_this_task": 11,
+  "self_rejected_attempts": 6,
+  "provisional_candidates": 5,
+  "accepted_count_contribution": 0,
+  "fresh_independent_review_status": "Required; no independent verdict is claimed by this record.",
+  "rejected_native_storage": "Exact local archives under build/artwork-rejections and original generated_images. Only text rejection records are publication candidates.",
+  "all_current_native_masters_byte_identical_to_generated_sources": true,
+  "all_current_lossless_wallpaper_decodes_equal_native": true,
+  "all_current_thumbnails_and_15_crop_comparison_panels_actually_creator_reviewed": true
+}

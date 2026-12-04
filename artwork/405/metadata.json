@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "405",
+  "title": "A Smaller Kind of Voyage",
+  "concept": "A small vermilion paper boat passes through a monumental folded rain channel after midnight.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T09:49:34.733359+00:00",
+  "focal_point": [
+    0.5,
+    0.42
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after creator self-review, separate creation-independent android and root image challenges, separately scoped collection comparisons, and the independently challenged final framing where applicable. Reservations remain documented."
+  },
+  "publication": {
+    "status": "local_candidate",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1972346,
+    "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1318074,
+    "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 63548,
+    "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df"
+  }
+}

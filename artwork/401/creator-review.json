@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "401",
+  "attempt": 2,
+  "title": "The Listening Plain",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_independent_review",
+  "accepted_count_contribution": 0,
+  "approved_for_collection_integration": false,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored original and any edit prompts, issued generation, performed deterministic ingestion and reviewed the actual native output, actual thumbnail and all three crop comparisons. This is not independent artistic review.",
+  "actual_pixels_inspected": [
+    "/workspace/scratch/9c1e226dd38a/generated_images/exec-6854a937-886d-4aaf-a19b-7332b7b7a6e9.png",
+    "artwork/401/thumbnail.webp",
+    "build/reports/v4-crops/batch007/401-attempt002/401-9x16-comparison.png",
+    "build/reports/v4-crops/batch007/401-attempt002/401-9x20-comparison.png",
+    "build/reports/v4-crops/batch007/401-attempt002/401-9x22-comparison.png"
+  ],
+  "native_view_scope": "Actually viewed the native output returned by imagegen; local master subsequently verified byte-identical. No separate whole-wallpaper display is claimed beyond exact equality and its actual crop panels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2127084,
+      "sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1486686,
+      "sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 48678,
+      "sha256": "d469b5468d35d979c4df6fa70dd84d214c7b98613efdcab036bf709ee1badd06"
+    }
+  },
+  "metadata_sha256_at_review": "bf557f5a1be7fce8737debfd1a88160b9c0c626f477da970e3d7431684779997",
+  "criteria": {
+    "origami_authenticity": "Continuous radial accordion ribs, thin returned dish rims, narrow folded receiver spars and hollow trestles make the three dishes visibly constructed from sheets.",
+    "overall_composition": "Three decreasing dishes form a diagonal through broad folded ground toward an extensive stellar field. The principal dish is offset left of centre rather than isolated on the centre line.",
+    "material_craftsmanship": "Fine matte ivory stock and petrol reverse edges retain thickness and contact shadows; the landscape is made from broad connected planes without coarse decorative veining.",
+    "colour_sophistication": "A restrained ivory and deep lapis relationship keeps attention on the pale radial structure. The blue night family is familiar within the larger collection.",
+    "spatial_relationships": "Progressively smaller dishes, diminishing ground bands and a low distant ridge establish depth across the plain. The three structures remain separated in the actual thumbnail.",
+    "emotional_impact": "Small human instruments beneath an immense sky suggest attentive silence and curiosity. This is an artistic mood, not a claim that the scene depicts a real observation.",
+    "originality": "The fictional observatory arrangement is original generative expression informed by primary text about reflector focus and arrays; no photograph, real facility design or external image was copied.",
+    "visual_storytelling": "The repeated upward orientations imply a collective act of listening. Functional receiver geometry and scientifically valid array baselines are not certified.",
+    "after_dark_identity": "A fully visible stellar sky and subdued folded plain clearly establish night. Radio astronomy itself is not represented as an exclusively nocturnal activity.",
+    "wallpaper_functionality": "All three complete dish and support silhouettes remain inside every actual crop. The main pleats stay readable in the actual 360x800 thumbnail; farthest structural details become small.",
+    "artistic_distinction": "Radial instrument folds contrast with long angular landscape bands and the tiny receding companions. Structural scale, rather than decorative lamps, supplies the visual interest.",
+    "collection_contribution": "Introduces a scientific instrument ensemble and fine-grained paper, but it retains the existing quiet upper sky and middle-to-lower subject pattern; this limitation must remain in curation."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch007/401-attempt002/report.json",
+    "crop_report_sha256": "a1270ea7a162746cbf610417eb153a75863013d2f13f60632a6a00416c72555f",
+    "source_sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+    "metadata_sha256_at_render": "bf557f5a1be7fce8737debfd1a88160b9c0c626f477da970e3d7431684779997",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "401-9x16-comparison.png",
+        "sha256": "de295d9fec46c0eec2ad314ac0d03ba50fb3beabc4d60bc79df99a1f4e0310a6",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "401-9x20-comparison.png",
+        "sha256": "8016b192d7c670216e3c01b706db1bbb625905bdd3c71262b269efde6d7c00b4",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "401-9x22-comparison.png",
+        "sha256": "cfef84ddfae4c0e1be8229e68997051e6e429f6424ae464969360325544c3358",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Complete principal dish, receiver spars, trestle and both distant dishes remain; secondary upper stars and foreground planes are reduced. The main craft stays below the upper-quarter region.",
+      "9:20": "Near-native composition retains the entire three-dish diagonal and broad stellar field with clear separation from side boundaries.",
+      "9:22": "All three dishes and support feet remain with visible side margins. The smallest dish has ample right clearance; cropping affects only continuing folded ground."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail preserves the main radial pleats, thin rim, trestle and all three separate dish silhouettes. The farthest dish is necessarily tiny; stars remain numerous and fine.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "recommendation": "Recommend acceptance with these reservations, subject to fresh independent exact-image review and root integration authorization.",
+  "reservations": [
+    "A large quiet upper sky above a compact lower ensemble is a known collection recurrence.",
+    "Ivory on lapis and the stellar field are a familiar nocturnal visual vocabulary.",
+    "The farthest receiver and trestle simplify considerably at thumbnail size.",
+    "No functional antenna, engineering feasibility, accurate real array or physical crease pattern is claimed.",
+    "The bright main dish may compete with central icons, while fine stars can add texture behind a clock.",
+    "No physical display, OLED shadow separation or OEM wallpaper crop was tested."
+  ],
+  "blocking_findings": [],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.2570416666666666
+  },
+  "collection_scope": "Creator contribution considered against previously inspected collection overviews, 391-400 individual images and recorded recurrence cautions. No new complete collection similarity pass or independent curation approval in this task.",
+  "limitations": [
+    "Technical crop panels use app placement geometry but are not Android screenshots or a bit-identical Canvas render.",
+    "No physical/OEM clock overlay, display sharpness, OLED separation, global originality or physical foldability claim.",
+    "A creator recommendation does not authorize catalogue integration or alter accepted counts."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

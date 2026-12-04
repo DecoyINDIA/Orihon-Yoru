@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "405",
+  "attempt": 1,
+  "title": "A Smaller Kind of Voyage",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:25:32.730214+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "review_kind": "creation_independent_native_review_and_root_proposed_framing_choice",
+  "independent_of_generation": true,
+  "independent_of_original_concept": true,
+  "independent_of_final_framing_choice": false,
+  "role_disclosure": "Root did not conceive or generate the image, but proposed the final focal-point adjustment after viewing the original crops. Creator and independent-review summaries were known, so this was not blinded. A separate reviewer inspected and accepted the proposed framing with rejection authority.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail, all three original centred crop comparisons and all three focal042 trial comparisons were successfully displayed. No separate full wallpaper display or physical-device test is claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1972346,
+      "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1318074,
+      "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 63548,
+      "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_before_framing_integration": "7f6b0de96b8ab8a00151f61c5bde1502219c6965ece34bd20ce4da85359f94ae",
+  "verdict": "approve_with_reservations_at_reviewed_focal042",
+  "framing": {
+    "previous_focal_point": [
+      0.5,
+      0.5
+    ],
+    "approved_focal_point": [
+      0.5,
+      0.42
+    ],
+    "production_metadata_changed_by_this_review": false,
+    "integration_required": true,
+    "original_centre_report": "build/reports/v4-crops/batch007/405-attempt001/report.json",
+    "original_centre_report_sha256": "e6004444f56d1a8d831b45d1f1939089627fecdf4522bb74680bf4b678973369",
+    "trial_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+    "trial_report_sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb",
+    "trial_scope": "The left panel current-metadata label refers to isolated overlay metadata. Original source pixels and production metadata were unchanged during this review.",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x16-comparison.png",
+        "sha256": "d4db4a2c0c7ee94d043a0c73a1c0741073ec6751cc802cdf4e538210781795a1",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -24.299643281807334,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            37.844444444444385,
+            841.0,
+            1532.9555555555555
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 37.844444444444385,
+            "right": 0.0,
+            "bottom": 337.0444444444445
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x20-comparison.png",
+        "sha256": "ea0659412ad13827d694397bb6b6ad1ed9cd140207f9111106a1b70cb3a5c814",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            841.0,
+            1868.888888888889
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 1.1111111111110858
+          },
+          "upscaled": false
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x22-comparison.png",
+        "sha256": "007b47b042e54cbb41be9705a9b8934caa592f27f2874e4560d121d9f295a14f",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    ],
+    "independent_framing_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/independent-android-review.json",
+    "independent_framing_report_sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52",
+    "findings": {
+      "9:16": "Focal[0.50,0.42] retains substantially more of the black star-bearing opening. The whole boat remains comfortably centred vertically and broad foreground water is retained. This addresses the observed loss without changing artwork pixels.",
+      "9:20": "The near-native composition is visually unchanged apart from the subpixel vertical clamp.",
+      "9:22": "The same full-height source region and complete boat are retained; no new side-crop defect is visible."
+    }
+  },
+  "strengths": [
+    "The red boat has a recognisable traditional folded hull, raised central fold and thin returned rim.",
+    "A curling channel and directional folded water create depth around a small vulnerable vessel.",
+    "Limited red against cold blue-grey supplies a strong thumbnail focal point; rain and the deep architectural channel suggest a nocturnal journey."
+  ],
+  "reservations": [
+    "The basic folded boat is a familiar motif; distinction comes from the small-scale journey within a monumental rain channel.",
+    "Large foreground sheets can initially read as rock or metal, while the thin layered edges and the unambiguous folded boat retain the paper medium.",
+    "Rain strokes and fine surface veining recur in the collection.",
+    "Without the star-bearing opening, cool rainy light could read as overcast daylight. The reviewed higher framing strengthens that explicit cue; thumbnail and device interpretation remain bounded.",
+    "The higher9:16 view gives up149.6 native pixels of lower foreground while retaining ample folded-water depth."
+  ],
+  "criteria": {
+    "origami_authenticity": "A traditional folded hull, raised central fold and thin returned rims make the principal subject unmistakably paper.",
+    "overall_composition": "A narrow curling channel carries a single red boat through an architectural enclosure; foreground folds lead toward its passage.",
+    "material_craftsmanship": "Hull returns and repeated water folds are clear. Some large environmental planes are more solid-looking than the boat.",
+    "colour_sophistication": "Vermilion is limited to the boat against cold blue-grey and deep shadow.",
+    "spatial_relationships": "Broad near water sheets diminish into a narrow passage framed by tall receding walls.",
+    "emotional_impact": "The small vulnerable vessel suggests persistence and an unknown onward journey.",
+    "originality": "A distinct current rain-channel composition; a traditional paper-boat form is not claimed as a novel invention.",
+    "visual_storytelling": "Rain, the curving route and a complete isolated vessel imply a small voyage through a much larger place.",
+    "after_dark_identity": "Deep shadow and the black star-bearing aperture establish night; the higher approved crop protects that cue on9:16.",
+    "wallpaper_functionality": "The whole boat and its thin rims remain comfortably within all reviewed crops. The actual thumbnail preserves the main red silhouette.",
+    "artistic_distinction": "A familiar humble fold gains scale and vulnerability in an imposing paper channel.",
+    "collection_contribution": "Adds a cold, confined rain journey distinct from earlier candle boats, distant aurora boats and the envelope-contained shore."
+  },
+  "collection_condition": "Approve the exact pixels with focal[0.50,0.42] for integration only after the final metadata, review and catalogue bindings are updated and technically validated. Preserve all original centred evidence as historical.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee, physical folding proof or species/architecture certification.",
+    "Technical crop panels are not Android screenshots or proof of every launcher/OEM zoom, clock arrangement or OLED response.",
+    "This record changes neither pixels nor production metadata; integration is a separate operation."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "verdict": "Pass: no material publication binding or dependency finding in the frozen art package.",
+  "reviewer": "android_recovery_review",
+  "base_commit": "0083532efff4e57418427df7fe4bd19657db3a2a",
+  "frozen_entries_sha256": "c727d1a68ea9addf245e504a97d66cce2b593753e8f3d29eeb0433fd5be4900d",
+  "reviewed_inventory_sha256": "229bd12467aa4a6b95af3624ba66fc87ee29d3593b307addc51d8c0b8b026ebc",
+  "recorded_uploads_sha256": "a78c6037822d98f1ce45044261a40aa63b490fbdaa5f68c6041e11d433a06dfe",
+  "required_external_to_art_whitelist_dependencies": {
+    "count": 5,
+    "scene_ids": [
+      "396",
+      "397",
+      "398",
+      "399",
+      "400"
+    ],
+    "kind": "Metadata-only publication receipt updates; all non-publication fields equal the base commit.",
+    "binding": "Exact hashes are bound by the reviewed inventory and were independently checked against current bytes.",
+    "in_base_commit": false,
+    "root_plan": "Root explicitly includes these five metadata files in the final art child additions and checks all 221 dependency hashes from the resulting Git tree.",
+    "final_tree_verification_pending": true
+  },
+  "scope": "Read-only review of the frozen 112-entry art package and isolated source-bound technical validation. No new visual approval, remote publication or remote raw-blob download is claimed.",
+  "files": {
+    "total": 112,
+    "utf8_text": 97,
+    "accepted_images": 15,
+    "payload_bytes": 18186930
+  },
+  "collection": {
+    "unchanged_prior_entries": 39,
+    "newly_admitted": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "accepted_total": 44,
+    "provisional": 0,
+    "remaining_to_730": 686
+  },
+  "checks": {
+    "all_paths_sizes_sha256_and_git_blob_ids_match_inventory_frozen_and_current_bytes": true,
+    "all_15_binary_recorded_remote_blob_ids_match_independently_calculated_git_ids": true,
+    "required_individual_and_collection_evidence_bindings_verified": 25,
+    "additional_405_final_framing_binding_verified": 1,
+    "exact_individual_review_extractions_preserve_the_original_report": true,
+    "source_and_asset_validation_dependencies_verified": 221,
+    "additional_inherited_native_source_dependency_verified_against_base": 1,
+    "protected_source_bindings_verified": 56,
+    "prior_39_catalogue_entries_and_prior_asset_paths_unchanged": true,
+    "five_preceding_metadata_updates_change_only_publication_fields_and_are_explicit_root_additions": true,
+    "frozen_catalogue_used_without_mutable_catalogue_for_validation": true,
+    "candidates406_to419_excluded": true,
+    "rejected_native_images_excluded_and_six_local_archives_verified": true,
+    "engineering_ledger_batch_and_receipt_paths_excluded": true,
+    "final_405_focal042_and_all_15_crop_panel_bindings_verified": true,
+    "exact_isolated_validation_report_matches_retained_report": true,
+    "strict_730_release_report_still_rejects_incomplete_collection": true
+  },
+  "validator": {
+    "source": "tools/production/validate_production.py",
+    "source_commit": "0083532efff4e57418427df7fe4bd19657db3a2a",
+    "sha256": "0ba1e5df21e44b9ea3b96b5eeda0063adf2ae902b6e9b3d0a4579a638b135b30",
+    "errors": [],
+    "seconds": 6.412
+  },
+  "limitations": [
+    "The already-uploaded Git blobs were not downloaded in this review; local bytes and calculated Git object IDs were checked against root upload records.",
+    "Historical provisional review scopes remain historical and do not change current accepted counts. This check does not repeat native-detail or collection visual review.",
+    "The complete isolated development validator was executed after adding the inherited 037 source-native asset to the initial incomplete review snapshot. The release report was bound and its exact failure conditions checked without claiming release readiness.",
+    "Final Git tree, commit, branch update and publication receipts remain root-owned and were not executed here."
+  ],
+  "changes_made": "Only an isolated build review script, snapshot and results, plus this authorized compact publication-check record; no artwork, catalogue, source, ledger or Git mutation."
+}

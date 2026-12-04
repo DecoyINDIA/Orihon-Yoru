@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "scene_id": "403",
+  "attempt": 3,
+  "title": "After the Applause",
+  "creation_method": "Built-in image_gen edit of the immediately preceding creator-rejected native, with the complete earlier lineage retained using the exact saved prompt. One complete portrait artwork.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-c2fd12cc-2b23-4c3d-be87-c8f2786e496e.png",
+    "sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 1957484,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "resolution_disclosure": "Prompt requests do not establish output resolution. Actual native files are 841x1870; no local upscale, forced composition crop or stretch was performed.",
+  "original_prompt": {
+    "file": "production/research/v4-007-prompts/403-attempt001.txt",
+    "sha256": "8e12ed483ce402b2ba7d8e5102f9ccd8ece0e9ba9f567698dfd5c2736f88f212"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "b1853664b7a0a1bebc6978e37b568a3da6543a16556284f04e5f724ea835242e",
+    "original_record": "production/research/v4-007-prompts/403-attempt003.txt"
+  },
+  "concept": "Empty folded carmine seats curve around a quiet open-air stage after a performance.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only the listed primary source text was opened and read. No external photograph, artist image, diagram or asset was opened or copied. Concepts without listed references are invented.",
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "derivatives": "Full native lossless WebP with exact decoded RGBA equality and quality95 LANCZOS thumbnail. No local native resize, upscale, composition crop or creative pixel edit.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "32c7f0e71a620038f86f61930db05d66b08c8b73f74d8284fc568c66186394c6",
+  "review_scope": "Creator self-review, separate creation-independent android/root exact-image challenges and separately scoped collection comparisons. Root proposed405 final framing; a separate android framing challenge reviewed it. No human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "rejected_prior_attempts": [
+    {
+      "attempt": 1,
+      "source_filename": "exec-8f850f4e-9420-455c-95b5-bf76459c2279.png",
+      "sha256": "e07e32b6855bd46194ca481eea728aa2d4d479c6398d40f36debfbc4317e0f8a",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 2425894,
+      "local_archive": "build/artwork-rejections/403-attempt001/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/403-attempt001/disposition.json",
+      "rejection_record_sha256": "43dd9ce34b58450868495a3c853ddfba18a2d2445a52c3f6e0df1db884a5ff7a",
+      "prompt": "production/research/v4-007-prompts/403-attempt001.txt",
+      "prompt_sha256": "8e12ed483ce402b2ba7d8e5102f9ccd8ece0e9ba9f567698dfd5c2736f88f212",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    },
+    {
+      "attempt": 2,
+      "source_filename": "exec-ed8315ae-027f-4087-b528-660f99bb6a7c.png",
+      "sha256": "61899798b48426a981151eeb914a9d1be3960aac89d96bde34db8773cbca0aa8",
+      "dimensions": [
+        1164,
+        1351
+      ],
+      "bytes": 2072443,
+      "local_archive": "build/artwork-rejections/403-attempt002/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/403-attempt002/disposition.json",
+      "rejection_record_sha256": "907615c1d03558e5e77e368a91a15271a846619d28f1664535b0e7b90cabf846",
+      "prompt": "production/research/v4-007-prompts/403-attempt002.txt",
+      "prompt_sha256": "40d629210df913e0056e61b6e62ba8531006e3e716dbf517fb61c231ab99a5d9",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    }
+  ],
+  "limitations": [
+    "Fictional generative folded-paper interpretation; not a physical crease pattern, scientific species certificate or actual event record.",
+    "No human-owner approval or global originality guarantee."
+  ],
+  "direct_edit_input": {
+    "attempt": 2,
+    "source_filename": "exec-ed8315ae-027f-4087-b528-660f99bb6a7c.png",
+    "sha256": "61899798b48426a981151eeb914a9d1be3960aac89d96bde34db8773cbca0aa8",
+    "dimensions": [
+      1164,
+      1351
+    ],
+    "bytes": 2072443,
+    "local_archive": "build/artwork-rejections/403-attempt002/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-007/403-attempt002/disposition.json",
+    "rejection_record_sha256": "907615c1d03558e5e77e368a91a15271a846619d28f1664535b0e7b90cabf846",
+    "prompt": "production/research/v4-007-prompts/403-attempt002.txt",
+    "prompt_sha256": "40d629210df913e0056e61b6e62ba8531006e3e716dbf517fb61c231ab99a5d9",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+  },
+  "edit_sequence": [
+    "attempt001",
+    "attempt002",
+    "attempt003"
+  ],
+  "publication_claimed": false,
+  "owner_directive_check_before_final_integration": {
+    "remote_main_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_text_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-art restrictions; preserve exact013.",
+    "scope": "Read-only refresh before authorized401-405 integration; root owns ledger acknowledgement and publication."
+  },
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "143de03cfd612376611471e7e6db970795a26dc1a1fa91523623ab940c4e9f6c",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "1a21304eedfc0b18193ba640df6dfef15de75c5e49c9dddbb3a55ed2173b4a84",
+      "role": "Historical creator review; unchanged and not independent."
+    },
+    {
+      "file": "independent-review-android.json",
+      "sha256": "2a8498efdd2ab5e8a82e127f35a872f06e585426342649e8892f9c8d498127a7",
+      "role": "Exact extraction of original creation-independent report; original full report is preserved separately."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "dbe6781e4463fc22b3b6208581c5cd5fc1d3be3933eaeb7591e4272bd7cb2ffe",
+      "role": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed."
+    }
+  ],
+  "collection_challenges": [
+    {
+      "file": "catalogue/v4-batch007-root-overview.json",
+      "sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1",
+      "scope": "39 accepted works plus five exact provisional candidates401–405. Full-frame uniform downscales and selected pairs;406–410 excluded. This record does not re-certify native detail of all44.",
+      "role_disclosure": "Root did not create401–405 but created some older collection work, including391. This is independent of the five new image concepts/generations, not independent of every item in the collection. Peer recommendations and prior collection context were known. Root proposed405 framing separately."
+    },
+    {
+      "file": "catalogue/v4-batch007-independent-review.json",
+      "sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e",
+      "scope": "Current 39 approved works plus exact provisional 401-405. No source, catalogue, metadata, ledger, batch, status or publication changes.",
+      "independence": "Creation-independent, not blind. Reviewer did not propose, generate or edit 401–405, but has just completed their separate individual visual review and knows the prior collection. Earlier individual passes did not preclude a collection-level rejection."
+    }
+  ]
+}

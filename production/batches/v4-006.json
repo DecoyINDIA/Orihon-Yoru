@@ -3,7 +3,7 @@
   "batch_id": "v4-006",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_at_utc": "2026-12-04T09:30:50.941957+00:00",
-  "status": "accepted_integrated_pending_remote_verification",
+  "status": "published_verified",
   "accepted_scene_ids": [
     "396",
     "397",
@@ -122,9 +122,9 @@
       "record": "production/attempts/v4-006/400-attempt002.json"
     }
   ],
-  "remote_commit": null,
-  "scope": "All five artworks passed creator, independent and root pixel review, collection comparison and exact39-work technical validation. This artwork checkpoint includes their exact accepted images, metadata, review evidence and catalogue entries. Remote commit and publication receipt remain pending until fetched verification.",
-  "next_action": "Publish the selected five-artwork batch after the reviewed test-fixture commit; fetch and verify all changed bytes, update the receipt and published count, then proceed to Batch007.",
+  "remote_commit": "0083532efff4e57418427df7fe4bd19657db3a2a",
+  "scope": "Five accepted artworks and the39-work source catalogue were published and fetched-byte verified at the recorded commit. All15 changed image files decoded and matched their frozen hashes.",
+  "next_action": "Complete the next accepted five-artwork batch and inspect the exact current live-device result.",
   "awaiting_collection_review_count": 0,
   "reviewed_pending_integration_count": 0,
   "local_individual_review_checkpoint": {
@@ -146,8 +146,10 @@
     "asset_validation_sha256": "8877bb516262948d80431fb03bc5611c860dde8ea3e11c32fdf1508d160c031a",
     "collection_review_sha256": "45dc2e41097e629b76f0dc9f855794826a4729320c956598261ebbfd1c64b1d3",
     "publication_inventory_sha256": "ef87748e7d68058c80585b9040c3cd772e787d8e092317e5ac52384be066bbed",
-    "publication_claimed": false,
+    "publication_claimed": true,
     "publication_check": "production/evidence/v4-006-publication-check.json",
     "publication_check_sha256": "11fbbcf9253bc22771b9c9162188336985cd7cc5016a19cf96b1bf6842e0aa4e"
-  }
+  },
+  "remote_receipt": "production/receipts/v4-006.json",
+  "published_and_fetch_verified_at_utc": "2026-12-04T10:35:55.137826+00:00"
 }

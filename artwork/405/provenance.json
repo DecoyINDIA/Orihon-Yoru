@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "scene_id": "405",
+  "attempt": 1,
+  "title": "A Smaller Kind of Voyage",
+  "creation_method": "Built-in image_gen original generation using the exact saved prompt. One complete portrait artwork.",
+  "creator": "art_review_pipeline",
+  "deterministic_processor": "art_review_pipeline",
+  "creator_review_is_independent": false,
+  "native_output": {
+    "source_filename": "exec-e46657ed-e1f2-42df-9839-db79155b8eb2.png",
+    "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 1972346,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "resolution_disclosure": "Prompt requests do not establish output resolution. Actual native files are 841x1870; no local upscale, forced composition crop or stretch was performed.",
+  "original_prompt": {
+    "file": "production/research/v4-007-prompts/405-attempt001.txt",
+    "sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "c80548467c68b642bd7f6cbb552116d68066f457586fbb33bd29b7f1b148ced8",
+    "original_record": "production/research/v4-007-prompts/405-attempt001.txt"
+  },
+  "concept": "A small vermilion paper boat passes through a monumental folded rain channel after midnight.",
+  "references": [],
+  "external_reference_images_used": [],
+  "external_asset_incorporation": false,
+  "reference_scope": "Only the listed primary source text was opened and read. No external photograph, artist image, diagram or asset was opened or copied. Concepts without listed references are invented.",
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "derivatives": "Full native lossless WebP with exact decoded RGBA equality and quality95 LANCZOS thumbnail. No local native resize, upscale, composition crop or creative pixel edit.",
+  "processing_record": "processing.json",
+  "processing_record_sha256": "84a92093fc6f5d2eccf9b8b250461d345c0f99f55db42ee5f798c1ea85a8d9e0",
+  "review_scope": "Creator self-review, separate creation-independent android/root exact-image challenges and separately scoped collection comparisons. Root proposed405 final framing; a separate android framing challenge reviewed it. No human-owner approval is claimed.",
+  "status": "accepted_and_integrated_locally",
+  "accepted_count_contribution": 1,
+  "rejected_prior_attempts": [],
+  "limitations": [
+    "Fictional generative folded-paper interpretation; not a physical crease pattern, scientific species certificate or actual event record.",
+    "No human-owner approval or global originality guarantee."
+  ],
+  "publication_claimed": false,
+  "owner_directive_check_before_final_integration": {
+    "remote_main_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_text_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-art restrictions; preserve exact013.",
+    "scope": "Read-only refresh before authorized401-405 integration; root owns ledger acknowledgement and publication."
+  },
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "9af5b457cde4a38f2ddefc49c416adc1b4ad3056057eb69e0a8c4de6c947459e",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "review_records": [
+    {
+      "file": "creator-review.json",
+      "sha256": "8cd84f627e220171515f0152a1700114276f75cd4ff9cd76c73eedd4aee573ed",
+      "role": "Historical creator review; unchanged and not independent."
+    },
+    {
+      "file": "independent-review-android.json",
+      "sha256": "278e02a9cad9795ba7c3ab5a057b6fcecde7dfc985c62143a8d7a7fe64d09ad2",
+      "role": "Exact extraction of original creation-independent report; original full report is preserved separately."
+    },
+    {
+      "file": "independent-review-root.json",
+      "sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890",
+      "role": "Root did not conceive or generate the image, but proposed the final focal-point adjustment after viewing the original crops. Creator and independent-review summaries were known, so this was not blinded. A separate reviewer inspected and accepted the proposed framing with rejection authority."
+    },
+    {
+      "file": "independent-framing-review.json",
+      "sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52",
+      "role": "Reviewer did not create the artwork, choose or render this exact trial, or edit metadata. Reviewer previously noted the centered 9:16 sky limitation and knew root's rationale/preference before viewing the trial; this is an independent challenge, not a blind test. Rejection authority was retained."
+    }
+  ],
+  "collection_challenges": [
+    {
+      "file": "catalogue/v4-batch007-root-overview.json",
+      "sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1",
+      "scope": "39 accepted works plus five exact provisional candidates401–405. Full-frame uniform downscales and selected pairs;406–410 excluded. This record does not re-certify native detail of all44.",
+      "role_disclosure": "Root did not create401–405 but created some older collection work, including391. This is independent of the five new image concepts/generations, not independent of every item in the collection. Peer recommendations and prior collection context were known. Root proposed405 framing separately."
+    },
+    {
+      "file": "catalogue/v4-batch007-independent-review.json",
+      "sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e",
+      "scope": "Current 39 approved works plus exact provisional 401-405. No source, catalogue, metadata, ledger, batch, status or publication changes.",
+      "independence": "Creation-independent, not blind. Reviewer did not propose, generate or edit 401–405, but has just completed their separate individual visual review and knows the prior collection. Earlier individual passes did not preclude a collection-level rejection."
+    }
+  ],
+  "authorized_focal_adjustment": {
+    "previous_focal_point": [
+      0.5,
+      0.5
+    ],
+    "approved_focal_point": [
+      0.5,
+      0.42
+    ],
+    "image_bytes_changed": false,
+    "decision_by": "root",
+    "independent_framing_challenger": "android_recovery_review",
+    "trial_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+    "trial_report_sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb",
+    "root_evidence": {
+      "file": "independent-review-root.json",
+      "sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890"
+    },
+    "independent_evidence": {
+      "file": "independent-framing-review.json",
+      "sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52"
+    },
+    "scope": "Only the app viewport focal point changes. The inspected master, wallpaper, thumbnail and historical centred evidence remain byte-identical."
+  }
+}

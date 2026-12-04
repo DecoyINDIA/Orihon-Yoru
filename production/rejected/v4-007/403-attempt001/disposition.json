@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "403",
+  "attempt": 1,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-8f850f4e-9420-455c-95b5-bf76459c2279.png",
+  "native_sha256": "e07e32b6855bd46194ca481eea728aa2d4d479c6398d40f36debfbc4317e0f8a",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2425894,
+  "reason": "The principal oval stage is substantially cut by the native right frame, and the bright canopy plus even seat lighting has a staged maquette quality. Preserve the compelling paper seat/aisle/programme structure but recompose the full stage and more selective nocturnal light.",
+  "local_native_archive": "build/artwork-rejections/403-attempt001/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt002 recomposition and review it afresh."
+}

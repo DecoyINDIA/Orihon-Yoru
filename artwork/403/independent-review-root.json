@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "403",
+  "attempt": 3,
+  "title": "After the Applause",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:17:22.629439+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful displays of the exact native master, actual thumbnail and all three technical crop comparisons, followed by independent file/hash, centre-rectangle and RGBA equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1957484,
+      "sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1382268,
+      "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 46758,
+      "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "7aa04d3683aa38edd8478c01a97ea4dd5fa7ffe1580ff4d1fe1cfe43ecfcdf6b",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch007/403-attempt003/report.json",
+    "report_sha256": "4a5ae69f7e0c975abd823f368546c2787b19427d8881ebafa7b655821182af38",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch007/403-attempt003/403-9x16-comparison.png",
+        "sha256": "d27b35c3595c8b7350229b39aeb2c060574cf3a303231c6c125a50b70c720d6b",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The entire central stage and programme remain, with a substantial open sky. Peripheral roof and nearest seats are trimmed."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch007/403-attempt003/403-9x20-comparison.png",
+        "sha256": "1dd776a03440a97152bc5c04e5bb434dd091cef36e82179326fde2fc618f8ccd",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "The near-native view preserves the full aisle recession, stage and dark upper opening."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch007/403-attempt003/403-9x22-comparison.png",
+        "sha256": "0de383b72bd03e3455bca3ca64e01afea26d6dc2f61b2f0712a4c5ee25e661d4",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The complete stage and programme stay clear of the side trim. Outer seats and architecture remain intentionally cropped environmental framing."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Rows of burgundy seats are made from clear zigzag folded strips with visible thin returned edges. They establish origamic architecture at both close and distant scales.",
+    "The curved rows and diagonal aisle guide the eye toward an empty cool stage. A lone folded programme supplies a small trace of a departed audience.",
+    "The open star field, dark upper architecture and restrained blue light support the quiet after-performance narrative without decorative glow."
+  ],
+  "reservations": [
+    "The circular stage surface is more solid and model-like than the strongly folded seating; paper identity is carried primarily by seats and overhead planes.",
+    "The lower seating pattern is active for home-screen icons. The little programme is secondary and small at thumbnail scale.",
+    "Dark far seats merge at thumbnail scale, while the closest foreground seats intentionally continue beyond the frame.",
+    "An open amphitheatre and stars are an invented setting, not a claim about a specific building or event."
+  ],
+  "criteria": {
+    "origami_authenticity": "Continuous folded seat strips and angular overhead planes establish the architecture as paper construction.",
+    "overall_composition": "Curving rows surround a quiet stage while the aisle supplies an asymmetrical route inward.",
+    "material_craftsmanship": "Thin seat edges and fold shadows are persuasive; the stage reads as a plainer built plinth.",
+    "colour_sophistication": "Burgundy seating and a restrained cool blue stage create a subdued complementary relationship.",
+    "spatial_relationships": "Large near seat backs, smaller concentric rows and the upper gallery establish scale and depth.",
+    "emotional_impact": "Emptiness and the abandoned programme communicate aftermath and silence.",
+    "originality": "A distinct empty performance-space composition; no assertion of global uniqueness or architectural provenance.",
+    "visual_storytelling": "A small forgotten object and a vacant illuminated stage imply a performance that has ended.",
+    "after_dark_identity": "The large visible star opening and isolated cool light make night unmistakable.",
+    "wallpaper_functionality": "Stage, programme and night opening remain in all crops; busy seat patterns and dark distant detail are acknowledged.",
+    "artistic_distinction": "The repeating folded rows make absence itself the focal experience.",
+    "collection_contribution": "Adds a communal place after its occupants have gone, using architectural rhythm rather than a solitary animal or glowing plant."
+  },
+  "collection_condition": "Individual-artwork approval only. Final count advancement requires collection review, technical validation and catalogue integration. Publication must be verified separately.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or physical folding demonstration.",
+    "Technical crop comparisons use matching geometry with Pillow filtering, not Android screenshots or proof of all launcher/OEM crops, interface layouts or OLED response.",
+    "This review did not edit image pixels or production metadata."
+  ]
+}

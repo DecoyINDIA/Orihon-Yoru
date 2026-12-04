@@ -1,0 +1,652 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "405",
+  "scene_title": "A Smaller Kind of Voyage",
+  "attempt": 1,
+  "reviewed_on": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve_with_reservations",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Locally accepted and integrated after explicitly authorized individual, framing and collection reviews. Publication remains root-owned.",
+  "accepted_count_contribution": 1,
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "8cd84f627e220171515f0152a1700114276f75cd4ff9cd76c73eedd4aee573ed"
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "creation_independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "pass_with_reservations",
+      "scope": {
+        "scene_ids": [
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "attempts": [
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "native_images_directly_viewed": 5,
+        "actual_thumbnails_directly_viewed": 5,
+        "crop_comparison_pngs_directly_viewed": 15,
+        "total_directly_viewed_image_files": 25,
+        "source_or_status_changes_made": false,
+        "prompts_read": false,
+        "creator_assessments_read": false
+      },
+      "independence": "Reviewer did not propose, generate, edit or perform creator review of 401–405, and did not inspect their earlier attempts. Prior collection context is inherited, so this is creation-independent rather than blind. Native images, actual thumbnails and every required crop were inspected before prompts or creator assessments; neither was subsequently needed.",
+      "evidence_file": "independent-review-android.json",
+      "evidence_sha256": "278e02a9cad9795ba7c3ab5a057b6fcecde7dfc985c62143a8d7a7fe64d09ad2"
+    },
+    {
+      "id": "root",
+      "review_kind": "creation_independent_native_review_and_root_proposed_framing_choice",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations_at_reviewed_focal042",
+      "scope": "One native master, one actual thumbnail, all three original centred crop comparisons and all three focal042 trial comparisons were successfully displayed. No separate full wallpaper display or physical-device test is claimed.",
+      "role_disclosure": "Root did not conceive or generate the image, but proposed the final focal-point adjustment after viewing the original crops. Creator and independent-review summaries were known, so this was not blinded. A separate reviewer inspected and accepted the proposed framing with rejection authority.",
+      "evidence_file": "independent-review-root.json",
+      "evidence_sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890",
+      "independent_of_original_concept": true,
+      "independent_of_final_framing_choice": false
+    },
+    {
+      "id": "android_recovery_review",
+      "review_kind": "separate_final_framing_challenge",
+      "independent_of_generation": true,
+      "independent_of_framing_choice": true,
+      "actual_pixels_inspected": true,
+      "scope": "Separate framing-only review of isolated focal [0.50,0.42] trial on unchanged artwork pixels.",
+      "independence": "Reviewer did not create the artwork, choose or render this exact trial, or edit metadata. Reviewer previously noted the centered 9:16 sky limitation and knew root's rationale/preference before viewing the trial; this is an independent challenge, not a blind test. Rejection authority was retained.",
+      "verdict": "Recommend focal [0.50,0.42] over [0.50,0.50] for this exact artwork. The 9:16 night setting improves without a material composition or crop regression; 9:20 and 9:22 remain sound.",
+      "evidence_file": "independent-framing-review.json",
+      "evidence_sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52"
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1972346,
+      "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1318074,
+      "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 63548,
+      "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df"
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "The vermilion boat has a hollow interior, doubled gunwale, central triangular fold and clear bow and stern returns. Raised connected paper ripples, curb lips and folded wall edges extend the medium to its surroundings.",
+    "overall_composition": "A small complete boat sits within a sweeping channel whose near folds and large curving curb lead toward a deep dark passage. Architecture occupies the upper field instead of an open empty sky.",
+    "material_craftsmanship": "Thin boat edges and continuous shallow water folds are convincing. Some wet-looking ground highlights and angular facets approach generic geometric scenery, but the boat remains unmistakably folded paper.",
+    "colour_sophistication": "One restrained vermilion boat against cool blue-grey rain and charcoal walls creates a strong focal contrast without neon, warm windows or a reflected twin.",
+    "spatial_relationships": "Large near channel ridges, the middle boat, curving raised curb and receding walls make a small object feel immersed in an oversized city-scale passage.",
+    "emotional_impact": "A fragile ordinary paper object travelling through monumental surroundings evokes vulnerability and persistence. It does not imply a real flood or a documented place.",
+    "originality": "The invented close rain-channel viewpoint and boat composition were generated without external imagery. The traditional paper-boat motif itself is familiar and is not claimed as an original folding invention.",
+    "visual_storytelling": "Falling rain and sequential ridges around the boat suggest a small passage through runoff. Flow direction, flotation physics and actual rainfall conditions are not certified.",
+    "after_dark_identity": "The dark unlit passage, restricted cool visibility and small stellar opening above the roof gap support a late-night reading. The same blue rain palette could suggest overcast weather at thumbnail size, which remains a review reservation.",
+    "wallpaper_functionality": "The entire boat, bow, stern and central ridge retain broad side clearance in all three actual crops. The actual thumbnail preserves the boat and channel path; the shorter crop reduces the upper sky opening.",
+    "artistic_distinction": "Familiar origami is given a different scale through an engulfing paper-built drain and towering folded walls. The river-like channel is more important than an isolated decorative boat display.",
+    "collection_contribution": "Adds a close urban watercourse and a vermilion traditional fold without repeating a full reflection composition. Boat and rain motifs already exist elsewhere, so fresh collection comparison is still required."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.42
+    ],
+    "crop_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+    "crop_report_sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb",
+    "source_sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+    "metadata_sha256_at_render": "cfbe0d1187a21861ca72f8cf57802994c32bcb0a65865beb68d193f9eff214a0",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "405-9x16-comparison.png",
+        "sha256": "d4db4a2c0c7ee94d043a0c73a1c0741073ec6751cc802cdf4e538210781795a1",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.42
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -24.299643281807334,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              37.844444444444385,
+              841.0,
+              1532.9555555555555
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 37.844444444444385,
+              "right": 0.0,
+              "bottom": 337.0444444444445
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "405-9x20-comparison.png",
+        "sha256": "ea0659412ad13827d694397bb6b6ad1ed9cd140207f9111106a1b70cb3a5c814",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.42
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": 0.0,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              -0.0,
+              841.0,
+              1868.888888888889
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.0,
+              "bottom": 1.1111111111110858
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "405-9x22-comparison.png",
+        "sha256": "007b47b042e54cbb41be9705a9b8934caa592f27f2874e4560d121d9f295a14f",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.42
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "Focal[0.50,0.42] retains substantially more of the black star-bearing opening. The whole boat remains comfortably centred vertically and broad foreground water is retained. This addresses the observed loss without changing artwork pixels.",
+      "9:20": "The near-native composition is visually unchanged apart from the subpixel vertical clamp.",
+      "9:22": "The same full-height source region and complete boat are retained; no new side-crop defect is visible."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail clearly retains the full red boat, hollow gunwale, central fold and sweeping channel. Fine rain and distant sky dots are subordinate to the strong red-blue geometry.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false,
+    "metadata_hash_scope": "The root-rendered isolated provisional trial has the identical approved focal point and wallpaper pixels. Final metadata adds approval state; the original trial and centred evidence remain unchanged.",
+    "adoption": {
+      "previous_focal_point": [
+        0.5,
+        0.5
+      ],
+      "approved_focal_point": [
+        0.5,
+        0.42
+      ],
+      "image_bytes_changed": false,
+      "decision_by": "root",
+      "independent_framing_challenger": "android_recovery_review",
+      "trial_report": "build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+      "trial_report_sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb",
+      "root_evidence": {
+        "file": "independent-review-root.json",
+        "sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890"
+      },
+      "independent_evidence": {
+        "file": "independent-framing-review.json",
+        "sha256": "95f9531233835701e1e90166c91b71d266757ca501e853f183da63dd740b8d52"
+      },
+      "scope": "Only the app viewport focal point changes. The inspected master, wallpaper, thumbnail and historical centred evidence remain byte-identical."
+    },
+    "creator_claimed_view_of_new_trial": false
+  },
+  "encoding_verification": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "native_source_preserved_byte_exactly": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.2092858796296297
+  },
+  "reservations": [
+    "The traditional boat is a familiar motif; originality rests on the imagined setting and composition rather than a new fold design.",
+    "Night is less explicit at thumbnail scale and in the shorter crop, where the small stellar gap is reduced.",
+    "Some angular water facets and white wet-edge marks can suggest generic low-poly scenery; the principal boat and connected sheet ripples carry the strongest craft.",
+    "The upper architecture is occupied and rain-streaked, which may compete with a clock.",
+    "The strong red central boat and long bright channel edges can compete with some icons.",
+    "No physical flotation, weather event, real location or OLED dark-detail validation is claimed.",
+    "The 9:16 crop weakens the explicit sky cue; its night identity depends more on the shadowed cool environment than on visible stars.",
+    "The small red paper boat is a familiar motif. Its specific folded channel, rain and curved urban viewpoint provide the distinct expression here.",
+    "The repeated bright water edges can compete with lower-screen icons, and the finest rain detail is reduced in the thumbnail.",
+    "The basic folded boat is a familiar motif; distinction comes from the small-scale journey within a monumental rain channel.",
+    "Large foreground sheets can initially read as rock or metal, while the thin layered edges and the unambiguous folded boat retain the paper medium.",
+    "Rain strokes and fine surface veining recur in the collection.",
+    "Without the star-bearing opening, cool rainy light could read as overcast daylight. The reviewed higher framing strengthens that explicit cue; thumbnail and device interpretation remain bounded.",
+    "The higher9:16 view gives up149.6 native pixels of lower foreground while retaining ample folded-water depth.",
+    "The stronger sky cue does not remove the repeated bright water edges that may compete with lower-screen icons.",
+    "The trial spends more of the 9:16 frame on the upper setting and less on the lower channel; this is an explicit compositional tradeoff, judged favorable here.",
+    "Night reading still comes from a small dark urban opening and cool rain atmosphere, not a broad unobstructed sky."
+  ],
+  "blocking_findings": [],
+  "provenance_file": "provenance.json",
+  "provenance_sha256": "8247ac5fa7aecc953e76efdeffc7b0ef4716ea988774a1484f0f9fbc98af21e8",
+  "required_next_step": "Root publishes the validated art batch. Physical-device limitations and the730-artwork release gate remain open.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "metadata_sha256_at_final_integration": "0db23f74ebde72025a7ea11823d5fc73703cb0e9f91275ce0a4f4f74d60af4b0",
+  "historical_provisional_records": {
+    "file": "provisional-records.json",
+    "sha256": "9af5b457cde4a38f2ddefc49c416adc1b4ad3056057eb69e0a8c4de6c947459e",
+    "scope": "Original provisional metadata, review, processing, provenance and current-attempt exact text."
+  },
+  "creator_review_reservations": [
+    "The traditional boat is a familiar motif; originality rests on the imagined setting and composition rather than a new fold design.",
+    "Night is less explicit at thumbnail scale and in the shorter crop, where the small stellar gap is reduced.",
+    "Some angular water facets and white wet-edge marks can suggest generic low-poly scenery; the principal boat and connected sheet ripples carry the strongest craft.",
+    "The upper architecture is occupied and rain-streaked, which may compete with a clock.",
+    "The strong red central boat and long bright channel edges can compete with some icons.",
+    "No physical flotation, weather event, real location or OLED dark-detail validation is claimed."
+  ],
+  "android_review_reservations": [
+    "The 9:16 crop weakens the explicit sky cue; its night identity depends more on the shadowed cool environment than on visible stars.",
+    "The small red paper boat is a familiar motif. Its specific folded channel, rain and curved urban viewpoint provide the distinct expression here.",
+    "The repeated bright water edges can compete with lower-screen icons, and the finest rain detail is reduced in the thumbnail."
+  ],
+  "root_review_reservations": [
+    "The basic folded boat is a familiar motif; distinction comes from the small-scale journey within a monumental rain channel.",
+    "Large foreground sheets can initially read as rock or metal, while the thin layered edges and the unambiguous folded boat retain the paper medium.",
+    "Rain strokes and fine surface veining recur in the collection.",
+    "Without the star-bearing opening, cool rainy light could read as overcast daylight. The reviewed higher framing strengthens that explicit cue; thumbnail and device interpretation remain bounded.",
+    "The higher9:16 view gives up149.6 native pixels of lower foreground while retaining ample folded-water depth."
+  ],
+  "criteria_scope": "The original twelve criterion entries are historical creator observations. Root and android retain separately authored assessments in unchanged source records. For405, the final higher framing supersedes the centred layout only; earlier observations are not rewritten as if that framing had been inspected originally.",
+  "original_centred_framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "crop_report": "build/reports/v4-crops/batch007/405-attempt001/report.json",
+    "crop_report_sha256": "e6004444f56d1a8d831b45d1f1939089627fecdf4522bb74680bf4b678973369",
+    "source_sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+    "metadata_sha256_at_render": "7f6b0de96b8ab8a00151f61c5bde1502219c6965ece34bd20ce4da85359f94ae",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "file": "405-9x16-comparison.png",
+        "sha256": "31b5de19bc464c7e465aa5fa19f7f07ca516a593ab620f6cef3fb048b0f6d3f7",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -120.3567181926278,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              187.4444444444444,
+              841.0,
+              1682.5555555555554
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 187.4444444444444,
+              "right": 0.0,
+              "bottom": 187.44444444444457
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "file": "405-9x20-comparison.png",
+        "sha256": "f254a3c01f8860ab0bb4e8ee990b83eff24bb0a41e987259ef49ddcc454c8380",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.6420927467300832,
+              "left": 0.0,
+              "top": -0.35671819262779536,
+              "width": 540.0,
+              "height": 1200.7134363852556
+            },
+            "visible_source_rectangle": [
+              -0.0,
+              0.555555555555511,
+              841.0,
+              1869.4444444444443
+            ],
+            "native_pixels_clipped": {
+              "left": 0.0,
+              "top": 0.555555555555511,
+              "right": 0.0,
+              "bottom": 0.5555555555556566
+            },
+            "upscaled": false
+          }
+        }
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "file": "405-9x22-comparison.png",
+        "sha256": "ad3e27355b890a833ab66b0f155fdab38a56def68324aa58d64b6d308add3722",
+        "variants": {
+          "current": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          },
+          "centre": {
+            "focal_point": [
+              0.5,
+              0.5
+            ],
+            "placement": {
+              "scale": 0.7058823529411765,
+              "left": -26.823529411764753,
+              "top": 0.0,
+              "width": 593.6470588235295,
+              "height": 1320.0
+            },
+            "visible_source_rectangle": [
+              38.000000000000064,
+              -0.0,
+              803.0000000000001,
+              1869.9999999999998
+            ],
+            "native_pixels_clipped": {
+              "left": 38.000000000000064,
+              "top": 0.0,
+              "right": 37.999999999999886,
+              "bottom": 2.2737367544323206e-13
+            },
+            "upscaled": false
+          }
+        }
+      }
+    ],
+    "findings": {
+      "9:16": "The entire boat retains broad clearance on all sides. The channel curve survives while the upper star opening is reduced to a small gap, making explicit night cues less prominent.",
+      "9:20": "Near-native framing retains the whole boat, long channel and roof gap; architectural planes intentionally continue beyond the image.",
+      "9:22": "The complete boat retains generous side margins and its bow and stern remain clear. Only secondary wall and curb extent is cropped."
+    },
+    "actual_thumbnail_finding": "The actual thumbnail clearly retains the full red boat, hollow gunwale, central fold and sweeping channel. Fine rain and distant sky dots are subordinate to the strong red-blue geometry.",
+    "actual_device_screenshots": false,
+    "physical_oem_clock_overlay_verified": false
+  },
+  "independent_framing_reservations": [
+    "The stronger sky cue does not remove the repeated bright water edges that may compete with lower-screen icons.",
+    "The trial spends more of the 9:16 frame on the upper setting and less on the lower channel; this is an explicit compositional tradeoff, judged favorable here.",
+    "Night reading still comes from a small dark urban opening and cool rain atmosphere, not a broad unobstructed sky."
+  ],
+  "collection_review": {
+    "file": "catalogue/v4-batch007-similarity-review.json",
+    "root_record": {
+      "file": "catalogue/v4-batch007-root-overview.json",
+      "sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1"
+    },
+    "independent_record": {
+      "file": "catalogue/v4-batch007-independent-review.json",
+      "sha256": "528c167dd8c441f938da6ba57e32a175c8931ab55533f73c667d48f6679e2c4e"
+    },
+    "scope": "Root inspected four overviews and32selected pairs; the creation-independent android reviewer inspected four overviews and44pairs. No new sheet viewing is claimed by this integrator."
+  }
+}

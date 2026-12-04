@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "402",
+  "attempt": 3,
+  "title": "A Door Beneath the Grass",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:17:22.628360+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful displays of the exact native master, actual thumbnail and all three technical crop comparisons, followed by independent file/hash, centre-rectangle and RGBA equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2019999,
+      "sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1381184,
+      "sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 57042,
+      "sha256": "3a0b09ecd3816bb1ba47601848c6851f2041f6c5704382241adaaba054a622c8",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "7a2ac311f3814ed1324aebd6ccd9430f490c57f62b47f2bcad1398ab82754004",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch007/402-attempt003/report.json",
+    "report_sha256": "60633be3a0e0b3607f755540c411d4fc8e48819e51e8450d8f1b1a0667527398",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch007/402-attempt003/402-9x16-comparison.png",
+        "sha256": "86eb926ab4d44e1e20ede7e80a8b20d08b5a49b8b9bb1517dbf3091a6d5af85c",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The animal, full paw trail and star opening remain intact. The shortened frame removes peripheral earth only."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch007/402-attempt003/402-9x20-comparison.png",
+        "sha256": "fcd54149aa7265d1bcaf8cd92047b9dbaff9728daa146cdca841e923ccabc2f9",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "Near-native framing preserves the descending roots, layered tunnel and broad lower earth."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch007/402-attempt003/402-9x22-comparison.png",
+        "sha256": "6f2275e6ff6e629f57502be09a9795a53586528c5799be92c03d64f9012b50f9",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "The complete muzzle, tail, claws and three impressions remain inside the narrowed view. Side earth continues beyond the crop as environment."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "The black-and-ivory badger has layered back flaps, angular ears, folded cheek planes and small separate claws. Paper construction defines its silhouette.",
+    "Warm layered earth and dangling folded roots encircle a cool dark opening. The threshold gives the animal a place to emerge into rather than an isolated dark backdrop.",
+    "The complete animal, three paw impressions and the night opening remain legible in the actual thumbnail and all three viewed crops."
+  ],
+  "reservations": [
+    "The three paw impressions are conspicuously regular and stamped; they are a designed narrative device, not a natural track reconstruction.",
+    "The stacked back flaps can suggest armour, and fine claws and root turns lose detail at thumbnail size.",
+    "Warm illumination inside the den is theatrical; no physically verified lighting or species anatomy is claimed.",
+    "The enclosing aperture and solitary animal are familiar devices in the wider collection and require comparison rather than automatic approval."
+  ],
+  "criteria": {
+    "origami_authenticity": "Overlapping paper flaps, folded cheeks and returned root edges establish the medium.",
+    "overall_composition": "An off-centre animal sits within a large warm enclosure, facing the cool opening.",
+    "material_craftsmanship": "Thin roots, paper flaps and layered earth separate through contact shadows; stamped paw marks are deliberately regular.",
+    "colour_sophistication": "Rust brown earth contrasts with a limited cool blue opening and ivory muzzle.",
+    "spatial_relationships": "Near earth layers, middle animal and distant grass create distinct depth bands.",
+    "emotional_impact": "The raised muzzle and enclosed threshold convey cautious curiosity.",
+    "originality": "A distinct paper-den composition; the animal-in-aperture idea itself is a familiar visual family.",
+    "visual_storytelling": "The paw trail leads to an animal looking outward into the night.",
+    "after_dark_identity": "A visible star-bearing opening, dark grass and cool threshold illumination make the nocturnal setting explicit.",
+    "wallpaper_functionality": "The whole animal and paw trail survive all three crops; dark details simplify in the thumbnail without losing the main silhouette.",
+    "artistic_distinction": "Folded roots and layered earthen sheets make the shelter part of the paper story.",
+    "collection_contribution": "Adds a warm subterranean threshold and alert mammal; its enclosure formula remains under collection review."
+  },
+  "collection_condition": "Individual-artwork approval only. Final count advancement requires collection review, technical validation and catalogue integration. Publication must be verified separately.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or physical folding demonstration.",
+    "Technical crop comparisons use matching geometry with Pillow filtering, not Android screenshots or proof of all launcher/OEM crops, interface layouts or OLED response.",
+    "This review did not edit image pixels or production metadata."
+  ]
+}

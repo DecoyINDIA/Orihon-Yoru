@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-04T10:22:47.430964+00:00",
+  "reviewer": "/root/android_recovery_review",
+  "scene_id": "405",
+  "attempt": 1,
+  "scope": "Separate framing-only review of isolated focal [0.50,0.42] trial on unchanged artwork pixels.",
+  "independence": "Reviewer did not create the artwork, choose or render this exact trial, or edit metadata. Reviewer previously noted the centered 9:16 sky limitation and knew root's rationale/preference before viewing the trial; this is an independent challenge, not a blind test. Rejection authority was retained.",
+  "verdict": "Recommend focal [0.50,0.42] over [0.50,0.50] for this exact artwork. The 9:16 night setting improves without a material composition or crop regression; 9:20 and 9:22 remain sound.",
+  "recommended_focal_point": [
+    0.5,
+    0.42
+  ],
+  "production_focal_at_review": [
+    0.5,
+    0.5
+  ],
+  "required_artwork_pixel_changes": [],
+  "source_report": {
+    "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001-focal042-trial/report.json",
+    "sha256": "50d9cef2beeba1c172cd5b2a5a0c3b2718bf16c0ba485671541dff45c1ccc2fb"
+  },
+  "trial_intent": {
+    "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001-focal042-trial/trial-intent.json",
+    "sha256": "456a8a2b54f0273f17fc0da3e3d9eb28fd56fac23a66c0c04dc7259ffb494fb5"
+  },
+  "previous_individual_review": {
+    "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/independent-android-review-401-405.json",
+    "sha256": "56a2bad4157cf9693c6b448d308c17b97bc2e752bb26e59a1d144ab4981ccbbf",
+    "unchanged": true
+  },
+  "source_artwork_bindings": [
+    {
+      "kind": "master.png",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/master.png",
+      "sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    {
+      "kind": "wallpaper.webp",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/wallpaper.webp",
+      "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    {
+      "kind": "thumbnail.webp",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/artwork/405/thumbnail.webp",
+      "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df",
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  ],
+  "metadata_check": {
+    "production_sha256": "7f6b0de96b8ab8a00151f61c5bde1502219c6965ece34bd20ce4da85359f94ae",
+    "overlay_sha256": "cfbe0d1187a21861ca72f8cf57802994c32bcb0a65865beb68d193f9eff214a0",
+    "only_semantic_difference": "focal_point",
+    "production_metadata_unchanged_during_review": true
+  },
+  "comparisons": [
+    {
+      "aspect_ratio": "9:16",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x16-comparison.png",
+      "sha256": "d4db4a2c0c7ee94d043a0c73a1c0741073ec6751cc802cdf4e538210781795a1",
+      "dimensions": [
+        1140,
+        1144
+      ],
+      "actually_viewed": true,
+      "left_panel_meaning": "Isolated trial metadata [0.50,0.42], not production metadata",
+      "right_panel_meaning": "Center baseline [0.50,0.50]",
+      "right_panel_matches_previous_frozen_center_crop_pixels": true,
+      "left_and_right_artwork_panels_pixel_identical": false,
+      "geometry_independently_verified": true,
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -24.299643281807334,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            37.844444444444385,
+            841.0,
+            1532.9555555555555
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 37.844444444444385,
+            "right": 0.0,
+            "bottom": 337.0444444444445
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      "verdict": "Prefer the trial focal point",
+      "observation": "The trial preserves substantially more of the dark star-sky aperture and upper walls. The complete boat moves nearer the vertical centre with comfortable margins, while the curved channel still has ample foreground depth.",
+      "tradeoff": "An additional 149.6 native pixels of lower foreground are omitted. The removed region is continuation of the paper-water rhythm; no boat tip, hull edge, channel bend or necessary narrative element is lost.",
+      "night_identity": "The larger explicit sky opening strengthens the night cue that was reduced in the original centered 9:16 crop."
+    },
+    {
+      "aspect_ratio": "9:20",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x20-comparison.png",
+      "sha256": "ea0659412ad13827d694397bb6b6ad1ed9cd140207f9111106a1b70cb3a5c814",
+      "dimensions": [
+        1140,
+        1384
+      ],
+      "actually_viewed": true,
+      "left_panel_meaning": "Isolated trial metadata [0.50,0.42], not production metadata",
+      "right_panel_meaning": "Center baseline [0.50,0.50]",
+      "right_panel_matches_previous_frozen_center_crop_pixels": true,
+      "left_and_right_artwork_panels_pixel_identical": false,
+      "geometry_independently_verified": true,
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            841.0,
+            1868.888888888889
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 1.1111111111110858
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      "verdict": "No material regression observed",
+      "observation": "Both versions preserve the near-native composition, complete boat, sky slit and long channel. The trial shifts the vertical source rectangle by only about 0.56 native pixel, which is not a meaningful compositional change.",
+      "tradeoff": "The trial clips about 1.11 native pixels at the bottom rather than about 0.56 at both top and bottom."
+    },
+    {
+      "aspect_ratio": "9:22",
+      "path": "/workspace/scratch/9c1e226dd38a/orihon-yoru/build/reports/v4-crops/batch007/405-attempt001-focal042-trial/405-9x22-comparison.png",
+      "sha256": "007b47b042e54cbb41be9705a9b8934caa592f27f2874e4560d121d9f295a14f",
+      "dimensions": [
+        1140,
+        1504
+      ],
+      "actually_viewed": true,
+      "left_panel_meaning": "Isolated trial metadata [0.50,0.42], not production metadata",
+      "right_panel_meaning": "Center baseline [0.50,0.50]",
+      "right_panel_matches_previous_frozen_center_crop_pixels": true,
+      "left_and_right_artwork_panels_pixel_identical": true,
+      "geometry_independently_verified": true,
+      "variants": {
+        "current": {
+          "focal_point": [
+            0.5,
+            0.42
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "centre": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      },
+      "verdict": "No regression; artwork panels are pixel-identical",
+      "observation": "The full native height already fits this viewport, so the vertical focal-point change cannot move it. The complete boat and side margins are unchanged.",
+      "tradeoff": "None in this tested aspect ratio; its existing horizontal crop remains the same."
+    }
+  ],
+  "practical_reservations": [
+    "The stronger sky cue does not remove the repeated bright water edges that may compete with lower-screen icons.",
+    "The trial spends more of the 9:16 frame on the upper setting and less on the lower channel; this is an explicit compositional tradeoff, judged favorable here.",
+    "Night reading still comes from a small dark urban opening and cool rain atmosphere, not a broad unobstructed sky."
+  ],
+  "limits": [
+    "All three actual trial PNGs were directly inspected. No Android, OEM, launcher, clock, icon or physical dark-display test was run.",
+    "The renderer is a technical Pillow comparison with the bound ImagePlacement geometry, not bit-identical Android Canvas filtering.",
+    "No production metadata, source image, earlier evidence, catalogue, ledger, status or publication change was made by the reviewer.",
+    "This framing recommendation is not owner approval, a new artwork count, global-originality certification or a replacement of the historical centered review."
+  ]
+}

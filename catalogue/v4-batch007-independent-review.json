@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-12-04T10:19:49.097399+00:00",
+  "reviewer": "/root/android_recovery_review",
+  "independence": "Creation-independent, not blind. Reviewer did not propose, generate or edit 401\u2013405, but has just completed their separate individual visual review and knows the prior collection. Earlier individual passes did not preclude a collection-level rejection.",
+  "scope": "Current 39 approved works plus exact provisional 401-405. No source, catalogue, metadata, ledger, batch, status or publication changes.",
+  "verdict": "No collection-level rejection or reopening for 401-405 on the frozen full-frame pixels. Each contributes a materially distinct composition.",
+  "authority_and_limits": "Reviewer retained rejection authority despite prior individual passes. A collection pass does not approve a candidate for the owner, complete root individual review, promote status, or decide the separate 405 framing trial.",
+  "counts": {
+    "approved": 39,
+    "provisional": 5,
+    "total": 44,
+    "computed_pairs": 946,
+    "human_targeted_pairs": 44,
+    "overview_sheets_viewed": 4,
+    "pair_sheets_viewed": 11
+  },
+  "scene_ids": [
+    "001",
+    "013",
+    "037",
+    "061",
+    "067",
+    "259",
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "373",
+    "374",
+    "375",
+    "376",
+    "378",
+    "379",
+    "380",
+    "381",
+    "382",
+    "383",
+    "384",
+    "385",
+    "386",
+    "387",
+    "388",
+    "389",
+    "390",
+    "391",
+    "392",
+    "393",
+    "394",
+    "395",
+    "396",
+    "397",
+    "398",
+    "399",
+    "400",
+    "401",
+    "402",
+    "403",
+    "404",
+    "405"
+  ],
+  "exclude_all_nonselected_scene_ids": true,
+  "known_out_of_scope_scene_ids": [
+    "406",
+    "407",
+    "408",
+    "409",
+    "410"
+  ],
+  "computational_screen": {
+    "exact_encoded_duplicate_groups": [],
+    "exact_decoded_pixel_duplicate_groups": [],
+    "selection": "First two whole-frame and lower-three-quarters neighbors for each candidate (15 unique pairs), plus 30 explicit structural/semantic selections after viewing all four overviews (one overlaps an existing pair), yielding 44 unique pairs.",
+    "interpretation": "The 946 comparisons nominate neighbors and detect exact matches. They are not semantic judgments, global originality proof or 946 side-by-side human inspections."
+  },
+  "rendering_scope": "Complete processed wallpaper.webp frames, uniformly downscaled to at most 180x400. Labels are outside the art. These are not actual app thumbnails, phone crops or new native-detail reviews.",
+  "candidate_verdicts": [
+    {
+      "scene_id": "401",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "A grounded listening array adds a scientific relationship to the night sky and a clear three-step recession.",
+      "reservation": "Its low focal subject beneath expansive sky and folded terrain is familiar; further use of that template should add a different spatial relationship."
+    },
+    {
+      "scene_id": "402",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "The view from within the burrow, grounded badger and outward-looking threshold differ from the collection's exposed, suspended or close-emergence animal scenes.",
+      "reservation": "Sheltered animals and paper enclosures around small sky openings are now established families; a new animal alone would not justify repeating the same framing."
+    },
+    {
+      "scene_id": "403",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "The empty theatre adds performance aftermath through an oblique public interior and one small human trace.",
+      "reservation": "Its circular red architectural rhythm genuinely echoes 390; the changed viewpoint, use and space make this instance distinct."
+    },
+    {
+      "scene_id": "404",
+      "verdict": "No collection-level rejection or reopening",
+      "contribution": "The angular, nearly monochrome abstraction introduces a restrained full-frame organization distinct from radial architecture, curving natural phenomena and literal isolated structures.",
+      "reservation": "The paper-plane family is already extensive. Here the change from curved/radial forms to angular interleaving is meaningful; its subtle night signal remains the separate individual-review reservation."
+    },
+    {
+      "scene_id": "405",
+      "verdict": "No collection-level rejection or reopening on full-frame pixels",
+      "contribution": "A small red boat in a cool urban rain channel offers a distinct viewpoint and scale from ceremonial boats, nested shores, aurora reflections and the large wave.",
+      "reservation": "Boats, saturated red forms over water and rainy urban passages are familiar motifs. Distinction comes from the narrow curved channel and full-frame paper-water construction. The separate 9:16 framing trial is not decided by this collection review."
+    }
+  ],
+  "collection_observations": [
+    "The new works broaden subject and structural organization: a listening array, an interior view from a den, an empty theatre, angular abstraction, and an urban channel.",
+    "The strongest recurrences are meaningful families rather than duplicated images: radial mechanisms, enclosures around night openings, repeated red architecture around a void, large folded planes, and colored forms against dark water.",
+    "Future selection should challenge viewpoint, spatial hierarchy and narrative whenever one of those families recurs. Changing only subject identity or hue would be insufficient.",
+    "All five remain provisional in this snapshot. Root's individual review and the proposed 405 focal trial are separate decisions."
+  ],
+  "overview_sheets": [
+    {
+      "file": "overview-001.png",
+      "sha256": "66ef04f0fa57558fd9d1bdc722ff9bc2537b543276933ccc11a98f948dd68c7d",
+      "scene_ids": [
+        "001",
+        "013",
+        "037",
+        "061",
+        "067",
+        "259",
+        "367",
+        "368",
+        "369",
+        "370",
+        "371",
+        "372"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "47bdced8ef01664e2c855c1491350f86067703243deb520f43a21423d193e12d",
+      "scene_ids": [
+        "373",
+        "374",
+        "375",
+        "376",
+        "378",
+        "379",
+        "380",
+        "381",
+        "382",
+        "383",
+        "384",
+        "385"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "4144e29204e4477fa2ed1a2ea57808bbdb18e7fe47e32b64200983478f40ee61",
+      "scene_ids": [
+        "386",
+        "387",
+        "388",
+        "389",
+        "390",
+        "391",
+        "392",
+        "393",
+        "394",
+        "395",
+        "396",
+        "397"
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "overview-004.png",
+      "sha256": "7b78daaa993336be7833dd1ec57044f05aa07ff870307e7171ce10efa8a152b3",
+      "scene_ids": [
+        "398",
+        "399",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404",
+        "405"
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "targeted_sheets": [
+    {
+      "file": "targeted-pairs-001.png",
+      "sha256": "f7d34897069188b9e423ed1e208db199884e53f5622469af56496b29b3e5869d",
+      "pairs": [
+        {
+          "a": "398",
+          "b": "401"
+        },
+        {
+          "a": "399",
+          "b": "401"
+        },
+        {
+          "a": "394",
+          "b": "401"
+        },
+        {
+          "a": "037",
+          "b": "402"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-002.png",
+      "sha256": "8ab10a41054c2690771f5ab132f09e0157dd9e623427c7b7c2d7eec9b576e116",
+      "pairs": [
+        {
+          "a": "381",
+          "b": "402"
+        },
+        {
+          "a": "067",
+          "b": "402"
+        },
+        {
+          "a": "401",
+          "b": "403"
+        },
+        {
+          "a": "376",
+          "b": "403"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-003.png",
+      "sha256": "bf226e8d17b8cc209bac6bc969546940c44b46cb2bc531d9ba033d9d823e5f4e",
+      "pairs": [
+        {
+          "a": "061",
+          "b": "403"
+        },
+        {
+          "a": "403",
+          "b": "404"
+        },
+        {
+          "a": "061",
+          "b": "404"
+        },
+        {
+          "a": "393",
+          "b": "404"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-004.png",
+      "sha256": "f9756b9e0686e3b6181c9881621befb7f4c2abfa244fcf60b43c98bb689ecf42",
+      "pairs": [
+        {
+          "a": "388",
+          "b": "405"
+        },
+        {
+          "a": "404",
+          "b": "405"
+        },
+        {
+          "a": "379",
+          "b": "405"
+        },
+        {
+          "a": "387",
+          "b": "401"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-005.png",
+      "sha256": "fb82d24a1920b645db8b2e107a89e143b5383f89d724201cb86956598d9e27fb",
+      "pairs": [
+        {
+          "a": "061",
+          "b": "401"
+        },
+        {
+          "a": "391",
+          "b": "401"
+        },
+        {
+          "a": "393",
+          "b": "401"
+        },
+        {
+          "a": "370",
+          "b": "401"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-006.png",
+      "sha256": "4fcf818cde9f71692b28e86839fe682a876e4b1249a877ecfcecfa68b63176ae",
+      "pairs": [
+        {
+          "a": "370",
+          "b": "402"
+        },
+        {
+          "a": "376",
+          "b": "402"
+        },
+        {
+          "a": "383",
+          "b": "402"
+        },
+        {
+          "a": "396",
+          "b": "402"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-007.png",
+      "sha256": "8b86724be4ec810f7e0fd1f0bbe8c2fcf357569422edfae43ab829a14beb8225",
+      "pairs": [
+        {
+          "a": "398",
+          "b": "402"
+        },
+        {
+          "a": "388",
+          "b": "402"
+        },
+        {
+          "a": "367",
+          "b": "403"
+        },
+        {
+          "a": "390",
+          "b": "403"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-008.png",
+      "sha256": "27edead4e317fbea070bd35d949361ce2da73948eb5379cdd1aaab8c86e2cc4e",
+      "pairs": [
+        {
+          "a": "391",
+          "b": "403"
+        },
+        {
+          "a": "067",
+          "b": "403"
+        },
+        {
+          "a": "379",
+          "b": "403"
+        },
+        {
+          "a": "388",
+          "b": "404"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-009.png",
+      "sha256": "5b22f9b85428e516b583733230bed8d7fede260eafb15fb39127ac0c8b9b8d27",
+      "pairs": [
+        {
+          "a": "399",
+          "b": "404"
+        },
+        {
+          "a": "391",
+          "b": "404"
+        },
+        {
+          "a": "384",
+          "b": "404"
+        },
+        {
+          "a": "380",
+          "b": "404"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-010.png",
+      "sha256": "1db2af7157e9d023c3c8c5ea96dc2f891c6aa4a2447522b5198b900e5c7917f6",
+      "pairs": [
+        {
+          "a": "037",
+          "b": "405"
+        },
+        {
+          "a": "375",
+          "b": "405"
+        },
+        {
+          "a": "371",
+          "b": "405"
+        },
+        {
+          "a": "380",
+          "b": "405"
+        }
+      ],
+      "actually_viewed": true
+    },
+    {
+      "file": "targeted-pairs-011.png",
+      "sha256": "8fcad563ba79860da8c9981fb7ae82c33089c9ade68e7a6d8fc30de129c1e25e",
+      "pairs": [
+        {
+          "a": "369",
+          "b": "405"
+        },
+        {
+          "a": "372",
+          "b": "405"
+        },
+        {
+          "a": "397",
+          "b": "405"
+        },
+        {
+          "a": "378",
+          "b": "405"
+        }
+      ],
+      "actually_viewed": true
+    }
+  ],
+  "exact_pairs_actually_viewed": [
+    {
+      "a": "398",
+      "b": "401",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 1,
+      "observation": "The working baker occupies an enclosed warm room; the pale dishes stand in an open blue landscape facing a star field. Similar central light placement does not preserve the composition or story.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "399",
+      "b": "401",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 2,
+      "observation": "The storm's opposing curved planes and descending lightning dominate the frame; the dish array is a small ordered sequence beneath open sky. The shared folded ground is not a repeated spatial arrangement.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "394",
+      "b": "401",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 3,
+      "observation": "Laundry hangs between upward-viewed buildings; the dishes recede along the ground under an expansive sky. The pale folded focal forms have distinct structure, motion and setting.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "037",
+      "b": "402",
+      "sheet": "targeted-pairs-001.png",
+      "row_one_based": 4,
+      "observation": "A lamp-lit boat rests on open dark water; the badger pauses inside a warm enclosed den facing a blue opening. Their warm focal zones do not make the images materially similar.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "381",
+      "b": "402",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 1,
+      "observation": "A sleeping human lies in a sparse room under cool window light; the upright badger faces outward from an extensively folded burrow. Posture, enclosure and state of attention differ.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "067",
+      "b": "402",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 2,
+      "observation": "Both frame depth around an opening, but the stepwell is a rectangular architectural descent and the den is an irregular organic threshold occupied by an animal.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "401",
+      "b": "403",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 3,
+      "observation": "Both use blue night sky above a lower focal area. The sparse dish array and densely repeated red seating around an empty stage have different geometry, purpose and spatial rhythm.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "376",
+      "b": "403",
+      "sheet": "targeted-pairs-002.png",
+      "row_one_based": 4,
+      "observation": "A frog beside a curved rain basin and the empty circular theatre share some rounded framing. The intimate natural encounter differs in scale, light, viewpoint and narrative from the public architectural space.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "061",
+      "b": "403",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 1,
+      "observation": "The frontal radial wheel and the oblique stage ellipse are distinct circular structures. One is a close architectural detail; the other is a complete empty environment with seating and sky.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "403",
+      "b": "404",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 2,
+      "observation": "Both expose night through folded architecture. The theatre organizes red modules around a stable central ellipse; the abstract grey work organizes interleaved angular bands around several narrow gaps.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "061",
+      "b": "404",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 3,
+      "observation": "Grey structural surfaces recur, but a single historic wheel on a decorated wall differs from an abstract sequence of pale-edged folded planes spanning the entire frame.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "393",
+      "b": "404",
+      "sheet": "targeted-pairs-003.png",
+      "row_one_based": 4,
+      "observation": "Repeated pale edges against blue-black space are a broad resemblance. The birds move through open atmosphere; the grey bands partition space into angular interstices.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "388",
+      "b": "405",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 1,
+      "observation": "The radial architectural iris and the rain channel both create strong recession. The iris revolves around a star aperture; the channel bends through an urban passage carrying a red boat.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "404",
+      "b": "405",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 2,
+      "observation": "Bright folded edges and large cool planes recur in the new pair. The grey abstract zigzag has no literal focal object, while the blue channel has a small red vessel, directional water rhythm and a recognizable urban setting.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "379",
+      "b": "405",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 3,
+      "observation": "A red/magenta focal form in dark surroundings is shared, but a connected dancing pair in open room space and a single boat in a constrained channel have different silhouettes and narratives.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "387",
+      "b": "401",
+      "sheet": "targeted-pairs-004.png",
+      "row_one_based": 4,
+      "observation": "Both relate pale folded structures to the cosmos. The sailcraft floats above a curved planet; the dishes form a grounded listening array below a broad star field. Viewpoint, scale and relationship to sky differ.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "061",
+      "b": "401",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 1,
+      "observation": "The wheel spokes and dish pleats are a real radial-form family. A wall-bound frontal wheel and tilted concave dishes in a receding array remain distinct subjects and compositions.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "391",
+      "b": "401",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 2,
+      "observation": "Both feature pale angular constructed forms against blue-green planes. A single diving structure above a quiet pool differs from three instruments spread across an open terrain and sky.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "393",
+      "b": "401",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 3,
+      "observation": "Pale forms recede through a blue night in both. The bird flock distributes movement vertically through atmospheric veils; the dishes form a stable ground-level sequence.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "370",
+      "b": "401",
+      "sheet": "targeted-pairs-005.png",
+      "row_one_based": 4,
+      "observation": "This is a meaningful shared layout: a relatively low subject on large folded terrain beneath open darkness. The listening instruments, multiple scales and star field distinguish 401, but this layout should not become a default template.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "370",
+      "b": "402",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 1,
+      "observation": "Both depict a small pale-faced animal amid warm folded surroundings. The fox is exposed beneath open desert space; the badger is sheltered within an enclosing burrow and faces a cool exterior.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "376",
+      "b": "402",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 2,
+      "observation": "Both animals pause at a boundary between shelter and night. The frog attends a poised droplet beside water; the badger looks out through a den opening, with roots and paw marks organizing the scene.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "383",
+      "b": "402",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 3,
+      "observation": "Both suggest emergence, but the cicada's close vertical transformation along bark differs from the complete badger grounded at a horizontal threshold.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "396",
+      "b": "402",
+      "sheet": "targeted-pairs-006.png",
+      "row_one_based": 4,
+      "observation": "Both enclose a solitary animal in a deep habitat. The octopus is freely suspended in a green underwater corridor; the badger is grounded inside warm earth looking toward the outside.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "398",
+      "b": "402",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 1,
+      "observation": "Warm folded ceilings and a smaller occupied focal area recur. The grey room with active baker and oven differs from the concentric brown den and its outward-facing animal.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "388",
+      "b": "402",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 2,
+      "observation": "Layered paper surrounding a star-bearing opening is a real formal resemblance. The unoccupied radial roof looks upward; the rooted den looks outward past a grounded animal and paw trail.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "367",
+      "b": "403",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 3,
+      "observation": "Both use empty furnishings and selective light to imply human absence. The warm library descent and lone chair differ from the cool central stage, surrounding red seats and exposed sky.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "390",
+      "b": "403",
+      "sheet": "targeted-pairs-007.png",
+      "row_one_based": 4,
+      "observation": "This is the strongest architectural recurrence: repeated red modules around a central void. The rooftops are viewed down into a courtyard; the theatre places the viewer among seats facing an illuminated stage, with a large sky above. The viewpoints, depth and human use are materially different.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "391",
+      "b": "403",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 1,
+      "observation": "Both are quiet unoccupied public places with a cool central surface. The pool and single diving structure differ from the theatre's concentric seating, empty stage and small programme.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "067",
+      "b": "403",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 2,
+      "observation": "Stepped enclosure and descending depth recur. The stepwell uses axial rectangular symmetry and masonry tiers; the theatre uses curved seating, an ellipse and an off-axis approach aisle.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "379",
+      "b": "403",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 3,
+      "observation": "Performance and its aftermath link the scenes thematically. The active dance duet and the empty theatre with a small human trace offer distinct emotional states and spatial structures.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "388",
+      "b": "404",
+      "sheet": "targeted-pairs-008.png",
+      "row_one_based": 4,
+      "observation": "Both make folded structure and a view of stars the subject. The warm radial iris has one dominant aperture; the grey abstract work has serial angular returns and several narrow interleaved openings.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "399",
+      "b": "404",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 1,
+      "observation": "Pale folded planes fill both frames. The storm is curved, turbulent and organized by a bright descending fracture above a village; the abstract bands are angular, restrained and organized by dark gaps.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "391",
+      "b": "404",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 2,
+      "observation": "Minimal folded returns and pale edges recur. The pool scene presents one complete structure within an identifiable place; the grey abstraction removes a literal hero object and fills the frame with interlocking planes.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "384",
+      "b": "404",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 3,
+      "observation": "A zigzag route through layered matter is shared. The dark landscape follows an orange ground fissure toward a volcano; the grey planes create alternating architectural depth through pale edges and dark apertures.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "380",
+      "b": "404",
+      "sheet": "targeted-pairs-009.png",
+      "row_one_based": 4,
+      "observation": "Both make a continuous paper structure dominant. The green wave is an organic curl with directional force; the abstract work is a sequence of angular interleavings with a different silhouette and rhythm.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "037",
+      "b": "405",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 1,
+      "observation": "This is the essential subject-overlap check. The larger golden lamp-lit boat floats on calm open water before a distant temple; the smaller red boat travels through a narrow cool rain channel. Hull treatment, lighting, scale, surroundings and emotional register differ materially.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "375",
+      "b": "405",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 2,
+      "observation": "The shore and small vessel in 375 are nested inside an envelope on an interior surface. In 405 the viewer is placed directly in the channel with the boat. Memory-like containment and physical recession are distinct expressions.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "371",
+      "b": "405",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 3,
+      "observation": "The small pale boats beneath a vast aurora are subordinate to a luminous sky and reflection. The red boat is the focal object within a constrained urban channel; surrounding scale and light are different.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "380",
+      "b": "405",
+      "sheet": "targeted-pairs-010.png",
+      "row_one_based": 4,
+      "observation": "Both treat water as folded paper. One large green wave curl is the subject of 380; the many smaller blue channel crests in 405 carry a boat through a curved route.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "369",
+      "b": "405",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 1,
+      "observation": "Rain, urban recession and a small colored vehicle/object recur. The amber tram follows a broad receding street among warm buildings; the red paper boat occupies a lower, narrow blue channel at a different scale.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "372",
+      "b": "405",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 2,
+      "observation": "Both show an empty wet urban passage. The market is organized around a stationary warm lamp and reflections; the channel is organized around an unlit red vessel and cool repeated water crests.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "397",
+      "b": "405",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 3,
+      "observation": "Both use colored folded objects within rain. The umbrella trio is seen overhead across diagonal street bands; the boat is seen obliquely along a curving channel. Human movement and a small solitary object yield different stories.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    },
+    {
+      "a": "378",
+      "b": "405",
+      "sheet": "targeted-pairs-011.png",
+      "row_one_based": 4,
+      "observation": "A saturated red folded form over dark water is a genuine motif recurrence. The bat spreads its wings above a broad purple reflective field; the boat sits within a narrow blue channel, with different silhouette, motion and depth.",
+      "verdict": "No material duplicate or redundant expression requiring a collection-level rejection"
+    }
+  ],
+  "validation": {
+    "original_snapshot_files_unchanged_at_completion": 143,
+    "all_overlay_input_hashes_match": true,
+    "all_39_existing_wallpaper_hashes_match_previous_collection_snapshot": true,
+    "candidate_image_hashes_match_frozen_individual_review": 30,
+    "pair_art_panels_matching_bound_source_after_uniform_downscale": 88,
+    "pair_panel_method": "Pixel-for-pixel RGB comparison against the frozen WEBP after the same documented 180x400 maximum Lanczos downscale."
+  },
+  "individual_review_binding": {
+    "path": "build/reports/v4-crops/batch007/independent-android-review-401-405.json",
+    "sha256": "56a2bad4157cf9693c6b448d308c17b97bc2e752bb26e59a1d144ab4981ccbbf"
+  },
+  "bound_artifacts": {
+    "source-snapshot.json": "9daf412715a10dafe633446adf99184f3b9cb4b22240e5a060c926026a149d41",
+    "similarity.json": "82a895c731c98c0ea3b8080d5f45c7961751ca624cbeb025dadcff2d6066cc59",
+    "targeted-pairs.json": "91c3d9e999e3000b69d2a05f906abf5c78602bc3b888b497ca85d5e42fc60dd8",
+    "visual-observations.json": "0852e207cf3d4dcf2ab28d453e2d5cd11b92249af3bf30847c6e151b9991b012",
+    "helpers/prepare_overlay.py": "528a7eaaf8ebb96eac48feb7b9605838e42b3394e9bd89acae62e31796f1477e",
+    "helpers/prepare_targeted_pairs.py": "dc225e509fae8f10e90cf52dccb38cfa0da6c5e4bdc4ddbba1bd3b69942a85fc",
+    "helpers/finalize_review.py": "cb8f271cc4667dc3646ae80a9386ec535fd4fe7f7c9a3f4545b7b03407b6d438"
+  },
+  "limitations": [
+    "All 44 works were seen in overview sheets; 44 explicitly listed pairs were inspected side by side. The other computed pairs were not individually viewed side by side.",
+    "No global-originality, legal-clearance, owner-approval or release claim.",
+    "No native-detail reapproval of the full collection and no new thumbnail, crop, dark-display, launcher, OEM or physical-device execution in this collection-only task.",
+    "401-405 remain provisional in the source and overlay. Their independent individual review is separately bound and is not replaced.",
+    "Root has proposed a separate isolated 405 focal [0.50,0.42] trial. It changes no pixels used here and was not inspected or decided in this collection review."
+  ]
+}

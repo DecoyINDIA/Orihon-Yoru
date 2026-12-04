@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "401",
+  "attempt": 2,
+  "title": "The Listening Plain",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-6854a937-886d-4aaf-a19b-7332b7b7a6e9.png",
+  "native_sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2127084,
+  "status": "accepted_and_integrated_locally_after_exact_reviews_and_collection_check",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "original_prompt": {
+    "file": "production/research/v4-007-prompts/401-attempt001.txt",
+    "sha256": "debab40e8147a2ba11fc30991666ccc18051a681636af95f2bf56314250926e2"
+  },
+  "current_prompt": {
+    "file": "prompt.txt",
+    "sha256": "48b59173aff1380e7be3e4831a130df7c2b0a669ec73175497ea5a253b59a191",
+    "original_record": "production/research/v4-007-prompts/401-attempt002.txt"
+  },
+  "owner_directive_check_before_generation": {
+    "schema_version": 1,
+    "batch": "v4-007",
+    "scene_ids": [
+      "401",
+      "402",
+      "403",
+      "404",
+      "405"
+    ],
+    "remote_main_commit": "67ae675ddf69afbbad4217319c93eb4ea78265f5",
+    "path": "docs/OWNER_DIRECTIVES.md",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "full_remote_content_read": true,
+    "matches_local_bytes": true,
+    "new_conflicting_directive_found": false,
+    "governing_rule": "YORU-MASTER-004 v4 supersedes historical366/quota/per-artwork publication restrictions. Preserve original013.",
+    "recording_scope": "New provisional candidate work only; root owns ledger acknowledgement and publication.",
+    "historical_B006_scope": "Exact19 prior diagnostic screenshots only; not related to these original new artwork identities."
+  },
+  "external_reference_images_used": [],
+  "provenance": {
+    "file": "artwork/401/provenance.json",
+    "sha256": "11eb9318a2249c908f4e921c7a67e00d33262ca101d8217f635e6d39c129f03f"
+  },
+  "processing": {
+    "file": "artwork/401/processing.json",
+    "sha256": "b86467b27b7d732fc67d516f8be8a140aeec98d3b90890cf75ee418f9d57245d"
+  },
+  "creator_review": {
+    "file": "artwork/401/creator-review.json",
+    "sha256": "826c5d674ec416537000a1328f7db3309719cdfb8d2180bceeac7cc5d90e126b",
+    "independent": false
+  },
+  "review": {
+    "file": "artwork/401/review.json",
+    "sha256": "ef7952b4035396cf50f93dcfc14dd1bdfd3fe662b9044a21120bfc892ec80e89",
+    "status": "approved_with_reservations"
+  },
+  "publication_claimed": false,
+  "direct_edit_input": {
+    "attempt": 1,
+    "source_filename": "exec-1b1a7025-4ae9-48aa-b51d-ad5ea0f0ac5f.png",
+    "sha256": "4859f5afc23bcb0e9e19ae0cddb04ac02f4e1f723b65d51dd57fdea6d0c2ef4b",
+    "dimensions": [
+      1164,
+      1351
+    ],
+    "bytes": 2369784,
+    "local_archive": "build/artwork-rejections/401-attempt001/master.png",
+    "archive_byte_identical_to_source": true,
+    "rejection_record": "production/rejected/v4-007/401-attempt001/disposition.json",
+    "rejection_record_sha256": "df19614f7f95451d8e47f9a96d8d37ef3c009fcbd5a16c9b8b3f52a4926b59bb",
+    "prompt": "production/research/v4-007-prompts/401-attempt001.txt",
+    "prompt_sha256": "debab40e8147a2ba11fc30991666ccc18051a681636af95f2bf56314250926e2",
+    "image_publication_claimed": false,
+    "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+  },
+  "prior_rejected_attempts": [
+    {
+      "attempt": 1,
+      "source_filename": "exec-1b1a7025-4ae9-48aa-b51d-ad5ea0f0ac5f.png",
+      "sha256": "4859f5afc23bcb0e9e19ae0cddb04ac02f4e1f723b65d51dd57fdea6d0c2ef4b",
+      "dimensions": [
+        1164,
+        1351
+      ],
+      "bytes": 2369784,
+      "local_archive": "build/artwork-rejections/401-attempt001/master.png",
+      "archive_byte_identical_to_source": true,
+      "rejection_record": "production/rejected/v4-007/401-attempt001/disposition.json",
+      "rejection_record_sha256": "df19614f7f95451d8e47f9a96d8d37ef3c009fcbd5a16c9b8b3f52a4926b59bb",
+      "prompt": "production/research/v4-007-prompts/401-attempt001.txt",
+      "prompt_sha256": "debab40e8147a2ba11fc30991666ccc18051a681636af95f2bf56314250926e2",
+      "image_publication_claimed": false,
+      "scope": "Own previously generated and actually inspected rejected native, not external imagery."
+    }
+  ],
+  "independent_root_review": {
+    "file": "artwork/401/independent-review-root.json",
+    "sha256": "2819d20db32799b2ddab9aeb8e0c8d10113eaa7e561d425939408cb2c067f37e",
+    "verdict": "approve_with_reservations"
+  },
+  "independent_android_review": {
+    "file": "artwork/401/independent-review-android.json",
+    "sha256": "503ec216c126dffd4edb7fd3cdbce47dbbcdd39810bd2860b67c265d40922425",
+    "verdict": "pass_with_reservations",
+    "source_report": "production/evidence/v4-007-independent-android-review.json"
+  },
+  "historical_provisional_records": {
+    "file": "artwork/401/provisional-records.json",
+    "sha256": "a19c14e5e04b6a086c0517259d4c7732a3b199936bdcbc62c32c3360a7b2a391"
+  },
+  "final_metadata_sha256": "bc4ac1d74ec09650012814324e167befc4284d4df4ffd2816bcf5029bca51243"
+}

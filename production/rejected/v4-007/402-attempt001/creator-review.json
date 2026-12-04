@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-007",
+  "scene_id": "402",
+  "attempt": 1,
+  "status": "rejected",
+  "accepted_count_contribution": 0,
+  "creator_and_reviewer": "art_review_pipeline",
+  "independent_of_generation": false,
+  "actual_native_pixels_inspected": true,
+  "actual_thumbnail_or_crop_inspection_claimed": false,
+  "source_filename": "exec-d60c5ffd-2e8e-48e9-893c-9c32de977a5a.png",
+  "native_sha256": "444d5e6f0d2e9e77bdae6fb371ecb1376c61a846c5370c530762e77c16c7374d",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "native_bytes": 2810291,
+  "reason": "The badger rear body approaches/touches the native left boundary. A9:22 crop risks removing principal silhouette. The chamber also receives broad warm fill despite the night opening; pull back and restrict light while retaining strong folded anatomy.",
+  "local_native_archive": "build/artwork-rejections/402-attempt001/master.png",
+  "archive_byte_identical_to_generated_source": true,
+  "native_publication_claimed": false,
+  "provisional_app_asset_created": false,
+  "next_action": "Generate saved attempt002 recomposition and review it afresh."
+}

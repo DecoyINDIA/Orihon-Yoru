@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "401",
+  "attempt": 2,
+  "title": "The Listening Plain",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:17:22.626136+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful displays of the exact native master, actual thumbnail and all three technical crop comparisons, followed by independent file/hash, centre-rectangle and RGBA equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2127084,
+      "sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1486686,
+      "sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 48678,
+      "sha256": "d469b5468d35d979c4df6fa70dd84d214c7b98613efdcab036bf709ee1badd06",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "bf557f5a1be7fce8737debfd1a88160b9c0c626f477da970e3d7431684779997",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch007/401-attempt002/report.json",
+    "report_sha256": "a1270ea7a162746cbf610417eb153a75863013d2f13f60632a6a00416c72555f",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch007/401-attempt002/401-9x16-comparison.png",
+        "sha256": "de295d9fec46c0eec2ad314ac0d03ba50fb3beabc4d60bc79df99a1f4e0310a6",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The complete array remains below the upper quarter with ample sky. Only peripheral sky and foreground terrain are trimmed."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch007/401-attempt002/401-9x20-comparison.png",
+        "sha256": "8016b192d7c670216e3c01b706db1bbb625905bdd3c71262b269efde6d7c00b4",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "The near-native framing retains the full three-instrument progression and long terrain layers."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch007/401-attempt002/401-9x22-comparison.png",
+        "sha256": "cfef84ddfae4c0e1be8229e68997051e6e429f6424ae464969360325544c3358",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "All dish rims and support tips remain clear of the side crop; no primary structure is cut."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Three ivory listening dishes recede across long dark folded plains. The large fan pleats, returned rims and angular supports make the principal subjects visibly constructed from paper.",
+    "The left-to-right recession and diagonal terrain give the quiet array spatial scale without adding a busy foreground narrative.",
+    "The ivory forms remain clear in the actual thumbnail and in all three complete crop comparisons. A wide star field establishes a specifically nocturnal listening scene."
+  ],
+  "reservations": [
+    "Ivory against an indigo star field is a familiar collection palette, and the dense upper stars can compete with lock-screen text.",
+    "The smallest dish reduces to a simple sign in the thumbnail; its tiny supporting details are not individually resolved there.",
+    "This is an invented paper installation, not a demonstrated folding sequence or an accurately engineered radio instrument."
+  ],
+  "criteria": {
+    "origami_authenticity": "Radial pleats, thin returned rims and folded support frames govern the dishes.",
+    "overall_composition": "Three diminishing dishes establish a controlled asymmetrical rhythm beneath broad sky.",
+    "material_craftsmanship": "Paper thickness and shadows at the rims and supports are visible; distant fine construction simplifies with scale.",
+    "colour_sophistication": "Ivory highlights are restrained against deep blue terrain and sky.",
+    "spatial_relationships": "Different dish scales and layered diagonal plains create recession.",
+    "emotional_impact": "The empty setting and directed dishes suggest quiet attention and listening.",
+    "originality": "A distinct current array composition; no global originality certification is inferred.",
+    "visual_storytelling": "The instruments turn into an unseen night, creating an implied act of listening without people.",
+    "after_dark_identity": "The open star field and subdued ground establish night directly.",
+    "wallpaper_functionality": "All three dishes and principal supports remain complete in every viewed crop and the actual thumbnail.",
+    "artistic_distinction": "The fan-fold instruments bring a restrained scientific subject to the paper collection.",
+    "collection_contribution": "Adds a non-animal, non-domestic nocturnal activity; the familiar ivory/indigo scheme remains a curation watchpoint."
+  },
+  "collection_condition": "Individual-artwork approval only. Final count advancement requires collection review, technical validation and catalogue integration. Publication must be verified separately.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or physical folding demonstration.",
+    "Technical crop comparisons use matching geometry with Pillow filtering, not Android screenshots or proof of all launcher/OEM crops, interface layouts or OLED response.",
+    "This review did not edit image pixels or production metadata."
+  ]
+}

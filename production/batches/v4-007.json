@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "batch_id": "v4-007",
+  "mandate": "YORU-MASTER-004 v4",
+  "recorded_at_utc": "2026-12-04T10:49:51.156187+00:00",
+  "status": "accepted_integrated_pending_remote_verification",
+  "accepted_scene_ids": [
+    "401",
+    "402",
+    "403",
+    "404",
+    "405"
+  ],
+  "accepted_count": 5,
+  "generated_attempt_count": 11,
+  "rejected_attempt_count": 6,
+  "provisional_count": 0,
+  "accepted_collection_count": 44,
+  "remaining_artwork_count": 686,
+  "remote_commit": null,
+  "scope": "Five original artworks passed creator, separate reviewer and root individual review, collection comparison and isolated44-work technical validation. Publication is not yet claimed.",
+  "attempt_records": [
+    "production/attempts/v4-007/401-attempt001.json",
+    "production/attempts/v4-007/401-attempt002.json",
+    "production/attempts/v4-007/402-attempt001.json",
+    "production/attempts/v4-007/402-attempt002.json",
+    "production/attempts/v4-007/402-attempt003.json",
+    "production/attempts/v4-007/403-attempt001.json",
+    "production/attempts/v4-007/403-attempt002.json",
+    "production/attempts/v4-007/403-attempt003.json",
+    "production/attempts/v4-007/404-attempt001.json",
+    "production/attempts/v4-007/404-attempt002.json",
+    "production/attempts/v4-007/405-attempt001.json"
+  ],
+  "attempt_status_scope": "Six rejected attempts contribute zero; five final originals contribute one each. Native rejected binaries remain outside the publication package.",
+  "artworks": [
+    {
+      "scene_id": "401",
+      "title": "The Listening Plain",
+      "master_sha256": "af8b8c69df5df388397fb8e78d17c46f760fb1b74502bbabed74526b91cedf93",
+      "root_review_sha256": "2819d20db32799b2ddab9aeb8e0c8d10113eaa7e561d425939408cb2c067f37e"
+    },
+    {
+      "scene_id": "402",
+      "title": "A Door Beneath the Grass",
+      "master_sha256": "58a3258827fca7fff77fd7dd86eb26ed384059bfee91eb59611cccbd9268cc21",
+      "root_review_sha256": "7646f3ec10360b4ec313db8a9b6dea9cdef49a682832498eb33ce3a020f5143d"
+    },
+    {
+      "scene_id": "403",
+      "title": "After the Applause",
+      "master_sha256": "18075048b1f7e0ccab01d590c0b3dff7131fe0d0afe2e0a2536ea8621c302836",
+      "root_review_sha256": "dbe6781e4463fc22b3b6208581c5cd5fc1d3be3933eaeb7591e4272bd7cb2ffe"
+    },
+    {
+      "scene_id": "404",
+      "title": "The Night Between the Folds",
+      "master_sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+      "root_review_sha256": "33fa7124e577eef541564d9c97ea1dc4ea4b4071468c7e53d1afc20900bcc05f"
+    },
+    {
+      "scene_id": "405",
+      "title": "A Smaller Kind of Voyage",
+      "master_sha256": "60e55116d06dabbb2f3279c12d55e77b84404e9d902fb3d7a322a1ed14a408e3",
+      "root_review_sha256": "f2540685d947aa3bb5448a77336b0ecb43867184ca95b33e9b3bf4e2d6d4f890"
+    }
+  ],
+  "review_scope": {
+    "creator_and_independent_actual_native_thumbnail_and_crop_views": true,
+    "root_actual_image_displays": 25,
+    "additional405_trial_displays": 3,
+    "collection_computed_pairs": 946,
+    "independent_overview_sheets": 4,
+    "independent_selected_pairs": 44,
+    "root_overview_sheets": 4,
+    "root_selected_pairs": 32,
+    "limitations": "Full-frame downscales and selected pairs do not recertify every native detail or establish global originality. No owner approval or perfect score is claimed."
+  },
+  "focal_change": {
+    "scene_id": "405",
+    "before": [
+      0.5,
+      0.5
+    ],
+    "after": [
+      0.5,
+      0.42
+    ],
+    "source_pixels_changed": false,
+    "separately_reviewed": true
+  },
+  "evidence": {
+    "asset_validation": "production/evidence/v4-007-asset-validation.json",
+    "asset_validation_sha256": "595713e831d71ed1e09d0f0c48f688404a3e4db77eb270227bc306340ad1de2c",
+    "collection_review_sha256": "56fc2223464ffbd20d5b7fc936a87f60fbc288a6fbb611859187e22ecef92667",
+    "root_collection_review": "catalogue/v4-batch007-root-overview.json",
+    "root_collection_review_sha256": "32da5a8585d5b44387734ab65a40cfc2c957c146c2538b7986e2daa1588e76e1",
+    "publication_inventory_sha256": "229bd12467aa4a6b95af3624ba66fc87ee29d3593b307addc51d8c0b8b026ebc",
+    "publication_check": "production/evidence/v4-007-publication-check.json",
+    "publication_check_sha256": "dfd04b234feff2593b1c9ffbb9e7f9df02ff1244b19472f95bb209a15f21e54b"
+  },
+  "strict_release_gate": "Still fails collection completeness:44 of730. No production release is claimed.",
+  "next_action": "Publish and fetch-verify this five-artwork package, then finish406–410 review and integration."
+}

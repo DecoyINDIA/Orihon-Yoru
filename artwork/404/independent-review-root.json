@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4",
+  "scene_id": "404",
+  "attempt": 2,
+  "title": "The Night Between the Folds",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T10:17:22.631107+00:00",
+  "reviewer": "root",
+  "recorded_by": "root",
+  "record_basis": "Direct successful displays of the exact native master, actual thumbnail and all three technical crop comparisons, followed by independent file/hash, centre-rectangle and RGBA equality checks.",
+  "review_kind": "creation_independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "role_disclosure": "Root did not conceive or generate these artworks. Creator handoff and peer-review summaries were known before this review, so it was not blinded. No generation prompt was needed.",
+  "actual_pixels_inspected": true,
+  "scope": "One native master, one actual thumbnail and three 9:16/9:20/9:22 technical comparison images were directly displayed. The earlier truncated402 master result was excluded and the exact master was successfully displayed afresh. Full wallpaper-file displays and physical-device viewing are not claimed.",
+  "assets": {
+    "master": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2057261,
+      "sha256": "200edea2820db8dbce4bb415ccde2c91a789fda21f8fc06fd5c3848f4dbe5296",
+      "actual_file_displayed": true
+    },
+    "wallpaper": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1349678,
+      "sha256": "23d05f19652373f20d8f9d81173d1ddf6204cbef37001dcc13f6856a7879f3db",
+      "actual_file_displayed": false
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35034,
+      "sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9",
+      "actual_file_displayed": true
+    }
+  },
+  "wallpaper_decoded_rgba_identical_to_inspected_master": true,
+  "metadata_sha256_at_review": "4b2ac100f64b49c80284e891e823fb0e35f19896efa0fe0917e999cc5a4d54d1",
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "report": "build/reports/v4-crops/batch007/404-attempt002/report.json",
+    "report_sha256": "966c7df752f406470d87061c46d8c0ae534f319ac90d7679507675b4568617b0",
+    "comparisons": [
+      {
+        "aspect_ratio": "9:16",
+        "file": "build/reports/v4-crops/batch007/404-attempt002/404-9x16-comparison.png",
+        "sha256": "fe87e352cd788714b1b7e525b8ed7967cc9fa49d70488fdb182853d72f3a51a4",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -120.3567181926278,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        },
+        "assessment": "The main upper star-bearing opening and smaller middle gaps remain. Top and bottom paper extensions are shortened without breaking the central progression."
+      },
+      {
+        "aspect_ratio": "9:20",
+        "file": "build/reports/v4-crops/batch007/404-attempt002/404-9x20-comparison.png",
+        "sha256": "7cc2717903fcb7e956c746b0fbad592d25155c11eac81cda8d33a7391228b895",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.6420927467300832,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 540.0,
+            "height": 1200.7134363852556
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        },
+        "assessment": "Near-native geometry retains the full succession of folded ribbons and dark apertures."
+      },
+      {
+        "aspect_ratio": "9:22",
+        "file": "build/reports/v4-crops/batch007/404-attempt002/404-9x22-comparison.png",
+        "sha256": "d136410303c01ed73f6a0d43595ebb9d3b9c91dce330f87af5a9372342ee151c",
+        "actual_pixels_inspected": true,
+        "current_geometry": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.7058823529411765,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 593.6470588235295,
+            "height": 1320.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "assessment": "A left return is partly trimmed as an intentional edge-running abstract form. The central gaps and principal diagonal progression remain intact."
+      }
+    ]
+  },
+  "verdict": "approve_with_reservations",
+  "strengths": [
+    "Thin grey sheets turn back on themselves with clear edge thickness, folded returns and overlapping shadow planes. The principal subject is paper structure rather than surface texture.",
+    "A restrained zigzag progression alternates open star-bearing gaps and broad quiet planes. The dark spaces participate in the composition.",
+    "The near-monochrome treatment supplies a quieter abstract contribution to a collection with many coloured narrative scenes."
+  ],
+  "reservations": [
+    "Night identity is understated in the actual thumbnail: the sparse stars become small points and the work can first read as a lit abstract paper structure.",
+    "The bright fold boundaries cross potential text and icon positions. This is not a universal clear-clock layout.",
+    "Some folded paths disappear behind other sheets; a single physically foldable continuous construction is not demonstrated.",
+    "Sweeping paper planes recur elsewhere in the collection; the abstract treatment needs a whole-collection comparison."
+  ],
+  "criteria": {
+    "origami_authenticity": "Thin returned edges and large connected sheet turns make folding structural.",
+    "overall_composition": "Offset zigzags guide the eye between dark apertures rather than toward a single depicted object.",
+    "material_craftsmanship": "Edge thickness, soft bends and contact shadows are visible; hidden sheet connections are not a certified construction diagram.",
+    "colour_sophistication": "Restrained charcoal and grey preserve tonal variation without neon or a compulsory blue palette.",
+    "spatial_relationships": "Overlapping ribbons and dark openings establish several planes within the shallow abstract space.",
+    "emotional_impact": "The exposed gaps and quiet geometry suggest stillness and a partial view into darkness.",
+    "originality": "A distinct current abstraction; generic folded-ribbon precedents are not denied.",
+    "visual_storytelling": "The image proposes glimpses of a night beyond folded barriers rather than a literal event.",
+    "after_dark_identity": "Sparse stars in near-black openings remain visible in all three crops; the night reading is subtler in the thumbnail.",
+    "wallpaper_functionality": "The zigzag flow and star-bearing gaps survive all crops; bright lines can compete with interface overlays.",
+    "artistic_distinction": "Darkness is treated as space between paper sheets, giving the medium and theme a shared role.",
+    "collection_contribution": "Adds a nonfigurative near-monochrome work, subject to comparison with existing sweeping-plane compositions."
+  },
+  "collection_condition": "Individual-artwork approval only. Final count advancement requires collection review, technical validation and catalogue integration. Publication must be verified separately.",
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No global originality guarantee or physical folding demonstration.",
+    "Technical crop comparisons use matching geometry with Pillow filtering, not Android screenshots or proof of all launcher/OEM crops, interface layouts or OLED response.",
+    "This review did not edit image pixels or production metadata."
+  ]
+}
