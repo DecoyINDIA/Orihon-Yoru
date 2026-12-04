@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "expected_count": 10,
+  "started_count": 10,
+  "completed_count": 10,
+  "passed_count": 9,
+  "failed_count": 1,
+  "skipped_count": 0,
+  "adb_exit_code": 0,
+  "final_codes": [
+    -1
+  ],
+  "passed": false,
+  "errors": [
+    "1 device test(s) failed or errored"
+  ],
+  "protocol_errors": [],
+  "tests": [
+    {
+      "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+      "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "largeTextAndShortLandscapeKeepControlsReachable",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+      "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "collectionFiltersSurviveTabsAndResetEmptyResults",
+      "status_code": -2,
+      "stack": "java.lang.AssertionError: Failed to assert the following: (Text + InputText + EditableText contains '0 of' (ignoreCase: false))\nSemantics of the node:\nNode #3034 at (l=63.0, t=237.0, r=288.0, b=276.0)px, Tag: 'collection_count'\nLiveRegion = 'Polite'\nText = '[0 of 14 artworks]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 7 siblings\nSelector used: (TestTag = 'collection_count')\n\n\tat androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:348)\n\tat androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:338)\n\tat androidx.compose.ui.test.AssertionsKt.assertTextContains(Assertions.kt:292)\n\tat androidx.compose.ui.test.AssertionsKt.assertTextContains$default(Assertions.kt:288)\n\tat com.orihon.yoru.YoruGalleryNavigationTest.collectionFiltersSurviveTabsAndResetEmptyResults(YoruGalleryNavigationTest.kt:76)\n",
+      "stream": "\nError in collectionFiltersSurviveTabsAndResetEmptyResults(com.orihon.yoru.YoruGalleryNavigationTest):\njava.lang.AssertionError: Failed to assert the following: (Text + InputText + EditableText contains '0 of' (ignoreCase: false))\nSemantics of the node:\nNode #3034 at (l=63.0, t=237.0, r=288.0, b=276.0)px, Tag: 'collection_count'\nLiveRegion = 'Polite'\nText = '[0 of 14 artworks]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 7 siblings\nSelector used: (TestTag = 'collection_count')\n\n\tat androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:348)\n\tat androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:338)\n\tat androidx.compose.ui.test.AssertionsKt.assertTextContains(Assertions.kt:292)\n\tat androidx.compose.ui.test.AssertionsKt.assertTextContains$default(Assertions.kt:288)\n\tat com.orihon.yoru.YoruGalleryNavigationTest.collectionFiltersSurviveTabsAndResetEmptyResults(YoruGalleryNavigationTest.kt:76)\n"
+    },
+    {
+      "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+      "method": "fullScreenRestoresStateAndReturnsToDetails",
+      "status_code": 0,
+      "stack": "",
+      "stream": "."
+    }
+  ],
+  "raw_stream_sha256": "1b37b6b9b121c62f3f2985db96469106ae090727cf42a945a7384aefc79cea59"
+}

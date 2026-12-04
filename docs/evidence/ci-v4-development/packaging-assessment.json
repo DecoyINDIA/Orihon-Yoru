@@ -1,0 +1,251 @@
+{
+  "commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
+  "source_sha256": {
+    ".github/workflows/android.yml": "83b861bcea981d540ae2f0761c9b77ce3750f2c6fa068192f4881f865f4958e0",
+    "build.gradle.kts": "fb41cb32a790932ace94a6d60353b8256ca7c4c9adfa858bbff09732b84eaeac",
+    "settings.gradle.kts": "fd6aabd8c5030839258c6eb534185eb532a4fed6411703d75cb9d97a6f2e0a33",
+    "app/build.gradle.kts": "1721ed5824737d2eb35b400595c85cec8c773a64abef05b2f4b8e53b89c596f4",
+    "app/src/main/AndroidManifest.xml": "8d632f423640935f366f5193a1c6997f32c2f388833d8b169e838fa5f917942f",
+    "app/src/main/java/com/orihon/yoru/data/RotationStore.kt": "72b79fe3a86c059524d8e834e9b6b692a57e481acb40e1bc87ee6035572111ab",
+    "app/src/main/java/com/orihon/yoru/data/YoruRepository.kt": "62b40b61ca6970bd118d7417ccf8ba2577d63dcc8e28dde40c2345d655ce3027",
+    "app/src/main/java/com/orihon/yoru/data/CatalogueReader.kt": "03b3612717feccd42c0a450d204f4d9283cf19200a9f22d973d512e2dd35e1b9",
+    "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt": "134fc6f8d876ae4b8820cac7073f3cfb51946bc1ef571e52f786a74509d9a234",
+    "app/src/main/java/com/orihon/yoru/ui/FullScreenArtwork.kt": "e244b7addb2bacb5351744f699adf47748248863c11246192e14381349bbeba2",
+    "app/src/main/java/com/orihon/yoru/ui/ArtworkCache.kt": "bead52e1570b592eed4c70db7c34c265512b9b66b60034ec6a4fdd044b0e9504",
+    "app/src/main/res/values/strings.xml": "4d2af7fa09fbd9d0adc3b091b7303390f108a78ffa18eda774900db286bad973",
+    "core/src/main/kotlin/com/orihon/yoru/core/Rotation.kt": "8bfbe443a917610648df0e60a5f98486092414a75b475416d05bdbbf35d4fa62",
+    "tools/production/prepare_app_assets.py": "bff24ec4cd76839ad0833ab3e619ac4e56028e183bb1cee8a59d3e06d7b9dfbb",
+    "tools/production/delivery_layout.py": "053fee34f8b5b99141b937bbd37d4ee1169d0a50737666452060279f1d9ad58b",
+    "tools/ci/device-test-plan.json": "7e81e268ddab52509bb27ddd4d8709c19b03d137a819da9d1f1f9f3d3b3d522a",
+    "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt": "7f9af1ec404a2f47d9338a7b8289bf599a4a3556a8cd599b4c9e3058291df724",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "407259c68d798efeecc09b0cde655f68844d3506ad95626454dba24225c74ee3",
+    "catalogue/catalogue.json": "d76d6e0a7afcb3920d9447f9948643779f41c43e65f81f4a6c71dd4c61e9d88f"
+  },
+  "artifact_binding_verified": true,
+  "packaged_artwork": {
+    "count": 14,
+    "ids": [
+      1,
+      13,
+      37,
+      61,
+      67,
+      259,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      374,
+      375
+    ],
+    "content_mode": "development_studies",
+    "delivery": "bundled",
+    "catalogue_sha256": "05f07089449f01477b6534f55622cf1bed328d43604445f3e628c0ade074f19f",
+    "policy_sha256": "3537482250f2059d34592a57c39ac3e386d3d20b9fdf1177d5f86acc2c1f01b7",
+    "all_apk_aab_images_equal_to_commit": true,
+    "no_missing_or_extra_asset_files": true,
+    "assets": [
+      {
+        "path": "wallpapers/001.webp",
+        "bytes": 1277614,
+        "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3"
+      },
+      {
+        "path": "thumbnails/001.webp",
+        "bytes": 30338,
+        "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+      },
+      {
+        "path": "wallpapers/013.webp",
+        "bytes": 1433240,
+        "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240"
+      },
+      {
+        "path": "thumbnails/013.webp",
+        "bytes": 39826,
+        "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+      },
+      {
+        "path": "wallpapers/037.webp",
+        "bytes": 1128882,
+        "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424"
+      },
+      {
+        "path": "thumbnails/037.webp",
+        "bytes": 17560,
+        "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+      },
+      {
+        "path": "wallpapers/061.webp",
+        "bytes": 1498624,
+        "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+      },
+      {
+        "path": "thumbnails/061.webp",
+        "bytes": 43576,
+        "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5"
+      },
+      {
+        "path": "wallpapers/067.webp",
+        "bytes": 1031644,
+        "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b"
+      },
+      {
+        "path": "thumbnails/067.webp",
+        "bytes": 19458,
+        "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+      },
+      {
+        "path": "wallpapers/259.webp",
+        "bytes": 97192,
+        "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4"
+      },
+      {
+        "path": "thumbnails/259.webp",
+        "bytes": 21610,
+        "sha256": "dc24a4f793fd971fc043fe3bbbeb3985a1eb13a1b05b682f645d736fe3f335b0"
+      },
+      {
+        "path": "wallpapers/367.webp",
+        "bytes": 1570782,
+        "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963"
+      },
+      {
+        "path": "thumbnails/367.webp",
+        "bytes": 73260,
+        "sha256": "74ea4e41419c9d4fff8f5fd062533ddc4c90cb42fa6bbe309c301076c5c67600"
+      },
+      {
+        "path": "wallpapers/368.webp",
+        "bytes": 1465856,
+        "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8"
+      },
+      {
+        "path": "thumbnails/368.webp",
+        "bytes": 56144,
+        "sha256": "9e81f1ba2683f63cf774326f1f13e066648fcf59e919715ee6268f0221343624"
+      },
+      {
+        "path": "wallpapers/369.webp",
+        "bytes": 1603976,
+        "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d"
+      },
+      {
+        "path": "thumbnails/369.webp",
+        "bytes": 78148,
+        "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+      },
+      {
+        "path": "wallpapers/370.webp",
+        "bytes": 1341154,
+        "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9"
+      },
+      {
+        "path": "thumbnails/370.webp",
+        "bytes": 38260,
+        "sha256": "1dc2414fd1793b8cbed0a1a6dbd4f742e88bfe57bc237b8c9c8e17cccb4d21b6"
+      },
+      {
+        "path": "wallpapers/371.webp",
+        "bytes": 1525386,
+        "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2"
+      },
+      {
+        "path": "thumbnails/371.webp",
+        "bytes": 57328,
+        "sha256": "d7253cbeea940bb25ee50987ec8d6ec020e23e6fb53f1f35c077970f72b70fff"
+      },
+      {
+        "path": "wallpapers/372.webp",
+        "bytes": 1614528,
+        "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb"
+      },
+      {
+        "path": "thumbnails/372.webp",
+        "bytes": 79878,
+        "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca"
+      },
+      {
+        "path": "wallpapers/374.webp",
+        "bytes": 1399366,
+        "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5"
+      },
+      {
+        "path": "thumbnails/374.webp",
+        "bytes": 57762,
+        "sha256": "3def774f53f2bbf2542cf24b7ba10a606638c5e581d8078243643f57ac446ce1"
+      },
+      {
+        "path": "wallpapers/375.webp",
+        "bytes": 1571036,
+        "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000"
+      },
+      {
+        "path": "thumbnails/375.webp",
+        "bytes": 74972,
+        "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde"
+      }
+    ]
+  },
+  "native_libraries": [
+    {
+      "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "bytes": 9952,
+      "sha256": "17ee8d0a8f3c2a7b7b2f0b4e1a93c09e4fbdd1c9bfb335fee238c2767c2c03c1",
+      "elf_bits": 64,
+      "load_segment_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "apk_compression": 0,
+      "apk_data_offset": 13205504,
+      "zip_aligned_16kb": true
+    },
+    {
+      "path": "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "bytes": 7224,
+      "sha256": "fb5c883968299dda07f2c8552f506aa69a7fff988f8f56285744e08797c4f7cc",
+      "elf_bits": 32,
+      "load_segment_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "apk_compression": 0,
+      "apk_data_offset": 13221888,
+      "zip_aligned_16kb": true
+    },
+    {
+      "path": "lib/x86/libandroidx.graphics.path.so",
+      "bytes": 8312,
+      "sha256": "eec49b40872d5cde5f5156c22c94eee46beaa2d03f603eafc7700c1e7ab7070c",
+      "elf_bits": 32,
+      "load_segment_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "apk_compression": 0,
+      "apk_data_offset": 13238272,
+      "zip_aligned_16kb": true
+    },
+    {
+      "path": "lib/x86_64/libandroidx.graphics.path.so",
+      "bytes": 10104,
+      "sha256": "c48fe70862aae15ba6fdb173d31a0285b3ae7ae2588f5d724f8d502a2208364c",
+      "elf_bits": 64,
+      "load_segment_alignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "apk_compression": 0,
+      "apk_data_offset": 13254656,
+      "zip_aligned_16kb": true
+    }
+  ],
+  "alignment_scope": "Static ELF and APK ZIP measurements only. No 16KB device execution or release-artifact verification is implied."
+}

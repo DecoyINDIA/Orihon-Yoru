@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="AndroidJUnitRunner" tests="10" failures="1" skipped="0" errors="0">
+  <testcase classname="com.orihon.yoru.ArtworkMemorySmokeTest" name="uiBitmapCacheReleasesAfterStopAndReloadsOnResume" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="acceptedWallpaperApplyCommitsTheActualPlatformId" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="largeTextAndShortLandscapeKeepControlsReachable" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="lockAndBothApplicationsCommitTheActualSurfaceIds" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="realScreensAndApplyPreviewRemainDarkUnderLightSystem" />
+  <testcase classname="com.orihon.yoru.YoruDeviceSmokeTest" name="savedArtworkAndDestinationSurviveActivityRecreation" />
+  <testcase classname="com.orihon.yoru.YoruGalleryNavigationTest" name="collectionFiltersSurviveTabsAndResetEmptyResults">
+    <failure message="AndroidJUnitRunner reported failure">java.lang.AssertionError: Failed to assert the following: (Text + InputText + EditableText contains '0 of' (ignoreCase: false))
+Semantics of the node:
+Node #3034 at (l=63.0, t=237.0, r=288.0, b=276.0)px, Tag: 'collection_count'
+LiveRegion = 'Polite'
+Text = '[0 of 14 artworks]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 7 siblings
+Selector used: (TestTag = 'collection_count')
+
+	at androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:348)
+	at androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:338)
+	at androidx.compose.ui.test.AssertionsKt.assertTextContains(Assertions.kt:292)
+	at androidx.compose.ui.test.AssertionsKt.assertTextContains$default(Assertions.kt:288)
+	at com.orihon.yoru.YoruGalleryNavigationTest.collectionFiltersSurviveTabsAndResetEmptyResults(YoruGalleryNavigationTest.kt:76)
+</failure>
+  </testcase>
+  <testcase classname="com.orihon.yoru.YoruGalleryNavigationTest" name="fullScreenRestoresStateAndReturnsToDetails" />
+</testsuite>

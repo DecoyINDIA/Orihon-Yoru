@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "commit": "3bf39bd806af5877632492267ae96d536a0a6de8",
+  "workflow_run_id": 47267388124,
+  "attempt": 1,
+  "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47267388124",
+  "workflow_conclusion": "failure",
+  "build": {
+    "job_id": 144821256903,
+    "conclusion": "success",
+    "gradle_outcome": "BUILD SUCCESSFUL in 1m 38s",
+    "core": {
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "application_unit_tests": {
+      "tests": 36,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "total_unique_unit_tests": 67,
+    "suite_results": [
+      {
+        "name": "com.orihon.yoru.core.ImagePlacementTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.core.RotationTest",
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.core.ScheduleTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.data.CatalogueReaderTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.ui.ArtworkCacheTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.data.RotationStoreTest",
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.data.WallpaperOwnershipTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.orihon.yoru.platform.LiveFrameSchedulingTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "host_harness_tests": 60,
+    "lint": {
+      "errors": 0,
+      "warnings": 22,
+      "warning_ids": {
+        "OldTargetApi": 1,
+        "GradleDependency": 2,
+        "NewerVersionAvailable": 2,
+        "PluralsCandidate": 2,
+        "ObsoleteSdkInt": 1,
+        "UnusedResources": 12,
+        "MonochromeLauncherIcon": 1,
+        "UseKtx": 1
+      }
+    },
+    "debug_artifacts": [
+      {
+        "path": "apk/debug/app-debug.apk",
+        "bytes": 33395109,
+        "sha256": "22f919badd3bf79f5a909dd3e5c9ac4f0de75ecaafd5c950f6ae5fbd36f268e3"
+      },
+      {
+        "path": "apk/androidTest/debug/app-debug-androidTest.apk",
+        "bytes": 1187032,
+        "sha256": "d376006d0f4c2422d057130917efb9ee0b693cf70e301bf128889d57421b3507"
+      },
+      {
+        "path": "bundle/debug/app-debug.aab",
+        "bytes": 31544862,
+        "sha256": "eaf40d335ef0d82f0032bd13a370e6848f6608faf192b05540a212c3f076539e"
+      }
+    ],
+    "instrumentation_source_compiled": true,
+    "publisher_signed_release": false
+  },
+  "device": {
+    "job_id": 144822624337,
+    "conclusion": "failure",
+    "api": 36,
+    "model": "Android SDK built for x86_64",
+    "profile": "Pixel 2",
+    "system_theme": "light",
+    "expected": 10,
+    "started": 10,
+    "completed": 10,
+    "passed": 9,
+    "failed": 1,
+    "skipped": 0,
+    "protocol_errors": [],
+    "actual_installed_inputs_match_built_artifacts": true,
+    "health_before_install": true,
+    "health_after_run": true,
+    "boot_identity_preserved": true,
+    "health_events": [],
+    "tests": [
+      {
+        "class": "com.orihon.yoru.ArtworkMemorySmokeTest",
+        "method": "uiBitmapCacheReleasesAfterStopAndReloadsOnResume",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "acceptedWallpaperApplyCommitsTheActualPlatformId",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "dailyApplyCommitsBothHistoriesAndSameDayReapplyDoesNotDrawAgain",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "largeTextAndShortLandscapeKeepControlsReachable",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "lockAndBothApplicationsCommitTheActualSurfaceIds",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "ordinaryRotationWorkerSchedulesAndCompletesWithoutUnusedPermissions",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "realScreensAndApplyPreviewRemainDarkUnderLightSystem",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruDeviceSmokeTest",
+        "method": "savedArtworkAndDestinationSurviveActivityRecreation",
+        "status_code": 0
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "collectionFiltersSurviveTabsAndResetEmptyResults",
+        "status_code": -2
+      },
+      {
+        "class": "com.orihon.yoru.YoruGalleryNavigationTest",
+        "method": "fullScreenRestoresStateAndReturnsToDetails",
+        "status_code": 0
+      }
+    ]
+  },
+  "sole_device_failure": {
+    "method": "YoruGalleryNavigationTest.collectionFiltersSurviveTabsAndResetEmptyResults",
+    "source_location_at_tested_commit": "app/src/androidTest/java/com/orihon/yoru/YoruGalleryNavigationTest.kt:76",
+    "expected_by_old_assertion": "0 of",
+    "actual_semantics_text": "0 of 14 artworks",
+    "diagnosis": "The assertion supplied a text fragment to assertTextContains with its default matching behavior. The observed node had the correct complete count. Query and saved-filter restoration assertions had already passed; reset had not been reached.",
+    "correction": "Assert the complete localized collection_filtered_count string with assertTextEquals, zero matching results and the actual installed available-artwork count. Keep search, saved-filter, reset and subsequent artwork visibility assertions.",
+    "app_behavior_workaround": false,
+    "corrected_test_executed": false,
+    "required_next_check": "A new exact-commit build and device run must reach and verify the reset action. The current 9/10 result is retained as failure."
+  },
+  "packaging": {
+    "assessment": "ci-v4-development/packaging-assessment.json",
+    "packaged_artwork_count": 14,
+    "native_library_count": 4,
+    "apk_aab_wallpaper_thumbnail_and_policy_bytes_match_exact_commit": true,
+    "all_four_native_elf_load_alignments": 16384,
+    "all_four_apk_native_zip_offsets_aligned_16kb": true,
+    "limits": "Static debug-file measurements only; no 16KB device, production release or install-time asset-pack runtime verification."
+  },
+  "artifacts": [
+    {
+      "kind": "verification",
+      "id": 15808634389,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47267388124/artifacts/15808634389",
+      "bytes": 82632,
+      "sha256": "97571283ab2b08a6ff11c5bddbd6a8b630df0fc6980734ade29e635d6bfea105",
+      "github_digest_matches": true
+    },
+    {
+      "kind": "debug",
+      "id": 15808724103,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47267388124/artifacts/15808724103",
+      "bytes": 66129876,
+      "sha256": "cbde819a477238c4392e9ba05292d760dd4f0eb455f2454922ab0632acea7c08",
+      "github_digest_matches": true
+    },
+    {
+      "kind": "device",
+      "id": 15809896763,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47267388124/artifacts/15809896763",
+      "bytes": 16038583,
+      "sha256": "f60c04dce30221569c8ab59d372b5c5d473ef50245b61634a50aa89430b2c48b",
+      "github_digest_matches": true
+    }
+  ],
+  "visual_review": {
+    "reviewer": "platform_research",
+    "review_type": "Actual screenshot inspection by the UI implementer; not an independent art approval",
+    "retained_unmodified_captures": [
+      "ci-v4-development/screenshots/00-welcome-system-light.png",
+      "ci-v4-development/screenshots/04-collection-system-light.png",
+      "ci-v4-development/screenshots/13-fullscreen-artwork.png",
+      "ci-v4-development/screenshots/11-detail-large-type-landscape.png"
+    ],
+    "observations": [
+      "Onboarding shows the real packaged paper artwork, readable copy, reachable daily toggle and Enter Yoru action on dark surfaces under the light system theme.",
+      "Collection shows the real count of 14, search and saved controls, and two distinct real artwork thumbnails; no missing-image placeholder is visible in the inspected viewport.",
+      "The full-screen capture shows the complete portrait composition fitted within the display, with side space and no system bars or viewer controls visible.",
+      "The large-type landscape detail capture keeps the header controls and full Set wallpaper action visible; Android navigation occupies the right edge."
+    ],
+    "limits": [
+      "Four actual captures were visually inspected; the other screenshots are retained in the downloaded workflow artifact and not claimed visually reviewed here.",
+      "The collection-reset screenshot was not produced because the count assertion failed first.",
+      "These are development captures from an instrumented emulator, not release listing screenshots or physical-device verification."
+    ]
+  },
+  "scope_limits": [
+    "The workflow is not passing: its device job has one failed test.",
+    "67 passing unit tests and nine passing device tests are distinct scopes and are not added into a single acceptance score.",
+    "The build contains 14 reviewed artworks; the 730-artwork production gate remains unsatisfied.",
+    "The APK/AAB are development builds using the debug identity and certificate, not publisher-signed release artifacts.",
+    "Actual nightly Doze/reboot timing, manufacturer behavior, Play split/update installation and representative physical-device performance remain outside this run."
+  ],
+  "retained_files": {
+    "device/device-junit.xml": {
+      "bytes": 2335,
+      "sha256": "132236f7f6b23984288e2067499e4d0702281a3c7752c9dada318a1a153c76de"
+    },
+    "device/device-outcome.json": {
+      "bytes": 147,
+      "sha256": "ddd8d822170f0fa38bc54b1bc95678b74d3de176c24c8c2b06b6911e59c3ced2"
+    },
+    "device/health-after-run/health.json": {
+      "bytes": 2821,
+      "sha256": "1d135de94c35eb417eec719296306fbeb1efb9ec0f5aeeaa3329bdd9aad5f5fa"
+    },
+    "device/health-before-install/health.json": {
+      "bytes": 4136,
+      "sha256": "7a9d01d24cfbd43831249a6cb0d36f0fd498d958c17c85322d05d0e4b7b032bd"
+    },
+    "device/health-before-install/readiness.json": {
+      "bytes": 1220,
+      "sha256": "8f88740be2c7636fee8b0428a7e989cf0aa7c0a86c3d106a8c0a14ed9e3d2040"
+    },
+    "device/instrumentation-process-status.json": {
+      "bytes": 41,
+      "sha256": "fe6b9211e894243997d6ba4a889a9215ddb6d3998e4f86994df8c8a3b06045fd"
+    },
+    "device/instrumentation-result.json": {
+      "bytes": 4355,
+      "sha256": "c4339e167209658c43274961bcb8a91a95fd14d7292ab5fb2fd624362e2ab645"
+    },
+    "device/instrumentation.txt": {
+      "bytes": 9688,
+      "sha256": "1b37b6b9b121c62f3f2985db96469106ae090727cf42a945a7384aefc79cea59"
+    },
+    "device/logcat-monitor.json": {
+      "bytes": 109,
+      "sha256": "3fea659d55e949fa54a8fa44cad0b2ee8a73c537ffcb927ba0a620e8e9d2195b"
+    },
+    "device/observations/configuration-restoration.json": {
+      "bytes": 1223,
+      "sha256": "6bf231b8afd16a3e0ea666e44cee49c7387f26f1ed522a2eb4b949b70954517d"
+    },
+    "device/observations/daily-rotation-cycle.json": {
+      "bytes": 813,
+      "sha256": "40356de55ca076ffab3806e28a9708fb02ba858acb9a680f98a1c01dcb61b490"
+    },
+    "device/observations/memory-lifecycle.json": {
+      "bytes": 3939,
+      "sha256": "0cc8f126b955aac35733d9df28cac7330e58e46b8719ba62364ebc0536ae8f37"
+    },
+    "device/observations/ordinary-worker.json": {
+      "bytes": 1276,
+      "sha256": "9118a51f5955ada261944759d152e8f29f89f5deeb4c5d4b1070ea46657611ac"
+    },
+    "device/observations/wallpaper-apply.json": {
+      "bytes": 861,
+      "sha256": "0169037841085a1a5e4ed40e03ecb0443957841e18e0b13a99a58723cae642d6"
+    },
+    "device/observations/wallpaper-destinations.json": {
+      "bytes": 1226,
+      "sha256": "3b9f8a2ab2992079f7244015f1bc7354c3b92c3eba5435cb5a448efe6785042c"
+    },
+    "device/verified-inputs.json": {
+      "bytes": 2249,
+      "sha256": "69f3c4958107558423a3fb77370e0fb14e69c13176ee15eea51c819125cf316d"
+    },
+    "host-harness-tests.txt": {
+      "bytes": 9939,
+      "sha256": "52865f823d45ceae704ab15653cd899c0a7bb69d9960d0c662160cf97a068671"
+    },
+    "junit/TEST-com.orihon.yoru.core.ImagePlacementTest.xml": {
+      "bytes": 1358,
+      "sha256": "23268ff1d2096742e5cd9be947ab0a7236faf1dfb4b3e008566147bef54bc0b7"
+    },
+    "junit/TEST-com.orihon.yoru.core.RotationTest.xml": {
+      "bytes": 3001,
+      "sha256": "5f9424c6389686c8cbfb11e1501ea36a893cfd45cf453146e9f4ccecd396a71e"
+    },
+    "junit/TEST-com.orihon.yoru.core.ScheduleTest.xml": {
+      "bytes": 1104,
+      "sha256": "d56ca7783303160cc630f29f109ccf3b181a6637ac321b68f74bc8deeda7af7c"
+    },
+    "junit/TEST-com.orihon.yoru.data.CatalogueReaderTest.xml": {
+      "bytes": 1179,
+      "sha256": "a202c18260cbd973bcba2a6d48a5353ac00e879b5b835f55daf76b8f0bdaf95c"
+    },
+    "junit/TEST-com.orihon.yoru.data.RotationStoreTest.xml": {
+      "bytes": 2796,
+      "sha256": "07fc6fbe4ab169c269e989c8984d6651497977787b34066bf5d08dc5cdfe35da"
+    },
+    "junit/TEST-com.orihon.yoru.data.WallpaperOwnershipTest.xml": {
+      "bytes": 958,
+      "sha256": "d9e6e41cb60822f8f6f1645017a7770f16cd4ac5ae409a18f0b8427fbf2be2a5"
+    },
+    "junit/TEST-com.orihon.yoru.platform.LiveFrameSchedulingTest.xml": {
+      "bytes": 805,
+      "sha256": "ae720ee4ca2378467fa70883e8d336c15b2091c0bb3dc54e809eea7a726230be"
+    },
+    "junit/TEST-com.orihon.yoru.ui.ArtworkCacheTest.xml": {
+      "bytes": 1002,
+      "sha256": "e7aa004fb735e5331c3805a43eb51c92219f1bb93198d86c9eda3b88b0c120db"
+    },
+    "lint-results-debug.xml": {
+      "bytes": 25257,
+      "sha256": "d16c6020055a53d728cf22beeeb0d4ccaa9b419ae25da62a6532e3446efa99f4"
+    },
+    "packaging-assessment.json": {
+      "bytes": 9258,
+      "sha256": "1e71cbfe9baed2cb616c1a13a1428a6e3428db7f7c958fd820ad6664b18e78b3"
+    },
+    "production-validation.json": {
+      "bytes": 12542,
+      "sha256": "4373c8569261711eddf24ceea3077e9cd24d98817dce541f723397533481f34b"
+    },
+    "screenshots/00-welcome-system-light.json": {
+      "bytes": 707,
+      "sha256": "952c6449b21cd19831b08380e4d76a20f302d3d2db7d7c68eec6306febbd4d26"
+    },
+    "screenshots/00-welcome-system-light.png": {
+      "bytes": 291551,
+      "sha256": "101fee820f807a842aeefba5b6c5e91f90041f42c1700d3b99a7846909e4faad"
+    },
+    "screenshots/04-collection-system-light.json": {
+      "bytes": 859,
+      "sha256": "9532de45a5e6a81a92d8002153208ede3dcdb213fa48d55530ca1c58d9fc22d9"
+    },
+    "screenshots/04-collection-system-light.png": {
+      "bytes": 515791,
+      "sha256": "6cbaa6cca53651475ff6c163dd1a80117a86509bd6ec0f47edb823f5e46940c5"
+    },
+    "screenshots/11-detail-large-type-landscape.json": {
+      "bytes": 863,
+      "sha256": "0c6f3bdb6823d00e2e4838fd858cb276e8c49057c65e7f8e3a91f567bfc9cde7"
+    },
+    "screenshots/11-detail-large-type-landscape.png": {
+      "bytes": 287627,
+      "sha256": "f63828ceb2776a65cd16bf9f8cb41d6bcbf4b5809304a01e9b434c8360762baf"
+    },
+    "screenshots/13-fullscreen-artwork.json": {
+      "bytes": 241,
+      "sha256": "76f7f195890bfa6a5e42c4fb406b4635b4605f47e029f8147d625d1b201a675d"
+    },
+    "screenshots/13-fullscreen-artwork.png": {
+      "bytes": 1587639,
+      "sha256": "dd2c3e172759f036677e90c9b8d3bd7530efcb785699aa90c5be7a506fe736ea"
+    }
+  }
+}

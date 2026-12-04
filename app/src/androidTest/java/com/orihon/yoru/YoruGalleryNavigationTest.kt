@@ -5,6 +5,7 @@ import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
@@ -73,7 +74,8 @@ class YoruGalleryNavigationTest {
         compose.onNodeWithTag("nav_collection").performClick()
         compose.onNodeWithTag("collection_search").assertTextContains(query)
         compose.onNodeWithTag("collection_saved_filter").assertIsSelected()
-        compose.onNodeWithTag("collection_count").assertTextContains("0 of")
+        compose.onNodeWithTag("collection_count").assertTextEquals(context.getString(
+            R.string.collection_filtered_count, 0, repository.state.value.scenes.count { it.available }))
         compose.onNodeWithTag("collection_reset").performScrollTo().performClick()
         assertEquals("Reset clears the search", "", compose.onNodeWithTag("collection_search")
             .fetchSemanticsNode().config[SemanticsProperties.EditableText].text)

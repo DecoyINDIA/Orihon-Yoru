@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "timeout_seconds": 59.99999333700001,
+  "poll_interval_seconds": 1.0,
+  "attempts": [
+    {
+      "number": 1,
+      "elapsed_seconds": 2.267152065999994,
+      "report": "readiness/attempt-001/observation.json",
+      "report_sha256": "61445a568ea38c1b7e08169ab8fb79cfc50a4ef9a2f3964fc981dcea59af83f3",
+      "errors": [
+        "No focused window is established before installation"
+      ],
+      "decision": "wait_for_boot_or_focus"
+    },
+    {
+      "number": 2,
+      "elapsed_seconds": 4.893237642999992,
+      "report": "readiness/attempt-002/observation.json",
+      "report_sha256": "a88967a92286dcbf3ca2d6dbbf3fe99b7ffa596478b5aaeeff9e5246c0a62398",
+      "errors": [
+        "No focused window is established before installation"
+      ],
+      "decision": "wait_for_boot_or_focus"
+    },
+    {
+      "number": 3,
+      "elapsed_seconds": 7.482694766000009,
+      "report": "readiness/attempt-003/observation.json",
+      "report_sha256": "f002190849b37fead4298980c04598ff7865eb76f33bb1dfc8a51711a9fe2bf3",
+      "errors": [],
+      "decision": "ready"
+    }
+  ],
+  "boot_id": "c812c244-1f91-448c-86aa-6991fa712f23",
+  "final_reason": "ready",
+  "elapsed_seconds": 7.483276369000009
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.ui.ArtworkCacheTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-04T04:35:22.157Z" hostname="runnervmdxvd2" time="0.524">
+  <properties/>
+  <testcase name="foregroundReturnCanCacheNewlyLoadedArtwork" classname="com.orihon.yoru.ui.ArtworkCacheTest" time="0.317"/>
+  <testcase name="runningLowCriticalAndBackgroundTrimsReleaseOnlyCacheReferences" classname="com.orihon.yoru.ui.ArtworkCacheTest" time="0.052"/>
+  <testcase name="decodeFinishingAfterStopCannotRefillTheBackgroundCache" classname="com.orihon.yoru.ui.ArtworkCacheTest" time="0.05"/>
+  <testcase name="stoppedUiDropsCacheOwnershipWithoutRecyclingDisplayedPixels" classname="com.orihon.yoru.ui.ArtworkCacheTest" time="0.05"/>
+  <testcase name="distinctLargeFramesCannotGrowBeyondTheByteBudget" classname="com.orihon.yoru.ui.ArtworkCacheTest" time="0.037"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

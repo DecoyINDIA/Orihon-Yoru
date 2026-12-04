@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.orihon.yoru.core.RotationTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-04T04:34:45.174Z" hostname="runnervmdxvd2" time="2.177">
+  <properties/>
+  <testcase name="first 730 successful days reach every artwork exactly once across year boundaries" classname="com.orihon.yoru.core.RotationTest" time="0.418"/>
+  <testcase name="February 29 and former scene 366 have no exclusive eligibility" classname="com.orihon.yoru.core.RotationTest" time="0.007"/>
+  <testcase name="complete collection has no annual or cycle repeats across ordinary leap and century years" classname="com.orihon.yoru.core.RotationTest" time="1.706"/>
+  <testcase name="empty future ledger recovers after a clock correction" classname="com.orihon.yoru.core.RotationTest" time="0.002"/>
+  <testcase name="permutations contain all 730 identities and differ by seed and cycle" classname="com.orihon.yoru.core.RotationTest" time="0.005"/>
+  <testcase name="caller owned sets are not mutated" classname="com.orihon.yoru.core.RotationTest" time="0.007"/>
+  <testcase name="missed dates and years do not consume unseen artwork or reset the collection" classname="com.orihon.yoru.core.RotationTest" time="0.004"/>
+  <testcase name="date rollback inside a stored year holds without consuming or resetting seed" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="invalid identities history and cycle values are rejected" classname="com.orihon.yoru.core.RotationTest" time="0.005"/>
+  <testcase name="correcting an accidentally advanced year reuses its own annual exclusions" classname="com.orihon.yoru.core.RotationTest" time="0.0"/>
+  <testcase name="underfilled collection holds without consuming or repeating and accepts new content" classname="com.orihon.yoru.core.RotationTest" time="0.004"/>
+  <testcase name="passing a used future ledger cannot reset it by rolling back the year" classname="com.orihon.yoru.core.RotationTest" time="0.003"/>
+  <testcase name="removing installed artwork never fabricates a replacement for an already selected date" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="empty installed content never consumes a scene" classname="com.orihon.yoru.core.RotationTest" time="0.002"/>
+  <testcase name="annual history takes priority when a new cycle begins" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="failed applies can retry identical proposals without mutating either history" classname="com.orihon.yoru.core.RotationTest" time="0.003"/>
+  <testcase name="underfilled collection resumes next year and avoids immediate boundary repeat" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <testcase name="saved installation ordering remains stable across compiler upgrades" classname="com.orihon.yoru.core.RotationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
