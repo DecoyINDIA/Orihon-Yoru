@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "389",
+  "attempt": 1,
+  "title": "The First Dark Flight",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "root",
+  "role": "Lead assistant reviewer, not the human owner",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "accept_with_reservations",
+  "source_of_record": "Direct root review message after personal exact-image inspection; transcribed by the creator without changing the reported decision.",
+  "actual_pixels_inspected": [
+    "Exact native master.png",
+    "Actual 360x800 thumbnail.webp",
+    "389-9x16-comparison.png",
+    "389-9x20-comparison.png",
+    "389-9x22-comparison.png"
+  ],
+  "scope_detail": "Root reports personal inspection of native 388 and 389 before its compaction, native 390 after, all three actual thumbnails and all nine crop PNGs. This record binds the exact supplied image and crop hashes.",
+  "assets": {
+    "master.png": {
+      "sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "bytes": 2095495,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "bytes": 1458676,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315",
+      "bytes": 68094,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "source_sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "5f726ec63b4513f4fd7a420d791b8d7a1180b21b2afe697df34df3b73f6a354b",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "2f5d2d1a8e003ee729d5cac1d3a5bf443a817803c845395bcc022d7f995cfcae",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "453bfbcaaac2fbbf63c1f45c3d81c80ed5ca251e024ca03627ad3c0b68e9d0cd",
+        "visible_source_rectangle": [
+          54.820000000000064,
+          -0.0,
+          819.82,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "findings": [
+    "Complete fan-fold wings, angular body and tail, and folded moths establish a coherent constructed bird. The banking gesture and layered canopy support a first-dark foraging story.",
+    "The actual 9:22 crop leaves a modest but real right-tip gap. No tip is clipped in any inspected crop; retain focal [0.52,0.5].",
+    "Coarse wing/leaf texture and the tiny glossy eye are material reservations. In 9:16 the raised wing can enter the clock area."
+  ],
+  "shared_curation_caution": "These three share a plum/brown material family; subsequent production should broaden color and material without imposing category quotas.",
+  "material_defect_requiring_regeneration_observed": false,
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No physical-device or actual overlay pass claimed.",
+    "No physical crease-pattern, engineering, biological pose or worldwide originality certification."
+  ]
+}

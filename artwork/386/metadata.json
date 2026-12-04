@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "386",
+  "title": "White at the Threshold",
+  "concept": "A folded night-blooming cactus opens one ivory funnel toward an approaching paper moth, revealing a brief encounter within the dark garden.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:20:26.501727+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after exact native, lossless derivative, actual thumbnail and all three crop inspections by two reviewers; reservations retained in review.json."
+  },
+  "publication": {
+    "status": "local_accepted_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1753674,
+    "sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1203712,
+    "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 46766,
+    "sha256": "cf6c188ef5f24cea7f0c0935a07c3eba636d9683addf8bd3f5543bab1fe28ce5"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "387",
+  "scene_title": "A Kite Above the Night",
+  "attempt": 2,
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after verified Batch 003 publication at 6bbee403b6e7754e9c0aa2b88352f10f969a1093. Local Batch 004 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360x800 thumbnail and all three inspected app-geometry crops. Physical/OEM verification remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Did not author the original concept or issue either generation. Supplied framing criticism on rejected attempt 1 and prepared deterministic derivatives of the new native; this is a continuing review, not a blind first encounter.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "387-9x16-comparison.png",
+        "387-9x20-comparison.png",
+        "387-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations"
+    },
+    {
+      "id": "android_recovery_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "Did not author or generate the artwork. Independently rejected attempt 1 framing and then inspected the exact new native, actual thumbnail and all three revision crops.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "387-9x16-comparison.png",
+        "387-9x20-comparison.png",
+        "387-9x22-comparison.png"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "The prior framing blocker is resolved: the 9:22 sail now has roughly 80px clearance per side of the 540px viewport, about 15%, with generous upper clearance. 9:16 and 9:20 preserve every sail corner, support and payload.",
+        "The smaller sail retains readable tessellation and layered fan folds; surrounding space improves its suspended scale above the planet.",
+        "Warm paper against a cool atmospheric rim, dark layered terrain, translucent cloud ribbons and sparse city-light dots preserves the orbital-night narrative.",
+        "No obvious new seam/intersection artifact was observed.",
+        "Payload facets soften at thumbnail size, cloud ribbons verge on fabric-like translucent material, and the bright upper sail can overlap some clocks or icons. These reservations are nonblocking.",
+        "This is one revised artwork, not an additional artwork count. Physical engineering, global originality and owner approval are not claimed."
+      ],
+      "crop_comparison_sha256": [
+        "5ba03c4860360f5e521c64cdf0faadd80b91261481bbc61f31211febe5faa7fb",
+        "c0d57cc7ac24ddcf5e22d009162192e1547fce510e413b3353c7a899abffbefa",
+        "5c98662d19d7f3db9207cc37c7e02f4be3dd959490f14d55b76b37d0f6496444"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through all three actual crop comparison images"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e",
+      "bytes": 1853782,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+      "bytes": 1185100,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "4c47bb23b96963f427743a73ea829eaaf7792889a37b958256a187299fb77a48",
+      "bytes": 32956,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the principal sail is built from coherent repeating mountain/valley-like planes, a thin returned rim and a compressed fan-fold edge. The suspended payload exposes layered angular paper faces. Construction remains visible at the smaller scale.",
+    "overall_composition": "Pass: a rising upper-middle diagonal floats above a broad curved planetary hemisphere, with dark space around the complete craft and a distinct interval beneath the payload. The revision preserves the dramatic scale relationship while removing the narrow-crop crowding.",
+    "material_craftsmanship": "Pass with reservations: alternating crease shadows, layered fan occlusion and visible sheet edges read as paper rather than solid metal. Fine payload facets soften at small scale, and the translucent cloud ribbons can read as fabric-like material.",
+    "colour_sophistication": "Pass: warm champagne/ivory sail planes contrast with a muted blue planetary rim, graphite payload, matte indigo ground and restrained amber light clusters. Saturation is controlled and sparse stars do not dominate.",
+    "spatial_relationships": "Pass: dark separation clearly places the craft above the curved planet, while thin cloud-like layers overlap large paper gores. The smaller complete sail strengthens the sense of scale and suspension.",
+    "emotional_impact": "Pass: a fragile kite-like paper mechanism above an inhabited sleeping world conveys quiet exploration and vulnerability. The empty interval around it contributes to the experience rather than merely filling a background.",
+    "originality": "Pass within this collection: a fictional deployed paper sail and payload above a handmade night world introduce a distinct mechanism and vantage point. This is one substantive revision of the rejected attempt, not a second artwork or proof of worldwide novelty.",
+    "visual_storytelling": "Pass with qualification: city-like pinholes beneath the craft imply inhabitants below a silent voyage. The artwork suggests travel but does not demonstrate motion, a physically valid orbit or a working spacecraft design.",
+    "after_dark_identity": "Pass: the dark planetary side, small warm settlements, narrow blue rim and sparse star field organize an unmistakable nocturnal setting. Night belongs to the viewed world and controls its visible detail.",
+    "wallpaper_functionality": "Pass: the new exact 9:22 crop gives roughly 80px side clearance in a 540px-wide preview, and all three crops retain the complete sail/support/payload silhouette. The actual thumbnail retains tessellation and scale. The upper bright sail can still compete with some system overlays.",
+    "artistic_distinction": "Pass: repeating folded geometry, an asymmetric layered fan edge and the delicate suspended payload contrast with a huge curved world. The surrounding dark space now lets that structure feel light instead of wedged against the frame.",
+    "collection_contribution": "Pass: adds fictional paper engineering and a view above an inhabited night world, with an upper-weighted composition that varies the collection’s common low-subject arrangement."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.45
+    ],
+    "source_sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "5ba03c4860360f5e521c64cdf0faadd80b91261481bbc61f31211febe5faa7fb",
+        "visible_source_rectangle": [
+          -0.0,
+          93.94444444444437,
+          841.0,
+          1589.0555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "c0d57cc7ac24ddcf5e22d009162192e1547fce510e413b3353c7a899abffbefa",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          841.0,
+          1868.888888888889
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "5c98662d19d7f3db9207cc37c7e02f4be3dd959490f14d55b76b37d0f6496444",
+        "visible_source_rectangle": [
+          38.000000000000064,
+          -0.0,
+          803.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "findings": "At focal [0.50,0.45], the new native gives clear lateral and upper space around the complete sail in all three crops. Both pointed corners have roughly 80px clearance in the 540px-wide 9:22 preview, versus about 10-12px in rejected attempt 1. This is a visual estimate from the actual comparison sheets. The 9:16 crop retains the planet’s main curve and city clusters while giving the sail additional top space. No further focal change was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true,
+    "thumbnail_mean_absolute_rgb_difference": 0.93518,
+    "thumbnail_difference_method": "Full-frame LANCZOS reference at actual thumbnail dimensions; RGB mean absolute difference on 0-255 scale, supplementing visual inspection."
+  },
+  "reservations": [
+    "The small dark payload loses fine facet separation at thumbnail size.",
+    "The translucent cloud ribbons can read as fabric rather than unequivocal folded vellum.",
+    "Bright upper sail planes may compete with some clock or icon layouts; actual system overlays remain untested.",
+    "Fine planetary settlement dots and dark terrain require physical low-brightness assessment.",
+    "The spacecraft, settlement geography and atmospheric layers are artistic inventions, not certified engineering or cartography."
+  ],
+  "prior_attempts": [
+    {
+      "attempt": 1,
+      "disposition": "rejected",
+      "native_sha256": "f491f4d389e5b8bb2760f9198ccfc91720ff3b398ba4b29a1107d85bea1e7b86",
+      "evidence_directory": "production/rejected/v4-004/387-attempt001",
+      "reason": "Materially insufficient 9:22 lateral breathing room; both reviewers rejected despite strong craft/night foundations.",
+      "counted_as_accepted": false
+    }
+  ],
+  "provenance_file": "provenance.json",
+  "limitations": [
+    "Native 841x1870; master byte-identical to generated output, no local composition edit, resize or upscale.",
+    "Physical-device sharpness, actual overlays, OLED separation and additional launcher/OEM crops remain unverified.",
+    "No perfect score, physical crease-pattern proof, engineering certification, worldwide originality guarantee or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

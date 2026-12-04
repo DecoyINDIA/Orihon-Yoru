@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "389",
+  "attempt": 1,
+  "title": "The First Dark Flight",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "assets": {
+    "master.png": {
+      "sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "bytes": 2095495,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "bytes": 1458676,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315",
+      "bytes": 68094,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "source_sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "5f726ec63b4513f4fd7a420d791b8d7a1180b21b2afe697df34df3b73f6a354b",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "2f5d2d1a8e003ee729d5cac1d3a5bf443a817803c845395bcc022d7f995cfcae",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "453bfbcaaac2fbbf63c1f45c3d81c80ed5ca251e024ca03627ad3c0b68e9d0cd",
+        "visible_source_rectangle": [
+          54.820000000000064,
+          -0.0,
+          819.82,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "reviewer": "art_review_pipeline",
+  "review_kind": "creator_self_review",
+  "independent_of_generation": false,
+  "independent_of_concept": false,
+  "role_disclosure": "Authored the concept and exact prompt, issued image generation, prepared deterministic derivatives and selected the provisional focal point. This is not independent review.",
+  "actual_pixels_inspected": "Viewed the actual full native image returned by generation, verified the local master byte-identical to that output, then separately inspected the actual thumbnail file and all three local crop comparison PNGs.",
+  "criteria": {
+    "origami_authenticity": "Strong: fan-fold wing panels, layered paper breast, angular head and separate ivory wing-band sheets give unmistakable constructed form.",
+    "overall_composition": "The unequal wing directions create a banking gesture across a tall woodland gap; two small pale moths lead the eye from the open beak into the environment.",
+    "material_craftsmanship": "Creases and sheet overlaps are convincing, but coarse veined paper resembles leather in places and the small glossy eye is less paper-like.",
+    "colour_sophistication": "Weathered brown and ivory contrast with subdued plum woodland depth. Restrained pale wing bands carry recognition rather than decorative neon or glow.",
+    "spatial_relationships": "Large near trunks and leaves, the complete mid-flight bird, and layered distant tree canopies create depth. Moths remain separate from the beak rather than fused into the silhouette.",
+    "emotional_impact": "The sudden banking turn and open beak create alert movement and a brief hunting interval as the forest darkens.",
+    "originality": "Aerial paper wildlife adds a new woodland gesture. It shares a broad wing-action family with the red bat but differs in paper feather construction, environment, prey relationship and palette.",
+    "visual_storytelling": "Bird, open beak and two moths form a coherent approach; no contact, capture or harm is shown. The stylized long beak and wing design are not a scientific nighthawk portrait.",
+    "after_dark_identity": "Plum first-dark sky, sparse early stars, limited forest visibility and an aerial feeding encounter support the post-sunset setting. This is early darkness, not a claim of strictly midnight behavior.",
+    "wallpaper_functionality": "Actual thumbnail retains the banking silhouette and moth relation. All tips and tail remain inside all crops at [0.52,0.5], but the 9:22 right wingtip and left tail have modest margins. Avoid additional discretionary zoom; OEM effects remain unverified.",
+    "artistic_distinction": "The long asymmetric folded wings form a strong directional structure across a deep forest opening, with white paper bands acting as brief flashes in darkness.",
+    "collection_contribution": "Adds aerial pursuit and layered woodland motion without water or reflection. The same coarse brown/plum paper family as nearby candidates is a curation risk."
+  },
+  "recommendation": "Recommend acceptance with crop/material reservations, subject to fresh root decision.",
+  "reservations": [
+    "The right wingtip has the smallest 9:22 margin; preserve the tested focal and avoid extra zoom.",
+    "Coarse marbling and a glossy eye are less paper-like than the clear structural folds.",
+    "This is a fictional nighthawk-inspired bird; the long angular beak and stylized pose are not certified species anatomy.",
+    "Tiny moths lose fine folds at thumbnail size, while remaining recognizable as subordinate pale forms.",
+    "The dusk/first-dark atmosphere is deliberately earlier than midnight; do not mislabel its biological context."
+  ],
+  "technical_checks": {
+    "all_asset_hashes_lengths_and_dimensions_match": true,
+    "lossless_wallpaper_pixel_exact": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.38274
+  },
+  "limitations": [
+    "No actual launcher overlays, physical-device contrast or OLED assessment.",
+    "No physical crease-pattern, scientific anatomy or worldwide originality certification.",
+    "A creator recommendation does not grant catalogue integration or change the accepted count."
+  ]
+}

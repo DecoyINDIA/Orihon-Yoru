@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-004",
+  "creator": "art_review_pipeline",
+  "date": "2026-12-04",
+  "state": "All three candidates accepted locally after disclosed creator self-review and fresh root/platform independent pixel reviews; awaiting batch publication.",
+  "owner_directive_check": {
+    "remote_main_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "content_matches_local": true
+  },
+  "review_contract": "Creator self-review is retained separately. Three candidates were accepted after fresh root and platform actual-pixel reviews with rejection authority; all roles, hashes and reservations are preserved. The five-work batch awaits verified publication.",
+  "references": [
+    {
+      "scene_id": "389",
+      "url": "https://www.allaboutbirds.org/guide/Common_Nighthawk/lifehistory",
+      "publisher": "Cornell Lab of Ornithology",
+      "actually_viewed": "Indexed text excerpt returned by search, before generation. Direct page open failed. No external image was inspected or copied.",
+      "insight": "Active aerial insect feeding around sunset and early darkness informed the temporal setting. This is a fictional nighthawk-inspired paper bird, not a scientific species or pose illustration.",
+      "source_ref": "turn911375432search0"
+    },
+    {
+      "scene_id": "389",
+      "url": "https://www.allaboutbirds.org/guide/Common_Nighthawk/overview",
+      "publisher": "Cornell Lab of Ornithology",
+      "actually_viewed": "Indexed text excerpt returned by search; direct page open failed. No image inspection.",
+      "insight": "Pointed wings, pale wing patches and looping flight informed structural choices; an exclusively midnight behavior claim was avoided.",
+      "source_ref": "turn911375432search1"
+    }
+  ],
+  "original_concept_scope": "388 and390 are invented paper architecture conceived without external source imagery. Existing accepted collection was considered for motif diversity, not copied.",
+  "candidates": [
+    {
+      "scene_id": "388",
+      "title": "An Iris for Starlight",
+      "concept": "From inside an imaginary paper observatory, overlapping concertina shutters withdraw around an opening to the night sky, turning the act of looking into a folded sculpture.",
+      "status": "accepted_local_pending_publication",
+      "attempts": 1,
+      "prompt_path": "production/research/v4-004-prompts/388-attempt001.txt",
+      "prompt": "Use case: stylized-concept. Create one original, complete After Dark origami artwork for a premium Android wallpaper. Tall portrait 9:20 width-to-height ratio, approximately 900 by 2000 pixels at the highest genuinely available native quality. Full bleed, no text, symbols, signatures, watermarks, border or collage.\n\nThe viewpoint is inside a vast imaginary folded-paper observatory, looking steeply upward. Its roof is an expressive sculptural iris: eight broad, overlapping concertina shutter panels withdraw around one off-centre polygonal aperture through which the actual distant night sky is visible. This is an inhabited architectural space made entirely of paper, not an isolated ornament, a camera lens, a mandala graphic or an object on a studio background. A few receding wall ribs and folded buttresses below the roof make the interior scale and viewpoint intelligible.\n\nThe main opening sits around the upper-middle, slightly left of centre, fully enclosed within the central sixty percent of the width. Beyond it is deep charcoal-violet sky with a sparse, irregular scatter of pinprick stars and a faint, restrained dusty band of distant starlight. No moon, sun, neon, bright nebula or decorative particles. Darkness outside and inside is essential: only the thin turned edges and selected faces of the opening catch subdued cool sky illumination.\n\nCraft the roof from thick warm umber, muted copper and soot-violet paper. Each shutter is a continuous sheet with broad purposeful mountain and valley folds, slender returned edges, visible layered undersides and contact shadows. The repeated pleats should fan along the aperture without becoming random triangles. A low reflected warmth comes from the natural copper paper colour, not lamps or glowing outlines. Show fibrous matte material with delicate imperfections, avoiding plastic, stone, metal and generic low-poly rendering.\n\nCompose an immersive asymmetrical spiral of folds that guides the eye into genuine open sky. The broad outer roof and walls can continue naturally beyond the image, but the complete central opening and defining inner shutter tips must remain well inside the central seventy percent, safe for a narrower 9:22 crop. Preserve a calm, low-contrast dark roof area toward the upper edge for system UI. Let the architecture feel poised in the act of opening to the night, with deep spatial relationships and tactile sheet construction. Restrained, mysterious, monumental and emotionally quiet; no figures or unnecessary accessories.",
+      "source_filename": "exec-617278bf-6351-42fe-8ce1-336070d25c59.png",
+      "native_sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "artwork_directory": "artwork/388",
+      "focal_point": [
+        0.43,
+        0.5
+      ],
+      "crop_report": "build/reports/v4-crops/batch004/388-attempt001/report.json",
+      "provenance_sha256": "d47676991cf72aed177c3dbb0738dc1d728f51af3fcfa306112626c3efde1d1b",
+      "creator_review": "artwork/388/creator-review.json",
+      "independent_review": "artwork/388/independent-review-platform.json",
+      "root_review": "artwork/388/root-review.json",
+      "final_review": "artwork/388/review.json",
+      "final_review_sha256": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+    },
+    {
+      "scene_id": "389",
+      "title": "The First Dark Flight",
+      "concept": "A folded nighthawk-inspired bird banks through a woodland opening just after sunset, its pale wing bands revealing a sudden turn toward two small paper insects.",
+      "status": "accepted_local_pending_publication",
+      "attempts": 1,
+      "prompt_path": "production/research/v4-004-prompts/389-attempt001.txt",
+      "prompt": "Use case: stylized-concept. Create one original After Dark folded-paper artwork for a premium Android wallpaper, one complete tall portrait composition in a true 9:20 width-to-height ratio, approximately 900 by 2000 pixels at the highest available native quality. No text, logos, signatures, borders, mockups or collage.\n\nA fictional nighthawk-inspired paper bird makes a sharp banking turn through the first darkness after sunset. The scene is seen from a slightly raised oblique viewpoint beside its flight, so one long pointed wing turns upward and the other sweeps diagonally away. The body, both complete wings, short tail, small head and modest open beak remain clear and anatomically coherent. Keep the entire bird comfortably within the central sixty-five percent of the image width and central middle half of the height, with generous dark space around every wingtip. This is a complete moving animal in an environment, not a clipped feather close-up or a mounted model.\n\nThe bird is unmistakably hand-folded: connected deep umber and charcoal mulberry-paper planes form the body, layered folded feather strips taper along the wings, and one restrained bone-white paper band crosses each wing. The pale bands are structural paper inlays, not painted stripes. Delicate fibre and natural crease shadows support the geometry. Give the head a small dark eye and short broad beak; avoid a raptor's huge hook, exaggerated teeth, ornamental creases, extra wings or decorative facial markings.\n\nThe turn is directed toward two very small, pale folded insects separated from the beak by open air. They are subordinate narrative cues, not a swarm or a trail of glowing particles. The environment is a real darkening woodland gap: several large dark folded trunks and near-black paper boughs frame the distant opening; soft plum-grey layers of treetops recede below and behind the flight. Show a narrow glimpse of deep violet evening sky, with only one or two faint first stars and no visible sun, moon or bright sunset band. There is no lake, water reflection, lamp, lantern or neon. Restricted visibility and the fleeting pale wing bands should make the after-sunset hunt felt.\n\nUse a restrained palette of weathered warm brown, bone, soot plum and distant muted violet. Keep the bird matte and tactile, with intentional connected folds rather than realistic feathers or generic polygonal surfaces. Use asymmetric diagonal movement, foreground occlusion and differing tree scales to make the scene immersive. The upper portion should retain some calm darkness, but do not reduce the artwork to a small isolated animal at the bottom. The emotional impression is a silent sudden turn, precise and alert, at the moment the woodland becomes another world.",
+      "source_filename": "exec-10e23c1a-c1a8-4bea-b71c-83c3a337d776.png",
+      "native_sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "artwork_directory": "artwork/389",
+      "focal_point": [
+        0.52,
+        0.5
+      ],
+      "crop_report": "build/reports/v4-crops/batch004/389-attempt001/report.json",
+      "provenance_sha256": "ea7eda868357d13fb463eda11d45ca4297882a5b4603803f0e66f4c75b9a108f",
+      "creator_review": "artwork/389/creator-review.json",
+      "independent_review": "artwork/389/independent-review-platform.json",
+      "root_review": "artwork/389/root-review.json",
+      "final_review": "artwork/389/review.json",
+      "final_review_sha256": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a"
+    },
+    {
+      "scene_id": "390",
+      "title": "The City Closes Its Eyes",
+      "concept": "An overhead view of an invented folded-paper city reveals roofs and concertina shutters closing around quiet courtyards, with a few remaining windows marking the night.",
+      "status": "accepted_local_pending_publication",
+      "attempts": 1,
+      "prompt_path": "production/research/v4-004-prompts/390-attempt001.txt",
+      "prompt": "Use case: stylized-concept. Create one original After Dark origami architectural artwork, a complete portrait smartphone wallpaper with a true 9:20 width-to-height ratio, approximately 900 by 2000 pixels at the highest genuinely available native quality. One full-bleed artwork only; no text, signage, logos, signatures, borders, collage or device mockup.\n\nLook steeply down into an invented compact city constructed from folded paper. This is an intimate aerial view of connected rooftops, not a conventional skyline or a street scene. At the centre, a complete irregular ring of eight or nine little buildings gathers around a dark open courtyard. Their roofs and concertina shutters are in the act of folding inward for the night. The paper architecture feels like a city quietly closing its eyes. Keep this complete central grouping comfortably inside the middle seventy percent of the width; surrounding partial roofs can continue naturally beyond the frame.\n\nThe buildings must be structurally paper: thick cardstock walls return at their corners, roof sheets have connected ridge folds and thin turned eaves, accordion shutters show alternating mountain and valley folds, and small tabs, layered edges and contact shadows reveal the construction. Avoid stone masonry, realistic miniature houses with paper textures, plastic, generic low-poly blocks and gratuitous surface creases. Different roof heights, occlusion and a few short folded stairs establish spatial depth from above. Do not add people, vehicles, temple ornaments or famous architecture.\n\nUse muted brick-red, soot plum, dull terracotta and graphite paper, with occasional desaturated teal inner shutters. Night is expressed through deep unlit courtyards and lanes, selective cool roof-edge light, and only a handful of narrow warm windows still awake beneath already closing shutters. Interior light passes softly through thin unprinted vellum panes; it does not make every building glow. No lamps, lanterns, moon, bright sky, neon, water or mirror reflections. The eye should move among a few living window openings within a much larger sleeping pattern.\n\nLet the central court sit slightly above the vertical centre, with diagonal lanes and roof folds creating an asymmetric woven rhythm through the tall composition. Preserve a broad low-contrast unlit roof plane near the upper-left for system UI rather than adding an empty sky. The principal courtyard ring and its important closing shutters must survive a narrower 9:22 crop; never crop the main narrative building at an accidental edge. The material should be tactile matte cotton-rag cardstock with restrained fibre, subtle edge wear and nuanced shadows. Quiet collective life, intimacy, architectural ingenuity and the transformation of a city after dark should carry the image. Avoid excessive decorative windows, particles and ornamental clutter.",
+      "source_filename": "exec-c49dd122-422d-486d-98d0-9952775c1bfd.png",
+      "native_sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "artwork_directory": "artwork/390",
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "crop_report": "build/reports/v4-crops/batch004/390-attempt001/report.json",
+      "provenance_sha256": "58565ffcb2c9d628bfb5557ca17a60fd976db8e24043d4a0829e8a20bbeb37e6",
+      "creator_review": "artwork/390/creator-review.json",
+      "independent_review": "artwork/390/independent-review-platform.json",
+      "root_review": "artwork/390/root-review.json",
+      "final_review": "artwork/390/review.json",
+      "final_review_sha256": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc",
+      "realized_concept": "An overhead view of an invented folded-paper city gathers accordion shutters and three warm windows around a quiet dark courtyard, suggesting a community settling for the night."
+    }
+  ]
+}

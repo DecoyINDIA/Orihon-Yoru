@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "389",
+  "title": "The First Dark Flight",
+  "concept": "A folded nighthawk-inspired bird banks through a woodland opening just after sunset, its pale wing bands revealing a sudden turn toward two small paper insects.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:42:06.224560+00:00",
+  "focal_point": [
+    0.52,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after disclosed creator self-review and fresh exact native/thumbnail/all-crop reviews by root and platform_research. Separate roles and reservations are retained in review.json."
+  },
+  "publication": {
+    "status": "local_accepted_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2095495,
+    "sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1458676,
+    "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 68094,
+    "sha256": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315"
+  }
+}

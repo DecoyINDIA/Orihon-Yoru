@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "scene_id": "390",
+  "attempt": 1,
+  "title": "The City Closes Its Eyes",
+  "creation_method": "Original built-in image_gen generation, authored and issued by art_review_pipeline; no external image inputs.",
+  "creator": "art_review_pipeline",
+  "creator_independent_review_claimed": false,
+  "native_output": {
+    "source_filename": "exec-c49dd122-422d-486d-98d0-9952775c1bfd.png",
+    "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2506814,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "prompt": {
+    "file": "prompt.txt",
+    "sha256": "70faf3516ab25c6c14a5ca1fb71e73899ebd332382cdf85119b13efda7c4f3f3",
+    "original_record": "production/research/v4-004-prompts/390-attempt001.txt"
+  },
+  "concept": "An overhead view of an invented folded-paper city reveals roofs and concertina shutters closing around quiet courtyards, with a few remaining windows marking the night.",
+  "references": [],
+  "reference_scope": "Only the specific indexed primary text excerpts recorded here were read; no external reference image was inspected or copied. For candidates without a listed reference, the fictional architecture was conceived without external source imagery.",
+  "derivatives": "Lossless WebP wallpaper with decoded pixel equality to native, plus full-frame LANCZOS thumbnail. Derivatives are not separate artworks.",
+  "owner_directive_check": {
+    "remote_main_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "content_matches_local": true
+  },
+  "review_contract": "Creator self-review remains explicitly non-independent. Fresh root and platform_research actual-pixel reviews accept with reservations; exact records are preserved separately. Accepted locally, awaiting batch publication.",
+  "external_asset_incorporation": false,
+  "realized_description": "An overhead view of an invented folded-paper city gathers accordion shutters and three warm windows around a quiet dark courtyard, suggesting a community settling for the night.",
+  "review_evidence": {
+    "creator-review.json": "5afae44059950ad68f0efb6eeaa6ac2bdc8c02471a7033f89d8355528ca4b204",
+    "independent-review-platform.json": "2e2b491ac31d3057a7c3e4ab1d076772b568c4ea7365f53df968f9ba3c173956",
+    "root-review.json": "312e1f4cb15bd0ecdd25905fbc882f85a56aa7ac62f7cb4ba1ea326670d6851d",
+    "review.json": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
+  }
+}

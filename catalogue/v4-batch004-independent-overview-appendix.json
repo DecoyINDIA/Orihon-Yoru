@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "reviewed_on": "2026-12-04",
+  "batch": "v4-004",
+  "appendix_to": "catalogue/v4-batch004-similarity-review.json",
+  "original_snapshot_sha256": "545918e9aa68d229195c3cd7c2546737e434068dc9d37f11bf97f2065dd92985",
+  "original_snapshot_unchanged": true,
+  "reviewer": "platform_research",
+  "reviewer_role": "Engineering/release collaborator with no concept or generation role in these artworks. Previously gave separate actual-pixel reviews of 388-390. This later pass is a limited collection overview challenge, not a blind first encounter with every image.",
+  "independent_of_generation": true,
+  "independent_of_concepts": true,
+  "actual_scope": "Viewed exactly overview-001.png, overview-002.png and overview-003.png: all 29 complete frames at overview scale. Did not inspect the 37 pair contact plates in this pass and did not renew full-native approval of the other 26 artworks.",
+  "overview_sheets_inspected": [
+    {
+      "file": "overview-001.png",
+      "sha256": "fead887941a433b4a1be12729be2668b7a0b4299d832d833cae5cb91d90ab00f"
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "6688c6ac253f2294fe59ce552fecff3e27391674841ec5479cbaf545a7fd841f"
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "e4173dd25558a3490c8826bbae1e1e6284fbb823b3ec51325f7f25639edab9fe"
+    }
+  ],
+  "scene_count": 29,
+  "pair_contact_sheets_inspected": 0,
+  "findings": [
+    "No duplicate or formula-based rejection was found from these three overviews.",
+    "259/386 differ through isolated bloom versus foliage and insect encounter.",
+    "001/369 differ through a mountain-loop journey versus an urban tram scene.",
+    "380/388 share radial rhythm but have distinct subject, framing and spatial purpose.",
+    "Recurring low or middle principal subjects below quiet upper fields remain a future composition risk.",
+    "Concentrated brown/plum veined material remains a future palette/material risk. Shared traits alone do not invalidate the current work."
+  ],
+  "targeted_recheck_request": {
+    "scene_id": "061",
+    "initial_observation": "At overview scale, the wheel reads as carved stone or wood relief.",
+    "requested_action": "Inspect actual native craftsmanship and material construction before final collection approval.",
+    "conclusive_rejection": false,
+    "replacement_authorized": false,
+    "follow_up_record": "catalogue/v4-061-material-recheck.json",
+    "follow_up_scope": "Separate reviewers inspected exact native/detail and thumbnail pixels; the overview reviewer does not claim those follow-up inspections."
+  },
+  "decision": "No duplicate rejection within the disclosed overview scope. The targeted material concern is preserved and resolved only through the separately recorded exact-image recheck.",
+  "files_edited_by_reviewer": false,
+  "owner_approval_claimed": false,
+  "perfect_score_claimed": false,
+  "limitations": [
+    "No global originality proof.",
+    "No full-resolution recertification of older works.",
+    "No claim of viewing all 406 pairs or the 37 selected pair plates.",
+    "Diagnostic sheets are not wallpapers or device screenshots."
+  ]
+}

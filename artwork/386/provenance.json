@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scene_id": "386",
+  "attempt": 2,
+  "title": "White at the Threshold",
+  "creation_method": "Original generated paper artwork; current native is a built-in image_gen edit of the project’s rejected attempt1, directed by root.",
+  "native_output": {
+    "sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "preserved_as": "master.png",
+    "master_resized_or_upscaled": false
+  },
+  "edit_input": {
+    "source_filename": "exec-b0ce7c8b-fe4e-4ea5-91d0-e821d727bcb6.png",
+    "sha256": "39c2421bfe0f8ffe371b48cc165da352f831f4414352df6194e72950cde0baf5",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "hash_verified_against_local_native": true,
+    "disposition": "Rejected native petal clipping; not counted or published as an accepted image.",
+    "rejection_record": "production/rejected/v4-004/386-attempt001/disposition.json"
+  },
+  "prompt": {
+    "file": "prompt.txt",
+    "sha256": "9c18098dad05839001b6347a1f657420ee83a430704d2e1d2bc8e0a09b27a4ad"
+  },
+  "references": [
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/epiphyllum-oxypetalum/",
+      "accessed_by": "root",
+      "access_timing": "before generation, as reported directly by root",
+      "material_actually_viewed": "Text only; no external photograph inspected or copied.",
+      "creative_use": "Night-opening white funnel flowers, flattened modified stems and tropical epiphytic habit informed the fictional composition."
+    },
+    {
+      "url": "https://www.mnhn.fr/en/queen-of-the-night",
+      "accessed_by": "root",
+      "access_timing": "before generation, as reported directly by root",
+      "material_actually_viewed": "Text only; no external photograph inspected or copied.",
+      "creative_use": "Night blooming and moth pollination informed an approaching visitor; the actual artwork does not show completed pollination."
+    }
+  ],
+  "reviewer_reference_scope": "art_review_pipeline recorded the creator’s exact URLs and access disclosure; it did not claim independent access to those pages in this review.",
+  "external_asset_incorporation": false,
+  "original_expression": "Prompt, folded-paper construction, viewing angle, setting and moth/flower relationship are original generated imagery; references are biological context rather than compositional source images.",
+  "limitations": [
+    "Native imagery is generated, not scientific species or pose verification.",
+    "No contested etymology or hardiness assertion is used."
+  ],
+  "review_status": "Exact attempt2 passes two actual-pixel reviews with reservations; see review.json."
+}

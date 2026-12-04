@@ -37,7 +37,10 @@
     "384",
     "385",
     "386",
-    "387"
+    "387",
+    "388",
+    "389",
+    "390"
   ],
   "rejected_artworks": [
     {
@@ -1429,21 +1432,21 @@
     {
       "id": "V4-B001",
       "status": "open",
-      "description": "26 of730 originals are accepted and technically validated in the producing workspace;704 remain.24 are published onmain, and386/387 await the current artwork batch. Release completeness remains blocked.",
+      "description": "29 of730 originals are accepted, technically validated and integrated in the producing workspace;701 remain.24 were previously published; the five accepted Batch004 works await fetched-byte publication confirmation.",
       "scope": "collection and production release",
-      "evidence": "production/evidence/v4-004-first-two-validation.json"
+      "evidence": "production/evidence/v4-004-asset-validation.json"
     },
     {
       "id": "V4-B002",
       "status": "open",
-      "description": "Local Java runtime is available, but javac, Android SDK, adb and a usable local emulator are absent. Hosted compilation, 67 unit tests and zero-error lint passed at 9330c4c5; exact API26/API36 smoke runs each reported 8/10, and recovery stopped before installation on a help-command exit-code assumption.",
+      "description": "Local javac, AndroidSDK, adb and usable emulator remain unavailable. Exact hosted42d0817 compilation,67 unit tests,zero-error lint and two10-test smoke matrices passed. Real timezone phases passed, but the recovery probe stopped at strict health readiness after real reboot; actual reboot recovery and rollback remain unverified.",
       "scope": "Android device verification and local toolchain availability",
-      "next_action": "Preserve the exact failed hosted reports; fix supported-API theme assertions, UI/lifecycle findings and recovery harness handling, then rerun unchanged acceptance contracts."
+      "next_action": "Publish the reviewed bounded-readiness correction, then inspect exact hosted recovery evidence without weakening health or app assertions."
     },
     {
       "id": "V4-B003",
       "status": "open",
-      "description": "Real development APK/AAB/test APK builds exist, including 19 artworks at 9330c4c5. Complete standalone production artifacts, offline install-time asset-pack delivery, physical/OEM performance and the full 730-artwork installation remain unverified.",
+      "description": "Actual development APK/AAB/testAPK exist with24 originals at42d0817. Complete730 standalone production artifacts, offline install-time pack installation and physical/OEM performance remain unverified.",
       "scope": "release artifacts, Android behavior and delivery"
     },
     {
@@ -1469,11 +1472,11 @@
       "id": "V4-B004",
       "status": "open",
       "scope": "live-to-external wallpaper ownership",
-      "description": "Independent source review found that a live wallpaper can render without recording ownership while daily rotation is active. After an external wallpaper replaces it, an empty static ownership map can let the worker apply a Yoru static wallpaper. Source-derived finding; device reproduction and fix are pending."
+      "description": "Independent source review found live-to-external ownership and live target-routing defects. Surface-aware ownership, schema3 persistence, shared-engine handling and explicit queued-apply logic are implemented locally but not yet frozen, independently approved or device-verified. The published application still has the known defect."
     }
   ],
   "release_ready": false,
-  "next_action": "Publish the reviewed API26/Compose/recovery-harness corrections and inspect exact hosted results. Finish the surface-aware live ownership/destination repair with independent review, and continue Batch004 to at least five accepted originals.",
+  "next_action": "Finish exact Batch004 publication and byte verification; publish independently reviewed readiness correction with42d0817 actual evidence; inspect its exact hosted recovery run. Independently review and device-test the live ownership/destination implementation and continue Batch005 artwork production.",
   "owner_directives_acknowledged": {
     "commit": "1c63d968142cb27a82b22b87c131d911c89f6c17",
     "art_direction_commit": "6d251864557b660a4c15786eaeb55781c5e5de00",
@@ -1504,7 +1507,14 @@
         "publication": "published_verified_in_7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3"
       }
     ],
-    "latest_verified_remote_commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49"
+    "latest_verified_remote_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "latest_refresh": {
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "path": "docs/OWNER_DIRECTIVES.md",
+      "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+      "content_read_at_exact_remote_commit": true,
+      "new_conflicting_directive_found": false
+    }
   },
   "artwork_requiring_revision": [
     {
@@ -1672,14 +1682,17 @@
     "historical_plan": "catalogue/legacy-366.json",
     "binding_creative_plan": false
   },
-  "latest_verified_remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+  "latest_verified_remote_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
   "active_session": {
     "started_on": "2026-12-04",
     "baseline_commit": "7efe257654b715ead3fbc82a1bce3beb578c2358",
     "batch_id": "v4-004",
     "batch_scene_ids": [
       "386",
-      "387"
+      "387",
+      "388",
+      "389",
+      "390"
     ],
     "native_generation_size_observed": [
       841,
@@ -1687,49 +1700,52 @@
     ],
     "background_execution_claimed": false,
     "batch_rejected_scene_ids": [
-      "376",
-      "382"
+      "386",
+      "387"
     ],
-    "status": "batch004_production_test_harness_publication_and_live_policy_repair",
+    "status": "publishing_batch004_readiness_fix_reviewed_live_policy_implementation_pending_review",
     "execution_outage_resolved": true,
-    "latest_verified_remote_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
-    "next_executable_action": "Publish the reviewed API26/Compose/recovery-harness corrections and inspect exact hosted results. Finish the surface-aware live ownership/destination repair with independent review, and continue Batch004 to at least five accepted originals."
+    "latest_verified_remote_commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+    "next_executable_action": "Finish exact Batch004 publication and byte verification; publish independently reviewed readiness correction with42d0817 actual evidence; inspect its exact hosted recovery run. Independently review and device-test the live ownership/destination implementation and continue Batch005 artwork production."
   },
   "progress": {
     "mandate": "YORU-MASTER-004 v4",
     "target_artwork_count": 730,
-    "accepted_artwork_count": 26,
-    "technically_validated_artwork_count": 26,
-    "provisional_artwork_count": 0,
-    "remaining_artwork_count": 704,
+    "accepted_artwork_count": 29,
+    "technically_validated_artwork_count": 29,
+    "provisional_artwork_count": 1,
+    "remaining_artwork_count": 701,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 20,
-    "new_generated_attempt_count": 32,
+    "new_accepted_artwork_count": 23,
+    "new_generated_attempt_count": 36,
     "new_rejected_attempt_count": 12,
     "recorded_rejected_attempt_count_all_mandates": 27,
-    "integrated_source_artwork_count": 26,
+    "integrated_source_artwork_count": 29,
     "previously_published_artwork_count_at_baseline": 6,
     "new_artwork_count_published": 18,
-    "scope": "Accepted/integrated counts describe the producing workspace at this recorded snapshot. Published count is separately fetched and byte-verified main. Candidates386/387 are accepted locally for Batch004 but their image files are not part of this engineering publication; main contains24 accessible originals until that artwork batch publishes. No source count implies device/release verification.",
+    "scope": "Frozen producing-workspace snapshot:29 accepted and integrated originals,24 previously fetched/byte-verified onmain. Five Batch004 artworks are being published in this snapshot; their publication is not claimed until the fetched-byte receipt. Candidate391 is a separate unapproved provisional attempt and contributes zero accepted/published artworks. No artwork count implies full device or production-release verification.",
     "published_artwork_count": 24,
-    "awaiting_artistic_review_count": 0,
+    "awaiting_artistic_review_count": 1,
     "reviewed_pending_integration_count": 0
   },
   "current_batch": {
     "id": "v4-004",
-    "status": "in_progress",
+    "status": "accepted_validated_awaiting_verified_publication",
     "record": "production/batches/v4-004.json",
     "accepted_scene_ids": [
       "386",
-      "387"
+      "387",
+      "388",
+      "389",
+      "390"
     ],
-    "accepted_count": 2,
-    "generated_attempt_count": 4,
+    "accepted_count": 5,
+    "generated_attempt_count": 7,
     "rejected_attempt_count": 2,
     "awaiting_review_count": 0,
     "remote_commit": null
   },
-  "latest_completed_artistic_batch": "v4-003",
+  "latest_completed_artistic_batch": "v4-004",
   "latest_published_v4_batch": "v4-003",
   "historical_calibration_before_master_004": {
     "state": "Six scene identities approved and remotely verified.001/013/037/067 lossless delivery verified;061 encoding revision remains open. Full12-scene calibration is incomplete.",
@@ -1776,12 +1792,12 @@
     }
   ],
   "current_engineering_status": {
-    "status": "test_harness_corrections_ready_for_exact_android_rerun_live_ownership_fix_in_progress",
+    "status": "both_supported_api_smokes_passed_recovery_readiness_and_live_policy_repairs_pending",
     "rotation": "Persistent full-collection shuffled cycle with calendar-year exclusions; all730 identities are reachable. Actual API36 daily apply committed both histories and same-day retry did not draw again. Reboot/timezone background verification remains outstanding.",
-    "catalogue": "26 accepted originals in the producing workspace;24 published onmain. The separate current Android build will package the24 published originals.",
-    "gallery": "All ten actual API36 device tests pass at6bed3e, including gallery filter restoration/reset and full-screen restore. Actual screenshots inspected.",
-    "delivery": "Two install-time packs and standalone APK path are implemented. Actual debug APK/AAB with19 artworks built at9330c4c5; production pack installation and complete730 delivery remain unverified.",
-    "reviews": "Independent reviews remain active. The recovery implementation reached real Android compilation after its SDK-annotation correction. Actual new device runs exposed API26/API36 smoke failures and a pre-install help-command assumption; all remain open until fixes and reruns. A new live ownership defect is source-derived.",
+    "catalogue": "29 accepted originals in the frozen producing workspace;24 published before this batch. Exact42d0817 build packaged24 originals.",
+    "gallery": "Actual exact42d0817 API26 andAPI36 smoke matrices each passed10 tests, including gallery reset/navigation, fitted full-screen restoration, static destinations and large-type checks.",
+    "delivery": "Exact42d0817 development APK/AAB/test APK built with24 artworks. Complete730 production pack installation and physical/OEM performance remain unverified.",
+    "reviews": "Independent exact-pixel collection review is complete for Batch004. The actual recovery run passed two timezone phases then failed a strict readiness check after real reboot. A bounded readiness correction passed87 local host fixtures and13 independent focused fixtures, but awaits publication/rerun. Surface-aware live ownership/destination and persistent queued-apply feedback changes remain unpublished work in progress.",
     "evidence": [
       "docs/SCHEDULING.md",
       "docs/DELIVERY_IMPLEMENTATION.md",
@@ -1794,22 +1810,39 @@
       "docs/evidence/v4-test-harness-corrections.json"
     ],
     "hosted_android_run": {
-      "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
-      "run_id": 47269220424,
-      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47269220424",
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "run_id": 47275810654,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654",
       "build_result": "passed",
       "core_tests_passed": 31,
       "app_tests_passed": 36,
       "lint_errors": 0,
       "lint_warnings": 22,
-      "debug_apk_bytes": 33395109,
-      "debug_aab_bytes": 31544862,
-      "packaged_artwork_count": 14,
-      "device_result": "passed",
+      "debug_apk_bytes": 45727825,
+      "debug_apk_sha256": "e92820f9052eef28a825a59af508e19eebac8772876944a6ce581df588d71705",
+      "debug_aab_bytes": 43743110,
+      "debug_aab_sha256": "fe52497572b56fc13a9a45a78439641603d7604c28b0939dfc2982859773dd27",
+      "packaged_artwork_count": 24,
+      "api26_smoke": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "protocol_errors": 0
+      },
+      "api36_smoke": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "protocol_errors": 0
+      },
+      "recovery_result": "failed_strict_health_after_real_reboot",
+      "recovery_phases_passed": [
+        "same_date_timezone_deadline_relocation",
+        "forward_date_single_draw"
+      ],
+      "reboot_recovery_verified": false,
       "release_ready": false,
-      "device_tests_passed": 10,
-      "device_tests_failed": 0,
-      "evidence": "docs/evidence/ci-v4-corrected-gallery.json"
+      "evidence_publication": "Exact source-bound report/captures are frozen locally for the next engineering checkpoint; run URL identifies the actual execution."
     },
     "hosted_content_run": {
       "commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3",
@@ -1819,30 +1852,10 @@
       "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47265423772"
     },
     "pending_platform_coverage": {
-      "commit": "9330c4c5ee6ad4151da76bf417acf276f0835b49",
-      "run_id": 47273655480,
-      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47273655480",
-      "status": "failed_reports_preserved_corrections_prepared_for_new_exact_run",
-      "review": "docs/evidence/v4-recovery-independent-review.json",
-      "build": {
-        "core_unit_passes": 31,
-        "app_unit_passes": 36,
-        "host_harness_passes": 80,
-        "lint_errors": 0,
-        "lint_warnings": 22
-      },
-      "api26_smoke": {
-        "passed": 8,
-        "failed": 2,
-        "raw_evidence_retention_in_progress": true
-      },
-      "api36_smoke": {
-        "passed": 8,
-        "failed": 2,
-        "raw_evidence_retention_in_progress": true
-      },
-      "api36_recovery": "Stopped before installation: valid AlarmManager help returned255; no recovery phase passed.",
-      "scope": "Reports are being retained and diagnosed. No success is inferred from build success or earlier API36 evidence."
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "run_id": 47275810654,
+      "status": "real_reboot_recovery_and_rollback_not_yet_verified",
+      "scope": "Both supported-API smoke suites passed; reboot readiness prevented the subsequent recovery assertions. Host fixtures are not device proof."
     }
   },
   "test_results": {
@@ -1873,53 +1886,90 @@
       "scope": "Actual host fixture suite after recovery-help guard, not an Android device run."
     },
     "asset_validation": {
-      "approved_count": 26,
+      "approved_count": 29,
       "provisional_count": 0,
-      "remaining_count": 704,
+      "remaining_count": 701,
       "errors": [],
-      "evidence": "production/evidence/v4-004-first-two-validation.json",
-      "scope": "Producing workspace26-work catalogue; Batch004 originals386/387 await their five-to-ten-artwork publication batch."
+      "evidence": "production/evidence/v4-004-asset-validation.json",
+      "scope": "Frozen29-artwork snapshot before391 ingestion. The separate next-batch candidate remains unapproved and is excluded from this publication."
     },
     "collection_similarity": {
-      "scene_count": 24,
-      "compared_pairs": 276,
-      "visually_inspected_neighbor_pairs": 29,
+      "scene_count": 29,
+      "compared_pairs": 406,
+      "visually_inspected_neighbor_pairs": 37,
+      "root_inspected_neighbor_pairs": 17,
       "exact_encoded_duplicates": 0,
       "exact_decoded_duplicates": 0,
-      "evidence": "catalogue/v4-batch003-similarity-review.json",
-      "limit": "Similarity screening and visual review do not prove worldwide originality."
+      "evidence": "catalogue/v4-batch004-similarity-review.json",
+      "independent_overview_appendix": "catalogue/v4-batch004-independent-overview-appendix.json",
+      "targeted_native_recheck": "catalogue/v4-061-material-recheck.json",
+      "limit": "All actual review roles/scopes are disclosed; similarity screening does not prove worldwide originality."
     },
     "release_validation": {
       "status": "expected_completeness_gate_rejection",
-      "evidence": "production/evidence/v4-003-release-gate.json",
+      "evidence": "production/evidence/v4-004-release-gate.json",
       "errors": [
-        "Release requires730 approved artworks; found24",
-        "Release catalogue must contain all730 distinct completed identities"
+        "Release requires 730 approved artworks; found 29",
+        "Release catalogue must contain all 730 distinct completed identities"
       ]
     },
-    "android_build": "debug_apk_aab_and_instrumentation_apk_built_at_3bf39bd6",
+    "android_build": "Exact42d0817 debug APK, AAB and instrumentation APK built with24 originals; no production signed release claim.",
     "android_unit_tests": {
       "passed": 67,
       "failed": 0,
-      "evidence": "docs/evidence/ci-v4-development.json"
+      "errors": 0,
+      "skipped": 0,
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654"
     },
     "instrumentation": {
-      "passed": 10,
+      "passed": 20,
       "failed": 0,
       "skipped": 0,
-      "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
-      "evidence": "docs/evidence/ci-v4-corrected-gallery.json"
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "matrix": {
+        "API26": 10,
+        "API36": 10
+      },
+      "run_url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654",
+      "scope": "Two separate ten-case smoke runs, not a passed recovery probe."
     },
     "physical_device": "not_available",
     "release_approved": false,
     "hosted_v4_android": {
-      "commit": "6bed3e088559337eb32aa0e9bbc10e62281276f2",
-      "core_tests": 31,
-      "app_tests": 36,
-      "failures": 0,
-      "errors": 0,
-      "skips": 0,
-      "scope": "Actual debug build with14 published artworks:67 unit tests and10 separate API36 device tests passed. Complete collection, physical devices, minimum-API and real reboot/timezone recovery are not established by this run."
+      "commit": "42d0817ad39cfa7cde68fc54852156759db8858c",
+      "run_id": 47275810654,
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47275810654",
+      "build_result": "passed",
+      "core_tests_passed": 31,
+      "app_tests_passed": 36,
+      "lint_errors": 0,
+      "lint_warnings": 22,
+      "debug_apk_bytes": 45727825,
+      "debug_apk_sha256": "e92820f9052eef28a825a59af508e19eebac8772876944a6ce581df588d71705",
+      "debug_aab_bytes": 43743110,
+      "debug_aab_sha256": "fe52497572b56fc13a9a45a78439641603d7604c28b0939dfc2982859773dd27",
+      "packaged_artwork_count": 24,
+      "api26_smoke": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "protocol_errors": 0
+      },
+      "api36_smoke": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "protocol_errors": 0
+      },
+      "recovery_result": "failed_strict_health_after_real_reboot",
+      "recovery_phases_passed": [
+        "same_date_timezone_deadline_relocation",
+        "forward_date_single_draw"
+      ],
+      "reboot_recovery_verified": false,
+      "release_ready": false,
+      "evidence_publication": "Exact source-bound report/captures are frozen locally for the next engineering checkpoint; run URL identifies the actual execution."
     },
     "recovery_harness_review": {
       "full_host_suite_before_final_guard_passed": 79,
@@ -1927,6 +1977,12 @@
       "single_full_final_suite_claimed": false,
       "evidence": "docs/evidence/v4-recovery-independent-review.json",
       "new_android_execution_verified": false
+    },
+    "readiness_fix_pending_publication": {
+      "implementer_host_fixtures_passed": 87,
+      "independent_root_focused_fixtures_passed": 13,
+      "new_android_recovery_execution_verified": false,
+      "scope": "Reviewed unpublished harness source, excluded from this artwork commit."
     }
   },
   "review_limits": [
@@ -2044,5 +2100,18 @@
       "remote_receipt": "production/receipts/v4-003.json"
     }
   ],
-  "updated_at_utc": "2026-12-04T05:38:58.186544+00:00"
+  "updated_at_utc": "2026-12-04T06:00:45.565896+00:00",
+  "next_artwork_batch": {
+    "id": "v4-005",
+    "candidate_scene_ids": [
+      "391"
+    ],
+    "generated_attempt_count": 1,
+    "accepted_count": 0,
+    "status": "one_generated_candidate_pending_final_crop_review",
+    "native_source_filename": "exec-904863bd-62e0-440a-8a2a-b411143d5035.png",
+    "native_sha256": "bf32e18b189594008d39a8554f3f5674d0861d0ab5b6f51f5e0a5d8624138c48",
+    "published": false,
+    "scope": "Candidate391 pixels and mutable working metadata are excluded from the Batch004 publication."
+  }
 }

@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "388",
+  "scene_title": "An Iris for Starlight",
+  "attempt": 1,
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after fresh root and platform_research exact-pixel review. Local Batch 004 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual thumbnail and all three inspected app-geometry crops. Physical/OEM verification remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "role_disclosure": "Authored the concept and exact prompt, issued image generation, prepared deterministic derivatives and selected the provisional focal point. This is not independent review.",
+      "scope": "Viewed the actual full native image returned by generation, verified the local master byte-identical to that output, then separately inspected the actual thumbnail file and all three local crop comparison PNGs.",
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "e4367c007a08a4b02e7241afa87c2bbdbf5e245218982417bc406493e5284f5e",
+      "recommendation_at_creator_review": "Recommend acceptance with material reservations, subject to fresh root decision."
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "assets_inspected": [
+        "Exact native master.png",
+        "Actual 360x800 thumbnail.webp",
+        "388-9x16-comparison.png",
+        "388-9x20-comparison.png",
+        "388-9x22-comparison.png"
+      ],
+      "scope_limits": [
+        "Did not audit external provenance/licensing in this pass.",
+        "Did not perform a whole-collection duplicate review.",
+        "Acceptance is this reviewer’s judgment; no owner approval or perfect score claim."
+      ],
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "bfcd57b003e2c054f3104bb3a8b2faa36e05e924758ba1bc5fbd354e27a855fb",
+      "findings": [
+        "Overlapping crease blades and returned edges create a convincing paper aperture. The off-axis star opening provides a nocturnal purpose and clear eye path.",
+        "Preserve focal [0.43,0.5], which provides more left margin at 9:22. Upper dark folds provide breathing room.",
+        "Brown marbling approaches wood/leather, but thin edges and pleat structure keep the medium legible; no correction required."
+      ]
+    },
+    {
+      "id": "root",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "role_disclosure": "Lead assistant reviewer, not the human owner; did not author these concepts or issue their generation.",
+      "assets_inspected": [
+        "Exact native master.png",
+        "Actual 360x800 thumbnail.webp",
+        "388-9x16-comparison.png",
+        "388-9x20-comparison.png",
+        "388-9x22-comparison.png"
+      ],
+      "evidence_file": "root-review.json",
+      "evidence_sha256": "8072943a0f1e19274b4e2c87d3b3a862608de0376975f242c3f8f91556c453de",
+      "findings": [
+        "Strong returned-edge aperture, overlapping spiral folds and structural lower ribs establish paper architecture.",
+        "Starlight through the opening makes darkness intrinsic to the concept. The aperture survives all three crops and the dark upper field provides breathing room.",
+        "Brown crackle can read as leather or wood. The artwork does not establish physically buildable observatory mechanics."
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "Exact native image",
+    "Actual thumbnail.webp",
+    "Lossless wallpaper through all three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+      "bytes": 2146206,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+      "bytes": 1467996,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "22db38cf9e3e00bcc29f31403cb44784af21103c176b99eb9f42341cd4b667f4",
+      "bytes": 51928,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass with the recorded qualifications: Strong: overlapping broad folded shutter sheets, thin returned aperture edges and layered undersides provide structural paper evidence independent of surface texture.",
+    "overall_composition": "Pass with the recorded qualifications: Strong: an off-axis aperture and spiraling crease directions lead the eye into the small night opening; receding support ribs establish an immersive upward viewpoint.",
+    "material_craftsmanship": "Pass with the recorded qualifications: Strong fold/edge geometry; brown veined marbling approaches leather or wood in some planes. The thin construction and repeated connected bends remain the primary medium cues.",
+    "colour_sophistication": "Pass with the recorded qualifications: Restricted copper, umber and soot plum against cool violet sky; the warm interior could imply unseen illumination, but no excessive glowing edge treatment dominates.",
+    "spatial_relationships": "Pass with the recorded qualifications: The enclosed roof, visible supporting ribs and distant sky establish near/interior/exterior separation. This reads as an architectural opening rather than an isolated disc.",
+    "emotional_impact": "Pass with the recorded qualifications: The opening feels like a quiet act of looking beyond a sheltered enclosure; the folded roof carries anticipation and scale without figures.",
+    "originality": "Pass with the recorded qualifications: A new upward architectural/abstract viewpoint within the inspected collection, with night observed through an engineered paper opening. Worldwide novelty and physical deployment are not certified.",
+    "visual_storytelling": "Pass with the recorded qualifications: The iris is visibly open toward starlight. Actual motion or a functioning mechanism is not demonstrated by the still image; the title and concept remain interpretive.",
+    "after_dark_identity": "Pass with the recorded qualifications: The sparse star field beyond a deep opening gives the folded architecture a specific nighttime purpose. The field becomes faint at thumbnail size, so physical-display contrast remains a risk.",
+    "wallpaper_functionality": "Pass with the recorded qualifications: The actual thumbnail retains the aperture and fold rhythm. All three crops retain the full opening. The left-biased focal [0.43,0.5] gives the opening additional 9:22 margin; outer architectural sheets naturally continue out of frame.",
+    "artistic_distinction": "Pass with the recorded qualifications: The directional pleats and close architectural scale make the aperture an expressive sculpture and spatial passage, rather than a decorative star graphic.",
+    "collection_contribution": "Pass with the recorded qualifications: Adds an immersive upward viewpoint and abstract architectural folding. The brown/plum paper family repeats other current candidates and should not become the default material."
+  },
+  "framing": {
+    "focal_point": [
+      0.43,
+      0.5
+    ],
+    "source_sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "8bada0d74fb96086dc41231d7e335ad8a295e30d651ecece522286102db47d95",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "02a1f5806dfd432fa395a286bf0782f59bbeec2b2756379751e75d8ae7aee37f",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "00c03b9bcf245ce08778a1adbb1a5db28abda803ed927dc1c45d05fcff9f2785",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          765.0,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false,
+    "findings": "The exact focal and three viewport crops passed both independent reviewers with the image-specific reservations recorded below.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.29592,
+    "independent_derivative_verification": "platform_research independently reported exact RGB equality and native dimensions."
+  },
+  "reservations": [
+    "Veined brown surface can suggest leather or wood; thin edges and layered folds are essential to its paper reading.",
+    "Stars and deepest structural gaps are faint in the thumbnail; no OLED or low-brightness verification.",
+    "The open iris suggests movement, but is not a certified physical mechanism.",
+    "Keep current left-biased focal point; do not indiscriminately centre or zoom the image.",
+    "Strong returned-edge aperture, overlapping spiral folds and structural lower ribs establish paper architecture.",
+    "Starlight through the opening makes darkness intrinsic to the concept. The aperture survives all three crops and the dark upper field provides breathing room.",
+    "Brown crackle can read as leather or wood. The artwork does not establish physically buildable observatory mechanics."
+  ],
+  "collection_caution": "The three candidates share a brown/plum material family. Avoid extending the same palette and pronounced veining through subsequent batches.",
+  "provenance_file": "provenance.json",
+  "separate_review_records_preserved": true,
+  "limitations": [
+    "Native 841x1870 with no local master resize, upscale or creative pixel alteration.",
+    "Physical-device sharpness, OLED separation, actual system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, owner approval, physical foldability proof, scientific pose verification or worldwide originality guarantee is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

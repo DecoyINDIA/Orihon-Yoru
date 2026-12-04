@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-004",
+  "scene_id": "388",
+  "attempt": 1,
+  "title": "An Iris for Starlight",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-617278bf-6351-42fe-8ce1-336070d25c59.png",
+  "native_sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "status": "accepted_local_pending_publication",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "prompt": "production/research/v4-004-prompts/388-attempt001.txt",
+  "artwork_directory": "artwork/388",
+  "crop_report": "build/reports/v4-crops/batch004/388-attempt001/report.json",
+  "creator_independent_review_claimed": false,
+  "creator_review": "artwork/388/creator-review.json",
+  "creator_review_sha256": "e4367c007a08a4b02e7241afa87c2bbdbf5e245218982417bc406493e5284f5e",
+  "independent_review": "artwork/388/independent-review-platform.json",
+  "independent_review_sha256": "bfcd57b003e2c054f3104bb3a8b2faa36e05e924758ba1bc5fbd354e27a855fb",
+  "independent_reviewer_verdict": "accept_with_reservations",
+  "creator_reservation_for_root": "Recommend acceptance with material reservations, subject to fresh root decision.",
+  "root_review": "artwork/388/root-review.json",
+  "root_review_sha256": "8072943a0f1e19274b4e2c87d3b3a862608de0376975f242c3f8f91556c453de",
+  "final_review": "artwork/388/review.json",
+  "final_review_sha256": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+}

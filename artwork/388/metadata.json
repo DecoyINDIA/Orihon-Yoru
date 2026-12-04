@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "388",
+  "title": "An Iris for Starlight",
+  "concept": "From inside an imaginary paper observatory, overlapping concertina shutters withdraw around an opening to the night sky, turning the act of looking into a folded sculpture.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:42:00.033895+00:00",
+  "focal_point": [
+    0.43,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after disclosed creator self-review and fresh exact native/thumbnail/all-crop reviews by root and platform_research. Separate roles and reservations are retained in review.json."
+  },
+  "publication": {
+    "status": "local_accepted_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2146206,
+    "sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1467996,
+    "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 51928,
+    "sha256": "22db38cf9e3e00bcc29f31403cb44784af21103c176b99eb9f42341cd4b667f4"
+  }
+}

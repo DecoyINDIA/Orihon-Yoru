@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "scene_id": "387",
+  "attempt": 2,
+  "title": "A Kite Above the Night",
+  "creation_method": "Built-in image_gen edit of this project’s rejected original native, directed by the parent production agent.",
+  "native_output": {
+    "source_filename": "exec-bf7b087b-7c92-4d18-89ff-84c323efada6.png",
+    "sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 1853782,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true
+  },
+  "edit_input": {
+    "source_filename": "exec-096e5008-1b0b-4e3f-a7a4-497f0b6db5c0.png",
+    "scene_id": "387",
+    "attempt": 1,
+    "sha256": "f491f4d389e5b8bb2760f9198ccfc91720ff3b398ba4b29a1107d85bea1e7b86",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "local_archive": "build/artwork-rejections/387-attempt001/master.png",
+    "source_and_archived_hashes_verified": true,
+    "disposition": "Rejected for insufficient narrow-screen sail-corner clearance; never accepted or counted.",
+    "durable_rejection_record": "production/rejected/v4-004/387-attempt001/disposition.json"
+  },
+  "prompt": {
+    "file": "prompt.txt",
+    "sha256": "d1b71dec8ce5189476b12939700644a394d9049a2eeee8feb7c37bff0857afd2",
+    "source": "work/prompts/387-attempt002.txt"
+  },
+  "requested_change": "Genuine pullback and reduced craft span with surrounding dark space, retaining the original paper sail, payload and night-world relationship. No local composition edit, padding, master resize or upscale was used for ingestion.",
+  "derivatives": "Lossless WebP wallpaper and full-frame LANCZOS thumbnail were produced by tools/artwork/ingest_candidate.py. These derivatives do not count as separate artworks.",
+  "reference_scope": "The parent reports prior NASA/JPL text research into origami deployment as structural inspiration. No external reference image was supplied to or copied by this reviewing agent. The craft and inhabited paper world are fictional; no real mission design or engineering validity is claimed.",
+  "review_status": "Exact attempt2 accepted by two generation-independent reviewers with crop and material reservations; review.json is authoritative.",
+  "external_asset_incorporation": false
+}

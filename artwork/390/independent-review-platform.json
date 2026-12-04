@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "390",
+  "attempt": 1,
+  "title": "The City Closes Its Eyes",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "assets": {
+    "master.png": {
+      "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "bytes": 2506814,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "bytes": 1658822,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190",
+      "bytes": 78378,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "e0310c5525634b0e148e7948dbd3362414fe79e0bfc01393e03316e1ae89b5bb",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "ce1963247ab2e401ed77847559ba48855f7596baf6f76e39e0fa4529603c0ada",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "48482649e86766e745ef48ffc47f43835c96b3e2f33d14417dbe6928636cbd94",
+        "visible_source_rectangle": [
+          38.000000000000064,
+          -0.0,
+          803.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "reviewer": "platform_research",
+  "review_kind": "independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "accept_with_reservations",
+  "actual_pixels_inspected": [
+    "Exact native master.png",
+    "Actual 360x800 thumbnail.webp",
+    "390-9x16-comparison.png",
+    "390-9x20-comparison.png",
+    "390-9x22-comparison.png"
+  ],
+  "technical_checks_reported": "Independently verified supplied master hash, 841x1870 native dimensions and exact RGB equality of the lossless wallpaper derivative.",
+  "findings": [
+    "Repeated accordion shutters and folded roof edges communicate paper engineering. Three warm windows around a dark court create a quiet evening story and coherent hierarchy.",
+    "All crops retain the courtyard and three lights; cut edge roofs read as a continuing city. The actual thumbnail preserves the structure.",
+    "Dense lower architecture may compete with some icon layouts; the upper dark roof mass and central void provide relief."
+  ],
+  "curation_reservation": "The three candidates share a brown/plum material family despite distinct structures and subjects. Do not extend the same palette/veined texture through subsequent batches.",
+  "scope_limits": [
+    "Did not audit external provenance/licensing in this pass.",
+    "Did not perform a whole-collection duplicate review.",
+    "Acceptance is this reviewer’s judgment; no owner approval or perfect score claim."
+  ],
+  "integration_hold": "Await fresh root actual-pixel review. Metadata remains provisional and no catalogue entry is authorized by this evidence file alone."
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "390",
+  "attempt": 1,
+  "title": "The City Closes Its Eyes",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "root",
+  "role": "Lead assistant reviewer, not the human owner",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "accept_with_reservations",
+  "source_of_record": "Direct root review message after personal exact-image inspection; transcribed by the creator without changing the reported decision.",
+  "actual_pixels_inspected": [
+    "Exact native master.png",
+    "Actual 360x800 thumbnail.webp",
+    "390-9x16-comparison.png",
+    "390-9x20-comparison.png",
+    "390-9x22-comparison.png"
+  ],
+  "scope_detail": "Root reports personal inspection of native 388 and 389 before its compaction, native 390 after, all three actual thumbnails and all nine crop PNGs. This record binds the exact supplied image and crop hashes.",
+  "assets": {
+    "master.png": {
+      "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "bytes": 2506814,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "bytes": 1658822,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190",
+      "bytes": 78378,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "e0310c5525634b0e148e7948dbd3362414fe79e0bfc01393e03316e1ae89b5bb",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "ce1963247ab2e401ed77847559ba48855f7596baf6f76e39e0fa4529603c0ada",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "48482649e86766e745ef48ffc47f43835c96b3e2f33d14417dbe6928636cbd94",
+        "visible_source_rectangle": [
+          38.000000000000064,
+          -0.0,
+          803.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "findings": [
+    "Returned roof edges and accordion shutters clearly communicate paper. The ring around the quiet courtyard and triangular three-window rhythm make a thoughtful composition.",
+    "An empty city with closed shutters and selective warm windows conveys night. Even roof illumination is less unequivocal than 388/389 and can resemble a displayed model; retain this limitation.",
+    "No roof motion is claimed. Three lit windows and the courtyard survive every crop; the lower half is dense for icons."
+  ],
+  "shared_curation_caution": "These three share a plum/brown material family; subsequent production should broaden color and material without imposing category quotas.",
+  "material_defect_requiring_regeneration_observed": false,
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "limitations": [
+    "No physical-device or actual overlay pass claimed.",
+    "No physical crease-pattern, engineering, biological pose or worldwide originality certification."
+  ]
+}

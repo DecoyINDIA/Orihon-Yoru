@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-004",
+  "scene_id": "389",
+  "attempt": 1,
+  "title": "The First Dark Flight",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-10e23c1a-c1a8-4bea-b71c-83c3a337d776.png",
+  "native_sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "status": "accepted_local_pending_publication",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "prompt": "production/research/v4-004-prompts/389-attempt001.txt",
+  "artwork_directory": "artwork/389",
+  "crop_report": "build/reports/v4-crops/batch004/389-attempt001/report.json",
+  "creator_independent_review_claimed": false,
+  "creator_review": "artwork/389/creator-review.json",
+  "creator_review_sha256": "594170b658bc52e3a632cd6373b6824ed6bd63465524cde2ab196ce23d99a45a",
+  "independent_review": "artwork/389/independent-review-platform.json",
+  "independent_review_sha256": "c0b3bba51c6b0b5954a532b8d6ae84c6aa6330801db83f9102117d25dc45af98",
+  "independent_reviewer_verdict": "accept_with_reservations",
+  "creator_reservation_for_root": "Recommend acceptance with crop/material reservations, subject to fresh root decision.",
+  "root_review": "artwork/389/root-review.json",
+  "root_review_sha256": "05692e66dc523eee59f72a7340712b1eb0c414c8a8a90a0da6d9dfacb120290d",
+  "final_review": "artwork/389/review.json",
+  "final_review_sha256": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a"
+}

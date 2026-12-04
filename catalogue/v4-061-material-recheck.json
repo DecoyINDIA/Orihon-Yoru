@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "reviewed_on": "2026-12-04",
+  "scene_id": "061",
+  "scene_title": "Konark Chariot Wheel",
+  "purpose": "Targeted actual-native material challenge following a fresh overview concern; does not replace or rewrite historical review evidence.",
+  "trigger": "platform_research flagged carved stone/wood reading at overview size; root independently had a similar thumbnail concern.",
+  "relation_to_frozen_batch_review": {
+    "file": "catalogue/v4-batch004-similarity-review.json",
+    "sha256": "545918e9aa68d229195c3cd7c2546737e434068dc9d37f11bf97f2065dd92985",
+    "unchanged": true
+  },
+  "verdict": "retain_existing_acceptance_with_material_reservations",
+  "reopen_or_recompose_required_by_this_review": false,
+  "assets": {
+    "master.png": {
+      "file": "artwork/061/master.png",
+      "sha256": "388d9f0aac2403af841df2d975f4bbbf3b5cdece6f340a4cfd2f4487bb2680e7",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 2276864
+    },
+    "wallpaper.webp": {
+      "file": "artwork/061/wallpaper.webp",
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 1498624
+    },
+    "thumbnail.webp": {
+      "file": "artwork/061/thumbnail.webp",
+      "sha256": "55621750bf672a1cc31ddbbf8e8ba0c11f2b5fbf92f9e040cc48e29d96410ad5",
+      "dimensions": [
+        360,
+        800
+      ],
+      "bytes": 43576
+    }
+  },
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "continuing_reviewer": true,
+      "role_disclosure": "Previously retained 061 in the v4 baseline. This is a separate adversarial reconsideration, not a blind first encounter or new owner approval.",
+      "inspection_order": "Viewed exact native master, actual thumbnail and actual wallpaper and formed the material judgment before reading the old review claims; then inspected historical records and freshly rendered crop sheets.",
+      "actual_pixels_inspected": [
+        "artwork/061/master.png",
+        "artwork/061/thumbnail.webp",
+        "artwork/061/wallpaper.webp",
+        "build/reports/v4-crops/batch004/061-material-recheck/061-9x16-comparison.png",
+        "build/reports/v4-crops/batch004/061-material-recheck/061-9x20-comparison.png",
+        "build/reports/v4-crops/batch004/061-material-recheck/061-9x22-comparison.png"
+      ],
+      "decision": "retain accepted; structural sheet construction is sufficiently visible on the principal subject despite material-reading ambiguity at reduced scale"
+    },
+    {
+      "id": "root",
+      "role": "Lead assistant/integrator; not the human owner",
+      "scope": "Separately viewed exact native master and actual 360x800 thumbnail, then independently verified wallpaper/master decoded RGB equality and the native hash. Did not view the newly rendered 061 crop sheets.",
+      "timing_reported": "Reached the same retain-with-reservations conclusion before receiving art_review_pipeline verdict.",
+      "actual_pixels_inspected": [
+        "artwork/061/master.png",
+        "artwork/061/thumbnail.webp"
+      ],
+      "technical_verification": [
+        "wallpaper/master decoded RGB equality",
+        "native master SHA-256"
+      ],
+      "decision": "retain accepted; open spoke channels, turned lips/open ends, layered lotus/hub, hollow returns and folded elephant faces make sheet construction structural"
+    }
+  ],
+  "structural_evidence": [
+    {
+      "area": "Principal broad spokes",
+      "observed": "Open U-shaped channels expose inner planes, thin bright edge lips and returned side walls. The folds create each spoke’s volume; they are not random lines over a solid sculpted bar.",
+      "implication": "The main wheel carries visible folded-sheet construction independently of surface grain."
+    },
+    {
+      "area": "Minor radial members",
+      "observed": "Narrow strips bend or return along their edges and meet the hub/rim as separate thin members. Their small edge highlights preserve a lighter hierarchy than the major channels.",
+      "implication": "Material thickness and connected plane turns support a constructed paper assembly."
+    },
+    {
+      "area": "Hub and lotus",
+      "observed": "The central boss has stacked polygonal borders with exposed thin edges, and the lotus contains separate overlapping petals with central folds.",
+      "implication": "Layered and folded paper craft is visible in the focal center rather than only at the periphery."
+    },
+    {
+      "area": "Rim and attachment details",
+      "observed": "Several concentric thin edges surround the wheel, with folded collar-like joins at major spoke ends. Small beads and vine-like lines are more rounded and less clearly folded than the main structure.",
+      "implication": "Rim thickness is compatible with laminated/curved paper strips, but ornamental material ambiguity remains."
+    },
+    {
+      "area": "Architecture and plinth",
+      "observed": "Cornices turn at the right side with exposed return planes and dark hollow sections. The foreground ledge has a thin lit top edge and an open box-like return at the right rather than a uniformly massive solid slab.",
+      "implication": "The surrounding construction shares the sheet-built logic, although the grey-brown tonal weight can initially suggest masonry."
+    },
+    {
+      "area": "Elephant register",
+      "observed": "Small angular elephant faces, body planes and bent legs form a repeated relief row. They retain folded facets in the actual thumbnail but are subordinate to the wheel.",
+      "implication": "They reinforce craft without being the sole evidence for the medium."
+    }
+  ],
+  "three_foundations": {
+    "origami_and_paper_craft": "Pass with material reservations: principal open channels, returned lips and layered center are structurally meaningful. The medium does not depend solely on grain or small ornaments.",
+    "artistic_composition": "Retain: the near frontal wheel, oblique cornice, receding plinth and quiet upper field form a restrained monumental encounter. Its ceremonial presentation is less narratively expressive than some newer works; no perfect quality claim is made.",
+    "after_dark": "Retain: dark open sky, restricted cool raking edges and deep architectural recesses support a nocturnal encounter. A visible moon or explicit light source is not required, and no functioning moonlit sundial claim is made."
+  },
+  "thumbnail_finding": "The actual 360x800 thumbnail preserves the major channel lips, complete rim, layered lotus and folded elephant register. Native material evidence is stronger than the 180px overview. Grey-brown relief and rounded ornaments can still make a first glance read as wood, stone or metal; that concern is retained rather than dismissed.",
+  "crop_review": {
+    "prior_crop_files_available": false,
+    "prior_crop_records_read": "artwork/061/history/lossless-crop-evidence.json",
+    "prior_crop_directory": "research/reviews/061-lossless-processed was absent in this workspace; no claim of viewing those historical files.",
+    "new_report": "build/reports/v4-crops/batch004/061-material-recheck/report.json",
+    "new_report_sha256": "b2c3d8a019681f290fbdd3520ec8d7dc70eed83a39f367c64333438814e5f54b",
+    "fresh_render_evidence": {
+      "schema_version": 1,
+      "generated_at_utc": "2026-12-04T05:56:30.571208+00:00",
+      "purpose": "Technical current-focal versus centre crop comparison; not artwork or device screenshots",
+      "artistic_approval": "None. Existing studies may be previewed regardless of approval status; production packaging gates are unchanged.",
+      "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+      "pillow_version": "13.0.0",
+      "geometry_reference": "core/src/main/kotlin/com/orihon/yoru/core/ImagePlacement.kt",
+      "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+      "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+      "limitations": "No launcher, clock, icons or additional Android/OEM crop is simulated. Native images are not upscaled.",
+      "scenes": [
+        {
+          "scene_id": "061",
+          "title": "Konark Chariot Wheel",
+          "processed_source": "artwork/061/wallpaper.webp",
+          "source_dimensions": [
+            841,
+            1870
+          ],
+          "source_sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+          "metadata_sha256": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+          "metadata_status_at_render": "approved",
+          "current_focal_point": [
+            0.48,
+            0.48
+          ],
+          "comparisons": [
+            {
+              "aspect_ratio": "9:16",
+              "viewport": [
+                540,
+                960
+              ],
+              "file": "061-9x16-comparison.png",
+              "sha256": "abf0f38e0eedddc36c1f044a6eb3d56fd173e51dc5090a380cced4b337803c28",
+              "variants": {
+                "current": {
+                  "focal_point": [
+                    0.48,
+                    0.48
+                  ],
+                  "placement": {
+                    "scale": 0.6420927467300832,
+                    "left": 0.0,
+                    "top": -96.34244946492265,
+                    "width": 540.0,
+                    "height": 1200.7134363852556
+                  },
+                  "visible_source_rectangle": [
+                    -0.0,
+                    150.04444444444437,
+                    841.0,
+                    1645.1555555555556
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 0.0,
+                    "top": 150.04444444444437,
+                    "right": 0.0,
+                    "bottom": 224.84444444444443
+                  },
+                  "upscaled": false
+                },
+                "centre": {
+                  "focal_point": [
+                    0.5,
+                    0.5
+                  ],
+                  "placement": {
+                    "scale": 0.6420927467300832,
+                    "left": 0.0,
+                    "top": -120.3567181926278,
+                    "width": 540.0,
+                    "height": 1200.7134363852556
+                  },
+                  "visible_source_rectangle": [
+                    -0.0,
+                    187.4444444444444,
+                    841.0,
+                    1682.5555555555554
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 0.0,
+                    "top": 187.4444444444444,
+                    "right": 0.0,
+                    "bottom": 187.44444444444457
+                  },
+                  "upscaled": false
+                }
+              }
+            },
+            {
+              "aspect_ratio": "9:20",
+              "viewport": [
+                540,
+                1200
+              ],
+              "file": "061-9x20-comparison.png",
+              "sha256": "3137edd03165b84450d7b1adfe3ecb82726130901549334f8a226c466cc368e1",
+              "variants": {
+                "current": {
+                  "focal_point": [
+                    0.48,
+                    0.48
+                  ],
+                  "placement": {
+                    "scale": 0.6420927467300832,
+                    "left": 0.0,
+                    "top": 0.0,
+                    "width": 540.0,
+                    "height": 1200.7134363852556
+                  },
+                  "visible_source_rectangle": [
+                    -0.0,
+                    -0.0,
+                    841.0,
+                    1868.888888888889
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 0.0,
+                    "top": 0.0,
+                    "right": 0.0,
+                    "bottom": 1.1111111111110858
+                  },
+                  "upscaled": false
+                },
+                "centre": {
+                  "focal_point": [
+                    0.5,
+                    0.5
+                  ],
+                  "placement": {
+                    "scale": 0.6420927467300832,
+                    "left": 0.0,
+                    "top": -0.35671819262779536,
+                    "width": 540.0,
+                    "height": 1200.7134363852556
+                  },
+                  "visible_source_rectangle": [
+                    -0.0,
+                    0.555555555555511,
+                    841.0,
+                    1869.4444444444443
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 0.0,
+                    "top": 0.555555555555511,
+                    "right": 0.0,
+                    "bottom": 0.5555555555556566
+                  },
+                  "upscaled": false
+                }
+              }
+            },
+            {
+              "aspect_ratio": "9:22",
+              "viewport": [
+                540,
+                1320
+              ],
+              "file": "061-9x22-comparison.png",
+              "sha256": "8e9a35c8a7e4c5640f51a2e9557853b1234bbb596efce468a634219dbfbcd05d",
+              "variants": {
+                "current": {
+                  "focal_point": [
+                    0.48,
+                    0.48
+                  ],
+                  "placement": {
+                    "scale": 0.7058823529411765,
+                    "left": -14.950588235294163,
+                    "top": 0.0,
+                    "width": 593.6470588235295,
+                    "height": 1320.0
+                  },
+                  "visible_source_rectangle": [
+                    21.180000000000064,
+                    -0.0,
+                    786.1800000000001,
+                    1869.9999999999998
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 21.180000000000064,
+                    "top": 0.0,
+                    "right": 54.819999999999936,
+                    "bottom": 2.2737367544323206e-13
+                  },
+                  "upscaled": false
+                },
+                "centre": {
+                  "focal_point": [
+                    0.5,
+                    0.5
+                  ],
+                  "placement": {
+                    "scale": 0.7058823529411765,
+                    "left": -26.823529411764753,
+                    "top": 0.0,
+                    "width": 593.6470588235295,
+                    "height": 1320.0
+                  },
+                  "visible_source_rectangle": [
+                    38.000000000000064,
+                    -0.0,
+                    803.0000000000001,
+                    1869.9999999999998
+                  ],
+                  "native_pixels_clipped": {
+                    "left": 38.000000000000064,
+                    "top": 0.0,
+                    "right": 37.999999999999886,
+                    "bottom": 2.2737367544323206e-13
+                  },
+                  "upscaled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "actual_findings": {
+      "9:16": "Current focal [0.48,0.48] retains the complete wheel and four principal elephants while cutting secondary lower foreground steps. The large quiet top remains.",
+      "9:20": "Complete wheel, primary frieze, hollow plinth return and quiet sky remain intact.",
+      "9:22": "Full wheel and four principal elephants remain intact. Side rim clearance is tight, especially compared with the native; surrounding architecture intentionally continues beyond the frame. No additional launcher zoom is authorized by this review."
+    },
+    "actual_android_or_oem_screenshots": false
+  },
+  "provenance_scope": {
+    "dedicated_provenance_json_present": false,
+    "records_read_and_bound": {
+      "artwork/061/metadata.json": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+      "artwork/061/review.json": "b7b1e9bbdeec6b9a4a501a45ec889a88bd0b31852c0b0c32578c1f6e01d8aabd",
+      "artwork/061/processing.json": "813412d97a2b68d508364456d0c19b8a51b9a46d751fb2c225dcb26e521d8171",
+      "artwork/061/README.md": "8e28bfb3213071513b60f69152f390f3f752ca0a0903144303c73a936db89dbf",
+      "artwork/061/source-research.md": "e92379166b9ec5f0e9057f13a7f49570a0ef66ed961105ad692f95ba278c7eb9",
+      "artwork/061/review-independent.json": "f608fbfeb9f0160ee38c3781d7fce894cd3985e000d41be92167fc18af7d6bc4",
+      "artwork/061/history/lossless-crop-evidence.json": "45aacd3af7b191cacc35f89b63fb15efe4a97d0379f5172b94466e384a76f0e9",
+      "catalogue/v4-existing-art-review.json": "ef3b4d9c4c7337bc19030c51d3517d386d5f845c29fdfa68e1d28eb77c546ec2"
+    },
+    "historical_generation_source": "processing.json names exec-c2ca3393-0bee-4db6-bd96-b99cc9247318.png and the exact current native hash. The original generated file was not available in the current generated_images directory; this pass does not newly verify that historical source byte identity.",
+    "external_reference_access": "Read the preserved source-research.md record only. Did not independently reopen or inspect its external cultural references or reference images in this pass.",
+    "historical_reviews": "Read after direct pixel inspection. Their acceptance did not substitute for the new actual-image decision."
+  },
+  "technical_findings": {
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "thumbnail_dimensions": [
+      360,
+      800
+    ],
+    "wallpaper_decoded_rgb_equals_master": true,
+    "pixels_modified": false,
+    "metadata_or_status_modified": false,
+    "old_reviews_modified": false
+  },
+  "reservations": [
+    "Rounded beads and vine-like rim ornament do not communicate folded construction as clearly as the spokes and lotus.",
+    "Grey-brown tonal weight and the low-relief arrangement can initially read as stone, wood or metal at overview size.",
+    "The monumental near-frontal presentation is more formal and less emotionally event-driven than several newer scenes.",
+    "The bright foreground ledge and repeated elephant register can draw secondary attention.",
+    "The 9:22 rim clearance remains tight and additional OEM cropping is untested.",
+    "Native width is 841px; physical OLED/low-brightness sharpness and shadow separation are not certified.",
+    "No physical foldability, archaeological reconstruction, functional sundial, human-owner approval or perfect-score claim is made."
+  ],
+  "owner_feedback_scope": "The mandate discusses earlier weak Konark compositions. This recheck assesses only the exact current master and does not claim owner approval or a new owner rejection of it.",
+  "new_artwork_count": 0,
+  "accepted_collection_count_unchanged": 29,
+  "owner_approval_claimed": false,
+  "perfect_score_claimed": false
+}

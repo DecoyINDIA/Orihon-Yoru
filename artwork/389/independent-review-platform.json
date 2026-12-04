@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "389",
+  "attempt": 1,
+  "title": "The First Dark Flight",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "assets": {
+    "master.png": {
+      "sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "bytes": 2095495,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "bytes": 1458676,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "f92d0ac39fe8917338e40025a3a473038a49902eaaaad1c7ffb08e2d90138315",
+      "bytes": 68094,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.52,
+      0.5
+    ],
+    "source_sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "5f726ec63b4513f4fd7a420d791b8d7a1180b21b2afe697df34df3b73f6a354b",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "2f5d2d1a8e003ee729d5cac1d3a5bf443a817803c845395bcc022d7f995cfcae",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "453bfbcaaac2fbbf63c1f45c3d81c80ed5ca251e024ca03627ad3c0b68e9d0cd",
+        "visible_source_rectangle": [
+          54.820000000000064,
+          -0.0,
+          819.82,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "reviewer": "platform_research",
+  "review_kind": "independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "accept_with_reservations",
+  "actual_pixels_inspected": [
+    "Exact native master.png",
+    "Actual 360x800 thumbnail.webp",
+    "389-9x16-comparison.png",
+    "389-9x20-comparison.png",
+    "389-9x22-comparison.png"
+  ],
+  "technical_checks_reported": "Independently verified supplied master hash, 841x1870 native dimensions and exact RGB equality of the lossless wallpaper derivative.",
+  "findings": [
+    "Fan-fold wings, folded breast and crisp ivory wing bands establish craftsmanship. Pale moths, open beak and layered canopy create a nocturnal hunting narrative.",
+    "Actual thumbnail remains legible. Current [0.52,0.5] crop retains both wing tips and tail; right tip has the smallest margin, so avoid extra discretionary zoom.",
+    "Glossy eye and coarse mottled surface are less paper-like, but small relative to the structural forms."
+  ],
+  "curation_reservation": "The three candidates share a brown/plum material family despite distinct structures and subjects. Do not extend the same palette/veined texture through subsequent batches.",
+  "scope_limits": [
+    "Did not audit external provenance/licensing in this pass.",
+    "Did not perform a whole-collection duplicate review.",
+    "Acceptance is this reviewer’s judgment; no owner approval or perfect score claim."
+  ],
+  "integration_hold": "Await fresh root actual-pixel review. Metadata remains provisional and no catalogue entry is authorized by this evidence file alone."
+}

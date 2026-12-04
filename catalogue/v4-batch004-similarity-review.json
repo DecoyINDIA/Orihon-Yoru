@@ -1,0 +1,2957 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "reviewed_on": "2026-12-04",
+  "batch": "v4-004",
+  "state": "accepted prepublication snapshot; later publication metadata may change without changing artwork pixels",
+  "batch_scene_ids": [
+    "386",
+    "387",
+    "388",
+    "389",
+    "390"
+  ],
+  "prior_accepted_scene_count": 24,
+  "scene_count": 29,
+  "compared_pair_count": 406,
+  "visually_compared_neighbor_pair_count": 37,
+  "source_report_sha256": "fd844e86903c9ade06ae2303bd77050f2584bab11deb8aac1f3d3026c5ad304e",
+  "source_report_location": "build/reports/collection-similarity-v4-batch004/similarity.json",
+  "input_sha256": {
+    "catalogue/catalogue.json": "d49dbe5c824a47b94cc7f137d45fc799d525c50a5ad595e264d8ed4864e9254a",
+    "artwork/001/metadata.json": "1c4dbace15395f6d58ed1357c55e75e15992ba4bfc29ccb899130b989d63d79e",
+    "artwork/001/review.json": "0fa19a2550d00c831830fdb0b18ccdfa14ea38ff0a00e71091954a544d1ede25",
+    "artwork/001/wallpaper.webp": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+    "artwork/013/metadata.json": "fe5c5faba5b75fceec9cee8efee091fb7705f3e9c4e528df36c8a69fa627f647",
+    "artwork/013/review.json": "3636483bbc94b2fd2b2a59939e3c7b1cbc21c50528ebfb3592209dec7ba93bab",
+    "artwork/013/wallpaper.webp": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+    "artwork/037/metadata.json": "b1306d112dd939e2a5f1c0cbdb66cd3a74b8a5f9523016dc13e082507205b43c",
+    "artwork/037/review.json": "6cc11a3c6f7a612adc665c03f630815c868eeecb85c4269704e20f96b404df55",
+    "artwork/037/wallpaper.webp": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+    "artwork/061/metadata.json": "e527b67826f55fd839cf48662920cf099dd42333d33bfb46efedd2b34757ceb0",
+    "artwork/061/review.json": "b7b1e9bbdeec6b9a4a501a45ec889a88bd0b31852c0b0c32578c1f6e01d8aabd",
+    "artwork/061/wallpaper.webp": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+    "artwork/067/metadata.json": "00c642ea403392168fe817eaa45b03e545dcb5637bef075e92ad9b897579ea8c",
+    "artwork/067/review.json": "265377ef548345ca5d1c3993f0155e1e9e3670c11a8c0d1698922783e0c66d9c",
+    "artwork/067/wallpaper.webp": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+    "artwork/259/metadata.json": "5409f2a2b0e004f636b976474fa3731a734e73a478e72249a73369723ce2c376",
+    "artwork/259/review.json": "49ecc4e811f5be7d6fb5f1a6e6ccbd444bc75fa855aad2f798cf913c0e9baaa2",
+    "artwork/259/wallpaper.webp": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+    "artwork/367/metadata.json": "6888344c0c7c119fba9a76c6fb145271beb86c6ac6c46e2bef5b47838b6f5453",
+    "artwork/367/review.json": "1f43215b4f6ec16c733cc064c8f0cf70d9720bb0090625ed5e704a23aa5a64b4",
+    "artwork/367/wallpaper.webp": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+    "artwork/368/metadata.json": "55fdb607a8bc624bf2a40f6e608347e20105e408986ca411cd9732a196837cad",
+    "artwork/368/review.json": "8acb242bc8f6b9693b948b4e2493996835a960b3fba893605e06d297d3f276b2",
+    "artwork/368/wallpaper.webp": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+    "artwork/369/metadata.json": "4506746dd4e803580861a74b5d17963ba345ae86cf05a779ace95b767cd68acc",
+    "artwork/369/review.json": "315be048c3b6e3b056dc52284a3275a91aefc0ad5c9c518184a57398c8b18f24",
+    "artwork/369/wallpaper.webp": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+    "artwork/370/metadata.json": "b49b60d7403f61d6d66165eecb18b489707e3d41fbaf91edab580ef0de3bb743",
+    "artwork/370/review.json": "9b70d07c929972d7b73f02bd1eb8a9e6ec82fd34eb0192528ca75b59d8f6592a",
+    "artwork/370/wallpaper.webp": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+    "artwork/371/metadata.json": "8078bffc3db1af140ab4df83d98a7828cad6ed105ace881afde57fc4de8090fa",
+    "artwork/371/review.json": "5791c0c0297ce14eaa05b802d1c4acc233cb6690fcb8a370a5a52331dded31be",
+    "artwork/371/wallpaper.webp": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+    "artwork/372/metadata.json": "0cf831418552c6309d50fabcef69262fc0428879bd27503a6d6922e44ea2a0ff",
+    "artwork/372/review.json": "e160c3c608aaf69f355b35a53804c4402fe5caa402c53a536cda622281d88cfe",
+    "artwork/372/wallpaper.webp": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+    "artwork/373/metadata.json": "30b70de556d9f2483dcda632a69a8dc28302786f0cca7b92f651afeaddb85b70",
+    "artwork/373/review.json": "aada9fbcc7969000aeb341e591ff2720f14a113bbff4d17bfd4f8936c65571fe",
+    "artwork/373/wallpaper.webp": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+    "artwork/374/metadata.json": "3cf1d6a0eb8c38714973d5bc24506a968e91587c0aeb3611d96ef8dd1214b37f",
+    "artwork/374/review.json": "1f83ca9260a9f837710cb5b8615e296d678c00796aded9051eb2502fd75515be",
+    "artwork/374/wallpaper.webp": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+    "artwork/375/metadata.json": "e22160fa5ec5939a156cfce17affc891375fdfcad42e2f8a65b7e3a1baf4cb3a",
+    "artwork/375/review.json": "07af1a81fad4c5ddcbedf23f5d5c0cfa29e89f65609a915244b115a5f3e8dfcd",
+    "artwork/375/wallpaper.webp": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+    "artwork/376/metadata.json": "12b88667bd4f6b1a13c7627ead56dd6d10e196a7aa0543d28c36cdc81940b9c0",
+    "artwork/376/review.json": "ad279e89df537037b86204dd2b864efed5c7480310c94f46a716650dad920fa3",
+    "artwork/376/wallpaper.webp": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+    "artwork/378/metadata.json": "2ae8d24fbf40c392da94736583fb83e07346ff339e34aa8729de7dd438fcbb39",
+    "artwork/378/review.json": "4cd0d42d61f006fd01b8e72b1c80576db3d8f927d452dcbba21c4f643887debd",
+    "artwork/378/wallpaper.webp": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+    "artwork/379/metadata.json": "7b2856428bf067f071234b6c633ee2a35af6dbd7a1202feb5dfb25fa9ea8acdd",
+    "artwork/379/review.json": "0b7f2fe288fd8994f9404d550b06e7baa13b1ee403568d04c3700d51a433ce15",
+    "artwork/379/wallpaper.webp": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+    "artwork/380/metadata.json": "cae9311178c70f5e07b6acab8f54942450f8ed1937aab7ba58b21b312096a711",
+    "artwork/380/review.json": "dc04846a8700e89d68ae8559ddffce44f5ff0b5b574025a771ebf2e95255b995",
+    "artwork/380/wallpaper.webp": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+    "artwork/381/metadata.json": "47058a5aae85b18fb6ba9270ac8fbec83b36310fd8054a144bb220ad47907b4e",
+    "artwork/381/review.json": "e2d982b34f4179f39788c0416050e4bda3b78c1f1eed7d997aef00576533d87e",
+    "artwork/381/wallpaper.webp": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+    "artwork/382/metadata.json": "df37e05303171650518a1a0fe76146ead773a56a8ff72cbb2536ee76be1e40cb",
+    "artwork/382/review.json": "4dec5d55b6f9797be18fc3813d007d362875738efa850070212bf590b8f51f12",
+    "artwork/382/wallpaper.webp": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+    "artwork/383/metadata.json": "1d5654632f74904f2e1c2683f82de8b57d047dbc8531476c2fa188b0a9aa856e",
+    "artwork/383/review.json": "7e069320227ae2f74c798884041d541921ab6cd9e745967e802d01e46f7cabc5",
+    "artwork/383/wallpaper.webp": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+    "artwork/384/metadata.json": "404c53d8ac73f95e50335a5eb4c7437248a2bbb32423f36f515b1b3f62b60dc1",
+    "artwork/384/review.json": "e4d6b200a17ae6e05c9ee68e4b846aeb702b50d4af848d3c6d1b3545cc9ba787",
+    "artwork/384/wallpaper.webp": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+    "artwork/385/metadata.json": "52344fd59a3ee841159988063c5f6b073e24e6e4e7dcda9b10ce05032763b9a2",
+    "artwork/385/review.json": "cb1544b1fdf6e179343310e00ecf8447b585a09f0c1462d186fcf5beb4e3a678",
+    "artwork/385/wallpaper.webp": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+    "artwork/386/metadata.json": "399d99d94af9b255c33d1354a7e06f649123701c274ffa5f183acf116cdca717",
+    "artwork/386/review.json": "8e22df90ed782cc28f1904acc69d17059318a4c248d1790943c334a4b7c7cea2",
+    "artwork/386/wallpaper.webp": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+    "artwork/387/metadata.json": "235ca35060cd44e2abb040ceeb5a48549a7ab1c906a4e09d21f5f94af27066e5",
+    "artwork/387/review.json": "1eee013ef24145b52ffbbdd0c2db1fca587e028d12829f7aeded6eb8639fd3f5",
+    "artwork/387/wallpaper.webp": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+    "artwork/388/metadata.json": "ce841211e63df6c7ceabc1d8c795128dbdc2fb4d06f001c1a3534b91ce0b8db9",
+    "artwork/388/review.json": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6",
+    "artwork/388/wallpaper.webp": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+    "artwork/389/metadata.json": "575fa98c0cf116f0529d7fca15b8209ffa400ea1d059c606bbaf94c820c1bdc4",
+    "artwork/389/review.json": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a",
+    "artwork/389/wallpaper.webp": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+    "artwork/390/metadata.json": "9c9562152e6bcedb24b9ec1c5ee4cec6c8eae0f46424065341f8303faec4934b",
+    "artwork/390/review.json": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc",
+    "artwork/390/wallpaper.webp": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad"
+  },
+  "generator_sha256": "b2f626b6bb14f1a7204c8cfb30c9960015e98870bb586cba6925b397aff3ff2f",
+  "method": {
+    "version": "yoru-dct63-v1",
+    "whole_frame": "32x32 grayscale DCT, top8x8 AC coefficients, median63 bits",
+    "lower_three_quarters": "Same descriptor after removing the upper25%; not subject recognition",
+    "color_context": "Mean absolute byte difference between 8x16 RGB grids of the lower region",
+    "ranking": "Separate whole/lower Hamming rankings; other Hamming then color distance break ties. No weighted quality score.",
+    "contact_order": "Exact encoded/pixel matches first, then lower/whole/color distance and scene IDs",
+    "alpha_backing_rgb": [
+      11,
+      13,
+      19
+    ]
+  },
+  "additional_contact_selection": "For each new scene, nearest whole-frame and lower-view neighbor where absent from top20, plus explicit botanical/wing/sky/architecture/material-family comparisons. No descriptor threshold grants acceptance.",
+  "limitations": [
+    "Rankings suggest pairs for human inspection. No distance is an artistic approval, rejection or plagiarism judgment.",
+    "Shared dark fields, quiet upper quarters, silhouettes and similar light placement can produce false neighbors.",
+    "The lower-three-quarters hash reduces the influence of clock space; it is a fixed region, not subject detection.",
+    "Grayscale hashes ignore hue. The reported RGB-grid difference adds context, not a quality threshold.",
+    "Reframing, mirroring, local edits, fine material detail and unrelated scenes with similar layouts can evade or confuse these descriptors.",
+    "Only the selected processed wallpapers are checked. This does not replace full production validation or independent pixel review.",
+    "All 406 pairs were compared computationally. art_review_pipeline visually inspected 37 selected pairs and all 29 complete frames across three overview sheets. The remaining pairs were not individually reviewed side by side.",
+    "Root separately inspected all three overview sheets and the 17 additional selected pairs. Root did not inspect neighbors-001 through neighbors-005 in this pass.",
+    "Neither curator is independent of every artwork in this collection. art_review_pipeline created 388-390, while root created many earlier works. Their complementary scopes are disclosed; separate uninvolved exact-image reviews remain preserved for every new candidate.",
+    "This is a within-collection comparison, not proof of global originality, scientific anatomy, physically buildable folding mechanisms, or renewed native-resolution certification of all earlier artwork.",
+    "Technical diagnostic contact labels request a nonautomatic visual decision. The recorded reviewers are assistant agents; no human-owner review or approval is claimed."
+  ],
+  "exact_encoded_groups": [],
+  "exact_decoded_pixel_groups": [],
+  "scene_descriptors_and_neighbors": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "status": "approved",
+      "wallpaper": "artwork/001/wallpaper.webp",
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "decoded_rgba_sha256": "3c8dc3ebc66002ac0602465e8799b4b7072fb25664ede277c10fc5712faf018d",
+      "bytes": 1277614,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "0e7883de01fb7e01",
+      "lower_phash63": "3c63877c21ee5e01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 14.3464
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 15.5234
+          },
+          {
+            "scene_id": "384",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 14.7969
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "367",
+            "rank": 1,
+            "full_hamming": 32,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 37.7109
+          },
+          {
+            "scene_id": "375",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 35.125
+          },
+          {
+            "scene_id": "388",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.5469
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "status": "approved",
+      "wallpaper": "artwork/013/wallpaper.webp",
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "decoded_rgba_sha256": "fc361b9dd9a2f12b5845a48a570752e09071b629696fed63d286cd4d235d3f5a",
+      "bytes": 1433240,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e4db3a4e65b0b24",
+      "lower_phash63": "4f537a4e5b1b2424",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.1927
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.7995
+          },
+          {
+            "scene_id": "384",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 25.4453
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.1927
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.7995
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.7552
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "status": "approved",
+      "wallpaper": "artwork/037/wallpaper.webp",
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "decoded_rgba_sha256": "b87db023f614dba9951a0ff90462a24eaccb7891b6d9ef0649ef9d7006c745ff",
+      "bytes": 1128882,
+      "dimensions": [
+        810,
+        1800
+      ],
+      "full_phash63": "1cb1e70c99e36619",
+      "lower_phash63": "61e60e99f3670c19",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "383",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.4688
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 14.3464
+          },
+          {
+            "scene_id": "378",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 16.1693
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.6328
+          },
+          {
+            "scene_id": "383",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.4688
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.2526
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "status": "approved",
+      "wallpaper": "artwork/061/wallpaper.webp",
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "decoded_rgba_sha256": "dbf7dcfe0f2e402e48d6ec31e27384e7a834be0212fa13006f6153e68a993ce2",
+      "bytes": 1498624,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7de2019ad8746f11",
+      "lower_phash63": "049e5dfe65670b01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "381",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 16.9609
+          },
+          {
+            "scene_id": "368",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 31.7188
+          },
+          {
+            "scene_id": "378",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.599
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "367",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 28.4141
+          },
+          {
+            "scene_id": "368",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 31.7188
+          },
+          {
+            "scene_id": "378",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.599
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "067",
+      "title": "Rani-ki-Vav Inverted Descent",
+      "status": "approved",
+      "wallpaper": "artwork/067/wallpaper.webp",
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "decoded_rgba_sha256": "dc10cbbe73ea69414ac4407e088b48b823245eaeb92be63321a7b042a3c1f32d",
+      "bytes": 1031644,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "419efae3a5194a64",
+      "lower_phash63": "3da361079c5b6274",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 33.3828
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 28.7865
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 33.3828
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 25.5495
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "259",
+      "title": "Queen of the Night Bloom",
+      "status": "approved",
+      "wallpaper": "artwork/259/wallpaper.webp",
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "decoded_rgba_sha256": "d1a83bf2cc40f7666a358927559c691d81ff0a273a28afc217e1d03c0d5be713",
+      "bytes": 97192,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "439b3669919e4b61",
+      "lower_phash63": "34c6c58b163e69e1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "067",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 33.3828
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 30.0964
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "382",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "381",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.2526
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "367",
+      "title": "The Last Reading Room",
+      "status": "approved",
+      "wallpaper": "artwork/367/wallpaper.webp",
+      "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+      "decoded_rgba_sha256": "dfe538bbf070e7f266723c5052200ab17a55aefcce0aae4798b5ed664a666b8b",
+      "bytes": 1570782,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "511f25d29fac3341",
+      "lower_phash63": "3e6e515e2d2c5341",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "369",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.9036
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 53.487
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "369",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          },
+          {
+            "scene_id": "001",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 37.7109
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 28.4141
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "368",
+      "title": "The Vellum Tide",
+      "status": "approved",
+      "wallpaper": "artwork/368/wallpaper.webp",
+      "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+      "decoded_rgba_sha256": "886bc00e84f6ec0fec42f72349a293dd6be41bd029c68f0e33b8a6978374de3f",
+      "bytes": 1465856,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7b4824e9bce64931",
+      "lower_phash63": "16b7735a364249b1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "371",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 37.0885
+          },
+          {
+            "scene_id": "370",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 33.2448
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "371",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.7109
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 37.0885
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "369",
+      "title": "The Last Tram in the Rain",
+      "status": "approved",
+      "wallpaper": "artwork/369/wallpaper.webp",
+      "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+      "decoded_rgba_sha256": "3aa0f0cabea25a8135d5a4db9824263d2f60f95d6c476eea51c6544b129c3d38",
+      "bytes": 1603976,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "476ff1d226b84305",
+      "lower_phash63": "3c9d170fadb94301",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "384",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 20.651
+          },
+          {
+            "scene_id": "367",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "367",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 22.0833
+          },
+          {
+            "scene_id": "384",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "370",
+      "title": "Where the Sand Listens",
+      "status": "approved",
+      "wallpaper": "artwork/370/wallpaper.webp",
+      "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+      "decoded_rgba_sha256": "9598aedd27d6385c4386aa6f79e007dd8216135e0b673602675f09f5bcaebbe4",
+      "bytes": 1341154,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a2754cb36da4934",
+      "lower_phash63": "2c51dbaf34d94924",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "372",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          },
+          {
+            "scene_id": "390",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 26.7266
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 22.0833
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "369",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 22.0833
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          },
+          {
+            "scene_id": "375",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 31.9688
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "371",
+      "title": "The Aurora's Hem",
+      "status": "approved",
+      "wallpaper": "artwork/371/wallpaper.webp",
+      "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+      "decoded_rgba_sha256": "21f2e9335e14460d62ab10a0ce9f2555451c6764a667f015dc01a4b568b2a4b0",
+      "bytes": 1525386,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "525e94e1af6a7803",
+      "lower_phash63": "43fe436b1e585093",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "368",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "390",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 39.1458
+          },
+          {
+            "scene_id": "367",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 43.651
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "368",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "382",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 63.3047
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 39.1458
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "372",
+      "title": "The Market After Everyone",
+      "status": "approved",
+      "wallpaper": "artwork/372/wallpaper.webp",
+      "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+      "decoded_rgba_sha256": "a83df7105b6ca4e0d05889b39a0040a7f6d9cf1958b4e270c6b2d248e70176fa",
+      "bytes": 1614528,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "524d65daa7c15b24",
+      "lower_phash63": "6b3a12db65595a24",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 20.651
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          },
+          {
+            "scene_id": "375",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.3958
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "373",
+      "title": "Under the Sleeping Ice",
+      "status": "approved",
+      "wallpaper": "artwork/373/wallpaper.webp",
+      "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+      "decoded_rgba_sha256": "0d521b237fbc78c4299e63838a528e05bd007776040d38890c3383706c585237",
+      "bytes": 1152002,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "11ad2f6d69aaa4a4",
+      "lower_phash63": "3e1ed0e0ba9636a4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.4818
+          },
+          {
+            "scene_id": "388",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 27.5938
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.3099
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "383",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.3099
+          },
+          {
+            "scene_id": "389",
+            "rank": 2,
+            "full_hamming": 30,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 21.4167
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.4818
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "374",
+      "title": "The Bell Tower Sleeps",
+      "status": "approved",
+      "wallpaper": "artwork/374/wallpaper.webp",
+      "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+      "decoded_rgba_sha256": "c94c6eb01646b9306a1a3a237ec795ecc55be404706cebe0e77823b0b6f8c209",
+      "bytes": 1399366,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "24bc45bf7754422a",
+      "lower_phash63": "527336f67184aa2a",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "387",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "375",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 28.2031
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 21.9557
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "387",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 20.2292
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 25.2214
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "375",
+      "title": "The Unsent Shore",
+      "status": "approved",
+      "wallpaper": "artwork/375/wallpaper.webp",
+      "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+      "decoded_rgba_sha256": "cea7c67996c452c41a87395abf137a5bad9065572254bc2e1f4edbd98423aebe",
+      "bytes": 1571036,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "772dc1f721c87260",
+      "lower_phash63": "2b80f63f01d87f21",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "372",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.3958
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.375
+          },
+          {
+            "scene_id": "389",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 28.3906
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "384",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.7344
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.3958
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 35.125
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "376",
+      "title": "A Drop Held Back",
+      "status": "approved",
+      "wallpaper": "artwork/376/wallpaper.webp",
+      "sha256": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+      "decoded_rgba_sha256": "a615040024d4ffa432704b1cdd911a06179ff1f56e804430bc4292dedf654cdd",
+      "bytes": 1373376,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "4cacb3f14d167b40",
+      "lower_phash63": "76434e0c8ef279e0",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.9818
+          },
+          {
+            "scene_id": "380",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 13.0078
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.9818
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.9688
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "378",
+      "title": "The Red Skim",
+      "status": "approved",
+      "wallpaper": "artwork/378/wallpaper.webp",
+      "sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+      "decoded_rgba_sha256": "fc439a16479b3b094c069d6d08636625bf3e025b40f7b0c0f469340b7e9c2e78",
+      "bytes": 1045684,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e43613439ce6e71",
+      "lower_phash63": "34bc9c9e4b4e60b1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 16.1693
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0234
+          },
+          {
+            "scene_id": "375",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 32.9219
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0234
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.599
+          },
+          {
+            "scene_id": "386",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.4115
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "379",
+      "title": "After the Last Song",
+      "status": "approved",
+      "wallpaper": "artwork/379/wallpaper.webp",
+      "sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+      "decoded_rgba_sha256": "6de037a3a0d9b7e4a85442f65542dcb89e67017efa84e69701929ef86e2fb104",
+      "bytes": 1251968,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "439e3c61409e7f61",
+      "lower_phash63": "34e1c18e9e9e6361",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "380",
+      "title": "The Green Breaker",
+      "status": "approved",
+      "wallpaper": "artwork/380/wallpaper.webp",
+      "sha256": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+      "decoded_rgba_sha256": "f3f73834f1a398d3eaf9e5b2826269757ab51652fb0a313da523cfc6ea8d9c3f",
+      "bytes": 1097026,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a49b1b6425a7f14",
+      "lower_phash63": "3436164a49f975b4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.1927
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.8411
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 15.5234
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "378",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0234
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 20.0911
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.8307
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "381",
+      "title": "The Weight of Sleep",
+      "status": "approved",
+      "wallpaper": "artwork/381/wallpaper.webp",
+      "sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+      "decoded_rgba_sha256": "d5c9891f98a2ac61b8fbdab539bc7759963662ff72eda06c2a7e72857a68b459",
+      "bytes": 1251822,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "6cbe0b41b0fe4f01",
+      "lower_phash63": "13c1e1bcbe5e4981",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.2526
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 16.9609
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.2526
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 21.1302
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "382",
+      "title": "The Scarlet Caravan",
+      "status": "approved",
+      "wallpaper": "artwork/382/wallpaper.webp",
+      "sha256": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+      "decoded_rgba_sha256": "785fd7a1f18f8f9f467acda0d90e31cf2b9eb2b2f8c0ce01e02e2160d9fbbe73",
+      "bytes": 1075962,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "64e3762186de5991",
+      "lower_phash63": "1f3e4489ce7c7181",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.0286
+          },
+          {
+            "scene_id": "370",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 23.875
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "371",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 63.3047
+          },
+          {
+            "scene_id": "376",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 12.4427
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "383",
+      "title": "Between Shell and Sky",
+      "status": "approved",
+      "wallpaper": "artwork/383/wallpaper.webp",
+      "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+      "decoded_rgba_sha256": "bb2a823e5964360c0cc3728119b0feab993769730d7e8dc9cc2e846d1f0e2569",
+      "bytes": 1272722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "39e18619f1e6165c",
+      "lower_phash63": "671e99e1e6061cd8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.4688
+          },
+          {
+            "scene_id": "385",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 20.1719
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 25.6589
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "373",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.3099
+          },
+          {
+            "scene_id": "386",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.9922
+          },
+          {
+            "scene_id": "037",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.4688
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "384",
+      "title": "The Ember Field",
+      "status": "approved",
+      "wallpaper": "artwork/384/wallpaper.webp",
+      "sha256": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+      "decoded_rgba_sha256": "e52fe8ac85d589a36004dce6b0eb735e821bfaecbd188b4f0ddf2413b803cab1",
+      "bytes": 1266180,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "3e43f0de05ba5324",
+      "lower_phash63": "5b04be0f21fa43ac",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "369",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          },
+          {
+            "scene_id": "389",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 12.3021
+          },
+          {
+            "scene_id": "380",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.8411
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "375",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.7344
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.3047
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "385",
+      "title": "The White Crossing",
+      "status": "approved",
+      "wallpaper": "artwork/385/wallpaper.webp",
+      "sha256": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+      "decoded_rgba_sha256": "befb7685724e57e97bdd7ccd1ee1422751741ad12d24b386221aca23fd1bb3bc",
+      "bytes": 1221694,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "53d72478e9da5224",
+      "lower_phash63": "6969d3d3071674a4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "372",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 30.0964
+          },
+          {
+            "scene_id": "379",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 21.9167
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "386",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.7005
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          },
+          {
+            "scene_id": "373",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.4818
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "386",
+      "title": "White at the Threshold",
+      "status": "approved",
+      "wallpaper": "artwork/386/wallpaper.webp",
+      "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+      "decoded_rgba_sha256": "5df3446e7fa559f4b114e7e3a350ad2da000d25ff264c39eeaf02229bd3736b2",
+      "bytes": 1203712,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "53062db9b3274ad8",
+      "lower_phash63": "4cf9d9d2064e58d8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "368",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 40.099
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 24.8438
+          },
+          {
+            "scene_id": "367",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 48.4141
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.7005
+          },
+          {
+            "scene_id": "383",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.9922
+          },
+          {
+            "scene_id": "368",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 40.099
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "387",
+      "title": "A Kite Above the Night",
+      "status": "approved",
+      "wallpaper": "artwork/387/wallpaper.webp",
+      "sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+      "decoded_rgba_sha256": "ef38dd00572ae894cb1e73d454e04fcf2d830f95536943d9fef41675f099fff5",
+      "bytes": 1185100,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "24edc9db5253252c",
+      "lower_phash63": "253726a4acadacac",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "374",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 22.8984
+          },
+          {
+            "scene_id": "388",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 29.5104
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "374",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 22.8984
+          },
+          {
+            "scene_id": "388",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 29.5104
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "388",
+      "title": "An Iris for Starlight",
+      "status": "approved",
+      "wallpaper": "artwork/388/wallpaper.webp",
+      "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+      "decoded_rgba_sha256": "372bab9aa54821bb6d0886b20b3c4bcab224534ffefc0270ae0c334023ebbf76",
+      "bytes": 1467996,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "11fc6e7780627c0d",
+      "lower_phash63": "29238191ea7e3d1d",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "373",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 27.5938
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.6328
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.5469
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.6328
+          },
+          {
+            "scene_id": "382",
+            "rank": 2,
+            "full_hamming": 30,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.9427
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.5469
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "389",
+      "title": "The First Dark Flight",
+      "status": "approved",
+      "wallpaper": "artwork/389/wallpaper.webp",
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "decoded_rgba_sha256": "4b232b15ad19363107e960ef63a4f4a688d9163b909c9f042b5bb1967bf8c9c1",
+      "bytes": 1458676,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a6ce1d90d367264",
+      "lower_phash63": "3d961a7c267270e4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "376",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 12.3021
+          },
+          {
+            "scene_id": "372",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 17.1823
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "376",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.763
+          },
+          {
+            "scene_id": "368",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.151
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "390",
+      "title": "The City Closes Its Eyes",
+      "status": "approved",
+      "wallpaper": "artwork/390/wallpaper.webp",
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "decoded_rgba_sha256": "a424a258af42c44fdc572feecdded9dbf22fbbd3dd7fe24b3417a2108804fd96",
+      "bytes": 1658822,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "54bb56d36d784904",
+      "lower_phash63": "5365d4b93c924396",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "370",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 26.7266
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 22.388
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 28.7865
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "381",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 21.1302
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.3047
+          },
+          {
+            "scene_id": "371",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 39.1458
+          }
+        ]
+      }
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_all_generation": false,
+      "independent_of_all_concepts": false,
+      "role_disclosure": "Authored concepts and prompts, issued generation, and performed creator self-review for 388-390. Did not generate 386/387 or the earlier root-generated works; contributed broad concepts to some earlier scenes, as disclosed in their exact-image reviews. This collection pass is not presented as wholly independent.",
+      "scope": "Actually inspected overview-001, overview-002 and overview-003, all five neighbors sheets and all five batch-neighbors sheets: all 29 complete frames and all 37 selected pair comparisons. Exact native/thumbnail/crop scope for new candidates is preserved in individual review records.",
+      "decision": "retain all 29; no inspected pair requires reopening for duplicated composition; material, pose and subject-family recurrences retained as direction cautions"
+    },
+    {
+      "id": "root",
+      "independent_of_all_generation": false,
+      "independent_of_all_concepts": false,
+      "independent_of_generation_and_concepts_for_scene_ids": [
+        "388",
+        "389",
+        "390"
+      ],
+      "role_disclosure": "Independent of art_review_pipeline creation of 388-390; creator and self-curator for earlier root-generated work. Root means the lead assistant, not the human owner. The entire collection review is not labeled fully independent.",
+      "scope": "Actually inspected overview-001.png, overview-002.png and overview-003.png, plus batch-neighbors-001.png through batch-neighbors-005.png: all 29 works at overview scale and 17 selected new/semantic pairs. Did not inspect neighbors-001 through neighbors-005 in this pass.",
+      "inspected_pair_count": 17,
+      "decision": "retain all 29 within inspected scope; no duplicate composition or trivial variant requiring reopening",
+      "findings": [
+        "No duplicate composition or trivial variant requiring reopening was found within the inspected overview and seventeen selected-pair scope.",
+        "259/386 are the closest semantic recurrence, but the moth/bud/tube environmental encounter differs meaningfully from the isolated blossom. Avoid a third white-cactus bloom soon.",
+        "378/389 both raise one wing, but bat drinking/reflection and paper-bird hunting in layered canopy have distinct anatomy, action, environment and framing.",
+        "388/390 are an interior-upward spiral and an aerial-downward courtyard. Shared brown stock does not collapse their compositions, while 388-390 material/palette repetition is a next-batch risk.",
+        "The collection often places isolated luminous subjects against dark upper space. Continue exploring occupied upper fields, asymmetry, graphic abstract folds and alternative lighting when the concept benefits."
+      ]
+    }
+  ],
+  "overview_sheets_inspected": [
+    {
+      "file": "overview-001.png",
+      "sha256": "fead887941a433b4a1be12729be2668b7a0b4299d832d833cae5cb91d90ab00f"
+    },
+    {
+      "file": "overview-002.png",
+      "sha256": "6688c6ac253f2294fe59ce552fecff3e27391674841ec5479cbaf545a7fd841f"
+    },
+    {
+      "file": "overview-003.png",
+      "sha256": "e4173dd25558a3490c8826bbae1e1e6284fbb823b3ec51325f7f25639edab9fe"
+    }
+  ],
+  "contact_sheets_inspected": [
+    {
+      "file": "neighbors-001.png",
+      "sha256": "c976ca3e4c21eeb27fac0774d57fc80bf20e8e211b5047cf9041944b7afb0359"
+    },
+    {
+      "file": "neighbors-002.png",
+      "sha256": "03eb4b3bf7c1efec301f5691dbaa875d5bcfbe0d9df8122d120d9d4d09c2d0dd"
+    },
+    {
+      "file": "neighbors-003.png",
+      "sha256": "b695459ffd08dc1179611a3a30187dc12539fe438e3ba23c3efad670cf8ba45c"
+    },
+    {
+      "file": "neighbors-004.png",
+      "sha256": "3bb1629653f3c1deae09b0fa11a40ea638fbce6903bd92c0d997d293b60fde5d"
+    },
+    {
+      "file": "neighbors-005.png",
+      "sha256": "7fe20fb8789b9fdfe0fc1c68c5227d3e5669e794a685f6c753faa4ab7d4a290d"
+    },
+    {
+      "file": "batch-neighbors-001.png",
+      "sha256": "b8703e4308c4a7c2e686fde136714484bea53d57cdc7943b73f9fed1b314a8f1"
+    },
+    {
+      "file": "batch-neighbors-002.png",
+      "sha256": "439d729e3ecdbc398d02ee5b50ba6306434552fb824c326df2d35e563f5792bc"
+    },
+    {
+      "file": "batch-neighbors-003.png",
+      "sha256": "4312f656911d01c72afc93cb87858726bf6540014de10c5bfe0249f60f5d9720"
+    },
+    {
+      "file": "batch-neighbors-004.png",
+      "sha256": "8ff90a2a009f344b54ac2eae9d60faf29e544e528fba9e531d4a9b303256c70e"
+    },
+    {
+      "file": "batch-neighbors-005.png",
+      "sha256": "b366ca6f1ae39f0572a8182acc517a0cf70765719abd573aa4afaf11ef5acbd7"
+    }
+  ],
+  "root_contact_sheets_inspected": [
+    {
+      "file": "batch-neighbors-001.png",
+      "sha256": "b8703e4308c4a7c2e686fde136714484bea53d57cdc7943b73f9fed1b314a8f1"
+    },
+    {
+      "file": "batch-neighbors-002.png",
+      "sha256": "439d729e3ecdbc398d02ee5b50ba6306434552fb824c326df2d35e563f5792bc"
+    },
+    {
+      "file": "batch-neighbors-003.png",
+      "sha256": "4312f656911d01c72afc93cb87858726bf6540014de10c5bfe0249f60f5d9720"
+    },
+    {
+      "file": "batch-neighbors-004.png",
+      "sha256": "8ff90a2a009f344b54ac2eae9d60faf29e544e528fba9e531d4a9b303256c70e"
+    },
+    {
+      "file": "batch-neighbors-005.png",
+      "sha256": "b366ca6f1ae39f0572a8182acc517a0cf70765719abd573aa4afaf11ef5acbd7"
+    }
+  ],
+  "artifact_scope": "Technical diagnostic sheets retain complete downscaled frames; they are not wallpapers, generated artworks or device screenshots. They remain in the local build report directory; this durable review preserves their hashes, exact source inputs, comparison descriptors and visual findings.",
+  "pair_findings": [
+    {
+      "scene_ids": [
+        "259",
+        "379"
+      ],
+      "descriptor": {
+        "a": "259",
+        "b": "379",
+        "full_hamming": 12,
+        "lower_hamming": 14,
+        "lower_rgb_grid_mae": 41.4766,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "259:whole_frame:1",
+          "259:lower_three_quarters:1",
+          "379:whole_frame:1",
+          "379:lower_three_quarters:1"
+        ]
+      },
+      "finding": "The isolated white radial bloom and the paired dancers both place brighter forms below a dark upper field. Petal/stem geometry and linked human silhouettes with an open skirt are visibly different. The close grayscale ranking is a false neighbor for composition duplication.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "379",
+        "381"
+      ],
+      "descriptor": {
+        "a": "379",
+        "b": "381",
+        "full_hamming": 22,
+        "lower_hamming": 18,
+        "lower_rgb_grid_mae": 19.0312,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "379:whole_frame:2",
+          "379:lower_three_quarters:2",
+          "381:whole_frame:1",
+          "381:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Both retain plum rooms, high darkness and a small blue window, which is a real setting-family recurrence. Paired outward movement across a wide floor differs from a solitary inward curl beneath a layered quilt; no model or composition is reused. Avoid extending this sparse plum room formula.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "067",
+        "379"
+      ],
+      "descriptor": {
+        "a": "067",
+        "b": "379",
+        "full_hamming": 22,
+        "lower_hamming": 18,
+        "lower_rgb_grid_mae": 27.7552,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "067:whole_frame:2",
+          "067:lower_three_quarters:1",
+          "379:whole_frame:3",
+          "379:lower_three_quarters:3"
+        ]
+      },
+      "finding": "A centered, rigid descending architectural shaft differs from the lateral linked gesture of two dancers in an open room. Shared dark plum fields and low highlights explain the descriptor similarity without a repeated composition.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "367",
+        "369"
+      ],
+      "descriptor": {
+        "a": "367",
+        "b": "369",
+        "full_hamming": 22,
+        "lower_hamming": 20,
+        "lower_rgb_grid_mae": 22.9036,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "367:whole_frame:1",
+          "367:lower_three_quarters:1",
+          "369:whole_frame:3",
+          "369:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Warm folded architecture and guiding curves recur. The enveloping book-stair interior and chair differ from an exterior tram, curved rail and rain-soaked street perspective. They remain independently meaningful scenes, with a future warm-architecture diversity caution.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "375",
+        "384"
+      ],
+      "descriptor": {
+        "a": "375",
+        "b": "384",
+        "full_hamming": 24,
+        "lower_hamming": 20,
+        "lower_rgb_grid_mae": 31.7344,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "375:lower_three_quarters:1",
+          "384:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Both include diagonal layered ridges, but the envelope aperture, window and miniature harbor are a contained imaginary interior; the ember fissure runs through an open folded landscape toward a distant crater. Subject, scale, eye path and light source differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "385",
+        "386"
+      ],
+      "descriptor": {
+        "a": "385",
+        "b": "386",
+        "full_hamming": 28,
+        "lower_hamming": 20,
+        "lower_rgb_grid_mae": 27.7005,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "385:lower_three_quarters:1",
+          "386:lower_three_quarters:1"
+        ]
+      },
+      "finding": "A pale central subject appears in both, but an upright stag crossing reflective water differs from a star-shaped flower on a right-side stem facing a moth. Antlers/body/reflection and petals/tube/foliage form different structures and spatial relationships.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "001",
+        "367"
+      ],
+      "descriptor": {
+        "a": "001",
+        "b": "367",
+        "full_hamming": 32,
+        "lower_hamming": 20,
+        "lower_rgb_grid_mae": 37.7109,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "001:lower_three_quarters:1",
+          "367:lower_three_quarters:2"
+        ]
+      },
+      "finding": "A warm curved route leads into each composition. The train and exterior landscape use rails and distant mountains, while the library uses stairs and book walls wrapped around a chair. The common directional device does not duplicate the scene.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "376",
+        "389"
+      ],
+      "descriptor": {
+        "a": "376",
+        "b": "389",
+        "full_hamming": 16,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 16.6615,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "376:whole_frame:1",
+          "376:lower_three_quarters:1",
+          "389:whole_frame:1",
+          "389:lower_three_quarters:1"
+        ]
+      },
+      "finding": "The brown overhanging vegetation and dark environment have a family resemblance. A stationary green frog beneath a single drop and rain canopy differs from a large banking brown bird pursuing small moths through a layered forest; the action, silhouette, scale and framing are distinct.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "372",
+        "385"
+      ],
+      "descriptor": {
+        "a": "372",
+        "b": "385",
+        "full_hamming": 20,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 20.0391,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "372:whole_frame:1",
+          "372:lower_three_quarters:1",
+          "385:whole_frame:1",
+          "385:lower_three_quarters:2"
+        ]
+      },
+      "finding": "Both use cool dark surroundings and reflections, but a receding closed market with one warm kettle differs from a pale hoof-raised stag in open mist. Rectilinear stalls and repeated roof bands do not repeat the animal silhouette or suspended crossing event.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "369",
+        "370"
+      ],
+      "descriptor": {
+        "a": "369",
+        "b": "370",
+        "full_hamming": 22,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 22.0833,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "369:lower_three_quarters:2",
+          "370:whole_frame:3",
+          "370:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Muted warm ridges sit below dark upper space in both. Dense urban planes, a tram and rail curvature differ from broad sparse dunes, one rim-lit crest and a tiny fox. Their scale hierarchy and spatial density are opposed.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "259",
+        "382"
+      ],
+      "descriptor": {
+        "a": "259",
+        "b": "382",
+        "full_hamming": 22,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 29.2188,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "259:lower_three_quarters:2",
+          "382:whole_frame:1",
+          "382:lower_three_quarters:1"
+        ]
+      },
+      "finding": "The isolated white bloom on a green support differs from a saturated red cargo procession enclosed by teal leaves. Bright lower-middle mass is the main structural similarity; the figures, material folds and deep processional rhythm are different.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "259",
+        "381"
+      ],
+      "descriptor": {
+        "a": "259",
+        "b": "381",
+        "full_hamming": 22,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 31.2526,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "259:lower_three_quarters:3",
+          "381:whole_frame:2",
+          "381:lower_three_quarters:2"
+        ]
+      },
+      "finding": "A light flower and a folded sleeper occupy a middle-lower region against darkness. Radial botanical contours and a stem differ from the oblique compact mattress/quilt and light entering a small window. They are not cropped or recolored versions of one scene.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "376",
+        "379"
+      ],
+      "descriptor": {
+        "a": "376",
+        "b": "379",
+        "full_hamming": 22,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 32.9818,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "376:whole_frame:2",
+          "376:lower_three_quarters:2"
+        ]
+      },
+      "finding": "Both depict a relation between two forms, but a frog looking toward a drop in rain is distinct from linked dancers extending laterally in a bare room. The gaze, environmental depth, material palette and overall silhouette differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "368",
+        "371"
+      ],
+      "descriptor": {
+        "a": "368",
+        "b": "371",
+        "full_hamming": 22,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 43.7214,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "368:whole_frame:1",
+          "368:lower_three_quarters:1",
+          "371:whole_frame:1",
+          "371:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Translucent pleated sheets are a real material family. The jellyfish has a contained bell, hanging arms and smaller companions; the aurora spans the frame as a vast diagonal curtain over a tiny boat and reflection. Scale, rhythm and principal silhouette distinguish the works.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "378",
+        "380"
+      ],
+      "descriptor": {
+        "a": "378",
+        "b": "380",
+        "full_hamming": 24,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 20.0234,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "378:whole_frame:2",
+          "378:lower_three_quarters:1",
+          "380:lower_three_quarters:1"
+        ]
+      },
+      "finding": "The bat and wave share open dark space and a lower curved event. A small red articulated animal touching flat reflective water differs from one massive green connected-sheet curl occupying the foreground. Different structure, scale, action and palette prevent duplication.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "037",
+        "388"
+      ],
+      "descriptor": {
+        "a": "037",
+        "b": "388",
+        "full_hamming": 26,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 20.6328,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "037:lower_three_quarters:1",
+          "388:whole_frame:2",
+          "388:lower_three_quarters:1"
+        ]
+      },
+      "finding": "The warm angular boat/sail and the brown aperture both use triangular folds. The boat is a low isolated object over water with distant ritual lights; the aperture surrounds the viewer and frames stars through an off-axis opening. Their spatial topology and light paths differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "381",
+        "390"
+      ],
+      "descriptor": {
+        "a": "381",
+        "b": "390",
+        "full_hamming": 26,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 21.1302,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "381:lower_three_quarters:3",
+          "390:lower_three_quarters:1"
+        ]
+      },
+      "finding": "Brown and plum folded forms occur in both. The solitary sleeper is a compact diagonal object in a mostly empty room, whereas the overhead city forms a dense ring of roofs around a courtyard. Density, scale and organizing geometry are clearly different.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "368",
+        "381"
+      ],
+      "descriptor": {
+        "a": "368",
+        "b": "381",
+        "full_hamming": 26,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 26.7109,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "368:lower_three_quarters:2"
+        ]
+      },
+      "finding": "Pink translucent pleats and the sleeper’s warm quilt share related hues and fold rhythm. Hanging jellyfish arms in deep water differ from stacked bedding around a curled figure on a plane. The resemblance is material and tonal, not a repeated composition.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "259",
+        "376"
+      ],
+      "descriptor": {
+        "a": "259",
+        "b": "376",
+        "full_hamming": 26,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 32.9688,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "376:lower_three_quarters:3"
+        ]
+      },
+      "finding": "Both have a botanical support beside a focal subject. The isolated broad white bloom differs from a close frog/drop exchange beneath copper leaves in a rainy basin setting. The small nocturnal event and environmental layers add an independent narrative.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "373",
+        "383"
+      ],
+      "descriptor": {
+        "a": "373",
+        "b": "383",
+        "full_hamming": 28,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 23.3099,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false,
+        "suggested_by": [
+          "373:whole_frame:3",
+          "373:lower_three_quarters:1",
+          "383:lower_three_quarters:1"
+        ]
+      },
+      "finding": "A pale form emerges against a dark vertical setting in each. The horizontal whale below an ice canopy differs from a close vertical cicada-and-shell pairing attached to a trunk. Scale, anatomy, material translucency and event are distinct.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "067",
+        "388"
+      ],
+      "descriptor": {
+        "a": "067",
+        "b": "388",
+        "full_hamming": 28,
+        "lower_hamming": 28,
+        "lower_rgb_grid_mae": 18.4245,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both invite depth through brown folded architecture, but the old stepwell descends in centered rectilinear tiers while the new aperture spirals upward toward an off-axis star opening. Their perspective, geometry and visual movement are substantially different.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "259",
+        "386"
+      ],
+      "descriptor": {
+        "a": "259",
+        "b": "386",
+        "full_hamming": 26,
+        "lower_hamming": 28,
+        "lower_rgb_grid_mae": 24.8438,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "This is the strongest semantic recurrence: a white cactus-type flower projects from a right-side green support in both. The new angular ivory funnel, red tube, closed bud and approaching moth occupy a layered nocturnal garden; the older work isolates a more radial bloom in near-empty darkness. The changed environment and encounter justify separate inclusion, but another similar white-cactus bloom would increase repetition risk.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "367",
+        "388"
+      ],
+      "descriptor": {
+        "a": "367",
+        "b": "388",
+        "full_hamming": 32,
+        "lower_hamming": 34,
+        "lower_rgb_grid_mae": 26.862,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Warm brown architectural folds recur, and both have an inward turning eye path. The book room wraps stairs and shelves around a small chair below, while the immense aperture is viewed upward and leads out to stars through connected spiral blades. Their purpose, scale and topology differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "367",
+        "390"
+      ],
+      "descriptor": {
+        "a": "367",
+        "b": "390",
+        "full_hamming": 28,
+        "lower_hamming": 32,
+        "lower_rgb_grid_mae": 26.8177,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "The library and city share warm folded architecture. A deep interior with a stair/chair focal point differs from an overhead roof ring and empty courtyard articulated by three separate lights. The architectural subject family is coherent without repeating a composition.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "368",
+        "386"
+      ],
+      "descriptor": {
+        "a": "368",
+        "b": "386",
+        "full_hamming": 24,
+        "lower_hamming": 24,
+        "lower_rgb_grid_mae": 40.099,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both have bright radiating folded structures, but the large pink translucent jellyfish bell hangs in open water; the cream flower faces a small moth amid dark foliage, with a red tube and bud below. Material, silhouette, scale and narrative relation differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "369",
+        "390"
+      ],
+      "descriptor": {
+        "a": "369",
+        "b": "390",
+        "full_hamming": 22,
+        "lower_hamming": 32,
+        "lower_rgb_grid_mae": 22.388,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Terracotta/plum paper architecture and selective warm windows are genuine recurring devices. A low street-level tram view with wet curved rails differs from a steep overhead courtyard and static roof rhythm. The viewpoint and organizing geometry prevent a duplicated scene, while the warm-city motif remains a direction caution.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "370",
+        "390"
+      ],
+      "descriptor": {
+        "a": "370",
+        "b": "390",
+        "full_hamming": 20,
+        "lower_hamming": 28,
+        "lower_rgb_grid_mae": 26.7266,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Dark brown upper masses and angled lower planes explain descriptor proximity. The sparse desert ridge and tiny fox contrast with the dense repeated roofs and centrally enclosed courtyard. Neither model nor visual narrative is reused.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "371",
+        "387"
+      ],
+      "descriptor": {
+        "a": "371",
+        "b": "387",
+        "full_hamming": 40,
+        "lower_hamming": 40,
+        "lower_rgb_grid_mae": 56.2786,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both connect folded forms with the sky, but an immense translucent aurora flowing across a landscape and tiny boat differs from a small champagne sailcraft floating above a curved night planet. Shape, scale relation, material and placement differ strongly.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "372",
+        "390"
+      ],
+      "descriptor": {
+        "a": "372",
+        "b": "390",
+        "full_hamming": 26,
+        "lower_hamming": 32,
+        "lower_rgb_grid_mae": 23.6432,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both concern spaces settling after activity, with closed structures and restrained warm light. Receding market stalls beneath a broad green canopy and wet street differ from an overhead community of roofs surrounding a dark court. The distinct viewpoint and light rhythm avoid repeating the market composition.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "373",
+        "388"
+      ],
+      "descriptor": {
+        "a": "373",
+        "b": "388",
+        "full_hamming": 24,
+        "lower_hamming": 30,
+        "lower_rgb_grid_mae": 27.5938,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both use an enclosing folded canopy with a small opening toward light. A whale suspended beneath blue ice occupies a large dark void, while brown architectural blades surround a visible stellar aperture. Their scale hierarchy, focal anatomy and spatial orientation differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "374",
+        "387"
+      ],
+      "descriptor": {
+        "a": "374",
+        "b": "387",
+        "full_hamming": 22,
+        "lower_hamming": 26,
+        "lower_rgb_grid_mae": 30.7031,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Fine support lines occur in both, but roosting birds inside a dark bell tower are framed by heavy arch and beam planes, whereas the sailcraft is isolated in open space above a planetary curve. Dense shelter and exposed suspension make opposite compositions.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "378",
+        "389"
+      ],
+      "descriptor": {
+        "a": "378",
+        "b": "389",
+        "full_hamming": 28,
+        "lower_hamming": 26,
+        "lower_rgb_grid_mae": 12.4427,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "The raised-one-wing banking silhouette is a real recurring pose family. The red bat’s thin membrane folds dip toward water and a reflection; the brown bird has fan-fold feather structures, pale wing bands, an extended tail and a moth-hunting gesture within a layered forest. Anatomy, action, environment and framing are sufficiently distinct; avoid making this same banking pose the default for later flying wildlife.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "383",
+        "386"
+      ],
+      "descriptor": {
+        "a": "383",
+        "b": "386",
+        "full_hamming": 28,
+        "lower_hamming": 22,
+        "lower_rgb_grid_mae": 23.9922,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both pair a pale biological form with a right-side vertical support and layered vegetation. The close cicada-and-shell metamorphosis runs vertically down a trunk; the broader flower opens laterally toward a separate moth with a red bud underneath. Their principal forms and narrative direction differ.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "386",
+        "389"
+      ],
+      "descriptor": {
+        "a": "386",
+        "b": "389",
+        "full_hamming": 28,
+        "lower_hamming": 30,
+        "lower_rgb_grid_mae": 29.3802,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Small pale moths and a dark woodland setting recur. Their role changes from a subordinate approach to a large open blossom to the target of a banking bird’s foraging gesture. Principal anatomy, scale hierarchy, directional flow and green-versus-brown palette make different compositions.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "387",
+        "388"
+      ],
+      "descriptor": {
+        "a": "387",
+        "b": "388",
+        "full_hamming": 28,
+        "lower_hamming": 28,
+        "lower_rgb_grid_mae": 29.5104,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Both use stars and folded engineering, but one looks outward at a small bright sail above a curved planet while the other looks upward through an immense surrounding spiral aperture. Exterior suspension and interior enclosure have different topology, scale and focal placement.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "388",
+        "390"
+      ],
+      "descriptor": {
+        "a": "388",
+        "b": "390",
+        "full_hamming": 28,
+        "lower_hamming": 34,
+        "lower_rgb_grid_mae": 20.6589,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Brown paper architectural planes and a dark opening recur. The aperture is an upward interior spiral around stars, while the city is a downward aerial ring around a quiet court with three lights. These are distinct compositions; the shared stock color and veining remain a batch-wide material repetition concern.",
+      "decision": "retain_both"
+    },
+    {
+      "scene_ids": [
+        "389",
+        "390"
+      ],
+      "descriptor": {
+        "a": "389",
+        "b": "390",
+        "full_hamming": 30,
+        "lower_hamming": 34,
+        "lower_rgb_grid_mae": 21.1901,
+        "same_encoded_bytes": false,
+        "same_decoded_pixels": false
+      },
+      "finding": "Brown/plum materials and sharply folded planes create a noticeable batch family. A single organic banking silhouette in a deep canopy differs from repeated small rectilinear roofs surrounding an empty court. The visual organizations remain distinct, but the next batch should vary paper finish and palette.",
+      "decision": "retain_both"
+    }
+  ],
+  "batch_contributions": {
+    "386": "A nocturnal approach to an angular flower adds a moth/bloom relation and layered garden depth. Its white cactus-type subject recurs from 259, so contribution is narrative and structural rather than motif novelty.",
+    "387": "A small tessellated sail and suspended payload above a curved night planet introduce an exposed orbital scale, a high focal position and broad surrounding space. The accepted recomposition resolves the former narrow-screen edge crowding.",
+    "388": "An upward view through a giant spiral paper aperture makes starlight and darkness integral to architectural space. The occupied frame and off-axis opening interrupt the collection’s frequent low-subject/empty-sky arrangement.",
+    "389": "A brown fan-fold bird banks toward moths through layered first-dark woodland, adding a moving feather-based silhouette and foraging narrative. The raised-wing gesture recurs from 378 but anatomy and environmental organization differ.",
+    "390": "An overhead ring of folded roofs and accordion shutters surrounds a dark courtyard, with three separated warm windows. It adds an aerial community scale and repeated small structures; its even roof illumination remains a less unequivocal night cue than the other new works."
+  },
+  "collection_coherence": "Visible edges, connected folds, tactile stock and limited illumination provide continuity. This batch varies biological encounter, orbital suspension, architectural enclosure, active flight and aerial settlement. The new viewpoints and scale relationships prevent the recurring warm architectural and white-bloom motifs from becoming duplicated compositions in the inspected set.",
+  "collection_direction": [
+    "Vary brown/plum stock, coarse veining and warm fill after 388-390; seek other credible paper finishes and color relationships without using color variants as new artworks.",
+    "Avoid another white cactus-type bloom on a right-side green support soon. Future botanical concepts should find a new principal structure, action or environment.",
+    "Do not make the raised-one-wing banking pose the default for flying wildlife after 378 and 389.",
+    "Continue exploring occupied upper fields, asymmetry, graphic abstract folding and alternative illumination when they serve the concept; do not fill useful negative space with decoration.",
+    "The quiet upper field, low isolated subject and water/reflection arrangement remains a recurring collection device. Architectural and close environmental scenes currently provide useful counterpoints.",
+    "Warm windows and closed architecture recur in 367, 369, 372 and 390. New viewpoints help, but future nocturnal narratives should not always depend on a small amber light.",
+    "Preserve honest material and night-reading reservations, including 390 creator uncertainty; no collection-level review erases candidate-level limitations."
+  ],
+  "preservation_evidence": {
+    "previous_24_wallpaper_hashes_unchanged": true,
+    "previous_24_wallpaper_sha256": {
+      "artwork/001/wallpaper.webp": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "artwork/013/wallpaper.webp": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "artwork/037/wallpaper.webp": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "artwork/061/wallpaper.webp": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "artwork/067/wallpaper.webp": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "artwork/259/wallpaper.webp": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "artwork/367/wallpaper.webp": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+      "artwork/368/wallpaper.webp": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+      "artwork/369/wallpaper.webp": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+      "artwork/370/wallpaper.webp": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+      "artwork/371/wallpaper.webp": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+      "artwork/372/wallpaper.webp": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+      "artwork/373/wallpaper.webp": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+      "artwork/374/wallpaper.webp": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+      "artwork/375/wallpaper.webp": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+      "artwork/376/wallpaper.webp": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+      "artwork/378/wallpaper.webp": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+      "artwork/379/wallpaper.webp": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+      "artwork/380/wallpaper.webp": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+      "artwork/381/wallpaper.webp": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+      "artwork/382/wallpaper.webp": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+      "artwork/383/wallpaper.webp": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+      "artwork/384/wallpaper.webp": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+      "artwork/385/wallpaper.webp": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6"
+    },
+    "prior_reference_report": "catalogue/v4-batch003-similarity-review.json",
+    "prior_reference_report_sha256": "b0f397cb9c7758454e783f8e9aacf6d4c6b1b027d084ce01799285919285ccf4",
+    "owner_lighthouse_013_native_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+    "owner_lighthouse_013_native_unchanged": true,
+    "all_88_similarity_input_files_unchanged_during_review": true
+  },
+  "individual_review_reservations": {
+    "386": [
+      "The warm ivory funnel can feel internally illuminated or spotlighted; a specific physical light source is not visible.",
+      "The principal green stems and thin stamens are more naturalistic than the main petal, tube, bud and moth folds.",
+      "The moth is intentionally small; detailed wing/body anatomy and fine stamens lose legibility in the actual thumbnail, though the approaching silhouette remains clear.",
+      "Lower foliage and the red bud may lose separation on a dim physical display; no OLED contrast certification is claimed.",
+      "The 9:16 crop nearly clips the uppermost star and leaves the explicit sky cue close to system UI.",
+      "The large cream bloom creates a bright central home-screen icon area.",
+      "The white cactus-type bloom on a right-side support recurs from 259. The changed environment, angle, folds and moth/bud narrative justify separate inclusion, but future botanical work should not default to this motif."
+    ],
+    "387": [
+      "The small dark payload loses fine facet separation at thumbnail size.",
+      "The translucent cloud ribbons can read as fabric rather than unequivocal folded vellum.",
+      "Bright upper sail planes may compete with some clock or icon layouts; actual system overlays remain untested.",
+      "Fine planetary settlement dots and dark terrain require physical low-brightness assessment.",
+      "The spacecraft, settlement geography and atmospheric layers are artistic inventions, not certified engineering or cartography."
+    ],
+    "388": [
+      "Veined brown surface can suggest leather or wood; thin edges and layered folds are essential to its paper reading.",
+      "Stars and deepest structural gaps are faint in the thumbnail; no OLED or low-brightness verification.",
+      "The open iris suggests movement, but is not a certified physical mechanism.",
+      "Keep current left-biased focal point; do not indiscriminately centre or zoom the image.",
+      "Strong returned-edge aperture, overlapping spiral folds and structural lower ribs establish paper architecture.",
+      "Starlight through the opening makes darkness intrinsic to the concept. The aperture survives all three crops and the dark upper field provides breathing room.",
+      "Brown crackle can read as leather or wood. The artwork does not establish physically buildable observatory mechanics."
+    ],
+    "389": [
+      "The right wingtip has the smallest 9:22 margin; preserve the tested focal and avoid extra zoom.",
+      "Coarse marbling and a glossy eye are less paper-like than the clear structural folds.",
+      "This is a fictional nighthawk-inspired bird; the long angular beak and stylized pose are not certified species anatomy.",
+      "Tiny moths lose fine folds at thumbnail size, while remaining recognizable as subordinate pale forms.",
+      "The dusk/first-dark atmosphere is deliberately earlier than midnight; do not mislabel its biological context.",
+      "Complete fan-fold wings, angular body and tail, and folded moths establish a coherent constructed bird. The banking gesture and layered canopy support a first-dark foraging story.",
+      "The actual 9:22 crop leaves a modest but real right-tip gap. No tip is clipped in any inspected crop; retain focal [0.52,0.5].",
+      "Coarse wing/leaf texture and the tiny glossy eye are material reservations. In 9:16 the raised wing can enter the clock area."
+    ],
+    "390": [
+      "Creator is less confident about unmistakable After Dark identity than the independent reviewer; the warm roof fill can imply a lit maquette.",
+      "The roofs are static folded architecture; do not claim the image demonstrates moving roofs closing.",
+      "Dense lower buildings can compete with home-screen icons.",
+      "The main courtyard survives crops, but surrounding roof shapes extend beyond the frame.",
+      "Brown/plum materials and warm windows recur in the collection; subsequent work should explore other material/color relationships.",
+      "Returned roof edges and accordion shutters clearly communicate paper. The ring around the quiet courtyard and triangular three-window rhythm make a thoughtful composition.",
+      "An empty city with closed shutters and selective warm windows conveys night. Even roof illumination is less unequivocal than 388/389 and can resemble a displayed model; retain this limitation.",
+      "No roof motion is claimed. Three lit windows and the courtyard survive every crop; the lower half is dense for icons."
+    ]
+  },
+  "individual_review_sha256": {
+    "386": "8e22df90ed782cc28f1904acc69d17059318a4c248d1790943c334a4b7c7cea2",
+    "387": "1eee013ef24145b52ffbbdd0c2db1fca587e028d12829f7aeded6eb8639fd3f5",
+    "388": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6",
+    "389": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a",
+    "390": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
+  },
+  "individual_provenance_sha256": {
+    "386": "2cd0895be19a38374c0a4edf2d113fd7943e9455b71b2c4d33267f2d9ae823b5",
+    "387": "4b6a24f2072ca2d6e23ef6641ce5149aa929fe656bc6b15e4172b530522ec84d",
+    "388": "b044c451ffb295091b2e5b98e4ffbc29d20e646bbe5cabfa4e680bbe1e187947",
+    "389": "87f8e36d38c92396de0535306cdbb2b0565a412ba127df7994179755764adadb",
+    "390": "c414ea187c0d2abfdc8719295a573cc10f28863e13b6d39fe4eb237f59b31af4"
+  },
+  "separate_creator_and_reviewer_records": {
+    "388": {
+      "creator-review.json": "e4367c007a08a4b02e7241afa87c2bbdbf5e245218982417bc406493e5284f5e",
+      "independent-review-platform.json": "bfcd57b003e2c054f3104bb3a8b2faa36e05e924758ba1bc5fbd354e27a855fb",
+      "root-review.json": "8072943a0f1e19274b4e2c87d3b3a862608de0376975f242c3f8f91556c453de"
+    },
+    "389": {
+      "creator-review.json": "594170b658bc52e3a632cd6373b6824ed6bd63465524cde2ab196ce23d99a45a",
+      "independent-review-platform.json": "c0b3bba51c6b0b5954a532b8d6ae84c6aa6330801db83f9102117d25dc45af98",
+      "root-review.json": "05692e66dc523eee59f72a7340712b1eb0c414c8a8a90a0da6d9dfacb120290d"
+    },
+    "390": {
+      "creator-review.json": "5afae44059950ad68f0efb6eeaa6ac2bdc8c02471a7033f89d8355528ca4b204",
+      "independent-review-platform.json": "2e2b491ac31d3057a7c3e4ab1d076772b568c4ea7365f53df968f9ba3c173956",
+      "root-review.json": "312e1f4cb15bd0ecdd25905fbc882f85a56aa7ac62f7cb4ba1ea326670d6851d"
+    }
+  },
+  "rejected_attempt_context": {
+    "386_attempt001": "Root rejected the original candidate for native right-petal clipping. The revised attempt2 is one artwork, not an additional count; text records remain under production/rejected/v4-004/386-attempt001.",
+    "387_attempt001": "Both exact-image reviewers rejected narrow-screen framing despite intact native tips: the 9:22 sail corners were too close to both edges. All original candidate bytes remain in the local ignored archive; durable text evidence is under production/rejected/v4-004/387-attempt001. The recomposed attempt2 alone is accepted."
+  },
+  "technical_validation": {
+    "approved_count": 29,
+    "provisional_count": 0,
+    "remaining_count": 701,
+    "development_errors": [],
+    "release_errors": [
+      "Release requires 730 approved artworks; found 29",
+      "Release catalogue must contain all 730 distinct completed identities"
+    ],
+    "release_ready": false,
+    "development_report_sha256": "54c683c0f66a00ec0e7548a270b65d995095f65fc41aa432ec34bde5d8808d63",
+    "release_report_sha256": "fe6e2b082a771756826ca964903b5a72a1d5e27396ea870a1d15612b6e422cd3"
+  },
+  "decision": "Retain all five individually reviewed additions and the twenty-four previously accepted artworks. No inspected pair requires duplicate rejection. This is a 29-artwork accepted collection with 701 still required; it is not a complete or release-ready collection.",
+  "owner_approval_claimed": false,
+  "perfect_score_claimed": false
+}

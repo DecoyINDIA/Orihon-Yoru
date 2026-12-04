@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "390",
+  "title": "The City Closes Its Eyes",
+  "concept": "An overhead view of an invented folded-paper city gathers accordion shutters and three warm windows around a quiet dark courtyard, suggesting a community settling for the night.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:42:12.370368+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after disclosed creator self-review and fresh exact native/thumbnail/all-crop reviews by root and platform_research. Separate roles and reservations are retained in review.json."
+  },
+  "publication": {
+    "status": "local_accepted_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2506814,
+    "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1658822,
+    "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 78378,
+    "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190"
+  }
+}

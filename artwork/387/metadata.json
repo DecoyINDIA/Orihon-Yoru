@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "387",
+  "title": "A Kite Above the Night",
+  "concept": "A fictional folded sailcraft drifts above the dark side of an inhabited paper planet, joining fragile handcraft with the scale of sleeping worlds.",
+  "status": "approved",
+  "created_at_utc": "2026-12-04T05:32:02.389598+00:00",
+  "focal_point": [
+    0.5,
+    0.45
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Accepted after exact native, lossless derivative, actual thumbnail and all three crop inspections by two reviewers; reservations retained in review.json."
+  },
+  "publication": {
+    "status": "local_accepted_pending_batch",
+    "remote_commit": null
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1853782,
+    "sha256": "f75460b1c5dbb81670ca384e2bc38af94075a81bd564e73d93862108e97f970e"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1185100,
+    "sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 32956,
+    "sha256": "4c47bb23b96963f427743a73ea829eaaf7792889a37b958256a187299fb77a48"
+  }
+}

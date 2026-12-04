@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "batch": "v4-004",
+  "scene_id": "390",
+  "attempt": 1,
+  "title": "The City Closes Its Eyes",
+  "creator": "art_review_pipeline",
+  "source_filename": "exec-c49dd122-422d-486d-98d0-9952775c1bfd.png",
+  "native_sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+  "native_dimensions": [
+    841,
+    1870
+  ],
+  "status": "accepted_local_pending_publication",
+  "accepted_count_contribution": 1,
+  "catalogue_entry_created": true,
+  "prompt": "production/research/v4-004-prompts/390-attempt001.txt",
+  "artwork_directory": "artwork/390",
+  "crop_report": "build/reports/v4-crops/batch004/390-attempt001/report.json",
+  "creator_independent_review_claimed": false,
+  "creator_review": "artwork/390/creator-review.json",
+  "creator_review_sha256": "5afae44059950ad68f0efb6eeaa6ac2bdc8c02471a7033f89d8355528ca4b204",
+  "independent_review": "artwork/390/independent-review-platform.json",
+  "independent_review_sha256": "2e2b491ac31d3057a7c3e4ab1d076772b568c4ea7365f53df968f9ba3c173956",
+  "independent_reviewer_verdict": "accept_with_reservations",
+  "creator_reservation_for_root": "Retain as provisional for a fresh root challenge on nocturnal specificity; the independent reviewer recommends acceptance, while creator confidence is lower for this theme reading.",
+  "root_review": "artwork/390/root-review.json",
+  "root_review_sha256": "312e1f4cb15bd0ecdd25905fbc882f85a56aa7ac62f7cb4ba1ea326670d6851d",
+  "final_review": "artwork/390/review.json",
+  "final_review_sha256": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
+}

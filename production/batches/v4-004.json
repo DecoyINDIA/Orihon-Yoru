@@ -3,9 +3,9 @@
   "batch_id": "v4-004",
   "mandate": "YORU-MASTER-004 v4",
   "recorded_on": "2026-12-04",
-  "status": "in_progress",
-  "accepted_count": 2,
-  "generated_attempt_count": 4,
+  "status": "accepted_validated_awaiting_verified_publication",
+  "accepted_count": 5,
+  "generated_attempt_count": 7,
   "rejected_attempt_count": 2,
   "awaiting_review_count": 0,
   "attempts": [
@@ -60,13 +60,67 @@
       "status": "accepted_integrated_not_published",
       "published": false,
       "accepted_count_contribution": 1
+    },
+    {
+      "scene_id": "388",
+      "attempt": 1,
+      "source_filename": "exec-617278bf-6351-42fe-8ce1-336070d25c59.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+      "status": "accepted_integrated_not_published",
+      "published": false,
+      "accepted_count_contribution": 1,
+      "review": "artwork/388/review.json",
+      "review_sha256": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+    },
+    {
+      "scene_id": "389",
+      "attempt": 1,
+      "source_filename": "exec-10e23c1a-c1a8-4bea-b71c-83c3a337d776.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "69f5a335bfc418c8cc559763d684065aafae58d9bf98b9885d4c86c88f28abd3",
+      "status": "accepted_integrated_not_published",
+      "published": false,
+      "accepted_count_contribution": 1,
+      "review": "artwork/389/review.json",
+      "review_sha256": "12979b2541019501c801e0020a5040a640abce13f9fd9f57e0ec908d62ecd60a"
+    },
+    {
+      "scene_id": "390",
+      "attempt": 1,
+      "source_filename": "exec-c49dd122-422d-486d-98d0-9952775c1bfd.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "source_sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "status": "accepted_integrated_not_published",
+      "published": false,
+      "accepted_count_contribution": 1,
+      "review": "artwork/390/review.json",
+      "review_sha256": "1bcae67a2632988ee893cb2eae7790c1a3398fba25512ee8074506bb227969fc"
     }
   ],
-  "recorded_at_utc": "2026-12-04T05:32:14.208157+00:00",
+  "recorded_at_utc": "2026-12-04T06:00:45.565896+00:00",
   "reviewed_pending_integration_count": 0,
-  "next_action": "Create, independently inspect and technically validate three more distinct accepted originals before the normal five-artwork publication boundary.",
+  "next_action": "Publish this exact five-artwork snapshot; fetch and verify every changed path before recording publication.",
   "accepted_scene_ids": [
     "386",
-    "387"
-  ]
+    "387",
+    "388",
+    "389",
+    "390"
+  ],
+  "asset_validation": "production/evidence/v4-004-asset-validation.json",
+  "release_gate": "production/evidence/v4-004-release-gate.json",
+  "collection_review": "catalogue/v4-batch004-similarity-review.json",
+  "independent_overview_appendix": "catalogue/v4-batch004-independent-overview-appendix.json",
+  "targeted_native_recheck": "catalogue/v4-061-material-recheck.json",
+  "remote_commit": null
 }

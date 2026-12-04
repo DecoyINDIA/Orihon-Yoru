@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "scene_id": "388",
+  "attempt": 1,
+  "title": "An Iris for Starlight",
+  "creation_method": "Original built-in image_gen generation, authored and issued by art_review_pipeline; no external image inputs.",
+  "creator": "art_review_pipeline",
+  "creator_independent_review_claimed": false,
+  "native_output": {
+    "source_filename": "exec-617278bf-6351-42fe-8ce1-336070d25c59.png",
+    "sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+    "dimensions": [
+      841,
+      1870
+    ],
+    "bytes": 2146206,
+    "preserved_as": "master.png",
+    "master_byte_identical_to_native_output": true,
+    "master_resized_or_upscaled": false
+  },
+  "prompt": {
+    "file": "prompt.txt",
+    "sha256": "04cd4cf3d57917ba4bf37813b881df41401c439dede231d235d2374488630f45",
+    "original_record": "production/research/v4-004-prompts/388-attempt001.txt"
+  },
+  "concept": "From inside an imaginary paper observatory, overlapping concertina shutters withdraw around an opening to the night sky, turning the act of looking into a folded sculpture.",
+  "references": [],
+  "reference_scope": "Only the specific indexed primary text excerpts recorded here were read; no external reference image was inspected or copied. For candidates without a listed reference, the fictional architecture was conceived without external source imagery.",
+  "derivatives": "Lossless WebP wallpaper with decoded pixel equality to native, plus full-frame LANCZOS thumbnail. Derivatives are not separate artworks.",
+  "owner_directive_check": {
+    "remote_main_commit": "6bbee403b6e7754e9c0aa2b88352f10f969a1093",
+    "git_blob_sha": "c98648b065d07cd9d49e310d3543e84909cf53ae",
+    "sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "content_matches_local": true
+  },
+  "review_contract": "Creator self-review remains explicitly non-independent. Fresh root and platform_research actual-pixel reviews accept with reservations; exact records are preserved separately. Accepted locally, awaiting batch publication.",
+  "external_asset_incorporation": false,
+  "realized_description": "From inside an imaginary paper observatory, overlapping concertina shutters withdraw around an opening to the night sky, turning the act of looking into a folded sculpture.",
+  "review_evidence": {
+    "creator-review.json": "e4367c007a08a4b02e7241afa87c2bbdbf5e245218982417bc406493e5284f5e",
+    "independent-review-platform.json": "bfcd57b003e2c054f3104bb3a8b2faa36e05e924758ba1bc5fbd354e27a855fb",
+    "root-review.json": "8072943a0f1e19274b4e2c87d3b3a862608de0376975f242c3f8f91556c453de",
+    "review.json": "3c38ba73620502a4a61892150b2d5187c897fee205587bba7bcdd7af64089ea6"
+  }
+}

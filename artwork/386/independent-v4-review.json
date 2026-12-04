@@ -1,0 +1,191 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "386",
+  "scene_title": "White at the Threshold",
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after verified Batch 003 publication at 6bbee403b6e7754e9c0aa2b88352f10f969a1093. Local Batch 004 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual 360x800 thumbnail and inspected 9:16, 9:20 and 9:22 app-geometry crops. Physical/OEM verification remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "concept_involvement": "Did not propose this concept or issue the generation. Read the candidate metadata and prompt before native inspection; judgments below are based on actual inspected pixels.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "wallpaper.webp through 386-9x16-comparison.png, 386-9x20-comparison.png and 386-9x22-comparison.png",
+        "artwork/259/thumbnail.webp for direct within-collection motif comparison"
+      ],
+      "verdict": "approve_with_reservations"
+    },
+    {
+      "id": "android_recovery_review",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "context": "No role in concept or generation. Formed the candidate judgment before inspecting existing 259 master for the separate collection comparison.",
+      "assets_inspected": [
+        "master.png",
+        "thumbnail.webp",
+        "386-9x16-comparison.png",
+        "386-9x20-comparison.png",
+        "386-9x22-comparison.png",
+        "artwork/259/master.png for collection comparison"
+      ],
+      "verdict": "approve_with_reservations",
+      "findings": [
+        "Broad triangular petal planes, sharply folded red flower tube and bud, and moth wing facets communicate paper construction. Some green surfaces and thin stamens are more naturalistic than folded.",
+        "The complete open bloom faces a hovering moth; the closed red bud and hanging foliage frame the encounter. No material anatomy/intersection defect or focal clipping was observed.",
+        "A blue star opening, dark layered understory and the approaching moth establish a nocturnal encounter, though the flower has an unexplained warm spotlight quality.",
+        "All primary petal tips and the complete moth remain inside all three crops. The actual thumbnail preserves their relationship.",
+        "9:16 nearly clips the uppermost star and reduces the explicit sky cue. Moth and stamen detail is small at thumbnail scale, lower foliage and the red bud may collapse on dim displays, and the cream bloom creates a bright central icon area.",
+        "259 already depicts a white cactus-type flower on a right-side stem. 386 adds woodland depth, an approaching visitor, a second closed bud, warmer material contrast and more angular petal construction. It contributes enough for separate inclusion but is not a new botanical motif."
+      ],
+      "crop_comparison_sha256": [
+        "3a2ffa821a408ba0c9b1f96695b16c7e8d564ff49532427315e03dbcc3e0d09e",
+        "460cbfbde208f7a787da15fa1a4cbae060a7b85143ff6e2625ebc21497773834",
+        "c48795d7b57847c7a07efbbc47f611b8c2f029d7ec804976dc54e358b551dd69"
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "master.png",
+    "thumbnail.webp",
+    "wallpaper.webp through all three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "17abadb647bbc432ef6c81558a3807024bd572e5a40dcc16386fb2959a694e93",
+      "bytes": 1753674,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+      "bytes": 1203712,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "cf6c188ef5f24cea7f0c0935a07c3eba636d9683addf8bd3f5543bab1fe28ce5",
+      "bytes": 46766,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass: the principal flower is organized through broad triangular petal planes, continuous folds, pointed sheet edges and overlapping funnel layers. The red tube and closed bud are sharply folded, and the approaching moth has readable wing facets. This is structural paper evidence beyond surface grain.",
+    "overall_composition": "Pass: the flower opens leftward toward a small separated moth, while the curving red tube anchors it to the vertical green support. A second closed bud and the hanging canopy balance the dominant bloom without obscuring the encounter.",
+    "material_craftsmanship": "Pass with reservations: thin ivory edges, overlap shadows, faceted tube turns and the small folded bud give tactile construction. Green stems and fine stamens are more naturalistic and less explicit about folding than the main flower; no claim that every background surface is demonstrably folded is made.",
+    "colour_sophistication": "Pass: warm ivory and a restricted amber center contrast with muted green, a carmine tube/bud and an indigo sky opening. Saturation remains localized. The bloom is bright without a broad atmospheric halo, though its warm source remains unexplained.",
+    "spatial_relationships": "Pass: the main vertical support and flower sit before darker overlapping foliage, with an upper opening to distant blue sky. The moth is clearly separated from the petal tips and visually approaches the funnel; depth is not supplied only by a flat black backdrop.",
+    "emotional_impact": "Pass: the small hovering visitor and opened flower establish a quiet interval of anticipation. The unequal scale of moth and bloom gives intimacy without adding decorative objects.",
+    "originality": "Pass within the collection with an explicit recurrence: 259 already presents a white cactus-type bloom on a side stem. This image changes the petal mechanism, viewing angle, environment, material contrast and relational event through an approaching moth and a closed bud. It is not merely a recolor or crop, but it is not a new botanical subject family.",
+    "visual_storytelling": "Pass with qualification: the moth faces an opened funnel across a clear dark gap, creating an approaching encounter; contact or completed pollination is not shown. The folded red bud establishes a second state of the plant without demanding biological timing claims.",
+    "after_dark_identity": "Pass: restricted light, a blue sky gap with sparse stars, dark layered understory and the small visitor organize a nighttime garden. The broad setting and limited visibility carry the theme beyond a dark studio background. The warm spotlight-like bloom remains a lighting reservation.",
+    "wallpaper_functionality": "Pass: every main petal tip, the complete moth, red tube and closed bud survive all three actual crops, and their relationship remains readable in the actual thumbnail. The bright central bloom can compete with home-screen icons, and explicit sky cues approach the top edge in 9:16.",
+    "artistic_distinction": "Pass: the curved angular red support, directed ivory funnel, small faceted visitor and layered green frame create a specific intimate encounter. The result is more than an isolated folded flower, with credible visual attention between two subjects.",
+    "collection_contribution": "Pass with curation caution: adds a plant/visitor relationship, inhabited garden depth and a strong ivory-green-carmine palette. It extends the existing white-bloom family rather than introducing a wholly new motif. Future botanical additions should avoid another white flower on a right-side stem unless the spatial and narrative premise changes substantially."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "3a2ffa821a408ba0c9b1f96695b16c7e8d564ff49532427315e03dbcc3e0d09e",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "460cbfbde208f7a787da15fa1a4cbae060a7b85143ff6e2625ebc21497773834",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "c48795d7b57847c7a07efbbc47f611b8c2f029d7ec804976dc54e358b551dd69",
+        "visible_source_rectangle": [
+          38.000000000000064,
+          -0.0,
+          803.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "findings": "Focal [0.50,0.50] preserves all primary flower petals, the red tube, complete moth and closed bud in 9:16, 9:20 and 9:22. The narrow crop removes about 38 native pixels per side while leaving clear subject margins. The short crop removes upper/lower foliage and places the highest star near the upper boundary; the main dark-garden context and flower/moth relation survive. No focal adjustment was needed.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.10559,
+    "thumbnail_difference_method": "Full-frame LANCZOS reference at actual 360x800 thumbnail size; RGB mean absolute difference on 0-255 scale. This supplements actual visual inspection."
+  },
+  "reservations": [
+    "The warm ivory funnel can feel internally illuminated or spotlighted; a specific physical light source is not visible.",
+    "The principal green stems and thin stamens are more naturalistic than the main petal, tube, bud and moth folds.",
+    "The moth is intentionally small; detailed wing/body anatomy and fine stamens lose legibility in the actual thumbnail, though the approaching silhouette remains clear.",
+    "Lower foliage and the red bud may lose separation on a dim physical display; no OLED contrast certification is claimed.",
+    "The 9:16 crop nearly clips the uppermost star and leaves the explicit sky cue close to system UI.",
+    "The large cream bloom creates a bright central home-screen icon area.",
+    "The white cactus-type bloom on a right-side support recurs from 259. The changed environment, angle, folds and moth/bud narrative justify separate inclusion, but future botanical work should not default to this motif."
+  ],
+  "prior_attempts": [
+    {
+      "attempt": 1,
+      "disposition": "rejected_by_root",
+      "evidence_directory": "production/rejected/v4-004/386-attempt001",
+      "reason_reported_by_root": "A right petal was clipped at the native boundary.",
+      "review_scope": "This exact-image approval concerns attempt2. The first native was not reopened by these reviewers in this pass."
+    }
+  ],
+  "reference_scope": "The parent reports pre-generation NCSU and MNHN botanical text research without external image use. This review did not independently open those sources and does not use them to certify species, anatomy or pollination behavior.",
+  "limitations": [
+    "Native 841x1870 with no resize or upscale.",
+    "Physical-device sharpness, OLED separation, actual system overlays and additional launcher/OEM crops remain unverified.",
+    "The complete scene is accepted as an artistic paper interpretation, not proof of physical foldability or botanical anatomy.",
+    "No perfect score, worldwide originality guarantee or owner approval is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "388",
+  "attempt": 1,
+  "title": "An Iris for Starlight",
+  "reviewed_on": "2026-12-04",
+  "production_status": "provisional_pending_fresh_root_review",
+  "accepted_count_contribution": 0,
+  "assets": {
+    "master.png": {
+      "sha256": "ac72bc15861465d3ee516b99e7461e6d760335708bc29f4becce4dde3893f8be",
+      "bytes": 2146206,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+      "bytes": 1467996,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "22db38cf9e3e00bcc29f31403cb44784af21103c176b99eb9f42341cd4b667f4",
+      "bytes": 51928,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "framing": {
+    "focal_point": [
+      0.43,
+      0.5
+    ],
+    "source_sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "8bada0d74fb96086dc41231d7e335ad8a295e30d651ecece522286102db47d95",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "02a1f5806dfd432fa395a286bf0782f59bbeec2b2756379751e75d8ae7aee37f",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "00c03b9bcf245ce08778a1adbb1a5db28abda803ed927dc1c45d05fcff9f2785",
+        "visible_source_rectangle": [
+          -0.0,
+          -0.0,
+          765.0,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false
+  },
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "reviewer": "platform_research",
+  "review_kind": "independent_actual_pixel_challenge",
+  "independent_of_generation": true,
+  "independent_of_concept": true,
+  "verdict": "accept_with_reservations",
+  "actual_pixels_inspected": [
+    "Exact native master.png",
+    "Actual 360x800 thumbnail.webp",
+    "388-9x16-comparison.png",
+    "388-9x20-comparison.png",
+    "388-9x22-comparison.png"
+  ],
+  "technical_checks_reported": "Independently verified supplied master hash, 841x1870 native dimensions and exact RGB equality of the lossless wallpaper derivative.",
+  "findings": [
+    "Overlapping crease blades and returned edges create a convincing paper aperture. The off-axis star opening provides a nocturnal purpose and clear eye path.",
+    "Preserve focal [0.43,0.5], which provides more left margin at 9:22. Upper dark folds provide breathing room.",
+    "Brown marbling approaches wood/leather, but thin edges and pleat structure keep the medium legible; no correction required."
+  ],
+  "curation_reservation": "The three candidates share a brown/plum material family despite distinct structures and subjects. Do not extend the same palette/veined texture through subsequent batches.",
+  "scope_limits": [
+    "Did not audit external provenance/licensing in this pass.",
+    "Did not perform a whole-collection duplicate review.",
+    "Acceptance is this reviewer’s judgment; no owner approval or perfect score claim."
+  ],
+  "integration_hold": "Await fresh root actual-pixel review. Metadata remains provisional and no catalogue entry is authorized by this evidence file alone."
+}

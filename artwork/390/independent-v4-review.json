@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "mandate": "YORU-MASTER-004 v4.0",
+  "scene_id": "390",
+  "scene_title": "The City Closes Its Eyes",
+  "attempt": 1,
+  "reviewed_at": "2026-12-04",
+  "verdict": "approve",
+  "candidate_verdict": "approve",
+  "processed_verdict": "approve",
+  "approved_for_collection_integration": true,
+  "integration_state": "Accepted into the active catalogue after fresh root and platform_research exact-pixel review. Local Batch 004 artwork awaits verified publication.",
+  "approval_scope": "Exact native master, lossless wallpaper, actual thumbnail and all three inspected app-geometry crops. Physical/OEM verification remains open.",
+  "reviewers": [
+    {
+      "id": "art_review_pipeline",
+      "review_kind": "creator_self_review",
+      "independent_of_generation": false,
+      "independent_of_concept": false,
+      "actual_pixels_inspected": true,
+      "role_disclosure": "Authored the concept and exact prompt, issued image generation, prepared deterministic derivatives and selected the provisional focal point. This is not independent review.",
+      "scope": "Viewed the actual full native image returned by generation, verified the local master byte-identical to that output, then separately inspected the actual thumbnail file and all three local crop comparison PNGs.",
+      "evidence_file": "creator-review.json",
+      "evidence_sha256": "5afae44059950ad68f0efb6eeaa6ac2bdc8c02471a7033f89d8355528ca4b204",
+      "recommendation_at_creator_review": "Retain as provisional for a fresh root challenge on nocturnal specificity; the independent reviewer recommends acceptance, while creator confidence is lower for this theme reading."
+    },
+    {
+      "id": "platform_research",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "assets_inspected": [
+        "Exact native master.png",
+        "Actual 360x800 thumbnail.webp",
+        "390-9x16-comparison.png",
+        "390-9x20-comparison.png",
+        "390-9x22-comparison.png"
+      ],
+      "scope_limits": [
+        "Did not audit external provenance/licensing in this pass.",
+        "Did not perform a whole-collection duplicate review.",
+        "Acceptance is this reviewer’s judgment; no owner approval or perfect score claim."
+      ],
+      "evidence_file": "independent-review-platform.json",
+      "evidence_sha256": "2e2b491ac31d3057a7c3e4ab1d076772b568c4ea7365f53df968f9ba3c173956",
+      "findings": [
+        "Repeated accordion shutters and folded roof edges communicate paper engineering. Three warm windows around a dark court create a quiet evening story and coherent hierarchy.",
+        "All crops retain the courtyard and three lights; cut edge roofs read as a continuing city. The actual thumbnail preserves the structure.",
+        "Dense lower architecture may compete with some icon layouts; the upper dark roof mass and central void provide relief."
+      ]
+    },
+    {
+      "id": "root",
+      "review_kind": "independent_actual_pixel_challenge",
+      "independent_of_generation": true,
+      "independent_of_concept": true,
+      "actual_pixels_inspected": true,
+      "verdict": "approve_with_reservations",
+      "role_disclosure": "Lead assistant reviewer, not the human owner; did not author these concepts or issue their generation.",
+      "assets_inspected": [
+        "Exact native master.png",
+        "Actual 360x800 thumbnail.webp",
+        "390-9x16-comparison.png",
+        "390-9x20-comparison.png",
+        "390-9x22-comparison.png"
+      ],
+      "evidence_file": "root-review.json",
+      "evidence_sha256": "312e1f4cb15bd0ecdd25905fbc882f85a56aa7ac62f7cb4ba1ea326670d6851d",
+      "findings": [
+        "Returned roof edges and accordion shutters clearly communicate paper. The ring around the quiet courtyard and triangular three-window rhythm make a thoughtful composition.",
+        "An empty city with closed shutters and selective warm windows conveys night. Even roof illumination is less unequivocal than 388/389 and can resemble a displayed model; retain this limitation.",
+        "No roof motion is claimed. Three lit windows and the courtyard survive every crop; the lower half is dense for icons."
+      ]
+    }
+  ],
+  "actual_assets_inspected": [
+    "Exact native image",
+    "Actual thumbnail.webp",
+    "Lossless wallpaper through all three actual crop previews"
+  ],
+  "assets": {
+    "master.png": {
+      "sha256": "306f9f0721b52040364a6624e588ac8f8a975e4432122d5e2fda7cdae40c87d3",
+      "bytes": 2506814,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "wallpaper.webp": {
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "bytes": 1658822,
+      "dimensions": [
+        841,
+        1870
+      ]
+    },
+    "thumbnail.webp": {
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190",
+      "bytes": 78378,
+      "dimensions": [
+        360,
+        800
+      ]
+    }
+  },
+  "criteria": {
+    "origami_authenticity": "Pass with the recorded qualifications: Strong: accordion shutters, connected roof ridges, turned eaves and corner returns visibly establish paper architecture.",
+    "overall_composition": "Pass with the recorded qualifications: The central empty courtyard and three warm windows organize a dense oblique overhead pattern. Roof heights, short stairs and diagonal lanes build an intimate city structure.",
+    "material_craftsmanship": "Pass with the recorded qualifications: Thin roof edges and alternating shutter folds are convincing. Some thick walls and steps are more box-like, but their joined cardstock geometry remains visible.",
+    "colour_sophistication": "Pass with the recorded qualifications: Muted red, terracotta, plum and a little dull teal contain three small amber window accents. The wide warm roof illumination is more even than originally intended.",
+    "spatial_relationships": "Pass with the recorded qualifications: Overlapping roof heights, stairs, lanes and the central court distinguish the overhead city from a flat tessellation. Buildings at the frame edge continue the implied urban fabric.",
+    "emotional_impact": "Pass with the recorded qualifications: The lit windows among closed shutters suggest private lives around a shared quiet court. The mood is subdued and collective rather than dramatic.",
+    "originality": "Pass with the recorded qualifications: The overhead ring and repeated folding shutters vary the collection’s street-level architecture. This remains a paper city motif rather than an unprecedented subject.",
+    "visual_storytelling": "Pass: three windows remain lit among differently closed concertina shutters around a quiet court. The roof shapes are static folded architecture; motion or mechanically closing roofs is not visibly demonstrated.",
+    "after_dark_identity": "Pass with an explicit interpretive reservation: root and the independent reviewer read the empty closed-shutter city and three selective warm windows as an evening environment. The creator was less certain, and even roof illumination can also suggest a displayed model. The differing confidence is retained, not represented as unanimous certainty.",
+    "wallpaper_functionality": "Pass with the recorded qualifications: The actual thumbnail and all three crops preserve the court and three lights. Some surrounding roofs are naturally cut by the frame; the scene is a continuous city rather than a required isolated complete model. Dense lower geometry may conflict with icons.",
+    "artistic_distinction": "Pass with the creator’s comparative reservation retained: the courtyard ring, triangular rhythm of three warm windows, and repeated accordion shutters create a thoughtful collective composition. The creator regarded this as the least emotionally distinct of the three; root and the independent reviewer found no material defect requiring regeneration.",
+    "collection_contribution": "Pass with the recorded qualifications: Adds a high oblique aerial viewpoint and community-scale night suggestion, but repeated plum/brown material and warm-window architecture are existing collection families."
+  },
+  "framing": {
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "source_sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+    "renderer": "Pillow bicubic inverse affine; same geometry, not bit-identical Android Canvas filtering",
+    "generator_sha256": "b8b7fcfb65c84ebad024c0c9f5799943558eefd8a0abc4de1facaf7e7be73d09",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "previews": [
+      {
+        "aspect_ratio": "9:16",
+        "viewport": [
+          540,
+          960
+        ],
+        "comparison_sha256": "e0310c5525634b0e148e7948dbd3362414fe79e0bfc01393e03316e1ae89b5bb",
+        "visible_source_rectangle": [
+          -0.0,
+          187.4444444444444,
+          841.0,
+          1682.5555555555554
+        ]
+      },
+      {
+        "aspect_ratio": "9:20",
+        "viewport": [
+          540,
+          1200
+        ],
+        "comparison_sha256": "ce1963247ab2e401ed77847559ba48855f7596baf6f76e39e0fa4529603c0ada",
+        "visible_source_rectangle": [
+          -0.0,
+          0.555555555555511,
+          841.0,
+          1869.4444444444443
+        ]
+      },
+      {
+        "aspect_ratio": "9:22",
+        "viewport": [
+          540,
+          1320
+        ],
+        "comparison_sha256": "48482649e86766e745ef48ffc47f43835c96b3e2f33d14417dbe6928636cbd94",
+        "visible_source_rectangle": [
+          38.000000000000064,
+          -0.0,
+          803.0000000000001,
+          1869.9999999999998
+        ]
+      }
+    ],
+    "actual_device_screenshots": false,
+    "findings": "The exact focal and three viewport crops passed both independent reviewers with the image-specific reservations recorded below.",
+    "device_screenshots": false
+  },
+  "encoding_verification": {
+    "lossless_wallpaper_decoded_equals_native_master": true,
+    "thumbnail_mean_absolute_rgb_difference": 1.48586,
+    "independent_derivative_verification": "platform_research independently reported exact RGB equality and native dimensions."
+  },
+  "reservations": [
+    "Creator is less confident about unmistakable After Dark identity than the independent reviewer; the warm roof fill can imply a lit maquette.",
+    "The roofs are static folded architecture; do not claim the image demonstrates moving roofs closing.",
+    "Dense lower buildings can compete with home-screen icons.",
+    "The main courtyard survives crops, but surrounding roof shapes extend beyond the frame.",
+    "Brown/plum materials and warm windows recur in the collection; subsequent work should explore other material/color relationships.",
+    "Returned roof edges and accordion shutters clearly communicate paper. The ring around the quiet courtyard and triangular three-window rhythm make a thoughtful composition.",
+    "An empty city with closed shutters and selective warm windows conveys night. Even roof illumination is less unequivocal than 388/389 and can resemble a displayed model; retain this limitation.",
+    "No roof motion is claimed. Three lit windows and the courtyard survive every crop; the lower half is dense for icons."
+  ],
+  "collection_caution": "The three candidates share a brown/plum material family. Avoid extending the same palette and pronounced veining through subsequent batches.",
+  "provenance_file": "provenance.json",
+  "separate_review_records_preserved": true,
+  "limitations": [
+    "Native 841x1870 with no local master resize, upscale or creative pixel alteration.",
+    "Physical-device sharpness, OLED separation, actual system overlays and additional launcher/OEM crops remain unverified.",
+    "No perfect score, owner approval, physical foldability proof, scientific pose verification or worldwide originality guarantee is claimed."
+  ],
+  "owner_approval_claimed": false,
+  "numerical_score": null,
+  "description_correction": "The original prompt requested roofs closing; the actual image shows static folded roofs and differently closed shutters. The realized concept and catalogue description have been corrected without altering any pixels or prompt history."
+}
