@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "Source-reviewed correction; exact amended Gradle and API26/API36 device verification pending.",
+  "observed_source_commit": "3db2284063a018de6ad837f8b10fa330a497b73a",
+  "review_scope": {
+    "author_actual_screenshots_viewed": 42,
+    "per_api": 21,
+    "apis": [
+      26,
+      36
+    ],
+    "independent_reviewer_actual_motivating_screenshots_viewed": 6,
+    "static_visual_review_only": true
+  },
+  "findings": [
+    {
+      "id": "UI-001",
+      "observation": "Success feedback covered the Tonight Set wallpaper and adjacent save controls in the actual Home, Lock and Both apply captures.",
+      "correction": "Measure the feedback host above navigation so Scaffold reserves its actual height; honor horizontal system insets.",
+      "new_check": "Existing real-apply smoke cases require the entire primary action row and feedback to be fully visible, disjoint, and above navigation; actual geometry is retained privately."
+    },
+    {
+      "id": "UI-002",
+      "observation": "At 2x text in short landscape, confirmation was visible before destination choices and their selection. The choices remained reachable after scrolling.",
+      "correction": "Show Home, Lock and Both choices before the longer explanation, preserving selection semantics and behavior.",
+      "new_check": "Before scrolling in the existing large-text case, all destinations and confirmation must be fully visible and the configured target selected."
+    }
+  ],
+  "source_changes": [
+    {
+      "path": "app/src/main/java/com/orihon/yoru/ui/YoruApp.kt",
+      "before_sha256": "8c7b5d75626c475370560292c8e591f6c69544d5bda31417060bc9556271d938",
+      "after_sha256": "b47618982aed0d246f6eaf426da0fa872ad2a26148b1d996c5ecd0bb23db40a5"
+    },
+    {
+      "path": "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt",
+      "before_sha256": "5921207ba05c16ecf102549da6e39e3a84045d5a88af0deb5331b5c5feefea43",
+      "after_sha256": "57ac5d5503236f6a584790e54a09c068c11e9b5edf8ecae2de28ee49ba977550"
+    }
+  ],
+  "local_checks": {
+    "kotlin_psi_syntax_errors": 0,
+    "compose_typecheck_performed": false,
+    "old_smoke_assertion_calls_retained": 165,
+    "current_assertion_calls": 172,
+    "changed_class_methods_unchanged": 7,
+    "full_smoke_identities_unchanged": 10,
+    "host_plan_identity_fixture_passed": true,
+    "independent_repeat_of_identity_fixture_passed": true,
+    "scoped_diff_check_passed": true,
+    "operation_and_target_semantics_unchanged_by_source_comparison": true
+  },
+  "independent_review": {
+    "reviewer": "android_recovery_review",
+    "result": "No material new source defect found; supports exact hosted verification.",
+    "full_private_review_sha256": "ed49da4354e2b91ddc343a640ce091937ae1d7bcf8a20d30b306b244dc9a4eb9",
+    "implementation_author_review_distinct": true
+  },
+  "primary_source": {
+    "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar",
+    "source_entry": "commonMain/androidx/compose/material3/Scaffold.kt",
+    "jar_sha256": "0766621e44a17f544d438458d8af5078cfa1b216492891da887ee3e6397c9e6d",
+    "source_sha256": "051005662a2dce50b9eb67a55397de39d75f371f42ba484224f2193f64735bd7",
+    "observed_contract": "Pinned Material3 1.5.0 Scaffold measures bottom-bar height before content and uses it for bottom content padding."
+  },
+  "limits": [
+    "No corrected screenshot or Android execution is claimed by this source-level record.",
+    "Feedback geometry is added to normal-portrait apply cases; initial destination visibility is added to the existing 2x-landscape case.",
+    "Static screenshots do not establish TalkBack behavior, animation performance, duration or physical touch-target measurements.",
+    "No production wallpaper engine, permission, catalogue, ledger or live-fixture behavior changed."
+  ],
+  "disclosure": "No raw screenshots, system diagnostics, runtime identifiers or local full paths are included."
+}

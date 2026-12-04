@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "source_commit": "0083532efff4e57418427df7fe4bd19657db3a2a",
+  "status": "Partial engineering verification; live scenario blocked before installation by emulator Launcher ANR.",
+  "workflows": [
+    {
+      "name": "Catalogue and artwork verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123611",
+      "conclusion": "success"
+    },
+    {
+      "name": "Android development verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601",
+      "conclusion": "failure"
+    }
+  ],
+  "collection_at_commit": {
+    "target": 730,
+    "approved": 39,
+    "provisional": 0,
+    "remaining": 691,
+    "development_asset_validation_errors": 0,
+    "release_complete": false
+  },
+  "build": {
+    "result": "passed",
+    "core_unit_tests": 31,
+    "app_unit_tests": 83,
+    "unit_failures": 0,
+    "unit_errors": 0,
+    "unit_skips": 0,
+    "host_guard_tests": 97,
+    "production_tool_tests": 60,
+    "lint_errors": 0,
+    "lint_warnings": 22,
+    "debug_apk_test_apk_and_aab_built": true,
+    "production_release_built": false
+  },
+  "binaries": [
+    {
+      "name": "app-debug.apk",
+      "bytes": 68328025,
+      "sha256": "a55519e7679d075b25e83da2312e6576bb4d2db40ed18fc98fe55a7382ed1064"
+    },
+    {
+      "name": "app-debug-androidTest.apk",
+      "bytes": 1225672,
+      "sha256": "b4cc18b6f2bbe9de6387b1e2f8a4409c45b1c0bec0cdb2a4ffa833dcac579afc"
+    },
+    {
+      "name": "app-debug.aab",
+      "bytes": 66274907,
+      "sha256": "79fc92054c1abf12be3e8e97ace628892a251136619955a40a066d2456c8329c"
+    }
+  ],
+  "packaged_artwork": {
+    "approved_scenes": 39,
+    "referenced_images": 78,
+    "runtime_catalogue_sha256": "f6f5fd530f69f7939c66598842ea9baaa1c1152ad8378a78e34d9f1e282dd6c0",
+    "all_referenced_images_decoded_and_matched_manifest": true,
+    "apk_and_debug_bundle_asset_bytes_identical": true,
+    "exclusive_leap_day_entries": 0,
+    "scope": "Debug bundled delivery; this does not test a complete Play asset-pack release."
+  },
+  "smoke": [
+    {
+      "api": 26,
+      "tests_passed": 10,
+      "failures": 0,
+      "skips": 0,
+      "health_before_and_after": "passed",
+      "raw_protocol_reparsed_and_exact_apk_pair_verified": true
+    },
+    {
+      "api": 36,
+      "tests_passed": 10,
+      "failures": 0,
+      "skips": 0,
+      "health_before_and_after": "passed",
+      "raw_protocol_reparsed_and_exact_apk_pair_verified": true
+    }
+  ],
+  "recovery": {
+    "api": 36,
+    "result": "passed",
+    "helper_invocations": 5,
+    "distinct_helper_methods": 2,
+    "phases": [
+      {
+        "phase": "Same-date timezone change",
+        "result": "Actual UTC deadline changed without an extra draw."
+      },
+      {
+        "phase": "Forward civil-date change",
+        "result": "Actual daily path advanced annual and cycle history once."
+      },
+      {
+        "phase": "Real device reboot",
+        "result": "History and scheduled job were observed before verifier/app relaunch."
+      },
+      {
+        "phase": "Timezone rollback",
+        "result": "No additional annual or cycle draw."
+      }
+    ],
+    "prelaunch_history_checksums_verified": true,
+    "prelaunch_os_work_identity_and_deadline_bound_to_helper": true,
+    "both_boot_health_segments_passed": true,
+    "timezone_settings_restored": true,
+    "scope": "One hosted API36 emulator run; no physical-device or OEM guarantee."
+  },
+  "live": {
+    "api": 36,
+    "result": "Environment rejected before app installation",
+    "instrumentation_tests_started": 0,
+    "instrumentation_tests_passed": 0,
+    "picker_executed": false,
+    "cause": "Quickstep/com.android.launcher3 became unresponsive during boot: input dispatch timed out because the launcher had no focused window. The error dialog, process observation and ANR event agreed.",
+    "strict_health_gate_preserved": true,
+    "application_absent_at_failure": true,
+    "actual_health_screenshot_inspected": true,
+    "corrected_independent_lock_setup_executed": false,
+    "interpretation": "This supplies no pass or failure evidence for Yoru live selection, frame presentation, target hold or outside-replacement handling.",
+    "retry": "No retry was performed. A later reviewed commit is intended to obtain a fresh device while preserving this failed attempt."
+  },
+  "artifacts": [
+    {
+      "role": "debug",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15832575367",
+      "bytes": 135832096,
+      "sha256": "434ab2269e9b40e8e4fa6febff97781a06d742392b7a832f2dcc37cfbcf54990",
+      "github_digest_verified": true
+    },
+    {
+      "role": "device-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15832331781",
+      "bytes": 18790076,
+      "sha256": "8933593f6dc6c1fb2ecaf783bf7001017349bc4a5679a2c6310cb8e7df4a8fb1",
+      "github_digest_verified": true
+    },
+    {
+      "role": "recovery-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15832160700",
+      "bytes": 22548206,
+      "sha256": "7f1887cdfab70f0151d36e9f145a3e2aafcbadf0795c54623501b0f3228cb6a1",
+      "github_digest_verified": true
+    },
+    {
+      "role": "live-api36",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15831856388",
+      "bytes": 2683580,
+      "sha256": "737127d7da72134d25ee478b28150c496d6a67196399cad85ed1411ea8243faa",
+      "github_digest_verified": true
+    },
+    {
+      "role": "verification",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15831826243",
+      "bytes": 97551,
+      "sha256": "5b94cde87ed2dc089760744806d894c27e6c28b6b10760a1517ec658407b3ddc",
+      "github_digest_verified": true
+    },
+    {
+      "role": "device-api26",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123601/artifacts/15830673767",
+      "bytes": 13851128,
+      "sha256": "a73c194776229166bcb127de29f4821a77f41691f586b9892d86dd0134ca9a70",
+      "github_digest_verified": true
+    },
+    {
+      "role": "content",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47317123611/artifacts/15832035832",
+      "bytes": 7894,
+      "sha256": "1b3e55b323a534cd26d0b4558b886cd97f1b8b1af4a44685e7ca7c593d671275",
+      "github_digest_verified": true
+    }
+  ],
+  "verification": {
+    "all_seven_zip_digests_match_github": true,
+    "exact_binaries_and_plan_bound_to_source_commit": true,
+    "raw_completed_device_protocols_reparsed_equal_retained_reports": true,
+    "private_verification_record_sha256": "039294eeaba8764e93c03c16f9b7542508678dfa0f7667617dc3081a665eeff8"
+  },
+  "limits": [
+    "The UI feedback-placement and initial-destination-visibility patch is not present in this commit and has no amended device result here.",
+    "The independent-Lock live fixture compiled but did not execute because the live device was rejected before installation.",
+    "The collection remains 691 artworks short of the strict 730-artwork release gate; these debug artifacts are not signed production release deliverables.",
+    "Physical-device, OEM, release performance and installed Play asset-pack verification remain separate."
+  ],
+  "disclosure": "Compact results and public source/artifact links only. Raw device captures, system dumps, runtime identifiers and local inventories remain outside this public evidence."
+}

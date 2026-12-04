@@ -175,22 +175,28 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
             Scaffold(
                 containerColor = Night,
                 contentColor = PaperEdge,
-                snackbarHost = { SnackbarHost(snackbar) },
                 bottomBar = {
-                    NavigationBar(containerColor = Night, tonalElevation = 0.dp) {
-                        Destination.entries.forEach { item ->
-                            NavigationBarItem(
-                                modifier = Modifier.testTag("nav_${item.name.lowercase()}"),
-                                selected = destination == item,
-                                onClick = { focusManager.clearFocus(); destination = item },
-                                icon = { LineIcon(item.glyph) },
-                                label = { Text(stringResource(item.label)) },
-                                colors = NavigationBarItemDefaults.colors(
-                                    selectedIconColor = Lamplight, selectedTextColor = PaperEdge,
-                                    unselectedIconColor = QuietText, unselectedTextColor = QuietText,
-                                    indicatorColor = PaperShadow,
-                                ),
-                            )
+                    Column {
+                        // Reserve the actual feedback height in Scaffold's content
+                        // padding instead of overlaying Tonight's primary controls.
+                        SnackbarHost(snackbar, Modifier.fillMaxWidth()
+                            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                            .testTag("feedback_host"))
+                        NavigationBar(containerColor = Night, tonalElevation = 0.dp) {
+                            Destination.entries.forEach { item ->
+                                NavigationBarItem(
+                                    modifier = Modifier.testTag("nav_${item.name.lowercase()}"),
+                                    selected = destination == item,
+                                    onClick = { focusManager.clearFocus(); destination = item },
+                                    icon = { LineIcon(item.glyph) },
+                                    label = { Text(stringResource(item.label)) },
+                                    colors = NavigationBarItemDefaults.colors(
+                                        selectedIconColor = Lamplight, selectedTextColor = PaperEdge,
+                                        unselectedIconColor = QuietText, unselectedTextColor = QuietText,
+                                        indicatorColor = PaperShadow,
+                                    ),
+                                )
+                            }
                         }
                     }
                 },
@@ -393,7 +399,7 @@ private fun Tonight(
                 Text(scene.category, style = MaterialTheme.typography.bodySmall, color = QuietText,
                     textAlign = TextAlign.Center)
                 Spacer(Modifier.height(18.dp))
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp),
+                Row(Modifier.fillMaxWidth().testTag("tonight_actions"), horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalAlignment = Alignment.CenterVertically) {
                     Button(onClick = { onApply(scene.id) }, enabled = !busy,
                         modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply"), shape = RoundedCornerShape(6.dp)) {
@@ -687,9 +693,11 @@ private fun ApplyDialog(
         text = {
             // The dialog constrains this body; destinations and errors must remain reachable.
             Column(Modifier.verticalScroll(rememberScrollState())) {
-                Text(stringResource(if (daily) R.string.apply_daily_body else R.string.apply_manual_body))
-                Spacer(Modifier.height(20.dp))
+                // Keep the selected destination visible before explanatory copy,
+                // including when large type leaves a short scroll viewport.
                 TargetChoices(target, !busy) { target = it }
+                Spacer(Modifier.height(20.dp))
+                Text(stringResource(if (daily) R.string.apply_daily_body else R.string.apply_manual_body))
                 if (failed) {
                     Spacer(Modifier.height(16.dp))
                     Text(failureMessage ?: stringResource(R.string.apply_failed), color = MaterialTheme.colorScheme.error,

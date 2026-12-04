@@ -567,6 +567,14 @@ class YoruDeviceSmokeTest {
             awaitTag("apply_confirm")
             // Capture first so a real clipping/reachability failure remains reviewable.
             captureLayout("12-apply-large-type-landscape")
+            // The confirmation must not precede a visible destination decision.
+            // Check the initial viewport before any reachability scroll or selection.
+            assertFullyVisible("apply_confirm")
+            for (target in WallpaperTarget.entries) {
+                assertFullyVisible(compose.onNodeWithContentDescription(targetDescription(target)),
+                    "Initial apply ${target.name} destination")
+            }
+            compose.onNodeWithContentDescription(targetDescription(repository.state.value.target)).assertIsSelected()
             for (target in WallpaperTarget.entries) {
                 val choice = compose.onNodeWithContentDescription(targetDescription(target))
                 requireReachable(choice, "Apply ${target.name}")
@@ -981,13 +989,23 @@ class YoruDeviceSmokeTest {
                 .fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()
         }
         compose.onNodeWithText(expected).assertIsDisplayed()
+        val feedback = assertFullyVisible("feedback_host").boundsInRoot
+        val actions = assertFullyVisible("tonight_actions").boundsInRoot
+        val navigation = compose.onNodeWithTag("nav_tonight").fetchSemanticsNode().boundsInRoot
+        assertTrue("Success feedback must not cover the Set wallpaper or save controls",
+            actions.bottom <= feedback.top + 1f)
+        assertTrue("Success feedback must remain above bottom navigation",
+            feedback.bottom <= navigation.top + 1f)
         val file = File(screenshotDirectory(), "wallpaper-feedback.json")
         val report = if (file.isFile) JSONObject(file.readText()) else deviceEvidence()
             .put("observations", JSONArray())
-            .put("scope", "Exact success text was positively displayed before capture or explicit recreation. " +
+            .put("scope", "Exact success text was positively displayed with non-overlapping primary controls before capture or explicit recreation. " +
                 "This does not measure replacement latency or prove that a prior queued message was interrupted immediately.")
         report.getJSONArray("observations").put(JSONObject().put("surface", target.name)
             .put("phase", phase).put("matched_displayed_text", expected)
+            .put("feedback_bounds_in_root_px", JSONArray(listOf(feedback.left, feedback.top, feedback.right, feedback.bottom)))
+            .put("primary_controls_bounds_in_root_px", JSONArray(listOf(actions.left, actions.top, actions.right, actions.bottom)))
+            .put("navigation_bounds_in_root_px", JSONArray(listOf(navigation.left, navigation.top, navigation.right, navigation.bottom)))
             .put("observed_elapsed_realtime_ms", SystemClock.elapsedRealtime()))
         file.writeText(report.toString(2))
     }
