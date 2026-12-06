@@ -32,7 +32,9 @@ Published by Xolver · powered by solver.
 ## Build and inspect
 
 The native Android client includes Tonight, Collection, saved artworks, full-screen previews,
-home/lock wallpaper actions, daily rotation and a live-wallpaper handoff. Only
+home/lock wallpaper actions, daily rotation and a live-wallpaper handoff. Settings
+combines a live Home-screen clock preview with the wallpaper clock controls,
+the live-wallpaper picker, daily rotation and About. Only
 individually approved assets are packaged; unfinished scenes never become image
 placeholders. The production build is gated on the complete 730-artwork collection.
 

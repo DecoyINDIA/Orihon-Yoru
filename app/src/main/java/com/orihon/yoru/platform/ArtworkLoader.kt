@@ -67,10 +67,16 @@ class ArtworkLoader(context: Context) {
     }
 
     fun draw(canvas: Canvas, image: Bitmap, scene: YoruScene) {
-        val placement = coverPlacement(image.width, image.height, canvas.width, canvas.height,
-            scene.focalX, scene.focalY)
-        canvas.drawBitmap(image, null, RectF(placement.left.toFloat(), placement.top.toFloat(),
-            placement.right.toFloat(), placement.bottom.toFloat()), Paint(Paint.FILTER_BITMAP_FLAG))
+        val placement = placement(image, canvas.width, canvas.height, scene)
+        canvas.drawBitmap(image, null, RectF(placement.left, placement.top, placement.right, placement.bottom),
+            Paint(Paint.FILTER_BITMAP_FLAG))
+    }
+
+    /** The cover destination of [image] in a [width] by [height] canvas. */
+    fun placement(image: Bitmap, width: Int, height: Int, scene: YoruScene): ClockPainter.ArtPlacement {
+        val placement = coverPlacement(image.width, image.height, width, height, scene.focalX, scene.focalY)
+        return ClockPainter.ArtPlacement(placement.left.toFloat(), placement.top.toFloat(),
+            placement.right.toFloat(), placement.bottom.toFloat())
     }
 
     private fun decode(path: String, width: Int, height: Int): Bitmap {

@@ -34,3 +34,19 @@ YORU-MASTER-004 supersedes the historical 366-scene creative plan, fixed categor
 Use a persistent full-collection shuffle cycle plus per-calendar-year exclusions. Date changes, failures and manual selections must not accidentally consume an automatic draw. No artwork is inaccessible because of a date restriction. Actual core simulations and exact review evidence accompany the implementation; legacy test counts are historical.
 
 Current lossless images project beyond the current 500 MB Play base budget at 730 pieces. Implement two install-time wallpaper packs, base thumbnails/catalogue, and a separate complete standalone APK build path. This is an offline delivery choice, with no new backend, account or operating cost. Final complete-bundle measurements and Play installation remain release gates.
+
+## 2026-12-06 — Orihon interface and wallpaper clock
+
+The owner asked for Orihon's finished interface and functional optimisations
+in Yoru, excluding Orihon's colour palette and logo, including the wallpaper
+clock. Yoru now uses the shared folded-paper components with its own night
+palette, paper bottom tabs, and one Settings destination that keeps a live
+Home-screen clock preview pinned above the clock controls, the live-wallpaper
+picker, daily rotation and About. The live wallpaper draws the clock on Home
+only and redraws each minute while visible; lock-screen and static wallpapers
+remain artwork-only, so daily history and static outputs are unchanged. Clock
+preferences live in a separate preference file and never touch the checksummed
+rotation history. Without subject masks the clock is drawn in front of the
+artwork, choosing paper-edge or night numerals by measured contrast, with an
+optional Lamplight accent. Physical-device and OEM checks of the clock remain
+release-verification work.

@@ -2,6 +2,7 @@ package com.orihon.yoru.ui
 
 import android.content.Intent
 import androidx.activity.compose.BackHandler
+import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
@@ -29,7 +30,6 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -48,6 +48,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.input.ImeAction
@@ -58,6 +59,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.core.net.toUri
 import com.orihon.yoru.BuildConfig
 import com.orihon.yoru.R
+import com.orihon.yoru.core.ClockSettings
 import com.orihon.yoru.data.AppState
 import com.orihon.yoru.data.WallpaperTarget
 import com.orihon.yoru.data.YoruRepository
@@ -70,13 +72,15 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private enum class Destination(@StringRes val label: Int, val glyph: Glyph) {
-    Tonight(R.string.tonight, Glyph.Fold),
-    Collection(R.string.collection, Glyph.Collection),
-    Settings(R.string.settings, Glyph.Settings),
+private enum class Destination(@StringRes val label: Int, @DrawableRes val icon: Int) {
+    Tonight(R.string.tonight, R.drawable.nav_today),
+    Collection(R.string.collection, R.drawable.nav_year_book),
+    Settings(R.string.settings, R.drawable.nav_settings),
 }
-private enum class Information { About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices, PrivacyPolicy }
-private enum class Glyph { Fold, Collection, Settings, Bookmark, Back, Close, Arrow, Search, Down, Expand }
+private enum class Information {
+    About, Privacy, Licenses, Support, Fraunces, Instrument, SoftwareNotices, PrivacyPolicy, Doto, IbmPlexMono, BarlowCondensed,
+}
+private enum class Glyph { Fold, Bookmark, Back, Close, Arrow, Search, Down }
 
 @Composable
 fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate = LocalDate.now()) {
@@ -182,26 +186,15 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                         SnackbarHost(snackbar, Modifier.fillMaxWidth()
                             .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                             .testTag("feedback_host"))
-                        NavigationBar(containerColor = Night, tonalElevation = 0.dp) {
-                            Destination.entries.forEach { item ->
-                                NavigationBarItem(
-                                    modifier = Modifier.testTag("nav_${item.name.lowercase()}"),
-                                    selected = destination == item,
-                                    onClick = { focusManager.clearFocus(); destination = item },
-                                    icon = { LineIcon(item.glyph) },
-                                    label = { Text(stringResource(item.label)) },
-                                    colors = NavigationBarItemDefaults.colors(
-                                        selectedIconColor = Lamplight, selectedTextColor = PaperEdge,
-                                        unselectedIconColor = QuietText, unselectedTextColor = QuietText,
-                                        indicatorColor = PaperShadow,
-                                    ),
-                                )
-                            }
+                        Column(Modifier.fillMaxWidth().paper(PaperStock, PaperLevel.STOCK, grain = false)
+                            .navigationBarsPadding()) {
+                            HorizontalDivider(color = PaperInk.copy(alpha = .2f))
+                            BottomTabs(destination) { focusManager.clearFocus(); destination = it }
                         }
                     }
                 },
             ) { padding ->
-                Column(Modifier.fillMaxSize().padding(padding)) {
+                Column(Modifier.fillMaxSize().padding(padding).paper(PaperStock, PaperLevel.STOCK)) {
                     if (state.stateCorrupt) {
                         RecoveryNotice { information = Information.Support }
                     } else if (state.lastError != null) {
@@ -247,6 +240,8 @@ fun YoruApp(repository: YoruRepository, motionEnabled: Boolean, today: LocalDate
                                 )
                                 Destination.Settings -> Settings(
                                     state = state, busy = busy, supportsLiveRotation = supportsLiveRotation,
+                                    scene = current, repository = repository,
+                                    onClockFailure = { showFailure(R.string.clock_save_failed) },
                                     onRotation = { operation({ repository.setRotationEnabled(it) }) },
                                     onTarget = { operation({ repository.setTarget(it) }) },
                                     onBrowseCollection = { destination = Destination.Collection },
@@ -356,8 +351,8 @@ private fun Welcome(scene: YoruScene?, busy: Boolean, canEnableRotation: Boolean
             Text(stringResource(if (canEnableRotation) R.string.welcome_later else R.string.welcome_static_setup),
                 style = MaterialTheme.typography.bodySmall, color = QuietText)
             Spacer(Modifier.height(20.dp))
-            Button(onClick = { onEnter(rotate && canEnableRotation) }, enabled = !busy,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter"), shape = RoundedCornerShape(6.dp)) {
+            PaperAction(onClick = { onEnter(rotate && canEnableRotation) }, enabled = !busy,
+                modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("welcome_enter")) {
                 Text(stringResource(R.string.welcome_enter))
             }
         },
@@ -401,8 +396,9 @@ private fun Tonight(
                 Spacer(Modifier.height(18.dp))
                 Row(Modifier.fillMaxWidth().testTag("tonight_actions"), horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalAlignment = Alignment.CenterVertically) {
-                    Button(onClick = { onApply(scene.id) }, enabled = !busy,
-                        modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply"), shape = RoundedCornerShape(6.dp)) {
+                    PaperAction(onClick = { onApply(scene.id) }, enabled = !busy,
+                        modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("tonight_apply")) {
+                        PaperIcon(R.drawable.paper_apply)
                         Text(stringResource(R.string.set_wallpaper))
                     }
                     FavoriteButton(scene, scene.id in state.favorites, !busy && !state.stateCorrupt,
@@ -414,10 +410,10 @@ private fun Tonight(
         },
         trailing = {
             if (scene != null) {
-                TextButton(onClick = onSettings, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                PaperAction(onClick = onSettings, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                    style = PaperActionStyle.LINK) {
                     Text(stringResource(if (state.autoRotation) R.string.daily_on else R.string.daily_off),
                         color = Mist, style = MaterialTheme.typography.bodySmall)
-                    Spacer(Modifier.width(8.dp))
                     LineIcon(Glyph.Arrow, modifier = Modifier.size(16.dp), color = Mist)
                 }
             }
@@ -547,82 +543,138 @@ private fun Collection(
 
 @Composable
 private fun Settings(
-    state: AppState, busy: Boolean, supportsLiveRotation: Boolean,
+    state: AppState, busy: Boolean, supportsLiveRotation: Boolean, scene: YoruScene?, repository: YoruRepository,
+    onClockFailure: () -> Unit,
     onRotation: (Boolean) -> Unit, onTarget: (WallpaperTarget) -> Unit, onBrowseCollection: () -> Unit,
     onLivePicker: () -> Unit, onInformation: (Information) -> Unit, onPublisher: () -> Unit,
 ) {
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp)) {
-        Text(stringResource(R.string.settings_heading), style = MaterialTheme.typography.headlineLarge,
-            modifier = Modifier.semantics { heading() })
-        Spacer(Modifier.height(28.dp))
-        SectionLabel(R.string.daily_section)
-        Spacer(Modifier.height(10.dp))
-        Row(Modifier.fillMaxWidth().heightIn(min = 64.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(stringResource(R.string.daily_rotation), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
-            val rotationLabel = stringResource(R.string.daily_rotation)
-            Switch(checked = state.autoRotation, onCheckedChange = onRotation, enabled = !busy && !state.stateCorrupt,
-                modifier = Modifier.testTag("rotation_switch").semantics { contentDescription = rotationLabel })
+    val saved by repository.clock.collectAsStateWithLifecycle()
+    var clock by remember(saved) { mutableStateOf(saved) }
+    val scope = rememberCoroutineScope()
+    fun persist(next: ClockSettings) {
+        clock = next
+        scope.launch {
+            if (!repository.setClock(next)) {
+                clock = repository.clock.value
+                onClockFailure()
+            }
         }
-        Text(stringResource(R.string.daily_rotation_body), color = QuietText, style = MaterialTheme.typography.bodyMedium)
-        if (!supportsLiveRotation && !state.stateCorrupt) {
-            Spacer(Modifier.height(12.dp))
-            Text(stringResource(R.string.legacy_rotation_setup), color = QuietText,
-                style = MaterialTheme.typography.bodySmall, modifier = Modifier.testTag("legacy_rotation_guidance"))
+    }
+    val scroll = rememberScrollState()
+    val controls: @Composable (Modifier) -> Unit = { modifier ->
+        Column(modifier.verticalScroll(scroll).padding(horizontal = 24.dp, vertical = 12.dp)) {
+            if (supportsLiveRotation) {
+                ClockControls(clock = clock, enabled = !busy, changeClock = ::persist,
+                    previewClock = { clock = it }, saveClock = { persist(clock) })
+                Text(stringResource(R.string.clock_home_only), color = QuietText, style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(vertical = 8.dp))
+                SettingsHeading(stringResource(R.string.live_wallpaper))
+                SettingsRow(stringResource(R.string.open_wallpaper_picker), value = stringResource(R.string.live_wallpaper_body),
+                    enabled = !busy, onClick = onLivePicker)
+                Text(stringResource(R.string.system_picker_note), style = MaterialTheme.typography.bodySmall, color = QuietText)
+            }
+            SettingsHeading(stringResource(R.string.daily_section))
+            SwitchRow(stringResource(R.string.daily_rotation), checked = state.autoRotation,
+                enabled = !busy && !state.stateCorrupt, modifier = Modifier.testTag("rotation_switch"), onChange = onRotation)
+            Text(stringResource(R.string.daily_rotation_body), color = QuietText, style = MaterialTheme.typography.bodyMedium)
+            if (!supportsLiveRotation && !state.stateCorrupt) {
+                Spacer(Modifier.height(12.dp))
+                Text(stringResource(R.string.legacy_rotation_setup), color = QuietText,
+                    style = MaterialTheme.typography.bodySmall, modifier = Modifier.testTag("legacy_rotation_guidance"))
+                Spacer(Modifier.height(10.dp))
+                PaperAction(onClick = onBrowseCollection, enabled = !busy, style = PaperActionStyle.LEAF,
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("legacy_static_setup")) {
+                    Text(stringResource(R.string.choose_static_wallpaper))
+                }
+            }
+            Spacer(Modifier.height(16.dp))
+            Text(stringResource(R.string.daily_target), style = MaterialTheme.typography.labelLarge)
             Spacer(Modifier.height(10.dp))
-            OutlinedButton(onClick = onBrowseCollection, enabled = !busy,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("legacy_static_setup"),
-                shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.choose_static_wallpaper)) }
-        }
-        Spacer(Modifier.height(16.dp))
-        Text(stringResource(R.string.daily_target), style = MaterialTheme.typography.labelLarge)
-        Spacer(Modifier.height(10.dp))
-        TargetChoices(state.target, enabled = !busy && !state.stateCorrupt, onSelect = onTarget)
-        Spacer(Modifier.height(16.dp))
-        Text(stringResource(R.string.daily_timing), color = QuietText, style = MaterialTheme.typography.bodySmall)
-        Spacer(Modifier.height(26.dp))
-        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-        Spacer(Modifier.height(24.dp))
-        Text(stringResource(R.string.live_wallpaper), style = MaterialTheme.typography.titleMedium)
-        Spacer(Modifier.height(7.dp))
-        if (supportsLiveRotation) {
-            Text(stringResource(R.string.live_wallpaper_body), style = MaterialTheme.typography.bodyMedium, color = QuietText)
-            Spacer(Modifier.height(14.dp))
-            OutlinedButton(onClick = onLivePicker, enabled = !busy,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp),
-                shape = RoundedCornerShape(6.dp)) { Text(stringResource(R.string.open_wallpaper_picker)) }
+            TargetChoices(state.target, enabled = !busy && !state.stateCorrupt, onSelect = onTarget)
+            Spacer(Modifier.height(16.dp))
+            Text(stringResource(R.string.daily_timing), color = QuietText, style = MaterialTheme.typography.bodySmall)
+            if (!supportsLiveRotation) {
+                SettingsHeading(stringResource(R.string.live_wallpaper))
+                Text(stringResource(R.string.live_requires_android14), style = MaterialTheme.typography.bodyMedium,
+                    color = QuietText, modifier = Modifier.testTag("live_requires_android14"))
+                Spacer(Modifier.height(8.dp))
+                Text(stringResource(R.string.live_legacy_hold), style = MaterialTheme.typography.bodySmall, color = QuietText)
+            }
+            SettingsHeading(stringResource(R.string.about_section))
+            listOf(
+                Information.About to R.string.about_title,
+                Information.Privacy to R.string.privacy_title,
+                Information.Licenses to R.string.licenses_title,
+                Information.Support to R.string.support_title,
+            ).forEach { (page, title) -> SettingsRow(stringResource(title), onClick = { onInformation(page) }) }
+            Spacer(Modifier.height(16.dp))
+            Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), color = QuietText,
+                style = MaterialTheme.typography.bodySmall)
+            val publisherDescription = stringResource(R.string.publisher_link_description)
+            PaperAction(onClick = onPublisher, style = PaperActionStyle.LINK,
+                modifier = Modifier.semantics { contentDescription = publisherDescription }) {
+                Text(stringResource(R.string.publisher_credit), style = MaterialTheme.typography.bodySmall, color = Mist)
+            }
             Spacer(Modifier.height(8.dp))
-            Text(stringResource(R.string.system_picker_note), style = MaterialTheme.typography.bodySmall, color = QuietText)
+        }
+    }
+
+    BoxWithConstraints(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        if (supportsLiveRotation && maxWidth >= 600.dp && maxWidth > maxHeight) {
+            Row(Modifier.widthIn(max = 900.dp).fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Column(Modifier.weight(.48f).fillMaxHeight().padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                    SettingsTitle(showClock = true)
+                    ClockPreview(scene, clock, Modifier.weight(1f).fillMaxWidth())
+                }
+                controls(Modifier.weight(1f).fillMaxHeight())
+            }
         } else {
-            Text(stringResource(R.string.live_requires_android14), style = MaterialTheme.typography.bodyMedium,
-                color = QuietText, modifier = Modifier.testTag("live_requires_android14"))
-            Spacer(Modifier.height(8.dp))
-            Text(stringResource(R.string.live_legacy_hold), style = MaterialTheme.typography.bodySmall, color = QuietText)
-        }
-        Spacer(Modifier.height(30.dp))
-        SectionLabel(R.string.about_section)
-        Spacer(Modifier.height(10.dp))
-        Information.entries.take(4).forEach { page ->
-            val title = when (page) {
-                Information.About -> R.string.about_title
-                Information.Privacy -> R.string.privacy_title
-                Information.Licenses -> R.string.licenses_title
-                else -> R.string.support_title
-            }
-            Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable(role = Role.Button) { onInformation(page) },
-                verticalAlignment = Alignment.CenterVertically) {
-                Text(stringResource(title), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-                LineIcon(Glyph.Arrow, color = QuietText, modifier = Modifier.size(18.dp))
+            val previewHeight = (maxHeight * .28f).coerceIn(86.dp, 172.dp)
+            Column(Modifier.widthIn(max = 600.dp).fillMaxSize()) {
+                Row(Modifier.fillMaxWidth().paper(PaperLeaf, PaperLevel.STOCK).crease()
+                    .padding(horizontal = 24.dp, vertical = 12.dp),
+                    horizontalArrangement = Arrangement.spacedBy(16.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1.4f)) { SettingsTitle(showClock = supportsLiveRotation) }
+                    if (supportsLiveRotation) ClockPreview(scene, clock, Modifier.weight(1f).height(previewHeight))
+                }
+                controls(Modifier.weight(1f).fillMaxWidth())
             }
         }
-        Spacer(Modifier.height(24.dp))
-        Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), color = QuietText,
-            style = MaterialTheme.typography.bodySmall)
-        val publisherDescription = stringResource(R.string.publisher_link_description)
-        TextButton(onClick = onPublisher, modifier = Modifier.heightIn(min = 48.dp)
-            .semantics { contentDescription = publisherDescription }) {
-            Text(stringResource(R.string.publisher_credit), style = MaterialTheme.typography.bodySmall, color = Mist)
+    }
+}
+
+@Composable
+private fun SettingsTitle(showClock: Boolean) {
+    Text(stringResource(R.string.settings_heading), Modifier.semantics { heading() },
+        style = MaterialTheme.typography.headlineLarge)
+    if (showClock) {
+        Text(stringResource(R.string.wallpaper_clock), style = MaterialTheme.typography.bodyMedium, color = QuietText)
+    }
+}
+
+@Composable
+private fun BottomTabs(selected: Destination, onSelect: (Destination) -> Unit) {
+    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).selectableGroup()) {
+        Destination.entries.forEach { item ->
+            val active = selected == item
+            Column(
+                modifier = Modifier.weight(1f).fillMaxHeight().heightIn(min = 58.dp)
+                    .testTag("nav_${item.name.lowercase()}")
+                    .selectable(selected = active, role = Role.Tab, onClick = { onSelect(item) })
+                    .padding(horizontal = 4.dp, vertical = 6.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(3.dp, Alignment.Top),
+            ) {
+                Box(Modifier.size(44.dp, 28.dp).paper(if (active) PaperInk else PaperStock, PaperLevel.STOCK, grain = false),
+                    contentAlignment = Alignment.Center) {
+                    PaperIcon(item.icon, tint = if (active) PaperStock else PaperInk)
+                }
+                Text(stringResource(item.label), Modifier.fillMaxWidth(),
+                    color = if (active) PaperInk else PaperMuted, style = MaterialTheme.typography.bodySmall,
+                    fontWeight = if (active) FontWeight.Medium else FontWeight.Normal, textAlign = TextAlign.Center)
+            }
         }
-        Spacer(Modifier.height(8.dp))
     }
 }
 
@@ -646,7 +698,7 @@ private fun SceneDetail(
                         Text(stringResource(R.string.scene_number, scene.id), modifier = Modifier.weight(1f),
                             style = MaterialTheme.typography.labelSmall, color = QuietText, textAlign = TextAlign.Center)
                         IconButton(onClick = { fullScreen = true }, modifier = Modifier.testTag("detail_fullscreen")) {
-                            LineIcon(Glyph.Expand, description = stringResource(R.string.open_full_preview))
+                            PaperIcon(R.drawable.paper_expand, description = stringResource(R.string.open_full_preview))
                         }
                         FavoriteButton(scene, favorite, canFavorite, onFavorite)
                     }
@@ -669,9 +721,9 @@ private fun SceneDetail(
                             Spacer(Modifier.height(28.dp))
                         }
                     }
-                    Button(onClick = onApply, enabled = canApply,
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply"),
-                        shape = RoundedCornerShape(6.dp)) {
+                    PaperAction(onClick = onApply, enabled = canApply,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp).heightIn(min = 50.dp).testTag("detail_apply")) {
+                        PaperIcon(R.drawable.paper_apply)
                         Text(stringResource(R.string.set_wallpaper))
                     }
                 }
@@ -759,12 +811,18 @@ private fun InformationDialog(
         Information.Instrument -> R.string.instrument_license
         Information.SoftwareNotices -> R.string.software_notices
         Information.PrivacyPolicy -> R.string.privacy_policy_title
+        Information.Doto -> R.string.doto_license
+        Information.IbmPlexMono -> R.string.ibm_plex_license
+        Information.BarlowCondensed -> R.string.barlow_license
     }
     val resources = LocalResources.current
     val noticeResource = when (page) {
         Information.Fraunces -> R.raw.fraunces_ofl
         Information.Instrument -> R.raw.instrument_sans_ofl
         Information.SoftwareNotices -> R.raw.third_party_notices
+        Information.Doto -> R.raw.doto_ofl
+        Information.IbmPlexMono -> R.raw.ibm_plex_mono_ofl
+        Information.BarlowCondensed -> R.raw.barlow_condensed_ofl
         else -> null
     }
     val license by produceState<String?>(null, page, resources) {
@@ -805,6 +863,9 @@ private fun InformationDialog(
                         Spacer(Modifier.height(12.dp))
                         TextButton(onClick = { onInformation(Information.Fraunces) }) { Text(stringResource(R.string.fraunces_license)) }
                         TextButton(onClick = { onInformation(Information.Instrument) }) { Text(stringResource(R.string.instrument_license)) }
+                        TextButton(onClick = { onInformation(Information.Doto) }) { Text(stringResource(R.string.doto_license)) }
+                        TextButton(onClick = { onInformation(Information.IbmPlexMono) }) { Text(stringResource(R.string.ibm_plex_license)) }
+                        TextButton(onClick = { onInformation(Information.BarlowCondensed) }) { Text(stringResource(R.string.barlow_license)) }
                         TextButton(onClick = { onInformation(Information.SoftwareNotices) },
                             modifier = Modifier.heightIn(min = 48.dp).testTag("software_notices_open")) {
                             Text(stringResource(R.string.software_notices))
@@ -876,15 +937,6 @@ private fun LineIcon(
                 val p = Path().apply { moveTo(3*scale,5*scale); lineTo(10*scale,8*scale); lineTo(17*scale,5*scale); lineTo(21*scale,7*scale); lineTo(21*scale,20*scale); lineTo(17*scale,18*scale); lineTo(10*scale,21*scale); lineTo(3*scale,18*scale); close() }
                 outline(p); line(10f,8f,10f,21f); line(17f,5f,17f,18f)
             }
-            Glyph.Collection -> for (x in listOf(3f,14f)) for (y in listOf(3f,14f)) {
-                drawRoundRect(color, point(x,y), Size(7*scale,7*scale), CornerRadius(scale), style = Stroke(1.5f*scale))
-            }
-            Glyph.Settings -> {
-                for ((y, knob) in listOf(5f to 9f,12f to 16f,19f to 7f)) {
-                    line(3f,y,knob-2f,y); line(knob+2f,y,21f,y)
-                    drawCircle(color, 2f*scale, point(knob,y), style = Stroke(1.5f*scale))
-                }
-            }
             Glyph.Bookmark -> {
                 val p = Path().apply { moveTo(6*scale,3*scale); lineTo(18*scale,3*scale); lineTo(18*scale,21*scale); lineTo(12*scale,17*scale); lineTo(6*scale,21*scale); close() }
                 if (filled) drawPath(p,color) else outline(p)
@@ -894,12 +946,6 @@ private fun LineIcon(
             Glyph.Arrow -> { line(5f,12f,19f,12f); line(14f,7f,19f,12f); line(14f,17f,19f,12f) }
             Glyph.Search -> { drawCircle(color,6.2f*scale,point(10f,10f),style=Stroke(1.6f*scale)); line(15f,15f,21f,21f) }
             Glyph.Down -> { line(5f,9f,12f,16f); line(12f,16f,19f,9f) }
-            Glyph.Expand -> {
-                line(4f,9f,4f,4f); line(4f,4f,9f,4f)
-                line(15f,4f,20f,4f); line(20f,4f,20f,9f)
-                line(4f,15f,4f,20f); line(4f,20f,9f,20f)
-                line(15f,20f,20f,20f); line(20f,20f,20f,15f)
-            }
         }
     }
 }

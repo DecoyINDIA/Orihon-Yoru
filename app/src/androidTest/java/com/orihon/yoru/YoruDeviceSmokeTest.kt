@@ -140,7 +140,7 @@ class YoruDeviceSmokeTest {
         compose.onNodeWithTag("nav_settings").performClick().assertIsSelected()
         hideKeyboard()
         compose.onNodeWithText(text(R.string.settings_heading)).assertIsDisplayed()
-        compose.onNodeWithTag("rotation_switch").assertIsDisplayed().assertIsEnabled()
+        compose.onNodeWithTag("rotation_switch").performScrollTo().assertIsDisplayed().assertIsEnabled()
         capture("05-settings-system-light")
         if (Build.VERSION.SDK_INT >= 34) {
             compose.onNodeWithText(text(R.string.open_wallpaper_picker)).performScrollTo().assertIsEnabled()

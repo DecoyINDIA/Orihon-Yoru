@@ -1,5 +1,7 @@
 package com.orihon.yoru.platform
 
+import android.app.KeyguardManager
+import android.app.WallpaperManager
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -13,15 +15,32 @@ import android.service.wallpaper.WallpaperService
 import android.view.SurfaceHolder
 import androidx.core.content.ContextCompat
 import com.orihon.yoru.YoruApplication
+import com.orihon.yoru.core.ClockSettings
 import com.orihon.yoru.core.nextLocalMidnight
+import com.orihon.yoru.core.nextMinute
 import com.orihon.yoru.data.YoruScene
 import java.time.Duration
+import java.time.Instant
 import java.time.ZonedDateTime
 import kotlinx.coroutines.runBlocking
 
 /**
+ * Home shows Orihon's wallpaper clock; a lock-only engine or a shared engine behind the
+ * keyguard shows the artwork alone. Keyguard describes the whole display, so an explicit
+ * Home destination keeps its clock while the phone unlocks (as in Orihon).
+ */
+internal fun showsWallpaperClock(preview: Boolean, flags: Int?, keyguardShowing: () -> Boolean): Boolean = when {
+    preview -> true
+    flags == WallpaperManager.FLAG_SYSTEM -> true
+    flags == WallpaperManager.FLAG_LOCK -> false
+    keyguardShowing() -> false
+    else -> true
+}
+
+/**
  * Visible-only lifecycle adapted from Orihon at d49bd0d978f559fd26abb6ab06570c283563e08f.
- * Yoru draws complete paper scenes, has no animation/clock loop and never stretches artwork.
+ * Yoru draws complete paper scenes and never stretches artwork. While a clock is shown, the
+ * cached artwork is redrawn once per minute; nothing runs while the wallpaper is hidden.
  */
 class YoruWallpaperService : WallpaperService() {
     override fun onCreateEngine(): Engine = PaperEngine()
@@ -30,6 +49,8 @@ class YoruWallpaperService : WallpaperService() {
         private val thread = HandlerThread("Yoru wallpaper").apply { start() }
         private val handler = Handler(thread.looper)
         private val loader = ArtworkLoader(this@YoruWallpaperService)
+        private val clockPainter = ClockPainter(this@YoruWallpaperService)
+        private val keyguard by lazy { getSystemService(KeyguardManager::class.java) }
         @Volatile private var visible = false
         @Volatile private var surfaceReady = false
         @Volatile private var destroyed = false
@@ -37,8 +58,17 @@ class YoruWallpaperService : WallpaperService() {
         private var bitmap: Bitmap? = null
         private var bitmapKey: String? = null
         @Volatile private var failedFrames = 0
+        private var clockColour = ClockPainter.PAPER_EDGE
+        private var clockColourKey: String? = null
+        private var lastScene: YoruScene? = null
+        private var lastFlags: Int? = null
+        private var clockShown = false
         private val frame = Runnable { renderFrame() }
-        private val changes = object : BroadcastReceiver() {
+        private val clockTick = Runnable { redrawClock() }
+        private val appChanges = object : BroadcastReceiver() {
+            override fun onReceive(context: Context, intent: Intent) = requestFrame()
+        }
+        private val systemChanges = object : BroadcastReceiver() {
             override fun onReceive(context: Context, intent: Intent) = requestFrame()
         }
 
@@ -47,19 +77,25 @@ class YoruWallpaperService : WallpaperService() {
             setOffsetNotificationsEnabled(false)
             setTouchEventsEnabled(false)
             val filter = IntentFilter().apply {
-                addAction(ACTION_REFRESH)
                 addAction(Intent.ACTION_TIME_CHANGED)
                 addAction(Intent.ACTION_TIMEZONE_CHANGED)
                 addAction(Intent.ACTION_DATE_CHANGED)
                 addAction(Intent.ACTION_CONFIGURATION_CHANGED)
+                addAction(Intent.ACTION_USER_PRESENT)
+                addAction(Intent.ACTION_SCREEN_ON)
+                addAction(Intent.ACTION_SCREEN_OFF)
             }
-            ContextCompat.registerReceiver(this@YoruWallpaperService, changes, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
+            // These are protected broadcasts; SystemUI can send them from a different UID.
+            ContextCompat.registerReceiver(this@YoruWallpaperService, systemChanges, filter, ContextCompat.RECEIVER_EXPORTED)
+            ContextCompat.registerReceiver(this@YoruWallpaperService, appChanges, IntentFilter(ACTION_REFRESH),
+                ContextCompat.RECEIVER_NOT_EXPORTED)
             registered = true
         }
 
         override fun onVisibilityChanged(isVisible: Boolean) {
             visible = isVisible
             handler.removeCallbacks(frame)
+            handler.removeCallbacks(clockTick)
             if (visible) requestFrame()
         }
 
@@ -85,11 +121,13 @@ class YoruWallpaperService : WallpaperService() {
         override fun onSurfaceDestroyed(holder: SurfaceHolder) {
             surfaceReady = false
             handler.removeCallbacks(frame)
+            handler.removeCallbacks(clockTick)
             super.onSurfaceDestroyed(holder)
         }
 
         private fun requestFrame() {
             handler.removeCallbacks(frame)
+            handler.removeCallbacks(clockTick)
             failedFrames = 0
             if (!destroyed && visible && surfaceReady) handler.post(frame)
         }
@@ -99,6 +137,7 @@ class YoruWallpaperService : WallpaperService() {
             // When that refresh starts, discard the older frame's delayed timer.
             // Requests arriving during this draw must remain queued for later.
             handler.removeCallbacks(frame)
+            handler.removeCallbacks(clockTick)
             if (destroyed || !visible || !surfaceReady) return
             val repository = (application as YoruApplication).repository
             val expectedFlags = currentWallpaperFlags()
@@ -115,7 +154,24 @@ class YoruWallpaperService : WallpaperService() {
                     else -> Duration.between(now.toInstant(), nextLocalMidnight(now).toInstant()).toMillis().coerceAtLeast(1L)
                 }
                 handler.postDelayed(frame, delay)
+                if (outcome.isSuccess) scheduleClockTick()
             }
+        }
+
+        private fun scheduleClockTick() {
+            handler.removeCallbacks(clockTick)
+            if (!clockShown || destroyed || !visible || !surfaceReady) return
+            val now = Instant.now()
+            handler.postDelayed(clockTick, Duration.between(now, nextMinute(now)).toMillis().coerceAtLeast(1L))
+        }
+
+        /** Redraws the already presented scene with the new minute. It never selects artwork. */
+        private fun redrawClock() {
+            handler.removeCallbacks(clockTick)
+            if (destroyed || !visible || !surfaceReady) return
+            val scene = lastScene
+            if (scene == null || currentWallpaperFlags() != lastFlags) return requestFrame()
+            if (postScene(scene, lastFlags)) scheduleClockTick() else requestFrame()
         }
 
         private fun currentWallpaperFlags(): Int? = if (Build.VERSION.SDK_INT >= 34) wallpaperFlags else null
@@ -143,14 +199,28 @@ class YoruWallpaperService : WallpaperService() {
                 // new configuration to its queued frame instead of presenting
                 // this frame on a surface the request did not authorize.
                 if (currentWallpaperFlags() != expectedFlags) return false
+                val clock = (application as YoruApplication).repository.clock.value
+                val art = bitmap
+                val withClock = scene != null && art != null && clock.visible &&
+                    showsWallpaperClock(isPreview, expectedFlags) { keyguard?.isKeyguardLocked == true }
+                if (withClock && clockColourKey != key) {
+                    clockColour = clockPainter.autoColour(art, width, height, loader.placement(requireNotNull(art), width, height, requireNotNull(scene)))
+                    clockColourKey = key
+                }
                 val canvas = surfaceHolder.lockCanvas() ?: return false
                 var drawn = false
                 try {
                     canvas.drawColor(Color.rgb(11, 13, 19))
-                    if (scene != null) bitmap?.let { loader.draw(canvas, it, scene) }
+                    if (scene != null) art?.let { loader.draw(canvas, it, scene) }
+                    if (withClock) clockPainter.draw(canvas, clock, ZonedDateTime.now(), clockColour)
                     drawn = true
                 } finally {
                     surfaceHolder.unlockCanvasAndPost(canvas)
+                }
+                if (drawn) {
+                    lastScene = scene
+                    lastFlags = expectedFlags
+                    clockShown = withClock
                 }
                 return drawn
             } catch (_: Exception) {
@@ -164,7 +234,8 @@ class YoruWallpaperService : WallpaperService() {
             visible = false
             handler.removeCallbacksAndMessages(null)
             if (registered) {
-                unregisterReceiver(changes)
+                unregisterReceiver(systemChanges)
+                unregisterReceiver(appChanges)
                 registered = false
             }
             handler.post { bitmap?.recycle(); bitmap = null; thread.quitSafely() }

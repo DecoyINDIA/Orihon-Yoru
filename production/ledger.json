@@ -326,7 +326,8 @@
       "Actual development probe Gradle build, split-pack installation and AssetManager mounting",
       "Exact49-artwork packaging and validation following publication"
     ],
-    "live_probe": "Exacta2563af passed one real public-picker/ownership/frame/destination/outside-replacement scenario and one surface-parser guard. Preview did not consume history; Home held during Lock changes; explicit Today presented; outside replacement paused the real worker. This establishes the tested separate-surface topology only."
+    "live_probe": "Exacta2563af passed one real public-picker/ownership/frame/destination/outside-replacement scenario and one surface-parser guard. Preview did not consume history; Home held during Lock changes; explicit Today presented; outside replacement paused the real worker. This establishes the tested separate-surface topology only.",
+    "orihon_interface_port": "2026-12-06: Orihon's folded-paper components, paper bottom tabs and unified Settings (pinned live Home clock preview, clock layout/typeface/date and advanced options, live-wallpaper picker, daily rotation, About) with Yoru's own palette and logo. Live wallpaper draws a minute-accurate clock on Home only; lock and static wallpapers stay artwork-only. Local evidence: core 38/38 and new clock JVM tests pass; lint 0 errors; debug, test APK build; API34 emulator smoke 8/9 with the privacy-policy check failing on a Windows CRLF asset checkout. Six RotationStoreTest failures reproduce on unmodified HEAD on this Windows host. Hosted CI and physical-device clock checks remain pending."
   },
   "test_results": {
     "latest_completed_hosted_run": {

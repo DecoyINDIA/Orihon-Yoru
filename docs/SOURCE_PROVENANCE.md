@@ -27,3 +27,17 @@ benchmark and is not counted as Yoru production art.
 No global software licence was found in the inspected source tree. This work is
 performed for its repository owner; no new open-source licence is asserted.
 
+## Interface port from Orihon (6 December 2026)
+
+Read-only source: `DecoyINDIA/orihon` at `020d130894a7f34719d9772a1e10be356f367240`.
+
+- Folded-paper interface modifiers, paper actions, paper bottom tabs and the
+  unified Settings row, choice and heading components, with Yoru's own night
+  palette tokens. Orihon's colour palette and logo were not copied.
+- The navigation and action vector icons `nav_today`, `nav_year_book`,
+  `nav_settings`, `settings_expand`, `paper_apply` and `paper_expand`.
+- Wallpaper clock settings, formatter, layout geometry and the Fraunces Soft,
+  Doto, IBM Plex Mono Medium and Barlow Condensed Medium font files with their
+  SIL Open Font License texts and source records in `app/src/main/res/raw`.
+  Yoru artworks have no subject masks, so Orihon's behind-the-paper depth
+  solver and subject framing were not ported; the clock is drawn in front.

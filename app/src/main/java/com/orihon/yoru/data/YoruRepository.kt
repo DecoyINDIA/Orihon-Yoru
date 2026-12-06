@@ -1,6 +1,7 @@
 package com.orihon.yoru.data
 
 import android.content.Context
+import com.orihon.yoru.core.ClockSettings
 import com.orihon.yoru.core.RotationEngine
 import com.orihon.yoru.core.RotationResult
 import com.orihon.yoru.core.RotationStatus
@@ -45,9 +46,14 @@ class YoruRepository(context: Context) {
     private var corrupt = false
     private val mutableState = MutableStateFlow(AppState())
     val state: StateFlow<AppState> = mutableState.asStateFlow()
+    private val clockStore = ClockStore(this.context)
+    private val mutableClock = MutableStateFlow(ClockSettings())
+    /** The live wallpaper clock shown on Home. Static wallpapers stay artwork-only. */
+    val clock: StateFlow<ClockSettings> = mutableClock.asStateFlow()
 
     init {
         scope.launch {
+            mutableClock.value = clockStore.read()
             mutex.withLock {
                 try {
                     scenes = readCatalogue(this@YoruRepository.context)
@@ -71,6 +77,18 @@ class YoruRepository(context: Context) {
             }
             RotationScheduler.ensureScheduled(this@YoruRepository.context, schedulingRequired())
         }
+    }
+
+    /** Saves the clock and redraws a visible live wallpaper. Returns false if it was not saved. */
+    suspend fun setClock(value: ClockSettings): Boolean {
+        ready.await()
+        val next = value.normalized()
+        val saved = withContext(Dispatchers.IO) { runCatching { clockStore.write(next) }.getOrDefault(false) }
+        if (saved) {
+            mutableClock.value = next
+            YoruWallpaperService.refresh(context)
+        }
+        return saved
     }
 
     suspend fun markWelcomed(): Result<Unit> = change { copy(welcomed = true) }
