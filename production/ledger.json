@@ -4,31 +4,31 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-04 15:13:44 UTC",
+  "updated_at_utc": "2026-12-08 14:49:40 UTC",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
-  "record_scope": "54 artworks accepted and validated in the shared workspace;49 published at54285ff. This recovery checkpoint publishes status only. The repository catalogue remains the49-artwork source until Batch009 assets are committed.",
+  "latest_verified_remote_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
+  "record_scope": "Current checkout and fetched main contain 49 accepted published artworks. Earlier 54-work workspace records and 411–430 candidate records are historical; those files are absent from this checkout and fetched main. Local studies remain provisional or rejected.",
   "progress": {
     "target_artwork_count": 730,
-    "accepted_artwork_count": 54,
-    "technically_validated_artwork_count": 54,
-    "integrated_source_artwork_count": 54,
+    "accepted_artwork_count": 49,
+    "technically_validated_artwork_count": 49,
+    "integrated_source_artwork_count": 49,
     "published_artwork_count": 49,
-    "remaining_artwork_count": 676,
+    "remaining_artwork_count": 681,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 48,
+    "new_accepted_artwork_count": 43,
     "new_artwork_count_published": 43,
-    "staged_accepted_artwork_count": 5,
-    "total_accepted_in_workspace": 54,
-    "remaining_in_workspace": 676,
-    "provisional_artwork_count": 15,
+    "staged_accepted_artwork_count": 0,
+    "total_accepted_in_workspace": 49,
+    "remaining_in_workspace": 681,
+    "provisional_artwork_count": null,
     "new_generated_attempt_count": 114,
     "new_rejected_attempt_count": 51,
     "recorded_rejected_attempt_count_all_mandates": 66,
-    "attempt_count_scope": "114 completed v4 attempts = 48 new accepted originals + 51 rejected attempts + 15 provisional candidates. Six retained originals are additional. Only49 artworks are published.",
-    "count_scope": "54 locally accepted/integrated/validated;49 fetched-verified published and present in the repository catalogue. Fifteen416–430 candidates remain provisional.",
-    "reviewed_candidates_pending_final_validation": 10,
+    "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them.",
+    "count_scope": "49 accepted and published in the present checkout. Studies in untracked staging are not accepted; their count and historical attempts are not reconciled into the old totals.",
+    "reviewed_candidates_pending_final_validation": null,
     "published_source_artwork_count": 49
   },
   "approved_artworks": [
@@ -80,12 +80,7 @@
     "407",
     "408",
     "409",
-    "410",
-    "411",
-    "412",
-    "413",
-    "414",
-    "415"
+    "410"
   ],
   "completed_batch_records": [
     {
@@ -244,25 +239,12 @@
     }
   ],
   "latest_published_v4_batch": "v4-008",
-  "latest_completed_artistic_batch": "v4-009",
+  "latest_completed_artistic_batch": "v4-008 (latest available published batch; v4-009 historical files missing)",
   "current_batch": {
-    "id": "v4-009",
-    "status": "accepted_integrated_validated_frozen_publication_blocked_by_workspace",
-    "accepted_scene_ids": [
-      "411",
-      "412",
-      "413",
-      "414",
-      "415"
-    ],
-    "accepted_count": 5,
-    "generated_attempt_count": 15,
-    "rejected_attempt_count": 10,
-    "provisional_count": 0,
-    "remote_commit": null,
-    "local_publication_inventory_sha256": "6e87f9d7c1f84704de912eb1ce16055288261f27aeaa8ca5fce9c3a4e743f1e3",
-    "publication_check_sha256": "2232de6c81c571590a90e26814c1b13bcbe26cae18f5aaba1a33bd308bb12bf0",
-    "scope": "Accepted54-work workspace package is frozen;49-artwork main catalogue remains unchanged by this status checkpoint."
+    "id": "unassigned",
+    "status": "studies_provisional_no_accepted_batch",
+    "accepted_count": 0,
+    "scope": "411–430 are absent from this checkout; see recovery checkpoint. No current artwork batch is ready for publication."
   },
   "next_artwork_batch": {
     "id": "v4-010",
@@ -276,17 +258,17 @@
     "attempts": 8,
     "rejected": 3,
     "provisional": 5,
-    "status": "two_individual_reviews_and_independent_collection_review_passed_root_collection_review_pending",
+    "status": "historical_workspace_only_files_absent",
     "creator_handoff_sha256": "d7cf31b1ecd553dd8f8af0fa4b9cf076e7a08c200a9814a6351cff9254affe89",
     "input_manifest_sha256": "a8cad2c138966cfbac980cbcf5f262c8385fe9eee732d54b265965a1dfb0dae3",
     "independent_individual_review_sha256": "235adec408e8f4ccbb01054808172cadd6ccc8350271299011a1c44a575b4ba8",
     "independent_collection_review_sha256": "a37770f1372baa062e4e81def9569a720a8fff8386e1ed533e34dfb85f4bc2b1",
-    "collection_scope": "Frozen54 accepted +5 provisional overlay; independent6overviews/50selectedpairs actually viewed; no root collection-view claim yet."
+    "collection_scope": "Historical earlier workspace only; candidate files absent from present checkout."
   },
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
+    "last_refreshed_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
     "owner_directives_sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -388,8 +370,8 @@
       "status": "blocked_incomplete_collection",
       "required": 730,
       "committed_approved": 49,
-      "workspace_approved": 54,
-      "selected_source_approved": 54
+      "workspace_approved": 49,
+      "selected_source_approved": 49
     },
     "physical_device": "unavailable",
     "release_approved": false,
@@ -429,7 +411,7 @@
       "id": "V4-B001",
       "status": "open",
       "scope": "collection",
-      "description": "676 further accepted originals are needed beyond54 accepted/validated in the workspace.49 are published; the next five-asset batch is frozen but its upload was interrupted. Fifteen later candidates remain provisional."
+      "description": "681 further accepted originals are required beyond the 49 published works in this checkout. Earlier 411–430 files are absent; local studies are unapproved."
     },
     {
       "id": "V4-B002",
@@ -464,8 +446,9 @@
     {
       "id": "V4-ENV-20261204",
       "kind": "external_execution_infrastructure",
-      "description": "Filesystem execution and image inspection are blocked by the unavailable workspace. Remote checkpoint publication remains available; original artwork uploads, source verification, local build preparation and further actual-image review require restoration of workspace access.",
-      "owner_approval_required": false
+      "description": "Earlier workspace HTTP 502 outage is historical; filesystem and image inspection are available in the current session.",
+      "owner_approval_required": false,
+      "status": "resolved_historical"
     }
   ],
   "privacy_and_release": {
@@ -479,13 +462,13 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
+    "latest_verified_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
     "latest_artwork_receipt": "production/checkpoints/v4-009-interrupted-upload.json",
     "engineering_publication": "3db2284_fetched_and_byte_verified",
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
     "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
     "live_fixture_correction": "ae65215_published_and_fetched_verified",
-    "current_art_batch": "v4-009_local_validated_workspace_unavailable",
+    "current_art_batch": "no_accepted_batch_ready; historical v4-009 assets absent",
     "live_fixture_receipt": "production/receipts/engineering-lock-fixture-ae65215.json",
     "ui_correction": "833dfcf_published_and_fetched_verified_exact_API26_passed_API36_smoke_environment_rejected",
     "ui_receipt": "production/receipts/engineering-ui-833dfcf.json",
@@ -496,16 +479,16 @@
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Recover the workspace; verify frozen009 files and saved upload receipt before retrying pending operations. Refresh main and owner directives. Publish the exact009 art whitelist plus required prior metadata, current ledger/batch/evidence; lease against the new current branch and fetch-verify every changed byte. Finish root010 collection views, then independently integrate/validate59 only if they pass. Review and publish the revised delivery-probe source; execute and assess real hosted Android construction and installation. Continue root011 review and012 fresh review without counting provisional work.",
+  "next_action": "Independently review exact selected study masters and derivatives, crop simulations and collection neighbors; integrate and publish only qualifying batches. Recover missing 411–430 if available. Continue engineering and release verification in parallel as available.",
   "execution": {
     "background_execution_claimed": false,
-    "unavoidable_environment_blocker": true,
-    "runtime_outage": "Workspace remains unavailable after bounded independent read-only recovery attempts; exec-server capability handshake returnsHTTP502 before process creation. GitHub remains reachable for this compact checkpoint.",
-    "resume": "Recover the workspace; verify frozen009 files and saved upload receipt before retrying pending operations. Refresh main and owner directives. Publish the exact009 art whitelist plus required prior metadata, current ledger/batch/evidence; lease against the new current branch and fetch-verify every changed byte. Finish root010 collection views, then independently integrate/validate59 only if they pass. Review and publish the revised delivery-probe source; execute and assess real hosted Android construction and installation. Continue root011 review and012 fresh review without counting provisional work."
+    "unavoidable_environment_blocker": false,
+    "workspace_status": "Available in this session; prior HTTP 502 outage is historical.",
+    "resume": "Independently review exact selected study masters and derivatives, crop simulations and collection neighbors; integrate and publish only qualifying batches. Recover missing 411–430 if available. Continue engineering and release verification in parallel as available."
   },
   "active_creation": {
-    "status": "completed_creator_batches_await_review",
-    "scope": "Batch012 creator complete; no additional unfinished generation set counted."
+    "status": "local_studies_provisional_or_rejected",
+    "scope": "No local study has been accepted in this recovery session."
   },
   "published_approved_artworks": [
     "001",
@@ -601,11 +584,13 @@
     "published_count": 49,
     "ids_411_430": "not present in this checkout or fetched main; historical status only",
     "generation_proof": "Resolved: explicit 9:20 canvas request produced native 841x1870; isolated provisional validation and development packaging passed. Five local studies await independent review; none accepted or published.",
-    "next_action": "Review local candidate studies independently; 432 first attempt rejected and alternate is unapproved. Preserve files and recover missing 411–430 if available.",
+    "next_action": "Independently review exact selected study masters and derivatives, crop simulations and collection neighbors; integrate and publish only qualifying batches. Recover missing 411–430 if available. Continue engineering and release verification in parallel as available.",
     "followup_checkpoint": "production/checkpoints/2026-12-08-native-pipeline-proof.json",
     "creator_study_checkpoint": "production/checkpoints/2026-12-08-collection-study-review.json",
     "latest_study_checkpoint": "production/checkpoints/2026-12-08-orrery-study.json",
     "local_study_archive": "production/staging/2026-12-08-artwork-studies (untracked, not published; manifest binds hashes and prompts)",
-    "owner_generation_update": "Owner requested generation without review for now, more origami emphasis and repetition checks; see production/checkpoints/2026-12-08-generation-437-441.json. Generated candidates remain local and unpublished."
-  }
+    "owner_generation_update": "Owner requested generation without review for now, more origami emphasis and repetition checks; see production/checkpoints/2026-12-08-generation-437-441.json. Generated candidates remain local and unpublished.",
+    "latest_comparison_checkpoint": "production/checkpoints/2026-12-08-pangolin-comparison.json"
+  },
+  "historical_scope_notice": "Completed batch records, older test results, blockers and staging claims below describe earlier workspaces or commits unless a later recovery checkpoint explicitly verifies them for the present checkout."
 }

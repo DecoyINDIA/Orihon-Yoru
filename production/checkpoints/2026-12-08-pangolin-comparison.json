@@ -1,0 +1,28 @@
+{
+  "kind": "creator_artwork_comparison",
+  "base_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
+  "published_count": 49,
+  "newly_accepted": 0,
+  "original": {
+    "path": "production/staging/2026-12-08-artwork-studies/435/master.png",
+    "sha256": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d",
+    "native_dimensions": [
+      841,
+      1870
+    ]
+  },
+  "alternative": {
+    "path": "production/staging/2026-12-08-artwork-studies/435-attempt2/master.png",
+    "sha256": "2589f2d58a3b0ac2b33ef484d6a0c62b004873b38465315797f90218724d1394",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "prompt": "Use case: stylized-concept. Create a single original full-bleed portrait 9:20 wallpaper with a native canvas of 900 by 2000. At night, viewed intimately from ground level beneath a wind-carved stone overhang, an origami pangolin uncurls beside a shallow rain pool. Its distinctive overlapping scales are individual folded paper flaps with visible turned edges; one delicate folded forepaw touches the water, its reflection fragmented in narrow paper ripples. The animal is lit by a small wedge of moonlight from outside the shelter, against deep ink-blue shadow; the desert beyond appears only as a distant sliver. The scene conveys cautious relief after rain, not an illustration of danger. Compose asymmetrically with breathing room around the silhouette, quiet darkness near the top for a phone clock, and foreground/middle/background separation through actual paper layers. Sophisticated restrained palette; tactile paper construction rather than smooth sculpted polygons. No text, symbols, borders, mockups, collages or watermark."
+  },
+  "comparison_path": "production/staging/2026-12-08-artwork-studies/435-attempt2/comparison.png",
+  "comparison": "Viewed the two actual images side by side. The original has a complete curled silhouette, coherent drinking gesture, layered desert context and more distance around the subject. The alternative has larger, clearer overlapping paper scales, a more intimate viewpoint and paper-like ripples, but clips the animal at the left edge, compresses the scene and gives the paw an awkward gesture. Both leave substantial upper clock space; narrow-crop and device behavior are not established by this comparison. The original contributes a warm desert setting, while the alternative adds a cooler sheltered view; collection diversity still needs independent comparison. The alternative does not improve the whole composition and is rejected.",
+  "decision": "Original remains provisional, not accepted. Original needs independent review of the exact master, derivatives, crop simulations and collection neighbors, plus technical and integration gates. Alternative is rejected and adds no count. No physical-device review is claimed.",
+  "benchmark": "Lighthouse 013 actual master viewed in the previous turn and its protected SHA-256 verified in this turn. Railway reference pixels not inspected.",
+  "next_action": "Review the exact original and derivatives independently; if artistic quality falls short, hold it rather than accepting based on attempt count. Continue with other subjects."
+}
