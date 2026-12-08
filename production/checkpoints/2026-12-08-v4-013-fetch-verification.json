@@ -1,0 +1,19 @@
+{
+  "kind": "fetched_batch_integrity_check",
+  "date_utc": "2026-12-08T15:21:02.036357+00:00",
+  "batch_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+  "fetched_commit": "71eca58456eb039313fdb1f6fb82f8cf1d140297",
+  "batch_record": "production/checkpoints/2026-12-08-goal-v4-013.json",
+  "ids": [
+    "431",
+    "434",
+    "435",
+    "436",
+    "437",
+    "442"
+  ],
+  "verification": "Compared all 36 recorded per-artwork files with fetched origin/main. The 18 PNG/WebP files match remote Git blobs byte-for-byte and match the recorded SHA-256. The 18 JSON/text worktree files match recorded SHA-256 and their remote Git blobs match their LF-normalized worktree bytes. Initial direct comparison of text hashes differed due to Windows CRLF; no content mismatch remained after accounting for Git normalization.",
+  "validation": "Local production validator reported 55 approved, 0 provisional, 0 errors, 675 remaining; catalogue SHA-256 a6e0a5c1e3092b57e02aa7cc2a377fc922abe018e6539917e4649136425d835f. This does not independently recertify aesthetics or physical-device behavior.",
+  "identity_note": "Published 442 is The Silent Bellows. The unrelated provisional tidal horseshoe crab has no assigned ID; its local staging folder name is historical.",
+  "release_ready": false
+}
