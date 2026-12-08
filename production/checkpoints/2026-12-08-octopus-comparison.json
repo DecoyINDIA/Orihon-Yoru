@@ -1,0 +1,36 @@
+{
+  "kind": "creator_comparison_hold",
+  "date_utc": "2026-12-08T15:04:25.643463+00:00",
+  "base_commit": "9c1e54d68fbfc13336569e3ae7dc283f56e9bc76",
+  "published_count": 49,
+  "newly_accepted": 0,
+  "subject": "folded octopus and diving bell",
+  "actual_images_compared": [
+    "production/staging/2026-12-08-artwork-studies/432/master.png",
+    "production/staging/2026-12-08-artwork-studies/432-attempt2/master.png",
+    "production/staging/2026-12-08-artwork-studies/432-attempt3/master.png",
+    "production/staging/2026-12-08-artwork-studies/432-attempt4/master.png"
+  ],
+  "comparison_panel": "production/staging/2026-12-08-artwork-studies/432-attempt4/comparison.png",
+  "first_and_second": "First: stronger detail in bell interior but polygon-like octopus, crowded threshold and poor focal craft. Second: cleaner scene, larger expressive curling paper arms and more clock space; octopus mantle still reads as facets and doorway dominates. Original first attempt remains rejected.",
+  "closeup": {
+    "sha256": "505644266c856b6ddf2f640269800ad5055fb9f84385a58b34884c4a052bd0f2",
+    "native_dimensions": [
+      897,
+      1752
+    ],
+    "prompt": "Use case: stylized-concept. A single original full-bleed 9:20 portrait night wallpaper, native canvas 900 by 2000. Under midnight sea, an origami octopus is the clear main subject: viewed close from slightly above, it reaches one carefully folded arm into a small abandoned diving bell's open porthole, while other curled arms anchor it to layered paper seabed. Construct its mantle from visibly overlapping folded sheets with a purposeful folded seam and pleated arm bases; each arm is a ribbon of folded paper with turned edges, no triangular polygon mesh. Frame the creature larger than the bell, whose weathered paper rim is only partly visible at one side; torn-paper seaweed in the foreground and dim receding layers imply depth. The mood is quiet curiosity and loneliness, with restrained blue-black, muted jade, and one subtle warm reflected light in the opening. An expansive dark upper quarter for a clock. Sophisticated low-light paper art, strong silhouette and generous room for device cropping. No text, numbers, logos, borders, collage, phone mockups or watermark.",
+    "assessment": "Stronger folded mantle, tangible curling paper arms and intimate gesture; scale and the porthole create more intrigue than the second version. The foreground and bell crowd both side edges and its native ratio is 0.512, outside the 9:20 master validation tolerance. A 9:20 crop would remove side detail; no crop or independent review was performed. Hold despite artistic strength."
+  },
+  "wide_alternative": {
+    "sha256": "fe25629c02a01df2fb98e1e13e2d988dfeb9a7b3b5fd1ae30c4fb2577ebcd50f",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "prompt": "Create one original full-bleed night wallpaper on a native portrait canvas EXACTLY 841 pixels wide and 1870 pixels tall, aspect ratio 9:20. In deep dark sea a curious folded-paper octopus investigates a small old diving bell, reaching a single folded arm toward its open circular porthole. Medium-wide oblique view: keep the complete octopus silhouette and the porthole comfortably within the central two-thirds of the canvas, with dark water around both sides and a quiet dark upper third for the lock-screen clock. Build the octopus mantle from clearly overlapping folded paper flaps and the curling arms from folded paper ribbons with visible edges and pleated joins; not a polygon mesh. Foreground torn-paper sea grasses and receding layered seabed create a sense of scale and depth. Muted midnight indigo and dark jade with a tiny warm light inside the bell; quiet wonder and loneliness, tactile paper shadows. No text, digits, borders, logos, collage, phone mockups or watermark.",
+    "assessment": "9:20 output and quieter clock region offer a more practical wallpaper frame, with a readable exploratory gesture and warm focal point. It gives the octopus a smaller presence and conspicuous cartoon eyes; the bell and left arms still approach the frame edge. It lacks the closeup's intimacy and paper craft, and does not improve on it. Reject as an alternative."
+  },
+  "collection_diversity": "Underwater setting would add a distinctive setting, but comparisons to actual published neighbors have not been performed in this assessment; similarities cannot be ruled out.",
+  "decision": "Hold the concept, no acceptance or publication. Further attempts only if a specific way to preserve the closeup's paper craft and gesture while resolving framing emerges. Obtain independent exact-pixel review, derivatives, crops, collection comparison and all technical gates before any acceptance. Previous candidates and new attempts remain local and untracked; railway reference pixels not inspected."
+}
