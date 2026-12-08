@@ -1,0 +1,126 @@
+{
+  "kind": "visual_review_checkpoint",
+  "date_utc": "2026-12-08T14:40:06.277862+00:00",
+  "base_commit": "e3c91dd",
+  "scope": "Native masters 437\u2013441 visually inspected; file hashes and byte counts checked against generation checkpoint. Derivative pixels, device crops and collection neighbors not inspected in this review.",
+  "reviewer_independence": "This review is not represented as an independent second reviewer; no independent pixel review of this batch is evidenced.",
+  "publication_decision": "No candidates accepted or published. Promising candidates require independent pixel review, derivative/crop and collection comparison, integration and technical validation before acceptance.",
+  "candidates": [
+    {
+      "temporary_id": "437",
+      "master_pixels_inspected": true,
+      "review_decision": "promising_pending_review",
+      "observations": "Strong folded whale and layered sea; restrained night palette and generous clock space. The realistic splash and moon weaken paper coherence; the whale approaches the right edge and needs crop inspection.",
+      "files": {
+        "master.png": {
+          "sha256": "aee92260c42f53aed108b2501834f9f434aa06c80c05494a8a11b71cb99469a2",
+          "bytes": 2053598,
+          "matches_generation_checkpoint": true
+        },
+        "thumbnail.webp": {
+          "sha256": "d5499b9345da4b01b84427eaadbdb98b101ea49cfdb5ba727f20bbf7b683973b",
+          "bytes": 60076,
+          "matches_generation_checkpoint": true
+        },
+        "wallpaper.webp": {
+          "sha256": "2dfc502a13f9e820891db37a5c80e321df45122966283ce7c22f91ba8edfa5eb",
+          "bytes": 1310750,
+          "matches_generation_checkpoint": true
+        }
+      }
+    },
+    {
+      "temporary_id": "438",
+      "master_pixels_inspected": true,
+      "review_decision": "hold",
+      "observations": "Warm, layered library and a clear spiral, but its main architecture and books read largely as conventional objects with faceted surfaces; the tiny crane does not establish folded construction as the focal subject.",
+      "files": {
+        "master.png": {
+          "sha256": "ce97d2c9a68e5abe352f3d3b70c0155747600d40458eafd34a9580ee2acda93e",
+          "bytes": 1899978,
+          "matches_generation_checkpoint": true
+        },
+        "thumbnail.webp": {
+          "sha256": "eb81563e5cc2b1d8e57904af49c4c5bc3b4d60b1a13448b552ada874bec59626",
+          "bytes": 67442,
+          "matches_generation_checkpoint": true
+        },
+        "wallpaper.webp": {
+          "sha256": "07950ed0e538a355df2da9a30f303a269395d4e8ccc53e406616aef1d29fbe1b",
+          "bytes": 1343824,
+          "matches_generation_checkpoint": true
+        }
+      }
+    },
+    {
+      "temporary_id": "439",
+      "master_pixels_inspected": true,
+      "review_decision": "hold",
+      "observations": "Attractive depth and an isolated paper boat, but the boat is very small and the prominent ice reads as faceted geometry rather than meaningful folded-paper craft. Large bright shelf could compete with a clock.",
+      "files": {
+        "master.png": {
+          "sha256": "91b0b6b09c45ca33f5d590fff77ed147d18bee9f9657b44f3ab00becf012cb08",
+          "bytes": 2198342,
+          "matches_generation_checkpoint": true
+        },
+        "thumbnail.webp": {
+          "sha256": "2d875cfbec19d78e3b18cf18c0739028e388163fee141450eff6a531fc34230a",
+          "bytes": 71544,
+          "matches_generation_checkpoint": true
+        },
+        "wallpaper.webp": {
+          "sha256": "584f4b79e5848a833247ed4d3b78afdd89777212cd5f73a8cae07bcbd1b37e21",
+          "bytes": 1513206,
+          "matches_generation_checkpoint": true
+        }
+      }
+    },
+    {
+      "temporary_id": "440",
+      "master_pixels_inspected": true,
+      "review_decision": "promising_pending_review",
+      "observations": "Distinctive folded pitcher shape, convincing paper edges and a dark bog palette; the repeated plants and realistic water droplets deserve comparison with collection neighbors. Check crops and dark-screen readability.",
+      "files": {
+        "master.png": {
+          "sha256": "0b1c5b0e8ca2241569019e11ccfc8414d1fbb6218330018c19cf18c62a8abc42",
+          "bytes": 2164920,
+          "matches_generation_checkpoint": true
+        },
+        "thumbnail.webp": {
+          "sha256": "bf2ff06a5c0267304331b0399e461431fba23c1bdcac6104279acab70f9e600b",
+          "bytes": 71220,
+          "matches_generation_checkpoint": true
+        },
+        "wallpaper.webp": {
+          "sha256": "760516f1473af1291b6488142548ee0dc47bc6e874724b424385a7ee77a1b9f2",
+          "bytes": 1465050,
+          "matches_generation_checkpoint": true
+        }
+      }
+    },
+    {
+      "temporary_id": "441",
+      "master_pixels_inspected": true,
+      "review_decision": "hold",
+      "observations": "Atmospheric mountain depth and folded foliage, but the cable car hangs above a separate rail track, leaving the central transport mechanism visually confused; the station reads more as miniature architecture than folded paper.",
+      "files": {
+        "master.png": {
+          "sha256": "77acfa1cab7d75bc2a501e2d46782a1168a2e36ccfc8431d4e03982db22b3904",
+          "bytes": 2272702,
+          "matches_generation_checkpoint": true
+        },
+        "thumbnail.webp": {
+          "sha256": "82a9cd54beee488ddf61b4f3e352195db2e02d8f40c1ec9742c37bf21870200f",
+          "bytes": 71218,
+          "matches_generation_checkpoint": true
+        },
+        "wallpaper.webp": {
+          "sha256": "3addbc94b303edc9cda5da57c1715a5bb82e8f8cc09e2eebd05c2fca2d3f6e89",
+          "bytes": 1596638,
+          "matches_generation_checkpoint": true
+        }
+      }
+    }
+  ],
+  "next_action": "Obtain independent visual review of promising candidates 437 and 440 including actual derivatives, crops and collection neighbors; address held candidates or reject them. Publish only a qualifying verified batch."
+}
