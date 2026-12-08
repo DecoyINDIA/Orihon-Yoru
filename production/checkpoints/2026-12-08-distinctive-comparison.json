@@ -1,0 +1,20 @@
+{
+  "kind": "art_direction_comparison_checkpoint",
+  "date": "2026-12-08",
+  "base_commit": "3a56bf7",
+  "published_count": 49,
+  "new_accepted_count": 0,
+  "owner_direction": "Owner rejected the pitcher-plant artwork and directed production to move on. Both 440 studies are rejected and must not be integrated.",
+  "benchmark": "Actually viewed artwork/013/master.png: broad quiet sky, readable folded lighthouse, framing roots and restrained narrative. Railway reference image was not inspected in this session.",
+  "whale_comparison": {
+    "original_sha256": "aee92260c42f53aed108b2501834f9f434aa06c80c05494a8a11b71cb99469a2",
+    "alternative_sha256": "859d3c2640ceee99fec22233a70f2938d8e3bca709f64a7309178feb2cc4efac",
+    "alternative_path": "production/staging/2026-12-08-artwork-studies/437-attempt2/master.png",
+    "comparison_path": "production/staging/2026-12-08-artwork-studies/437-attempt2/comparison.png",
+    "dimensions": [841, 1870],
+    "prompt": "A giant origami whale passes silently just below the dark sea surface, viewed diagonally from beneath: its immense pleated belly recedes into black depth while a single small folded paper boat on the surface far above gives a fragile sense of scale. The sea is layered torn and folded indigo paper; slivers of faint moonlight pass through the seams. Strong tangible paper construction with folded edges, not faceted 3D geometry. Asymmetrical composition, deep emotional stillness and isolation, restrained indigo and bone, quiet dark upper third for a lock-screen clock. Portrait 9:20, no realistic water splashes, lettering, borders, mockups, collage or watermark.",
+    "actual_side_by_side_creator_assessment": "Alternative is stronger: the tiny boat and submerged whale create a more intimate scale relationship; paper sea and moon cohere better than the original's realistic splash and lunar disc. Its less complete whale silhouette and very dark lower half sacrifice legibility and the original's energetic breaching gesture; the moon could conflict with clock content and the cropped left whale edge needs actual crop testing. It adds a quieter underwater viewpoint, although collection-neighbor review remains outstanding. Original rejected in favor of this provisional alternative, not counted as a second artwork.",
+    "status": "provisional only; creator assessment is not independent pixel review. Exact master still requires independently reviewed pixels, derivative and device-crop assessment, collection comparison, technical validation and integration before acceptance."
+  },
+  "next_action": "Continue with different subjects. Independently review the exact whale alternative and its derivatives and crops, compare collection neighbors, and hold it if it falls short. Preserve all staging files; none of the studies are published."
+}
