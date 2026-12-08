@@ -17,17 +17,17 @@ from validate_production import ROOT, TARGET_ARTWORKS, sha256, validate, validat
 class CatalogueTest(unittest.TestCase):
     def test_source_import_matches_preserved_historical_manifest(self):
         self.assertEqual(parse(ROOT / 'catalogue/source-catalogue.txt'),
-                         json.loads((ROOT / 'catalogue/legacy-366.json').read_text()))
+                         json.loads((ROOT / 'catalogue/legacy-366.json').read_text(encoding='utf-8')))
 
     def test_current_collection_is_open_and_has_the_new_release_target(self):
-        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text(encoding='utf-8'))
         scenes, errors = validate_catalogue(catalogue)
         self.assertEqual(errors, [])
         self.assertEqual(catalogue['expected_artworks'], 730)
         self.assertTrue(all(not scene['leap_day_only'] for scene in scenes))
 
     def test_duplicate_identity_or_exclusive_date_is_rejected(self):
-        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text(encoding='utf-8'))
         catalogue['scenes'].append(dict(catalogue['scenes'][0]))
         self.assertTrue(any('duplicate scene identity' in e for e in validate_catalogue(catalogue)[1]))
         catalogue['scenes'].pop()
@@ -35,7 +35,7 @@ class CatalogueTest(unittest.TestCase):
         self.assertTrue(any('date-exclusive' in e for e in validate_catalogue(catalogue)[1]))
 
     def test_category_ids_cannot_be_fractional_or_boolean(self):
-        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text())
+        catalogue = json.loads((ROOT / 'catalogue/catalogue.json').read_text(encoding='utf-8'))
         for invalid in (1.5, True, '1.5', 0, '00'):
             catalogue['scenes'][0]['category_id'] = invalid
             self.assertTrue(any('category identity' in e for e in validate_catalogue(catalogue)[1]), invalid)
@@ -44,10 +44,10 @@ class CatalogueTest(unittest.TestCase):
             self.assertEqual(validate_catalogue(catalogue)[1], [])
 
     def test_missing_source_row_is_rejected(self):
-        lines = (ROOT / 'catalogue/source-catalogue.txt').read_text().splitlines()
+        lines = (ROOT / 'catalogue/source-catalogue.txt').read_text(encoding='utf-8').splitlines()
         with tempfile.TemporaryDirectory() as name:
             path = Path(name) / 'source.txt'
-            path.write_text('\n'.join(line for line in lines if not line.startswith('013\t')))
+            path.write_text('\n'.join(line for line in lines if not line.startswith('013\t')), encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'IDs'):
                 parse(path)
 

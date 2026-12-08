@@ -174,13 +174,26 @@ class SimilarityReviewTest(unittest.TestCase):
                 similarity.write_review(self.output, self.root)
         self.assertFalse(self.output.exists())
 
-    def test_report_cannot_write_into_artwork_or_follow_an_output_symlink(self):
+    def symlink_or_skip(self, link, target):
+        try:
+            link.symlink_to(target)
+        except OSError as error:
+            if getattr(error, 'winerror', None) == 1314:
+                self.skipTest('Windows account lacks permission to create symlinks')
+            raise
+
+    def test_report_cannot_write_into_artwork(self):
         self.seed_one()
         before = self.source_hashes()
         with self.assertRaisesRegex(ValueError, 'subdirectory of build/reports'):
             similarity.write_review(self.root / 'artwork/001', self.root)
+        self.assertEqual(before, self.source_hashes())
+
+    def test_report_cannot_follow_an_output_symlink(self):
+        self.seed_one()
+        before = self.source_hashes()
         self.output.mkdir(parents=True)
-        (self.output / 'similarity.json').symlink_to(self.root / 'artwork/001/metadata.json')
+        self.symlink_or_skip(self.output / 'similarity.json', self.root / 'artwork/001/metadata.json')
         with self.assertRaisesRegex(ValueError, 'outputs must not be symlinks'):
             similarity.write_review(self.output, self.root)
         self.assertEqual(before, self.source_hashes())
@@ -190,7 +203,7 @@ class SimilarityReviewTest(unittest.TestCase):
         asset = self.root / 'artwork/001/wallpaper.webp'
         actual = asset.with_name('other.webp')
         asset.rename(actual)
-        asset.symlink_to(actual)
+        self.symlink_or_skip(asset, actual)
         with self.assertRaisesRegex(ValueError, 'must not be a symlink'):
             similarity.write_review(self.output, self.root)
 
