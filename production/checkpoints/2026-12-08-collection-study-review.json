@@ -1,0 +1,27 @@
+{
+  "kind": "creator_review_and_technical_collection_study",
+  "base_commit": "e20e23d3292587fd9ea64c61ba16d4389f5eb096",
+  "scope": "Five creator studies (431–435) compared with the 49 current published artworks in an isolated fixture; no catalogue or approved artwork changed.",
+  "technical": "validate_production.validate: 49 approved, 5 provisional, zero errors. review_similarity analyzed 54 images and 1,431 pairs, with no exact encoded or decoded pixel duplicate groups. Similarity results are triage, not artistic review.",
+  "creator_visual_review": "Viewed all five generated masters, a five-thumbnail set, and ten actual selected neighbor pairs: 037/431, 385/431, 386/432, 395/432, 394/433, 393/433, 061/434, 407/434, 403/435, 037/435. No independent review claimed. The subjects differ in these selected pairs, while five similar lower-image focal compositions and substantial paper-faceting repetition warrant broader critique.",
+  "decisions": {
+    "431": "provisional, patterned greenhouse faceting and animal scale need review",
+    "432": "first attempt rejected by creator: octopus head reads as generic low-poly geometry; second candidate remains unapproved and needs independent review",
+    "433": "provisional, animal folds are clear; bright snow and realistic bridge need review",
+    "434": "provisional, folded owl and parasols, realistic street; evaluate origami emphasis and composition",
+    "435": "provisional, paper scales are legible; reflective water and familiar placement need review"
+  },
+  "replacement_432": {
+    "local_path": "build/generation-proof/candidates/432-attempt2/master.png",
+    "sha256": "4de08d8f543663e391e9504e7a962e5062383ba48ddfe6d24d03069d4de3ca5a",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "status": "creator study only; no technical integration or independent approval",
+    "prompt": "One original portrait 9:20 full-bleed wallpaper, native image 900 pixels wide by 2000 pixels tall. At the bottom of a midnight sea a handmade origami octopus examines the dark open doorway of an old small diving bell. Its body is constructed of thin dark indigo paper with visible rolled and folded sheet edges, layered reverse folds, pleated arm bases and long curving folded-paper strips; avoid polygon mesh and faceted 3D graphics. A little jade light filters through cut-paper fronds, with torn paper seabed layers fading into deep navy water. Strong depth and evocative quiet, no direct frontal symmetry. The upper third is nearly empty dark water for a lock-screen clock. One artwork only; no type, marks, borders, collage, phone or mockup."
+  },
+  "published_count": 49,
+  "newly_accepted_count": 0,
+  "next_action": "Preserve local files, test replacement derivatives, obtain genuinely independent actual-pixel individual and batch review, and replace any that fail. Check remote IDs before integration. Do not present the creator or automatic similarity findings as independent acceptance."
+}
