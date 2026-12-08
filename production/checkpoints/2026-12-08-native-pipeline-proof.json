@@ -1,0 +1,78 @@
+{
+  "kind": "native_generation_pipeline_proof_and_candidate_handoff",
+  "base_commit": "ec62c35322723ba730d55def054d2098f51e03a7",
+  "correction": "Explicit 900 by 2000 / 9:20 wording in the built-in image generation prompt returned native 841 by 1870 images; the earlier aspect-ratio blocker is resolved.",
+  "pipeline": "An isolated one-scene fixture using the 431 master, lossless wallpaper and thumbnail passed validate_production.validate with one provisional, zero approved and zero errors. prepare_app_assets packaged one provisional development study and verified hashes. This was not a full-collection validation, independent artistic approval, or publication.",
+  "published_count": 49,
+  "newly_accepted_count": 0,
+  "temporary_ids_reserved_locally": "431–435; not in the published catalogue; refresh and check IDs before integration",
+  "candidates": [
+    {
+      "temporary_id": "431",
+      "subject": "fox in night greenhouse",
+      "master_sha256": "5a93e2a2949b24baa587d76a261269fe5563be65e3e3b17e336b5b60ce307984",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "local_path": "build/generation-proof/candidates/431/master.png",
+      "creator_observation": "Focal animal folds read clearly but the patterned panels and surrounding faceting are repetitive; independent review required.",
+      "status": "unapproved_creator_study_no_independent_review",
+      "prompt": "Generate a single original wallpaper image with native canvas aspect ratio exactly 9:20 (for example 900 pixels wide by 2000 pixels high); portrait, much taller than it is wide. Full bleed, no borders or padding. A quiet nocturnal paper-art scene: a folded-paper fox curled on the threshold of a small abandoned greenhouse, layers of creased translucent paper panes, dark garden and distant cypress silhouettes, subtle violet starlight and a small amber light within. Fine paper fibers, visible intentional folds and tangible layered depth. Upper third quiet and dark for a lock-screen clock. No lettering, symbols, logos, collage, phone, or mockup."
+    },
+    {
+      "temporary_id": "432",
+      "subject": "octopus and diving bell",
+      "master_sha256": "cbb9cc4d770ceee6caa722de56622d436e79d64bcf461d8a56d2b9ad5ff64dae",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "local_path": "build/generation-proof/candidates/432/master.png",
+      "creator_observation": "Tentacles have folded ribbons but head is dominated by low-poly facets; independent review and likely revision required.",
+      "status": "unapproved_creator_study_no_independent_review",
+      "prompt": "One original full-bleed night wallpaper, native image canvas aspect ratio exactly 9:20, portrait 900 pixels wide by 2000 high. A folded-paper octopus exploring an abandoned deep-sea diving bell on the midnight seabed; curling creased tentacles, layered dark sediment and faint bioluminescent paper organisms. Oblique intimate view, deep ink blue and restrained jade pinpoints, no moon. Tangible origami folds and paper grain, sophisticated composition with layered depth. Quiet dark upper third for lock-screen clock. No text, logos, borders, collage, phones or mockups."
+    },
+    {
+      "temporary_id": "433",
+      "subject": "snow hare under footbridge",
+      "master_sha256": "2701170a23072db5c33c8c7e275d9779379041669289597355e18d9dfb53c70b",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "local_path": "build/generation-proof/candidates/433/master.png",
+      "creator_observation": "The hare has convincing folded planes, but bridge and birches appear realistic; upper branches and bright snow warrant review.",
+      "status": "unapproved_creator_study_no_independent_review",
+      "prompt": "One original full-bleed night wallpaper, native image canvas aspect ratio exactly 9:20, portrait 900 pixels wide by 2000 high. A hand-folded paper snow hare beneath a raised wooden footbridge during a quiet nocturnal snowfall; delicate layered paper drifts, skeletal birch trunks, warm distant cottage window, deep ultramarine and muted ivory. Low intimate viewpoint, dignified and still. Tangible origami folds and paper grain, sophisticated composition with layered depth. Quiet dark upper third for lock-screen clock. No text, logos, borders, collage, phones or mockups."
+    },
+    {
+      "temporary_id": "434",
+      "subject": "owl at rain-soaked parasol stall",
+      "master_sha256": "5cf7282389686d17c40360147d18fb7a262593ff7e6aacaae62878b2b504e2e7",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "local_path": "build/generation-proof/candidates/434/master.png",
+      "creator_observation": "The owl and cranes read as paper, while the street is photographic and stall may repeat familiar lantern compositions.",
+      "status": "unapproved_creator_study_no_independent_review",
+      "prompt": "One original full-bleed night wallpaper, native image canvas aspect ratio exactly 9:20, portrait 900 pixels wide by 2000 high. A paper artisan's empty night market stall seen from within, a folded-paper owl perched on a stack of folded parasols, paper lantern light grazing overlapping pleats, rainy alley receding behind; subdued rust, charcoal and a small muted gold glow. Tangible origami folds and paper grain, sophisticated composition with layered depth. Quiet dark upper third for lock-screen clock. No text, logos, borders, collage, phones or mockups."
+    },
+    {
+      "temporary_id": "435",
+      "subject": "pangolin at a desert oasis",
+      "master_sha256": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "local_path": "build/generation-proof/candidates/435/master.png",
+      "creator_observation": "Scale folds are distinct; smooth reflective water and conventional placement warrant comparison with the collection.",
+      "status": "unapproved_creator_study_no_independent_review",
+      "prompt": "One original full-bleed night wallpaper, native image canvas aspect ratio exactly 9:20, portrait 900 pixels wide by 2000 high. A folded-paper pangolin at the edge of a black desert oasis at night, overlapping individually articulated paper scales, fan-folded palms and layered dunes receding into a dark wind-hazed horizon; indigo, sand and dim copper starlight. Tangible origami folds and paper grain, sophisticated composition with layered depth. Quiet dark upper third for lock-screen clock. No text, logos, borders, collage, phones or mockups."
+    }
+  ],
+  "unpublished_assets": "Candidate originals and derivatives live only in ignored build/generation-proof/candidates, and may be lost if the workspace is cleared. They are not published.",
+  "next_action": "Preserve local masters and prompts, perform independent exact-pixel individual and collection reviews, reject weak work, then integrate only accepted verified batches of 5–10. Recover missing 411–430 if their actual files become available. Refresh main before any publication."
+}
