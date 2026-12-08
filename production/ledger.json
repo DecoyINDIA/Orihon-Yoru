@@ -4,22 +4,22 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-08T15:18:28.253227+00:00",
+  "updated_at_utc": "2026-12-08T15:20:27.251969+00:00",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
-  "record_scope": "49 artwork identities verified on fetched main before this publication. Six more independently approved and technically validated locally in v4-013. Earlier 54 and absent 411–430 are historical only.",
+  "latest_verified_remote_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+  "record_scope": "55 accepted, artwork-validated, app-asset validated and published. Earlier 54 and absent 411–430 remain historical. Current Goal scope is artwork and app asset integration.",
   "progress": {
     "target_artwork_count": 730,
     "accepted_artwork_count": 55,
     "technically_validated_artwork_count": 55,
     "integrated_source_artwork_count": 55,
-    "published_artwork_count": 49,
+    "published_artwork_count": 55,
     "remaining_artwork_count": 675,
     "retained_existing_artwork_count": 6,
     "new_accepted_artwork_count": 49,
-    "new_artwork_count_published": 43,
-    "staged_accepted_artwork_count": 6,
+    "new_artwork_count_published": 49,
+    "staged_accepted_artwork_count": 0,
     "total_accepted_in_workspace": 55,
     "remaining_in_workspace": 675,
     "provisional_artwork_count": null,
@@ -27,9 +27,9 @@
     "new_rejected_attempt_count": 51,
     "recorded_rejected_attempt_count_all_mandates": 66,
     "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them.",
-    "count_scope": "55 approved/integrated locally, 49 published at the fetched base. This checkpoint does not assert a successful push.",
+    "count_scope": "55 approved, validated, integrated and published. A separately staged and artistically reviewed candidate does not count until validation and integration.",
     "reviewed_candidates_pending_final_validation": null,
-    "published_source_artwork_count": 49
+    "published_source_artwork_count": 55
   },
   "approved_artworks": [
     "001",
@@ -242,21 +242,32 @@
       "rejected_attempt_count": 10,
       "integrated_collection_count": 54,
       "remote_commit": null
+    },
+    {
+      "id": "v4-013",
+      "status": "published_verified",
+      "accepted_count": 6,
+      "accepted_scene_ids": [
+        "431",
+        "434",
+        "435",
+        "436",
+        "437",
+        "442"
+      ],
+      "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json",
+      "remote_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+      "remote_receipt": "production/receipts/v4-013.json"
     }
   ],
-  "latest_published_v4_batch": "v4-008",
-  "latest_completed_artistic_batch": "v4-008 (latest available published batch; v4-009 historical files missing)",
+  "latest_published_v4_batch": "v4-013",
+  "latest_completed_artistic_batch": "v4-013",
   "current_batch": {
-    "id": "v4-013",
-    "status": "validated_and_integrated_awaiting_push_verification",
-    "accepted_count": 6,
-    "accepted_scene_ids": [
-      "431",
-      "434",
-      "435",
-      "436",
-      "437",
-      "442"
+    "id": "v4-014",
+    "status": "reviews_and_creation_in_progress",
+    "accepted_count": 0,
+    "independent_reviews_approved_not_integrated": [
+      "443"
     ],
     "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json"
   },
@@ -282,7 +293,7 @@
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "dc22af6ff655966593812814fe283577074a0726",
+    "last_refreshed_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
     "owner_directives_sha256": "13cc10d9ba8017db3325b0264a6a60ad05f18179f703a808169d84c0e0eef3ff",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -357,12 +368,12 @@
       "evidence": "docs/evidence/public-live-milestone/ci-a2563af.json"
     },
     "published_asset_validation": {
-      "approved": 49,
+      "approved": 55,
       "provisional": 0,
       "errors": [],
-      "commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
-      "catalogue_sha256": "c4ff4f27bdf679013971d532583051bc359caa0ec2245394f0d2e97ea04a0146",
-      "exact_content_ci_report_sha256": "e03cd7be6adcdd3d2bac1cb8f180cc14703c66eb9636fedb59a939e86cd86316"
+      "commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+      "catalogue_sha256": "a6e0a5c1e3092b57e02aa7cc2a377fc922abe018e6539917e4649136425d835f",
+      "remote_receipt": "production/receipts/v4-013.json"
     },
     "staged_asset_validation": {
       "approved": 54,
@@ -479,29 +490,29 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "0d7d3bc2a8246568553afebd83c52f2de330e84e",
-    "latest_artwork_receipt": "production/checkpoints/v4-009-interrupted-upload.json",
+    "latest_verified_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+    "latest_artwork_receipt": "production/receipts/v4-013.json",
     "engineering_publication": "3db2284_fetched_and_byte_verified",
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
     "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
     "live_fixture_correction": "ae65215_published_and_fetched_verified",
-    "current_art_batch": "no_accepted_batch_ready; historical v4-009 assets absent",
+    "current_art_batch": "v4-013 published and fetch verified",
     "live_fixture_receipt": "production/receipts/engineering-lock-fixture-ae65215.json",
     "ui_correction": "833dfcf_published_and_fetched_verified_exact_API26_passed_API36_smoke_environment_rejected",
     "ui_receipt": "production/receipts/engineering-ui-833dfcf.json",
-    "scope": "Status checkpoint only; no new artwork image tree is published."
+    "scope": "55 approved artwork identities and their required app assets."
   },
   "history": {
     "prior_ledger_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Push the verified local artwork batch with a normal fast-forward, fetch main, verify changed file bytes, update the remote receipt, and continue exact review of 443-attempt2 plus a new distinct scene. Preserve local staging.",
+  "next_action": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
     "workspace_status": "Available in this session; prior HTTP 502 outage is historical.",
-    "resume": "Independently review exact selected study masters and derivatives, crop simulations and collection neighbors; integrate and publish only qualifying batches. Recover missing 411–430 if available. Continue engineering and release verification in parallel as available."
+    "resume": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10."
   },
   "active_creation": {
     "status": "local_studies_provisional_or_rejected",
@@ -556,7 +567,13 @@
     "407",
     "408",
     "409",
-    "410"
+    "410",
+    "431",
+    "434",
+    "435",
+    "436",
+    "437",
+    "442"
   ],
   "following_artwork_batches": [
     {
@@ -614,7 +631,7 @@
     "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json",
     "generated_attempts_this_turn": 4,
     "known_review_pending_ids": [
-      "443"
+      "500"
     ],
     "newly_approved_ids": [
       "431",
@@ -632,6 +649,19 @@
       "437",
       "442"
     ],
-    "newly_remotely_verified_ids": []
+    "newly_remotely_verified_ids": [
+      "431",
+      "434",
+      "435",
+      "436",
+      "437",
+      "442"
+    ],
+    "known_review_approved_not_integrated_ids": [
+      "443"
+    ],
+    "known_generating_ids": [
+      "501"
+    ]
   }
 }

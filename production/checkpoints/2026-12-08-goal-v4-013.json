@@ -18,7 +18,7 @@
     "lighthouse_013_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
   },
   "local_approved_count": 55,
-  "last_verified_remote_count": 49,
+  "last_verified_remote_count": 55,
   "selected_ids": [
     "431",
     "434",
@@ -120,15 +120,6 @@
       "prompt.txt": "d4f5fdbd004e8a7946b8ffa5f09313e2178d6ecc517522852c5cb175a4f48525"
     }
   },
-  "pending_review": [
-    {
-      "scene_id": "443",
-      "attempt": 2,
-      "attempt_record": "production/staging/goal-artwork/443-attempt2/attempt.json",
-      "native_sha256": "758d4eaaaa854e7494b83974e39f03b5813cdf9906dca3ff6971ef61c9dfca1b",
-      "state": "exact crop and derivatives staged for independent review"
-    }
-  ],
   "rejected_independent": [
     "432-attempt2",
     "433",
@@ -150,5 +141,28 @@
     "442-attempt1",
     "443-attempt1"
   ],
-  "next_action": "Push the verified local artwork batch with a normal fast-forward, fetch main, verify changed file bytes, update the remote receipt, and continue exact review of 443-attempt2 plus a new distinct scene. Preserve local staging."
+  "next_action": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10.",
+  "publication_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+  "remote_receipt": "production/receipts/v4-013.json",
+  "scene_identity_resolution": {
+    "442": "The artwork publication preserves the already reserved and independently reviewed Silent Bellows as 442. A concurrent creator checkpoint used provisional ID 442 for a horseshoe crab. Its exact selected master was recovered and reassigned to 500; original source paths are preserved.",
+    "500": "One ID for both horseshoe crab attempts, original attempt 1 rejected and attempt 2 under review. Source: production/checkpoints/2026-12-08-tidal-crab-comparison.json."
+  },
+  "next_staged": [
+    {
+      "path": "production/staging/goal-artwork/443-attempt2",
+      "state": "independently approved, awaiting batch integration",
+      "native_sha256": "758d4eaaaa854e7494b83974e39f03b5813cdf9906dca3ff6971ef61c9dfca1b",
+      "review_sha256": "c4bc74ce9973fb8dfddad143c2732a23d5cee79cd87737ce646a0dc15a8c01d5"
+    },
+    {
+      "path": "production/staging/goal-artwork/500-attempt2",
+      "state": "recovered exact native and derivatives, independent review started",
+      "native_sha256": "c60679ae99b42666b2b62c89b4469c793c98fda3e557f459aee9f4eaea7e4a54"
+    },
+    {
+      "path": "production/staging/goal-artwork/501-attempt1",
+      "state": "generation started"
+    }
+  ]
 }
