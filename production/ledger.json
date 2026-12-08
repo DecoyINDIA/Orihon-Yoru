@@ -4,10 +4,10 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-08 14:49:40 UTC",
+  "updated_at_utc": "2026-12-08 15:01:36 UTC",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
+  "latest_verified_remote_commit": "0d7d3bc2a8246568553afebd83c52f2de330e84e",
   "record_scope": "Current checkout and fetched main contain 49 accepted published artworks. Earlier 54-work workspace records and 411–430 candidate records are historical; those files are absent from this checkout and fetched main. Local studies remain provisional or rejected.",
   "progress": {
     "target_artwork_count": 730,
@@ -268,7 +268,7 @@
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
+    "last_refreshed_commit": "725cd0965363ca9c23d3ff43b561230d423abfcb",
     "owner_directives_sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -309,7 +309,8 @@
       "Exact49-artwork packaging and validation following publication"
     ],
     "live_probe": "Exacta2563af passed one real public-picker/ownership/frame/destination/outside-replacement scenario and one surface-parser guard. Preview did not consume history; Home held during Lock changes; explicit Today presented; outside replacement paused the real worker. This establishes the tested separate-surface topology only.",
-    "orihon_interface_port": "2026-12-06: Orihon's folded-paper components, paper bottom tabs and unified Settings (pinned live Home clock preview, clock layout/typeface/date and advanced options, live-wallpaper picker, daily rotation, About) with Yoru's own palette and logo. Live wallpaper draws a minute-accurate clock on Home only; lock and static wallpapers stay artwork-only. Local evidence: core 38/38 and new clock JVM tests pass; lint 0 errors; debug, test APK build; API34 emulator smoke 8/9 with the privacy-policy check failing on a Windows CRLF asset checkout. Six RotationStoreTest failures reproduce on unmodified HEAD on this Windows host. Hosted CI and physical-device clock checks remain pending."
+    "orihon_interface_port": "2026-12-06: Orihon's folded-paper components, paper bottom tabs and unified Settings (pinned live Home clock preview, clock layout/typeface/date and advanced options, live-wallpaper picker, daily rotation, About) with Yoru's own palette and logo. Live wallpaper draws a minute-accurate clock on Home only; lock and static wallpapers stay artwork-only. Local evidence: core 38/38 and new clock JVM tests pass; lint 0 errors; debug, test APK build; API34 emulator smoke 8/9 with the privacy-policy check failing on a Windows CRLF asset checkout. Six RotationStoreTest failures reproduce on unmodified HEAD on this Windows host. Hosted CI and physical-device clock checks remain pending.",
+    "privacy_policy_line_endings": "CRLF and CR normalize for display; exact local debug APK policy bytes verified and one API 36 emulator privacy smoke passed, see production/checkpoints/2026-12-08-policy-line-endings.json."
   },
   "test_results": {
     "latest_completed_hosted_run": {
@@ -397,13 +398,13 @@
       "scope": "Explicit separate static Lock followed by Home-only live installation; no shared/default-topology claim."
     },
     "latest_content_workflow": {
-      "commit": "54285ff7a5f4a793413f3ef7047313db0b86caeb",
-      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/47324044651",
+      "commit": "0d7d3bc2a8246568553afebd83c52f2de330e84e",
+      "url": "https://github.com/DecoyINDIA/Orihon-Yoru/actions/runs/48088132687",
       "approved": 49,
       "errors": [],
-      "production_tests_passed": 60,
-      "evidence_sha256": "b781fa9ea644dfe8fa57c07260ac553b7dc5452affbf8f96cfdbd51400b516ee",
-      "scope": "Exact49 content validation only; latest Android/device result remains44-worka2563af."
+      "production_tests_passed": 61,
+      "symlink_tests": "Both executed and passed on Ubuntu. Windows run had 59 passes and two skips due to symlink privilege.",
+      "scope": "Content validation and synthetic production tests only; does not certify artwork aesthetics or full Android release."
     }
   },
   "blockers": [
@@ -462,7 +463,7 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "19faa0515e8914d8203a4d2e483c4417d95fd888",
+    "latest_verified_commit": "0d7d3bc2a8246568553afebd83c52f2de330e84e",
     "latest_artwork_receipt": "production/checkpoints/v4-009-interrupted-upload.json",
     "engineering_publication": "3db2284_fetched_and_byte_verified",
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
