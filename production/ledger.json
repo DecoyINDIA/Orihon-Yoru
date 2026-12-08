@@ -4,10 +4,10 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-08 15:01:36 UTC",
+  "updated_at_utc": "2026-12-08 15:13:39 UTC",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "0d7d3bc2a8246568553afebd83c52f2de330e84e",
+  "latest_verified_remote_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
   "record_scope": "Current checkout and fetched main contain 49 accepted published artworks. Earlier 54-work workspace records and 411–430 candidate records are historical; those files are absent from this checkout and fetched main. Local studies remain provisional or rejected.",
   "progress": {
     "target_artwork_count": 730,
@@ -268,7 +268,7 @@
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "725cd0965363ca9c23d3ff43b561230d423abfcb",
+    "last_refreshed_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
     "owner_directives_sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -310,7 +310,8 @@
     ],
     "live_probe": "Exacta2563af passed one real public-picker/ownership/frame/destination/outside-replacement scenario and one surface-parser guard. Preview did not consume history; Home held during Lock changes; explicit Today presented; outside replacement paused the real worker. This establishes the tested separate-surface topology only.",
     "orihon_interface_port": "2026-12-06: Orihon's folded-paper components, paper bottom tabs and unified Settings (pinned live Home clock preview, clock layout/typeface/date and advanced options, live-wallpaper picker, daily rotation, About) with Yoru's own palette and logo. Live wallpaper draws a minute-accurate clock on Home only; lock and static wallpapers stay artwork-only. Local evidence: core 38/38 and new clock JVM tests pass; lint 0 errors; debug, test APK build; API34 emulator smoke 8/9 with the privacy-policy check failing on a Windows CRLF asset checkout. Six RotationStoreTest failures reproduce on unmodified HEAD on this Windows host. Hosted CI and physical-device clock checks remain pending.",
-    "privacy_policy_line_endings": "CRLF and CR normalize for display; exact local debug APK policy bytes verified and one API 36 emulator privacy smoke passed, see production/checkpoints/2026-12-08-policy-line-endings.json."
+    "privacy_policy_line_endings": "CRLF and CR normalize for display; exact local debug APK policy bytes verified and one API 36 emulator privacy smoke passed, see production/checkpoints/2026-12-08-policy-line-endings.json.",
+    "local_api36_smoke": "10/10 selected ordinary smoke cases passed locally on API 36 emulator with 49 approved artworks; see production/checkpoints/2026-12-08-api36-smoke.json. Hosted preflight and physical/OEM coverage remain distinct."
   },
   "test_results": {
     "latest_completed_hosted_run": {

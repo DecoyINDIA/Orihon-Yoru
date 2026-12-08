@@ -1,0 +1,15 @@
+{
+  "kind": "local_android_smoke_verification",
+  "date_utc": "2026-12-08T15:13:39.635878+00:00",
+  "source_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "source_scope": "No app, core, build configuration, catalogue, artwork, or asset-pack changes since 725cd0965363ca9c23d3ff43b561230d423abfcb; current debug APKs rebuilt with Gradle. Source worktree has untracked staging studies which are not packaged.",
+  "packaged_approved": 49,
+  "packaged_provisional": 0,
+  "app_apk_sha256": "ea67ccb2fff2f8710ed47d2a36232c1a706ab3159b57e271c23fc02577d0e769",
+  "test_apk_sha256": "1275da3417c286af476a0b7ac41ff98f7bbf92e1f2d4700b3066961eccdf1c73",
+  "device_scope": "API 36 x86_64 local emulator created for earlier targeted policy test, app data cleared before run; isolated-device opt-in and system light mode. New AVD could not initialize due to insufficient free disk space. No physical or OEM device.",
+  "test_selection": "The three ordinary smoke classes from tools/ci/device-test-plan.json, direct adb instrumentation, excluding separate live and recovery probes.",
+  "outcome": "10 started, 10 passed, zero skipped; instrumentation reported OK (10 tests), final code -1 (Android success), elapsed 128.005 seconds.",
+  "evidence_scope": "The direct local run did not execute the full hosted device-health preflight or independently review screenshots. It does not establish all device topologies, full 730-content performance, artwork quality or release readiness. Raw local log remains under ignored build output and is not published.",
+  "next_action": "Continue independent artwork review and full release gates; retain broader hosted preflight, physical/OEM, live and recovery verification as applicable."
+}
