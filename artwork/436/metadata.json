@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "436",
+  "title": "An Orrery After Hours",
+  "concept": "A spiral-folded paper sun and surrounding rings hang over a star-folded pedestal in a dark orrery.",
+  "status": "approved",
+  "integrated_at_utc": "2026-12-08T15:16:42.000308+00:00",
+  "focal_point": [
+    0.5,
+    0.62
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 4,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP",
+    "thumbnail": "360x800 WebP",
+    "artistic_approval": "Independent review of the exact master, derivatives, simulated crops and collection comparisons."
+  },
+  "publication": {
+    "batch": "v4-013",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1742290,
+    "sha256": "8689b501a17041b80afc89e3e35fc5791fb394cd8cc891e05c7058d3d9e8ecc4"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1169536,
+    "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 53642,
+    "sha256": "e6d1d556cf01a2c52a35ed78d3e54e15bc037ed68133e73d0a440220af08fcbb"
+  }
+}

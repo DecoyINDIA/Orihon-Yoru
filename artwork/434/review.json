@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "scene_id": "434",
+  "scene_title": "After the Parasol Stall Closes",
+  "attempt": 1,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "Codex independent artwork reviewer /root/pixel_review_b",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2307317,
+      "sha256": "5cf7282389686d17c40360147d18fb7a262593ff7e6aacaae62878b2b504e2e7"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1602494,
+      "sha256": "9460e9d7768ff979aba1a2f148030555170f18c93431444bfa64f99833efd147"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 89872,
+      "sha256": "225742c12f05052c85267a90ddeb4d899871acb9d7dde215715e3fa5ebfe5fde"
+    }
+  },
+  "scope": "Full staged master and exact WebP files opened individually, viewport panels actually viewed, descriptor-neighbor wallpapers viewed together as downsampled uncropped frames, close thematic works opened at full size.",
+  "source_review_report_sha256": "04f5fad7d98928661b42f70e3553403bbbd2892b42b43af3a5cd751fc45421d9",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "scene_id": "434",
+    "folder": "434",
+    "approved_for_collection_integration": true,
+    "fold_craft": "The owl’s head has a pinched central brow and its mantle is built from overlapping flaps. Wrapped parasols show recurring ribs that articulate an actual folded object, and the hanging cranes visibly carry their own creases. The wood and street reflections are substantially more photographic than the folded foreground.",
+    "composition_and_night": "Dry shelter against wet blue-black street creates the sense of waiting out the rain. The canopy directs the eye from a warm fibrous lantern to the cool, receding alley. Small foreground items and the lantern compete with the owl, which still reads quickly by its outline and becomes the clearest character in the middle of the frame. The gallery thumbnail retains that outline.",
+    "clock_and_crop": "9:16 with [0.42, 0.52] trims the outer leaves and bottom tabletop. The lantern, owl and alley survive, and the middle of the upper dark opening has space for the default inline clock. 9:22 at this anchor still preserves the main lantern and owl while sacrificing a little of the table at right. The canopy slopes into the left side of the upper region, so large or far-left clock settings have less room.",
+    "collection": "372 shares an empty rainy market, with a different reversed sightline, spare teal palette and a single kettle glow. 397 uses folded open umbrellas at a steep overhead crossing while 434 looks sideways from shelter and uses the closed parasols to perch an owl. The descriptor neighbors 061, 381, and 407 are a wheel, sleeping figure, and shoreline tracks. The lantern and object rhythm in 434 are recognizably their own composition.",
+    "actual_nearby_full_files": [
+      "372",
+      "397"
+    ],
+    "next_action": "Keep the proposed focal point [0.42, 0.52] and exact asset hashes for integration. The full collection validator and packaging verification are still due.",
+    "assets": {
+      "master.png": {
+        "file": "master.png",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "format": "PNG",
+        "bytes": 2307317,
+        "sha256": "5cf7282389686d17c40360147d18fb7a262593ff7e6aacaae62878b2b504e2e7",
+        "path": "production/staging/2026-12-08-artwork-studies/434/master.png"
+      },
+      "wallpaper.webp": {
+        "file": "wallpaper.webp",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 1602494,
+        "sha256": "9460e9d7768ff979aba1a2f148030555170f18c93431444bfa64f99833efd147",
+        "path": "production/staging/2026-12-08-artwork-studies/434/wallpaper.webp"
+      },
+      "thumbnail.webp": {
+        "file": "thumbnail.webp",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 89872,
+        "sha256": "225742c12f05052c85267a90ddeb4d899871acb9d7dde215715e3fa5ebfe5fde",
+        "path": "production/staging/2026-12-08-artwork-studies/434/thumbnail.webp"
+      }
+    },
+    "wallpaper_decoded_rgb_identical_to_master": true,
+    "focal_point": [
+      0.42,
+      0.52
+    ],
+    "simulated_crops": {
+      "16": {
+        "selected": {
+          "focal_point": [
+            0.42,
+            0.52
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -72.18549346016647,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            224.84444444444446,
+            841.0,
+            1719.9555555555555
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 224.84444444444446,
+            "right": 0.0,
+            "bottom": 150.04444444444448
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -60.1783590963139,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      "20": {
+        "selected": {
+          "focal_point": [
+            0.42,
+            0.52
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -0.35671819262779536,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            1.111111111111022,
+            841.0,
+            1870.0
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 1.111111111111022,
+            "right": 0.0,
+            "bottom": 0.0
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -0.17835909631389768,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      "22": {
+        "selected": {
+          "focal_point": [
+            0.42,
+            0.52
+          ],
+          "placement": {
+            "scale": 0.35294117647058826,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 296.82352941176475,
+            "height": 660.0
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            765.0,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 76.0,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.35294117647058826,
+            "left": -13.411764705882376,
+            "top": 0.0,
+            "width": 296.82352941176475,
+            "height": 660.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    },
+    "visual_descriptor_neighbors": [
+      {
+        "scene_id": "061",
+        "title": "Konark Chariot Wheel",
+        "status": "approved",
+        "wallpaper": "artwork\\061\\wallpaper.webp",
+        "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+        "decoded_rgba_sha256": "dbf7dcfe0f2e402e48d6ec31e27384e7a834be0212fa13006f6153e68a993ce2",
+        "bytes": 1498624,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "7de2019ad8746f11",
+        "lower_phash63": "049e5dfe65670b01",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "381",
+        "title": "The Weight of Sleep",
+        "status": "approved",
+        "wallpaper": "artwork\\381\\wallpaper.webp",
+        "sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+        "decoded_rgba_sha256": "d5c9891f98a2ac61b8fbdab539bc7759963662ff72eda06c2a7e72857a68b459",
+        "bytes": 1251822,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "6cbe0b41b0fe4f01",
+        "lower_phash63": "13c1e1bcbe5e4981",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "407",
+        "title": "The Tide Writes Back",
+        "status": "approved",
+        "wallpaper": "artwork\\407\\wallpaper.webp",
+        "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+        "decoded_rgba_sha256": "b41877d83b20fff7ba1b945e343a4fb47fef46fca8738119e20b977339f8f703",
+        "bytes": 1432316,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "47f151ca317e4b11",
+        "lower_phash63": "367e466e346e4b01",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "013",
+        "title": "False Point Delta Beacon",
+        "status": "approved",
+        "wallpaper": "artwork\\013\\wallpaper.webp",
+        "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+        "decoded_rgba_sha256": "fc361b9dd9a2f12b5845a48a570752e09071b629696fed63d286cd4d235d3f5a",
+        "bytes": 1433240,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "1e4db3a4e65b0b24",
+        "lower_phash63": "4f537a4e5b1b2424",
+        "viewed_via": "Uncropped comparison panel"
+      }
+    ],
+    "visual_thematic_neighbors": [
+      {
+        "scene_id": "372",
+        "path": "artwork/372/wallpaper.webp",
+        "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+        "viewed_via": "Full image file"
+      },
+      {
+        "scene_id": "397",
+        "path": "artwork/397/wallpaper.webp",
+        "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+        "viewed_via": "Full image file"
+      }
+    ],
+    "artwork_comparison_and_crop_panels": [
+      {
+        "path": "build/reports/goal-review-b/434-neighbors.png",
+        "sha256": "2f3665be5bdceaa1228348961aaf9a3b6bdc034426260b6ceedea251a87a0ded"
+      },
+      {
+        "path": "build/reports/goal-review-b/434-viewport.png",
+        "sha256": "25a82d5ed969abaae9bfe3aa38c47881dd72d5876099ea755369f27f3fd6c5d9"
+      }
+    ],
+    "same_encoded_or_decoded_assets_among_approved_baseline": {
+      "same_encoded_bytes": 0,
+      "same_decoded_pixels": 0
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "435",
+  "title": "Where the Oasis Folds",
+  "concept": "A folded pangolin bends to drink from a desert oasis, its overlapping scales picked out in copper light.",
+  "status": "approved",
+  "integrated_at_utc": "2026-12-08T15:16:42.000308+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP",
+    "thumbnail": "360x800 WebP",
+    "artistic_approval": "Independent review of the exact master, derivatives, simulated crops and collection comparisons."
+  },
+  "publication": {
+    "batch": "v4-013",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2220770,
+    "sha256": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1554954,
+    "sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 80782,
+    "sha256": "257c8684a41879f2f2566d72c7315047ab2fe04f3088615793a2a58e9553322c"
+  }
+}

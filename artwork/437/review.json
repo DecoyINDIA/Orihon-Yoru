@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "scene_id": "437",
+  "scene_title": "Below the Paper Boat",
+  "attempt": 2,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "Codex independent artwork reviewer /root/pixel_review_b",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1892442,
+      "sha256": "859d3c2640ceee99fec22233a70f2938d8e3bca709f64a7309178feb2cc4efac"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1262842,
+      "sha256": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35626,
+      "sha256": "b496d324f10ef826dbcb8012a5fef2a8c056df861cd61069bed570745b78069e"
+    }
+  },
+  "scope": "Full staged master and exact WebP files opened individually, viewport panels actually viewed, descriptor-neighbor wallpapers viewed together as downsampled uncropped frames, close thematic works opened at full size.",
+  "source_review_report_sha256": "04f5fad7d98928661b42f70e3553403bbbd2892b42b43af3a5cd751fc45421d9",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "scene_id": "437",
+    "folder": "437-attempt2",
+    "approved_for_collection_integration": true,
+    "fold_craft": "Broad overlapping head sheets turn around the eye and give way to long, light-catching throat pleats, with an angled lifted fin. Paper edges produce part of the silhouette and continue through the waves and moon. The thin wave crests and gap between the boat and the head separate the water surface from the shape underneath.",
+    "composition_and_night": "The gigantic rising form and the tiny boat on the reflective line make the scale intelligible. The whale’s left edge and darker lower fins merge with the water to imply a body larger than the frame. Grain on the throat shows clearly in the full-size wallpaper. The thumbnail preserves pleats and the tiny boat, though the lower end is deliberately very dark.",
+    "clock_and_crop": "At [0.55, 0.41] the 9:16 crop retains the moon, boat, eye and snout, clipping the bottom of the near fin. A centred 9:16 placement loses the moon. At 9:22 the rightward bias gives the head breathing room while clipping some of the marginal left fin. The centred default clock has dark space below and left of the moon. An elevated right-aligned setting can cross the moon. Exact UI surface behavior needs device verification.",
+    "collection": "373 shares a pleated bluish whale, but the side-on complete silhouette swimming beneath a polar roof contrasts with the enormous close diagonal approaching a boat under an exposed sky. The reflected light linking the small boat to the upward head introduces a different visual narrative. 397 shares diagonals of light, 385 a pale animal over reflective water, and 386 graded separation against dark foliage. Independent composition and material rhythm are visible despite the shared whale motif.",
+    "actual_nearby_full_files": [
+      "373"
+    ],
+    "next_action": "Integrate only with [0.55, 0.41] and the exact derivatives reviewed. Preserve the moon in the documented 9:16 crop. The full collection validator and packaging verification are still due.",
+    "assets": {
+      "master.png": {
+        "file": "master.png",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "format": "PNG",
+        "bytes": 1892442,
+        "sha256": "859d3c2640ceee99fec22233a70f2938d8e3bca709f64a7309178feb2cc4efac",
+        "path": "production/staging/2026-12-08-artwork-studies/437-attempt2/master.png"
+      },
+      "wallpaper.webp": {
+        "file": "wallpaper.webp",
+        "width": 841,
+        "height": 1870,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 1262842,
+        "sha256": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3",
+        "path": "production/staging/2026-12-08-artwork-studies/437-attempt2/wallpaper.webp"
+      },
+      "thumbnail.webp": {
+        "file": "thumbnail.webp",
+        "width": 360,
+        "height": 800,
+        "mode": "RGB",
+        "format": "WEBP",
+        "bytes": 35626,
+        "sha256": "b496d324f10ef826dbcb8012a5fef2a8c056df861cd61069bed570745b78069e",
+        "path": "production/staging/2026-12-08-artwork-studies/437-attempt2/thumbnail.webp"
+      }
+    },
+    "wallpaper_decoded_rgb_identical_to_master": true,
+    "focal_point": [
+      0.55,
+      0.41
+    ],
+    "simulated_crops": {
+      "16": {
+        "selected": {
+          "focal_point": [
+            0.55,
+            0.41
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -6.146254458977381,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            19.144444444444364,
+            841.0,
+            1514.2555555555555
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 19.144444444444364,
+            "right": 0.0,
+            "bottom": 355.7444444444445
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -60.1783590963139,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            187.4444444444444,
+            841.0,
+            1682.5555555555554
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 187.4444444444444,
+            "right": 0.0,
+            "bottom": 187.44444444444457
+          },
+          "upscaled": false
+        }
+      },
+      "20": {
+        "selected": {
+          "focal_point": [
+            0.55,
+            0.41
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": 0.0,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            -0.0,
+            841.0,
+            1868.888888888889
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 1.1111111111110858
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.3210463733650416,
+            "left": 0.0,
+            "top": -0.17835909631389768,
+            "width": 270.0,
+            "height": 600.3567181926278
+          },
+          "visible_source_rectangle": [
+            -0.0,
+            0.555555555555511,
+            841.0,
+            1869.4444444444443
+          ],
+          "native_pixels_clipped": {
+            "left": 0.0,
+            "top": 0.555555555555511,
+            "right": 0.0,
+            "bottom": 0.5555555555556566
+          },
+          "upscaled": false
+        }
+      },
+      "22": {
+        "selected": {
+          "focal_point": [
+            0.55,
+            0.41
+          ],
+          "placement": {
+            "scale": 0.35294117647058826,
+            "left": -26.823529411764753,
+            "top": 0.0,
+            "width": 296.82352941176475,
+            "height": 660.0
+          },
+          "visible_source_rectangle": [
+            76.00000000000013,
+            -0.0,
+            841.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 76.00000000000013,
+            "top": 0.0,
+            "right": 0.0,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        },
+        "centred": {
+          "focal_point": [
+            0.5,
+            0.5
+          ],
+          "placement": {
+            "scale": 0.35294117647058826,
+            "left": -13.411764705882376,
+            "top": 0.0,
+            "width": 296.82352941176475,
+            "height": 660.0
+          },
+          "visible_source_rectangle": [
+            38.000000000000064,
+            -0.0,
+            803.0000000000001,
+            1869.9999999999998
+          ],
+          "native_pixels_clipped": {
+            "left": 38.000000000000064,
+            "top": 0.0,
+            "right": 37.999999999999886,
+            "bottom": 2.2737367544323206e-13
+          },
+          "upscaled": false
+        }
+      }
+    },
+    "visual_descriptor_neighbors": [
+      {
+        "scene_id": "397",
+        "title": "Three Ways Home",
+        "status": "approved",
+        "wallpaper": "artwork\\397\\wallpaper.webp",
+        "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+        "decoded_rgba_sha256": "fa8e483a72beba777e6088e2668ae44080ed6030d7ec628025fde3b51d06a4a5",
+        "bytes": 1798816,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "79d026ccde5a1097",
+        "lower_phash63": "691bfbd133312087",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "385",
+        "title": "The White Crossing",
+        "status": "approved",
+        "wallpaper": "artwork\\385\\wallpaper.webp",
+        "sha256": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+        "decoded_rgba_sha256": "befb7685724e57e97bdd7ccd1ee1422751741ad12d24b386221aca23fd1bb3bc",
+        "bytes": 1221694,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "53d72478e9da5224",
+        "lower_phash63": "6969d3d3071674a4",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "386",
+        "title": "White at the Threshold",
+        "status": "approved",
+        "wallpaper": "artwork\\386\\wallpaper.webp",
+        "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+        "decoded_rgba_sha256": "5df3446e7fa559f4b114e7e3a350ad2da000d25ff264c39eeaf02229bd3736b2",
+        "bytes": 1203712,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "53062db9b3274ad8",
+        "lower_phash63": "4cf9d9d2064e58d8",
+        "viewed_via": "Uncropped comparison panel"
+      },
+      {
+        "scene_id": "013",
+        "title": "False Point Delta Beacon",
+        "status": "approved",
+        "wallpaper": "artwork\\013\\wallpaper.webp",
+        "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+        "decoded_rgba_sha256": "fc361b9dd9a2f12b5845a48a570752e09071b629696fed63d286cd4d235d3f5a",
+        "bytes": 1433240,
+        "dimensions": [
+          841,
+          1870
+        ],
+        "full_phash63": "1e4db3a4e65b0b24",
+        "lower_phash63": "4f537a4e5b1b2424",
+        "viewed_via": "Uncropped comparison panel"
+      }
+    ],
+    "visual_thematic_neighbors": [
+      {
+        "scene_id": "373",
+        "path": "artwork/373/wallpaper.webp",
+        "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+        "viewed_via": "Full image file"
+      }
+    ],
+    "artwork_comparison_and_crop_panels": [
+      {
+        "path": "build/reports/goal-review-b/437-neighbors.png",
+        "sha256": "487a562e0dc5ebfb70e5f92b735ffef9aa59b2b5b2f8da80ce504c922c68215b"
+      },
+      {
+        "path": "build/reports/goal-review-b/437-viewport.png",
+        "sha256": "136a35fea8b720308b75963cb35a08de61f06e1040bd58bb6034dc9d09d8f4ec"
+      }
+    ],
+    "same_encoded_or_decoded_assets_among_approved_baseline": {
+      "same_encoded_bytes": 0,
+      "same_decoded_pixels": 0
+    }
+  },
+  "derivative_provenance": "This reviewer had no role in artwork creation or generation. After ingest_candidate.py:112 rejected the isolated Windows directory rename with [WinError 5] Access is denied, this reviewer prepared staging WebPs with its exact Pillow encode parameters, lossless method 6 exact wallpaper and LANCZOS fit within 360x800, quality 95 method 6 thumbnail. Opened both exact outputs. I also measured decoded RGB equality to the master. Keep separate integrator validation of both WebPs before publication."
+}

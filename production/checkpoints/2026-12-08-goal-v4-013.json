@@ -1,0 +1,154 @@
+{
+  "kind": "artwork_batch_and_recovery_checkpoint",
+  "timestamp_utc": "2026-12-08T15:18:28.253227+00:00",
+  "batch": "v4-013",
+  "fetched_base": "dc22af6ff655966593812814fe283577074a0726",
+  "goal_scope": "Artwork creation and app asset integration for exactly 730, under the latest direct owner instruction.",
+  "controlling_rules": {
+    "legacy_catalogue": "The directive file retains binding Gemini 366 language and leap-day wording. The latest owner instruction and v4 make it historical with no quotas or date exclusivity.",
+    "per_image_push": "The directive file and 2026-12-03 decisions say to verify and push each piece. Publish batches of 5–10 accepted pieces under v4, with a smaller verified interruption checkpoint permitted.",
+    "calibration_and_review": "Earlier directive wording freezes scaling for calibration or reopening past work. Current creation, independent review and publication queues continue with the full quality gates; unresolved scenes remain pending or rejected.",
+    "provisional_generation_only": "Recent checkpoint paused review under prior owner instruction. Latest direct owner instruction restores independent exact-pixel review and authorizes concurrent unaffected work.",
+    "scope": "Full-product release wording in MASTER_004 is outside this Goal where it concerns app redesign, store submission or commercial settings."
+  },
+  "recovery": {
+    "baseline_published_count": 49,
+    "local_historical_54_scope": "Historical only. No accepted bytes for 411–430 in the current checkout, fetched main, current reachable refs or examined dangling trees. Four dangling blobs had only 4–13 KB and no linked artwork entries. Reserve those identities if original assets and evidence later surface.",
+    "recovered_431_441": "Reconciled original staged directories and attempts under one identity per numeric prefix. The 22 master files observed during reconciliation had distinct hashes; tracked historical manifests agreed with staged files. A subsequent concurrent 434 attempt 2 was recorded as rejected. 440 was rejected by owner before this run.",
+    "lighthouse_013_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+  },
+  "local_approved_count": 55,
+  "last_verified_remote_count": 49,
+  "selected_ids": [
+    "431",
+    "434",
+    "435",
+    "436",
+    "437",
+    "442"
+  ],
+  "comparison": "Viewed all six delivered images together. Their nocturnal palette spans lavender, amber, copper, blue and burgundy, with distinct focal silhouettes and settings. Independent candidate records include reviewed published neighbors. Descriptor triage is separate from pixel review.",
+  "validation": {
+    "approved": 55,
+    "provisional": 0,
+    "errors": [],
+    "catalogue_sha256": "a6e0a5c1e3092b57e02aa7cc2a377fc922abe018e6539917e4649136425d835f",
+    "encoded_and_decoded_duplicate_groups": 0,
+    "compared_pairs": 1485,
+    "app_asset_preparation": {
+      "bundled": {
+        "artworks": 55,
+        "modules": {
+          "base": {
+            "files": 112,
+            "bytes": 77933560
+          }
+        },
+        "catalogue_sha256": "bf97d275e9f4db264579917aa1b31b48893bbd1b442f62a2dd8046b2e04e9e83",
+        "all_paths_unique": true,
+        "all_images_hash_verified": true
+      },
+      "install-time": {
+        "artworks": 55,
+        "modules": {
+          "base": {
+            "files": 57,
+            "bytes": 2878624
+          },
+          "yoru_first": {
+            "files": 6,
+            "bytes": 6467196
+          },
+          "yoru_second": {
+            "files": 49,
+            "bytes": 68588234
+          }
+        },
+        "catalogue_sha256": "fa68c2ad35a4e211fbd4411e74531c06ab26281373fe3e5c29526e01ce86da06",
+        "all_paths_unique": true,
+        "all_images_hash_verified": true
+      }
+    }
+  },
+  "integrated": {
+    "431": {
+      "master.png": "5a93e2a2949b24baa587d76a261269fe5563be65e3e3b17e336b5b60ce307984",
+      "wallpaper.webp": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+      "thumbnail.webp": "7ce93d470f7046de85c1b95e7289f72f00bbf18813b00fa9350c441b79092065",
+      "metadata.json": "42b8eede58c594ecc0e4efe268a83f9055f5d0faa31b6e96ca8aa3b87e92ccb2",
+      "review.json": "dc1abba08494a2518aab982c57af4b496f4fab546755ba422259bf0710952a89",
+      "prompt.txt": "959893df5cf282ab5aed3a8251001b0ea7000d26f7f561bd566fada45298ecca"
+    },
+    "434": {
+      "master.png": "5cf7282389686d17c40360147d18fb7a262593ff7e6aacaae62878b2b504e2e7",
+      "wallpaper.webp": "9460e9d7768ff979aba1a2f148030555170f18c93431444bfa64f99833efd147",
+      "thumbnail.webp": "225742c12f05052c85267a90ddeb4d899871acb9d7dde215715e3fa5ebfe5fde",
+      "metadata.json": "7ab05bdf2e6e6d25813a76083194441904451fee7861eada7d82e830fbeaadcf",
+      "review.json": "e217abb2409c637560102c7974c1c57aa5da517776cbfc1e9e7c95edc8e1931a",
+      "prompt.txt": "c844bdf9330318092269a51813803abfd17e28e3b0d39faaac1b11875eac4076"
+    },
+    "435": {
+      "master.png": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d",
+      "wallpaper.webp": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+      "thumbnail.webp": "257c8684a41879f2f2566d72c7315047ab2fe04f3088615793a2a58e9553322c",
+      "metadata.json": "073d34ede9e928c10793982df7b7c217c8b1269febb831633362d7cb1a3fbae0",
+      "review.json": "74aef71b6f4b4792159c666c63b305b546eea8ac3085279e5c730f0c61936ee9",
+      "prompt.txt": "352162d4438961272ce36161874fbb880c5ea7f0401af5fdccc564fec3ff358b"
+    },
+    "436": {
+      "master.png": "8689b501a17041b80afc89e3e35fc5791fb394cd8cc891e05c7058d3d9e8ecc4",
+      "wallpaper.webp": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757",
+      "thumbnail.webp": "e6d1d556cf01a2c52a35ed78d3e54e15bc037ed68133e73d0a440220af08fcbb",
+      "metadata.json": "77859d47c240038a7e09a72cf41a9a23d87063d5bb604a3f8aef1c1936acaa3d",
+      "review.json": "140b19eb4266fa1154b146502847ae37050dc8710d41c8298712f008bd2b4d05",
+      "prompt.txt": "0f282ccd9d1113d1be87b028736eae6c64929751d5b5be9b10b778a0f6203efc"
+    },
+    "437": {
+      "master.png": "859d3c2640ceee99fec22233a70f2938d8e3bca709f64a7309178feb2cc4efac",
+      "wallpaper.webp": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3",
+      "thumbnail.webp": "b496d324f10ef826dbcb8012a5fef2a8c056df861cd61069bed570745b78069e",
+      "metadata.json": "842aec5886baf6ed38f883f7dee8886cec584e4487b87d1f43010e8c4ad44e83",
+      "review.json": "50b398fe99766fcc36da820e83b9f7840f933ea3e16a34ab0084e2f3cc3605c9",
+      "prompt.txt": "7c61a9b35c212d7467f26f9ccbabbf7dec9c63296121292daf5d8d2722303d9c"
+    },
+    "442": {
+      "master.png": "ec36ecdc03988099efa726f6485b0a67422a5beef73f94ccb65df853e68abfd8",
+      "wallpaper.webp": "84f4e4cec87273d57cadd578a6621d4988872ce5d3b463c8386becd9f9a049b1",
+      "thumbnail.webp": "13d71ed79039bdf0a022132cab002be4aec2af2ce5b3185a02ef467282cf6c1b",
+      "metadata.json": "ce135eaa08ac0f9fae9bf00ffe8559a3d6bb6ffc8cc2ea86d5bbc859fc5df549",
+      "review.json": "a46f78dd5041d5c865cc0ee9ff5923fa874d73a64786d4fc14d8f8a47d23a8cd",
+      "prompt.txt": "d4f5fdbd004e8a7946b8ffa5f09313e2178d6ecc517522852c5cb175a4f48525"
+    }
+  },
+  "pending_review": [
+    {
+      "scene_id": "443",
+      "attempt": 2,
+      "attempt_record": "production/staging/goal-artwork/443-attempt2/attempt.json",
+      "native_sha256": "758d4eaaaa854e7494b83974e39f03b5813cdf9906dca3ff6971ef61c9dfca1b",
+      "state": "exact crop and derivatives staged for independent review"
+    }
+  ],
+  "rejected_independent": [
+    "432-attempt2",
+    "433",
+    "438",
+    "439",
+    "441"
+  ],
+  "pending_or_revise": [
+    "432",
+    "433",
+    "438",
+    "439",
+    "441"
+  ],
+  "owner_rejected": [
+    "440"
+  ],
+  "native_framing_rejected": [
+    "442-attempt1",
+    "443-attempt1"
+  ],
+  "next_action": "Push the verified local artwork batch with a normal fast-forward, fetch main, verify changed file bytes, update the remote receipt, and continue exact review of 443-attempt2 plus a new distinct scene. Preserve local staging."
+}

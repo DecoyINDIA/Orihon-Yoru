@@ -1,0 +1,238 @@
+{
+  "schema_version": 2,
+  "scene_id": "436",
+  "scene_title": "An Orrery After Hours",
+  "attempt": 4,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "pixel_review_c",
+      "role": "separate artwork review agent",
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "blind": false
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1742290,
+      "sha256": "8689b501a17041b80afc89e3e35fc5791fb394cd8cc891e05c7058d3d9e8ecc4"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1169536,
+      "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 53642,
+      "sha256": "e6d1d556cf01a2c52a35ed78d3e54e15bc037ed68133e73d0a440220af08fcbb"
+    }
+  },
+  "scope": "Directly opened nine exact candidate files (native PNG, processed WebP and thumbnail WebP per attempt), examined three comparisons of those files, four crop cases per attempt, and ranked and thematic published neighbor displays. Comparison displays use downsampled actual published wallpaper pixels; no original published masters were opened. The 436 chart detail was also opened at full pixel scale. No Android display or comprehensive collection verdict is claimed. Review does not modify candidates or integrate them.",
+  "source_review_report_sha256": "634380e62bb1f16950830af804f84f86a92a3d9f82e49076e0ace2a42b007e1e",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "assets": {
+      "master.png": {
+        "path": "production/staging/2026-12-08-artwork-studies/436-attempt4/master.png",
+        "sha256": "8689b501a17041b80afc89e3e35fc5791fb394cd8cc891e05c7058d3d9e8ecc4",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1742290
+      },
+      "wallpaper.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/436-attempt4/wallpaper.webp",
+        "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1169536
+      },
+      "thumbnail.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/436-attempt4/thumbnail.webp",
+        "sha256": "e6d1d556cf01a2c52a35ed78d3e54e15bc037ed68133e73d0a440220af08fcbb",
+        "dimensions": [
+          360,
+          800
+        ],
+        "bytes": 53642
+      }
+    },
+    "master_wallpaper_decoded_rgb_equal": true,
+    "published_neighbor_wallpapers_viewed": {
+      "369": {
+        "path": "artwork/369/wallpaper.webp",
+        "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1603976
+      },
+      "408": {
+        "path": "artwork/408/wallpaper.webp",
+        "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1419744
+      },
+      "379": {
+        "path": "artwork/379/wallpaper.webp",
+        "sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1251968
+      },
+      "067": {
+        "path": "artwork/067/wallpaper.webp",
+        "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1031644
+      },
+      "061": {
+        "path": "artwork/061/wallpaper.webp",
+        "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829"
+      },
+      "383": {
+        "path": "artwork/383/wallpaper.webp",
+        "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4"
+      },
+      "393": {
+        "path": "artwork/393/wallpaper.webp",
+        "sha256": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9"
+      },
+      "370": {
+        "path": "artwork/370/wallpaper.webp",
+        "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9"
+      }
+    },
+    "crop_cases": [
+      {
+        "aspect": "9:16",
+        "focal_point": [
+          0.5,
+          0.62
+        ],
+        "clipped": {
+          "left": 0.0,
+          "top": 374.888888888889,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      },
+      {
+        "aspect": "9:16",
+        "focal_point": [
+          0.5,
+          0.5
+        ],
+        "clipped": {
+          "left": 0.0,
+          "top": 187.4444444444445,
+          "right": 0.0,
+          "bottom": 187.44444444444434
+        }
+      },
+      {
+        "aspect": "9:20",
+        "focal_point": [
+          0.5,
+          0.62
+        ],
+        "clipped": {
+          "left": 0.0,
+          "top": 1.1111111111112681,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      },
+      {
+        "aspect": "9:22",
+        "focal_point": [
+          0.5,
+          0.62
+        ],
+        "clipped": {
+          "left": 38.0,
+          "top": 0.0,
+          "right": 38.0,
+          "bottom": 0.0
+        }
+      }
+    ],
+    "displays": {
+      "bytes": {
+        "path": "production/staging/2026-12-08-artwork-studies/goal-review-c-displays/436-attempt4-bytes.png",
+        "sha256": "87b48f43df2369f00913de5c882affbf59682c1e10dcfe51b14c580550f71795",
+        "dimensions": [
+          990,
+          760
+        ],
+        "bytes": 456105
+      },
+      "crops": {
+        "path": "production/staging/2026-12-08-artwork-studies/goal-review-c-displays/436-attempt4-crops.png",
+        "sha256": "b3008316d94c28e03f63ba32a90b46035eff51b6cdb08a463117a3b1ab91182d",
+        "dimensions": [
+          920,
+          555
+        ],
+        "bytes": 501023
+      },
+      "neighbors": {
+        "path": "production/staging/2026-12-08-artwork-studies/goal-review-c-displays/436-attempt4-neighbors.png",
+        "sha256": "f5903192ce699ea012d1c3f0ced76e486768e691f2c3a11d735e2dede81a94eb",
+        "dimensions": [
+          950,
+          438
+        ],
+        "bytes": 467841
+      },
+      "subject_comparison": {
+        "path": "production/staging/2026-12-08-artwork-studies/goal-review-c-displays/436-attempt4-subject-comparison.png",
+        "sha256": "d3fc483b87f0505f4e4f6d71a247b2b0d32ca2081db106acddb18b7b535de480"
+      },
+      "native_chart_detail": {
+        "path": "production/staging/2026-12-08-artwork-studies/goal-review-c-displays/436-chart-native.png",
+        "sha256": "9ab51cf9ae8c0a79e9e28d38e2f5709b1299ffba3ce9d51f294b2a9a6a1eafd0"
+      }
+    },
+    "scene_id": "436",
+    "attempt": 4,
+    "verdict": "approve_with_reservations",
+    "approved_for_collection_integration": true,
+    "focal_point_reviewed": [
+      0.5,
+      0.62
+    ],
+    "fold_craft": "The focal sun is an articulated spiral of overlapping broad pleats, and the star base has pronounced return folds and dark cavities. Different planet folds, textured rims, suspension thread and the tiny crane give legible paper construction at several scales. The smaller planets have some triangular faceting, but their material and construction read coherently alongside the primary folded forms.",
+    "composition_and_night": "The single left lamp gives believable grazing light and deep brown shadow, and the vivid orange sun pulls the eye through overlapping orbital rings. The bands, objects suspended at different depths, and softly receding books establish the space. Bottom chart and crane offer a quiet suggestion of a maker leaving their desk. The almost black upper half makes the native composition distinctly bottom-weighted. In a full native opening of the lower-left chart, I saw plotted points and lines and no readable lettering, numeral, watermark or logo.",
+    "wallpaper_fit": "Strong legibility in the actual 360 by 800 thumbnail. At focal (0.50, 0.62), the 9:16 simulation preserves the sun, most rings and base; the centered 9:16 comparison loses much of the pedestal and crane. The 9:22 crop trims portions of the peripheral outer ring and crane while keeping the focal core. The dark upper clock zone remains usable in all viewed crops. Keep the tested (0.50, 0.62) placement and exact reviewed files for this verdict.",
+    "distinctiveness": "369 is a city tram, 408 a seated couple, 379 dancing figures, and 067 recessed stepwell architecture. Their subjects and spatial structures differ despite ranked thumbnail descriptor proximity. The circular mass of 061 is a nearly front-facing architectural wheel; the orrery uses overlapping orbital depth, hanging objects and warm reflected lamplight. No close compositional repeat in individually viewed comparison panels. The intimate, crafted astronomical instrument adds variety."
+  }
+}

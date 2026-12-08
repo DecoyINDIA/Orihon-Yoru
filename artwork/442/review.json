@@ -1,0 +1,279 @@
+{
+  "schema_version": 2,
+  "scene_id": "442",
+  "scene_title": "The Silent Bellows",
+  "attempt": 2,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "pixel_review_c",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true,
+      "blind": false
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1863305,
+      "sha256": "ec36ecdc03988099efa726f6485b0a67422a5beef73f94ccb65df853e68abfd8"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1278868,
+      "sha256": "84f4e4cec87273d57cadd578a6621d4988872ce5d3b463c8386becd9f9a049b1"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 45064,
+      "sha256": "13d71ed79039bdf0a022132cab002be4aec2af2ce5b3185a02ef467282cf6c1b"
+    }
+  },
+  "scope": "Directly opened the exact native PNG, lossless wallpaper WebP and actual thumbnail WebP. Also directly opened app-geometry 9:16, 9:20 and 9:22 crop panel and actual wallpaper comparisons. Neighbor comparisons are downsampled views of exact wallpapers. No physical or OEM device check was performed.",
+  "source_review_report_sha256": "8ba052a3cedc8fb365b0641ae9d742a6ce82d389628616c0b70e66f2a51797ab",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "assets": {
+      "master.png": {
+        "path": "production/staging/goal-artwork/442-attempt2/artwork/442/master.png",
+        "sha256": "ec36ecdc03988099efa726f6485b0a67422a5beef73f94ccb65df853e68abfd8",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1863305
+      },
+      "wallpaper.webp": {
+        "path": "production/staging/goal-artwork/442-attempt2/artwork/442/wallpaper.webp",
+        "sha256": "84f4e4cec87273d57cadd578a6621d4988872ce5d3b463c8386becd9f9a049b1",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1278868
+      },
+      "thumbnail.webp": {
+        "path": "production/staging/goal-artwork/442-attempt2/artwork/442/thumbnail.webp",
+        "sha256": "13d71ed79039bdf0a022132cab002be4aec2af2ce5b3185a02ef467282cf6c1b",
+        "dimensions": [
+          360,
+          800
+        ],
+        "bytes": 45064
+      }
+    },
+    "published_neighbors": {
+      "388": {
+        "path": "artwork/388/wallpaper.webp",
+        "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1467996
+      },
+      "001": {
+        "path": "artwork/001/wallpaper.webp",
+        "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1277614
+      },
+      "399": {
+        "path": "artwork/399/wallpaper.webp",
+        "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1657408
+      },
+      "391": {
+        "path": "artwork/391/wallpaper.webp",
+        "sha256": "3cbf8be8823d7773cfded1aed54b63a7dff8e5bf6214015f9618e128f86d10fc",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1380856
+      },
+      "372": {
+        "path": "artwork/372/wallpaper.webp",
+        "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1614528
+      },
+      "373": {
+        "path": "artwork/373/wallpaper.webp",
+        "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1152002
+      },
+      "367": {
+        "path": "artwork/367/wallpaper.webp",
+        "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1570782
+      },
+      "379": {
+        "path": "artwork/379/wallpaper.webp",
+        "sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1251968
+      },
+      "408": {
+        "path": "artwork/408/wallpaper.webp",
+        "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+        "dimensions": [
+          841,
+          1870
+        ],
+        "bytes": 1419744
+      }
+    },
+    "crop_cases": [
+      {
+        "aspect": "9:16",
+        "focal_point": [
+          0.5,
+          0.5
+        ],
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 187.44444444444443,
+          "right": 0.0,
+          "bottom": 187.44444444444457
+        }
+      },
+      {
+        "aspect": "9:20",
+        "focal_point": [
+          0.5,
+          0.5
+        ],
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 0.5555555555555464,
+          "right": 0.0,
+          "bottom": 0.5555555555554292
+        }
+      },
+      {
+        "aspect": "9:22",
+        "focal_point": [
+          0.5,
+          0.5
+        ],
+        "native_pixels_clipped": {
+          "left": 38.000000000000036,
+          "top": 0.0,
+          "right": 38.0,
+          "bottom": 0.0
+        }
+      }
+    ],
+    "evidence_displays": {
+      "crops.png": {
+        "path": "production/staging/goal-artwork/442-attempt2/review-displays/crops.png",
+        "sha256": "89119243a76d3d190aa07ae3a38625564bd4ec028673265ce48237523395395a",
+        "dimensions": [
+          705,
+          560
+        ],
+        "bytes": 481578
+      },
+      "neighbors-0.png": {
+        "path": "production/staging/goal-artwork/442-attempt2/review-displays/neighbors-0.png",
+        "sha256": "3091bee40caa6edea6ea47b10fe4d4c834931d5fc57290a8c859509ee5085dc4",
+        "dimensions": [
+          1044,
+          400
+        ],
+        "bytes": 511313
+      },
+      "neighbors-1.png": {
+        "path": "production/staging/goal-artwork/442-attempt2/review-displays/neighbors-1.png",
+        "sha256": "8e1e27c87e73694809a0b04129b10c861ab2cd1334ebeba67ee83c5087b8469f",
+        "dimensions": [
+          870,
+          400
+        ],
+        "bytes": 409569
+      },
+      "approved-staging-436.png": {
+        "path": "production/staging/goal-artwork/442-attempt2/review-displays/approved-staging-436.png",
+        "sha256": "d1a4c4539c1ac727e4c8010aaea6dcf0917b9e2cd7db6babc9f4bc88ecd4729b",
+        "dimensions": [
+          470,
+          525
+        ],
+        "bytes": 263542
+      }
+    },
+    "peer_436": {
+      "path": "production/staging/2026-12-08-artwork-studies/436-attempt4/wallpaper.webp",
+      "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757",
+      "dimensions": [
+        841,
+        1870
+      ],
+      "bytes": 1169536
+    },
+    "schema_version": 1,
+    "scene_id": "442",
+    "scene_title": "The Silent Bellows",
+    "attempt": 2,
+    "reviewed_utc": "2026-12-08T15:15:14.101444+00:00",
+    "verdict": "approve_with_reservations",
+    "approved_for_collection_integration": true,
+    "focal_point_reviewed": [
+      0.5,
+      0.5
+    ],
+    "reviewers": [
+      {
+        "id": "pixel_review_c",
+        "review_kind": "creation_independent_actual_pixel_review",
+        "independent_of_concept": true,
+        "independent_of_generation": true,
+        "actual_pixels_inspected": true,
+        "blind": false
+      }
+    ],
+    "scope": "Directly opened the exact native PNG, lossless wallpaper WebP and actual thumbnail WebP. Also directly opened app-geometry 9:16, 9:20 and 9:22 crop panel and actual wallpaper comparisons. Neighbor comparisons are downsampled views of exact wallpapers. No physical or OEM device check was performed.",
+    "technical_checks": "Metadata SHA-256, bytes and dimensions match the three candidate files. Native source PNG equals candidate master by encoded SHA-256. Master and processed wallpaper have identical decoded RGB pixels. The crop renderer uses the current guarded Kotlin geometry with Windows CRLF normalized only for comparison to the guarded source digest.",
+    "fold_craft": "The bellows has continuously articulated accordion ridges, inward folds, diagonal corner locks and visibly layered paper at the dark open end. Fine grain and small frayed fibers at the strap edge support the material read. The strap bridges the facets without hiding their sequence. The background carries more conventional still-life rendering, but the large focal object and sawtooth cast shadow keep the folded construction directly legible.",
+    "artistic_composition": "Cool window spill catches each plum ridge and progresses to dense wine shadows. The bellows stays legible lower in frame and its diagonal placement pulls the eye past the curving strap. The brush pot and propped scenic paintings suggest a quiet theatre after use. Their overlapping frames make distance behind the subject while the foreground cloth and table provide separation in front. The cohesive violet, plum and charcoal palette is distinct in the app collection. The recognizable open bellows is an unfinished object whose stillness is part of the subject. I saw no legible text, logos, borders or watermark.",
+    "wallpaper_crop_and_clock": "All viewed aspect ratios retain the complete bellows silhouette and diagonal strap. 9:16 cuts away lower bench and passive roof darkness, leaving the upper clock quarter quiet and the lit window below it. 9:22 trims side context without changing the main shape. The real thumbnail retains the silhouette and lit fold peaks, although deep creases merge in its shadow side. Recommend tested focal point [0.50,0.50].",
+    "collection_distinctiveness": "388 and 399 use large continuous folds as architecture or atmosphere, not an object on a bench. 001 is a moonlit railway, 391 a pool and bent diving structure, 372 a rain-wet market and 373 a submerged whale. 367 shares an indoor craft subject and 379 a muted plum palette; 408 uses a very different subject and sharply lit ceiling. The 436 staged peer shares a dark workshop with a large lower subject, but uses a different circular motif, amber light and different focal story. No repeated subject or composition among viewed comparisons. Programmatic full-frame and lower-three-quarters phash selected comparison candidates only.",
+    "reservation": "An entirely quiet upper third leaves substantial empty image area on taller devices. The corner locks and rhythmic cast shadows keep the image attractive at normal scale, and viewed 9:16 geometry balances it well. This art verdict is tied to the reviewed bytes and focal placement."
+  }
+}

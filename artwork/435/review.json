@@ -1,0 +1,215 @@
+{
+  "schema_version": 2,
+  "scene_id": "435",
+  "scene_title": "Where the Oasis Folds",
+  "attempt": 1,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "identity": "Codex separate reviewer /root/pixel_review_a",
+      "role": "independent visual reviewer with no role in conceiving, prompting, selecting or generating these files",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2220770,
+      "sha256": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1554954,
+      "sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 80782,
+      "sha256": "257c8684a41879f2f2566d72c7315047ab2fe04f3088615793a2a58e9553322c"
+    }
+  },
+  "scope": "Actual candidate masters, delivered WebPs, thumbnail WebPs, prior Pillow viewport render panels and ranked comparison sheets of published wallpaper pixels. Crop panels simulate placement without Android hardware or live clock overlay. Approval is for the exact artistic candidate and proposed centered placement. Technical collection integration and publication are separate gates.",
+  "source_review_report_sha256": "b5ecef92bf94622b43165945eff306bdf0bfc07fe33481b3001e308a2d9f06dd",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "scene_id": "435",
+    "decision": "approve_exact_artwork_for_integration",
+    "recommended_tested_focal_point": [
+      0.5,
+      0.5
+    ],
+    "assets": {
+      "master.png": {
+        "path": "production/staging/2026-12-08-artwork-studies/435/master.png",
+        "sha256": "c423f47da0374cc536498038e4e0640d3167100e4a7fdcd5f48621dd768e147d",
+        "bytes": 2220770,
+        "width": 841,
+        "height": 1870,
+        "format": "PNG",
+        "mode": "RGB"
+      },
+      "wallpaper.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/435/wallpaper.webp",
+        "sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+        "bytes": 1554954,
+        "width": 841,
+        "height": 1870,
+        "format": "WEBP",
+        "mode": "RGB"
+      },
+      "thumbnail.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/435/thumbnail.webp",
+        "sha256": "257c8684a41879f2f2566d72c7315047ab2fe04f3088615793a2a58e9553322c",
+        "bytes": 80782,
+        "width": 360,
+        "height": 800,
+        "format": "WEBP",
+        "mode": "RGB"
+      }
+    },
+    "wallpaper_rgb_matches_master": true,
+    "fold_craft_composition_and_derivatives": "Directional overlap of the scale modules follows the curled spine and wraps convincingly into the tail and articulated feet. Folded palms echo the construction, while the split bronze and slate lighting and the tiny point where the muzzle touches water make the gesture unmistakable. The gold ripples and dunes are smoother and less paper-like than the animal, but support the focal sculpture and the near, middle and far layers. The soft sky and local bronze rather than a bright horizon convincingly feel nocturnal. Curled silhouette and drinking gesture survive at thumbnail size.",
+    "clock_and_crop": "At 9:16 centered, the leftmost leaf touches the edge of the upper-quarter clock zone but the broad upper center stays dark and the muzzle and ripples remain visible. The [0.50,0.70] option lifts bright palm folds into that zone. The narrower 9:22 crop grazes the far left flank, already close to the edge, while keeping the layered arc, full head and pointed tail readable. 9:20 preserves all key margins.",
+    "originality_and_collection_variety": "037 and 378 have a bright folded object mirrored in water; their sail silhouette or upright red wing geometry is distinct from the broad copper pangolin and wind-layered desert. 383 gives an articulated natural specimen against bark in a tight vertical, without the horizontal oasis or observing-a-gesture composition. 061 and 403 share isolated angular masses but are architecturally unrelated.",
+    "crop_panels_inspected": [
+      {
+        "ratio": "9:16",
+        "input_wallpaper_sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/435-9x16.png",
+          "sha256": "bd19bba31e960c6d4ced6025eb7a491fccdcbd7925d9f863d6bbe64a93646160",
+          "bytes": 1640030,
+          "width": 1140,
+          "height": 1144,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      },
+      {
+        "ratio": "9:20",
+        "input_wallpaper_sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/435-9x20.png",
+          "sha256": "6cab27d75eb4fb7453ebf47c731cdf01612ae96f2764e4086b16762c81563769",
+          "bytes": 1963574,
+          "width": 1140,
+          "height": 1384,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      },
+      {
+        "ratio": "9:22",
+        "input_wallpaper_sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/435-9x22.png",
+          "sha256": "fd1d344c7c33f9c8054cdbb36f40e28e8fdf6f71ed9e08f940894282f3f00e5f",
+          "bytes": 1111423,
+          "width": 1140,
+          "height": 1504,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      }
+    ],
+    "collection_sheet_inspected": {
+      "path": "build/goal-independent-review-a/435-neighbors.png",
+      "sha256": "6ba52766cc29b5ccb1ef8a358ff153996f8a0082e3470548af833c4e3523b063",
+      "bytes": 504096,
+      "width": 1120,
+      "height": 385,
+      "format": "PNG",
+      "mode": "RGB"
+    },
+    "published_wallpapers_inspected_in_sheet": [
+      {
+        "scene_id": "037",
+        "asset": {
+          "path": "artwork/037/wallpaper.webp",
+          "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+          "bytes": 1128882,
+          "width": 810,
+          "height": 1800,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "383",
+        "asset": {
+          "path": "artwork/383/wallpaper.webp",
+          "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+          "bytes": 1272722,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "378",
+        "asset": {
+          "path": "artwork/378/wallpaper.webp",
+          "sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+          "bytes": 1045684,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "403",
+        "asset": {
+          "path": "artwork/403/wallpaper.webp",
+          "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+          "bytes": 1382268,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "061",
+        "asset": {
+          "path": "artwork/061/wallpaper.webp",
+          "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+          "bytes": 1498624,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "013",
+        "asset": {
+          "path": "artwork/013/wallpaper.webp",
+          "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+          "bytes": 1433240,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      }
+    ],
+    "published_wallpapers_additionally_opened_directly": [
+      "037"
+    ]
+  }
+}

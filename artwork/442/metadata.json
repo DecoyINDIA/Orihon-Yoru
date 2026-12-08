@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "442",
+  "title": "The Silent Bellows",
+  "concept": "A paper concertina bellows casts a fan of folds across a dark theatre workbench.",
+  "status": "approved",
+  "integrated_at_utc": "2026-12-08T15:16:42.000308+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP",
+    "thumbnail": "360x800 WebP",
+    "artistic_approval": "Independent review of the exact master, derivatives, simulated crops and collection comparisons."
+  },
+  "publication": {
+    "batch": "v4-013",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1863305,
+    "sha256": "ec36ecdc03988099efa726f6485b0a67422a5beef73f94ccb65df853e68abfd8"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1278868,
+    "sha256": "84f4e4cec87273d57cadd578a6621d4988872ce5d3b463c8386becd9f9a049b1"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 45064,
+    "sha256": "13d71ed79039bdf0a022132cab002be4aec2af2ce5b3185a02ef467282cf6c1b"
+  }
+}

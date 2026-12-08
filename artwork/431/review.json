@@ -1,0 +1,215 @@
+{
+  "schema_version": 2,
+  "scene_id": "431",
+  "scene_title": "The Greenhouse Threshold",
+  "attempt": 1,
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "identity": "Codex separate reviewer /root/pixel_review_a",
+      "role": "independent visual reviewer with no role in conceiving, prompting, selecting or generating these files",
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2691779,
+      "sha256": "5a93e2a2949b24baa587d76a261269fe5563be65e3e3b17e336b5b60ce307984"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1846396,
+      "sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 99098,
+      "sha256": "7ce93d470f7046de85c1b95e7289f72f00bbf18813b00fa9350c441b79092065"
+    }
+  },
+  "scope": "Actual candidate masters, delivered WebPs, thumbnail WebPs, prior Pillow viewport render panels and ranked comparison sheets of published wallpaper pixels. Crop panels simulate placement without Android hardware or live clock overlay. Approval is for the exact artistic candidate and proposed centered placement. Technical collection integration and publication are separate gates.",
+  "source_review_report_sha256": "b5ecef92bf94622b43165945eff306bdf0bfc07fe33481b3001e308a2d9f06dd",
+  "comparison_baseline": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
+  "observations": {
+    "scene_id": "431",
+    "decision": "approve_exact_artwork_for_integration",
+    "recommended_tested_focal_point": [
+      0.5,
+      0.5
+    ],
+    "assets": {
+      "master.png": {
+        "path": "production/staging/2026-12-08-artwork-studies/431/master.png",
+        "sha256": "5a93e2a2949b24baa587d76a261269fe5563be65e3e3b17e336b5b60ce307984",
+        "bytes": 2691779,
+        "width": 841,
+        "height": 1870,
+        "format": "PNG",
+        "mode": "RGB"
+      },
+      "wallpaper.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/431/wallpaper.webp",
+        "sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+        "bytes": 1846396,
+        "width": 841,
+        "height": 1870,
+        "format": "WEBP",
+        "mode": "RGB"
+      },
+      "thumbnail.webp": {
+        "path": "production/staging/2026-12-08-artwork-studies/431/thumbnail.webp",
+        "sha256": "7ce93d470f7046de85c1b95e7289f72f00bbf18813b00fa9350c441b79092065",
+        "bytes": 99098,
+        "width": 360,
+        "height": 800,
+        "format": "WEBP",
+        "mode": "RGB"
+      }
+    },
+    "wallpaper_rgb_matches_master": true,
+    "fold_craft_composition_and_derivatives": "The pointed ears, overlapping cheek layers and sharply pleated pale tail form a deliberate tucked pose. Translucent greenhouse panels crease across their frames and carry amber lantern light out onto the steps. Panel facets and the fibrous stone texture become repetitive at full size, but folded construction is immediately readable and the shelter has tangible depth through door, stoop and recess. Cypress silhouettes and low violet light sustain night without a large bright moon. The fox, doorway and lantern remain clear at thumbnail size.",
+    "clock_and_crop": "All sampled ratios retain fox and lantern. At 9:16, the [0.50,0.70] option puts the lit roof well into the upper quarter and loses much of the dark sky. The tested centered setting retains the whole story and keeps most of that quarter subdued; the roof just brushes the edge of the upper-quarter band. 9:22 cuts peripheral petals and door edge without cutting the fox or lantern.",
+    "originality_and_collection_variety": "037 has an isolated candle boat and largely unoccupied cool water. 367 also uses amber inside a paper interior, but its book forms a broad architectural canopy and the central staircase leads inward. 372 has lit shutters, a wet street and steep teal roofs. Neither repeats the combination of translucent threshold, purple garden and sheltered fox.",
+    "crop_panels_inspected": [
+      {
+        "ratio": "9:16",
+        "input_wallpaper_sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/431-9x16.png",
+          "sha256": "14c1516264917f2f7cbfc4627b8297a9829621e6a508a367ca4bf61aec559660",
+          "bytes": 1917376,
+          "width": 1140,
+          "height": 1144,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      },
+      {
+        "ratio": "9:20",
+        "input_wallpaper_sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/431-9x20.png",
+          "sha256": "64c0a3a5c8c1cebd157b52a7fbc52442668da3100740166183a57ffc00514889",
+          "bytes": 2310523,
+          "width": 1140,
+          "height": 1384,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      },
+      {
+        "ratio": "9:22",
+        "input_wallpaper_sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+        "file": {
+          "path": "production/staging/2026-12-08-artwork-studies/crop-review/431-9x22.png",
+          "sha256": "09bd83bde64ae541922450f24bbb61e9fd11349802aadbe3aba50a59b65e66b5",
+          "bytes": 1304883,
+          "width": 1140,
+          "height": 1504,
+          "format": "PNG",
+          "mode": "RGB"
+        }
+      }
+    ],
+    "collection_sheet_inspected": {
+      "path": "build/goal-independent-review-a/431-neighbors.png",
+      "sha256": "6d430fdf98c01a8021e6de12e77302a0b9e2a17adde6403d178b3690a9ce2ffd",
+      "bytes": 529395,
+      "width": 1120,
+      "height": 385,
+      "format": "PNG",
+      "mode": "RGB"
+    },
+    "published_wallpapers_inspected_in_sheet": [
+      {
+        "scene_id": "037",
+        "asset": {
+          "path": "artwork/037/wallpaper.webp",
+          "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+          "bytes": 1128882,
+          "width": 810,
+          "height": 1800,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "378",
+        "asset": {
+          "path": "artwork/378/wallpaper.webp",
+          "sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+          "bytes": 1045684,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "367",
+        "asset": {
+          "path": "artwork/367/wallpaper.webp",
+          "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+          "bytes": 1570782,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "385",
+        "asset": {
+          "path": "artwork/385/wallpaper.webp",
+          "sha256": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+          "bytes": 1221694,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "372",
+        "asset": {
+          "path": "artwork/372/wallpaper.webp",
+          "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+          "bytes": 1614528,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      },
+      {
+        "scene_id": "013",
+        "asset": {
+          "path": "artwork/013/wallpaper.webp",
+          "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+          "bytes": 1433240,
+          "width": 841,
+          "height": 1870,
+          "format": "WEBP",
+          "mode": "RGB"
+        }
+      }
+    ],
+    "published_wallpapers_additionally_opened_directly": [
+      "037"
+    ]
+  }
+}

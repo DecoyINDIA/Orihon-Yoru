@@ -4,30 +4,30 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-08 15:13:39 UTC",
+  "updated_at_utc": "2026-12-08T15:18:28.253227+00:00",
   "expected": 730,
   "release_ready": false,
   "latest_verified_remote_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
-  "record_scope": "Current checkout and fetched main contain 49 accepted published artworks. Earlier 54-work workspace records and 411–430 candidate records are historical; those files are absent from this checkout and fetched main. Local studies remain provisional or rejected.",
+  "record_scope": "49 artwork identities verified on fetched main before this publication. Six more independently approved and technically validated locally in v4-013. Earlier 54 and absent 411–430 are historical only.",
   "progress": {
     "target_artwork_count": 730,
-    "accepted_artwork_count": 49,
-    "technically_validated_artwork_count": 49,
-    "integrated_source_artwork_count": 49,
+    "accepted_artwork_count": 55,
+    "technically_validated_artwork_count": 55,
+    "integrated_source_artwork_count": 55,
     "published_artwork_count": 49,
-    "remaining_artwork_count": 681,
+    "remaining_artwork_count": 675,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 43,
+    "new_accepted_artwork_count": 49,
     "new_artwork_count_published": 43,
-    "staged_accepted_artwork_count": 0,
-    "total_accepted_in_workspace": 49,
-    "remaining_in_workspace": 681,
+    "staged_accepted_artwork_count": 6,
+    "total_accepted_in_workspace": 55,
+    "remaining_in_workspace": 675,
     "provisional_artwork_count": null,
     "new_generated_attempt_count": 114,
     "new_rejected_attempt_count": 51,
     "recorded_rejected_attempt_count_all_mandates": 66,
     "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them.",
-    "count_scope": "49 accepted and published in the present checkout. Studies in untracked staging are not accepted; their count and historical attempts are not reconciled into the old totals.",
+    "count_scope": "55 approved/integrated locally, 49 published at the fetched base. This checkpoint does not assert a successful push.",
     "reviewed_candidates_pending_final_validation": null,
     "published_source_artwork_count": 49
   },
@@ -80,7 +80,13 @@
     "407",
     "408",
     "409",
-    "410"
+    "410",
+    "431",
+    "434",
+    "435",
+    "436",
+    "437",
+    "442"
   ],
   "completed_batch_records": [
     {
@@ -241,10 +247,18 @@
   "latest_published_v4_batch": "v4-008",
   "latest_completed_artistic_batch": "v4-008 (latest available published batch; v4-009 historical files missing)",
   "current_batch": {
-    "id": "unassigned",
-    "status": "studies_provisional_no_accepted_batch",
-    "accepted_count": 0,
-    "scope": "411–430 are absent from this checkout; see recovery checkpoint. No current artwork batch is ready for publication."
+    "id": "v4-013",
+    "status": "validated_and_integrated_awaiting_push_verification",
+    "accepted_count": 6,
+    "accepted_scene_ids": [
+      "431",
+      "434",
+      "435",
+      "436",
+      "437",
+      "442"
+    ],
+    "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json"
   },
   "next_artwork_batch": {
     "id": "v4-010",
@@ -268,8 +282,8 @@
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "5ef93df5f24e073c72b60bb589f452fa12aa9654",
-    "owner_directives_sha256": "3a25d4a65e1060155051e9675bc46b84d56f97753dfb199cbddb32a4b736c794",
+    "last_refreshed_commit": "dc22af6ff655966593812814fe283577074a0726",
+    "owner_directives_sha256": "13cc10d9ba8017db3325b0264a6a60ad05f18179f703a808169d84c0e0eef3ff",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
       "scene_id": "013",
@@ -281,7 +295,8 @@
       "Publish artwork batches of5–10 accepted originals; no rejected/provisional/variant inflation.",
       "Current mandate supersedes the old366-scene catalogue and date exclusivity.",
       "Retain the specific restriction on the19 historical diagnostic captures; no publication of that set is authorized by this record."
-    ]
+    ],
+    "latest_artwork_goal_checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json"
   },
   "current_engineering_status": {
     "status": "exact44_build_API26_smoke_API36_live_and_recovery_passed_API36_smoke_environment_rejected",
@@ -481,7 +496,7 @@
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Independently review exact selected study masters and derivatives, crop simulations and collection neighbors; integrate and publish only qualifying batches. Recover missing 411–430 if available. Continue engineering and release verification in parallel as available.",
+  "next_action": "Push the verified local artwork batch with a normal fast-forward, fetch main, verify changed file bytes, update the remote receipt, and continue exact review of 443-attempt2 plus a new distinct scene. Preserve local staging.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
@@ -594,5 +609,29 @@
     "owner_generation_update": "Owner requested generation without review for now, more origami emphasis and repetition checks; see production/checkpoints/2026-12-08-generation-437-441.json. Generated candidates remain local and unpublished.",
     "latest_comparison_checkpoint": "production/checkpoints/2026-12-08-pangolin-comparison.json"
   },
-  "historical_scope_notice": "Completed batch records, older test results, blockers and staging claims below describe earlier workspaces or commits unless a later recovery checkpoint explicitly verifies them for the present checkout."
+  "historical_scope_notice": "Completed batch records, older test results, blockers and staging claims below describe earlier workspaces or commits unless a later recovery checkpoint explicitly verifies them for the present checkout.",
+  "artwork_goal": {
+    "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json",
+    "generated_attempts_this_turn": 4,
+    "known_review_pending_ids": [
+      "443"
+    ],
+    "newly_approved_ids": [
+      "431",
+      "434",
+      "435",
+      "436",
+      "437",
+      "442"
+    ],
+    "newly_integrated_ids": [
+      "431",
+      "434",
+      "435",
+      "436",
+      "437",
+      "442"
+    ],
+    "newly_remotely_verified_ids": []
+  }
 }

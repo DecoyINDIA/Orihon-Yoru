@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
 import shutil
 import tempfile
@@ -105,11 +106,12 @@ def main() -> None:
                     "publication": {"status": "local_candidate", "remote_commit": None}, **assets}
         (staging / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
         reject_symlinks(folder)
-        # mkdir is an exclusive claim. rename replaces only the empty directory we
-        # just created; an existing or concurrently populated candidate is preserved.
-        folder.mkdir(exist_ok=False)
-        claimed_folder = True
-        staging.replace(folder)
+        # Windows rename fails if the destination exists. On POSIX, claim the
+        # name first since rename can replace an existing empty directory.
+        if os.name != "nt":
+            folder.mkdir(exist_ok=False)
+            claimed_folder = True
+        staging.rename(folder)
         staging = None
         print(json.dumps({"scene_id": sid, "status": "provisional", "assets": assets}, indent=2))
     finally:

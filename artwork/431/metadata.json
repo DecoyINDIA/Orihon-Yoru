@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "431",
+  "title": "The Greenhouse Threshold",
+  "concept": "A folded fox curls on a lantern-lit greenhouse doorstep at night.",
+  "status": "approved",
+  "integrated_at_utc": "2026-12-08T15:16:42.000308+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP",
+    "thumbnail": "360x800 WebP",
+    "artistic_approval": "Independent review of the exact master, derivatives, simulated crops and collection comparisons."
+  },
+  "publication": {
+    "batch": "v4-013",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2691779,
+    "sha256": "5a93e2a2949b24baa587d76a261269fe5563be65e3e3b17e336b5b60ce307984"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1846396,
+    "sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 99098,
+    "sha256": "7ce93d470f7046de85c1b95e7289f72f00bbf18813b00fa9350c441b79092065"
+  }
+}

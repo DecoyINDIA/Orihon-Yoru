@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scene_id": "437",
+  "title": "Below the Paper Boat",
+  "concept": "A pleated whale passes below a tiny boat and moonlit surface seams in a dark layered sea.",
+  "status": "approved",
+  "integrated_at_utc": "2026-12-08T15:16:42.000308+00:00",
+  "focal_point": [
+    0.55,
+    0.41
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ]
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP",
+    "thumbnail": "360x800 WebP",
+    "artistic_approval": "Independent review of the exact master, derivatives, simulated crops and collection comparisons."
+  },
+  "publication": {
+    "batch": "v4-013",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1892442,
+    "sha256": "859d3c2640ceee99fec22233a70f2938d8e3bca709f64a7309178feb2cc4efac"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1262842,
+    "sha256": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 35626,
+    "sha256": "b496d324f10ef826dbcb8012a5fef2a8c056df861cd61069bed570745b78069e"
+  }
+}
