@@ -1,0 +1,29 @@
+{
+  "kind": "creator_comparison_hold",
+  "date_utc": "2026-12-08T15:15:22.959934+00:00",
+  "base_commit": "cb35ec80da49ae245854fc2074051a38e1926e7c",
+  "published_count": 49,
+  "newly_accepted": 0,
+  "subject": "paper owl at night market",
+  "original": {
+    "path": "production/staging/2026-12-08-artwork-studies/434/master.png",
+    "sha256": "5cf7282389686d17c40360147d18fb7a262593ff7e6aacaae62878b2b504e2e7",
+    "native_dimensions": [
+      841,
+      1870
+    ]
+  },
+  "alternative": {
+    "path": "production/staging/2026-12-08-artwork-studies/434-attempt2/master.png",
+    "sha256": "afe12e7d14949a26b0ab8f241770d23621457111bd5f5938697cc925b7d99e89",
+    "native_dimensions": [
+      928,
+      1695
+    ],
+    "prompt": "One original full-bleed portrait 9:20 night wallpaper, native canvas exactly 841 by 1870 pixels. Inside a shuttered paper-maker's stall during a quiet night rain, a large hand-folded paper owl sits on a low worktable beside a single half-folded paper parasol. View from just behind and beside the owl, so its layered folded wings and profile are prominent as it looks through the open stall toward a distant empty market lane. The little parasol casts a long protective shadow; a single warm lantern on the table illuminates crisp folds and fibrous edges, while the receding lane is built from overlapping muted paper planes. Deep charcoal and tobacco with restrained warm light, contemplative and slightly lonely, sophisticated layered depth. Leave the upper third dark and calm for a lock-screen clock. Preserve room around the owl for device crops. No realistic raindrops, no repeated decorations or cranes, no text, numbers, logos, borders, collage, phones or watermark."
+  },
+  "actual_side_by_side": "The original gives the owl a clear recognizable face, an inviting lantern-lit scene and rich perspective. Its stacked umbrellas and hanging cranes compete with the folded bird; the street and rainfall look realistic. The alternative enlarges the owl and simplifies the stall, with tangible overlapping paper feathers and a quiet lane, but the bird is clipped at the left edge, its face is less readable and the central lantern competes strongly with it. Its native ratio is 0.548 rather than 9:20; a compliant crop would remove additional horizontal content. The original is the stronger usable study, not an artistic approval; the alternative does not improve the whole composition and is rejected.",
+  "wallpaper_check": "Viewed original 9:16 Pillow crop comparison at two focal positions: the owl remains visible, but the bright lantern and canopy enter the upper clock area. This is a simulation, not a device screenshot. Alternative crop has not been simulated.",
+  "collection_diversity": "Market and owl provide a potentially useful setting and subject; no new actual comparison with collection neighbors was performed in this assessment.",
+  "decision": "Hold original for independent exact-pixel review and all remaining artistic, derivative, crop, collection, integration and technical gates. Stop this direction unless a specific treatment resolves focal hierarchy without clipping. Alternative is rejected and does not count. Images remain local and untracked; railway reference image was not inspected."
+}
