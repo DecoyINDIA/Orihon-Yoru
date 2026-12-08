@@ -1,0 +1,29 @@
+{
+  "kind": "creator_comparison_provisional",
+  "date_utc": "2026-12-08T15:18:13.179681+00:00",
+  "base_commit": "4d192bbbf2582da22eb0047b5716361ba3fd5456",
+  "published_count": 49,
+  "newly_accepted": 0,
+  "temporary_id": "442; verify against remote catalogue before integration",
+  "first": {
+    "path": "production/staging/2026-12-08-artwork-studies/442/attempt1.png",
+    "sha256": "a35df6c93728f00026e2634ac980d929f8bafb19dc9f1ce48704ecf9c7ba62f1",
+    "native_dimensions": [
+      928,
+      1695
+    ],
+    "prompt": "Create one original 9:20 full-bleed portrait night wallpaper, native canvas exactly 841 pixels wide and 1870 pixels high. At the edge of a sleeping tidal flat, a hand-folded paper horseshoe crab moves toward a shallow mirror of water as the tide returns. Its broad curved shell is made from visibly pleated, overlapping sheets of handmade paper; a delicate folded tail trails behind, leaving one winding furrow through layered torn-paper silt. View from low and slightly above, with the crab clearly readable within the central lower half and a distant band of dark sea receding beyond it. Fine paper ridges and shadows, not low-poly triangles; the animal's tiny size against the tidal expanse conveys endurance and solitude. Restrained midnight blue, graphite and muted silver, one narrow soft moon reflection. Leave the upper third quiet and dark for a lock-screen clock, generous breathing room at the sides for cropping. Evocative, tactile, original paper artwork without text, symbols, logos, borders, collage, flowers, phone mockup or watermark."
+  },
+  "selected_study": {
+    "path": "production/staging/2026-12-08-artwork-studies/442/attempt2.png",
+    "sha256": "c60679ae99b42666b2b62c89b4469c793c98fda3e557f459aee9f4eaea7e4a54",
+    "native_dimensions": [
+      841,
+      1870
+    ],
+    "prompt": "One original full-bleed nocturnal paper-art wallpaper on a native portrait canvas of exactly 841 pixels wide by 1870 pixels tall (9:20). A horseshoe crab made of folded paper, unmistakable broad smooth horseshoe-shaped domed carapace and one slender straight tail, at the edge of a tidal marsh at night. Close low oblique viewpoint: the crab occupies the lower middle, facing a thin stream of incoming tide; its shallow domed shell formed from a few broad curved folded paper panels, not overlapping pointed scales. Paper rushes and torn paper mud banks frame it asymmetrically; the tide recedes as a narrow ribbon into dark distance. No moon disc. A faint wash of cool light catches folded paper edges; ink blue, weathered olive, muted pewter. Suggest ancient endurance and quiet movement, with strong layered depth and substantial dark calm upper third for a clock. Full bleed, clear silhouette with room on both sides, tactile fibrous paper and deliberate folds, no photoreal ocean, no text, logos, borders, flowers, collage, phones or watermark."
+  },
+  "actual_side_by_side": "First emphasizes open expanse, solitude and a trailing track; its small pointed creature reads ambiguously, realistic moon and surf clash with paper, and native aspect ratio is 0.548 rather than 9:20. Second uses a much more recognizable horseshoe shell and tail, clearer paper edges and a winding watercourse that gives spatial depth. It sacrifices the first image's isolated scale and track narrative; its shell folds are broad rather than intricate, and dark greens may lose separation on a dim screen. The second has an intact central subject and an uncluttered clock area at native framing; crops and dark-screen rendering remain untested. The first is rejected; neither counts as accepted.",
+  "collection_diversity": "A tidal marsh and horseshoe crab may add subject and palette variety, but no actual collection-neighbor pixels were compared in this assessment.",
+  "decision": "Second is selected provisionally, not accepted. Stop iteration unless a specific weakness can be addressed with a meaningful improvement. Exact selected master requires independent pixel review, derivative and crop review, collection comparisons and all technical, integration and publication gates. Both original native files remain local untracked; no physical-device or railway-reference image inspection claimed."
+}
