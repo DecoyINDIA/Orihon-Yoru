@@ -1,0 +1,19 @@
+{
+  "kind": "provisional_asset_recovery_checkpoint",
+  "base_commit": "d04de0f7b00aa15a236ed4e25deaa76ddab8131f",
+  "purpose": "Preserve actual locally generated native originals and lossless derivatives in git as provisional recovery files, not app catalogue assets.",
+  "temporary_ids": [
+    "535",
+    "536",
+    "537",
+    "538-attempt2",
+    "539"
+  ],
+  "source_manifest": "production/staging/2026-12-08-artwork-studies/batch-535-539.json",
+  "similarity_report": "production/staging/2026-12-08-artwork-studies/batch-535-539-similarity-final.json",
+  "status": "unapproved, not integrated, not published in the app",
+  "verification": "File SHA-256 and byte counts match manifest; each 841x1870 native master has exactly matching decoded RGB pixels in its lossless wallpaper and a 360x800 thumbnail. This is technical recovery verification, not artistic review.",
+  "published_catalogue_count": 55,
+  "newly_published": 0,
+  "next_step": "Continue distinct origami generation. Before collection integration, complete applicable production validation and independent review and update catalogue and ledger; do not infer acceptance from this recovery commit."
+}
