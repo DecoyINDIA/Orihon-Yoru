@@ -4,7 +4,7 @@
   "base_commit": "4d192bbbf2582da22eb0047b5716361ba3fd5456",
   "published_count": 49,
   "newly_accepted": 0,
-  "temporary_id": "442; verify against remote catalogue before integration",
+  "temporary_id": "unassigned; 442 is assigned to The Silent Bellows in published v4-013",
   "first": {
     "path": "production/staging/2026-12-08-artwork-studies/442/attempt1.png",
     "sha256": "a35df6c93728f00026e2634ac980d929f8bafb19dc9f1ce48704ecf9c7ba62f1",
@@ -25,5 +25,6 @@
   },
   "actual_side_by_side": "First emphasizes open expanse, solitude and a trailing track; its small pointed creature reads ambiguously, realistic moon and surf clash with paper, and native aspect ratio is 0.548 rather than 9:20. Second uses a much more recognizable horseshoe shell and tail, clearer paper edges and a winding watercourse that gives spatial depth. It sacrifices the first image's isolated scale and track narrative; its shell folds are broad rather than intricate, and dark greens may lose separation on a dim screen. The second has an intact central subject and an uncluttered clock area at native framing; crops and dark-screen rendering remain untested. The first is rejected; neither counts as accepted.",
   "collection_diversity": "A tidal marsh and horseshoe crab may add subject and palette variety, but no actual collection-neighbor pixels were compared in this assessment.",
-  "decision": "Second is selected provisionally, not accepted. Stop iteration unless a specific weakness can be addressed with a meaningful improvement. Exact selected master requires independent pixel review, derivative and crop review, collection comparisons and all technical, integration and publication gates. Both original native files remain local untracked; no physical-device or railway-reference image inspection claimed."
+  "decision": "Second is selected provisionally, not accepted. Stop iteration unless a specific weakness can be addressed with a meaningful improvement. Exact selected master requires independent pixel review, derivative and crop review, collection comparisons and all technical, integration and publication gates. Both original native files remain local untracked; no physical-device or railway-reference image inspection claimed.",
+  "identity_reconciliation": "The local folder name 442 is historical and does not identify this study in the collection. Published artwork/442/master.png is a different original (SHA-256 ec36ecdc03988099efa726f6485b0a67422a5beef73f94ccb65df853e68abfd8). If the crab passes all gates, assign a fresh unused ID after refreshing main."
 }
