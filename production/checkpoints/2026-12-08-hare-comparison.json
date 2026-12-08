@@ -1,0 +1,29 @@
+{
+  "kind": "creator_comparison_hold",
+  "date_utc": "2026-12-08T15:06:03.146031+00:00",
+  "base_commit": "d6be36194587ea2eff033e747addc6d335b54a4c",
+  "published_count": 49,
+  "newly_accepted": 0,
+  "subject": "snow hare",
+  "original": {
+    "path": "production/staging/2026-12-08-artwork-studies/433/master.png",
+    "sha256": "2701170a23072db5c33c8c7e275d9779379041669289597355e18d9dfb53c70b",
+    "native_dimensions": [
+      841,
+      1870
+    ]
+  },
+  "alternative": {
+    "path": "production/staging/2026-12-08-artwork-studies/433-attempt2/master.png",
+    "sha256": "c71df65b3de32db04b95eff3b73ddf95a49e008f21fe57edd8c482f438ded072",
+    "native_dimensions": [
+      928,
+      1695
+    ],
+    "prompt": "One original full-bleed portrait night wallpaper, native canvas EXACTLY 841 pixels wide by 1870 pixels tall, 9:20. An origami snow hare rests in the sheltered hollow beneath a great bent, folded-paper birch in a winter forest after dark. A meandering line of tiny folded footprints leads from the distant dark forest to the hare, suggesting its long journey to a quiet refuge. Show the hare in a three-quarter profile, constructed from legible overlapping folded paper with delicate long ears, anchored in layered torn-paper snow. A few slender folded birches recede asymmetrically behind it, and their paper shadows articulate distance; no bridge, house or people. Deep indigo, muted ivory and a restrained trace of cool moonlight; atmosphere hushed, vulnerable and quietly hopeful, with nuanced depth instead of spectacle. Keep the upper third calm and dark enough for a phone clock and the animal comfortably inside the frame. Full-bleed fine fibrous paper art, not low-poly 3D or realistic wood; no text, logos, borders, collage, phones or watermark."
+  },
+  "actual_side_by_side": "Original has a legible angular hare, distinct sky and more complete sense of architectural scale; its snow-covered bridge reads as realistic wood and overwhelms the folded animal, while its distant cottage feels familiar. Alternative uses more coherent torn paper, a protective tree arch and a more intimate resting pose, but the supposed footprints resemble tiny paper birds; its hare is near the right edge, and the native aspect ratio is 0.547 rather than 9:20. Cropping to a compliant master would remove substantial horizontal content. Original is the stronger usable candidate; alternative is rejected, without implying the original meets the artistic bar.",
+  "wallpaper_check": "Actually viewed the pre-existing original 9:16 Pillow crop comparison: both focal choices retain the hare and cottage, but the bridge takes substantial upper screen space and the snow is bright. It is a geometry simulation, not a device test. The alternative crop has not been simulated.",
+  "collection_diversity": "A snow scene could diversify the collection, but this comparison did not examine actual collection neighbors; no novelty verdict is claimed.",
+  "decision": "Hold original pending independent pixel review and the remaining artistic, derivative, crop, collection and technical gates. No further iteration unless a specific treatment can address the bridge dominance and story without losing the silhouette and practical framing. Alternative is rejected and does not count. Both studies are local and untracked."
+}
