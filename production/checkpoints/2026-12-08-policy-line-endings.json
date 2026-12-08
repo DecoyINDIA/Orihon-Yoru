@@ -1,0 +1,19 @@
+{
+  "kind": "privacy_policy_line_endings_verification",
+  "base_commit": "2c5f50d5feed64e33031d86dbd535fc57cbdc331",
+  "date_utc": "2026-12-08T14:56:02.008211+00:00",
+  "change": "Normalize CRLF and CR to LF when rendering the offline policy and when checking document headings in instrumentation; the packaged policy bytes remain unchanged.",
+  "source_and_artifact_sha256": {
+    "app/src/main/java/com/orihon/yoru/ui/PrivacyPolicyContent.kt": "372797fcc6e31045ff227228d69dbf5217b4f37598de443261fdbc5a82731513",
+    "app/src/androidTest/java/com/orihon/yoru/YoruDeviceSmokeTest.kt": "7aff1684cb05a6348b2ae2b779e01c0cfb2314d2ba78129d6f8a87f63895849f",
+    "app/build/outputs/apk/debug/app-debug.apk": "ea67ccb2fff2f8710ed47d2a36232c1a706ab3159b57e271c23fc02577d0e769",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "1275da3417c286af476a0b7ac41ff98f7bbf92e1f2d4700b3066961eccdf1c73",
+    "release/PRIVACY_POLICY.md": "04d406b76db7b20a0a69e139c57a2f340d1532137815ee88450ddb2b19b0ea2a"
+  },
+  "build": "Gradle :app:assembleDebug :app:assembleDebugAndroidTest succeeded; debug package contains 49 approved works and zero provisional works.",
+  "asset_check": "APK privacy-policy.md bytes match local canonical file exactly; file contains CRLF.",
+  "device_check": "One realScreensAndApplyPreviewRemainDarkUnderLightSystem instrumentation test passed on a fresh API 36 emulator, including full privacy-policy heading and support assertions. This is not a full device suite or a physical-device result.",
+  "other_checks": "60 production Python tests ran on Windows: 56 passed and 4 errored; two used the host default cp1252 to decode UTF-8 and two require unavailable symlink privileges. These failures remain to investigate independently.",
+  "release_status": "Not release ready; complete collection and broader device and release checks remain open.",
+  "hash_scope": "Local worktree bytes for source files (line endings may differ from Git blobs); APK and policy hashes bind the exact tested artifacts."
+}

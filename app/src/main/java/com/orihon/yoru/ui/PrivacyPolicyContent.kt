@@ -46,7 +46,7 @@ internal fun PrivacyPolicyContent(onSupport: () -> Unit) {
     // The authored document uses headings, paragraphs and one public support link.
     // Present Markdown punctuation as native text, retaining each link's visible URL
     // for selection/copying. The support button uses the existing external-link handler.
-    val blocks = remember(policy) { policy.trim().split(Regex("\\n\\s*\\n")) }
+    val blocks = remember(policy) { policy.replace("\r\n", "\n").replace('\r', '\n').trim().split(Regex("\\n\\s*\\n")) }
     val markdownLink = remember { Regex("\\[([^]]+)]\\((https://[^)]+)\\)") }
     SelectionContainer {
         Column(Modifier.testTag("privacy_policy_content")) {

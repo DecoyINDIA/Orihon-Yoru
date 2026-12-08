@@ -852,7 +852,7 @@ class YoruDeviceSmokeTest {
     private fun assertFullPrivacyPolicyLoaded(): JSONObject {
         awaitTag("privacy_policy_content")
         val bytes = context.assets.open("privacy-policy.md").use { it.readBytes() }
-        val policy = bytes.toString(Charsets.UTF_8)
+        val policy = bytes.toString(Charsets.UTF_8).replace("\r\n", "\n").replace('\r', '\n')
         val title = "Orihon Yoru Privacy Policy"
         val sections = listOf("Information used on your device", "Android capabilities",
             "External links and purchases", "Retention and deletion", "Changes and contact")
