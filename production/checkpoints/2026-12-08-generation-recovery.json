@@ -1,0 +1,19 @@
+{
+  "kind": "generation_and_recovery_checkpoint",
+  "base_commit": "3a681ade1457b67cb5b781a66b3948d5b292f9e6",
+  "published_catalogue_count": 49,
+  "remaining_to_730": 681,
+  "catalogue_validation": "validate_production.py passed with 49 approved, zero provisional and zero errors",
+  "recovery": "The current checkout and fetched main contain no artwork directories for IDs 411–430. The prior checkpoint's 411–415 acceptance is historical workspace evidence, not present assets; 416–430 cannot be visually reviewed without their files. Preserve these IDs pending recovery, and do not count them as published.",
+  "generation_proof": {
+    "tool": "built-in image_gen",
+    "subject": "folded paper moth on a rainy observatory at night",
+    "native_dimensions": [971, 1619],
+    "sha256": "97844840736107a39efdbf9995a7007ce7c92dc7795fd434b9ae25606675b41f",
+    "local_untracked_copy": "build/generation-proof/native.png",
+    "status": "unapproved proof only; no scene ID allocated",
+    "constraint": "Native aspect ratio is about 0.600; the existing similarity pipeline requires 9:20 within 0.005. The built-in tool exposed no size argument. No crop or upscale was presented as an accepted original; independent review and pipeline integration were not performed."
+  },
+  "protected_lighthouse_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "next_action": "Recover the actual 411–430 files and evidence if available. Restore a built-in image generation path that produces native portrait 9:20 files, then prove full asset pipeline and independent pixel review before accepting and publishing batches. Refresh main first. The generated proof is in an ignored build directory and is not published."
+}

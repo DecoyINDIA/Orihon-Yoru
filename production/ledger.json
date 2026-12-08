@@ -594,5 +594,13 @@
       "creator_freeze_sha256": "211af39e5004441531d78f282dc4ebd2dbab2eae4ad20ac88e13a67e65aec3bd"
     }
   ],
-  "recovery_checkpoint": "production/checkpoints/v4-009-interrupted-upload.json"
+  "recovery_checkpoint": "production/checkpoints/v4-009-interrupted-upload.json",
+  "recovery_2026_12_08": {
+    "checkpoint": "production/checkpoints/2026-12-08-generation-recovery.json",
+    "current_catalogue_approved_and_validated": 49,
+    "published_count": 49,
+    "ids_411_430": "not present in this checkout or fetched main; historical status only",
+    "generation_proof": "native generated file copied locally but 971x1619 fails the existing 9:20 aspect check; no artwork accepted",
+    "next_action": "Recover missing files and enable native 9:20 built-in generation, then validate and independently review before publishing."
+  }
 }
