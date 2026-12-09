@@ -1,0 +1,249 @@
+{
+  "published": 55,
+  "local_versions": 204,
+  "pairs": 33411,
+  "exact_encoded_groups_involving_new": [],
+  "exact_decoded_groups_involving_new": [],
+  "nearest_neighbors": {
+    "local-610": {
+      "whole_frame": [
+        {
+          "scene_id": "local-598",
+          "rank": 1,
+          "full_hamming": 12,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 26.3099
+        },
+        {
+          "scene_id": "local-532",
+          "rank": 2,
+          "full_hamming": 16,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 18.5052
+        },
+        {
+          "scene_id": "local-545",
+          "rank": 3,
+          "full_hamming": 16,
+          "lower_hamming": 24,
+          "lower_rgb_grid_mae": 18.513
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "408",
+          "rank": 1,
+          "full_hamming": 26,
+          "lower_hamming": 16,
+          "lower_rgb_grid_mae": 22.5182
+        },
+        {
+          "scene_id": "local-598",
+          "rank": 2,
+          "full_hamming": 12,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 26.3099
+        },
+        {
+          "scene_id": "local-525-attempt2",
+          "rank": 3,
+          "full_hamming": 20,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 27.2214
+        }
+      ]
+    },
+    "local-611": {
+      "whole_frame": [
+        {
+          "scene_id": "local-548",
+          "rank": 1,
+          "full_hamming": 16,
+          "lower_hamming": 26,
+          "lower_rgb_grid_mae": 28.2031
+        },
+        {
+          "scene_id": "local-519",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 24,
+          "lower_rgb_grid_mae": 17.4505
+        },
+        {
+          "scene_id": "local-588",
+          "rank": 3,
+          "full_hamming": 18,
+          "lower_hamming": 24,
+          "lower_rgb_grid_mae": 24.9167
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-591",
+          "rank": 1,
+          "full_hamming": 22,
+          "lower_hamming": 14,
+          "lower_rgb_grid_mae": 22.5964
+        },
+        {
+          "scene_id": "local-507",
+          "rank": 2,
+          "full_hamming": 20,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 18.3594
+        },
+        {
+          "scene_id": "local-458",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 21.651
+        }
+      ]
+    },
+    "local-612": {
+      "whole_frame": [
+        {
+          "scene_id": "local-452",
+          "rank": 1,
+          "full_hamming": 14,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 31.5521
+        },
+        {
+          "scene_id": "local-565",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 23.7422
+        },
+        {
+          "scene_id": "local-614-attempt4",
+          "rank": 3,
+          "full_hamming": 18,
+          "lower_hamming": 26,
+          "lower_rgb_grid_mae": 26.3724
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-565",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 23.7422
+        },
+        {
+          "scene_id": "local-610",
+          "rank": 2,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 22.8203
+        },
+        {
+          "scene_id": "local-503",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 28.1094
+        }
+      ]
+    },
+    "local-613": {
+      "whole_frame": [
+        {
+          "scene_id": "local-582",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 29.9896
+        },
+        {
+          "scene_id": "local-589",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 24,
+          "lower_rgb_grid_mae": 21.6406
+        },
+        {
+          "scene_id": "local-480",
+          "rank": 3,
+          "full_hamming": 18,
+          "lower_hamming": 28,
+          "lower_rgb_grid_mae": 20.9245
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-582",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 29.9896
+        },
+        {
+          "scene_id": "local-523",
+          "rank": 2,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 21.6198
+        },
+        {
+          "scene_id": "435",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 28.8672
+        }
+      ]
+    },
+    "local-614-attempt5": {
+      "whole_frame": [
+        {
+          "scene_id": "local-487",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.8646
+        },
+        {
+          "scene_id": "local-567",
+          "rank": 2,
+          "full_hamming": 20,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 29.263
+        },
+        {
+          "scene_id": "369",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.0911
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-487",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.8646
+        },
+        {
+          "scene_id": "local-567",
+          "rank": 2,
+          "full_hamming": 20,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 29.263
+        },
+        {
+          "scene_id": "369",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.0911
+        }
+      ]
+    }
+  }
+}
