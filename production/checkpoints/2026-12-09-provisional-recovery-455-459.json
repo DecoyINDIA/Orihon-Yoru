@@ -1,0 +1,17 @@
+{
+  "kind": "provisional_asset_recovery_checkpoint",
+  "base_commit": "ebe8c8c0fcb815f9d3438c8035d38f979c709ac6",
+  "temporary_ids": [
+    "455",
+    "456",
+    "457",
+    "458",
+    "459"
+  ],
+  "original_checkpoint": "production/checkpoints/2026-12-09-generation-455-459.json",
+  "status": "unapproved, not integrated, not published in app",
+  "verification": "Master and derivative hashes and sizes match checkpoint; each 841x1870 master equals decoded lossless wallpaper and thumbnails are 360x800. Technical verification is not artistic approval.",
+  "published_catalogue_count": 55,
+  "newly_published": 0,
+  "next_step": "Continue generation; complete applicable independent review, production validation, catalogue and ledger updates, and remote verification before counting candidates as published."
+}
