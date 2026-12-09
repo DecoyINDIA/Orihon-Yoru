@@ -1,0 +1,250 @@
+{
+  "published": 55,
+  "local_versions": 35,
+  "pairs": 4005,
+  "exact_encoded_groups_involving_new": [],
+  "exact_decoded_groups_involving_new": [],
+  "nearest_neighbors": {
+    "local-465": {
+      "whole_frame": [
+        {
+          "scene_id": "368",
+          "rank": 1,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 30.6302
+        },
+        {
+          "scene_id": "local-466",
+          "rank": 2,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.388
+        },
+        {
+          "scene_id": "381",
+          "rank": 3,
+          "full_hamming": 24,
+          "lower_hamming": 26,
+          "lower_rgb_grid_mae": 22.0859
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "368",
+          "rank": 1,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 30.6302
+        },
+        {
+          "scene_id": "371",
+          "rank": 2,
+          "full_hamming": 26,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 47.2214
+        },
+        {
+          "scene_id": "local-466",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.388
+        }
+      ]
+    },
+    "local-466": {
+      "whole_frame": [
+        {
+          "scene_id": "local-440",
+          "rank": 1,
+          "full_hamming": 20,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 23.0208
+        },
+        {
+          "scene_id": "392",
+          "rank": 2,
+          "full_hamming": 20,
+          "lower_hamming": 28,
+          "lower_rgb_grid_mae": 22.7057
+        },
+        {
+          "scene_id": "local-465",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.388
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-440",
+          "rank": 1,
+          "full_hamming": 20,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 23.0208
+        },
+        {
+          "scene_id": "local-465",
+          "rank": 2,
+          "full_hamming": 22,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 22.388
+        },
+        {
+          "scene_id": "367",
+          "rank": 3,
+          "full_hamming": 24,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 29.3594
+        }
+      ]
+    },
+    "local-467": {
+      "whole_frame": [
+        {
+          "scene_id": "local-437",
+          "rank": 1,
+          "full_hamming": 16,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 31.8047
+        },
+        {
+          "scene_id": "local-460",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 27.5391
+        },
+        {
+          "scene_id": "435",
+          "rank": 3,
+          "full_hamming": 20,
+          "lower_hamming": 26,
+          "lower_rgb_grid_mae": 29.6042
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "408",
+          "rank": 1,
+          "full_hamming": 22,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 37.6068
+        },
+        {
+          "scene_id": "local-460",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 27.5391
+        },
+        {
+          "scene_id": "367",
+          "rank": 3,
+          "full_hamming": 22,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 40.224
+        }
+      ]
+    },
+    "local-468": {
+      "whole_frame": [
+        {
+          "scene_id": "local-469",
+          "rank": 1,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 61.3698
+        },
+        {
+          "scene_id": "399",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 45.7214
+        },
+        {
+          "scene_id": "401",
+          "rank": 3,
+          "full_hamming": 20,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 42.0026
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "401",
+          "rank": 1,
+          "full_hamming": 20,
+          "lower_hamming": 18,
+          "lower_rgb_grid_mae": 42.0026
+        },
+        {
+          "scene_id": "local-469",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 61.3698
+        },
+        {
+          "scene_id": "383",
+          "rank": 3,
+          "full_hamming": 20,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 61.5495
+        }
+      ]
+    },
+    "local-469": {
+      "whole_frame": [
+        {
+          "scene_id": "local-440",
+          "rank": 1,
+          "full_hamming": 16,
+          "lower_hamming": 16,
+          "lower_rgb_grid_mae": 16.6589
+        },
+        {
+          "scene_id": "384",
+          "rank": 2,
+          "full_hamming": 16,
+          "lower_hamming": 24,
+          "lower_rgb_grid_mae": 17.599
+        },
+        {
+          "scene_id": "local-468",
+          "rank": 3,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 61.3698
+        }
+      ],
+      "lower_three_quarters": [
+        {
+          "scene_id": "local-440",
+          "rank": 1,
+          "full_hamming": 16,
+          "lower_hamming": 16,
+          "lower_rgb_grid_mae": 16.6589
+        },
+        {
+          "scene_id": "local-468",
+          "rank": 2,
+          "full_hamming": 18,
+          "lower_hamming": 20,
+          "lower_rgb_grid_mae": 61.3698
+        },
+        {
+          "scene_id": "389",
+          "rank": 3,
+          "full_hamming": 20,
+          "lower_hamming": 22,
+          "lower_rgb_grid_mae": 17.0052
+        }
+      ]
+    }
+  },
+  "limitations": "Automated descriptor rankings cannot prove visual distinctness."
+}
