@@ -1,0 +1,4573 @@
+{
+  "scenes": [
+    {
+      "scene_id": "001",
+      "title": "Batasia Steam Loop",
+      "status": "approved",
+      "wallpaper": "artwork\\001\\wallpaper.webp",
+      "sha256": "e378a58c6eb8cfd6f751ef7df7e4b315064b7f6cc7cf91659791827a8ba12ff3",
+      "decoded_rgba_sha256": "3c8dc3ebc66002ac0602465e8799b4b7072fb25664ede277c10fc5712faf018d",
+      "bytes": 1277614,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "0e7883de01fb7e01",
+      "lower_phash63": "3c63877c21ee5e01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "407",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 28.6615
+          },
+          {
+            "scene_id": "local-454",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 39.9948
+          },
+          {
+            "scene_id": "037",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 14.3464
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "407",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 28.6615
+          },
+          {
+            "scene_id": "367",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 37.7109
+          },
+          {
+            "scene_id": "375",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 35.125
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "013",
+      "title": "False Point Delta Beacon",
+      "status": "approved",
+      "wallpaper": "artwork\\013\\wallpaper.webp",
+      "sha256": "7c1b90035c8af61fe131d660c3dc7754d8c10d511cb44fd6147762ce924f0240",
+      "decoded_rgba_sha256": "fc361b9dd9a2f12b5845a48a570752e09071b629696fed63d286cd4d235d3f5a",
+      "bytes": 1433240,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e4db3a4e65b0b24",
+      "lower_phash63": "4f537a4e5b1b2424",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.1927
+          },
+          {
+            "scene_id": "398",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 19.7083
+          },
+          {
+            "scene_id": "372",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.7995
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "395",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.612
+          },
+          {
+            "scene_id": "400",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.0547
+          },
+          {
+            "scene_id": "434",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 27.8906
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "037",
+      "title": "Bindu Sagar Boitas",
+      "status": "approved",
+      "wallpaper": "artwork\\037\\wallpaper.webp",
+      "sha256": "c3d8c0de97935c5f88895754a132c1c8774caff4e448cfda61580b1815a4b424",
+      "decoded_rgba_sha256": "b87db023f614dba9951a0ff90462a24eaccb7891b6d9ef0649ef9d7006c745ff",
+      "bytes": 1128882,
+      "dimensions": [
+        810,
+        1800
+      ],
+      "full_phash63": "1cb1e70c99e36619",
+      "lower_phash63": "61e60e99f3670c19",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "435",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          },
+          {
+            "scene_id": "local-435",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          },
+          {
+            "scene_id": "431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 37.0938
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.6328
+          },
+          {
+            "scene_id": "435",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          },
+          {
+            "scene_id": "local-435",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "061",
+      "title": "Konark Chariot Wheel",
+      "status": "approved",
+      "wallpaper": "artwork\\061\\wallpaper.webp",
+      "sha256": "8d13322a829a9cb8138a6d4a5222745de2bc62d53c0fb764eca9abfb83a90829",
+      "decoded_rgba_sha256": "dbf7dcfe0f2e402e48d6ec31e27384e7a834be0212fa13006f6153e68a993ce2",
+      "bytes": 1498624,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7de2019ad8746f11",
+      "lower_phash63": "049e5dfe65670b01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "434",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "local-434",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 20.4792
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "434",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "local-434",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 20.4792
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "067",
+      "title": "Rani-ki-Vav Inverted Descent",
+      "status": "approved",
+      "wallpaper": "artwork\\067\\wallpaper.webp",
+      "sha256": "9875348dda73fc04c865be85656f88f83ac3ae79253abbe85442ff9af625d26b",
+      "decoded_rgba_sha256": "dc10cbbe73ea69414ac4407e088b48b823245eaeb92be63321a7b042a3c1f32d",
+      "bytes": 1031644,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "419efae3a5194a64",
+      "lower_phash63": "3da361079c5b6274",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 33.3828
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          },
+          {
+            "scene_id": "local-452",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.3724
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          },
+          {
+            "scene_id": "local-437",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 30.638
+          },
+          {
+            "scene_id": "394",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 61.4844
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "259",
+      "title": "Queen of the Night Bloom",
+      "status": "approved",
+      "wallpaper": "artwork\\259\\wallpaper.webp",
+      "sha256": "795bb25f37186b6e5b88ea7538fa00bad3694768e63b2c82e05ac9c173a4dea4",
+      "decoded_rgba_sha256": "d1a83bf2cc40f7666a358927559c691d81ff0a273a28afc217e1d03c0d5be713",
+      "bytes": 97192,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "439b3669919e4b61",
+      "lower_phash63": "34c6c58b163e69e1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "067",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 33.3828
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 30.0964
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "382",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "381",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.2526
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "367",
+      "title": "The Last Reading Room",
+      "status": "approved",
+      "wallpaper": "artwork\\367\\wallpaper.webp",
+      "sha256": "0c5f217d9f6cc6c7c6c38926382453b6a8ded303fa8ce077a066604eff9fc963",
+      "decoded_rgba_sha256": "dfe538bbf070e7f266723c5052200ab17a55aefcce0aae4798b5ed664a666b8b",
+      "bytes": 1570782,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "511f25d29fac3341",
+      "lower_phash63": "3e6e515e2d2c5341",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-432-attempt2",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 41.6146
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 30.2109
+          },
+          {
+            "scene_id": "431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 28.0052
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "407",
+            "rank": 1,
+            "full_hamming": 30,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8151
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 37.7109
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "368",
+      "title": "The Vellum Tide",
+      "status": "approved",
+      "wallpaper": "artwork\\368\\wallpaper.webp",
+      "sha256": "d34bff4a6cd25260c93ffcf349df388ff0bf9904be7454fb92b3fa583bdc8da8",
+      "decoded_rgba_sha256": "886bc00e84f6ec0fec42f72349a293dd6be41bd029c68f0e33b8a6978374de3f",
+      "bytes": 1465856,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7b4824e9bce64931",
+      "lower_phash63": "16b7735a364249b1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "371",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "392",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.2188
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 37.0885
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "407",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 35.2031
+          },
+          {
+            "scene_id": "371",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "381",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.7109
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "369",
+      "title": "The Last Tram in the Rain",
+      "status": "approved",
+      "wallpaper": "artwork\\369\\wallpaper.webp",
+      "sha256": "cebfe31def79df25d9e25d03a3b2b42715c0a796b52e70a8ec1c5c19acdc916d",
+      "decoded_rgba_sha256": "3aa0f0cabea25a8135d5a4db9824263d2f60f95d6c476eea51c6544b129c3d38",
+      "bytes": 1603976,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "476ff1d226b84305",
+      "lower_phash63": "3c9d170fadb94301",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "384",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          },
+          {
+            "scene_id": "407",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.5208
+          },
+          {
+            "scene_id": "372",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 20.651
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "367",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.9036
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 22.0833
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.0182
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "370",
+      "title": "Where the Sand Listens",
+      "status": "approved",
+      "wallpaper": "artwork\\370\\wallpaper.webp",
+      "sha256": "332ad700ac5be66eb36f86d70360cce529caf3fd40d0536b902b3b7fff2d5fc9",
+      "decoded_rgba_sha256": "9598aedd27d6385c4386aa6f79e007dd8216135e0b673602675f09f5bcaebbe4",
+      "bytes": 1341154,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a2754cb36da4934",
+      "lower_phash63": "2c51dbaf34d94924",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-441",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.1953
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 26.7266
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-436",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.6953
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 22.0833
+          },
+          {
+            "scene_id": "372",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "371",
+      "title": "The Aurora's Hem",
+      "status": "approved",
+      "wallpaper": "artwork\\371\\wallpaper.webp",
+      "sha256": "35f0907ed99b0f68e2ba9318ed819b47837c3835a85bd424d9d3223b88f376f2",
+      "decoded_rgba_sha256": "21f2e9335e14460d62ab10a0ce9f2555451c6764a667f015dc01a4b568b2a4b0",
+      "bytes": 1525386,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "525e94e1af6a7803",
+      "lower_phash63": "43fe436b1e585093",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-454",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 40.8411
+          },
+          {
+            "scene_id": "368",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "437",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 46.4583
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "368",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 43.7214
+          },
+          {
+            "scene_id": "400",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 49.1328
+          },
+          {
+            "scene_id": "382",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 63.3047
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "372",
+      "title": "The Market After Everyone",
+      "status": "approved",
+      "wallpaper": "artwork\\372\\wallpaper.webp",
+      "sha256": "91b09ca57908da4867d1186ea2bfc671f20d515422198222220a0bf2109c96eb",
+      "decoded_rgba_sha256": "a83df7105b6ca4e0d05889b39a0040a7f6d9cf1958b4e270c6b2d248e70176fa",
+      "bytes": 1614528,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "524d65daa7c15b24",
+      "lower_phash63": "6b3a12db65595a24",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-451",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.1797
+          },
+          {
+            "scene_id": "385",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          },
+          {
+            "scene_id": "370",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 18.401
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-451",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.1797
+          },
+          {
+            "scene_id": "local-439",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 46.1042
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "373",
+      "title": "Under the Sleeping Ice",
+      "status": "approved",
+      "wallpaper": "artwork\\373\\wallpaper.webp",
+      "sha256": "dae27fa8596643c0deafd4c2e02bed800c3489c470fe42d406a3648eb3bb0d99",
+      "decoded_rgba_sha256": "0d521b237fbc78c4299e63838a528e05bd007776040d38890c3383706c585237",
+      "bytes": 1152002,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "11ad2f6d69aaa4a4",
+      "lower_phash63": "3e1ed0e0ba9636a4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.4818
+          },
+          {
+            "scene_id": "388",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 27.5938
+          },
+          {
+            "scene_id": "442",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 26.4167
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "383",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.3099
+          },
+          {
+            "scene_id": "389",
+            "rank": 2,
+            "full_hamming": 30,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 21.4167
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 34.7474
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "374",
+      "title": "The Bell Tower Sleeps",
+      "status": "approved",
+      "wallpaper": "artwork\\374\\wallpaper.webp",
+      "sha256": "21f4bfc14de213521383d8e57c49da198f2d43e0db6ed65bbc4cd849b6bdeaf5",
+      "decoded_rgba_sha256": "c94c6eb01646b9306a1a3a237ec795ecc55be404706cebe0e77823b0b6f8c209",
+      "bytes": 1399366,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "24bc45bf7754422a",
+      "lower_phash63": "527336f67184aa2a",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "387",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "375",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 28.2031
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 21.9557
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-451",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.7318
+          },
+          {
+            "scene_id": "387",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "local-441",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.112
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "375",
+      "title": "The Unsent Shore",
+      "status": "approved",
+      "wallpaper": "artwork\\375\\wallpaper.webp",
+      "sha256": "a8c3ebfc11085f246acb2fb5c6eb00cb91f2207ea89ba01b89847c055638f000",
+      "decoded_rgba_sha256": "cea7c67996c452c41a87395abf137a5bad9065572254bc2e1f4edbd98423aebe",
+      "bytes": 1571036,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "772dc1f721c87260",
+      "lower_phash63": "2b80f63f01d87f21",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "372",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.3958
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.375
+          },
+          {
+            "scene_id": "389",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 28.3906
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "384",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.7344
+          },
+          {
+            "scene_id": "local-438",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 39.7578
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 42.8932
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "376",
+      "title": "A Drop Held Back",
+      "status": "approved",
+      "wallpaper": "artwork\\376\\wallpaper.webp",
+      "sha256": "18f3ebbd783f426ba3a94e59b269fdce164cb281435cf25c62a77c09e084eb10",
+      "decoded_rgba_sha256": "a615040024d4ffa432704b1cdd911a06179ff1f56e804430bc4292dedf654cdd",
+      "bytes": 1373376,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "4cacb3f14d167b40",
+      "lower_phash63": "76434e0c8ef279e0",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "401",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 35.3672
+          },
+          {
+            "scene_id": "403",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 19.2891
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.9818
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.9688
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "378",
+      "title": "The Red Skim",
+      "status": "approved",
+      "wallpaper": "artwork\\378\\wallpaper.webp",
+      "sha256": "0c5ac91381bb4eab39bc17e8b9621c39fa2f7e6881dd6af8d966cf2fc1d9766c",
+      "decoded_rgba_sha256": "fc439a16479b3b094c069d6d08636625bf3e025b40f7b0c0f469340b7e9c2e78",
+      "bytes": 1045684,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1e43613439ce6e71",
+      "lower_phash63": "34bc9c9e4b4e60b1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.263
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 34.7318
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 34.7318
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.263
+          },
+          {
+            "scene_id": "local-440",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.138
+          },
+          {
+            "scene_id": "380",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0234
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "379",
+      "title": "After the Last Song",
+      "status": "approved",
+      "wallpaper": "artwork\\379\\wallpaper.webp",
+      "sha256": "aae3a31d3878587357a0aafdd95726d8c33e9e18f22663d9cdd99d7cae15110d",
+      "decoded_rgba_sha256": "6de037a3a0d9b7e4a85442f65542dcb89e67017efa84e69701929ef86e2fb104",
+      "bytes": 1251968,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "439e3c61409e7f61",
+      "lower_phash63": "34e1c18e9e9e6361",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 41.4766
+          },
+          {
+            "scene_id": "381",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 27.7552
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "380",
+      "title": "The Green Breaker",
+      "status": "approved",
+      "wallpaper": "artwork\\380\\wallpaper.webp",
+      "sha256": "2363011587ec3b8691db44e71fcf08c6656d25ada046a78ad40379e1dcaf97d6",
+      "decoded_rgba_sha256": "f3f73834f1a398d3eaf9e5b2826269757ab51652fb0a313da523cfc6ea8d9c3f",
+      "bytes": 1097026,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a49b1b6425a7f14",
+      "lower_phash63": "3436164a49f975b4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.1927
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.8411
+          },
+          {
+            "scene_id": "437",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 19.8542
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "409",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 52.3698
+          },
+          {
+            "scene_id": "378",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0234
+          },
+          {
+            "scene_id": "392",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.8828
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "381",
+      "title": "The Weight of Sleep",
+      "status": "approved",
+      "wallpaper": "artwork\\381\\wallpaper.webp",
+      "sha256": "3151a70c1b8fc9ad5debe747f247e24e45a46a652cc9c0a0713a1b35c324240b",
+      "decoded_rgba_sha256": "d5c9891f98a2ac61b8fbdab539bc7759963662ff72eda06c2a7e72857a68b459",
+      "bytes": 1251822,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "6cbe0b41b0fe4f01",
+      "lower_phash63": "13c1e1bcbe5e4981",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "434",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 19.5833
+          },
+          {
+            "scene_id": "local-434",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 19.5833
+          },
+          {
+            "scene_id": "379",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.0312
+          },
+          {
+            "scene_id": "259",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.2526
+          },
+          {
+            "scene_id": "390",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 21.1302
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "382",
+      "title": "The Scarlet Caravan",
+      "status": "approved",
+      "wallpaper": "artwork\\382\\wallpaper.webp",
+      "sha256": "0489c0aa1265ba65cee720277667203dab92792b62f777713f4d558fb8c69bf3",
+      "decoded_rgba_sha256": "785fd7a1f18f8f9f467acda0d90e31cf2b9eb2b2f8c0ce01e02e2160d9fbbe73",
+      "bytes": 1075962,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "64e3762186de5991",
+      "lower_phash63": "1f3e4489ce7c7181",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "409",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 60.2005
+          },
+          {
+            "scene_id": "398",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 40.1797
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.2188
+          },
+          {
+            "scene_id": "408",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 42.5417
+          },
+          {
+            "scene_id": "371",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 63.3047
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "383",
+      "title": "Between Shell and Sky",
+      "status": "approved",
+      "wallpaper": "artwork\\383\\wallpaper.webp",
+      "sha256": "f5e1751bf23ebf79d7d1352e007eb7b9ea524fbd2e12ee65abbcdc945500b7d4",
+      "decoded_rgba_sha256": "bb2a823e5964360c0cc3728119b0feab993769730d7e8dc9cc2e846d1f0e2569",
+      "bytes": 1272722,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "39e18619f1e6165c",
+      "lower_phash63": "671e99e1e6061cd8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "435",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 27.1615
+          },
+          {
+            "scene_id": "local-435",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 27.1615
+          },
+          {
+            "scene_id": "037",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 15.4688
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-436",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 38.7708
+          },
+          {
+            "scene_id": "373",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.3099
+          },
+          {
+            "scene_id": "386",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.9922
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "384",
+      "title": "The Ember Field",
+      "status": "approved",
+      "wallpaper": "artwork\\384\\wallpaper.webp",
+      "sha256": "94df17b422bc956b94e473e8c0ed86bf646d46bf3b47bf5a3010d774a0801a16",
+      "decoded_rgba_sha256": "e52fe8ac85d589a36004dce6b0eb735e821bfaecbd188b4f0ddf2413b803cab1",
+      "bytes": 1266180,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "3e43f0de05ba5324",
+      "lower_phash63": "5b04be0f21fa43ac",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-451",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.9766
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          },
+          {
+            "scene_id": "389",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 12.3021
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-451",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.9766
+          },
+          {
+            "scene_id": "375",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.7344
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.7292
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "385",
+      "title": "The White Crossing",
+      "status": "approved",
+      "wallpaper": "artwork\\385\\wallpaper.webp",
+      "sha256": "8c3a1bd1726b29098ea8fac50bfd7b184849f513771f9597b307c1b3d3ad4cb6",
+      "decoded_rgba_sha256": "befb7685724e57e97bdd7ccd1ee1422751741ad12d24b386221aca23fd1bb3bc",
+      "bytes": 1221694,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "53d72478e9da5224",
+      "lower_phash63": "6969d3d3071674a4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-454",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 30.9661
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.2057
+          },
+          {
+            "scene_id": "372",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.0391
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-454",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 30.9661
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.2057
+          },
+          {
+            "scene_id": "397",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 34.1901
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "386",
+      "title": "White at the Threshold",
+      "status": "approved",
+      "wallpaper": "artwork\\386\\wallpaper.webp",
+      "sha256": "b02c54d68efe2644b5ebdc4c983dd7fd49c1ef32efc4f9feaba21102c8666601",
+      "decoded_rgba_sha256": "5df3446e7fa559f4b114e7e3a350ad2da000d25ff264c39eeaf02229bd3736b2",
+      "bytes": 1203712,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "53062db9b3274ad8",
+      "lower_phash63": "4cf9d9d2064e58d8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-439",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 59.7552
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.1094
+          },
+          {
+            "scene_id": "393",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 30.8464
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-439",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 59.7552
+          },
+          {
+            "scene_id": "385",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.7005
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.9922
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "387",
+      "title": "A Kite Above the Night",
+      "status": "approved",
+      "wallpaper": "artwork\\387\\wallpaper.webp",
+      "sha256": "b9b2069356acc5ec01f0542e1b30621a7cf1b9ddccaa6c4287b327c070e3a375",
+      "decoded_rgba_sha256": "ef38dd00572ae894cb1e73d454e04fcf2d830f95536943d9fef41675f099fff5",
+      "bytes": 1185100,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "24edc9db5253252c",
+      "lower_phash63": "253726a4acadacac",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "374",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "395",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 39.1875
+          },
+          {
+            "scene_id": "396",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 24.224
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "374",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 30.7031
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 22.8984
+          },
+          {
+            "scene_id": "405",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 48.0547
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "388",
+      "title": "An Iris for Starlight",
+      "status": "approved",
+      "wallpaper": "artwork\\388\\wallpaper.webp",
+      "sha256": "3df3ee87cd117bcd901d4aa7e00d7ba854372e5d2c96734a0019a04514232558",
+      "decoded_rgba_sha256": "372bab9aa54821bb6d0886b20b3c4bcab224534ffefc0270ae0c334023ebbf76",
+      "bytes": 1467996,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "11fc6e7780627c0d",
+      "lower_phash63": "29238191ea7e3d1d",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "442",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.8542
+          },
+          {
+            "scene_id": "local-454",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 32.7604
+          },
+          {
+            "scene_id": "408",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 30.9688
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "405",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 41.3828
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 20.6328
+          },
+          {
+            "scene_id": "391",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 50.6406
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "389",
+      "title": "The First Dark Flight",
+      "status": "approved",
+      "wallpaper": "artwork\\389\\wallpaper.webp",
+      "sha256": "b9c487ae1fdefc1b76a667abbbd0c312bec06ad07b29378ce02f0d4346212568",
+      "decoded_rgba_sha256": "4b232b15ad19363107e960ef63a4f4a688d9163b909c9f042b5bb1967bf8c9c1",
+      "bytes": 1458676,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a6ce1d90d367264",
+      "lower_phash63": "3d961a7c267270e4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "376",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 12.3021
+          },
+          {
+            "scene_id": "392",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 14.9375
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "376",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.6615
+          },
+          {
+            "scene_id": "local-440",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 16.9349
+          },
+          {
+            "scene_id": "431",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.9922
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "390",
+      "title": "The City Closes Its Eyes",
+      "status": "approved",
+      "wallpaper": "artwork\\390\\wallpaper.webp",
+      "sha256": "28628b2bff9f361bc1074f0ca8fcd09b6949f0147cd9ba0312265172a2338cad",
+      "decoded_rgba_sha256": "a424a258af42c44fdc572feecdded9dbf22fbbd3dd7fe24b3417a2108804fd96",
+      "bytes": 1658822,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "54bb56d36d784904",
+      "lower_phash63": "5365d4b93c924396",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "370",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 26.7266
+          },
+          {
+            "scene_id": "407",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 25.7161
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 22.388
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "381",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 21.1302
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.3047
+          },
+          {
+            "scene_id": "408",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.6328
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "391",
+      "title": "A Last Length of Silence",
+      "status": "approved",
+      "wallpaper": "artwork\\391\\wallpaper.webp",
+      "sha256": "3cbf8be8823d7773cfded1aed54b63a7dff8e5bf6214015f9618e128f86d10fc",
+      "decoded_rgba_sha256": "4ffd2d54ead2080628e7dd810e5396befc6d32dcf125af5ec88be90af571ce03",
+      "bytes": 1380856,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "41ec2134979b6e65",
+      "lower_phash63": "791691dccb486c65",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "378",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 56.651
+          },
+          {
+            "scene_id": "403",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 52.8307
+          },
+          {
+            "scene_id": "398",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 43.0807
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "378",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 56.651
+          },
+          {
+            "scene_id": "442",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 55.5938
+          },
+          {
+            "scene_id": "local-450",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 40.0729
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "392",
+      "title": "When the Sky Exhales",
+      "status": "approved",
+      "wallpaper": "artwork\\392\\wallpaper.webp",
+      "sha256": "f19de18cafcf9b5ee9d8d281f2d882bbc4b5990f139ad496b5c718d15b26e19f",
+      "decoded_rgba_sha256": "718f184376ce44d1311be96c61bfa22f13c137968d3cbbc52b7603aed670350d",
+      "bytes": 1417528,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "7a69848e0e3671f1",
+      "lower_phash63": "3733126373e1e1c1",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 14.9375
+          },
+          {
+            "scene_id": "local-440",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 22.7422
+          },
+          {
+            "scene_id": "368",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.2188
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.8828
+          },
+          {
+            "scene_id": "local-440",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 22.7422
+          },
+          {
+            "scene_id": "368",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.2188
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "393",
+      "title": "A Route Without Roads",
+      "status": "approved",
+      "wallpaper": "artwork\\393\\wallpaper.webp",
+      "sha256": "1ee017404f0819739da8d0bb07ec141221c8ca067d4e7b234ccf48dfaf63b3e9",
+      "decoded_rgba_sha256": "b555164eed6f6d737ac37011ac166684c1bcb95a28d49df1c14f4d0d6af786b8",
+      "bytes": 1323196,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "21e24d9924bf4a5d",
+      "lower_phash63": "1e14b1e266df4855",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-437",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 28.6068
+          },
+          {
+            "scene_id": "386",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 30.8464
+          },
+          {
+            "scene_id": "403",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 24.9271
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-436",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.9479
+          },
+          {
+            "scene_id": "386",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 30.8464
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.6875
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "394",
+      "title": "What the Night Air Carries",
+      "status": "approved",
+      "wallpaper": "artwork\\394\\wallpaper.webp",
+      "sha256": "624fbcfba8d14078fe29c71889fc44fc3638985edfb826db92044fa9dcb3e963",
+      "decoded_rgba_sha256": "23047fe7df71a4c50c21169c1355b86ea9d25fbd6459820ee932428706db1447",
+      "bytes": 1503460,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "2c067b31ae4b2a67",
+      "lower_phash63": "3939ac86ce432a75",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 37.4896
+          },
+          {
+            "scene_id": "local-451",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.1146
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 43.4844
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 37.4896
+          },
+          {
+            "scene_id": "401",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 46.9844
+          },
+          {
+            "scene_id": "local-451",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.1146
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "395",
+      "title": "Small Hours on the Wall",
+      "status": "approved",
+      "wallpaper": "artwork\\395\\wallpaper.webp",
+      "sha256": "21b2416120f75f62f725fd401e53e1aee449ce320409dd2e57224ddcc6ba1537",
+      "decoded_rgba_sha256": "d857b57ee58722162b63309b877ab02518ef9b878ae5852defa7e086c9388d5b",
+      "bytes": 1463122,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "1f05b4dbdb582434",
+      "lower_phash63": "0b9b5a4b783c25b4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "400",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 36.4531
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 40.0781
+          },
+          {
+            "scene_id": "local-441",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.1432
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "013",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.612
+          },
+          {
+            "scene_id": "400",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 36.4531
+          },
+          {
+            "scene_id": "local-441",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.1432
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "396",
+      "title": "Under the Returning Tide",
+      "status": "approved",
+      "wallpaper": "artwork\\396\\wallpaper.webp",
+      "sha256": "d218040f5f4f54b71b2535bac986f6eaaa8df3340fe9ac2c596ef6c492860399",
+      "decoded_rgba_sha256": "d664e812b54fa40d47f882fae4d1f086cf4cc837f55af21d5a6d94b67fd8cad6",
+      "bytes": 1619486,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "4e6a6ce94283eb29",
+      "lower_phash63": "2d928e1b4eb96d09",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "379",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 26.3672
+          },
+          {
+            "scene_id": "403",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 23.2422
+          },
+          {
+            "scene_id": "368",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 34,
+            "lower_rgb_grid_mae": 36.724
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "369",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.6354
+          },
+          {
+            "scene_id": "375",
+            "rank": 2,
+            "full_hamming": 32,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 32.3021
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 37.3542
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "397",
+      "title": "Three Ways Home",
+      "status": "approved",
+      "wallpaper": "artwork\\397\\wallpaper.webp",
+      "sha256": "f22532e84b2549df9efab53ab2d976cf136d536633e2c0bc036045b3cc1edd51",
+      "decoded_rgba_sha256": "fa8e483a72beba777e6088e2668ae44080ed6030d7ec628025fde3b51d06a4a5",
+      "bytes": 1798816,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "79d026ccde5a1097",
+      "lower_phash63": "691bfbd133312087",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "437",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 38.9609
+          },
+          {
+            "scene_id": "local-437-attempt2",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 38.9609
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 34.1901
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 34.1901
+          },
+          {
+            "scene_id": "395",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 27.1667
+          },
+          {
+            "scene_id": "406",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 40.4922
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "398",
+      "title": "Before the First Knock",
+      "status": "approved",
+      "wallpaper": "artwork\\398\\wallpaper.webp",
+      "sha256": "1be84e9169478774464067b35f4875a423bfc93e17f4ee9ba49726f82b0bd848",
+      "decoded_rgba_sha256": "43f435aa83f8c591f839c4fa2f82fea8b159c36c254a3c82cdb807136e6891ac",
+      "bytes": 1371802,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "4c7733a48cce6235",
+      "lower_phash63": "3319ccce4a4333b5",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "401",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8073
+          },
+          {
+            "scene_id": "378",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.263
+          },
+          {
+            "scene_id": "394",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 37.4896
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "394",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 14,
+            "lower_rgb_grid_mae": 37.4896
+          },
+          {
+            "scene_id": "401",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8073
+          },
+          {
+            "scene_id": "378",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 27.263
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "399",
+      "title": "The Night Changes Shape",
+      "status": "approved",
+      "wallpaper": "artwork\\399\\wallpaper.webp",
+      "sha256": "f62f0b099aab19fc8a5a6fde31f7fc42be92b6512f7493263a5af65ec618bbec",
+      "decoded_rgba_sha256": "621e0a463a069bcfad03dc43e8983e0b9984a0c1865fbe6e1d7cdc313dbfa074",
+      "bytes": 1657408,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "66f2b6bd44a63428",
+      "lower_phash63": "216b6ec472b338d8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "401",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 44.0729
+          },
+          {
+            "scene_id": "406",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 51.1042
+          },
+          {
+            "scene_id": "442",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 59.013
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "401",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 44.0729
+          },
+          {
+            "scene_id": "406",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 51.1042
+          },
+          {
+            "scene_id": "376",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 66.8151
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "400",
+      "title": "A Light No One Lit",
+      "status": "approved",
+      "wallpaper": "artwork\\400\\wallpaper.webp",
+      "sha256": "e781ff4f5e031003ad18ab8bc79ab80c342764cf77efa2c07c258782bff51dfe",
+      "decoded_rgba_sha256": "27a48cf393c5bd8372245e2e2be0463f9614c3f4bcf2c5b7f726b42bca2a6be3",
+      "bytes": 1169654,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5b3cb4e1d3132564",
+      "lower_phash63": "43464b5b1e166cec",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "395",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 36.4531
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 30.6901
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.0547
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 20.7474
+          },
+          {
+            "scene_id": "013",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 26.0547
+          },
+          {
+            "scene_id": "259",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.7135
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "401",
+      "title": "The Listening Plain",
+      "status": "approved",
+      "wallpaper": "artwork\\401\\wallpaper.webp",
+      "sha256": "b76a8b937878d842964818fb726bcbf562d86b3bb9883376090afe16b0084998",
+      "decoded_rgba_sha256": "2fea9a67e799ec0e01e926b7be7d15cd6edaabb81e16111e475efc7972194269",
+      "bytes": 1486686,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "4cc63339dce63318",
+      "lower_phash63": "3138dccec6673918",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8073
+          },
+          {
+            "scene_id": "399",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 44.0729
+          },
+          {
+            "scene_id": "403",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 32.5417
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "398",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8073
+          },
+          {
+            "scene_id": "394",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 46.9844
+          },
+          {
+            "scene_id": "399",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 44.0729
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "402",
+      "title": "A Door Beneath the Grass",
+      "status": "approved",
+      "wallpaper": "artwork\\402\\wallpaper.webp",
+      "sha256": "ba98de47a87fb2be213e64ee23403e7c3a5218842ab922548c9b055c70cfc617",
+      "decoded_rgba_sha256": "5bfe2358271d2c3e7ee2e57b220ef90d2b63b4e6db143f3e8bc4860b8b491820",
+      "bytes": 1381184,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "3491db6831b76b48",
+      "lower_phash63": "5ded2c1491df4a48",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "037",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 25.4141
+          },
+          {
+            "scene_id": "local-437",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 34.2188
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 29.6406
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "067",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 26.6901
+          },
+          {
+            "scene_id": "local-451",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 34.0807
+          },
+          {
+            "scene_id": "037",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 25.4141
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "403",
+      "title": "After the Applause",
+      "status": "approved",
+      "wallpaper": "artwork\\403\\wallpaper.webp",
+      "sha256": "960d53e8656ad1725badc4f63008256dc6d1df595fea0c7aaa0721377f209f15",
+      "decoded_rgba_sha256": "e0d1c09316646cff47578ca447d5e291d2973550ba0cc366550acf5d3e56204c",
+      "bytes": 1382268,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "09c6e1b9c8b37b41",
+      "lower_phash63": "0e7cb996c1236f41",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "401",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 32.5417
+          },
+          {
+            "scene_id": "376",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 36,
+            "lower_rgb_grid_mae": 19.2891
+          },
+          {
+            "scene_id": "435",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 24.4948
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "435",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 24.4948
+          },
+          {
+            "scene_id": "local-435",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 24.4948
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 19.4141
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "404",
+      "title": "The Night Between the Folds",
+      "status": "approved",
+      "wallpaper": "artwork\\404\\wallpaper.webp",
+      "sha256": "23d05f19652373f20d8f9d81173d1ddf6204cbef37001dcc13f6856a7879f3db",
+      "decoded_rgba_sha256": "24a8a372297c5edbff5246a0c45d4c191ded04bd58017af016a8ca64bdf4a2f6",
+      "bytes": 1349678,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "78460d7f50a1be13",
+      "lower_phash63": "722eb8d604af0e53",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-438",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 37.5781
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 25.1849
+          },
+          {
+            "scene_id": "442",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 32.0286
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-438",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 37.5781
+          },
+          {
+            "scene_id": "403",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 31.0
+          },
+          {
+            "scene_id": "393",
+            "rank": 3,
+            "full_hamming": 30,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 30.6406
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "405",
+      "title": "A Smaller Kind of Voyage",
+      "status": "approved",
+      "wallpaper": "artwork\\405\\wallpaper.webp",
+      "sha256": "5c533b7adefdc26df77cf57c52c39597b6dc6a425dc21302b20ef979272d2404",
+      "decoded_rgba_sha256": "45969b6a7740930768999da0d523985240ffe9c4997134c0d64b56e9da8dd0cc",
+      "bytes": 1318074,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "11afee5650c16b52",
+      "lower_phash63": "2160d1b1adaf2f70",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 41.3828
+          },
+          {
+            "scene_id": "local-436",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 50.3802
+          },
+          {
+            "scene_id": "435",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 37.4583
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 41.3828
+          },
+          {
+            "scene_id": "379",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.2604
+          },
+          {
+            "scene_id": "404",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 31.3646
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "406",
+      "title": "Three Beats After Midnight",
+      "status": "approved",
+      "wallpaper": "artwork\\406\\wallpaper.webp",
+      "sha256": "82bed145aa0530cd6960ffb17248e1c704a12c90da9da10880e74620135df18b",
+      "decoded_rgba_sha256": "667f8f800aec6ac472aae399e48f6297b4f789671914a6008a9a9f447b146d3f",
+      "bytes": 1236032,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "68a3b76c589b3261",
+      "lower_phash63": "03e9ec41b3b36465",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "259",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 40.6068
+          },
+          {
+            "scene_id": "399",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 51.1042
+          },
+          {
+            "scene_id": "037",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 23.9583
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "399",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 51.1042
+          },
+          {
+            "scene_id": "local-432-attempt2",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.2917
+          },
+          {
+            "scene_id": "397",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 40.4922
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "407",
+      "title": "The Tide Writes Back",
+      "status": "approved",
+      "wallpaper": "artwork\\407\\wallpaper.webp",
+      "sha256": "ef2db9b6ecd3e39288cac9d139db9975c1c8ef6831485840ee13dfe4bc9168ba",
+      "decoded_rgba_sha256": "b41877d83b20fff7ba1b945e343a4fb47fef46fca8738119e20b977339f8f703",
+      "bytes": 1432316,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "47f151ca317e4b11",
+      "lower_phash63": "367e466e346e4b01",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "061",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 20.4792
+          },
+          {
+            "scene_id": "369",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 23.5208
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 28.6615
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "367",
+            "rank": 1,
+            "full_hamming": 30,
+            "lower_hamming": 16,
+            "lower_rgb_grid_mae": 29.8151
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 20.4792
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 28.6615
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "408",
+      "title": "The Crossing Between Hours",
+      "status": "approved",
+      "wallpaper": "artwork\\408\\wallpaper.webp",
+      "sha256": "355eb78448783bbb4c89e8aee595a4d40fdc45e77672a87138075fd7b152612e",
+      "decoded_rgba_sha256": "732ab9284a9da7f263ef86eb67ad67523edf9e8aeac923c0eff47af3b69b2883",
+      "bytes": 1419744,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "119b72730ea6f858",
+      "lower_phash63": "0b74a58f0ef65350",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 30.9688
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.3281
+          },
+          {
+            "scene_id": "436",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 42.6719
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "382",
+            "rank": 1,
+            "full_hamming": 26,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 42.5417
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.3281
+          },
+          {
+            "scene_id": "436",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 42.6719
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "409",
+      "title": "Before the City Wakes",
+      "status": "approved",
+      "wallpaper": "artwork\\409\\wallpaper.webp",
+      "sha256": "0875b516ff2223d9ce8d2ef37391fd510bc4eb0be2ba23dcca5d13d28274692d",
+      "decoded_rgba_sha256": "8deae6dcaad1c42a887a55660e92a4fac157797382b5de1ecefae134d30b2462",
+      "bytes": 1776654,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "2d293b66665e51d0",
+      "lower_phash63": "5cbe36e1191971d0",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "382",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 60.2005
+          },
+          {
+            "scene_id": "380",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 52.3698
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 36.3594
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "380",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 52.3698
+          },
+          {
+            "scene_id": "382",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 60.2005
+          },
+          {
+            "scene_id": "local-438",
+            "rank": 3,
+            "full_hamming": 34,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 59.3958
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "410",
+      "title": "A Road Small Enough",
+      "status": "approved",
+      "wallpaper": "artwork\\410\\wallpaper.webp",
+      "sha256": "373586a3fe81127b40d603736bf33b7e270456912d753ca2a3eff89cd221902a",
+      "decoded_rgba_sha256": "57b468eb1d025d9052d7d6f26dbd3ecef95b13bb0b5ab557ea8866f2b366dc35",
+      "bytes": 1310354,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "2c290ff8abab2a52",
+      "lower_phash63": "7087fc69232e54d4",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-452",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.1771
+          },
+          {
+            "scene_id": "394",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 38,
+            "lower_rgb_grid_mae": 49.3307
+          },
+          {
+            "scene_id": "435",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 27.138
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-432-attempt2",
+            "rank": 1,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.0651
+          },
+          {
+            "scene_id": "local-452",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 29.1771
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.3255
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "431",
+      "title": "The Greenhouse Threshold",
+      "status": "approved",
+      "wallpaper": "artwork\\431\\wallpaper.webp",
+      "sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+      "decoded_rgba_sha256": "5746d8ffa98ec8d7f9b61299f53caecffd9dd47caa42f8b3b10e52bd41dce007",
+      "bytes": 1846396,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5a1b64d099ef6614",
+      "lower_phash63": "19251a1b6f677614",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-431",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-431",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "434",
+      "title": "After the Parasol Stall Closes",
+      "status": "approved",
+      "wallpaper": "artwork\\434\\wallpaper.webp",
+      "sha256": "9460e9d7768ff979aba1a2f148030555170f18c93431444bfa64f99833efd147",
+      "decoded_rgba_sha256": "33f5c3cf3513f5cf88f5ad45d6d4f6f246468bc2e25a83e23bb678f4ca2aaded",
+      "bytes": 1602494,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "78740387fcf82f01",
+      "lower_phash63": "07de787c784a0f05",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-434",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "381",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 19.5833
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-434",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.2786
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "435",
+      "title": "Where the Oasis Folds",
+      "status": "approved",
+      "wallpaper": "artwork\\435\\wallpaper.webp",
+      "sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+      "decoded_rgba_sha256": "b1e7cad8c6d5b304be9939bfc04e1610ac26813952700247d50e4507e137012f",
+      "bytes": 1554954,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "3989e33cc1e62e51",
+      "lower_phash63": "0ec67f08c3263f51",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-435",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 27.1615
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-435",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "403",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 24.4948
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.6016
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "436",
+      "title": "An Orrery After Hours",
+      "status": "approved",
+      "wallpaper": "artwork\\436\\wallpaper.webp",
+      "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757",
+      "decoded_rgba_sha256": "8a0b1cd63a2e8dbb0d04fe851fa909a4eed79a48ab71e1e2770bab80c97c52ef",
+      "bytes": 1169536,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "670d90630cb3e65d",
+      "lower_phash63": "0890674d9cf3665d",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-436-attempt4",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 32.526
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-436-attempt4",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "067",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.5078
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "437",
+      "title": "Below the Paper Boat",
+      "status": "approved",
+      "wallpaper": "artwork\\437\\wallpaper.webp",
+      "sha256": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3",
+      "decoded_rgba_sha256": "f93578cd3eff5bf63019e32d099a12a5823cd46c621bbb8b92b0c01709a07de8",
+      "bytes": 1262842,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "5252d4c4db5a56d4",
+      "lower_phash63": "0c7d491b5b765494",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-437-attempt2",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-437-attempt2",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "442",
+      "title": "The Silent Bellows",
+      "status": "approved",
+      "wallpaper": "artwork\\442\\wallpaper.webp",
+      "sha256": "84f4e4cec87273d57cadd578a6621d4988872ce5d3b463c8386becd9f9a049b1",
+      "decoded_rgba_sha256": "3890d5eee7a2679b76520d0808a00e90eb97a8630953a0b13458361e0c35b842",
+      "bytes": 1278868,
+      "dimensions": [
+        841,
+        1870
+      ],
+      "full_phash63": "00e83fff00c07c3f",
+      "lower_phash63": "691e01e002f17e7f",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "388",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 21.8542
+          },
+          {
+            "scene_id": "local-438",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.3516
+          },
+          {
+            "scene_id": "404",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 32.0286
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-438",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.3516
+          },
+          {
+            "scene_id": "391",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 55.5938
+          },
+          {
+            "scene_id": "local-433",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 45.8047
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-431",
+      "title": "431",
+      "status": "generated",
+      "sha256": "8065c0ceb57bfe52e70bd94f2364ba085f675fcea42028530d370f3cd40087dd",
+      "decoded_rgba_sha256": "5746d8ffa98ec8d7f9b61299f53caecffd9dd47caa42f8b3b10e52bd41dce007",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "431",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "431",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-432",
+      "title": "432",
+      "status": "generated",
+      "sha256": "a91b6288636b1bf81bbef0209bda2eac52f164af352cd17d2f329ff0b86fbdee",
+      "decoded_rgba_sha256": "80e864fb398f070421b4318c2cca7fc8ad19d665f54928e3581765c271082738",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "431",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.9479
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "431",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 33.612
+          },
+          {
+            "scene_id": "local-453",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.9479
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-432-attempt2",
+      "title": "432-attempt2",
+      "status": "generated",
+      "sha256": "841f3ba69831869bf304885109162ffb64628cb21fac20d91f2a0a0521b83f5c",
+      "decoded_rgba_sha256": "6a5b177ac096c5931222c1be65345777cd09c6a74682a0948fc38cd782165d64",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-453",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 31.5495
+          },
+          {
+            "scene_id": "367",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 41.6146
+          },
+          {
+            "scene_id": "431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 34.5573
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-453",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 31.5495
+          },
+          {
+            "scene_id": "410",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 31.0651
+          },
+          {
+            "scene_id": "local-452",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 16.0443
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-433",
+      "title": "433",
+      "status": "generated",
+      "sha256": "2088693aa8b6e86f047154b5a8b2df44501342e9d59435fd843752a600eb7d92",
+      "decoded_rgba_sha256": "444bc64210b9b847962ebc273b68d6ec6956f1d23cecd2dc3cea9714257bd07f",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "067",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 47.875
+          },
+          {
+            "scene_id": "394",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 38.474
+          },
+          {
+            "scene_id": "local-450",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 35.5651
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "442",
+            "rank": 1,
+            "full_hamming": 32,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 45.8047
+          },
+          {
+            "scene_id": "394",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 38.474
+          },
+          {
+            "scene_id": "393",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 44.4062
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-434",
+      "title": "434",
+      "status": "generated",
+      "sha256": "9460e9d7768ff979aba1a2f148030555170f18c93431444bfa64f99833efd147",
+      "decoded_rgba_sha256": "33f5c3cf3513f5cf88f5ad45d6d4f6f246468bc2e25a83e23bb678f4ca2aaded",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "434",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "381",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 19.5833
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "434",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 19.9036
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.2786
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-435",
+      "title": "435",
+      "status": "generated",
+      "sha256": "b60b1c8258b80e5385fab5f607f6370825fe3aaf867dd51d2e1003ef9fddba0f",
+      "decoded_rgba_sha256": "b1e7cad8c6d5b304be9939bfc04e1610ac26813952700247d50e4507e137012f",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "435",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "037",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 25.0208
+          },
+          {
+            "scene_id": "383",
+            "rank": 3,
+            "full_hamming": 18,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 27.1615
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "435",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "403",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 24.4948
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.6016
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-436",
+      "title": "436",
+      "status": "generated",
+      "sha256": "0ed9b144885d706f421871550ec7ec0b02b97a7cf16dfaadb3d04d031dfbb8c3",
+      "decoded_rgba_sha256": "fb94bdc61d1cce3680103eec7484c76b33e5996d70f192c4950dcd4b614924b8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "061",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 35.3307
+          },
+          {
+            "scene_id": "370",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.6953
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 45.4505
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "370",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.6953
+          },
+          {
+            "scene_id": "393",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.9479
+          },
+          {
+            "scene_id": "061",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 35.3307
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-436-attempt2",
+      "title": "436-attempt2",
+      "status": "generated",
+      "sha256": "00c14a27ca70ae5ad50e125384bccd68ceb247c4cf2dc4484568122aaba68016",
+      "decoded_rgba_sha256": "e84f1c3f0a38afadb03e043b28b86e5eabad8a2bc83458c175ac2985d3d7cd3d",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "436",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          },
+          {
+            "scene_id": "local-436-attempt4",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          },
+          {
+            "scene_id": "local-454",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.987
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-454",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.987
+          },
+          {
+            "scene_id": "436",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          },
+          {
+            "scene_id": "local-436-attempt4",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-436-attempt4",
+      "title": "436-attempt4",
+      "status": "generated",
+      "sha256": "6a749a899edf6870a3eb20f995498ba713e61433cf150552f0d0867552fa4757",
+      "decoded_rgba_sha256": "8a0b1cd63a2e8dbb0d04fe851fa909a4eed79a48ab71e1e2770bab80c97c52ef",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "436",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 32.526
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "436",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "067",
+            "rank": 2,
+            "full_hamming": 28,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.5078
+          },
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 17.4818
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-437",
+      "title": "437",
+      "status": "generated",
+      "sha256": "2dfc502a13f9e820891db37a5c80e321df45122966283ce7c22f91ba8edfa5eb",
+      "decoded_rgba_sha256": "a8e5a0611ccb4339957fa00888fb63114382daaa7ff0ab8c39e4771d9a602ed8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-452",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.375
+          },
+          {
+            "scene_id": "393",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 28.6068
+          },
+          {
+            "scene_id": "402",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 34.2188
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "067",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 30.638
+          },
+          {
+            "scene_id": "local-439",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 38.8333
+          },
+          {
+            "scene_id": "local-452",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.375
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-437-attempt2",
+      "title": "437-attempt2",
+      "status": "generated",
+      "sha256": "b7f5750747050833d6502fd7f4b788f688c3e6e1ce61a6e14cd1484d7e7ae5d3",
+      "decoded_rgba_sha256": "f93578cd3eff5bf63019e32d099a12a5823cd46c621bbb8b92b0c01709a07de8",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "437",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "437",
+            "rank": 1,
+            "full_hamming": 0,
+            "lower_hamming": 0,
+            "lower_rgb_grid_mae": 0.0
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 35.7812
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-438",
+      "title": "438",
+      "status": "generated",
+      "sha256": "07950ed0e538a355df2da9a30f303a269395d4e8ccc53e406616aef1d29fbe1b",
+      "decoded_rgba_sha256": "fc1965bdd38a5bfdeae9ee477ea48fd88a445917983a7239616206b02246622a",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "404",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 37.5781
+          },
+          {
+            "scene_id": "local-451",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 35.3542
+          },
+          {
+            "scene_id": "442",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.3516
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "404",
+            "rank": 1,
+            "full_hamming": 16,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 37.5781
+          },
+          {
+            "scene_id": "442",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 22.3516
+          },
+          {
+            "scene_id": "375",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 39.7578
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-439",
+      "title": "439",
+      "status": "generated",
+      "sha256": "584f4b79e5848a833247ed4d3b78afdd89777212cd5f73a8cae07bcbd1b37e21",
+      "decoded_rgba_sha256": "2118401dc3d55065b266bdfd7a15e34740d34e04b38e7b8b4280d8492f1f9ad0",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-452",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.7708
+          },
+          {
+            "scene_id": "386",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 59.7552
+          },
+          {
+            "scene_id": "385",
+            "rank": 3,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 41.9245
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-452",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.7708
+          },
+          {
+            "scene_id": "386",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 59.7552
+          },
+          {
+            "scene_id": "local-437",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 38.8333
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-440",
+      "title": "440",
+      "status": "generated",
+      "sha256": "760516f1473af1291b6488142548ee0dc47bc6e874724b424385a7ee77a1b9f2",
+      "decoded_rgba_sha256": "7a0501b999b1f3e68c12fddd01a5e6ce3a256141e04bc361bec80a3ae837fc28",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "389",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 16.9349
+          },
+          {
+            "scene_id": "392",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 22.7422
+          },
+          {
+            "scene_id": "001",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 17.8203
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "378",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 16.138
+          },
+          {
+            "scene_id": "061",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 19.6484
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 30,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.9141
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-441",
+      "title": "441",
+      "status": "generated",
+      "sha256": "3addbc94b303edc9cda5da57c1715a5bb82e8f8cc09e2eebd05c2fca2d3f6e89",
+      "decoded_rgba_sha256": "e8a123afed25c242a65f80db593297f55d41d98b400e3d08d8d2e0f43ee5118c",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "370",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 26,
+            "lower_rgb_grid_mae": 23.1953
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 28,
+            "lower_rgb_grid_mae": 25.8203
+          },
+          {
+            "scene_id": "407",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 24.5651
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-432",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 28.9141
+          },
+          {
+            "scene_id": "395",
+            "rank": 2,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 29.1432
+          },
+          {
+            "scene_id": "013",
+            "rank": 3,
+            "full_hamming": 32,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 24.349
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-450",
+      "title": "450",
+      "status": "generated",
+      "sha256": "caf8e9c9b8748d57dc6cc0349eb2b2e38fa0ad1496efb03428f3b4a9fdd5bd4f",
+      "decoded_rgba_sha256": "a974db6b5c8bb4a772c5fb70c4995d5dc2924c0093d48b09bfb3208682777137",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "381",
+            "rank": 1,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 23.2214
+          },
+          {
+            "scene_id": "376",
+            "rank": 2,
+            "full_hamming": 22,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 32.1979
+          },
+          {
+            "scene_id": "379",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 32,
+            "lower_rgb_grid_mae": 19.362
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-436-attempt2",
+            "rank": 1,
+            "full_hamming": 24,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 42.4401
+          },
+          {
+            "scene_id": "local-439",
+            "rank": 2,
+            "full_hamming": 30,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 40.2865
+          },
+          {
+            "scene_id": "369",
+            "rank": 3,
+            "full_hamming": 24,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 28.5052
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-451",
+      "title": "451",
+      "status": "generated",
+      "sha256": "e207a41d0f5c04f50ff7f6f1d3a0ef4cf9c1083db60db51a09720873c12e7aa0",
+      "decoded_rgba_sha256": "f130225c63f1fb554440fa3702b568c9ead6cb3909b9d59bbbae7d8dbb52761a",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "384",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.9766
+          },
+          {
+            "scene_id": "372",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.1797
+          },
+          {
+            "scene_id": "394",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.1146
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "372",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.1797
+          },
+          {
+            "scene_id": "384",
+            "rank": 2,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 23.9766
+          },
+          {
+            "scene_id": "394",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 49.1146
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-452",
+      "title": "452",
+      "status": "generated",
+      "sha256": "d0dd57c1d29821e0c51314f61f3bd3ea0aeb67582d79f2f758de6e26588c4ea2",
+      "decoded_rgba_sha256": "c818204c4ac3f08f3fc16e7880cbdeaa73c505e874c9aeb067a97ff6990a2295",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-439",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.7708
+          },
+          {
+            "scene_id": "local-437",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.375
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.3724
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-439",
+            "rank": 1,
+            "full_hamming": 18,
+            "lower_hamming": 20,
+            "lower_rgb_grid_mae": 44.7708
+          },
+          {
+            "scene_id": "local-437",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 23.375
+          },
+          {
+            "scene_id": "067",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 22,
+            "lower_rgb_grid_mae": 25.3724
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-453",
+      "title": "453",
+      "status": "generated",
+      "sha256": "a5c69948720765465dd1486a0bd28a748ef2d5054871d5561fa8c248e350adfe",
+      "decoded_rgba_sha256": "14ba00302b7f414d041b677ada9504cd322a6fc8b9ceefa7927187f8c1282ddb",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "local-432-attempt2",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 31.5495
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "local-432-attempt2",
+            "rank": 1,
+            "full_hamming": 12,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 31.5495
+          },
+          {
+            "scene_id": "431",
+            "rank": 2,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          },
+          {
+            "scene_id": "local-431",
+            "rank": 3,
+            "full_hamming": 14,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 22.0495
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "local-454",
+      "title": "454",
+      "status": "generated",
+      "sha256": "04ee261c9f0cd59e52fc9d5d2ce19a166511f0c84ad5453785fe5b4b6559f2b6",
+      "decoded_rgba_sha256": "f8f272469a630da694f649b866b22b6dae0cdb889dcfd9d3a15f5c3da1caa549",
+      "nearest_neighbors": {
+        "whole_frame": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 30.9661
+          },
+          {
+            "scene_id": "371",
+            "rank": 2,
+            "full_hamming": 20,
+            "lower_hamming": 30,
+            "lower_rgb_grid_mae": 40.8411
+          },
+          {
+            "scene_id": "local-432",
+            "rank": 3,
+            "full_hamming": 22,
+            "lower_hamming": 24,
+            "lower_rgb_grid_mae": 36.6927
+          }
+        ],
+        "lower_three_quarters": [
+          {
+            "scene_id": "385",
+            "rank": 1,
+            "full_hamming": 20,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 30.9661
+          },
+          {
+            "scene_id": "437",
+            "rank": 2,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 40.1484
+          },
+          {
+            "scene_id": "local-437-attempt2",
+            "rank": 3,
+            "full_hamming": 26,
+            "lower_hamming": 18,
+            "lower_rgb_grid_mae": 40.1484
+          }
+        ]
+      }
+    }
+  ],
+  "encoded_duplicate_groups_involving_new": [],
+  "decoded_duplicate_groups_involving_new": [],
+  "pairs": 2775,
+  "scope": "55 published plus local stage versions; numerical rankings require visual comparison"
+}
