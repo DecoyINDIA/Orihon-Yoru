@@ -32,5 +32,15 @@
   "pending_review_ids": [],
   "pending_integration_ids": [],
   "reason": "Owner directed removal of the artwork produced in this session.",
-  "next_action": "Await the owner’s revised creative direction before generating or publishing replacement artwork."
+  "next_action": "Await the owner’s revised creative direction before generating or publishing replacement artwork.",
+  "remote_withdrawal_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
+  "remote_fetch_verified": true,
+  "validation": {
+    "active_catalogue_and_artwork_byte_match_pre_session": true,
+    "approved": 55,
+    "errors": [],
+    "bundled_app_assets": 55,
+    "install_time_app_assets": 55,
+    "withdrawn_ids_in_delivery": []
+  }
 }

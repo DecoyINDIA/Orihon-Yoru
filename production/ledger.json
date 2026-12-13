@@ -4,10 +4,10 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-13T17:00:00.266475+00:00",
+  "updated_at_utc": "2026-12-13T17:01:09.226567+00:00",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "b581b8b013aaee33fd030e233765fa56bd80a521",
+  "latest_verified_remote_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
   "record_scope": "55 earlier accepted artworks. The owner withdrew this session’s two published artwork sets and its unpublished studies.",
   "art_direction_2026_12_13": {
     "scope": "Planning reference. The owner withdrew the artwork produced under the first scenic production run.",
@@ -279,7 +279,9 @@
   "latest_completed_artistic_batch": "v4-013",
   "current_batch": {
     "status": "withdrawn_by_owner",
-    "checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json"
+    "checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json",
+    "remote_withdrawal_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
+    "remote_fetch_verified": true
   },
   "next_artwork_batch": {
     "status": "awaiting_owner_direction"
@@ -484,13 +486,13 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+    "latest_verified_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
     "latest_artwork_receipt": "production/receipts/v4-013.json",
     "engineering_publication": "3db2284_fetched_and_byte_verified",
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
     "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
     "live_fixture_correction": "ae65215_published_and_fetched_verified",
-    "current_art_batch": "Artwork withdrawal pending fetch-back verification.",
+    "current_art_batch": "Owner artwork withdrawal published and fetch verified.",
     "live_fixture_receipt": "production/receipts/engineering-lock-fixture-ae65215.json",
     "ui_correction": "833dfcf_published_and_fetched_verified_exact_API26_passed_API36_smoke_environment_rejected",
     "ui_receipt": "production/receipts/engineering-ui-833dfcf.json",
