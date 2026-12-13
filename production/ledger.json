@@ -9,6 +9,20 @@
   "release_ready": false,
   "latest_verified_remote_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
   "record_scope": "55 accepted, artwork-validated, app-asset validated and published. Earlier 54 and absent 411–430 remain historical. Current Goal scope is artwork and app asset integration.",
+  "art_direction_2026_12_13": {
+    "scope": "Planning only. Owner requested a scenic After Dark plan for all 730 slots for GPT 6.2 Sol. Prior generation queues and resume instructions are historical for this handoff.",
+    "baseline": "3238d6d7618cfbc6794895f1f72bce4813a4dbca",
+    "guide": "docs/after-dark/README.md",
+    "plan": "docs/after-dark/plan.csv",
+    "directions": {
+      "Keep": 33,
+      "New": 675,
+      "Locked": 1,
+      "Revisit": 21
+    },
+    "evidence": "Thumbnail curation only. All 55 accepted plus 55 provisional samples viewed. Verified 730 distinct IDs and titles, accepted mapping, 135 sets of five new briefs, offline guide data parity and original 013 SHA-256. No artwork status changes.",
+    "previous_queue": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10."
+  },
   "progress": {
     "target_artwork_count": 730,
     "accepted_artwork_count": 55,
@@ -507,7 +521,7 @@
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10.",
+  "next_action": "Handoff to Sol. On owner creation instruction, refresh main, reconcile staged IDs and begin docs/after-dark study set 001 in new attempt paths.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
