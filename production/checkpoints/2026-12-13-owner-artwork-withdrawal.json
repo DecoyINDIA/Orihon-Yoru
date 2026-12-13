@@ -1,0 +1,36 @@
+{
+  "kind": "owner_artwork_withdrawal",
+  "recorded_at_utc": "2026-12-13T17:00:00.266475+00:00",
+  "baseline_catalogue_commit": "ad031165606e861bf47bba638ebe03c59b8bb732",
+  "withdrawn_publication_head": "b581b8b013aaee33fd030e233765fa56bd80a521",
+  "withdrawn_batch_ids": [
+    "v5-001",
+    "v5-002"
+  ],
+  "removed_from_active_catalogue": [
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "unpublished_studies_withdrawn": [
+    "012",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "retained_accepted_artwork_count": 55,
+  "retained_lighthouse_master_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "generation_active": false,
+  "pending_review_ids": [],
+  "pending_integration_ids": [],
+  "reason": "Owner directed removal of the artwork produced in this session.",
+  "next_action": "Await the owner’s revised creative direction before generating or publishing replacement artwork."
+}
