@@ -4,11 +4,11 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-13T13:44:02.611730+00:00",
+  "updated_at_utc": "2026-12-13T13:45:39.093683+00:00",
   "expected": 730,
   "release_ready": false,
-  "latest_verified_remote_commit": "36a84143c0876d2e3802a2ac93e2ae335489254f",
-  "record_scope": "65 independently approved and integrated, including Study Set 002. The remote verified count is recorded separately.",
+  "latest_verified_remote_commit": "126854e0db0c24922c018649306a0157a0b92fa1",
+  "record_scope": "65 accepted, artwork-validated, app-asset validated and published. Study Set 002 added 5 accepted works; earlier generation queues are historical.",
   "art_direction_2026_12_13": {
     "scope": "Master-005 scenic production active. Initiated from the 730-slot plan at the handoff commit.",
     "baseline": "3238d6d7618cfbc6794895f1f72bce4813a4dbca",
@@ -31,11 +31,11 @@
     "accepted_artwork_count": 65,
     "technically_validated_artwork_count": 65,
     "integrated_source_artwork_count": 65,
-    "published_artwork_count": 60,
+    "published_artwork_count": 65,
     "remaining_artwork_count": 665,
     "retained_existing_artwork_count": 6,
     "new_accepted_artwork_count": 59,
-    "new_artwork_count_published": 54,
+    "new_artwork_count_published": 59,
     "staged_accepted_artwork_count": 0,
     "total_accepted_in_workspace": 65,
     "remaining_in_workspace": 665,
@@ -43,10 +43,10 @@
     "new_generated_attempt_count": 114,
     "new_rejected_attempt_count": 51,
     "recorded_rejected_attempt_count_all_mandates": 66,
-    "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them. The separate Master-005 Study Set 001 record adds 8 observed attempts and 3 rejections.",
-    "count_scope": "65 approved, validated and integrated after batch checks. The separate published total is receipt-based.",
+    "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them. The separate Master-005 Study Set 001 record adds 8 observed attempts and 3 rejections. The separate Master-005 Study Set 002 record adds 7 observed attempts, 1 rejection, and 1 approved alternate.",
+    "count_scope": "65 approved, validated, integrated and remotely verified.",
     "reviewed_candidates_pending_final_validation": 0,
-    "published_source_artwork_count": 60
+    "published_source_artwork_count": 65
   },
   "approved_artworks": [
     "001",
@@ -305,7 +305,7 @@
     },
     {
       "id": "v5-002",
-      "status": "integration_complete_remote_verification_pending",
+      "status": "published_verified",
       "accepted_count": 5,
       "accepted_scene_ids": [
         "007",
@@ -318,7 +318,8 @@
       "rejected_attempt_count": 1,
       "superseded_alternate_count": 1,
       "checkpoint": "production/checkpoints/after-dark-v5-002.json",
-      "remote_commit": null
+      "remote_commit": "126854e0db0c24922c018649306a0157a0b92fa1",
+      "remote_receipt": "production/receipts/v5-002.json"
     }
   ],
   "latest_published_v4_batch": "v4-013",
@@ -326,9 +327,11 @@
   "current_batch": {
     "id": "v5-002",
     "study_set": "002",
-    "status": "integration_complete_remote_verification_pending",
+    "status": "published_verified",
     "accepted_count": 5,
-    "checkpoint": "production/checkpoints/after-dark-v5-002.json"
+    "checkpoint": "production/checkpoints/after-dark-v5-002.json",
+    "remote_commit": "126854e0db0c24922c018649306a0157a0b92fa1",
+    "remote_receipt": "production/receipts/v5-002.json"
   },
   "next_artwork_batch": {
     "id": "v5-003",
@@ -543,17 +546,17 @@
     "reference": "docs/evidence/public-live-milestone/release-readiness-summary.json"
   },
   "publication_state": {
-    "latest_verified_commit": "36a84143c0876d2e3802a2ac93e2ae335489254f",
-    "latest_artwork_receipt": "production/receipts/v5-001.json",
+    "latest_verified_commit": "126854e0db0c24922c018649306a0157a0b92fa1",
+    "latest_artwork_receipt": "production/receipts/v5-002.json",
     "engineering_publication": "3db2284_fetched_and_byte_verified",
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
     "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
     "live_fixture_correction": "ae65215_published_and_fetched_verified",
-    "current_art_batch": "v5-002 awaiting remote verification",
+    "current_art_batch": "v5-002 published and fetched",
     "live_fixture_receipt": "production/receipts/engineering-lock-fixture-ae65215.json",
     "ui_correction": "833dfcf_published_and_fetched_verified_exact_API26_passed_API36_smoke_environment_rejected",
     "ui_receipt": "production/receipts/engineering-ui-833dfcf.json",
-    "scope": "60 approved artwork identities and their required app assets."
+    "scope": "65 approved artwork identities and their required app assets."
   },
   "history": {
     "prior_ledger_commit": "03ee0c20a402777db04218a3cad4dd0223c964c2",
@@ -568,7 +571,7 @@
     "resume": "Refresh main and owner directives. Begin Study Set 003, IDs 012 and 014–017, in fresh attempt directories."
   },
   "active_creation": {
-    "status": "study_set_002_integrated",
+    "status": "study_set_002_published",
     "checkpoint": "production/checkpoints/after-dark-v5-002.json",
     "completed_ids": [
       "007",
@@ -586,6 +589,11 @@
     "004",
     "005",
     "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
     "013",
     "037",
     "061",
