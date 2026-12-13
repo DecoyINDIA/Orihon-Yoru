@@ -1,0 +1,219 @@
+{
+  "schema_version": 2,
+  "scene_id": "011",
+  "scene_title": "Warm Berth",
+  "attempt": 2,
+  "reviewed_at_utc": "2026-12-13T13:42:56.684563+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_validation",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Directly viewed the original generated native PNG whose bytes match the preserved native source, the exact delivery-crop master PNG, the full-size wallpaper WebP, the exact app thumbnail WebP, all three current-focal and center app-geometry comparison panels, and exact published and current-study neighbor thumbnails. Verified SHA-256, the native-to-master pixel crop, and lossless wallpaper pixels.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1530262,
+      "sha256": "3279fb5731d7cf556ab81b41abc3bc8b04fafb6209990537b245acef5c319768"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1118640,
+      "sha256": "13303bee1c48974b99be909269b1cd56e3f8230dd421474700a7af92180d4ac7"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 36240,
+      "sha256": "d525ecf1429c29ff18b183b54437bd24c43c087f4a60ae623f40f42d165b1cd3"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2066114,
+      "sha256": "c0f4ca8ffb2ca27650822b6bf3541b420017cea9f54b4c1c2f74b0f578c58173"
+    }
+  },
+  "comparison_baseline": "bcc03afd72a36b0b8a188295e3a0d885dd9913bb",
+  "published_neighbors": {
+    "005": {
+      "path": "artwork/005/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 55834,
+      "sha256": "74f49d847aad25894d9f635da49929ff808acb8af3fe69832d392269168cb4f3"
+    },
+    "013": {
+      "path": "artwork/013/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 39826,
+      "sha256": "30eae2621640669201b7e1851bc2bfedebd9c15ab4cc1be02e6d69907eeaf056"
+    },
+    "037": {
+      "path": "artwork/037/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 17560,
+      "sha256": "b9d2567f51327fba038b8cb2f4a1f2a6be0b64b54091fe4f2eac992997fe7b96"
+    },
+    "380": {
+      "path": "artwork/380/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 25038,
+      "sha256": "a272dc302eb0a96fc4b33c237c28290a42131898b968224b189071b032e72268"
+    },
+    "405": {
+      "path": "artwork/405/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 63548,
+      "sha256": "0fbc124e4bbce9277d55b3c6a18604fa2f547a603da1be03a37b84294e93f0df"
+    },
+    "407": {
+      "path": "artwork/407/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 44356,
+      "sha256": "031ce30a595f84f1a27b741d60d62685ce0fe17fe9201b855e36f7d381ba573a"
+    },
+    "408": {
+      "path": "artwork/408/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61994,
+      "sha256": "7d247ecb2186a9a90059f3a5c9771af51d960ec7a60f3124470db4f7d48a8dac"
+    },
+    "437": {
+      "path": "artwork/437/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35626,
+      "sha256": "b496d324f10ef826dbcb8012a5fef2a8c056df861cd61069bed570745b78069e"
+    }
+  },
+  "study_set_neighbors": {
+    "007": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 48394,
+      "sha256": "6f209ca4b080cdffe28f1e0486ff680c6c39e6fb631575cdb8d1f9d25cb254e4"
+    },
+    "009": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 64778,
+      "sha256": "b3dec10ea9c49855db538a48634dbd21b1619bf2d8826a1f3155b5c5131e8663"
+    },
+    "010": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 61968,
+      "sha256": "cbe964980786deb6578c935af209971fe9ebb55c5ce96b5cd1d1b2a1ddb67a18"
+    }
+  },
+  "crop_evidence": {
+    "report_sha256": "ee850c7d4f92313c965292270c2f8b857e2d0bf23f02ef431b493b836520a1ac",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "panels": {
+      "9x16": {
+        "file": "011-9x16-comparison.png",
+        "sha256": "b2c794e565b1a2dc8059f9544037aab1570fc3f327bc63b5c689074d2d4df28a",
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 235.20000000000002,
+          "right": 0.0,
+          "bottom": 100.79999999999995
+        }
+      },
+      "9x20": {
+        "file": "011-9x20-comparison.png",
+        "sha256": "a78f922ca64d8b5c930855189ab10fb0be9f39c2cb33054edceaef89d4d12006",
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 0.0,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      },
+      "9x22": {
+        "file": "011-9x22-comparison.png",
+        "sha256": "e83fdf9bbdb141cedce9e3344adef7a5abf36d3e8352fd6eaff0fb84c0989b44",
+        "native_pixels_clipped": {
+          "left": 68.72727272727272,
+          "top": 0.0,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      }
+    },
+    "focal_point": [
+      0.57,
+      0.54
+    ]
+  },
+  "observations": {
+    "desirability_and_longevity": "An imposing quiet hull and one amber wash leave the field comfortable as a wallpaper. Thin ragged edges of disturbed folds reward close inspection while the picture remains settled at phone size.",
+    "emotion_and_story": "The viewpoint sits low in the small space left after a vessel departs. A narrow gold opening grows from behind the cold hull into ruffled water and suggests movement now dissipating, while the visible quay anchors the berth.",
+    "origami_and_material": "A large dark stock slopes through an angled chine and a distinct returned bottom. Its outer edge and occlusion create the bow, with independent wave folds that turn across the water without any seam crossing the ship. Viewed beside attempt 1, the persistent all-height page stripes are gone. The thumbnail still shows the main crease, return and repeated lateral ridges.",
+    "composition_and_space": "The cold mass enters beyond the upper and left frame, narrowing to an articulated lower-right point with a separately receding wharf behind it. The amber opening at the bow's lower edge and torn-looking wake tips remain separate. The huge featureless left plane is intentional scale, although the simplified port can read first as an abstract wall and water.",
+    "night_palette_and_lighting": "Deep navy, cold graphite and a dark pine foreground maintain nocturnal separation. The unseen amber source is motivated by the opening and plays over the wharf seam, hull return and successive water ridges.",
+    "phone_use": "At focal [0.57, 0.54], 9:16 removes mostly peripheral top and bottom, keeping the small high tab, hull turn, quay opening and wash. 9:20 retains the exact delivery frame. 9:22 removes mainly the extended left hull face and keeps the light source end of the quay. Quiet sky and dark hull give strong visual clearance in the upper region.",
+    "collection_contribution": "The enormous cropped hull and single warm gap read distinctly beside 037's centered candle sail, 380's visible curling breaker, 405's little red boat in a cold folded channel, 408's passenger deck, and 437's broad open water, whale and moon. 005 is an underwater canopy and Study Set 002 neighbor 009 fills its framing with diagonal submerged stones under broad cool creases. Neither has a vertical foreground hull blocking an off-center warm clearing."
+  },
+  "limits": "Simulated app-geometry cover crops only. Clock and icon clearance was assessed visually against the artwork and panels. Physical handset behavior and measured OLED shadow separation were outside this review."
+}

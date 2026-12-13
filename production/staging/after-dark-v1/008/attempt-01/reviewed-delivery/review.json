@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "scene_id": "008",
+  "scene_title": "Window Altitude",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-13T13:42:11.395783+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_reconcile",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Visually inspected the exact native PNG, delivery master where separate, full-size lossless wallpaper WebP, actual thumbnail WebP, all three exact app-geometry comparison panels and synthetic dim overlay. Checked on-disk hashes and compared relevant approved and historical same-ID thumbnails.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 720,
+      "height": 1600,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1421674,
+      "sha256": "4305d90323786e37cefed9eb09128cb04d807a2e2c6f8eca8b34361cc2634b74"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 720,
+      "height": 1600,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1004060,
+      "sha256": "1e714cd7c87f615ae5dedf51c6f345e6759b0941e0ee4cbce9af343c10be4794"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 33700,
+      "sha256": "a795e88dbabfb1f1c8de705daccbc97c6c26d9fcc04c9399949c650e9680d398"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 971,
+      "height": 1619,
+      "bytes": 1979528,
+      "format": "PNG",
+      "mode": "RGB",
+      "sha256": "4267b3f11f7cc808552672223c1072a36d760237f9962e4c2627b4f80534ac49"
+    }
+  },
+  "comparison_baseline": "bcc03af",
+  "crop_evidence": {
+    "report_sha256": "aff7196e77281676c9fdc6fea27142c518c871dcf7058add8e4b5400488a9815",
+    "panels": {
+      "9x16": {
+        "file": "008-9x16-comparison.png",
+        "sha256": "20701b923be3701c183b5af5c17be48e35289900cd89bf87c114aa545c9f6b18"
+      },
+      "9x20": {
+        "file": "008-9x20-comparison.png",
+        "sha256": "d5bfb3b6ca796617a8df52b48c3001fb3eb4b04fcfb20ed31b586e459e79422d"
+      },
+      "9x22": {
+        "file": "008-9x22-comparison.png",
+        "sha256": "ee9cab8ddbeb18b64278d6448cac0391f8f645d3e5b7fb69a3b20015824dac60"
+      }
+    },
+    "focal_point": [
+      0.52,
+      0.56
+    ],
+    "mock_overlay_sha256": "3c8c1eb38335bcf03422c68b500c1d2dbc06b2745b3c7db8ed51c31ca4d30bac",
+    "master_crop_box": [
+      127,
+      10,
+      847,
+      1610
+    ]
+  },
+  "observations": {
+    "desirability_and_emotion": "A quiet night-flight interior where the eye follows a thin violet horizon into otherwise dark windows. Small paper joints and the nested window returns reward close inspection while the initial read remains calm.",
+    "origami_and_material": "Broad transverse curved shell panels meet in fine crease lines. The compression shadow around each nested oval and a pair of tucked sidewall joints show a paper cabin. The visible near window return curves through foreground negative space, while the viewing light grazes the rolled central sill.",
+    "composition_and_space": "The cabin recedes obliquely across one complete central window and two graduated enclosing arcs. The preserved native source has three horizon segments. The exact delivery crop reduces the nearest horizon to a small far-left tick and keeps a bright central line and smaller right line. The near arc establishes depth even when 9:22 hides its remaining exterior glint.",
+    "night_palette_and_lighting": "Plum, dark oxblood and charcoal cabin stock take a restrained violet reflection from the exterior. The paper below the right side of the main port carries a small reflected highlight.",
+    "phone_use": "At focal [0.52,0.56], simulated 9:16 removes portions of the upper shell and bottom foreground, but the full central port and two clear horizon segments remain. 9:20 preserves the delivered frame, including a third sliver at far left. 9:22 loses the sliver while retaining the near curved sill, central and far exterior glints and the wrap of the cabin. An upper mock clock and lower mock icons remain separate from the focal details at 60 percent RGB brightness.",
+    "collection_contribution": "Approved 002 places a single diagonal beam of gold across a residential ceiling. 388 has a single star-filled iris and radially converging structure, and 408 depicts passengers and an overhead plane at a station. This uses an oblique string of curved apertures and a shared exterior layer. Archived 008 comprised a woodwind and a cone snail."
+  },
+  "limits": "Desktop visual review of simulated cover crops and mock clock/icon overlays rendered at 60 percent RGB brightness. Physical handset and OEM behavior, actual OLED black floor, and notification placements were outside this review."
+}

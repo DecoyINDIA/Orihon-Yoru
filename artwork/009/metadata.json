@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "scene_id": "009",
+  "title": "Shallow Ford",
+  "concept": "A submerged crossing is disclosed by the way folded water bends over its cobbles.",
+  "status": "approved",
+  "created_at_utc": "2026-12-13T13:41:03.619029+00:00",
+  "focal_point": [
+    0.47,
+    0.56
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      887,
+      1774
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "master_crop_box": [
+      37,
+      7,
+      829,
+      1767
+    ],
+    "source_plan": "docs/after-dark/plan.csv#009",
+    "study_set": "002"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels equal the delivery crop of the preserved native source",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent review of the exact native source, delivered wallpaper, thumbnail, and viewport simulations."
+  },
+  "publication": {
+    "batch": "v5-002",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 792,
+    "height": 1760,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1851538,
+    "sha256": "0e8b73c994e43e7d9b6e196a53a64b8d34a910787854e81d790b48f6dcfe6f64"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 792,
+    "height": 1760,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1356406,
+    "sha256": "4ba0d0ee72af61b84e92791e8eac78aae15823ef190f71eae2a512729ad4d2dd"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 64778,
+    "sha256": "b3dec10ea9c49855db538a48634dbd21b1619bf2d8826a1f3155b5c5131e8663"
+  },
+  "native_source": {
+    "file": "native-source.png",
+    "width": 887,
+    "height": 1774,
+    "bytes": 2276937,
+    "format": "PNG",
+    "mode": "RGB",
+    "sha256": "2e37b48d7f9cd5ead8e127995b637accfbc2b9ea8c10b30e5ccd619e57a25c0a"
+  },
+  "integrated_at_utc": "2026-12-13T13:44:02.591408+00:00"
+}

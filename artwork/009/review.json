@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "scene_id": "009",
+  "scene_title": "Shallow Ford",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-13T13:42:11.835825+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_reconcile",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Visually inspected the exact native PNG, delivery master where separate, full-size lossless wallpaper WebP, actual thumbnail WebP, all three exact app-geometry comparison panels and synthetic dim overlay. Checked on-disk hashes and compared relevant approved and historical same-ID thumbnails.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 792,
+      "height": 1760,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1851538,
+      "sha256": "0e8b73c994e43e7d9b6e196a53a64b8d34a910787854e81d790b48f6dcfe6f64"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 792,
+      "height": 1760,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1356406,
+      "sha256": "4ba0d0ee72af61b84e92791e8eac78aae15823ef190f71eae2a512729ad4d2dd"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 64778,
+      "sha256": "b3dec10ea9c49855db538a48634dbd21b1619bf2d8826a1f3155b5c5131e8663"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2276937,
+      "format": "PNG",
+      "mode": "RGB",
+      "sha256": "2e37b48d7f9cd5ead8e127995b637accfbc2b9ea8c10b30e5ccd619e57a25c0a"
+    }
+  },
+  "comparison_baseline": "bcc03af",
+  "crop_evidence": {
+    "report_sha256": "76072e4a1931fff89e8521dd6708186a1868a97fd6c951559bee6f868bfd4776",
+    "panels": {
+      "9x16": {
+        "file": "009-9x16-comparison.png",
+        "sha256": "c602cb7a479e91c78b987362cf6562f45b75d3d770a433da760acbb9d59b2976"
+      },
+      "9x20": {
+        "file": "009-9x20-comparison.png",
+        "sha256": "0e8226e878fe7115945385d096ef85c2383f7a2ad4504a259704313c3a3289c3"
+      },
+      "9x22": {
+        "file": "009-9x22-comparison.png",
+        "sha256": "78d906352934d69631456b694db052e55e159886c2fdd29975831d2d7c818283"
+      }
+    },
+    "focal_point": [
+      0.47,
+      0.56
+    ],
+    "mock_overlay_sha256": "066c69956d33c326f28eb26ae18a2d7492b168b794c731e31095cd2d9ecdb872",
+    "master_crop_box": [
+      37,
+      7,
+      829,
+      1767
+    ]
+  },
+  "observations": {
+    "desirability_and_emotion": "Long quiet teal folds surround a loose diagonal of dark steps. At first glance the crossing reads as an abstract water field. The interruption of flow around the receding stones reveals why passage has become uncertain.",
+    "origami_and_material": "Angular blunt bumps interrupt a continuous succession of curved sheets. Cut facets under the water crests have a different material-weight and edge behavior from the soft sideward pleats. The strongest bumps and shot fibers stay legible in the thumbnail. A few shoulders seem to breach the surface; the occluding lateral folds establish their relationship with the higher current.",
+    "composition_and_space": "Near cobbles occupy the lower left and grow smaller toward the upper right. Sideways bands visibly bend over and around the diagonal, creating two independent directions without a horizon or freestanding subject. Native source edges removed in the exact delivery crop do not alter that relationship.",
+    "night_palette_and_lighting": "Restrained glaucous teal against black-green gives a believable nocturnal cutoff. The light follows the thin rolled crests and reveals dry-paper fibers sparingly rather than outlining each stone.",
+    "phone_use": "At focal [0.47,0.56] the 9:16 panel clips quiet dark upper water and a little lower water, while the 9:22 panel sacrifices broad outer water and part of the already-cropped leading rock shoulder. The stepped diagonal survives either crop. The greater contrast behind the lower date in 9:16 is still legible in the dim test. The other crops place both clock and date against quiet water.",
+    "collection_contribution": "Against 005, the dark field here is a downward diagonal ford under cross-current rather than an upward rain canopy. Approved 380 centers one large breaking curl, 405 carries a red boat down a channel and 407 chiefly shows a shoreline and impressions. No shore or subject competes with the diagonal disruption. Archived 009 comprised a cauliflower and seed pods."
+  },
+  "limits": "Desktop visual review of simulated cover crops and mock clock/icon overlays rendered at 60 percent RGB brightness. Physical handset and OEM behavior, actual OLED black floor, and notification placements were outside this review."
+}
