@@ -4,13 +4,13 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-08T15:20:27.251969+00:00",
+  "updated_at_utc": "2026-12-13T13:36:07.552837+00:00",
   "expected": 730,
   "release_ready": false,
   "latest_verified_remote_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
-  "record_scope": "55 accepted, artwork-validated, app-asset validated and published. Earlier 54 and absent 411–430 remain historical. Current Goal scope is artwork and app asset integration.",
+  "record_scope": "60 independently approved and integrated, including Study Set 001, with 55 previously verified published until the current batch receipt.",
   "art_direction_2026_12_13": {
-    "scope": "Planning only. Owner requested a scenic After Dark plan for all 730 slots for GPT 6.2 Sol. Prior generation queues and resume instructions are historical for this handoff.",
+    "scope": "Master-005 scenic production active. Initiated from the 730-slot plan at the handoff commit.",
     "baseline": "3238d6d7618cfbc6794895f1f72bce4813a4dbca",
     "guide": "docs/after-dark/README.md",
     "plan": "docs/after-dark/plan.csv",
@@ -21,32 +21,39 @@
       "Revisit": 21
     },
     "evidence": "Thumbnail curation only. All 55 accepted plus 55 provisional samples viewed. Verified 730 distinct IDs and titles, accepted mapping, 135 sets of five new briefs, offline guide data parity and original 013 SHA-256. No artwork status changes.",
-    "previous_queue": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10."
+    "previous_queue": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10.",
+    "active_mandate": "YORU-MASTER-005",
+    "study_set_001": "production/batches/v5-001.json"
   },
   "progress": {
     "target_artwork_count": 730,
-    "accepted_artwork_count": 55,
-    "technically_validated_artwork_count": 55,
-    "integrated_source_artwork_count": 55,
+    "accepted_artwork_count": 60,
+    "technically_validated_artwork_count": 60,
+    "integrated_source_artwork_count": 60,
     "published_artwork_count": 55,
-    "remaining_artwork_count": 675,
+    "remaining_artwork_count": 670,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 49,
+    "new_accepted_artwork_count": 54,
     "new_artwork_count_published": 49,
     "staged_accepted_artwork_count": 0,
-    "total_accepted_in_workspace": 55,
-    "remaining_in_workspace": 675,
+    "total_accepted_in_workspace": 60,
+    "remaining_in_workspace": 670,
     "provisional_artwork_count": null,
     "new_generated_attempt_count": 114,
     "new_rejected_attempt_count": 51,
     "recorded_rejected_attempt_count_all_mandates": 66,
     "attempt_count_scope": "Historical attempt totals below are from the earlier workspace and do not include subsequent studies; do not infer current candidate counts from them.",
-    "count_scope": "55 approved, validated, integrated and published. A separately staged and artistically reviewed candidate does not count until validation and integration.",
-    "reviewed_candidates_pending_final_validation": null,
+    "count_scope": "60 approved, validated and integrated after batch checks. The separate published total is receipt-based.",
+    "reviewed_candidates_pending_final_validation": 0,
     "published_source_artwork_count": 55
   },
   "approved_artworks": [
     "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
     "013",
     "037",
     "061",
@@ -272,42 +279,49 @@
       "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json",
       "remote_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
       "remote_receipt": "production/receipts/v4-013.json"
+    },
+    {
+      "id": "v5-001",
+      "status": "integration_complete_remote_verification_pending",
+      "accepted_count": 5,
+      "accepted_scene_ids": [
+        "002",
+        "003",
+        "004",
+        "005",
+        "006"
+      ],
+      "generated_attempt_count": 8,
+      "rejected_attempt_count": 3,
+      "checkpoint": "production/checkpoints/after-dark-v5-001.json",
+      "remote_commit": null
     }
   ],
   "latest_published_v4_batch": "v4-013",
-  "latest_completed_artistic_batch": "v4-013",
+  "latest_completed_artistic_batch": "v5-001",
   "current_batch": {
-    "id": "v4-014",
-    "status": "reviews_and_creation_in_progress",
-    "accepted_count": 0,
-    "independent_reviews_approved_not_integrated": [
-      "443"
-    ],
-    "checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json"
+    "id": "v5-001",
+    "study_set": "001",
+    "status": "integration_complete_remote_verification_pending",
+    "accepted_count": 5,
+    "checkpoint": "production/checkpoints/after-dark-v5-001.json"
   },
   "next_artwork_batch": {
-    "id": "v4-010",
+    "id": "v5-002",
+    "study_set": "002",
     "ids": [
-      "416",
-      "417",
-      "418",
-      "419",
-      "420"
+      "007",
+      "008",
+      "009",
+      "010",
+      "011"
     ],
-    "attempts": 8,
-    "rejected": 3,
-    "provisional": 5,
-    "status": "historical_workspace_only_files_absent",
-    "creator_handoff_sha256": "d7cf31b1ecd553dd8f8af0fa4b9cf076e7a08c200a9814a6351cff9254affe89",
-    "input_manifest_sha256": "a8cad2c138966cfbac980cbcf5f262c8385fe9eee732d54b265965a1dfb0dae3",
-    "independent_individual_review_sha256": "235adec408e8f4ccbb01054808172cadd6ccc8350271299011a1c44a575b4ba8",
-    "independent_collection_review_sha256": "a37770f1372baa062e4e81def9569a720a8fff8386e1ed533e34dfb85f4bc2b1",
-    "collection_scope": "Historical earlier workspace only; candidate files absent from present checkout."
+    "status": "planned"
   },
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "ab3385b6f88965e063ff9c12ced5a2a39f5d429e",
+    "last_refreshed_commit": "ad031165606e861bf47bba638ebe03c59b8bb732",
     "owner_directives_sha256": "13cc10d9ba8017db3325b0264a6a60ad05f18179f703a808169d84c0e0eef3ff",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -321,7 +335,8 @@
       "Current mandate supersedes the old366-scene catalogue and date exclusivity.",
       "Retain the specific restriction on the19 historical diagnostic captures; no publication of that set is authorized by this record."
     ],
-    "latest_artwork_goal_checkpoint": "production/checkpoints/2026-12-08-goal-v4-013.json"
+    "latest_artwork_goal_checkpoint": "production/checkpoints/after-dark-v5-001.json",
+    "latest_owner_directive_commit": "7f6112c56a65e6c76003d1f27d18c7c3f3b46ba3"
   },
   "current_engineering_status": {
     "status": "exact44_build_API26_smoke_API36_live_and_recovery_passed_API36_smoke_environment_rejected",
@@ -510,7 +525,7 @@
     "approval_review_resolution": "Detailed diagnostics were excluded after automatic review rejection. The inherited ledger is now reduced to current state, counts, scoped results and continuation steps. Prior full records are preserved in Git history and the local audit. No rejected diagnostic payload is republished.",
     "engineering_receipt": "production/receipts/engineering-live-3db2284.json",
     "live_fixture_correction": "ae65215_published_and_fetched_verified",
-    "current_art_batch": "v4-013 published and fetch verified",
+    "current_art_batch": "v5-001 awaiting remote verification",
     "live_fixture_receipt": "production/receipts/engineering-lock-fixture-ae65215.json",
     "ui_correction": "833dfcf_published_and_fetched_verified_exact_API26_passed_API36_smoke_environment_rejected",
     "ui_receipt": "production/receipts/engineering-ui-833dfcf.json",
@@ -521,16 +536,24 @@
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Handoff to Sol. On owner creation instruction, refresh main, reconcile staged IDs and begin docs/after-dark study set 001 in new attempt paths.",
+  "next_action": "Refresh main and owner directives. Begin Study Set 002, IDs 007–011, in fresh attempt directories.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
-    "workspace_status": "Available in this session; prior HTTP 502 outage is historical.",
-    "resume": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10."
+    "workspace_status": "After Dark scenic production active in this checkout.",
+    "resume": "Refresh main and owner directives. Begin Study Set 002, IDs 007–011, in fresh attempt directories."
   },
   "active_creation": {
-    "status": "local_studies_provisional_or_rejected",
-    "scope": "No local study has been accepted in this recovery session."
+    "status": "study_set_001_integrated",
+    "checkpoint": "production/checkpoints/after-dark-v5-001.json",
+    "completed_ids": [
+      "002",
+      "003",
+      "004",
+      "005",
+      "006"
+    ],
+    "active_generation_attempts": []
   },
   "published_approved_artworks": [
     "001",
@@ -625,7 +648,7 @@
       "creator_freeze_sha256": "211af39e5004441531d78f282dc4ebd2dbab2eae4ad20ac88e13a67e65aec3bd"
     }
   ],
-  "recovery_checkpoint": "production/checkpoints/v4-009-interrupted-upload.json",
+  "recovery_checkpoint": "production/checkpoints/after-dark-v5-001.json",
   "recovery_2026_12_08": {
     "checkpoint": "production/checkpoints/2026-12-08-generation-recovery.json",
     "current_catalogue_approved_and_validated": 49,

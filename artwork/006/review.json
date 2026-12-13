@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "scene_id": "006",
+  "scene_title": "The Fold Beneath Town",
+  "attempt": 2,
+  "reviewed_at_utc": "2026-12-13T13:35:39.103548+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_validation",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Directly viewed the exact full native master PNG, the full-size lossless wallpaper WebP, the exact app thumbnail WebP, all three geometry panels, the reduced-luminance UI illustration, selected existing artwork pixels and all other Study Set 001 thumbnails. Verified encoded file hashes and exact native-to-delivery pixel preservation.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2193606,
+      "sha256": "d950b4a61fe15c972681ea0c5afb4bd608c200fb1856761adf9d4c31e04db06c"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1481504,
+      "sha256": "cbae4cca6714f4211a54d2e5b3832f40c686288dca831c535036cb1415b30b95"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 68996,
+      "sha256": "d3feef4f4a82854f5c3028801630dd68c56d7f6476da30e4d550050e7c39b22a"
+    }
+  },
+  "comparison_baseline": "ad031165606e861bf47bba638ebe03c59b8bb732",
+  "published_neighbors": {
+    "375": {
+      "path": "artwork/375/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 74972,
+      "sha256": "b48bb078c3c9b6bf9295149fc93c133937cc59c0b0b35d4f467d99b0dca7adde"
+    },
+    "390": {
+      "path": "artwork/390/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 78378,
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190"
+    },
+    "404": {
+      "path": "artwork/404/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35034,
+      "sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9"
+    }
+  },
+  "study_set_neighbors": {
+    "002": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 25396,
+      "sha256": "860f882160871bd01ce06ce2f6c7a9d2cdc47b670df8a3c2e450efb4b4730631"
+    },
+    "003": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 57498,
+      "sha256": "25dddc3845cb0ffa9cf5f1dba2aeabe0217d1033547abfdffdcfef278320b3d2"
+    },
+    "004": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 86190,
+      "sha256": "8e3e860e9b73916d0fe6b986305cba33c7c0452b1e05b49495f44bca8f8fc945"
+    },
+    "005": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 55834,
+      "sha256": "74f49d847aad25894d9f635da49929ff808acb8af3fe69832d392269168cb4f3"
+    }
+  },
+  "crop_evidence": {
+    "report_sha256": "7c57a7e7f852fe25469f8ec91d5ad52c07d9b135ea99c852eb144b31e205da94",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "panels": {
+      "9x16": {
+        "file": "006-9x16-comparison.png",
+        "sha256": "a1a126c0deea5550ac35dbb383b627ee0d9cd665ee8b8c4faf283c42f4033fd7",
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 318.3444444444442,
+          "right": 0.0,
+          "bottom": 56.54444444444471
+        }
+      },
+      "9x20": {
+        "file": "006-9x20-comparison.png",
+        "sha256": "33d9d1aa0b8f47ffd590ad2162a8dd9128c45ddbc6880afefccc6e00202530ad",
+        "native_pixels_clipped": {
+          "left": 0.0,
+          "top": 1.1111111111109333,
+          "right": 0.0,
+          "bottom": 2.2737367544323206e-13
+        }
+      },
+      "9x22": {
+        "file": "006-9x22-comparison.png",
+        "sha256": "6254b7562cab24977d6404a2a21fb7d0f00450cb53904038d3d0783bb7448a0c",
+        "native_pixels_clipped": {
+          "left": 54.82000000000003,
+          "top": 0.0,
+          "right": 21.17999999999995,
+          "bottom": 0.0
+        }
+      }
+    },
+    "focal_point": [
+      0.52,
+      0.57
+    ],
+    "simulated_dim_ui": {
+      "file": "simulated-dim-ui-002-005-006.png",
+      "sha256": "1c595df14711f3f147db3f249c6eeab936d17049ab0ea6de8bbafc7edec570cb",
+      "method": "Study thumbnail blended 26% toward black with a sample clock, notification bar and icon outlines"
+    }
+  },
+  "observations": {
+    "desirability_and_longevity": "The broad lifted sheet reads immediately. Its row of dormers, tiny eave tabs, stair walls and descending lower street hold attention beyond the original silhouette.",
+    "emotion_and_story": "Warm windows suggest an inhabited upper block that has gone quiet. The muted turquoise lamp invites a second look along the lower road under the curl.",
+    "origami_and_material": "The upper houses incline along the curling street, which visibly exposes a continuous warm-grey underside and edge strata. Dormers and returns carry small contact shadows, and the staircase is joined to the same sheet. The art survives reduction as a clear bend that supports houses and shelters a second physical street.",
+    "composition_and_space": "Foreground facades frame a road that divides toward the upper terraces and under the fold. The upward bend anchors at the lower left, and the pale underside recedes into the right-hand foreground buildings. Side folds and interior shadow keep the spatial reading coherent.",
+    "night_palette_and_lighting": "Muted burgundy roofs darken progressively toward the top. Soft amber windows, slight edge illumination and a single teal lamp supply the contrast around the folded street.",
+    "phone_use": "At focal [0.52, 0.57], 9:16 trades part of the darkest upper distance and a little foreground for a higher reading of the lifted street. 9:20 keeps nearly the full image. 9:22 trims peripheral half windows and keeps the stair, layered edge, arch and teal doorway. The reduced-luminance UI illustration leaves the key underside open and the clock readable, while the 9:16 geometry puts more roof detail near the clock area.",
+    "collection_contribution": "Approved 375 opens a small harbour inside an envelope on a sill, 390 uses a centralized dark ring of houses, and 404 uses hard geometric wall returns around sky voids. This scene uses a single interior street perspective and an inhabited curved sheet above another street. Study 004 shares a streetscape, but puts the viewer above a wet bend and lets a bus reflection lead through open road."
+  },
+  "limits": "The cover-crop panels and reduced-luminance illustration provide simulated viewing checks only. Physical-display appearance, OEM launcher crop and interactive device behavior were not tested."
+}

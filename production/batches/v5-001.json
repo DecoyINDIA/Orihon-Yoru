@@ -1,0 +1,142 @@
+{
+  "id": "v5-001",
+  "mandate": "YORU-MASTER-005",
+  "study_set": "001",
+  "base_commit": "ad031165606e861bf47bba638ebe03c59b8bb732",
+  "created_at_utc": "2026-12-13T13:36:07.551010+00:00",
+  "baseline_accepted_count": 55,
+  "approved_ids": [
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "accepted_count": 5,
+  "generated_attempt_count": 8,
+  "rejected_attempt_count": 3,
+  "attempts": [
+    {
+      "scene_id": "002",
+      "attempt": 1,
+      "outcome": "rejected",
+      "reason": "Beam read primarily as an ordinary architectural drop at thumbnail size. The returned joint is clearer in attempt 2.",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_master": "production/staging/after-dark-v1/002/attempt-01/master.png",
+      "native_master_sha256": "754f4ca04b9c9888169d574751b6c085058553a9ca9d00a2756e0685610940ad",
+      "prompt": "production/staging/after-dark-v1/002/attempt-01/prompt.txt",
+      "prompt_sha256": "472d9e46ee9c8a71f6da224417156bce077f5cab956d85c97cd89e1b872b1832"
+    },
+    {
+      "scene_id": "002",
+      "attempt": 2,
+      "outcome": "selected",
+      "reason": "Independent exact-asset approval",
+      "native_dimensions": [
+        928,
+        1695
+      ],
+      "native_master": "artwork/002/native-source.png",
+      "native_master_sha256": "2e9e76229f506370490b9bea3175aff63f44da206d29c7daffe199dd699a42b7",
+      "prompt": "artwork/002/prompt.txt",
+      "prompt_sha256": "b2a7d4fa023721fc8891ffad5c832ed7bb5fe89c31fb80ce377a7272be943d10"
+    },
+    {
+      "scene_id": "003",
+      "attempt": 1,
+      "outcome": "selected",
+      "reason": "Independent exact-asset approval",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_master": "artwork/003/master.png",
+      "native_master_sha256": "2b6acd75a4d681e1bc22c5b8213920e61ae0fcda4c64ab1cd025bbf27959defa",
+      "prompt": "artwork/003/prompt.txt",
+      "prompt_sha256": "ba40b300397c3b1a8e42d4fd7ad6c127ba36eeefaaafe6ca7d2416460be1644f"
+    },
+    {
+      "scene_id": "004",
+      "attempt": 1,
+      "outcome": "selected",
+      "reason": "Independent exact-asset approval",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_master": "artwork/004/master.png",
+      "native_master_sha256": "25f433844187754d60ed153f57a7c6617bfb6ce67ce06eb795ecfb7a68c86275",
+      "prompt": "artwork/004/prompt.txt",
+      "prompt_sha256": "ce4cf16383082b2ba2e3342c843e6e60b3b47270f421b1484e88818feab14009"
+    },
+    {
+      "scene_id": "005",
+      "attempt": 1,
+      "outcome": "rejected",
+      "reason": "Diffuse fibers and the single large crown obscured the rainfield. Attempt 2 makes paper construction legible across the canopy.",
+      "native_dimensions": [
+        887,
+        1774
+      ],
+      "native_master": "production/staging/after-dark-v1/005/attempt-01/master.png",
+      "native_master_sha256": "deb51341a5ca8b8a919807277d2f8dec7968e7a40f31c40b998b35fb4d0d9105",
+      "prompt": "production/staging/after-dark-v1/005/attempt-01/prompt.txt",
+      "prompt_sha256": "8a4a43007ab9e4ee6f82b7b0f1b2e6418e8d8bf55bce0900a66a92c6b2e01774"
+    },
+    {
+      "scene_id": "005",
+      "attempt": 2,
+      "outcome": "selected",
+      "reason": "Independent exact-asset approval",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_master": "artwork/005/master.png",
+      "native_master_sha256": "6224c938be12e8291b780b17f260e3ed2a26ea110448d3fb4376df7dcd22a78f",
+      "prompt": "artwork/005/prompt.txt",
+      "prompt_sha256": "1e22770f6d48828472f10b0822379a6681eab474080d24ae9ad9f153e0a8c051"
+    },
+    {
+      "scene_id": "006",
+      "attempt": 1,
+      "outcome": "rejected",
+      "reason": "The repeated upper houses remained largely level and identical. Attempt 2 carries a leaning row across the lift and reveals a deeper second lane.",
+      "native_dimensions": [
+        887,
+        1774
+      ],
+      "native_master": "production/staging/after-dark-v1/006/attempt-01/master.png",
+      "native_master_sha256": "86738581a2c82d3620e0e532236f4ce03a2fc1dfd52a59b70a212175104be77b",
+      "prompt": "production/staging/after-dark-v1/006/attempt-01/prompt.txt",
+      "prompt_sha256": "e3721b94d6c95630069847a9a2a87c5c8b9f7b5cdf9bf704f93de4e4a59c7099"
+    },
+    {
+      "scene_id": "006",
+      "attempt": 2,
+      "outcome": "selected",
+      "reason": "Independent exact-asset approval",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_master": "artwork/006/master.png",
+      "native_master_sha256": "d950b4a61fe15c972681ea0c5afb4bd608c200fb1856761adf9d4c31e04db06c",
+      "prompt": "artwork/006/prompt.txt",
+      "prompt_sha256": "3c005285c956ee23a0a91cf41fa411ce1e6da9b367e31a9d1b435dedea3a294e"
+    }
+  ],
+  "independent_reviews": [
+    "artwork/002/review.json",
+    "artwork/003/review.json",
+    "artwork/004/review.json",
+    "artwork/005/review.json",
+    "artwork/006/review.json"
+  ],
+  "collection_comparison": "The upper quiet field belongs to ceiling in 002, cliff in 003, rooftops in 004, deep water shadow in 005 and far roofs in 006. A split wedge, a thin traverse, a turning comma, an oblique field and a lifting street remain distinct when viewed at equal thumbnail size in grayscale as well as color.",
+  "technical_validation": "See production/checkpoints/after-dark-v5-001.json",
+  "lighthouse_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+}
