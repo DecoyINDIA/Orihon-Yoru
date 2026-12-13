@@ -15,13 +15,7 @@
   "pending_review_ids": [],
   "pending_integration_ids": [],
   "active_generation_attempts": [],
-  "pending_remote_verification": [
-    "002",
-    "003",
-    "004",
-    "005",
-    "006"
-  ],
+  "pending_remote_verification": [],
   "provisional_candidate_count_this_batch": 0,
   "rejected_attempt_count_this_batch": 3,
   "next_study_set": "002",
@@ -142,6 +136,15 @@
         "all_paths_unique": true,
         "all_images_hash_verified": true
       }
+    },
+    "production_unit_suite": {
+      "run": 61,
+      "passed": 59,
+      "skipped": 2,
+      "failures": 0
     }
-  }
+  },
+  "latest_verified_remote_commit": "36a84143c0876d2e3802a2ac93e2ae335489254f",
+  "verified_remote_count": 60,
+  "remote_receipt": "production/receipts/v5-001.json"
 }
