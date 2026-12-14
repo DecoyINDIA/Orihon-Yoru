@@ -1,6 +1,6 @@
 {
   "id": "photo-001",
-  "status": "approved_pending_remote_verification",
+  "status": "published_verified",
   "recorded_at_utc": "2026-12-14T17:20:55.087973+00:00",
   "base_commit": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
   "reference_notes": "production/research/2026-12-14-night-photography.md",
@@ -110,5 +110,7 @@
     "728"
   ],
   "pending_collection_ids": [],
-  "protected_lighthouse_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+  "protected_lighthouse_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004",
+  "remote_publication_commit": "6188b3c1eb28376fb83c4b5030f220265c99d6d4",
+  "receipt": "production/receipts/photo-001.json"
 }

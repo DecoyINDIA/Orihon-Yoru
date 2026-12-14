@@ -1,7 +1,7 @@
 {
   "kind": "photo_led_artwork_checkpoint",
   "batch": "production/batches/photo-001.json",
-  "state": "approved_pending_remote_verification",
+  "state": "published_verified",
   "completed_ids": [
     "199",
     "268",
@@ -33,5 +33,7 @@
       "exact_encoded_groups": [],
       "exact_decoded_pixel_groups": []
     }
-  }
+  },
+  "remote_publication_commit": "6188b3c1eb28376fb83c4b5030f220265c99d6d4",
+  "receipt": "production/receipts/photo-001.json"
 }
