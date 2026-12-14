@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "scene_id": "268",
+  "title": "Light Lease",
+  "concept": "Fluorescent light travels from a half-closed laundrette across a dark corner pavement.",
+  "status": "approved",
+  "created_at_utc": "2026-12-14T17:18:04.696008+00:00",
+  "focal_point": [
+    0.52,
+    0.55
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      928,
+      1695
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "master_crop_box": [
+      110,
+      8,
+      866,
+      1688
+    ],
+    "reference": "https://www.nga.gov/artworks/224228-lavanderia-1",
+    "reference_notes": "../../production/research/2026-12-14-night-photography.md",
+    "imported_reference_pixels": false,
+    "plan_slot": "268",
+    "study_set": "053"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels equal the delivery crop of the preserved native source",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent exact-asset review"
+  },
+  "publication": {
+    "batch": "photo-001",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 756,
+    "height": 1680,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1781559,
+    "sha256": "04d485b3ed2e4d68e61312c0f32a25a0e783ee989caee97941bfc3598a7da711"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 756,
+    "height": 1680,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1248148,
+    "sha256": "dcb1749ddbdc37621863a05fb5253f638d12453a813d0fcb495c3de19a8da956"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 73226,
+    "sha256": "010accbcc9233ad3b14e57deaa457a5a1d28d40b5860ac26a28b00b25670877f"
+  },
+  "native_source": {
+    "file": "native-source.png",
+    "width": 928,
+    "height": 1695,
+    "bytes": 2334482,
+    "format": "PNG",
+    "mode": "RGB",
+    "sha256": "6fa1f0cd2d92cb5ecc11faacf7c191dde3c08edbf4b10e22aeb83a252efec7f7"
+  },
+  "integrated_at_utc": "2026-12-14T17:20:55.050391+00:00"
+}

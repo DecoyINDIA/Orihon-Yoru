@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "scene_id": "562",
+  "title": "Underpass Organ",
+  "concept": "Hidden coral light and distant violet-green spill give depth to the folds beneath a viaduct.",
+  "status": "approved",
+  "created_at_utc": "2026-12-14T17:18:04.857278+00:00",
+  "focal_point": [
+    0.48,
+    0.53
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      887,
+      1774
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "master_crop_box": [
+      25,
+      7,
+      817,
+      1767
+    ],
+    "reference": "https://www.liamwong.com/minutes-to-midnight/",
+    "reference_notes": "../../production/research/2026-12-14-night-photography.md",
+    "imported_reference_pixels": false,
+    "plan_slot": "562",
+    "study_set": "102"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels equal the delivery crop of the preserved native source",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent exact-asset review"
+  },
+  "publication": {
+    "batch": "photo-001",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 792,
+    "height": 1760,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1988926,
+    "sha256": "28f3cbb47cd309e7ea7834d357dad5b66beffa077745d64fa501540bab470a5b"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 792,
+    "height": 1760,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1411286,
+    "sha256": "d3931f213ff544f1a5e43b714350d8f6e284ab099ae0f9e902b621654acc3a0f"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 71524,
+    "sha256": "a2c5a4a742342c71ff7edc480b616fd93cbb1332f71ff05685b328245bdb593a"
+  },
+  "native_source": {
+    "file": "native-source.png",
+    "width": 887,
+    "height": 1774,
+    "bytes": 2360861,
+    "format": "PNG",
+    "mode": "RGB",
+    "sha256": "77f6301d5ed33382a025a6f27d0458d2f3212e2c9c3140a4e8038c254cc94133"
+  },
+  "integrated_at_utc": "2026-12-14T17:20:55.059801+00:00"
+}

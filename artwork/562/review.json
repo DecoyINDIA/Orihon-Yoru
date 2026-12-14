@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "scene_id": "562",
+  "scene_title": "Underpass Organ",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-14T17:19:50.066873+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_validation",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Directly viewed the original staged PNG, selected delivery master pixels, full-size lossless wallpaper WebP, exact app thumbnail WebP, each current-focal and centered 9:16, 9:20, and 9:22 geometry panel, and exact collection and pending-batch thumbnails. Verified full file SHA-256, lossless app wallpaper pixels, and native master preservation, including exact crop identity where applicable.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 792,
+      "height": 1760,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1988926,
+      "sha256": "28f3cbb47cd309e7ea7834d357dad5b66beffa077745d64fa501540bab470a5b"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 792,
+      "height": 1760,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1411286,
+      "sha256": "d3931f213ff544f1a5e43b714350d8f6e284ab099ae0f9e902b621654acc3a0f"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 71524,
+      "sha256": "a2c5a4a742342c71ff7edc480b616fd93cbb1332f71ff05685b328245bdb593a"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 887,
+      "height": 1774,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2360861,
+      "sha256": "77f6301d5ed33382a025a6f27d0458d2f3212e2c9c3140a4e8038c254cc94133"
+    }
+  },
+  "comparison_baseline": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
+  "published_neighbors": {
+    "001": {
+      "path": "artwork/001/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 30338,
+      "sha256": "9cffdcd32162f14461fe5703aa9609c7d6099f6c35c733a8b4e2fa5399049714"
+    },
+    "067": {
+      "path": "artwork/067/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    },
+    "369": {
+      "path": "artwork/369/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 78148,
+      "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+    },
+    "403": {
+      "path": "artwork/403/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 46758,
+      "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94"
+    },
+    "404": {
+      "path": "artwork/404/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35034,
+      "sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9"
+    }
+  },
+  "pending_batch_neighbors": {
+    "199": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 66158,
+      "sha256": "085cacb5fa78c53f6e90c4774a744950e9ef2cc166e76d2c73fa6b406c6d1c04"
+    },
+    "268": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 73226,
+      "sha256": "010accbcc9233ad3b14e57deaa457a5a1d28d40b5860ac26a28b00b25670877f"
+    }
+  },
+  "crop_evidence": {
+    "report_sha256": "cf92403df4c42fc03af8f9d9dfe2fc0e81e5aab3e97b945112091bdce6531a28",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "panels": {
+      "9x16": {
+        "file": "562-9x16-comparison.png",
+        "sha256": "66b06b37bb85a96a4e9a1c7095bbf09552a26a983cc622b8b462e2d891ec563d",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 228.8,
+          "right": 0.0,
+          "bottom": 123.20000000000005
+        }
+      },
+      "9x20": {
+        "file": "562-9x20-comparison.png",
+        "sha256": "8a0fae3213a716564e0107a9d424675689b3b5fafcda396e229cf29e83c5e304",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 0.0,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      },
+      "9x22": {
+        "file": "562-9x22-comparison.png",
+        "sha256": "34671f4370ef421e6f02f63145e4c3c72d84b70b22d7c0ea4716c1217a0eb692",
+        "source_pixels_clipped": {
+          "left": 20.159999999999968,
+          "top": 0.0,
+          "right": 51.84000000000003,
+          "bottom": 0.0
+        }
+      }
+    },
+    "focal_point": [
+      0.48,
+      0.53
+    ]
+  },
+  "observations": {
+    "desirability_and_longevity": "An imposing but quiet overhang makes an unusual wallpaper. The near coral patch and stairs reward a glance while a distant indigo end of the corridor offers depth on a longer look.",
+    "emotion_and_story": "At the side of a nearly empty rail viaduct, the viewer can enter by a lit stair or continue through the repeated bays. The structure remains monumental and public even without a person or a distinct train silhouette.",
+    "origami_and_material": "The faceted piers flare into broad folded underside ribs with evident seams, contact shadow and returned planes. The adjoining curb descends in crisp bevels. The close stair reads as a mass of nested tread folds; beyond it the triangular struts repeat and taper convincingly. The thumbnail retains the geometry by silhouette and fold shadows, independently of the paper texture.",
+    "composition_and_space": "An overhead diagonal travels from a broad close deck to the aligned arches below it. The warm stair and near pier pull forward against a dark indigo and olive receding passage. The crop sacrifices peripheral beams and some wide near-pier breadth while retaining both possible paths.",
+    "night_palette_and_lighting": "A small exposed coral fixture anchors the near foreground and lights the face below it. Stronger blue-violet distance and a short rail-side turquoise accent are independently grounded in the far city and transit environment. Olive green remains secondary between the receding piers; the few chromatic patches leave broad dark-purple and charcoal fields.",
+    "phone_use": "At [0.48, 0.53], the 9:16 frame trims part of the dark deck and near ground without losing the lit stairs, visible rail corridor or distant notch. The 9:20 delivery keeps the exact selected crop. The 9:22 side loss reduces outer rail and near pier surface but preserves the arches and the retained tread faces. The upper deck's large dark facets remain a low-distraction clock field.",
+    "collection_contribution": "001 and 369 stage locomotives or trams in outdoor ambient compositions. Here the viewing position is close below the load-bearing deck, where the piers rather than transit become the primary folded structure. 067's rigid axial repetitions and 404's abstract silver plane cuts do not share the oblique pedestrian stair, tall flare and color-led progression."
+  },
+  "limits": "App-geometry panels are simulations. Clock and icon clearance was judged visually. The assessment does not include physical Android launcher/OEM behavior, OLED calibration, or device screenshots."
+}

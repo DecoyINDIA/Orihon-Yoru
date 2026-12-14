@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "scene_id": "199",
+  "title": "The Deep End",
+  "concept": "A submerged lamp reveals a folded stair descending into dark pool water.",
+  "status": "approved",
+  "created_at_utc": "2026-12-14T17:18:04.842820+00:00",
+  "focal_point": [
+    0.53,
+    0.54
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "reference": "https://www.sfmoma.org/artwork/84.1755.B/",
+    "reference_notes": "../../production/research/2026-12-14-night-photography.md",
+    "imported_reference_pixels": false,
+    "plan_slot": "199",
+    "study_set": "039"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent exact-asset review"
+  },
+  "publication": {
+    "batch": "photo-001",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2223401,
+    "sha256": "db462f10121d4c7fb79ad744b7738dd55c97c310b81d28397cd851a797dc5336"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1517378,
+    "sha256": "f246b48bf72b9fbcfd25c1c3bffaa08d863dded26e350606c108ea95710b35b3"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 66158,
+    "sha256": "085cacb5fa78c53f6e90c4774a744950e9ef2cc166e76d2c73fa6b406c6d1c04"
+  },
+  "integrated_at_utc": "2026-12-14T17:20:55.032083+00:00"
+}

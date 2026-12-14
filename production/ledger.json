@@ -4,7 +4,7 @@
   "mandate": "YORU-MASTER-004 v4",
   "repository": "https://github.com/DecoyINDIA/Orihon-Yoru",
   "branch": "main",
-  "updated_at_utc": "2026-12-13T17:01:09.226567+00:00",
+  "updated_at_utc": "2026-12-14T17:20:55.089783+00:00",
   "expected": 730,
   "release_ready": false,
   "latest_verified_remote_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
@@ -22,21 +22,22 @@
     },
     "evidence": "Thumbnail curation only. All 55 accepted plus 55 provisional samples viewed. Verified 730 distinct IDs and titles, accepted mapping, 135 sets of five new briefs, offline guide data parity and original 013 SHA-256. No artwork status changes.",
     "previous_queue": "Finish 500 and 501 exact-file review, keep approved 443 for the next batch, and start a distinct unreserved scene while review runs. Integrate and verify the next accepted batch of 5–10.",
-    "withdrawal_checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json"
+    "withdrawal_checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json",
+    "photo_led_batch": "production/batches/photo-001.json"
   },
   "progress": {
     "target_artwork_count": 730,
-    "accepted_artwork_count": 55,
-    "technically_validated_artwork_count": 55,
-    "integrated_source_artwork_count": 55,
+    "accepted_artwork_count": 60,
+    "technically_validated_artwork_count": 60,
+    "integrated_source_artwork_count": 60,
     "published_artwork_count": 55,
-    "remaining_artwork_count": 675,
+    "remaining_artwork_count": 670,
     "retained_existing_artwork_count": 6,
-    "new_accepted_artwork_count": 49,
+    "new_accepted_artwork_count": 54,
     "new_artwork_count_published": 49,
     "staged_accepted_artwork_count": 0,
-    "total_accepted_in_workspace": 55,
-    "remaining_in_workspace": 675,
+    "total_accepted_in_workspace": 60,
+    "remaining_in_workspace": 670,
     "provisional_artwork_count": null,
     "new_generated_attempt_count": 114,
     "new_rejected_attempt_count": 51,
@@ -52,7 +53,9 @@
     "037",
     "061",
     "067",
+    "199",
     "259",
+    "268",
     "367",
     "368",
     "369",
@@ -101,7 +104,10 @@
     "435",
     "436",
     "437",
-    "442"
+    "442",
+    "562",
+    "714",
+    "728"
   ],
   "completed_batch_records": [
     {
@@ -278,18 +284,19 @@
   "latest_published_v4_batch": "v4-013",
   "latest_completed_artistic_batch": "v4-013",
   "current_batch": {
-    "status": "withdrawn_by_owner",
-    "checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json",
-    "remote_withdrawal_commit": "5c8913925f8e105cc88f08d2834db505221d22ad",
-    "remote_fetch_verified": true
+    "id": "photo-001",
+    "status": "approved_pending_remote_verification",
+    "checkpoint": "production/checkpoints/2026-12-14-night-photo-batch.json",
+    "accepted_count": 5
   },
   "next_artwork_batch": {
-    "status": "awaiting_owner_direction"
+    "status": "open",
+    "checkpoint": "production/checkpoints/2026-12-14-night-photo-batch.json"
   },
   "owner_directives_acknowledged": {
     "governing_document": "docs/MASTER_004.md",
     "owner_directives": "docs/OWNER_DIRECTIVES.md",
-    "last_refreshed_commit": "b581b8b013aaee33fd030e233765fa56bd80a521",
+    "last_refreshed_commit": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
     "owner_directives_sha256": "13cc10d9ba8017db3325b0264a6a60ad05f18179f703a808169d84c0e0eef3ff",
     "new_conflicting_directive_found": false,
     "protected_original_lighthouse": {
@@ -303,7 +310,7 @@
       "Current mandate supersedes the old366-scene catalogue and date exclusivity.",
       "Retain the specific restriction on the19 historical diagnostic captures; no publication of that set is authorized by this record."
     ],
-    "latest_artwork_goal_checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json"
+    "latest_artwork_goal_checkpoint": "production/checkpoints/2026-12-14-night-photo-batch.json"
   },
   "current_engineering_status": {
     "status": "exact44_build_API26_smoke_API36_live_and_recovery_passed_API36_smoke_environment_rejected",
@@ -503,16 +510,16 @@
     "prior_ledger_url": "https://github.com/DecoyINDIA/Orihon-Yoru/blob/03ee0c20a402777db04218a3cad4dd0223c964c2/production/ledger.json",
     "scope": "Historical decisions, attempts and earlier execution notes remain in the prior ledger and per-artwork/batch records. Current state above supersedes historical status claims without deleting Git history."
   },
-  "next_action": "Await the owner’s revised creative direction before generating or publishing replacement artwork.",
+  "next_action": "Read production/checkpoints/2026-12-14-night-photo-batch.json and follow the current owner direction.",
   "execution": {
     "background_execution_claimed": false,
     "unavoidable_environment_blocker": false,
     "workspace_status": "Available in this session; prior HTTP 502 outage is historical.",
-    "resume": "Await the owner’s revised creative direction before generating or publishing replacement artwork."
+    "resume": "Read production/checkpoints/2026-12-14-night-photo-batch.json and follow the current owner direction."
   },
   "active_creation": {
-    "status": "paused_after_owner_withdrawal",
-    "checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json",
+    "status": "approved_pending_remote_verification",
+    "checkpoint": "production/checkpoints/2026-12-14-night-photo-batch.json",
     "active_generation_attempts": []
   },
   "published_approved_artworks": [
@@ -608,7 +615,7 @@
       "creator_freeze_sha256": "211af39e5004441531d78f282dc4ebd2dbab2eae4ad20ac88e13a67e65aec3bd"
     }
   ],
-  "recovery_checkpoint": "production/checkpoints/2026-12-13-owner-artwork-withdrawal.json",
+  "recovery_checkpoint": "production/checkpoints/2026-12-14-night-photo-batch.json",
   "recovery_2026_12_08": {
     "checkpoint": "production/checkpoints/2026-12-08-generation-recovery.json",
     "current_catalogue_approved_and_validated": 49,

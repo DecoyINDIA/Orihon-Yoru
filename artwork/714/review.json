@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "scene_id": "714",
+  "scene_title": "The Listening Cellar",
+  "attempt": 2,
+  "reviewed_at_utc": "2026-12-14T17:20:38.702304+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_reconcile",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Visually inspected the exact native PNG, delivery master where separate, full-size lossless wallpaper WebP, actual thumbnail WebP, all three exact app-geometry comparison panels and synthetic dim overlay. Checked on-disk hashes and compared relevant approved and staged studies in color and grayscale.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2110483,
+      "sha256": "89b0b8abb24302bb6b05e316d6f8ba9d1cda1044139138dcfead4dca301f64f7"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1359596,
+      "sha256": "d36e173c44310821ee3cffedb9ea9723f297dcd4d9926b2497c7a89f8977d566"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 34012,
+      "sha256": "197990ac42bcf2ff8e149823797610558d8cb3c4ab3d6f278c112b58f03bfd20"
+    }
+  },
+  "comparison_baseline": "b3146ee",
+  "crop_evidence": {
+    "report_sha256": "0a766522cc01755464d369ba81e988c5b2e99f184df1c407ed7ef9bc8191364a",
+    "panels": {
+      "9x16": {
+        "file": "714-9x16-comparison.png",
+        "sha256": "f7242dc9a67b3b79b2fba611d81d8da0d105bc8a61e775c9dd2e26daf1eb3676"
+      },
+      "9x20": {
+        "file": "714-9x20-comparison.png",
+        "sha256": "50f77c5a7c55c7ebe7ca805828017d39b0a0ff946f09e5a83d918f7ad5391cbb"
+      },
+      "9x22": {
+        "file": "714-9x22-comparison.png",
+        "sha256": "913c26658d8ac6e348c310c5726c195ff2cd21418140ff29dba1a3bfa2baeb7a"
+      }
+    },
+    "focal_point": [
+      0.5,
+      0.5
+    ],
+    "mock_overlay_sha256": "f46bdac74eb33c393eb8bfeb82b99ce701bacf5d3dd939a287d44eec7ddc08f9",
+    "master_crop_box": null
+  },
+  "observations": {
+    "desirability_and_emotion": "The viewer stands close enough to feel the turn in the cellar stairs. The cool patch of light gives the eye somewhere to settle within the enclosed space. The dark tread rhythm and quiet vault leave room for repeated phone use.",
+    "origami_and_material": "Broad curled vault strips meet at a raised upper seam and reveal overlap and thickness in grazing light. The steps are a repeated folded strip with the warm near return catching a narrow edge. The small grate and folded blades remain visible at thumbnail size. Grain supports the structurally distinct arches, ledges and steps.",
+    "composition_and_space": "Close left wall, broad lower treads, and smaller steps turning into darkness set three planes. The blue grate on the curved right wall anchors two falling light patches and leads attention back toward the stair nose near mid-frame. The frame is the native original without a crop or upscale.",
+    "night_palette_and_lighting": "Muted muted plum and warm brown hold the main dark planes. Blue light crosses the curved interior and brushes a stair edge; the closest fold lip picks up a small, softer warm cast, separate from the blue falloff. The sparse sources preserve the cellar's enclosure.",
+    "phone_use": "Final focal [0.50,0.50] preserves a gap between the mocked 9:16 clock digits and the small blue grate. The matte vault stays clearly behind the digits. On the shorter panel the date approaches the faint edge of the grate but remains readable in the dim simulation, and both lit wall patches and the turning steps survive. The 9:20 and 9:22 positions give greater headroom. All three retain quiet lower planes for mock icons.",
+    "attempt_comparison": "The first native attempt was also inspected for composition. Its frontal clock and warm wall lamp competed with the reflected stair light. The second gives the composition to the curved vault, low viewpoint and modest blue light from the grate.",
+    "collection_contribution": "Compared as actual thumbnail pixels in color and grayscale, 013 opens across a coastal foreground to a long horizontal beam, and Courtyard After Rain reflects an exterior window down standing water. 067 presents a symmetrical descending landscape, 367 a large warm reading room and spiral, 388 a central radial overhead opening, 398 an active hearth and 404 exposed impossible steps. 714 has tighter enclosed curving architecture, uninterrupted stair rhythm and a modest off-centre rake."
+  },
+  "limits": "Desktop visual review of simulated cover crops and mock clock/icon overlays rendered at 60 percent RGB brightness. Physical handset and OEM behavior, actual OLED black floor, and notification placements were outside this review."
+}

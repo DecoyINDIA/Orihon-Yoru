@@ -1,0 +1,37 @@
+{
+  "kind": "photo_led_artwork_checkpoint",
+  "batch": "production/batches/photo-001.json",
+  "state": "approved_pending_remote_verification",
+  "completed_ids": [
+    "199",
+    "268",
+    "562",
+    "714",
+    "728"
+  ],
+  "pending_collection_ids": [],
+  "active_generation_attempts": [],
+  "last_verified_remote_head": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
+  "recorded_at_utc": "2026-12-14T17:20:55.088717+00:00",
+  "validation": {
+    "approved": 60,
+    "errors": [],
+    "remaining": 670,
+    "catalogue_sha256": "25b92dfcc4509cfa4ab80ecc914a8110166f84e619402416c76eb69067541137",
+    "bundled": {
+      "artworks": 60,
+      "catalogue_sha256": "e703f294b50b4cc4de9dc273527d3c3ff03b8dd4c8b75fd691234ec5c05e9808",
+      "image_hashes_verified": true
+    },
+    "install-time": {
+      "artworks": 60,
+      "catalogue_sha256": "c67fc01da3e1ee19edefda17af9b3d00d808371e8a92df3abfa0fa18a79fe170",
+      "image_hashes_verified": true
+    },
+    "similarity": {
+      "compared_pairs": 1770,
+      "exact_encoded_groups": [],
+      "exact_decoded_pixel_groups": []
+    }
+  }
+}

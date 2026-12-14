@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "scene_id": "728",
+  "scene_title": "Under the Plough",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-14T17:19:10.677921+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_reconcile",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Visually inspected the exact native PNG, delivery master where separate, full-size lossless wallpaper WebP, actual thumbnail WebP, all three exact app-geometry comparison panels and synthetic dim overlay. Checked on-disk hashes and compared relevant approved and staged studies in color and grayscale.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1760723,
+      "sha256": "340b047b91a96b07013d864fd93e695244109f6aea67cb04c587f666d0c98136"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1206096,
+      "sha256": "d6c3c3112d71e310979aa40b1e5da9be20c207676542b9f1e070e54fed88cf30"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 64002,
+      "sha256": "959691245ab75c7f14f107ad7d7d897f74cf16c3d307fd9751345089d5ed881b"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 928,
+      "height": 1695,
+      "bytes": 2281269,
+      "format": "PNG",
+      "mode": "RGB",
+      "sha256": "13c584dc9679d6f30038ae909f09b042fb7428ee82786dcd51e469ff49d7a8f9"
+    }
+  },
+  "comparison_baseline": "b3146ee",
+  "crop_evidence": {
+    "report_sha256": "e5f5284fc92d53b28c302fc4de84bfffe16d2950e80d380a10733661b54eb011",
+    "panels": {
+      "9x16": {
+        "file": "728-9x16-comparison.png",
+        "sha256": "3d9d193f19dc92be3688e495252a4859b1ce780366f3397b864ceb9b6e7d41e1"
+      },
+      "9x20": {
+        "file": "728-9x20-comparison.png",
+        "sha256": "70a0af116b05e87061a6a5539940d0256cd003497cc56234c874a81c57aa0131"
+      },
+      "9x22": {
+        "file": "728-9x22-comparison.png",
+        "sha256": "ae44abd0d790a387683c2d33fc8469c8b86fac6f04881bf4eff384311be1a3a8"
+      }
+    },
+    "focal_point": [
+      0.5,
+      0.54
+    ],
+    "mock_overlay_sha256": "6ad499786199619d6bda7710b72cbac685c0423d459104e632bbdbfbd4a689dd",
+    "master_crop_box": [
+      86,
+      8,
+      842,
+      1688
+    ]
+  },
+  "observations": {
+    "desirability_and_emotion": "A sheltered porch-level view watches the dark route left after a plough passed. The broad lilac snowbanks define the first read, while the tire impressions, asymmetrical folds and muted far windows reward repeated viewing.",
+    "origami_and_material": "Broad turned paper facets and scalloped sheet edges form the snowbanks at different scales. The cut shoulder gives way to compressed smaller ridges at the tire-line, and the shallow beam folds and railing in the foreground give the viewer a physical footing. The road grain stays quieter than the snow edges.",
+    "composition_and_space": "The near railing sets the viewer just outside the valley of snow. Dark road and tall banks form a hooked bend; the upper right lamp reveals its far turn and the roofs recede into shadow. The exact crop narrows the outside margins and keeps the tire curves, substantial near railing, snow lip and lamp.",
+    "night_palette_and_lighting": "Black plum sky and low lilac-blue ambient light separate the planes. A proportionate warm streetlamp reveals an opposing snowbank without washing the whole field. The eye can alternate between its small warm patch and the larger cold snow form.",
+    "phone_use": "At [0.50,0.54] simulated 9:16 loses some near rail and upper canopy, 9:20 preserves the delivery design, and 9:22 clips outer bank and shelter margins. All three retain the road S, the foreground paper snow rim and the lamp. Upper clock/date stay readable at reduced brightness and lower mock icons stay outside the primary warm event.",
+    "collection_contribution": "Color and grayscale comparisons show 013 divides a distant beacon beam against open sky and a dense coastal foreground. Courtyard After Rain concentrates reflected warm glints in a flat courtyard and the doorway/window axis; 728 gives priority to a turn defined by deep snow. 369 also frames a turn but uses warm buildings and a central tram, whereas 728 is empty and the folded bank makes the road. 372 and 434 use market canopies and glowing wet surfaces; 397 and 409 center human-scale movements."
+  },
+  "limits": "Desktop visual review of simulated cover crops and mock clock/icon overlays rendered at 60 percent RGB brightness. Physical handset and OEM behavior, actual OLED black floor, and notification placements were outside this review."
+}

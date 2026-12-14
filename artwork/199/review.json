@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "scene_id": "199",
+  "scene_title": "The Deep End",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-14T17:19:49.493686+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_validation",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Directly viewed the original staged PNG, selected delivery master pixels, full-size lossless wallpaper WebP, exact app thumbnail WebP, each current-focal and centered 9:16, 9:20, and 9:22 geometry panel, and exact collection and pending-batch thumbnails. Verified full file SHA-256, lossless app wallpaper pixels, and native master preservation, including exact crop identity where applicable.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2223401,
+      "sha256": "db462f10121d4c7fb79ad744b7738dd55c97c310b81d28397cd851a797dc5336"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 841,
+      "height": 1870,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1517378,
+      "sha256": "f246b48bf72b9fbcfd25c1c3bffaa08d863dded26e350606c108ea95710b35b3"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 66158,
+      "sha256": "085cacb5fa78c53f6e90c4774a744950e9ef2cc166e76d2c73fa6b406c6d1c04"
+    }
+  },
+  "comparison_baseline": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
+  "published_neighbors": {
+    "067": {
+      "path": "artwork/067/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 19458,
+      "sha256": "e35856eb9b3cde889290ddd2f3c686a7a4f310cd78cd099e8d3aa6adee221aa5"
+    },
+    "391": {
+      "path": "artwork/391/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 45076,
+      "sha256": "b6176422b92d9abe6892068af11ae69c7d7a18aa1a0f3bf56d1ffb7d218cdd91"
+    },
+    "403": {
+      "path": "artwork/403/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 46758,
+      "sha256": "65d108355d730fe93c9582150af5e288b62f5d3f098cf7e5bdc8cc1ca0112f94"
+    },
+    "404": {
+      "path": "artwork/404/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 35034,
+      "sha256": "4ef8ff04d24e3053059d7b72336bdcde8a57efc5c8a14696356c33e7bc5c50b9"
+    }
+  },
+  "pending_batch_neighbors": {
+    "268": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 73226,
+      "sha256": "010accbcc9233ad3b14e57deaa457a5a1d28d40b5860ac26a28b00b25670877f"
+    },
+    "562": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 71524,
+      "sha256": "a2c5a4a742342c71ff7edc480b616fd93cbb1332f71ff05685b328245bdb593a"
+    }
+  },
+  "crop_evidence": {
+    "report_sha256": "e2f87f6143697d165a0b1eaa7e04fab0e5ebf1ab4c4dff094723340724de282b",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "panels": {
+      "9x16": {
+        "file": "199-9x16-comparison.png",
+        "sha256": "46d2d9b963118b5290ee990281b62eaa0428d3c808c61549b59138b184993274",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 262.2444444444444,
+          "right": 0.0,
+          "bottom": 112.64444444444462
+        }
+      },
+      "9x20": {
+        "file": "199-9x20-comparison.png",
+        "sha256": "aae63a95f06208b4f7273d1abde4d9a99d7d9a66ede1bc3877c1153fe40e04b1",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 1.1111111111109333,
+          "right": 0.0,
+          "bottom": 2.2737367544323206e-13
+        }
+      },
+      "9x22": {
+        "file": "199-9x22-comparison.png",
+        "sha256": "4e0b0ac6a0038c50409eec32534f3a71f9c643e16fb36280209893ce0b4dc5a4",
+        "source_pixels_clipped": {
+          "left": 63.22999999999999,
+          "top": 0.0,
+          "right": 12.769999999999982,
+          "bottom": 0.0
+        }
+      }
+    },
+    "focal_point": [
+      0.53,
+      0.54
+    ]
+  },
+  "observations": {
+    "desirability_and_longevity": "The cold landing and illuminated stair are bold enough to stand out at app scale, with a deep unobstructed water field below. The tiny folded deck drain and rounded trace of reflected light on the rear wall reward a slower look.",
+    "emotion_and_story": "From just behind a jamb, the viewer looks past the sill into a pool that has gone quiet for the night. A descending series of pale steps gives way to through-water darkness. The small light set into the pool wall makes the empty depth feel inhabited without the presence of a swimmer.",
+    "origami_and_material": "The rail reads as a thin folded prism with a little returned diamond mount. The stairs turn from flat treads into tucked faceted risers, and the corner coping and drain are layered and recessed. Matte tiled planes contrast with broader translucent curves in the water and an angular plum foreground return. Structural features stay recognizable in the exact thumbnail.",
+    "composition_and_space": "The far ceiling and right wall close into a visible corner, the stair is oblique at middle-right, and the lower coping and tall side return define a different near plane. The broad water fades into near-black without losing the illuminated waterline. The tessellated upper ceiling is mildly busy and the small cyan lamp is the highest contrast area.",
+    "night_palette_and_lighting": "Cobalt dominates the enclosed walls, with teal underwater planes and subtle olive caustics above the surface. Brightest area is a local underwater fixture well below the upper clock region. The lamp's small size and local reflection give the larger shadows a consistent source.",
+    "phone_use": "At [0.53, 0.54], the 9:16 geometry trims the upper ceiling and clips the very near ledge while keeping the entire stair, rail, side return, light, and much of the broad water. 9:20 is essentially native. 9:22 preserves the stair rail anchoring and a usable strip of plum foreground. The upper tiles introduce soft visual variation, and the lower water is a quiet icon ground.",
+    "collection_contribution": "391's centered ivory diving platform stands well above the water with open sky and a long warm reflection. 199 places the camera behind a door edge, with cold steps reaching from tile into deep interior water. 067's grand axial stairwell and stacked upright terraces share depth but no enclosed pool or diagonal threshold. The enclosed room, cool palette and inward glance remain distinct from 268's luminous storefront and 562's large public infrastructure."
+  },
+  "limits": "App-geometry panels are simulations. Clock and icon clearance was judged visually. The assessment does not include physical Android launcher/OEM behavior, OLED calibration, or device screenshots."
+}

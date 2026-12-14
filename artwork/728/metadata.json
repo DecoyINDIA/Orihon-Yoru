@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "scene_id": "728",
+  "title": "Under the Plough",
+  "concept": "A turn through deep ploughed snow separates lavender night from a distant warm lamp.",
+  "status": "approved",
+  "created_at_utc": "2026-12-14T17:18:04.641726+00:00",
+  "focal_point": [
+    0.5,
+    0.54
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 1,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      928,
+      1695
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "master_crop_box": [
+      86,
+      8,
+      842,
+      1688
+    ],
+    "reference": "https://clementinedefortongallery.com/christophe-jacrot/",
+    "reference_notes": "../../production/research/2026-12-14-night-photography.md",
+    "imported_reference_pixels": false,
+    "plan_slot": "728",
+    "study_set": "135"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels equal the delivery crop of the preserved native source",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent exact-asset review"
+  },
+  "publication": {
+    "batch": "photo-001",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 756,
+    "height": 1680,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 1760723,
+    "sha256": "340b047b91a96b07013d864fd93e695244109f6aea67cb04c587f666d0c98136"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 756,
+    "height": 1680,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1206096,
+    "sha256": "d6c3c3112d71e310979aa40b1e5da9be20c207676542b9f1e070e54fed88cf30"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 64002,
+    "sha256": "959691245ab75c7f14f107ad7d7d897f74cf16c3d307fd9751345089d5ed881b"
+  },
+  "native_source": {
+    "file": "native-source.png",
+    "width": 928,
+    "height": 1695,
+    "bytes": 2281269,
+    "format": "PNG",
+    "mode": "RGB",
+    "sha256": "13c584dc9679d6f30038ae909f09b042fb7428ee82786dcd51e469ff49d7a8f9"
+  },
+  "integrated_at_utc": "2026-12-14T17:20:55.085932+00:00"
+}

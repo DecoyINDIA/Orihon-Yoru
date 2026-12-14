@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "scene_id": "714",
+  "title": "The Listening Cellar",
+  "concept": "Cool street light falls through a folded grate and climbs the curved wall of a quiet cellar.",
+  "status": "approved",
+  "created_at_utc": "2026-12-14T17:18:39.617116+00:00",
+  "focal_point": [
+    0.5,
+    0.5
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "attempts": 2,
+    "native_resolution": true,
+    "native_source_dimensions": [
+      841,
+      1870
+    ],
+    "master_resized_or_upscaled": false,
+    "prompt_files": [
+      "prompt.txt"
+    ],
+    "reference": "https://buffaloakg.org/artworks/p20048-untitled",
+    "reference_notes": "../../production/research/2026-12-14-night-photography.md",
+    "imported_reference_pixels": false,
+    "plan_slot": "714",
+    "study_set": "132"
+  },
+  "encoding": {
+    "wallpaper": "lossless WebP; decoded pixels identical to native master",
+    "thumbnail": "LANCZOS fit within 360x800; WebP quality95",
+    "artistic_approval": "Independent exact-asset review"
+  },
+  "publication": {
+    "batch": "photo-001",
+    "status": "included_in_publication_batch"
+  },
+  "master": {
+    "file": "master.png",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2110483,
+    "sha256": "89b0b8abb24302bb6b05e316d6f8ba9d1cda1044139138dcfead4dca301f64f7"
+  },
+  "wallpaper": {
+    "file": "wallpaper.webp",
+    "width": 841,
+    "height": 1870,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 1359596,
+    "sha256": "d36e173c44310821ee3cffedb9ea9723f297dcd4d9926b2497c7a89f8977d566"
+  },
+  "thumbnail": {
+    "file": "thumbnail.webp",
+    "width": 360,
+    "height": 800,
+    "mode": "RGB",
+    "format": "WEBP",
+    "bytes": 34012,
+    "sha256": "197990ac42bcf2ff8e149823797610558d8cb3c4ab3d6f278c112b58f03bfd20"
+  },
+  "integrated_at_utc": "2026-12-14T17:20:55.070659+00:00"
+}

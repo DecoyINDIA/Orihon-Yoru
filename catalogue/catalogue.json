@@ -118,6 +118,22 @@
       }
     },
     {
+      "id": "199",
+      "title": "The Deep End",
+      "subject": "A submerged lamp reveals a folded stair descending into dark pool water.",
+      "setting": "A shuttered municipal bath at night.",
+      "setting_kind": "imagined",
+      "category": "After Hours",
+      "category_id": 68,
+      "leap_day_only": false,
+      "origin": {
+        "kind": "original_photo_led_artwork",
+        "plan_slot": "199",
+        "study_set": "039",
+        "prompt": "../artwork/199/prompt.txt"
+      }
+    },
+    {
       "id": "259",
       "category_id": "44",
       "category": "Night-Blooming Flora & Sacred Petals",
@@ -136,6 +152,22 @@
         "kind": "retained_existing_artwork",
         "legacy_catalogue": "legacy-366.json",
         "legacy_scene_id": "259"
+      }
+    },
+    {
+      "id": "268",
+      "title": "Light Lease",
+      "subject": "Fluorescent light travels from a half-closed laundrette across a dark corner pavement.",
+      "setting": "A street-corner laundrette open after dark.",
+      "setting_kind": "imagined",
+      "category": "After Hours",
+      "category_id": 68,
+      "leap_day_only": false,
+      "origin": {
+        "kind": "original_photo_led_artwork",
+        "plan_slot": "268",
+        "study_set": "053",
+        "prompt": "../artwork/268/prompt.txt"
       }
     },
     {
@@ -824,6 +856,54 @@
       "origin": {
         "kind": "original_v4_artwork",
         "prompt": "../artwork/442/prompt.txt"
+      }
+    },
+    {
+      "id": "562",
+      "title": "Underpass Organ",
+      "subject": "Hidden coral light and distant violet-green spill give depth to the folds beneath a viaduct.",
+      "setting": "A curving railway viaduct after dark.",
+      "setting_kind": "imagined",
+      "category": "Folded Architecture",
+      "category_id": 71,
+      "leap_day_only": false,
+      "origin": {
+        "kind": "original_photo_led_artwork",
+        "plan_slot": "562",
+        "study_set": "102",
+        "prompt": "../artwork/562/prompt.txt"
+      }
+    },
+    {
+      "id": "714",
+      "title": "The Listening Cellar",
+      "subject": "Cool street light falls through a folded grate and climbs the curved wall of a quiet cellar.",
+      "setting": "A street cellar with two sources of night light.",
+      "setting_kind": "imagined",
+      "category": "Quiet Interiors",
+      "category_id": 62,
+      "leap_day_only": false,
+      "origin": {
+        "kind": "original_photo_led_artwork",
+        "plan_slot": "714",
+        "study_set": "132",
+        "prompt": "../artwork/714/prompt.txt"
+      }
+    },
+    {
+      "id": "728",
+      "title": "Under the Plough",
+      "subject": "A turn through deep ploughed snow separates lavender night from a distant warm lamp.",
+      "setting": "A small-town street cut through deep night snow.",
+      "setting_kind": "imagined",
+      "category": "Restless Earth",
+      "category_id": 70,
+      "leap_day_only": false,
+      "origin": {
+        "kind": "original_photo_led_artwork",
+        "plan_slot": "728",
+        "study_set": "135",
+        "prompt": "../artwork/728/prompt.txt"
       }
     }
   ]

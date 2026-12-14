@@ -1,0 +1,114 @@
+{
+  "id": "photo-001",
+  "status": "approved_pending_remote_verification",
+  "recorded_at_utc": "2026-12-14T17:20:55.087973+00:00",
+  "base_commit": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
+  "reference_notes": "production/research/2026-12-14-night-photography.md",
+  "comparison_sheet": "production/evidence/2026-12-14-night-photo-batch/contact.png",
+  "generated_attempt_count": 6,
+  "attempts": [
+    {
+      "scene_id": "199",
+      "attempt": 1,
+      "path": "artwork/199/master.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_sha256": "db462f10121d4c7fb79ad744b7738dd55c97c310b81d28397cd851a797dc5336",
+      "native_bytes": 2223401,
+      "prompt": "artwork/199/prompt.txt",
+      "prompt_sha256": "e594b5aa7564d707954a12bf07c37e7d26910484b79351d82e8afdeb5812588d",
+      "status": "selected"
+    },
+    {
+      "scene_id": "268",
+      "attempt": 1,
+      "path": "artwork/268/native-source.png",
+      "native_dimensions": [
+        928,
+        1695
+      ],
+      "native_sha256": "6fa1f0cd2d92cb5ecc11faacf7c191dde3c08edbf4b10e22aeb83a252efec7f7",
+      "native_bytes": 2334482,
+      "prompt": "artwork/268/prompt.txt",
+      "prompt_sha256": "c40f1d62d9d53da66cf6d00cf0114f5593dfe06e203f30383e0bfd2b68624f5c",
+      "status": "selected"
+    },
+    {
+      "scene_id": "562",
+      "attempt": 1,
+      "path": "artwork/562/native-source.png",
+      "native_dimensions": [
+        887,
+        1774
+      ],
+      "native_sha256": "77f6301d5ed33382a025a6f27d0458d2f3212e2c9c3140a4e8038c254cc94133",
+      "native_bytes": 2360861,
+      "prompt": "artwork/562/prompt.txt",
+      "prompt_sha256": "f227d21fccb2588a452e5137b470fb8201fc4499035d3c3a4433ee25f7e2e28d",
+      "status": "selected"
+    },
+    {
+      "scene_id": "714",
+      "attempt": 1,
+      "path": "production/staging/2026-12-14-night-photo-batch/714/attempt-01/master.png",
+      "native_dimensions": [
+        928,
+        1695
+      ],
+      "native_sha256": "da060a249d880ce6f01db6951f0b1b9221b5bf44251d0a0abed309023af338ed",
+      "native_bytes": 2217092,
+      "prompt": "production/staging/2026-12-14-night-photo-batch/714/attempt-01/prompt.txt",
+      "prompt_sha256": "6e22e5382b8cc693a3bf793cf9ddf33e0ee551b2f1408eba949a870541519310",
+      "status": "rejected",
+      "reason": "A prominent invented wall clock distracted from the stair lighting and competed with the wallpaper clock."
+    },
+    {
+      "scene_id": "714",
+      "attempt": 2,
+      "path": "artwork/714/master.png",
+      "native_dimensions": [
+        841,
+        1870
+      ],
+      "native_sha256": "89b0b8abb24302bb6b05e316d6f8ba9d1cda1044139138dcfead4dca301f64f7",
+      "native_bytes": 2110483,
+      "prompt": "artwork/714/prompt.txt",
+      "prompt_sha256": "6866d3ec6b91f1da5385e0940cf2810cc9462a315b6e9de061e5dcc5319c77b2",
+      "status": "selected"
+    },
+    {
+      "scene_id": "728",
+      "attempt": 1,
+      "path": "artwork/728/native-source.png",
+      "native_dimensions": [
+        928,
+        1695
+      ],
+      "native_sha256": "13c584dc9679d6f30038ae909f09b042fb7428ee82786dcd51e469ff49d7a8f9",
+      "native_bytes": 2281269,
+      "prompt": "artwork/728/prompt.txt",
+      "prompt_sha256": "d6131f29da83851a782bfad3eea3c3a483a68fded56079f5fe764235cbde8b39",
+      "status": "selected"
+    }
+  ],
+  "rejected_attempt_count": 1,
+  "composition_comparison": "Color and grayscale views preserve different structures: submerged steps, a storefront spilling light sideways, angled viaduct piers, a stair turning under a vault, and a snowbound hairpin.",
+  "integrated_ids": [
+    "199",
+    "268",
+    "562",
+    "714",
+    "728"
+  ],
+  "independent_approvals": [
+    "199",
+    "268",
+    "562",
+    "714",
+    "728"
+  ],
+  "pending_collection_ids": [],
+  "protected_lighthouse_sha256": "774439c229816fddb2691e21e541dc08bbace4526d7114cff36d4e5061656004"
+}

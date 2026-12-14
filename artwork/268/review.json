@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "scene_id": "268",
+  "scene_title": "Light Lease",
+  "attempt": 1,
+  "reviewed_at_utc": "2026-12-14T17:19:49.779132+00:00",
+  "approved_for_collection_integration": true,
+  "reviewers": [
+    {
+      "id": "independent_visual_reviewer_validation",
+      "review_kind": "creation_independent_actual_pixel_review",
+      "blind": false,
+      "independent_of_concept": true,
+      "independent_of_generation": true,
+      "actual_pixels_inspected": true
+    }
+  ],
+  "scope": "Directly viewed the original staged PNG, selected delivery master pixels, full-size lossless wallpaper WebP, exact app thumbnail WebP, each current-focal and centered 9:16, 9:20, and 9:22 geometry panel, and exact collection and pending-batch thumbnails. Verified full file SHA-256, lossless app wallpaper pixels, and native master preservation, including exact crop identity where applicable.",
+  "assets": {
+    "master.png": {
+      "file": "master.png",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 1781559,
+      "sha256": "04d485b3ed2e4d68e61312c0f32a25a0e783ee989caee97941bfc3598a7da711"
+    },
+    "wallpaper.webp": {
+      "file": "wallpaper.webp",
+      "width": 756,
+      "height": 1680,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 1248148,
+      "sha256": "dcb1749ddbdc37621863a05fb5253f638d12453a813d0fcb495c3de19a8da956"
+    },
+    "thumbnail.webp": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 73226,
+      "sha256": "010accbcc9233ad3b14e57deaa457a5a1d28d40b5860ac26a28b00b25670877f"
+    },
+    "native-source.png": {
+      "file": "native-source.png",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGB",
+      "format": "PNG",
+      "bytes": 2334482,
+      "sha256": "6fa1f0cd2d92cb5ecc11faacf7c191dde3c08edbf4b10e22aeb83a252efec7f7"
+    }
+  },
+  "comparison_baseline": "b3146ee4c2d815361aff981b4110b3f07bdfbd8c",
+  "published_neighbors": {
+    "369": {
+      "path": "artwork/369/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 78148,
+      "sha256": "9b2f62b9c76455123e221ad55001fd305e4edf634fdbe2888d031d0530db78a3"
+    },
+    "372": {
+      "path": "artwork/372/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 79878,
+      "sha256": "419396d75f9fa421e63da0f770e8f5e0a65dd103fd3f94a3c6456c8b9d2eb1ca"
+    },
+    "390": {
+      "path": "artwork/390/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 78378,
+      "sha256": "d1c43776d964762a37cb1a3463676dc40592044b9941bcddf87c905a5c59c190"
+    },
+    "397": {
+      "path": "artwork/397/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 96238,
+      "sha256": "d934bd4340a59768178d08353c9c2dc198a55943410dbe0c9b54468da664243e"
+    },
+    "409": {
+      "path": "artwork/409/thumbnail.webp",
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 85912,
+      "sha256": "227a0ab936897106bdcba31119f57dd5c107cfbc7c37aae6803d10330199d9a8"
+    }
+  },
+  "pending_batch_neighbors": {
+    "199": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 66158,
+      "sha256": "085cacb5fa78c53f6e90c4774a744950e9ef2cc166e76d2c73fa6b406c6d1c04"
+    },
+    "562": {
+      "file": "thumbnail.webp",
+      "width": 360,
+      "height": 800,
+      "mode": "RGB",
+      "format": "WEBP",
+      "bytes": 71524,
+      "sha256": "a2c5a4a742342c71ff7edc480b616fd93cbb1332f71ff05685b328245bdb593a"
+    }
+  },
+  "crop_evidence": {
+    "report_sha256": "21944f4353888336d8f917a23b002e55802ea4d4e87c6268453991f2c2f8bb20",
+    "geometry_reference_sha256": "471c65c300d07b20203785347982e4281d30c86f3e5976d616041c76e492c6f0",
+    "panels": {
+      "9x16": {
+        "file": "268-9x16-comparison.png",
+        "sha256": "c7664b9ce245cb7d5851bed876e030a14307e56bfa48629fcd77b4aa0dfd354f",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 252.00000000000014,
+          "right": 0.0,
+          "bottom": 83.99999999999977
+        }
+      },
+      "9x20": {
+        "file": "268-9x20-comparison.png",
+        "sha256": "0c6722aaa58f0200d565cbe8d5c57fadae557933068413804fc8d98f042250cc",
+        "source_pixels_clipped": {
+          "left": 0.0,
+          "top": 0.0,
+          "right": 0.0,
+          "bottom": 0.0
+        }
+      },
+      "9x22": {
+        "file": "268-9x22-comparison.png",
+        "sha256": "4fac13a168a5dfe19f4008fa522f9eb6f4abdb7732e413bbb5b05d988ec630ef",
+        "source_pixels_clipped": {
+          "left": 49.48363636363639,
+          "top": 0.0,
+          "right": 19.24363636363637,
+          "bottom": 0.0
+        }
+      }
+    },
+    "focal_point": [
+      0.52,
+      0.55
+    ]
+  },
+  "observations": {
+    "desirability_and_longevity": "The muted purple street and celadon pool of shop light have an everyday intimacy with a memorable silhouette. The ajar drum and the narrow gutter reflection are small follow-up discoveries.",
+    "emotion_and_story": "A folding shutter frames an ordinary lit laundrette at the hour the street is nearly empty. The viewer can trace the cold light through the doorway to its abrupt boundary at the paper tree, with amber upper windows suggesting inhabited rooms.",
+    "origami_and_material": "The shutter folds are visibly tipped and have a doubled angular header and tucked corner. The open washer drum is fashioned from curled faceted stock, visually nested inside a box-folded appliance. The flared paper trunk, downturned curb and small gutter folds establish material geometry on the street as well as inside. The folded leaves and doorway return still register inside the delivery thumbnail.",
+    "composition_and_space": "The glazed opening and narrow door form two connected openings around a folded mullion. The nearest tree completely interrupts the sidelong light. The strong light island is balanced by diagonal paving and the shadowed receding neighboring facade. The delivery crop gives up some width of the shutter and tree, while leaving the vertical crease and foot of the trunk readable.",
+    "night_palette_and_lighting": "Deep oxblood walls and canopy surround cool slightly green fluorescent light, with restrained amber from the upper windows. Spill on the pavement and shade beyond the trunk agree with the geometry of the shop door.",
+    "phone_use": "At [0.52, 0.55], the short crop gives up high canopy and some gutter while the door, drum row and full lit path remain. The 9:20 delivery preserves the exact reviewed crop. In 9:22 the outer trunk and near cabinet lose width, but the trunk interrupts the light and the open drum remains readable. The amber window and foliage create some side contrast in the upper quarter, with a much quieter central clock area.",
+    "collection_contribution": "372 is a broad receding amber market scene with a small central kettle and wet vertical reflection. This scene depends on a wide exposed appliance interior and the geometric edge of its horizontal fluorescent spill. 369 follows a warm tram through a sloping lane, and 409 emphasizes a cyclist. 268 remains legible as a specific inhabited threshold without a person or vehicle."
+  },
+  "limits": "App-geometry panels are simulations. Clock and icon clearance was judged visually. The assessment does not include physical Android launcher/OEM behavior, OLED calibration, or device screenshots."
+}
